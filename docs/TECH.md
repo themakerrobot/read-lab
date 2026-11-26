@@ -43,7 +43,7 @@ ES module과 fetch를 쓰므로 file://로 열면 동작하지 않습니다. Git
 
 - 주소 뒤에 `?model=계정/저장소[@리비전][/폴더]`를 붙이면 그 위치를 가장 먼저 시도하고, 실패하면 위 기본 순서로 넘어갑니다. 예: `?model=leeyunjai/edge-lab@main/tts`
 - 받은 파일은 Cache Storage(`supertonic3-aafc6e3`)에 URL 단위로 저장합니다. edge-lab은 `main`을 따라가므로, 저장소 파일을 바꾸면 `tts.js`의 `CACHE_NAME`을 바꿔야 새 파일을 받습니다. 고정하려면 `EDGE_LAB`의 `'main'`을 전체 커밋 해시로 바꾸세요.
-- 런타임: onnxruntime-web 1.22.0 고정. npm 패키지 `dist/`의 `ort.webgpu.min.mjs`, `ort-wasm-simd-threaded.jsep.mjs`, `ort-wasm-simd-threaded.jsep.wasm`(합계 약 22MB)을 수정 없이 `vendor/ort/`에 넣어 같은 사이트에서 불러옵니다(CDN 의존 없음). 헤드리스 Chromium에서 작은 테스트 모델로 WASM·WebGPU 실행을 확인했습니다.
+- 런타임: onnxruntime-web 1.22.0 고정. npm 패키지 `dist/`의 `ort.webgpu.min.mjs`, `ort-wasm-simd-threaded.jsep.mjs`, `ort-wasm-simd-threaded.jsep.wasm`(합계 약 22MB)을 수정 없이 씁니다. jsDelivr(`cdn.jsdelivr.net/npm/onnxruntime-web@1.22.0/dist/`, 버전 고정)에서 먼저 받고, 막히거나 10초 안에 응답이 없으면 같은 사이트 `vendor/ort/` 사본으로 넘어갑니다(두 곳 파일의 SHA-256 동일 확인). 받은 엔진 파일은 `coi-sw.js` 가 Cache Storage(`ort-web-1.22.0`)에 보관해, 그 뒤로는 CDN 없이도 그 기기에서 동작합니다. 평소에는 GitHub Pages 전송량이 들지 않습니다. 주소 뒤 `?ort=local` 이면 사본만 씁니다(진단용). 헤드리스 Chromium에서 작은 테스트 모델로 WASM·WebGPU 실행을 확인했습니다.
 - 글꼴: Jua와 Noto Sans KR(400, 500)의 woff2를 `vendor/fonts/`에 넣었습니다(Fontsource 5.3.0, 약 5MB). 한글은 유니코드 범위별로 나뉘어 있어 화면에 나온 글자가 든 파일만 받습니다(Google Fonts 의존 없음).
 - 외부로 나가는 요청은 모델 파일(huggingface.co)뿐입니다.
 - 라이선스: 모델은 BigScience Open RAIL-M(원문 `licenses/OpenRAIL-M.txt`), 예제 코드는 MIT입니다. 제3자 고지는 `THIRD_PARTY_NOTICES.md`, 사용 제한을 담은 이용약관 초안은 `TERMS_DRAFT.md`에 있습니다.

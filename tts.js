@@ -1,12 +1,59 @@
 // Supertonic 3 browser inference (ONNX Runtime Web, WebGPU → WASM fallback)
 // Based on supertone-inc/supertonic web/helper.js (MIT). Typed-array rewrite + Cache API model storage.
-// onnxruntime-web 1.22.0 (npm 패키지 dist/ 그대로)를 저장소 vendor/ort/ 에 두고 같은 사이트에서 불러옴 → CDN 의존 없음
-import * as ort from './vendor/ort/ort.webgpu.min.mjs';
+// 음성 엔진 onnxruntime-web 1.22.0: jsDelivr(버전 고정)에서 먼저 받고, 막히거나 실패하면 같은 사이트 vendor/ort/ 사본을 씀.
+// 두 곳의 파일은 같음(SHA-256 확인). 평소에는 GitHub Pages 전송량이 들지 않고, 학교 망이 CDN을 막아도 멈추지 않음.
+// 받은 파일은 coi-sw.js 가 기기에 보관해서, 그 뒤로는 CDN이 없어도 그 기기에서 계속 동작함.
+// 주소 뒤 ?ort=local 이면 사본만 씀(진단용).
+const ORT_VERSION = '1.22.0';
+const ORT_CDN = `https://cdn.jsdelivr.net/npm/onnxruntime-web@${ORT_VERSION}/dist/`;
+const ORT_LOCAL = new URL('./vendor/ort/', import.meta.url).href;
+const ORT_WASM = 'ort-wasm-simd-threaded.jsep.wasm';
+const ORT_TIMEOUT_MS = 10000; // 방화벽이 응답 없이 막으면 오래 기다리지 않고 사본으로 넘어감
+let ort = null;
+let ortLoading = null;
 
-ort.env.wasm.wasmPaths = new URL('./vendor/ort/', import.meta.url).href;
-ort.env.wasm.numThreads = self.crossOriginIsolated
-  ? Math.min(4, navigator.hardwareConcurrency || 1)
-  : 1;
+const withTimeout = (p, ms, what) => Promise.race([
+  p, new Promise((_, rej) => setTimeout(() => rej(new Error(`${what}: ${ms / 1000}초 안에 응답 없음`)), ms)),
+]);
+
+async function tryOrtBase(base) {
+  const mod = await withTimeout(import(`${base}ort.webgpu.min.mjs`), ORT_TIMEOUT_MS, '엔진 스크립트');
+  if (base === ORT_CDN) {
+    // 스크립트는 받았는데 큰 실행 파일(.wasm)만 막히는 경우를 미리 걸러냄. 이미 기기에 보관돼 있으면 확인하지 않음
+    const kept = await (self.caches?.match(`${base}${ORT_WASM}`) ?? null).catch(() => null);
+    if (!kept) {
+      const ctl = new AbortController();
+      const timer = setTimeout(() => ctl.abort(), ORT_TIMEOUT_MS);
+      try {
+        const r = await fetch(`${base}${ORT_WASM}`, { method: 'HEAD', signal: ctl.signal });
+        if (!r.ok) throw new Error(`엔진 실행 파일 ${r.status}`);
+      } finally { clearTimeout(timer); }
+    }
+  }
+  return mod;
+}
+
+function loadOrt(search = '') {
+  ortLoading ??= (async () => {
+    const bases = new URLSearchParams(search).get('ort') === 'local' ? [ORT_LOCAL] : [ORT_CDN, ORT_LOCAL];
+    let last = null;
+    for (const base of bases) {
+      try {
+        ort = await tryOrtBase(base);
+        ort.env.wasm.wasmPaths = base;
+        ort.env.wasm.numThreads = self.crossOriginIsolated ? Math.min(4, navigator.hardwareConcurrency || 1) : 1;
+        console.info(`[tts] 엔진 위치: ${base === ORT_CDN ? 'jsDelivr' : '같은 사이트 사본'} (onnxruntime-web ${ORT_VERSION})`);
+        return ort;
+      } catch (e) {
+        last = e;
+        console.warn(`[tts] 엔진 위치 건너뜀: ${base}`, e);
+      }
+    }
+    ortLoading = null; // 다음 시도 때 다시 받아 봄
+    throw new Error(`음성 엔진을 불러오지 못했어요: ${last?.message || '알 수 없음'}`);
+  })();
+  return ortLoading;
+}
 
 // 모델 위치 후보. 위에서부터 차례로 시도하고, 파일이 없거나 구성이 다르면 다음 후보로 넘어감.
 //  1) ./assets            자체 호스팅(있을 때만)
@@ -199,6 +246,8 @@ export class SupertonicTTS {
   // mobile: 휴대폰·태블릿 여부(페이지에서 넘겨받음. iPad Safari는 UA가 Mac이라 워커 안에서는 알 수 없음)
   async load(onStatus, { search, mobile = isMobileDevice() } = {}) {
     const t0 = performance.now();
+    onStatus?.('음성 엔진 불러오는 중');
+    await loadOrt(search ?? self.location?.search ?? '');
     // 저장 공간 부족 시 브라우저가 모델 캐시를 지우지 않도록 영구 저장 요청
     try { await navigator.storage?.persist?.(); } catch (_) { /* unsupported */ }
     const names = [
