@@ -41,7 +41,8 @@ ES module과 fetch를 쓰므로 file://로 열면 동작하지 않습니다. Git
 3. `leeyunjai/edge-lab`의 `tts/` 폴더, `main` 브랜치 (커밋 609ca32 "replace TTS with supertonic-3"에서 구성 확인: `onnx/`, `voice_styles/`)
 4. 공식 아카이브 `supertone-oss-archive/supertonic-3`, 고정 리비전 `aafc6e32416a594460b32413efc49d7fe4ce6d46`
 
-- 주소 뒤에 `?model=계정/저장소[@리비전][/폴더]`를 붙이면 그 위치를 가장 먼저 시도하고, 실패하면 위 기본 순서로 넘어갑니다. 예: `?model=leeyunjai/edge-lab@main/tts`
+- 주소 뒤에 `?model=계정/저장소[@리비전][/폴더]`를 붙이면 그 위치를 가장 먼저 시도하고, 실패하면 위 기본 순서로 넘어갑니다. 예: `?model=leeyunjai/edge-lab@main/tts` `&strict=1`을 함께 붙이면 그 위치만 씁니다(다른 위치로 넘어가지 않음).
+- **엔진 설정**(AI 목소리 안내 창 아래): 모델(자동 / 32비트 / 8비트 / 공식 원본)과 실행 방식(자동 / WebGPU / WASM)을 고를 수 있습니다. 고른 값은 기기에 저장(`localStorage` `story-play:engine`)되고, 다시 불러올 때 `?model=…&strict=1`, `?ep=…` 형태로 엔진에 넘어갑니다. 주소에 직접 붙인 매개변수가 있으면 그쪽이 먼저입니다. `받은 모델 지우기`는 Cache Storage 의 모델 보관본을 지웁니다. 모델을 바꾸면 쓰지 않는 예전 모델 파일은 자동으로 정리되므로 다시 받게 됩니다.
 - 받은 파일은 Cache Storage(`supertonic3-aafc6e3`)에 URL 단위로 저장합니다. edge-lab은 `main`을 따라가므로, 저장소 파일을 바꾸면 `tts.js`의 `CACHE_NAME`을 바꿔야 새 파일을 받습니다. 고정하려면 `EDGE_LAB`의 `'main'`을 전체 커밋 해시로 바꾸세요.
 - 런타임: onnxruntime-web 1.22.0 고정. npm 패키지 `dist/`의 `ort.webgpu.min.mjs`, `ort-wasm-simd-threaded.jsep.mjs`, `ort-wasm-simd-threaded.jsep.wasm`(합계 약 22MB)을 수정 없이 씁니다. jsDelivr(`cdn.jsdelivr.net/npm/onnxruntime-web@1.22.0/dist/`, 버전 고정)에서 먼저 받고, 막히거나 10초 안에 응답이 없으면 같은 사이트 `vendor/ort/` 사본으로 넘어갑니다(두 곳 파일의 SHA-256 동일 확인). 받은 엔진 파일은 `coi-sw.js` 가 Cache Storage(`ort-web-1.22.0`)에 보관해, 그 뒤로는 CDN 없이도 그 기기에서 동작합니다. 평소에는 GitHub Pages 전송량이 들지 않습니다. 주소 뒤 `?ort=local` 이면 사본만 씁니다(진단용). 헤드리스 Chromium에서 작은 테스트 모델로 WASM·WebGPU 실행을 확인했습니다.
 - 글꼴: Jua와 Noto Sans KR(400, 500)의 woff2를 `vendor/fonts/`에 넣었습니다(Fontsource 5.3.0, 약 5MB). 한글은 유니코드 범위별로 나뉘어 있어 화면에 나온 글자가 든 파일만 받습니다(Google Fonts 의존 없음).

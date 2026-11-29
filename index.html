@@ -161,7 +161,7 @@
       <p class="about-kid">이 이야기의 목소리는 사람이 녹음한 게 아니라, 인공지능(AI)이 이 기기 안에서 만든 소리예요.</p>
       <h3>보호자 안내</h3>
       <ul class="about-list">
-        <li>음성 합성 모델: Supertonic 3 (Supertone Inc.), BigScience Open RAIL-M 라이선스. PC는 원본을, 휴대폰·태블릿은 8비트로 변환한 파일을 씁니다(변환 사실은 모델 폴더의 MODIFICATIONS.md에 표시). <a href="licenses/OpenRAIL-M.txt" target="_blank" rel="noopener">라이선스 원문</a></li>
+        <li>음성 합성 모델: Supertonic 3 (Supertone Inc.), BigScience Open RAIL-M 라이선스. 기본값은 PC가 원본, 휴대폰·태블릿이 8비트로 변환한 파일이며(변환 사실은 모델 폴더의 MODIFICATIONS.md에 표시), 아래 엔진 설정에서 바꿀 수 있습니다. <a href="licenses/OpenRAIL-M.txt" target="_blank" rel="noopener">라이선스 원문</a></li>
         <li>모델 라이선스에 따라, 이 앱과 모델을 불법 행위, 미성년자에게 해를 끼치는 일, 동의 없는 사칭(딥페이크), 기계가 만든 것임을 숨긴 콘텐츠 배포, 의료 조언 등 라이선스 Attachment A가 금지하는 용도로 쓸 수 없습니다.</li>
         <li>이 앱은 Supertone Inc.와 제휴하거나 보증받은 것이 아닙니다. 원 저작권자는 2026년 청산되었고 모델은 "있는 그대로" 제공됩니다.</li>
         <li>재생목록과 설정은 이 기기에만 저장되며, 개인정보를 서버로 보내지 않습니다.</li>
@@ -173,13 +173,36 @@
       <p class="about-kid">The voices in these stories are not recorded by people. An AI makes them right here on this device.</p>
       <h3>For parents</h3>
       <ul class="about-list">
-        <li>Speech model: Supertonic 3 (Supertone Inc.), BigScience Open RAIL-M license. Computers use the original files; phones and tablets use an 8-bit converted copy (noted in MODIFICATIONS.md in the model folder). <a href="licenses/OpenRAIL-M.txt" target="_blank" rel="noopener">License text</a></li>
+        <li>Speech model: Supertonic 3 (Supertone Inc.), BigScience Open RAIL-M license. By default computers use the original files and phones and tablets use an 8-bit converted copy (noted in MODIFICATIONS.md in the model folder); you can change this in Engine settings below. <a href="licenses/OpenRAIL-M.txt" target="_blank" rel="noopener">License text</a></li>
         <li>Under the model license, this app and the model may not be used for the purposes banned in Attachment A of the license, such as illegal acts, harming minors, impersonation without consent (deepfakes), sharing machine-made content while hiding that it is machine-made, or medical advice.</li>
         <li>This app is not affiliated with or endorsed by Supertone Inc. The original rights holder was liquidated in 2026, and the model is provided "as is".</li>
         <li>Your playlist and settings stay on this device. No personal data is sent to any server.</li>
         <li>Other parts: <a href="licenses/Supertonic-code-MIT.txt" target="_blank" rel="noopener">Supertonic example code (MIT)</a>, <a href="licenses/onnxruntime-MIT.txt" target="_blank" rel="noopener">ONNX Runtime Web (MIT)</a>, fonts <a href="licenses/Jua-OFL.txt" target="_blank" rel="noopener">Jua</a> and <a href="licenses/NotoSansKR-OFL.txt" target="_blank" rel="noopener">Noto Sans KR</a> (SIL OFL 1.1). All story texts are our own adaptations.</li>
       </ul>
       </div>
+      <fieldset class="engine-set">
+        <legend data-i18n="engineSet">엔진 설정</legend>
+        <label><span data-i18n="engModel">모델</span>
+          <select id="engModel">
+            <option value="auto" data-i18n="engMAuto">자동 (휴대폰·WASM 8비트, PC 32비트)</option>
+            <option value="f32" data-i18n="engMF32">32비트 (원본과 같음, 약 400MB)</option>
+            <option value="int8" data-i18n="engMInt8">8비트 (가벼움, 약 177MB)</option>
+            <option value="official" data-i18n="engMOfficial">공식 원본 32비트 (supertonic-3)</option>
+          </select>
+        </label>
+        <label><span data-i18n="engRun">실행 방식</span>
+          <select id="engEp">
+            <option value="auto" data-i18n="engEAuto">자동 (WebGPU → WASM)</option>
+            <option value="webgpu">WebGPU</option>
+            <option value="wasm" data-i18n="engEWasm">WASM (CPU)</option>
+          </select>
+        </label>
+        <p class="engine-hint" data-i18n="engHint">바꾸면 모델을 새로 받고 페이지를 다시 불러옵니다. 휴대폰은 8비트를 권합니다(32비트는 메모리가 모자라 멈출 수 있음). 8비트는 WASM, 32비트는 WebGPU 와 함께 쓸 때 빠릅니다.</p>
+        <div class="engine-actions">
+          <button type="button" id="engApply" class="solid" data-i18n="engApply" disabled>적용</button>
+          <button type="button" id="engClear" class="ghost" data-i18n="engClear">받은 모델 지우기</button>
+        </div>
+      </fieldset>
       <div class="editor-actions">
         <button value="close" class="solid" data-i18n="close">닫기</button>
       </div>

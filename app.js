@@ -1,4 +1,4 @@
-import { createTTS, VOICES } from './tts-client.js';
+import { createTTS, VOICES, ENGINE_KEY, engineSettings } from './tts-client.js';
 import { INDEX } from './stories/index.js';
 const HAS_EN = INDEX.some((s) => s.en);
 // 청소년 영어 원고가 하나라도 있으면 영문 모드에서도 어린이/청소년을 고를 수 있음
@@ -95,6 +95,10 @@ const UI = {
     minutes: (m) => `약 ${m}분`, episodes: (n) => `${n}화`, epLabel: (n) => `${n}화`, addSeries: '연재 전체를 재생목록에 담기',
     search: '제목·작가로 찾기', nextEp: '다음 화로 넘어갈게요.',
     repeatTitle: '반복 안 함: 재생목록을 끝까지 한 번 · 한 편 반복: 지금 이야기만 계속 · 목록 반복: 재생목록을 처음부터 다시',
+    engineSet: '엔진 설정', engModel: '모델', engMAuto: '자동 (휴대폰·WASM 8비트, PC 32비트)', engMF32: '32비트 (원본과 같음, 약 400MB)',
+    engMInt8: '8비트 (가벼움, 약 177MB)', engMOfficial: '공식 원본 32비트 (supertonic-3)', engRun: '실행 방식', engEAuto: '자동 (WebGPU → WASM)', engEWasm: 'WASM (CPU)',
+    engHint: '바꾸면 모델을 새로 받고 페이지를 다시 불러옵니다. 휴대폰은 8비트를 권합니다(32비트는 메모리가 모자라 멈출 수 있음). 8비트는 WASM, 32비트는 WebGPU 와 함께 쓸 때 빠릅니다.',
+    engApply: '적용', engClear: '받은 모델 지우기', engClearAsk: '이 기기에 받아 둔 음성 모델을 지울까요? 다음에 열 때 다시 받습니다.',
   },
   en: {
     shelf: '📚 Stories', kids: 'Kids', teens: 'Teens', app: 'Story Theater', toCover: 'Back to the cover', ai: '🤖 AI Voice', aiTitle: 'About the AI voice',
@@ -116,6 +120,10 @@ const UI = {
     minutes: (m) => `about ${m} min`, episodes: (n) => `${n} parts`, epLabel: (n) => `Part ${n}`, addSeries: 'add all parts to playlist',
     search: 'Search by title', nextEp: 'On to the next part!',
     repeatTitle: 'No repeat: play the list once · Repeat one: this story again and again · Repeat list: start the list again',
+    engineSet: 'Engine settings', engModel: 'Model', engMAuto: 'Auto (8-bit on phones/WASM, 32-bit on PC)', engMF32: '32-bit (same as original, ~400 MB)',
+    engMInt8: '8-bit (light, ~177 MB)', engMOfficial: 'Official original 32-bit (supertonic-3)', engRun: 'Runs on', engEAuto: 'Auto (WebGPU → WASM)', engEWasm: 'WASM (CPU)',
+    engHint: 'Changing this downloads the model again and reloads the page. 8-bit is recommended on phones (32-bit may run out of memory). 8-bit is fast with WASM, 32-bit with WebGPU.',
+    engApply: 'Apply', engClear: 'Delete saved models', engClearAsk: 'Delete the voice model saved on this device? It will download again next time.',
   },
 };
 // 모음 이름(영문 모드)
@@ -1007,6 +1015,23 @@ function closeShelf() {
 }
 el.openShelf.onclick = openShelf;
 $('aboutBtn').onclick = () => $('about').showModal();
+
+// 엔진 설정: 기기에 저장 → 다시 불러오면 tts-client 가 모델·실행 방식으로 넘김
+{
+  const cur = engineSettings();
+  const m = $('engModel'); const ep = $('engEp'); const apply = $('engApply');
+  m.value = cur.model; ep.value = cur.ep;
+  m.onchange = ep.onchange = () => { apply.disabled = m.value === cur.model && ep.value === cur.ep; };
+  apply.onclick = () => {
+    try { localStorage.setItem(ENGINE_KEY, JSON.stringify({ model: m.value, ep: ep.value })); } catch (_) { /* ignore */ }
+    location.reload();
+  };
+  $('engClear').onclick = async () => {
+    if (!confirm(t('engClearAsk'))) return;
+    try { for (const k of await caches.keys()) if (k.startsWith('supertonic')) await caches.delete(k); } catch (_) { /* ignore */ }
+    location.reload();
+  };
+}
 el.closeShelf.onclick = closeShelf;
 el.backdrop.onclick = closeShelf;
 

@@ -91,8 +91,13 @@ function modelSources(search = self.location?.search || '', small = true) {
   const list = !small
     ? [LOCAL, EDGE_LAB, EDGE_LAB_INT8, EDGE_LAB_INT8_MAIN, OFFICIAL]
     : [LOCAL, EDGE_LAB_INT8, EDGE_LAB_INT8_MAIN, EDGE_LAB, OFFICIAL];
-  // ?model= 로 지정한 위치를 먼저 시도하고, 실패하면 기본 후보로 넘어감
-  if (m) list.unshift({ name: q, base: hf(m[1], m[2] || 'main', m[3] || '') });
+  // ?model= 로 지정한 위치를 먼저 시도하고, 실패하면 기본 후보로 넘어감. &strict=1 이면 그 위치만 씀(엔진 설정에서 고른 모델)
+  if (m) {
+    const base = hf(m[1], m[2] || 'main', m[3] || '');
+    const pick = { name: [EDGE_LAB, EDGE_LAB_INT8, OFFICIAL].find((k) => k.base === base)?.name || q, base };
+    if (new URLSearchParams(search).get('strict')) return [pick];
+    list.unshift(pick);
+  }
   return list;
 }
 const CACHE_NAME = 'supertonic3-aafc6e3';

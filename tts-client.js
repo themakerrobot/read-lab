@@ -5,6 +5,29 @@
 const isMobileDevice = () => /iPhone|iPad|iPod|Android|Mobile/i.test(navigator.userAgent)
   || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
 
+// 엔진 설정(AI 목소리 안내 › 엔진 설정). 기기에 저장하고, 음성 엔진에는 주소 매개변수(?model=…&strict=1, ?ep=…) 형태로 넘김.
+// 주소에 직접 붙인 매개변수가 있으면 그쪽이 먼저.
+export const ENGINE_KEY = 'story-play:engine';
+export const ENGINE_MODELS = {
+  f32: 'leeyunjai/edge-lab@main/tts',
+  int8: 'leeyunjai/edge-lab@71800e5/tts-int8',
+  official: 'supertone-oss-archive/supertonic-3@aafc6e32416a594460b32413efc49d7fe4ce6d46',
+};
+export function engineSettings() {
+  try {
+    const s = JSON.parse(localStorage.getItem(ENGINE_KEY) || '{}');
+    return { model: ENGINE_MODELS[s.model] ? s.model : 'auto', ep: ['webgpu', 'wasm'].includes(s.ep) ? s.ep : 'auto' };
+  } catch (_) { return { model: 'auto', ep: 'auto' }; }
+}
+export function engineSearch() {
+  const q = new URLSearchParams(location.search);
+  const s = engineSettings();
+  if (!q.has('model') && s.model !== 'auto') { q.set('model', ENGINE_MODELS[s.model]); q.set('strict', '1'); }
+  if (!q.has('ep') && s.ep !== 'auto') q.set('ep', s.ep);
+  const out = q.toString();
+  return out ? `?${out}` : '';
+}
+
 export const VOICES = ['F1', 'F2', 'F3', 'F4', 'F5', 'M1', 'M2', 'M3', 'M4', 'M5'];
 
 class WorkerTTS {
@@ -48,7 +71,7 @@ class WorkerTTS {
 
   async load(onStatus) {
     this.onStatus = onStatus;
-    const r = await this.call('load', { search: location.search, mobile: isMobileDevice() }).promise;
+    const r = await this.call('load', { search: engineSearch(), mobile: isMobileDevice() }).promise;
     Object.assign(this, { backend: r.backend, source: r.source, sampleRate: r.sampleRate });
   }
 
@@ -71,6 +94,8 @@ export async function createTTS() {
     const { SupertonicTTS } = await import('./tts.js');
     const tts = new SupertonicTTS();
     tts.inWorker = false;
+    const load = tts.load.bind(tts);
+    tts.load = (onStatus) => load(onStatus, { search: engineSearch() }); // 엔진 설정을 화면 스레드에서도 똑같이 적용
     return tts;
   }
 }

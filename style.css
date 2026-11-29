@@ -65,6 +65,13 @@ button { cursor: pointer; }
 .about h3 { margin: 6px 0 0; font-family: var(--font-title); font-weight: 400; font-size: 1.1rem; }
 .about-list { margin: 0; padding-left: 1.2em; font-size: 0.92rem; line-height: 1.7; color: var(--ink-soft); display: grid; gap: 4px; }
 .about-list a { color: inherit; }
+.engine-set { margin: 4px 0 0; padding: 10px 14px 12px; border: 1.5px solid var(--line, #ddd); border-radius: 12px; display: grid; gap: 8px; min-width: 0; }
+.engine-set legend { padding: 0 6px; font-family: var(--font-title); font-size: 1.05rem; }
+.engine-set label { display: grid; gap: 4px; font-size: 0.92rem; }
+.engine-set select { width: 100%; min-width: 0; padding: 6px 8px; font: inherit; border-radius: 8px; }
+.engine-hint { margin: 0; font-size: 0.82rem; line-height: 1.6; color: var(--ink-soft); }
+.engine-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.engine-actions .solid:disabled { opacity: 0.4; cursor: default; }
 
 /* ---------- 이야기 목록 (넓은 화면: 옆 칸, 좁은 화면: 서랍) ---------- */
 .shelf {
