@@ -92,7 +92,7 @@ Tab S8(Qualcomm Adreno)에서 WebGPU 32비트로 돌리면 목소리 대신 "딴
 | 어린이 | 한국 전래동화 | `korean.js` `korean2.js` `korean3.js` `korean4.js` | 60 |
 | 어린이 | 영국 민담 | `english.js` | 9 |
 | 어린이 | 그림 형제 | `grimm.js` `grimm2.js` `grimm3.js` | 40 |
-| 어린이 | 안데르센 | `andersen.js` `andersen2.js` | 22 |
+| 어린이 | 안데르센 | `andersen.js` `andersen2.js` `andersen3.js` | 25 |
 | 어린이 | 페로 | `perrault.js` | 5 |
 | 어린이 | 세계 민담 | `world.js` 외 4개 | 70 |
 | 어린이 | 세계 도시 탐방 | `city-a.js` 외 15개 | 164 |
@@ -103,7 +103,7 @@ Tab S8(Qualcomm Adreno)에서 WebGPU 32비트로 돌리면 목소리 대신 "딴
 | 어린이 | 우리 고전 | `gojeon.js` | 8 |
 | 어린이 | 신화와 역사 | `history.js` | 17 |
 | 어린이 | 세계 위인 | `people.js` | 10 |
-| 어린이 | 자연 관찰 | `nature.js` `nature2.js` | 18 |
+| 어린이 | 자연 관찰 | `nature.js` `nature2.js` `nature3.js` | 20 |
 | 어린이 | 과학 탐구 | `science.js` | 10 |
 | 청소년 | 근대 소설 | `teen-modern.js` `teen-modern2.js` | 42 |
 | 청소년 | 수필·편지 | `teen-modern.js` `teen-a.js` | 2 |
@@ -123,7 +123,7 @@ Tab S8(Qualcomm Adreno)에서 WebGPU 32비트로 돌리면 목소리 대신 "딴
 | 청소년 | 세계 장편 | `teen-lesmis.js` 외 10개 | 110 |
 | 청소년 | 교양 강연 | `teen-talk1.js` `teen-talk2.js` `teen-talk3.js` `teen-talk4.js` | 40 |
 
-어린이 644편, 청소년 528편, 모두 1,172편이며 모든 이야기에 영어 원고(`stories/en/`)가 있습니다(2026-12-06 기준).
+어린이 649편, 청소년 528편, 모두 1,177편이며 모든 이야기에 영어 원고(`stories/en/`)가 있습니다(2026-12-06 기준).
 
 어린이 이야기는 모두 자체 각색·집필본입니다. 원전의 주요 흐름은 유지하고, 무서운 장면(잡아먹힘, 죽음, 불태움 등)은 도망감·뉘우침·화해로 순화했습니다. 디즈니 판의 이름·주문·장면은 쓰지 않았습니다.
 
