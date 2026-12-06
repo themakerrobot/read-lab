@@ -1,0 +1,59 @@
+# CLAUDE.md — Read Lab
+
+어린이·청소년용 이야기(탈무드, 이솝우화, 전래동화, 세계 명작 등)를 그림책처럼 보여 주고, 등장인물마다 다른 AI 목소리로 읽어 주는 정적 웹앱입니다. 음성은 기기 안(브라우저)에서 합성합니다. 서버나 빌드 단계는 없습니다.
+
+- 표시 이름: **Read Lab** (한글·영문 모드 공통)
+- 페이지: https://themakerrobot.github.io/read-lab/
+- 자세한 기술 내용: `docs/TECH.md`, 이야기 파일 형식: `stories/_format.md`
+
+## 저장소 이력과 범위
+
+- 2026-12-06에 `yjworks/story-play`(화면 제목 "이야기 극장")의 전체 기록을 가져와 새로 만든 저장소입니다. 이름 변경과 주소 변경 커밋 두 개만 더했습니다.
+- 이 저장소는 **독립된 새 GitHub Pages 사이트**로 운영합니다. `story-play` 쪽으로 변경을 동기화하지 않고, `story-play`를 읽거나 고치지도 않습니다. `story-play`는 따로 계속 운영됩니다.
+
+## 배포
+
+- Settings → Pages: Deploy from a branch, `main` / `(root)`. `main`에 push하면 1~2분 안에 반영됩니다.
+- `.nojekyll`이 있어야 합니다(밑줄로 시작하는 파일과 `vendor/` 그대로 서빙).
+- GitHub Pages는 COOP/COEP 헤더를 못 줍니다. 그래서 `coi-sw.js`(서비스 워커)가 같은 사이트 응답에 헤더를 붙여 `crossOriginIsolated`를 켭니다(WASM 멀티스레드). 첫 방문 때 한 번 자동 새로고침됩니다. 이 워커는 앱 파일을 매번 `no-cache`로 다시 확인합니다.
+
+## 파일을 어디서 받는가 (Pages 사용량)
+
+| 항목 | 받는 곳 | 비고 |
+|---|---|---|
+| `index.html`, `app.js`, `style.css`, `tts*.js` | Pages | 약 130KB |
+| `stories/index.js`(색인) | Pages | 약 300KB, 처음에 이것만 받음 |
+| 이야기 본문 `stories/*.js` | Pages | 열 때 그 파일 하나만 받음 |
+| 글꼴 `vendor/fonts/` (`Noto Sans KR`, `Jua`) | Pages | `unicode-range` 조각, 쓰인 글자 조각만 받음 |
+| onnxruntime-web 1.22.0 | jsDelivr 먼저 → 실패 시 `vendor/ort/` | wasm 약 21.9MB. 서비스 워커가 기기에 보관 |
+| 음성 모델 `.onnx` | Hugging Face | Pages 사용량 없음 |
+
+- 모델 후보 순서(`tts.js` `modelSources`): `./assets`(자체 호스팅, 현재 없음) → `leeyunjai/edge-lab`(8비트 `tts-int8` 고정 리비전 / 32비트 `tts`) → `supertone-oss-archive/supertonic-3` 고정 리비전.
+- 그래서 `assets/onnx/tts.json`, `assets/tts.json`의 **404 두 건은 정상**입니다(자체 호스팅 후보를 먼저 확인하는 요청).
+- `assets/`에 모델을 넣으면 방문자마다 Pages에서 수백 MB가 나가고, 파일당 100MB 제한에도 걸립니다. 넣지 않습니다.
+
+## 구조
+
+- `index.html` — 화면 뼈대, 서비스 워커 등록
+- `app.js` — 화면·재생 로직, 한/영 문구(`app` 키가 제목)
+- `tts.js` / `tts-worker.js` / `tts-client.js` — 음성 엔진(onnxruntime-web, WebGPU/WASM)
+- `coi-sw.js` — 교차 출처 격리 서비스 워커
+- `stories/` — 이야기 데이터(`files.js` 목록, `index.js` 색인, `en/` 영어 원고)
+- `stories.js` — 전체 이야기 묶음(검사 도구·색인 만들기용, 앱은 안 씀)
+- `tools/` — `build-index.mjs`, `check-stories.mjs`, `check-en.mjs`, `convert_models.py`(8비트 변환)
+- `vendor/` — 글꼴, onnxruntime 사본
+
+## 작업 규칙
+
+- 이야기 추가: `stories/<파일>.js` 작성 → `stories/files.js`에 등록 → `node tools/build-index.mjs` → `node tools/check-stories.mjs`(색인 최신 여부까지 확인). 영어 원고는 `node tools/check-en.mjs`.
+- 로컬 확인: 저장소 루트에서 `python3 -m http.server 8000` → http://localhost:8000
+- 기기 저장 키(`localStorage`)는 이름을 바꾸지 않습니다: `story-player:*`(`app.js`), `story-play:engine`(`tts-client.js`). 옛 이름이지만, 바꾸면 사용자의 이어 읽기·설정·직접 만든 이야기가 초기화됩니다.
+- 커밋 메시지는 바꾼 기능의 카테고리만 짧게 씁니다(예: "이름 변경", "이야기 추가"). 작업 대화 내용이나 세션 링크는 커밋, 주석, 문서 어디에도 넣지 않습니다.
+- 답변은 한국어 존댓말로 합니다. 결론을 먼저 쓰고, 부품·라이브러리 이름은 영문 그대로 씁니다.
+
+## 배포 확인 기록 (2026-12-06)
+
+- 주요 파일 모두 200 응답, `<title>Read Lab`.
+- PC(1280×800, Chromium): 표지·상단 제목 "Read Lab", 모음 15개 표시, `crossOriginIsolated=true`, 서비스 워커 동작, 엔진 "준비 완료 (WASM · edge-lab 8비트)". 콘솔 오류 없음.
+- 휴대폰 에뮬레이션(iPhone 13): 책 펼치기 → 이야기 열림 → 재생 버튼 눌러 재생 상태(❚❚)로 바뀜. 콘솔 오류 없음.
+- 확인하지 못한 것: 실제 휴대폰·태블릿에서 소리 출력, iOS Safari 실기기.
