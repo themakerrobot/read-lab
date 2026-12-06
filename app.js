@@ -76,7 +76,7 @@ const DEFAULT_OUTRO_EN = ['Did you like the story?', 'What part did you like bes
 // 화면 글자. 영문 모드에서는 모두 영어로(index.html 의 data-i18n* 속성 + 아래 t()).
 const UI = {
   ko: {
-    shelf: '📚 이야기 목록', kids: '어린이', teens: '청소년', app: '이야기 극장', toCover: '처음 표지로', ai: '🤖 AI 목소리', aiTitle: 'AI 목소리 안내',
+    shelf: '📚 이야기 목록', kids: '어린이', teens: '청소년', app: 'Read Lab', toCover: '처음 표지로', ai: '🤖 AI 목소리', aiTitle: 'AI 목소리 안내',
     langBtn: 'A English', langTitle: '영어로 바꾸기', coverLang: 'A 영어로 듣기',
     open: '📖 책 펼치기', close: '닫기', playlist: '재생목록', plPlay: '▶ 목록 재생', plClear: '비우기',
     plEmpty: '이야기 옆 ＋를 누르면 여기에 담겨요.', plAddShown: '아래 목록 모두 담기', choose: '이야기 고르기',
@@ -101,7 +101,7 @@ const UI = {
     engApply: '적용', engClear: '받은 모델 지우기', engClearAsk: '이 기기에 받아 둔 음성 모델을 지울까요? 다음에 열 때 다시 받습니다.',
   },
   en: {
-    shelf: '📚 Stories', kids: 'Kids', teens: 'Teens', app: 'Story Theater', toCover: 'Back to the cover', ai: '🤖 AI Voice', aiTitle: 'About the AI voice',
+    shelf: '📚 Stories', kids: 'Kids', teens: 'Teens', app: 'Read Lab', toCover: 'Back to the cover', ai: '🤖 AI Voice', aiTitle: 'About the AI voice',
     langBtn: '가 한국어', langTitle: 'Switch to Korean', coverLang: '가 한국어로 듣기',
     open: '📖 Open the Book', close: 'Close', playlist: 'Playlist', plPlay: '▶ Play list', plClear: 'Clear',
     plEmpty: 'Tap ＋ next to a story to add it here.', plAddShown: 'Add all stories below', choose: 'Choose a story',
@@ -1176,8 +1176,8 @@ document.addEventListener('keydown', (e) => {
   if (e.code === 'PageDown') turnPage(1);
 });
 
-/* ---------- 앱 표지 (이야기 극장) ---------- */
-// 들어올 때와 "이야기 극장"을 누를 때 보여 줌. 표지의 버튼을 누르는 순간 오디오도 깨워 둠(브라우저 자동 재생 정책).
+/* ---------- 앱 표지 (Read Lab) ---------- */
+// 들어올 때와 "Read Lab"을 누를 때 보여 줌. 표지의 버튼을 누르는 순간 오디오도 깨워 둠(브라우저 자동 재생 정책).
 const cover = $('cover');
 function renderCover() {
   $('coverSub').textContent = t('coverSub', stories.length);

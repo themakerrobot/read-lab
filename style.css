@@ -296,7 +296,7 @@ button { cursor: pointer; }
 /* ================= 표지와 책장 넘김 ================= */
 .top h1[role="button"] { cursor: pointer; }
 
-/* 앱 표지 (이야기 극장) */
+/* 앱 표지 (Read Lab) */
 .cover {
   position: fixed; inset: 0; z-index: 60; display: flex; justify-content: center; align-items: flex-start; padding: 16px;
   background: var(--paper); perspective: 2000px;
