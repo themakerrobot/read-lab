@@ -132,6 +132,7 @@ const SRC_EN = {
   '그림 형제': 'Brothers Grimm', 안데르센: 'Andersen', 페로: 'Perrault', '세계 민담': 'World Tales', 고사성어: 'Chinese Fables',
   '명작 동화': 'Classic Tales', '명작 연재': 'Classic Series', '자연 관찰': 'Nature Notes', '우리 고전': 'Korean Classics',
   '신화와 역사': 'Myths & History', '세계 도시 탐방': 'World City Trips',
+  '세계 위인': 'Famous People', '과학 탐구': 'Science Quest', '속담 이야기': 'Korean Proverbs',
   '근대 소설': 'Korean Modern Fiction', '근대 수필': 'Korean Modern Essays', '고전 산문': 'Korean Classical Prose',
   '고전 수필': 'Korean Classical Essays', '수필·편지': 'Essays & Letters', '과학 고전': 'Science Classics',
   '인문 고전': 'Humanities Classics', '삼국사기·삼국유사': 'Samguk Sagi & Yusa', '삼국지': 'Romance of the Three Kingdoms',
