@@ -57,7 +57,7 @@ export default {
       ['해설', 'Sultan ran after him. Woof, woof! He brought the baby back.'],
       ['농부', 'Thank you, Sultan! You saved our baby!'],
       ['아내', 'Here is soft bread and a soft bed for you.'],
-      ['늑대', 'Days later, I came back. Now you help me. I want a sheep.'],
+      ['늑대', 'Hello again, Sultan. Now you help me. I want a sheep.'],
       ['술탄', 'No. I will not trick my farmer.'],
       ['해설', 'The farmer chased the wolf away. The wolf was angry.'],
       ['늑대', 'Come to the forest tomorrow. Let us fight!'],
