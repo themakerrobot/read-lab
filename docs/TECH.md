@@ -3,7 +3,7 @@
 (사용자용 소개는 저장소 첫 화면의 `README.md`에 있습니다.)
 
 설치·서버 없이 브라우저에서 등장인물별 목소리로 동화를 읽어 주는 정적 웹앱입니다.
-대상은 초등 저학년 이하이고, 탈무드 10편과 이솝우화 15편, 모두 25편이 들어 있습니다.
+어린이(초등 저학년 이하)와 청소년 탭이 있고, 이야기 수와 모음은 아래 "이야기 목록"에 있습니다.
 
 ## 화면과 기능
 - 앱 표지: 들어올 때와 맨 위 "Read Lab"을 누를 때 나옵니다. 모음 목차, "책 펼치기", 읽던 이야기가 있으면 "이어 읽기"(이야기와 위치를 기기에 저장). 표지 버튼을 누르는 순간 오디오도 깨워 둡니다(브라우저 자동 재생 정책).
@@ -85,19 +85,47 @@ Tab S8(Qualcomm Adreno)에서 WebGPU 32비트로 돌리면 목소리 대신 "딴
 ## 이야기 목록
 모음마다 `stories/<파일>.js` 하나이고, `stories.js`가 순서대로 합칩니다. 목록의 태그는 각 이야기의 `source`에서 자동으로 만들어집니다. 형식은 `stories/_format.md`, 검사는 `node tools/check-stories.mjs`.
 
-| 모음 | 파일 | 편수 |
-| --- | --- | --- |
-| 탈무드 | `stories/talmud.js` | 10 |
-| 이솝우화 | `stories/aesop.js` | 15 |
-| 한국 전래동화 | `stories/korean.js` | 9 |
-| 영국 민담 | `stories/english.js` | 4 |
-| 그림 형제 | `stories/grimm.js` | 5 |
-| 안데르센 | `stories/andersen.js` | 4 |
-| 페로 | `stories/perrault.js` | 3 |
-| 세계 민담 | `stories/world.js` | 3 |
-| 고사성어 | `stories/gosa.js` | 5 |
+| 독자 | 모음 | 파일 | 편수 |
+| --- | --- | --- | --- |
+| 어린이 | 탈무드 | `talmud.js` `talmud2.js` `talmud3.js` | 30 |
+| 어린이 | 이솝우화 | `aesop.js` `aesop2.js` `aesop3.js` `aesop4.js` | 70 |
+| 어린이 | 한국 전래동화 | `korean.js` `korean2.js` `korean3.js` `korean4.js` | 60 |
+| 어린이 | 영국 민담 | `english.js` | 9 |
+| 어린이 | 그림 형제 | `grimm.js` `grimm2.js` `grimm3.js` | 40 |
+| 어린이 | 안데르센 | `andersen.js` `andersen2.js` | 22 |
+| 어린이 | 페로 | `perrault.js` | 5 |
+| 어린이 | 세계 민담 | `world.js` 외 4개 | 70 |
+| 어린이 | 세계 도시 탐방 | `city-a.js` 외 15개 | 164 |
+| 어린이 | 고사성어 | `gosa.js` `gosa2.js` `gosa3.js` | 40 |
+| 어린이 | 속담 이야기 | `proverb.js` | 10 |
+| 어린이 | 명작 동화 | `classics.js` | 11 |
+| 어린이 | 명작 연재 | `serial-a.js` `serial-b.js` `serial-c.js` `serial-d.js` | 50 |
+| 어린이 | 우리 고전 | `gojeon.js` | 8 |
+| 어린이 | 신화와 역사 | `history.js` | 17 |
+| 어린이 | 세계 위인 | `people.js` | 10 |
+| 어린이 | 자연 관찰 | `nature.js` `nature2.js` | 18 |
+| 어린이 | 과학 탐구 | `science.js` | 10 |
+| 청소년 | 근대 소설 | `teen-modern.js` `teen-modern2.js` | 42 |
+| 청소년 | 수필·편지 | `teen-modern.js` `teen-a.js` | 2 |
+| 청소년 | 고전 산문 | `teen-a.js` `teen-f.js` | 16 |
+| 청소년 | 세계 단편 | `teen-b.js` 외 9개 | 94 |
+| 청소년 | 과학 고전 | `teen-b.js` `teen-h.js` `teen-sci2.js` | 26 |
+| 청소년 | 추리·괴기 명작 | `teen-d.js` `teen-holmes2.js` `teen-mystery2.js` | 29 |
+| 청소년 | 셰익스피어 | `teen-e.js` `teen-shake2.js` `teen-shake3.js` | 25 |
+| 청소년 | 인문 고전 | `teen-g.js` `teen-human2.js` | 19 |
+| 청소년 | 연설과 기록 | `teen-g.js` `teen-speech.js` `teen-speech2.js` | 28 |
+| 청소년 | 삼국사기·삼국유사 | `teen-yusa.js` `teen-sagi.js` | 24 |
+| 청소년 | 삼국지 | `teen-sg1.js` `teen-sg2.js` | 24 |
+| 청소년 | 초한지 | `teen-ch.js` | 10 |
+| 청소년 | 조선왕조실록 | `teen-sillok1.js` `teen-sillok2.js` | 20 |
+| 청소년 | 근대 수필 | `teen-essay-modern.js` | 8 |
+| 청소년 | 고전 수필 | `teen-essay.js` | 11 |
+| 청소년 | 세계 장편 | `teen-lesmis.js` 외 10개 | 110 |
+| 청소년 | 교양 강연 | `teen-talk1.js` `teen-talk2.js` `teen-talk3.js` `teen-talk4.js` | 40 |
 
-모두 자체 각색본입니다. 원전의 주요 흐름은 유지하고, 무서운 장면(잡아먹힘, 죽음, 불태움 등)은 도망감·뉘우침·화해로 순화했습니다. 디즈니 판의 이름·주문·장면은 쓰지 않았습니다.
+어린이 644편, 청소년 528편, 모두 1,172편이며 모든 이야기에 영어 원고(`stories/en/`)가 있습니다(2026-12-06 기준).
+
+어린이 이야기는 모두 자체 각색·집필본입니다. 원전의 주요 흐름은 유지하고, 무서운 장면(잡아먹힘, 죽음, 불태움 등)은 도망감·뉘우침·화해로 순화했습니다. 디즈니 판의 이름·주문·장면은 쓰지 않았습니다.
 
 ## 태블릿 확인 목록 (다음 확인 때)
 2026-09-28 오후에 런타임·글꼴을 저장소로 옮기고(`vendor/`), 화면 꺼짐 방지를 넣었습니다. 태블릿이 없어 실기기에서는 아직 확인하지 않았습니다.
