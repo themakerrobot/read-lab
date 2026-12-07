@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c3e0f5"/><stop offset="1" stop-color="#f6f3e4"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d2dc93"/><stop offset="1" stop-color="#b6c977"/></linearGradient>
+<g id="o"><rect x="-12" y="-110" width="24" height="112" fill="#94704f"/><ellipse cy="-200" rx="78" ry="110"/></g>
+<g id="oh" fill="#fff" opacity=".2"><ellipse cx="-28" cy="-235" rx="26" ry="44"/></g>
+<ellipse id="lv" rx="9" ry="5"/>
+<g id="tf"><path d="M-14 0q4-22 8-26q-2 16 6 26zM0 0q2-28 10-34q-6 20 2 34zM10 0q6-18 14-20q-8 10-6 20z"/></g>
+</defs>
+<rect width="1600" height="800" fill="url(#sky)"/>
+<g fill="#fff" opacity=".85"><ellipse cx="300" cy="120" rx="90" ry="26"/><ellipse cx="1280" cy="90" rx="110" ry="28"/><ellipse cx="1340" cy="74" rx="56" ry="22"/></g>
+<path d="M0 440Q260 390 520 420Q800 330 1080 420Q1340 390 1600 440V800H0Z" fill="#e6e3bd"/>
+<g fill="#f6dc96"><use href="#o" transform="translate(470 468) scale(.5)"/><use href="#o" transform="translate(1130 468) scale(.5)"/></g>
+<g fill="#f3c888"><use href="#o" transform="translate(560 464) scale(.6)"/><use href="#o" transform="translate(1040 464) scale(.6)"/></g>
+<g fill="#f2b48a"><use href="#o" transform="translate(670 462) scale(.72)"/><use href="#o" transform="translate(940 462) scale(.7)"/></g>
+<g fill="#f5d36c"><use href="#o" transform="translate(805 460) scale(.86)"/></g>
+<g><use href="#oh" transform="translate(670 462) scale(.72)"/><use href="#oh" transform="translate(805 460) scale(.86)"/><use href="#oh" transform="translate(940 462) scale(.7)"/></g>
+<path d="M0 500Q300 478 640 490T1240 486T1600 496V800H0Z" fill="url(#gr)"/>
+<g fill="#b2cf7c"><use href="#o" transform="translate(300 540) scale(.9)"/></g>
+<g fill="#f0a65a"><use href="#o" transform="translate(150 580) scale(1.15)"/><use href="#o" transform="translate(1350 560) scale(1)"/></g>
+<g fill="#f3c654"><use href="#o" transform="translate(40 680) scale(1.4)"/><use href="#o" transform="translate(1530 670) scale(1.35)"/></g>
+<g><use href="#oh" transform="translate(150 580) scale(1.15)"/><use href="#oh" transform="translate(1350 560)"/><use href="#oh" transform="translate(40 680) scale(1.4)"/><use href="#oh" transform="translate(1530 670) scale(1.35)"/><use href="#oh" transform="translate(300 540) scale(.9)"/></g>
+<g fill="#eea05e"><use href="#lv" transform="translate(240 700) rotate(20)"/><use href="#lv" transform="translate(330 760) rotate(-30)"/><use href="#lv" transform="translate(1260 720) rotate(40)"/><use href="#lv" transform="translate(1420 760) rotate(-10)"/><use href="#lv" transform="translate(500 620) rotate(10)"/></g>
+<g fill="#f2c952"><use href="#lv" transform="translate(190 760) rotate(-20)"/><use href="#lv" transform="translate(1180 640) rotate(30)"/><use href="#lv" transform="translate(1460 700) rotate(60)"/><use href="#lv" transform="translate(720 700) rotate(-40)"/><use href="#lv" transform="translate(980 760) rotate(15)"/></g>
+<g fill="#a6bf6a" opacity=".7"><use href="#tf" transform="translate(400 650)"/><use href="#tf" transform="translate(610 560) scale(.8)"/><use href="#tf" transform="translate(1060 580) scale(.9)"/><use href="#tf" transform="translate(1250 690) scale(1.2)"/></g>
+</svg>

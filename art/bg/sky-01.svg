@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800">
+<defs>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fd0f5"/><stop offset="1" stop-color="#e6f4fd"/></linearGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e2edf7"/></linearGradient>
+<radialGradient id="g" cx=".5" cy=".5" r=".5"><stop offset=".45" stop-color="#fff6c9"/><stop offset="1" stop-color="#fff6c9" stop-opacity="0"/></radialGradient>
+<g id="cl"><circle cx="0" cy="0" r="38"/><circle cx="46" cy="-18" r="50"/><circle cx="100" cy="0" r="40"/><rect x="0" y="0" width="100" height="38"/></g>
+</defs>
+<rect width="1600" height="800" fill="url(#s)"/>
+<circle cx="200" cy="120" r="110" fill="url(#g)"/>
+<circle cx="200" cy="120" r="46" fill="#ffe589"/>
+<g fill="#fff" opacity=".85"><use href="#cl" transform="translate(1180 120) scale(.9)"/><use href="#cl" transform="translate(420 200) scale(.6)"/></g>
+<g fill="#eef5fb"><circle cx="800" cy="300" r="90"/><circle cx="700" cy="350" r="80"/><circle cx="905" cy="345" r="85"/><circle cx="760" cy="230" r="70"/><circle cx="850" cy="225" r="60"/><circle cx="610" cy="410" r="70"/><circle cx="1000" cy="405" r="75"/></g>
+<g fill="#fff"><circle cx="790" cy="290" r="78"/><circle cx="695" cy="345" r="66"/><circle cx="895" cy="335" r="70"/><circle cx="755" cy="225" r="58"/><circle cx="845" cy="220" r="48"/></g>
+<path d="M0 450A80 50 0 0 1 160 430A100 60 0 0 1 360 425A120 70 0 0 1 600 440A110 60 0 0 1 820 430A120 70 0 0 1 1060 425A110 60 0 0 1 1280 435A100 60 0 0 1 1480 425A80 50 0 0 1 1600 440V800H0Z" fill="#d6e7f5"/>
+<path d="M0 500A90 55 0 0 1 180 485A110 60 0 0 1 400 490A120 60 0 0 1 640 480A110 55 0 0 1 860 488A120 60 0 0 1 1100 482A110 55 0 0 1 1320 490A100 55 0 0 1 1520 480A60 40 0 0 1 1600 490V800H0Z" fill="#e8f1f9"/>
+<path d="M0 560A100 60 0 0 1 200 540A120 60 0 0 1 440 545A130 55 0 0 1 700 535A120 50 0 0 1 940 540A130 55 0 0 1 1200 535A110 55 0 0 1 1420 545A90 50 0 0 1 1600 535V800H0Z" fill="url(#f)"/>
+<g fill="none" stroke="#d3e3f1" stroke-width="8" stroke-linecap="round"><path d="M60 650q60-30 130 0M1380 640q70-30 140 0M420 720q80-20 160 0M1050 710q80-20 160 0"/></g>
+<g fill="#fff"><circle cx="40" cy="760" r="70"/><circle cx="140" cy="790" r="60"/><circle cx="1500" cy="770" r="70"/><circle cx="1590" cy="740" r="60"/></g>
+</svg>

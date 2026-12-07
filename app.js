@@ -1,5 +1,6 @@
 import { createTTS, VOICES, ENGINE_KEY, engineSettings, engineAdjustable } from './tts-client.js';
 import { INDEX } from './stories/index.js';
+import { createBGM } from './bgm.js';
 const HAS_EN = INDEX.some((s) => s.en);
 // 청소년 영어 원고가 하나라도 있으면 영문 모드에서도 어린이/청소년을 고를 수 있음
 const HAS_TEEN_EN = INDEX.some((s) => s.en && s.age === 'teen');
@@ -34,6 +35,7 @@ const FILTER_KEY = 'story-player:filter';
 const LAST_KEY = 'story-player:last'; // 이어 읽기: { id, idx }
 const AGE_KEY = 'story-player:age'; // 'kid' | 'teen'
 const LANG_KEY = 'story-player:lang'; // 'ko' | 'en' (영문 모드: 영어 학습용 원고가 있는 이야기만)
+const BGM_KEY = 'story-player:bgm'; // '1' = 배경음악 켬(기본 꺼짐)
 // 전체 빠르기: 인물마다 정한 빠르기에 곱함(아이가 따라오기 쉽게 조금 천천히)
 const BASE_SPEED = 0.93;
 // 영문 모드는 영어를 처음 배우는 아이용이라 한 번 더 천천히
@@ -100,7 +102,7 @@ const UI = {
     engHint: 'PC에서만 바꿀 수 있습니다. 32비트는 원본과 같은 음질이고 WebGPU(안 되면 CPU)로, 8비트는 가볍고 CPU로 돕니다. 바꾸면 모델을 새로 받고 페이지를 다시 불러옵니다.',
     engApply: '적용', engClear: '받은 모델 지우기', engClearAsk: '이 기기에 받아 둔 음성 모델을 지울까요? 다음에 열 때 다시 받습니다.',
     library: '📚 책장으로 보기', libTitle: '책장', libCover: '← 표지', libRead: '📖 읽기', libPutBack: '책장에 꽂기',
-    libMore: (n) => `모두 보기 · ${n}권`, libLess: '접기', libBooks: (n) => `${n}권`, libJump: '모음 바로 가기',
+    libMore: (n) => `모두 보기 · ${n}권`, libLess: '접기', libBooks: (n) => `${n}권`, libJump: '모음 바로 가기', bgm: '배경음악',
   },
   en: {
     shelf: '📚 Stories', kids: 'Kids', teens: 'Teens', app: 'Read Lab', toCover: 'Back to the cover', ai: '🤖 AI Voice', aiTitle: 'About the AI voice',
@@ -127,7 +129,7 @@ const UI = {
     engHint: 'Available on computers only. 32-bit sounds the same as the original and runs on WebGPU (or the CPU if WebGPU is unavailable); 8-bit is lighter and runs on the CPU. Changing this downloads the model again and reloads the page.',
     engApply: 'Apply', engClear: 'Delete saved models', engClearAsk: 'Delete the voice model saved on this device? It will download again next time.',
     library: '📚 Bookshelf', libTitle: 'Bookshelf', libCover: '← Cover', libRead: '📖 Read', libPutBack: 'Put it back',
-    libMore: (n) => `Show all · ${n}`, libLess: 'Show less', libBooks: (n) => `${n} books`, libJump: 'Jump to a shelf',
+    libMore: (n) => `Show all · ${n}`, libLess: 'Show less', libBooks: (n) => `${n} books`, libJump: 'Jump to a shelf', bgm: 'Background music',
   },
 };
 // 모음 이름(영문 모드)
@@ -150,11 +152,28 @@ const VOICE_LABEL_EN = {
 };
 
 // 삽화 배경별 꾸밈 그림과 위치(%)
-const DECO = {
-  forest: ['🌲', '🌳', '🌲'], field: ['☁️', '🌼', '🌷'], sky: ['☁️', '☁️', '🕊️'], river: ['☁️', '🌿', '🐟'],
-  house: ['🪟', '🖼️', '🪴'], village: ['☁️', '🏡', '🌳'], palace: ['🚩', '✨', '☁️'], night: ['🌙', '⭐', '✨'],
-};
-const DECO_POS = [[10, 12], [88, 10], [66, 6]];
+// 배경 그림: 배경마다 10장(art/bg/<bg>-01.svg ~ 10.svg). 책(연재면 연재 전체)과 배경으로 정해진 값을 골라서
+// 같은 책에서 같은 배경이면 언제 열어도 같은 그림이 나옴
+const ART_BG = new Set(['forest', 'field', 'sky', 'river', 'house', 'village', 'palace', 'night']);
+// 궁궐은 01~05가 한국·동아시아, 06~10이 서양 → 모음과 제목으로 고름
+const EAST_SRC = new Set(['한국 전래동화', '고사성어', '속담 이야기', '우리 고전', '근대 소설', '근대 수필', '고전 산문', '고전 수필',
+  '삼국사기·삼국유사', '삼국지', '초한지', '조선왕조실록']);
+const EAST_RE = /서울|경주|수원|교토|오사카|베이징|시안|세종|장영실|허준|논어|한글|한양|네모 떡/;
+function hashOf(str) {
+  let h = 7;
+  for (const c of str) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  return h;
+}
+const INDEX_BY_ID = new Map(INDEX.map((s) => [s.id, s]));
+// 영어 모드에서도 같은 그림이 나오게 색인의 원래(한국어) 정보로 고름. 직접 만든 이야기는 id로.
+function artOf(scene, id) {
+  const meta = INDEX_BY_ID.get(id) || { id };
+  const bg = ART_BG.has(scene?.bg) ? scene.bg : 'field';
+  const key = `${meta.sr || meta.id}|${bg}`;
+  let n = hashOf(key) % 10;
+  if (bg === 'palace') n = (hashOf(key) % 5) + (EAST_SRC.has(meta.source) || EAST_RE.test(meta.title || '') ? 0 : 5);
+  return `art/bg/${bg}-${String(n + 1).padStart(2, '0')}.svg`;
+}
 const ITEM_X = { 1: [50], 2: [30, 70], 3: [20, 50, 80], 4: [14, 38, 62, 86] };
 
 // 표현 태그는 합성에만 쓰고 화면에는 숨김
@@ -199,6 +218,7 @@ let idx = 0;
 let playing = false;
 let runId = 0;
 let audioCtx = null;
+const bgm = createBGM(() => ensureCtx());
 let source = null;
 // key → { p: Promise<Float32Array>, started: boolean }
 const audioCache = new Map();
@@ -408,6 +428,8 @@ function playPCM(pcm, tail = 0, rate = 1) {
     source.connect(ctx.destination);
     source.onended = () => { source = null; resolve(); };
     source.start();
+    // 목소리가 나오는 동안만 배경음악을 줄임(뒤에 붙인 쉼 동안은 다시 키움)
+    bgm.duck(ctx.currentTime, ctx.currentTime + pcm.length / tts.sampleRate / rate);
   });
 }
 function wait(ms) { return new Promise((r) => setTimeout(r, ms)); }
@@ -708,19 +730,13 @@ function renderScene() {
     img.src = story.image;
     img.alt = '';
     el.scene.className = 'scene';
+    el.scene.style.removeProperty('--art');
     el.scene.replaceChildren(img);
     return;
   }
   const sc = story.scene || { bg: 'field', items: [story.emoji || '📖'] };
   el.scene.className = `scene bg-${sc.bg}`;
-  const deco = (DECO[sc.bg] || []).map((e, k) => {
-    const s = document.createElement('span');
-    s.className = 'deco';
-    s.textContent = e;
-    s.style.left = `${DECO_POS[k][0]}%`;
-    s.style.top = `${DECO_POS[k][1]}%`;
-    return s;
-  });
+  el.scene.style.setProperty('--art', `url("${artOf(sc, story.id)}")`);
   const items = sc.items.slice(0, 4);
   const xs = ITEM_X[items.length];
   const figs = items.map((e, k) => {
@@ -730,7 +746,7 @@ function renderScene() {
     s.style.left = `${xs[k]}%`;
     return s;
   });
-  el.scene.replaceChildren(...deco, ...figs);
+  el.scene.replaceChildren(...figs);
 }
 // 등장인물 이름을 글씨 색으로 보여 주는 한 줄
 function renderLegend() {
@@ -1061,6 +1077,7 @@ function highlight(i) {
   sents[i]?.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
 }
 function renderPlayState() {
+  bgm.sync(playing, story?.scene?.bg);
   el.play.textContent = playing ? '❚❚' : '▶';
   el.play.setAttribute('aria-label', playing ? t('pause') : t('play'));
   el.play.disabled = !ready || !story;
@@ -1166,6 +1183,20 @@ el.editor.addEventListener('close', () => {
 });
 
 /* ---------- 조작 ---------- */
+// 배경음악 켜기·끄기(기기에 기억)
+function renderBgm() {
+  $('bgmBtn').setAttribute('aria-pressed', String(bgm.enabled));
+  $('bgmBtn').title = t('bgm');
+}
+try { bgm.enabled = localStorage.getItem(BGM_KEY) === '1'; } catch (_) { /* ignore */ }
+renderBgm();
+$('bgmBtn').onclick = () => {
+  bgm.enabled = !bgm.enabled;
+  try { localStorage.setItem(BGM_KEY, bgm.enabled ? '1' : '0'); } catch (_) { /* ignore */ }
+  if (bgm.enabled) ensureCtx();
+  bgm.sync(playing, story?.scene?.bg);
+  renderBgm();
+};
 el.play.onclick = () => {
   if (!ready || !story) return;
   ensureCtx();
@@ -1248,7 +1279,6 @@ const stage = $('libStage');
 const pullBook = $('libBook');
 let fromLibrary = false;
 let pulled = null; // { item, spine, d, eps, pick }
-const hashOf = (str) => [...str].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 const colorOfSource = (src) => COVER_COLORS[Math.max(0, sources().indexOf(src)) % COVER_COLORS.length];
 // 같은 모음 안에서도 책마다 색을 조금씩 다르게(밝게·어둡게)
 function bookColor(src, key) {
@@ -1404,7 +1434,9 @@ function pullOut(x, spine) {
   stage.style.setProperty('--h', `${h}px`);
   pullBook.style.setProperty('--d', `${d}px`);
   pullBook.style.setProperty('--bc', spine.style.getPropertyValue('--bc'));
-  pullBook.querySelector('.pb-scene').textContent = (first.scene?.items || [first.emoji || '📖']).join('');
+  const pbScene = pullBook.querySelector('.pb-scene');
+  pbScene.replaceChildren(...(first.scene?.items || [first.emoji || '📖']).slice(0, 4).map((e) => Object.assign(document.createElement('span'), { textContent: e })));
+  pbScene.style.setProperty('--art', `url("${artOf(first.scene, first.id)}")`);
   pullBook.querySelector('.pb-title').textContent = bookTitle(x);
   pullBook.querySelector('.pb-src').textContent = srcLabel(first.source);
   pullBook.querySelector('.pb-spine').replaceChildren(...[...spine.childNodes].map((n) => n.cloneNode(true)));

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2b496"/><stop offset=".5" stop-color="#f9cd97"/><stop offset="1" stop-color="#fde5ae"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2c27c"/><stop offset="1" stop-color="#cfa863"/></linearGradient>
+<radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset=".3" stop-color="#fff2c0"/><stop offset="1" stop-color="#fff2c0" stop-opacity="0"/></radialGradient>
+<g id="tr"><path d="M-8 0L-4-90L-30-130M-4-90L22-136" fill="none" stroke="#8f6b5c" stroke-width="16" stroke-linecap="round"/><circle cx="-46" cy="-150" r="58" fill="#b58b78"/><circle cx="42" cy="-158" r="62" fill="#b58b78"/><circle cx="-4" cy="-200" r="66" fill="#c39a84"/></g>
+<g id="gt"><path d="M-14 0q4-22 8-26q-2 16 6 26zM0 0q2-28 10-34q-6 20 2 34zM10 0q6-18 14-20q-8 10-6 20z"/></g>
+</defs>
+<rect width="1600" height="800" fill="url(#sky)"/>
+<circle cx="800" cy="400" r="240" fill="url(#sun)"/>
+<circle cx="800" cy="400" r="78" fill="#ffeaa6"/>
+<g fill="#f6c0a8" opacity=".85"><ellipse cx="380" cy="160" rx="170" ry="16"/><ellipse cx="460" cy="190" rx="110" ry="12"/><ellipse cx="1160" cy="130" rx="150" ry="14"/><ellipse cx="1240" cy="210" rx="120" ry="12"/></g>
+<g fill="#fbe1b8" opacity=".8"><ellipse cx="760" cy="260" rx="130" ry="10"/><ellipse cx="900" cy="290" rx="90" ry="8"/></g>
+<path d="M0 410Q250 340 520 390T1000 400T1600 380V800H0Z" fill="#dfae94"/>
+<path d="M0 470Q300 420 600 450T1150 440T1600 450V800H0Z" fill="#d7b386"/>
+<path d="M0 520Q400 494 800 506T1600 500V800H0Z" fill="url(#gr)"/>
+<g fill="none" stroke="#ecd29c" stroke-width="5" opacity=".7"><path d="M0 570Q400 548 800 560T1600 552"/><path d="M0 650Q400 628 800 640T1600 632"/></g>
+<path d="M780 506Q730 640 670 800H930Q870 640 820 506Z" fill="#f0d8a2" opacity=".6"/>
+<use href="#tr" transform="translate(140 620) scale(1.3)"/>
+<use href="#tr" transform="translate(1470 600) scale(1.1)"/>
+<use href="#tr" transform="translate(1130 446) scale(.3)"/>
+<use href="#tr" transform="translate(440 452) scale(.25)"/>
+<g fill="#b98f55" opacity=".8"><use href="#gt" transform="translate(60 730) scale(1.6)"/><use href="#gt" transform="translate(260 770) scale(1.8)"/><use href="#gt" transform="translate(1360 730) scale(1.6)"/><use href="#gt" transform="translate(1540 770) scale(1.8)"/><use href="#gt" transform="translate(470 610)"/><use href="#gt" transform="translate(1140 620)"/></g>
+<g fill="none" stroke="#a5726a" stroke-width="4" stroke-linecap="round"><path d="M560 250l12 9l12-9M600 272l9 7l9-7M1010 220l10 8l10-8"/></g>
+</svg>

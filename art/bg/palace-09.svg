@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c2e1f5"/><stop offset="1" stop-color="#fbf4ec"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b3d993"/><stop offset="1" stop-color="#96c676"/></linearGradient>
+<g id="cl"><circle cx="0" cy="0" r="34"/><circle cx="42" cy="-16" r="44"/><circle cx="90" cy="0" r="36"/><rect x="0" y="0" width="90" height="34"/></g>
+<path id="wn" d="M-14 0V-44A14 14 0 0 1 14 -44V0Z" fill="#9db4cf"/>
+<g id="w3"><use href="#wn"/><use href="#wn" x="60"/><use href="#wn" x="120"/><use href="#wn" x="180"/></g>
+<g id="rb"><ellipse cx="0" cy="0" rx="90" ry="50" fill="#7fb36c"/><ellipse cx="-20" cy="-14" rx="60" ry="30" fill="#8fc27a"/><g fill="#f08fa3"><circle cx="-50" cy="-10" r="11"/><circle cx="-10" cy="-30" r="11"/><circle cx="30" cy="-6" r="11"/><circle cx="60" cy="-24" r="10"/><circle cx="-30" cy="18" r="10"/><circle cx="40" cy="22" r="10"/></g><g fill="#f7c0cb"><circle cx="-10" cy="-30" r="5"/><circle cx="30" cy="-6" r="5"/><circle cx="-50" cy="-10" r="5"/></g></g>
+<g id="rs"><circle r="10" fill="#e9798f"/><circle r="5" fill="#f7c0cb"/></g>
+</defs>
+<rect width="1600" height="800" fill="url(#sky)"/>
+<g fill="#fff" opacity=".9"><use href="#cl" transform="translate(180 90)"/><use href="#cl" transform="translate(1270 120) scale(.8)"/></g>
+<path d="M0 380Q300 320 600 360T1200 340T1600 360V480H0Z" fill="#d2e6c4"/>
+<rect x="330" y="300" width="940" height="160" fill="#f6e6dc"/>
+<rect x="330" y="300" width="940" height="10" fill="#ead2c4"/>
+<path d="M320 300L350 268H1250L1280 300Z" fill="#a9b6c9"/>
+<rect x="320" y="452" width="960" height="16" fill="#e6d4c6"/>
+<use href="#w3" x="380" y="380"/><use href="#w3" x="1040" y="380"/>
+<use href="#w3" x="380" y="440"/><use href="#w3" x="1040" y="440"/>
+<path d="M620 300V452M980 300V452" stroke="#ead2c4" stroke-width="10"/>
+<rect x="680" y="230" width="240" height="230" fill="#f9ece3"/>
+<path d="M666 236L800 186L934 236Z" fill="#ead2c4"/>
+<path d="M690 236L800 196L910 236Z" fill="#f9ece3"/>
+<path d="M720 186Q720 110 800 104Q880 110 880 186Z" fill="#9cc7b8"/>
+<path d="M800 104Q840 110 860 186H880Q880 110 800 104Z" fill="#8ab8a8"/>
+<path d="M800 104V80" stroke="#e1b85e" stroke-width="6"/>
+<circle cx="800" cy="76" r="8" fill="#e1b85e"/>
+<g><use href="#wn" x="730" y="320"/><use href="#wn" x="870" y="320"/><use href="#wn" x="730" y="410"/><use href="#wn" x="870" y="410"/></g>
+<path d="M772 460V380A28 28 0 0 1 828 380V460Z" fill="#c9a68a"/>
+<g fill="#8fc27a"><rect x="0" y="456" width="600" height="28" rx="14"/><rect x="1000" y="456" width="600" height="28" rx="14"/></g>
+<rect x="0" y="480" width="1600" height="320" fill="url(#gr)"/>
+<path d="M700 480H900L1040 800H560Z" fill="#efe5cf"/>
+<ellipse cx="800" cy="474" rx="140" ry="20" fill="#d9cdbd"/>
+<ellipse cx="800" cy="466" rx="128" ry="14" fill="#a8d6e0"/>
+<path d="M786 466V400H814V466Z" fill="#e6dacb"/>
+<ellipse cx="800" cy="402" rx="56" ry="10" fill="#d9cdbd"/>
+<path d="M800 398V350" stroke="#e6dacb" stroke-width="12"/>
+<path d="M800 352Q760 360 748 400M800 352Q840 360 852 400M800 346Q730 360 700 462M800 346Q870 360 900 462M748 400Q720 420 704 460M852 400Q880 420 896 460" stroke="#c7e8f0" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M800 340V320" stroke="#e3f4f7" stroke-width="6" stroke-linecap="round"/>
+<use href="#rb" transform="translate(150 620) scale(1.4)"/>
+<use href="#rb" transform="translate(1450 620) scale(-1.4 1.4)"/>
+<path d="M40 800V500Q40 410 130 410Q220 410 220 500V800M1380 800V500Q1380 410 1470 410Q1560 410 1560 500V800" stroke="#c9a37e" stroke-width="10" fill="none"/>
+<path d="M40 500Q50 430 130 424M1560 500Q1550 430 1470 424" stroke="#8fc27a" stroke-width="14" fill="none" stroke-linecap="round"/>
+<g><use href="#rs" x="50" y="470"/><use href="#rs" x="90" y="430"/><use href="#rs" x="150" y="414"/><use href="#rs" x="200" y="440"/><use href="#rs" x="216" y="500"/><use href="#rs" x="1550" y="470"/><use href="#rs" x="1510" y="430"/><use href="#rs" x="1450" y="414"/><use href="#rs" x="1400" y="440"/><use href="#rs" x="1384" y="500"/></g>
+</svg>

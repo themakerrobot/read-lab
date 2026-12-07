@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800">
+<defs>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb8ec"/><stop offset=".7" stop-color="#bfe0f8"/><stop offset="1" stop-color="#e3f2fc"/></linearGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfdff"/><stop offset="1" stop-color="#dde9f5"/></linearGradient>
+<path id="b" d="M0 0q11-10 22 0q11-10 22 0"/>
+<g id="fk"><use href="#b"/><use href="#b" transform="translate(-50 26) scale(.85)"/><use href="#b" transform="translate(48 30) scale(.85)"/><use href="#b" transform="translate(-96 54) scale(.7)"/><use href="#b" transform="translate(96 60) scale(.7)"/></g>
+</defs>
+<rect width="1600" height="800" fill="url(#s)"/>
+<g fill="#fff" opacity=".5"><ellipse cx="300" cy="230" rx="220" ry="16"/><ellipse cx="1250" cy="170" rx="260" ry="14"/><ellipse cx="900" cy="330" rx="180" ry="10"/></g>
+<g fill="none" stroke="#5f7fa6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><use href="#fk" transform="translate(760 130) scale(1.6)"/><use href="#fk" transform="translate(1080 270) scale(1.1)"/><use href="#fk" transform="translate(500 300) scale(.9)"/><use href="#fk" transform="translate(1380 110) scale(.8)"/><use href="#fk" transform="translate(220 130) scale(.7)"/></g>
+<g fill="#fff"><circle cx="150" cy="430" r="50"/><circle cx="210" cy="410" r="60"/><circle cx="280" cy="440" r="45"/><circle cx="1350" cy="425" r="55"/><circle cx="1420" cy="400" r="65"/><circle cx="1490" cy="435" r="50"/></g>
+<path d="M0 470A100 40 0 0 1 200 460A120 40 0 0 1 440 465A130 40 0 0 1 700 458A120 40 0 0 1 940 462A130 40 0 0 1 1200 456A110 40 0 0 1 1420 464A90 40 0 0 1 1600 458V800H0Z" fill="#d5e6f5"/>
+<path d="M0 545A110 50 0 0 1 220 530A130 45 0 0 1 480 540A140 45 0 0 1 760 532A130 45 0 0 1 1020 538A120 45 0 0 1 1260 530A110 50 0 0 1 1480 540A60 35 0 0 1 1600 532V800H0Z" fill="url(#f)"/>
+<g fill="none" stroke="#d2e1ef" stroke-width="8" stroke-linecap="round"><path d="M60 640q70-30 140 0M1400 650q70-30 140 0M470 720q70-20 140 0M1000 735q70-20 140 0"/></g>
+<g fill="#fff"><circle cx="60" cy="780" r="80"/><circle cx="170" cy="800" r="60"/><circle cx="1480" cy="790" r="70"/><circle cx="1580" cy="760" r="60"/></g>
+</svg>

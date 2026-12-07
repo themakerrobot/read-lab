@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c5e4f6"/><stop offset="1" stop-color="#f6f8ee"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9dc98"/><stop offset="1" stop-color="#9fca7d"/></linearGradient>
+<linearGradient id="wa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b6dcea"/><stop offset="1" stop-color="#9ccde2"/></linearGradient>
+<g id="cl"><circle r="38"/><circle cx="46" cy="-18" r="50"/><circle cx="100" r="40"/><rect width="100" height="38"/></g>
+<g id="q"><rect x="-40" y="-46" width="80" height="46" fill="#f6eedb"/><path d="M-52-42L0-88L52-42Z"/><rect x="-10" y="-28" width="20" height="28" fill="#a98463"/><rect x="18" y="-36" width="14" height="14" fill="#d4e8f2"/></g>
+<g id="tr"><circle r="30"/><circle cx="34" cy="-12" r="36"/><circle cx="70" r="30"/></g>
+<g id="ct"><path d="M0 0Q-4-60 2-110" stroke="#7fa862" stroke-width="5" fill="none"/><rect x="-6" y="-104" width="14" height="36" rx="7" fill="#b98a62"/><path d="M0 0Q-26-40-36-70M0 0Q22-36 30-62" stroke="#8cb86c" stroke-width="5" fill="none"/></g>
+</defs>
+<rect width="1600" height="800" fill="url(#sky)"/>
+<circle cx="1200" cy="130" r="48" fill="#ffe589"/>
+<g fill="#fff" opacity=".9"><use href="#cl" transform="translate(300 110) scale(.85)"/><use href="#cl" transform="translate(690 170) scale(.6)"/><use href="#cl" transform="translate(1340 80) scale(.7)"/></g>
+<path d="M0 400Q260 320 540 380T1100 360T1600 380V800H0Z" fill="#d1e8c4"/>
+<g fill="#acd092"><use href="#tr" transform="translate(500 432) scale(.8)"/><use href="#tr" transform="translate(1180 440) scale(.9)"/><use href="#tr" transform="translate(860 410) scale(.6)"/></g>
+<use href="#q" transform="translate(600 446) scale(.5)" fill="#e3876e"/>
+<use href="#q" transform="translate(690 432) scale(.42)" fill="#c99a6e"/>
+<use href="#q" transform="translate(960 450) scale(.55)" fill="#d98f6a"/>
+<use href="#q" transform="translate(1060 444) scale(.5)" fill="#9fb0c6"/>
+<use href="#q" transform="translate(1140 458) scale(.45)" fill="#e3876e"/>
+<use href="#q" transform="translate(890 420) scale(.38)" fill="#c99a6e"/>
+<path d="M0 470Q400 444 800 456T1600 462V800H0Z" fill="#c4e0a8"/>
+<path d="M815 410Q826 455 880 472Q1000 484 1600 476V522Q1000 528 880 520Q770 510 762 468Q776 440 797 410Z" fill="url(#wa)"/>
+<g stroke="#e4f3f8" stroke-width="4" stroke-linecap="round" opacity=".9"><path d="M1000 500H1060M1200 496H1250M1420 504H1490M820 494H850"/></g>
+<g transform="translate(810 490) scale(1.5) translate(-810 -490)"><path d="M700 488L708 452Q810 392 912 452L920 488H872Q810 405 748 488Z" fill="#d9cfbd"/>
+<path d="M706 448Q810 386 914 448" stroke="#bfb29b" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M730 456V470M760 438V454M800 428V444M840 430V446M880 440V456" stroke="#c4b7a1" stroke-width="3"/></g>
+<path d="M0 540Q400 522 800 530T1600 540V800H0Z" fill="url(#gr)"/>
+<path d="M705 488Q640 620 560 800H900Q800 620 745 488Z" fill="#ece0b9" opacity=".6"/>
+<path d="M110 560Q130 400 100 260" stroke="#93724f" stroke-width="22" fill="none" stroke-linecap="round"/>
+<g fill="#a6cd85"><ellipse cx="100" cy="240" rx="150" ry="70"/><ellipse cx="190" cy="290" rx="90" ry="50"/></g>
+<g stroke="#8fbf70" stroke-width="7" fill="none" stroke-linecap="round"><path d="M-20 260Q-30 360-10 450M20 270Q10 380 30 470M60 280Q50 400 70 500M140 280Q130 390 150 480M180 300Q178 400 200 470M220 300Q220 380 240 440M260 290Q262 360 280 410"/></g>
+<g fill="#b9b2a4"><ellipse cx="1360" cy="540" rx="40" ry="18"/><ellipse cx="1520" cy="560" rx="50" ry="20"/></g>
+<g><use href="#ct" transform="translate(1400 600)"/><use href="#ct" transform="translate(1450 620) scale(1.2)"/><use href="#ct" transform="translate(1540 610)"/><use href="#ct" transform="translate(1340 640) scale(.9)"/></g>
+<g fill="#93c174" opacity=".7"><ellipse cx="420" cy="650" rx="44" ry="8"/><ellipse cx="1150" cy="620" rx="40" ry="8"/><ellipse cx="360" cy="760" rx="54" ry="9"/><ellipse cx="1240" cy="750" rx="54" ry="9"/></g>
+</svg>

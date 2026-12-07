@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800">
+<defs>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a9fe0"/><stop offset=".65" stop-color="#9cccf3"/><stop offset="1" stop-color="#d6ecfb"/></linearGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#dce9f6"/></linearGradient>
+<radialGradient id="g" cx=".5" cy=".5" r=".5"><stop offset=".4" stop-color="#fff3b4"/><stop offset="1" stop-color="#fff3b4" stop-opacity="0"/></radialGradient>
+<line id="ry" x1="0" y1="-140" x2="0" y2="-180"/>
+<g id="cl"><circle cx="0" cy="0" r="38"/><circle cx="46" cy="-18" r="50"/><circle cx="100" cy="0" r="40"/><rect x="0" y="0" width="100" height="38"/></g>
+</defs>
+<rect width="1600" height="800" fill="url(#s)"/>
+<circle cx="800" cy="230" r="260" fill="url(#g)"/>
+<g transform="translate(800 230)" stroke="#ffe48a" stroke-width="16" stroke-linecap="round" opacity=".85"><use href="#ry"/><use href="#ry" transform="rotate(30)"/><use href="#ry" transform="rotate(60)"/><use href="#ry" transform="rotate(90)"/><use href="#ry" transform="rotate(120)"/><use href="#ry" transform="rotate(150)"/><use href="#ry" transform="rotate(180)"/><use href="#ry" transform="rotate(210)"/><use href="#ry" transform="rotate(240)"/><use href="#ry" transform="rotate(270)"/><use href="#ry" transform="rotate(300)"/><use href="#ry" transform="rotate(330)"/></g>
+<circle cx="800" cy="230" r="112" fill="#ffdf6e"/>
+<circle cx="800" cy="230" r="90" fill="#ffe887"/>
+<g fill="#fff"><use href="#cl" transform="translate(130 160)"/><use href="#cl" transform="translate(1340 120) scale(1.1)"/><use href="#cl" transform="translate(360 330) scale(.6)"/><use href="#cl" transform="translate(1160 340) scale(.5)"/></g>
+<path d="M0 470A100 40 0 0 1 200 456A120 40 0 0 1 440 462A130 40 0 0 1 700 455A120 40 0 0 1 940 460A130 40 0 0 1 1200 454A110 40 0 0 1 1420 462A90 40 0 0 1 1600 456V800H0Z" fill="#e3effa"/>
+<path d="M0 530A100 65 0 0 1 200 510A110 60 0 0 1 420 520A130 55 0 0 1 680 512A120 55 0 0 1 920 518A130 55 0 0 1 1180 510A110 60 0 0 1 1400 520A100 65 0 0 1 1600 510V800H0Z" fill="url(#f)"/>
+<g fill="none" stroke="#d2e1f0" stroke-width="8" stroke-linecap="round"><path d="M60 630q70-30 140 0M1390 625q70-30 140 0M420 710q80-20 160 0M1040 700q80-20 160 0"/></g>
+<g fill="#fff"><circle cx="40" cy="760" r="80"/><circle cx="150" cy="795" r="60"/><circle cx="1490" cy="775" r="70"/><circle cx="1590" cy="735" r="70"/></g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800">
+<defs>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b2dcf7"/><stop offset="1" stop-color="#eef8fd"/></linearGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e5eff8"/></linearGradient>
+<g id="cl"><circle cx="0" cy="0" r="38"/><circle cx="46" cy="-18" r="50"/><circle cx="100" cy="0" r="40"/><rect x="0" y="0" width="100" height="38"/></g>
+</defs>
+<rect width="1600" height="800" fill="url(#s)"/>
+<g fill="none" stroke-width="30" opacity=".6"><circle cx="800" cy="620" r="470" stroke="#f4a3a3"/><circle cx="800" cy="620" r="440" stroke="#f8c596"/><circle cx="800" cy="620" r="410" stroke="#f6e39a"/><circle cx="800" cy="620" r="380" stroke="#b5dea0"/><circle cx="800" cy="620" r="350" stroke="#a6cff0"/><circle cx="800" cy="620" r="320" stroke="#c3b2ea"/></g>
+<g fill="#fff" opacity=".9"><use href="#cl" transform="translate(120 130) scale(.8)"/><use href="#cl" transform="translate(1360 90)"/><use href="#cl" transform="translate(760 330) scale(.5)"/></g>
+<g fill="#fff"><use href="#cl" transform="translate(240 420) scale(1.4)"/><use href="#cl" transform="translate(1220 410) scale(1.5)"/></g>
+<path d="M0 455A80 50 0 0 1 160 440A100 60 0 0 1 360 440A120 60 0 0 1 600 455A110 40 0 0 1 820 460A120 40 0 0 1 1060 450A110 60 0 0 1 1280 440A100 60 0 0 1 1480 432A80 50 0 0 1 1600 445V800H0Z" fill="#dcebf7"/>
+<path d="M0 505A90 55 0 0 1 180 490A110 60 0 0 1 400 495A120 60 0 0 1 640 485A110 55 0 0 1 860 492A120 60 0 0 1 1100 486A110 55 0 0 1 1320 494A100 55 0 0 1 1520 484A60 40 0 0 1 1600 494V800H0Z" fill="#edf4fa"/>
+<path d="M0 555A110 60 0 0 1 220 540A120 50 0 0 1 460 545A130 50 0 0 1 720 538A120 50 0 0 1 960 542A120 50 0 0 1 1200 536A110 55 0 0 1 1420 546A90 50 0 0 1 1600 536V800H0Z" fill="url(#f)"/>
+<g fill="none" stroke="#d6e5f2" stroke-width="8" stroke-linecap="round"><path d="M70 660q60-30 130 0M1390 650q70-30 140 0M440 735q70-20 140 0M1040 725q70-20 140 0"/></g>
+<g fill="#fff"><circle cx="30" cy="770" r="70"/><circle cx="130" cy="795" r="55"/><circle cx="1490" cy="780" r="65"/><circle cx="1590" cy="745" r="60"/></g>
+</svg>

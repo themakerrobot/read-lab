@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9e6fa"/><stop offset="1" stop-color="#f3f9fd"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8de96"/><stop offset="1" stop-color="#9ccb78"/></linearGradient>
+<g id="cl"><circle r="38"/><circle cx="46" cy="-18" r="50"/><circle cx="100" r="40"/><rect width="100" height="38"/></g>
+<g id="tu"><path d="M0 0V-50" stroke="#6fa957" stroke-width="4"/><path d="M-12-62Q-14-42 0-40Q14-42 12-62L6-54L0-66L-6-54Z"/></g>
+<g id="tc"><use href="#tu"/><use href="#tu" transform="translate(22 8) scale(1.1)"/><use href="#tu" transform="translate(-20 12) scale(.9)"/><use href="#tu" transform="translate(40 -4) scale(.8)"/></g>
+</defs>
+<rect width="1600" height="800" fill="url(#sky)"/>
+<circle cx="1320" cy="130" r="50" fill="#ffe589"/>
+<g fill="#fff" opacity=".9"><use href="#cl" transform="translate(200 140)"/><use href="#cl" transform="translate(640 100) scale(.7)"/><use href="#cl" transform="translate(980 170) scale(.8)"/></g>
+<path d="M0 460Q400 420 800 440T1600 430V800H0Z" fill="#cfe5b8"/>
+<g fill="#b4d4a4"><circle cx="560" cy="432" r="26"/><circle cx="600" cy="426" r="32"/><circle cx="640" cy="434" r="22"/><circle cx="960" cy="428" r="28"/><circle cx="1000" cy="432" r="22"/></g>
+<path d="M0 466Q800 448 1600 462V800H0Z" fill="#d9c7ef"/>
+<path d="M0 488Q800 470 1600 484V800H0Z" fill="#f8c3d0"/>
+<path d="M0 512Q800 494 1600 508V800H0Z" fill="#fbe39a"/>
+<path d="M0 538Q800 520 1600 534V800H0Z" fill="#f9b6a6"/>
+<path d="M0 566Q800 548 1600 562V800H0Z" fill="#cfdcf5"/>
+<g fill="none" stroke-linecap="round"><path d="M0 477Q800 459 1600 473" stroke="#bfa5e2" stroke-width="7" stroke-dasharray="0 13"/><path d="M0 500Q800 482 1600 496" stroke="#f3a3b8" stroke-width="8" stroke-dasharray="0 15"/><path d="M0 525Q800 507 1600 521" stroke="#f5cf66" stroke-width="9" stroke-dasharray="0 17"/><path d="M0 552Q800 534 1600 548" stroke="#f39784" stroke-width="10" stroke-dasharray="0 19"/><path d="M0 581Q800 563 1600 577" stroke="#aec4ee" stroke-width="11" stroke-dasharray="0 22"/></g>
+<g fill="none" stroke="#a9d28b" stroke-width="3"><path d="M0 488Q800 470 1600 484"/><path d="M0 512Q800 494 1600 508"/><path d="M0 538Q800 520 1600 534"/><path d="M0 566Q800 548 1600 562"/></g>
+<path d="M0 596Q800 578 1600 592V800H0Z" fill="url(#gr)"/>
+<path d="M780 590Q730 680 670 800H930Q870 680 820 590Z" fill="#e6dab0" opacity=".55"/>
+<g fill="#ee8a8a"><use href="#tc" transform="translate(60 690) scale(1.3)"/><use href="#tc" transform="translate(1480 680) scale(1.2)"/></g>
+<g fill="#f7c95c"><use href="#tc" transform="translate(170 760) scale(1.4)"/><use href="#tc" transform="translate(1370 760) scale(1.3)"/></g>
+<g fill="#c7a7ea"><use href="#tc" transform="translate(230 650)"/><use href="#tc" transform="translate(1540 770) scale(1.2)"/></g>
+<g fill="#f6a8c2"><use href="#tc" transform="translate(40 790) scale(1.2)"/><use href="#tc" transform="translate(1300 660) scale(.9)"/></g>
+</svg>

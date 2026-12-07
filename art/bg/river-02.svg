@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4ecdf"/><stop offset="1" stop-color="#f2f8ec"/></linearGradient>
+<linearGradient id="wa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b3e0e6"/><stop offset="1" stop-color="#8ccbd6"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d48a"/><stop offset="1" stop-color="#88bf6c"/></linearGradient>
+<g id="bu"><circle cx="0" cy="0" r="50"/><circle cx="50" cy="-24" r="56"/><circle cx="104" cy="2" r="48"/><rect x="0" y="0" width="104" height="120"/></g>
+<g id="st"><ellipse cx="0" cy="0" rx="46" ry="16" fill="#a9a6a0"/><ellipse cx="-4" cy="-5" rx="38" ry="10" fill="#c9c5bd"/></g>
+<g id="fe"><path d="M0 0q-30-40-70-50q34 22 70 50zM0 0q24-46 60-58q-30 28-60 58zM0 0q-4-50 6-80q4 40-6 80z"/></g>
+<path id="rp" d="M0 0q16-6 32 0t32 0"/>
+</defs>
+<rect width="1600" height="800" fill="url(#sky)"/>
+<g fill="#cfe4c0"><use href="#bu" transform="translate(100 300)"/><use href="#bu" transform="translate(360 280) scale(1.2)"/><use href="#bu" transform="translate(650 300)"/><use href="#bu" transform="translate(900 270) scale(1.2)"/><use href="#bu" transform="translate(1180 295)"/><use href="#bu" transform="translate(1400 280) scale(1.1)"/></g>
+<g fill="#b6d6a2"><use href="#bu" transform="translate(0 350)"/><use href="#bu" transform="translate(260 340) scale(.9)"/><use href="#bu" transform="translate(520 355)"/><use href="#bu" transform="translate(780 345) scale(.9)"/><use href="#bu" transform="translate(1040 352)"/><use href="#bu" transform="translate(1290 340) scale(.9)"/><use href="#bu" transform="translate(1500 355)"/></g>
+<g fill="#b8916a"><rect x="430" y="330" width="10" height="100"/><rect x="1130" y="320" width="12" height="110"/><rect x="820" y="350" width="8" height="80"/></g>
+<path d="M0 410Q400 400 800 410T1600 406V440H0Z" fill="#9ccb85"/>
+<path d="M0 432Q300 418 640 430T1200 424T1600 432V540H0Z" fill="url(#wa)"/>
+<g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"><use href="#rp" x="520" y="456"/><use href="#rp" x="800" y="470"/><use href="#rp" x="1060" y="452"/><use href="#rp" x="660" y="496"/><use href="#rp" x="960" y="506"/></g>
+<use href="#st" x="80" y="452"/><use href="#st" x="190" y="478"/><use href="#st" x="110" y="510"/><use href="#st" x="1410" y="450"/><use href="#st" x="1520" y="476"/><use href="#st" x="1450" y="508"/>
+<path d="M0 528Q260 510 600 524T1180 520T1600 512V800H0Z" fill="url(#gr)"/>
+<path d="M0 528Q260 510 600 524T1180 520T1600 512V530Q1200 538 800 534T0 546Z" fill="#c2dfa0"/>
+<g fill="#8a6a4c"><path d="M0 0H70Q60 400 90 800H0Z"/><path d="M1600 0H1520Q1540 400 1500 800H1600Z"/></g>
+<g fill="#93c278"><circle cx="40" cy="20" r="120"/><circle cx="150" cy="-10" r="90"/><circle cx="1560" cy="20" r="120"/><circle cx="1450" cy="-10" r="90"/></g>
+<g fill="#74b05a" opacity=".85"><use href="#fe" transform="translate(150 760)"/><use href="#fe" transform="translate(250 700) scale(.7)"/><use href="#fe" transform="translate(1420 750)"/><use href="#fe" transform="translate(1330 690) scale(.7)"/></g>
+<g fill="#e88f7a"><path d="M200 640a18 14 0 0 1 36 0z"/><path d="M1380 620a16 12 0 0 1 32 0z"/></g>
+<g fill="#f3ead8"><rect x="214" y="640" width="8" height="16"/><rect x="1392" y="620" width="8" height="14"/></g>
+<g fill="#7cb862" opacity=".5"><path d="M480 620q4-18 8-20q-2 12 4 20zM1120 640q4-18 8-20q-2 12 4 20zM760 700q4-18 8-20q-2 12 4 20z"/></g>
+</svg>

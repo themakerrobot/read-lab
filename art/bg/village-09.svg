@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c2e2f6"/><stop offset="1" stop-color="#f7f4ec"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ece4d4"/><stop offset="1" stop-color="#ded2bc"/></linearGradient>
+<g id="cl"><circle r="38"/><circle cx="46" cy="-18" r="50"/><circle cx="100" r="40"/><rect width="100" height="38"/></g>
+<g id="w2"><rect width="30" height="40" rx="4" fill="#f8f2e6"/><rect x="60" width="30" height="40" rx="4" fill="#f8f2e6"/><rect x="120" width="30" height="40" rx="4" fill="#f8f2e6"/></g>
+<g id="bd"><rect width="170" height="210" y="-210"/><rect x="-6" y="-218" width="182" height="12" fill="#fbf7ef" opacity=".7"/><use href="#w2" x="10" y="-190"/><use href="#w2" x="10" y="-120"/></g>
+<g id="be"><rect width="170" height="280" y="-280"/><rect x="-6" y="-288" width="182" height="12" fill="#fbf7ef" opacity=".7"/><use href="#w2" x="10" y="-260"/><use href="#w2" x="10" y="-190"/><use href="#w2" x="10" y="-120"/></g>
+<g id="st"><rect x="-104" y="-150" width="10" height="150" fill="#b08a64"/><rect x="94" y="-150" width="10" height="150" fill="#b08a64"/><rect x="-96" y="-62" width="192" height="62" fill="#cfa77d"/><path d="M-96-40H96M-96-20H96" stroke="#bb926a" stroke-width="3"/><g fill="#f2a35e"><circle cx="-66" cy="-72" r="13"/><circle cx="-42" cy="-72" r="13"/><circle cx="-54" cy="-90" r="13"/></g><g fill="#e98276"><circle cx="0" cy="-72" r="13"/><circle cx="24" cy="-72" r="13"/><circle cx="12" cy="-90" r="13"/></g><g fill="#a6cf76"><circle cx="62" cy="-72" r="13"/><circle cx="76" cy="-90" r="12"/></g><path d="M-112-196H112L124-142H-124Z"/><path d="M-62-196H-34L-38-142H-72ZM14-196H42L50-142H18ZM82-196H112L124-142H90Z" fill="#fffaf0" opacity=".85"/><g><circle cx="-104" cy="-142" r="20"/><circle cx="-62" cy="-142" r="20"/><circle cx="-20" cy="-142" r="20"/><circle cx="22" cy="-142" r="20"/><circle cx="64" cy="-142" r="20"/><circle cx="104" cy="-142" r="20"/></g></g>
+<path id="fl" d="M0 0L14 26L28 0Z"/>
+</defs>
+<rect width="1600" height="800" fill="url(#sky)"/>
+<g fill="#fff" opacity=".9"><use href="#cl" transform="translate(560 90) scale(.7)"/><use href="#cl" transform="translate(1000 60) scale(.55)"/></g>
+<use href="#bd" transform="translate(300 490)" fill="#f2cfb2"/>
+<use href="#be" transform="translate(466 490)" fill="#cfe0ea"/>
+<use href="#bd" transform="translate(632 490)" fill="#f4e2b0"/>
+<use href="#be" transform="translate(798 490)" fill="#e7cfdc"/>
+<use href="#bd" transform="translate(964 490)" fill="#d4e6c8"/>
+<use href="#be" transform="translate(1130 490)" fill="#f2d4b8"/>
+<rect x="300" y="480" width="1000" height="20" fill="#d9cdb5"/>
+<use href="#st" transform="translate(470 498) scale(.6)" fill="#9cc3dd"/>
+<use href="#st" transform="translate(640 494) scale(.58)" fill="#f0a8a0"/>
+<use href="#st" transform="translate(960 494) scale(.58)" fill="#a9d29a"/>
+<use href="#st" transform="translate(1130 498) scale(.6)" fill="#f2c96e"/>
+<use href="#st" transform="translate(800 490) scale(.54)" fill="#c6b2e4"/>
+<path d="M0 520Q400 500 800 506T1600 516V800H0Z" fill="url(#gr)"/>
+<g fill="#d6cab2" opacity=".7"><ellipse cx="780" cy="560" rx="22" ry="7"/><ellipse cx="840" cy="590" rx="26" ry="8"/><ellipse cx="720" cy="630" rx="30" ry="9"/><ellipse cx="880" cy="680" rx="34" ry="10"/><ellipse cx="650" cy="740" rx="38" ry="11"/><ellipse cx="960" cy="760" rx="40" ry="11"/><ellipse cx="520" cy="580" rx="26" ry="8"/><ellipse cx="1080" cy="600" rx="26" ry="8"/></g>
+<use href="#be" transform="translate(-60 700) scale(1.2)" fill="#f0d9c0"/>
+<use href="#be" transform="translate(1456 700) scale(1.2)" fill="#d8e4ec"/>
+<use href="#st" transform="translate(150 700) scale(1.25)" fill="#f0a8a0"/>
+<use href="#st" transform="translate(1450 700) scale(1.25)" fill="#9cc3dd"/>
+<path d="M200 300Q800 380 1400 300" stroke="#b9a58a" stroke-width="3" fill="none"/>
+<g><use href="#fl" x="300" y="314" fill="#f2a6a0"/><use href="#fl" x="400" y="326" fill="#f5d17a"/><use href="#fl" x="500" y="336" fill="#9fcbe2"/><use href="#fl" x="600" y="342" fill="#b5d99a"/><use href="#fl" x="700" y="346" fill="#d2bce8"/><use href="#fl" x="800" y="346" fill="#f2a6a0"/><use href="#fl" x="900" y="344" fill="#f5d17a"/><use href="#fl" x="1000" y="338" fill="#9fcbe2"/><use href="#fl" x="1100" y="330" fill="#b5d99a"/><use href="#fl" x="1200" y="318" fill="#d2bce8"/></g>
+</svg>

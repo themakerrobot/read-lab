@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4e3f3"/><stop offset="1" stop-color="#f3f8f2"/></linearGradient>
+<linearGradient id="wt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d6dc"/><stop offset="1" stop-color="#8cc5cf"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bddf9c"/><stop offset="1" stop-color="#9fcc7e"/></linearGradient>
+<g id="cl"><circle cx="0" cy="0" r="34"/><circle cx="42" cy="-16" r="44"/><circle cx="90" cy="0" r="36"/><rect x="0" y="0" width="90" height="34"/></g>
+<g id="lp"><ellipse cx="0" cy="0" rx="30" ry="9" fill="#86bd84"/><path d="M0 0L26 -4L22 4Z" fill="#a9d6dc"/></g>
+<g id="wl"><path d="M0 0V-260" stroke="#957558" stroke-width="18"/><ellipse cx="0" cy="-270" rx="110" ry="70" fill="#a5cf8a"/><path d="M-100 -250Q-110 -150 -96 -90M-70 -230Q-80 -130 -66 -60M-40 -220Q-46 -140 -36 -80M40 -220Q46 -140 36 -70M70 -230Q80 -150 66 -80M100 -250Q108 -160 96 -100" stroke="#93c27a" stroke-width="10" fill="none" stroke-linecap="round"/></g>
+<g id="fl"><circle cx="0" cy="-6" r="6"/><circle cx="6" cy="0" r="6"/><circle cx="0" cy="6" r="6"/><circle cx="-6" cy="0" r="6"/><circle r="4" fill="#ffd34d"/></g>
+<g id="pv"><rect x="-150" y="0" width="300" height="12" fill="#c9bfae"/><g fill="#bd6656"><rect x="-140" y="-80" width="12" height="80"/><rect x="-52" y="-80" width="12" height="80"/><rect x="40" y="-80" width="12" height="80"/><rect x="128" y="-80" width="12" height="80"/></g><path d="M-140 -26H140M-140 -6H140M-120 -26V-6M-100 -26V-6M-80 -26V-6M-30 -26V-6M-10 -26V-6M10 -26V-6M60 -26V-6M80 -26V-6M100 -26V-6" stroke="#c46b5a" stroke-width="4"/><rect x="-150" y="-92" width="300" height="12" fill="#72aa9c"/><g fill="#f2cf78"><circle cx="-110" cy="-86" r="4"/><circle cx="-36" cy="-86" r="4"/><circle cx="36" cy="-86" r="4"/><circle cx="110" cy="-86" r="4"/></g><path d="M-250 -120Q-190 -84 -110 -90H110Q190 -84 250 -120Q170 -128 120 -176H-120Q-170 -128 -250 -120Z" fill="#7f8b98"/><path d="M-196 -112Q-150 -108 -120 -134M196 -112Q150 -108 120 -134" stroke="#9ea9b5" stroke-width="5" fill="none"/><path d="M-130 -186H130Q142 -186 150 -198L142 -172H-142L-150 -198Q-142 -186 -130 -186Z" fill="#6d7886"/></g>
+</defs>
+<rect width="1600" height="800" fill="url(#sky)"/>
+<g fill="#fff" opacity=".85"><use href="#cl" transform="translate(300 100)"/><use href="#cl" transform="translate(1150 80) scale(.75)"/></g>
+<path d="M0 320Q200 200 420 280Q620 150 840 250Q1060 170 1260 260Q1440 210 1600 280V460H0Z" fill="#c7dcc6"/>
+<path d="M0 380Q260 300 520 360T1040 340T1600 360V460H0Z" fill="#aecba6"/>
+<rect x="0" y="392" width="1600" height="16" fill="#e8ddc8"/>
+<rect x="0" y="384" width="1600" height="10" fill="#8f9aa6"/>
+<path d="M0 408H1600V430H0Z" fill="#cfc6b4"/>
+<rect x="0" y="430" width="1600" height="104" fill="url(#wt)"/>
+<path d="M500 448H1100M300 470H560M1040 470H1300M640 492H960M200 512H500M1100 512H1400" stroke="#c7e7ea" stroke-width="4" stroke-linecap="round"/>
+<g opacity=".25"><path d="M560 444Q620 466 690 462H910Q980 466 1040 444Q980 450 930 470H670Q620 450 560 444Z" fill="#7f8b98"/></g>
+<g fill="#b8b1a3"><rect x="660" y="360" width="16" height="96"/><rect x="748" y="360" width="16" height="96"/><rect x="836" y="360" width="16" height="96"/><rect x="924" y="360" width="16" height="96"/></g>
+<use href="#pv" transform="translate(800 352)"/>
+<g><use href="#lp" transform="translate(360 460)"/><use href="#lp" transform="translate(440 486) scale(.8)"/><use href="#lp" transform="translate(1180 470)"/><use href="#lp" transform="translate(1260 500) scale(.8)"/><use href="#lp" transform="translate(130 500)"/><use href="#lp" transform="translate(1470 452) scale(.9)"/></g>
+<g fill="#f3b7c5"><circle cx="380" cy="452" r="8"/><circle cx="1200" cy="462" r="8"/></g>
+<path d="M0 534H1600V552H0Z" fill="#d8cfbe"/>
+<path d="M0 552H1600V800H0Z" fill="url(#gr)"/>
+<path d="M0 552H1600" stroke="#c1b8a6" stroke-width="4"/>
+<path d="M700 552Q660 680 600 800H1000Q940 680 900 552Z" fill="#ecdfc0" opacity=".5"/>
+<use href="#wl" transform="translate(110 600)"/>
+<use href="#wl" transform="translate(1500 610) scale(-1 1)"/>
+<g fill="#f2a7b8"><use href="#fl" transform="translate(230 680)"/><use href="#fl" transform="translate(1360 700)"/><use href="#fl" transform="translate(60 740) scale(.8)"/></g>
+<g fill="#fff"><use href="#fl" transform="translate(300 750) scale(.8)"/><use href="#fl" transform="translate(1290 640) scale(.7)"/><use href="#fl" transform="translate(1550 760)"/></g>
+</svg>

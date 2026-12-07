@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800">
+<defs>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a4d4f5"/><stop offset="1" stop-color="#eaf6fd"/></linearGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e3edf7"/></linearGradient>
+<g id="is"><path d="M-180 0Q-120 70-40 120Q0 180 20 120Q110 70 180 0Z" fill="#c9a782"/><path d="M-40 120Q0 180 20 120Q60 60 180 0H60Q30 60-40 120Z" fill="#b48f6c"/><ellipse cx="0" cy="0" rx="185" ry="34" fill="#a8d68a"/><ellipse cx="0" cy="-8" rx="170" ry="24" fill="#bce39f"/></g>
+<g id="tr"><rect x="-6" y="-50" width="12" height="50" fill="#a07a52"/><circle cx="0" cy="-74" r="40" fill="#8cc56f"/><circle cx="-14" cy="-84" r="20" fill="#a3d486"/></g>
+<g id="cl"><circle cx="0" cy="0" r="38"/><circle cx="46" cy="-18" r="50"/><circle cx="100" cy="0" r="40"/><rect x="0" y="0" width="100" height="38"/></g>
+</defs>
+<rect width="1600" height="800" fill="url(#s)"/>
+<g fill="#fff" opacity=".85"><use href="#cl" transform="translate(140 140) scale(.8)"/><use href="#cl" transform="translate(1300 330) scale(.7)"/><use href="#cl" transform="translate(1080 110) scale(.5)"/></g>
+<use href="#is" transform="translate(800 300)"/>
+<use href="#tr" transform="translate(720 296)"/>
+<use href="#tr" transform="translate(860 300) scale(.8)"/>
+<g fill="#f59bb0"><circle cx="780" cy="300" r="6"/><circle cx="930" cy="296" r="6"/><circle cx="660" cy="298" r="5"/></g>
+<g fill="#fff"><circle cx="800" cy="292" r="6"/><circle cx="900" cy="304" r="5"/></g>
+<use href="#is" transform="translate(240 250) scale(.4)"/>
+<use href="#tr" transform="translate(250 250) scale(.45)"/>
+<use href="#is" transform="translate(1390 180) scale(.32)"/>
+<path d="M0 455A90 45 0 0 1 180 440A100 45 0 0 1 380 445A120 45 0 0 1 620 440A110 45 0 0 1 840 446A120 45 0 0 1 1080 440A110 45 0 0 1 1300 446A100 45 0 0 1 1500 440A50 30 0 0 1 1600 448V800H0Z" fill="#dfebf7"/>
+<path d="M0 552A110 55 0 0 1 220 538A120 50 0 0 1 460 544A130 50 0 0 1 720 536A120 50 0 0 1 960 542A120 50 0 0 1 1200 536A110 55 0 0 1 1420 546A90 50 0 0 1 1600 536V800H0Z" fill="url(#f)"/>
+<g fill="none" stroke="#d4e2f0" stroke-width="8" stroke-linecap="round"><path d="M70 650q60-30 130 0M1390 645q70-30 140 0M430 730q70-20 140 0M1050 720q70-20 140 0"/></g>
+<g fill="#fff"><circle cx="40" cy="770" r="70"/><circle cx="140" cy="795" r="55"/><circle cx="1500" cy="780" r="65"/><circle cx="1595" cy="745" r="60"/></g>
+</svg>

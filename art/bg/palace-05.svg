@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800">
+<defs>
+<linearGradient id="wl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ead4ad"/><stop offset="1" stop-color="#f3e4c7"/></linearGradient>
+<linearGradient id="fr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ddcfb4"/><stop offset="1" stop-color="#d0c0a2"/></linearGradient>
+<g id="win"><rect x="0" y="0" width="200" height="260" fill="#c9a173"/><rect x="12" y="12" width="176" height="236" fill="#fbf2df"/><path d="M56 12V248M100 12V248M144 12V248M12 60H188M12 108H188M12 156H188M12 204H188" stroke="#d9b98d" stroke-width="5"/></g>
+<g id="ln"><path d="M0 0V60" stroke="#a88a6c" stroke-width="3"/><rect x="-22" y="60" width="44" height="10" rx="3" fill="#b38b5a"/><ellipse cx="0" cy="100" rx="30" ry="34" fill="#e79483"/><path d="M-14 70Q-22 100 -14 130M14 70Q22 100 14 130" stroke="#d27c6c" stroke-width="3" fill="none"/><rect x="-18" y="130" width="36" height="8" rx="3" fill="#b38b5a"/><path d="M-6 138V164M0 138V170M6 138V164" stroke="#e4b85c" stroke-width="3"/></g>
+<g id="pt"><path d="M0 0V-70" stroke="#b5675a" stroke-width="8"/><ellipse cx="0" cy="-74" rx="26" ry="10" fill="#5f9a7c"/><ellipse cx="0" cy="-52" rx="22" ry="8" fill="#5f9a7c"/></g>
+</defs>
+<rect width="1600" height="800" fill="url(#wl)"/>
+<rect x="0" y="0" width="1600" height="70" fill="#b8916c"/>
+<path d="M0 22H1600M0 46H1600" stroke="#a7805d" stroke-width="4"/>
+<rect x="0" y="70" width="1600" height="22" fill="#72aa9c"/>
+<path d="M0 92H1600" stroke="#5f9488" stroke-width="4"/>
+<g fill="#ef9a82"><circle cx="100" cy="81" r="6"/><circle cx="300" cy="81" r="6"/><circle cx="500" cy="81" r="6"/><circle cx="700" cy="81" r="6"/><circle cx="900" cy="81" r="6"/><circle cx="1100" cy="81" r="6"/><circle cx="1300" cy="81" r="6"/><circle cx="1500" cy="81" r="6"/></g>
+<g fill="#f2cf78"><circle cx="200" cy="81" r="5"/><circle cx="400" cy="81" r="5"/><circle cx="600" cy="81" r="5"/><circle cx="800" cy="81" r="5"/><circle cx="1000" cy="81" r="5"/><circle cx="1200" cy="81" r="5"/><circle cx="1400" cy="81" r="5"/></g>
+<use href="#win" x="30" y="170"/>
+<use href="#win" x="1370" y="170"/>
+<rect x="508" y="160" width="584" height="290" fill="#a5604f"/>
+<rect x="522" y="174" width="556" height="262" fill="#dfeae2"/>
+<path d="M522 400L600 300L660 340L720 250L780 330L800 210L820 330L880 250L940 340L1000 300L1078 400Z" fill="#6fa7a0"/>
+<path d="M560 400L620 330L680 370L740 290L800 380L860 290L920 370L980 330L1040 400Z" fill="#87b8a9"/>
+<circle cx="640" cy="232" r="26" fill="#e2806a"/>
+<circle cx="960" cy="232" r="24" fill="#fbf7ec"/>
+<path d="M522 400H1078V436H522Z" fill="#94c3cf"/>
+<path d="M540 414q20-14 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" stroke="#e9f4f4" stroke-width="4" fill="none"/>
+<use href="#pt" transform="translate(556 400)"/>
+<use href="#pt" transform="translate(1044 400)"/>
+<path d="M661 174V436M800 174V436M939 174V436" stroke="#c99a7c" stroke-width="3" opacity=".7"/>
+<rect x="540" y="440" width="520" height="16" fill="#b9705c"/>
+<rect x="560" y="456" width="480" height="64" fill="#c98a6b"/>
+<path d="M560 476H740M860 476H1040M560 496H740M860 496H1040" stroke="#b9775a" stroke-width="3"/>
+<path d="M746 380Q746 352 800 348Q854 352 854 380V440H746Z" fill="#c46b5a"/>
+<path d="M760 384Q762 364 800 362Q838 364 840 384V430H760Z" fill="#d98b6e"/>
+<rect x="730" y="426" width="140" height="16" rx="4" fill="#e4b85c"/>
+<path d="M736 442V456M864 442V456" stroke="#b9705c" stroke-width="8"/>
+<path d="M740 456H860L880 520H720Z" fill="#eadbbf"/>
+<path d="M734 476H866M728 498H872" stroke="#d6c4a2" stroke-width="3"/>
+<use href="#ln" transform="translate(410 92)"/>
+<use href="#ln" transform="translate(1190 92)"/>
+<rect x="0" y="520" width="1600" height="280" fill="url(#fr)"/>
+<path d="M0 520H1600" stroke="#c4b393" stroke-width="5"/>
+<path d="M0 580H1600M0 660H1600M0 760H1600M200 520L120 800M500 520L460 800M800 520V800M1100 520L1140 800M1400 520L1480 800" stroke="#c9b898" stroke-width="3" opacity=".6"/>
+<path d="M720 520H880L960 800H640Z" fill="#c98a6b" opacity=".35"/>
+<rect x="250" y="70" width="40" height="460" fill="#bd6656"/>
+<rect x="1310" y="70" width="40" height="460" fill="#bd6656"/>
+<rect x="244" y="520" width="52" height="16" fill="#c9bfae"/>
+<rect x="1304" y="520" width="52" height="16" fill="#c9bfae"/>
+<path d="M262 70V530M1322 70V530" stroke="#cf7b6a" stroke-width="6"/>
+</svg>
