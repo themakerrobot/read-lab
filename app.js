@@ -920,20 +920,24 @@ function paginate(keepIdx = 0) {
     cap = Math.max(200, window.innerHeight - top - transportH - tailH);
   };
   newPage();
+  // 쪽 끝에서 문장 단위로 나눌 수 있는 문단: 원문 산문은 언제나,
+  // 해설은 앞 내용이 있는 쪽에서 남은 칸을 채울 때만(혼자 있는 해설 문단은 예전처럼 통째로). 인물 대사·시·질문 상자는 통째로
+  const splittable = (n) => n.classList.contains('prose')
+    || (n.tagName === 'P' && !n.classList.contains('talk') && !n.classList.contains('verse') && !!n.previousElementSibling);
   let afterCover = false;
   units.forEach((u) => {
     if (u.cover) { u.page = 0; afterCover = true; return; }
     if (afterCover) { newPage(); afterCover = false; }
     if (u.ask && pg.childElementCount) newPage();
     pg.append(u.node);
-    if (pg.offsetHeight > cap && pg.childElementCount > 1 && !u.node.classList.contains('prose')) {
+    if (pg.offsetHeight > cap && pg.childElementCount > 1 && !splittable(u.node)) {
       u.node.remove();
       newPage();
       pg.append(u.node);
     }
-    // 원문 산문의 긴 문단: 쪽 끝에서 문장 단위로 잘라 다음 쪽에 이어 씀(빈칸 없이 채움)
+    // 긴 문단: 쪽 끝에서 문장 단위로 잘라 다음 쪽에 이어 씀(빈칸 없이 채움)
     let node = u.node;
-    while (node.classList.contains('prose') && pg.offsetHeight > cap) {
+    while (splittable(node) && pg.offsetHeight > cap) {
       const cont = node.cloneNode(false);
       cont.classList.add('cont');
       while (pg.offsetHeight > cap && node.childNodes.length) cont.prepend(node.lastChild);
