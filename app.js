@@ -917,13 +917,17 @@ function paginate(keepIdx = 0) {
     el.page.classList.toggle('compact', pages.length > 1);
     el.page.classList.toggle('cover-page', pages.length === 1);
     const top = el.book.getBoundingClientRect().top;
-    cap = Math.max(200, window.innerHeight - top - transportH - tailH);
+    // 아래 한도는 낮게: 좁은 휴대폰은 본문 칸이 120px 안팎이라, 높게 잡으면 쪽 넘김 단추가 재생바 뒤로 밀림
+    cap = Math.max(90, window.innerHeight - top - transportH - tailH);
   };
   newPage();
   // 쪽 끝에서 문장 단위로 나눌 수 있는 문단: 원문 산문은 언제나,
-  // 해설은 앞 내용이 있는 쪽에서 남은 칸을 채울 때만(혼자 있는 해설 문단은 예전처럼 통째로). 인물 대사·시·질문 상자는 통째로
-  const splittable = (n) => n.classList.contains('prose')
-    || (n.tagName === 'P' && !n.classList.contains('talk') && !n.classList.contains('verse') && !!n.previousElementSibling);
+  // 해설은 앞 내용이 있는 쪽에서 남은 칸을 채울 때, 또는 혼자 있어도 단추를 밀어낼 만큼 길 때만
+  // (cap은 여유 40px을 둔 값이라, 혼자 있는 문단은 그 여유 안이면 통째로 둠 → 쪽 수가 괜히 늘지 않게),
+  // 질문 상자는 질문 단위로(남은 질문은 다음 쪽 상자로 이어짐). 인물 대사·시는 통째로
+  const splittable = (n) => n.classList.contains('prose') || n.classList.contains('ask')
+    || (n.tagName === 'P' && !n.classList.contains('talk') && !n.classList.contains('verse')
+      && (!!n.previousElementSibling || pg.offsetHeight > cap + 24));
   let afterCover = false;
   units.forEach((u) => {
     if (u.cover) { u.page = 0; afterCover = true; return; }
@@ -941,8 +945,18 @@ function paginate(keepIdx = 0) {
       const cont = node.cloneNode(false);
       cont.classList.add('cont');
       while (pg.offsetHeight > cap && node.childNodes.length) cont.prepend(node.lastChild);
-      // 문장이 하나도 안 남았으면 문단을 통째로 다음 쪽으로
-      if (!node.querySelector('.sent')) { while (cont.firstChild && !cont.firstChild.classList?.contains('sent')) cont.firstChild.remove(); cont.prepend(...node.childNodes); cont.classList.toggle('cont', node.classList.contains('cont')); node.remove(); }
+      if (!node.querySelector('.sent')) {
+        if (pg.childElementCount === 1) {
+          // 쪽에 이 문단뿐이면 통째로 옮겨도 소용없음 → 첫 문장은 이 쪽에 남김(빈 쪽이 생기지 않게)
+          while (cont.firstChild) { const c = cont.firstChild; node.append(c); if (c.classList?.contains('sent')) break; }
+        } else {
+          // 문장이 하나도 안 남았으면 문단을 통째로 다음 쪽으로
+          while (cont.firstChild && !cont.firstChild.classList?.contains('sent')) cont.firstChild.remove();
+          cont.prepend(...node.childNodes);
+          cont.classList.toggle('cont', node.classList.contains('cont'));
+          node.remove();
+        }
+      }
       if (!cont.querySelector('.sent')) break;
       while (cont.firstChild && cont.firstChild.nodeType === 3) cont.firstChild.remove(); // 앞 공백
       newPage();
