@@ -392,11 +392,12 @@ function audioFor(i) {
     const c = castOf(who);
     const node = sents[i];
     node?.classList.add('busy');
+    node?._parts?.forEach((p) => p.classList.add('busy'));
     const entry = { started: false, ctl: new AbortController() };
     entry.p = tts.synth(speakText(text), {
       voice: c.voice, steps: Number(el.steps.value), ...speechOf(c),
       signal: entry.ctl.signal, onStart: () => { entry.started = true; },
-    }).finally(() => node?.classList.remove('busy'));
+    }).finally(() => { node?.classList.remove('busy'); node?._parts?.forEach((p) => p.classList.remove('busy')); });
     entry.p.then(() => { entry.done = true; }, () => {});
     entry.p.catch(() => { if (audioCache.get(k) === entry) audioCache.delete(k); });
     audioCache.set(k, entry);
@@ -597,8 +598,13 @@ async function run(from) {
     const waited = performance.now() - t0;
     if (waited > 50) console.info(`[player] ${idx + 1}번째 문장 대기 ${(waited / 1000).toFixed(2)}s (끊김)`);
     // 쉼: 질문 뒤 생각할 시간 / 시의 연이 바뀔 때는 조금 더
-    await playPCM(pcm, seq[idx].q ? THINK_MS : GAP_MS + (seq[idx + 1]?.stanza ? (story.prose ? PARA_MS : STANZA_MS) : 0),
-      ageOf(castOf(seq[idx].who)).pitch);
+    const rate = ageOf(castOf(seq[idx].who)).pitch;
+    // 두 쪽에 걸친 문장은 읽는 도중에 다음 쪽으로 넘김
+    const turns = turnsOf(idx, pcm.length / tts.sampleRate / rate).map(({ at, page }) => setTimeout(() => {
+      if (my === runId && page >= 0 && page !== curPage) flip('fwd', () => showPage(page));
+    }, at * 1000));
+    await playPCM(pcm, seq[idx].q ? THINK_MS : GAP_MS + (seq[idx + 1]?.stanza ? (story.prose ? PARA_MS : STANZA_MS) : 0), rate);
+    turns.forEach(clearTimeout);
     if (my !== runId) return;
     idx += 1;
   }
@@ -894,7 +900,35 @@ function renderBook() {
     s.textContent = talk ? `“${shown(text)}”` : shown(text);
     para.append(s);
   });
+  // 쪽을 다시 나눌 때(화면 크기 바뀜) 원래대로 되돌릴 수 있게 문단마다 원래 내용을 기억
+  units.forEach((u) => { if (u.node) u.kids = [...u.node.childNodes]; });
   paginate(0);
+}
+// 문장 하나를 낱말 단위로 잘라 앞부분만 지금 쪽에 남김(cap 안에 들어가는 만큼). 뒷부분 조각(.part)을 돌려주고, 못 자르면 null.
+// 조각은 첫 조각(sents[i])의 _parts에 차례로 모아 둠 → 강조 표시·쪽 넘김에 씀. 원래 글은 _full에 보관
+function splitSentence(f, fits) {
+  const head = f._head || f;
+  if (head._full == null) head._full = head.textContent;
+  const text = f.textContent;
+  const toks = text.split(/(?<=\s)/);
+  if (toks.length < 4) return null; // 앞뒤 조각이 각각 두 낱말은 되어야 나눔
+  let lo = 2;
+  let hi = toks.length - 2;
+  let best = 0;
+  while (lo <= hi) {
+    const mid = (lo + hi) >> 1;
+    f.textContent = toks.slice(0, mid).join('');
+    if (fits()) { best = mid; lo = mid + 1; } else hi = mid - 1;
+  }
+  if (!best) { f.textContent = text; return null; }
+  f.textContent = toks.slice(0, best).join('').trimEnd();
+  const tail = f.cloneNode(false);
+  tail.classList.add('part');
+  tail.textContent = toks.slice(best).join('');
+  tail.onclick = head.onclick;
+  tail._head = head;
+  (head._parts ||= []).push(tail);
+  return tail;
 }
 // 한 화면에 한 쪽: 재생바 위까지 들어가는 만큼 문단을 담고 넘치면 다음 쪽으로.
 // 첫 쪽은 삽화와 제목이 있어 짧고, 둘째 쪽부터는 제목을 한 줄로 줄여 더 많이 담음. 질문 상자는 늘 새 쪽.
@@ -902,6 +936,9 @@ function paginate(keepIdx = 0) {
   const scrollY0 = window.scrollY;
   window.scrollTo(0, 0);
   el.book.replaceChildren();
+  // 지난번에 나눈 문단·문장을 원래대로(나눈 조각은 버림)
+  for (const n of sents) if (n._full != null) { n.textContent = n._full; n._full = null; n._parts = null; }
+  units.forEach((u) => { if (u.node && u.kids) u.node.replaceChildren(...u.kids); });
   pages = [];
   pageOf = [];
   const transportH = document.querySelector('.transport').offsetHeight;
@@ -921,13 +958,15 @@ function paginate(keepIdx = 0) {
     cap = Math.max(90, window.innerHeight - top - transportH - tailH);
   };
   newPage();
-  // 쪽 끝에서 문장 단위로 나눌 수 있는 문단: 원문 산문은 언제나,
-  // 해설은 앞 내용이 있는 쪽에서 남은 칸을 채울 때, 또는 혼자 있어도 단추를 밀어낼 만큼 길 때만
-  // (cap은 여유 40px을 둔 값이라, 혼자 있는 문단은 그 여유 안이면 통째로 둠 → 쪽 수가 괜히 늘지 않게),
-  // 질문 상자는 질문 단위로(남은 질문은 다음 쪽 상자로 이어짐). 인물 대사·시는 통째로
+  // 쪽 끝에서 나눌 수 있는 문단: 원문 산문은 언제나,
+  // 해설·인물 대사는 앞 내용이 있는 쪽에서 남은 칸을 채울 때, 또는 혼자 있어도 단추를 밀어낼 만큼 길 때만
+  // (cap은 여유 40px을 둔 값이라, 혼자 있는 문단은 그 여유 안이면 통째로 둠 → 쪽 수가 괜히 늘지 않게).
+  // 문장 단위로 먼저 나누고, 남은 칸에는 다음 문장 앞부분을 낱말 단위로 채움.
+  // 질문 상자는 질문 단위로(남은 질문은 다음 쪽 상자로 이어짐). 시는 통째로
   const splittable = (n) => n.classList.contains('prose') || n.classList.contains('ask')
-    || (n.tagName === 'P' && !n.classList.contains('talk') && !n.classList.contains('verse')
+    || (n.tagName === 'P' && !n.classList.contains('verse')
       && (!!n.previousElementSibling || pg.offsetHeight > cap + 24));
+  const fits = () => pg.offsetHeight <= cap;
   let afterCover = false;
   units.forEach((u) => {
     if (u.cover) { u.page = 0; afterCover = true; return; }
@@ -945,6 +984,17 @@ function paginate(keepIdx = 0) {
       const cont = node.cloneNode(false);
       cont.classList.add('cont');
       while (pg.offsetHeight > cap && node.childNodes.length) cont.prepend(node.lastChild);
+      while (cont.firstChild && cont.firstChild.nodeType === 3) cont.firstChild.remove(); // 앞 공백
+      // 남은 칸: 다음 문장 앞부분을 낱말 단위로 채움(질문 상자는 질문을 통째로)
+      const f = cont.firstElementChild;
+      if (node.tagName === 'P' && f?.classList.contains('sent')) {
+        const gap = node.querySelector('.sent') ? document.createTextNode(' ') : null;
+        if (gap) node.append(gap);
+        node.append(f);
+        const tail = splitSentence(f, fits);
+        if (tail) cont.prepend(tail);
+        else { gap?.remove(); cont.prepend(f); }
+      }
       if (!node.querySelector('.sent')) {
         if (pg.childElementCount === 1) {
           // 쪽에 이 문단뿐이면 통째로 옮겨도 소용없음 → 첫 문장은 이 쪽에 남김(빈 쪽이 생기지 않게)
@@ -962,7 +1012,6 @@ function paginate(keepIdx = 0) {
       newPage();
       pg.append(cont);
       node = cont;
-      if (pg.childElementCount === 1 && pg.offsetHeight > cap && cont.querySelectorAll('.sent').length === 1) break;
     }
     u.page = pages.length - 1;
   });
@@ -1023,7 +1072,23 @@ function flip(kind, update) {
 }
 
 function firstOfPage(n) {
-  return pageOf.indexOf(n);
+  const k = pageOf.indexOf(n);
+  if (k >= 0) return k;
+  // 이 쪽에 앞 쪽에서 이어진 문장 조각만 있으면 그 문장부터
+  for (let i = pageOf.length - 1; i >= 0; i--) if (pageOf[i] < n) return i;
+  return 0;
+}
+// 두 쪽에 걸친 문장: 읽는 동안 언제 다음 쪽으로 넘길지(글자 수 비율로 어림). [{ at: 초, page }]
+function turnsOf(i, sec) {
+  const s = sents[i];
+  if (!s?._parts) return [];
+  const total = s._full.length;
+  let acc = s.textContent.length;
+  return s._parts.map((p) => {
+    const r = { at: (sec * acc) / total, page: pages.indexOf(p.closest('.pg')) };
+    acc += p.textContent.length;
+    return r;
+  });
 }
 // 쪽 넘기기: 재생 중이면 그 쪽 첫 문장부터 읽고, 멈춰 있으면 다음 재생 위치만 옮김
 function turnPage(d) {
@@ -1102,7 +1167,10 @@ el.closeShelf.onclick = closeShelf;
 el.backdrop.onclick = closeShelf;
 
 function highlight(i) {
-  sents.forEach((s, k) => s.classList.toggle('now', k === i));
+  sents.forEach((s, k) => {
+    s.classList.toggle('now', k === i);
+    s._parts?.forEach((p) => p.classList.toggle('now', k === i));
+  });
   el.progress.textContent = `${i >= 0 ? i + 1 : 0} / ${seq.length}`;
   if (i < 0) return;
   if (pageOf[i] !== curPage) {
