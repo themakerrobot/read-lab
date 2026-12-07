@@ -152,26 +152,39 @@ const VOICE_LABEL_EN = {
 };
 
 // 삽화 배경별 꾸밈 그림과 위치(%)
-// 배경 그림: 배경마다 10장(art/bg/<bg>-01.svg ~ 10.svg). 책(연재면 연재 전체)과 배경으로 정해진 값을 골라서
-// 같은 책에서 같은 배경이면 언제 열어도 같은 그림이 나옴
+// 배경 그림: 배경마다 10장(art/bg/<bg>-01.svg ~ 10.svg).
+// 그림마다 어울리는 지역을 표시: k = 한국·동아시아(초가·한옥·논·대나무·연꽃·한국 궁궐), w = 서양·그 밖, n = 어디에나.
+// 이야기도 지역을 정해 어울리는 그림끼리만 돌림 → 쪽마다 그림이 바뀌어도 한 이야기 안에서 분위기가 이어짐.
 const ART_BG = new Set(['forest', 'field', 'sky', 'river', 'house', 'village', 'palace', 'night']);
-// 궁궐은 01~05가 한국·동아시아, 06~10이 서양 → 모음과 제목으로 고름
+const ART_TAGS = {
+  field: 'nnknwwnnnn', forest: 'nnnknnnnnn', sky: 'nnnnnnnnnn', river: 'nnnnnnknnn',
+  house: 'kkkkwwwwww', village: 'kkkwwwwwww', palace: 'kkkkkwwwww', night: 'nwnnnknwnn',
+};
 const EAST_SRC = new Set(['한국 전래동화', '고사성어', '속담 이야기', '우리 고전', '근대 소설', '근대 수필', '고전 산문', '고전 수필',
   '삼국사기·삼국유사', '삼국지', '초한지', '조선왕조실록']);
-const EAST_RE = /서울|경주|수원|교토|오사카|베이징|시안|세종|장영실|허준|논어|한글|한양|네모 떡/;
+const KR_RE = /서울|경주|부산|제주|인천|수원|전주|안동|강릉|세종|장영실|허준|한글|한양/;
+const EA_RE = /도쿄|교토|오사카|삿포로|베이징|상하이|시안|타이베이|홍콩|논어|네모 떡/; // 한국 밖 동아시아: 궁궐만 동아시아 그림
 function hashOf(str) {
   let h = 7;
   for (const c of str) h = (h * 31 + c.charCodeAt(0)) >>> 0;
   return h;
 }
 const INDEX_BY_ID = new Map(INDEX.map((s) => [s.id, s]));
-// 영어 모드에서도 같은 그림이 나오게 색인의 원래(한국어) 정보로 고름. 직접 만든 이야기는 id로.
-function artOf(scene, id) {
+// 이 이야기·배경에서 쓸 그림 번호 목록(0~9)
+function artPool(bg, meta) {
+  const tags = ART_TAGS[bg];
+  const region = EAST_SRC.has(meta.source) || KR_RE.test(meta.title || '') ? 'k' : EA_RE.test(meta.title || '') ? 'ea' : 'w';
+  const ok = region === 'k' ? 'kn' : region === 'w' ? 'wn' : bg === 'palace' ? 'k' : 'n';
+  const pool = [...tags].map((c, i) => (ok.includes(c) ? i : -1)).filter((i) => i >= 0);
+  return pool.length ? pool : [...tags].map((_, i) => i);
+}
+// page 0(표지)은 책(연재면 연재 전체)과 배경으로 정해진 그림, 본문 쪽은 같은 목록에서 차례로 다음 그림.
+// 영어 모드에서도 같게 나오도록 색인의 원래(한국어) 정보로 고름. 직접 만든 이야기는 id로.
+function artOf(scene, id, page = 0) {
   const meta = INDEX_BY_ID.get(id) || { id };
   const bg = ART_BG.has(scene?.bg) ? scene.bg : 'field';
-  const key = `${meta.sr || meta.id}|${bg}`;
-  let n = hashOf(key) % 10;
-  if (bg === 'palace') n = (hashOf(key) % 5) + (EAST_SRC.has(meta.source) || EAST_RE.test(meta.title || '') ? 0 : 5);
+  const pool = artPool(bg, meta);
+  const n = pool[(hashOf(`${meta.sr || meta.id}|${bg}`) + page) % pool.length];
   return `art/bg/${bg}-${String(n + 1).padStart(2, '0')}.svg`;
 }
 const ITEM_X = { 1: [50], 2: [30, 70], 3: [20, 50, 80], 4: [14, 38, 62, 86] };
@@ -952,9 +965,11 @@ function showPage(n) {
   pages.forEach((p, k) => { p.hidden = k !== curPage; });
   el.page.classList.toggle('compact', curPage > 0);
   el.page.classList.toggle('cover-page', curPage === 0);
-  // 본문 쪽의 그림 띠: 쪽이 넘어갈수록 그림을 왼쪽에서 오른쪽으로 천천히 훑어봄(카메라가 따라가듯)
-  const f = pages.length > 2 ? (curPage - 1) / (pages.length - 2) : 0.5;
-  el.scene.style.setProperty('--pan', `${(Math.max(0, f) * 100).toFixed(1)}%`);
+  // 쪽마다 그림: 표지는 정해진 그림, 본문 쪽은 같은 배경·같은 지역의 다른 그림을 차례로. 다음 쪽 그림은 미리 받아 둠
+  if (story && !story.image) {
+    el.scene.style.setProperty('--art', `url("${artOf(story.scene, story.id, curPage)}")`);
+    if (curPage + 1 < pages.length) new Image().src = artOf(story.scene, story.id, curPage + 1);
+  }
   el.pgNum.textContent = curPage === 0 ? t('cover') : t('page', curPage, pages.length - 1);
   el.pgPrev.disabled = curPage === 0;
   el.pgNext.disabled = curPage === pages.length - 1;

@@ -190,13 +190,12 @@ button { cursor: pointer; }
 
 /* 둘째 쪽부터: 삽화를 숨기고 제목을 한 줄로 */
 .page.compact .source { display: none; }
-/* 둘째 쪽부터: 같은 배경 그림을 위쪽에 낮은 띠로(인물 이모지는 빼고). 화면이 낮으면 띠도 숨김 */
+/* 둘째 쪽부터: 쪽마다 다른 배경 그림을 위쪽에 낮은 띠로(인물 이모지는 작게). 화면이 낮으면 띠도 숨김 */
 .page.compact .scene {
   flex: 1 1 100%; max-width: none; aspect-ratio: auto; height: clamp(56px, 12vh, 104px); max-height: none;
-  border-radius: 14px; background-size: 140% auto; background-position: var(--pan, 50%) 58%;
-  transition: background-position 1.2s ease;
+  border-radius: 14px; background-position: center 58%;
 }
-.page.compact .scene .item { display: none; }
+.page.compact .scene .item { bottom: 6%; font-size: clamp(1.5rem, 6vh, 3rem); }
 @media (max-height: 640px) { .page.compact .scene { display: none; } }
 .page.compact .page-head { margin-bottom: 10px; }
 .page.compact .head-text { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 2px 14px; }

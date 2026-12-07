@@ -25,7 +25,7 @@
 | `stories/index.js`(색인) | Pages | 약 300KB, 처음에 이것만 받음 |
 | 이야기 본문 `stories/*.js` | Pages | 열 때 그 파일 하나만 받음 |
 | 글꼴 `vendor/fonts/` (`Noto Sans KR`, `Jua`) | Pages | `unicode-range` 조각, 쓰인 글자 조각만 받음 |
-| 배경 그림 `art/bg/*.svg` | Pages | 배경 8종 × 10장, 모두 약 450KB. 연 이야기의 1장(2~6KB)만 받음 |
+| 배경 그림 `art/bg/*.svg` | Pages | 배경 8종 × 10장, 모두 약 450KB. 연 이야기에서 보는 쪽의 그림(장당 2~6KB)만 받음 |
 | 배경음악 `bgm.js` | Pages | 음원 파일 없음. Web Audio로 직접 연주(약 15KB 코드) |
 | onnxruntime-web 1.22.0 | jsDelivr 먼저 → 실패 시 `vendor/ort/` | wasm 약 21.9MB. 서비스 워커가 기기에 보관 |
 | 음성 모델 `.onnx` | Hugging Face | Pages 사용량 없음 |
@@ -40,7 +40,7 @@
 - `app.js` — 화면·재생 로직, 한/영 문구(`app` 키가 제목)
 - `tts.js` / `tts-worker.js` / `tts-client.js` — 음성 엔진(onnxruntime-web, WebGPU/WASM)
 - `bgm.js` — 배경음악(배경 8종 × 3곡, 무작위로 돌림, 목소리 나올 때 줄임). 기본 꺼짐
-- `art/bg/` — 배경 그림 SVG(`<bg>-01~10`). 책(연재는 연재 전체)과 배경으로 정해진 값을 골라 같은 책·같은 배경이면 같은 그림. `palace` 01~05는 한국·동아시아, 06~10은 서양(`app.js` `EAST_SRC`, `EAST_RE`로 고름)
+- `art/bg/` — 배경 그림 SVG(`<bg>-01~10`). 책(연재는 연재 전체)과 배경으로 시작 그림을 정하고 쪽마다 다음 그림으로 넘어감(같은 책·같은 쪽이면 언제나 같은 그림). 그림마다 지역 표시(`app.js` `ART_TAGS`: k 한국·동아시아, w 서양, n 어디나)가 있고, 이야기 지역(`EAST_SRC`, `KR_RE`, `EA_RE`)에 맞는 그림만 씀
 - `coi-sw.js` — 교차 출처 격리 서비스 워커
 - `stories/` — 이야기 데이터(`files.js` 목록, `index.js` 색인, `en/` 영어 원고)
 - `stories.js` — 전체 이야기 묶음(검사 도구·색인 만들기용, 앱은 안 씀)
