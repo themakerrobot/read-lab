@@ -202,6 +202,14 @@ button { cursor: pointer; }
 .page.compact .title { font-size: 1.3rem; margin: 0; }
 .page.compact .legend { font-size: 0.95rem; }
 .page.compact .voices { margin: 0; }
+/* 좁은 화면: 본문 쪽에서는 인물 줄·목소리 바꾸기를 접고(표지 쪽엔 그대로, 인물은 글씨 색으로 구분됨) 제목은 한 줄로, 그림 띠는 낮게 → 본문 칸을 넓힘 */
+@media (max-width: 600px) {
+  .page.compact .legend, .page.compact .voices { display: none; }
+  .page.compact .head-text { flex-wrap: nowrap; }
+  .page.compact .title { max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .page.compact .scene { height: clamp(52px, 10vh, 80px); }
+  .page.compact .page-head { margin-bottom: 8px; }
+}
 
 .book { max-width: 34em; margin: 0 auto; font-size: clamp(1.3rem, 2.6vw, 1.6rem); line-height: 1.9; font-weight: 500; letter-spacing: -0.01em; }
 .book .pg { animation: turn 0.3s ease; }
