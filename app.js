@@ -952,6 +952,9 @@ function showPage(n) {
   pages.forEach((p, k) => { p.hidden = k !== curPage; });
   el.page.classList.toggle('compact', curPage > 0);
   el.page.classList.toggle('cover-page', curPage === 0);
+  // 본문 쪽의 그림 띠: 쪽이 넘어갈수록 그림을 왼쪽에서 오른쪽으로 천천히 훑어봄(카메라가 따라가듯)
+  const f = pages.length > 2 ? (curPage - 1) / (pages.length - 2) : 0.5;
+  el.scene.style.setProperty('--pan', `${(Math.max(0, f) * 100).toFixed(1)}%`);
   el.pgNum.textContent = curPage === 0 ? t('cover') : t('page', curPage, pages.length - 1);
   el.pgPrev.disabled = curPage === 0;
   el.pgNext.disabled = curPage === pages.length - 1;
