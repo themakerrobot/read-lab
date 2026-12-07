@@ -178,6 +178,10 @@ const tts = await createTTS();
 // 저장 공간이 부족해도 브라우저가 모델 캐시를 지우지 않도록 영구 저장 요청(워커에서는 못 함)
 try { navigator.storage?.persist?.(); } catch (_) { /* unsupported */ }
 let ready = false;
+// 음성 엔진 상태 글씨: 언어를 바꾸거나 화면 글자를 다시 그려도 지금 상태(불러오는 중·준비 완료·실패)가 유지되게 따로 기억
+let engineState = 'loading'; // 'loading' | 'ready' | 'fail'
+let engineErr = '';
+let statusMsg = ''; // 엔진이 보낸 마지막 진행 문구(한국어)
 let lang = loadLang();
 let age = loadAge();
 let stories = storiesFor(lang);
@@ -1497,9 +1501,15 @@ window.addEventListener('resize', () => {
   if (!library.hidden) measureLibTop();
 });
 // 한국어 ↔ 영문(학습용) 모드 바꾸기: 상단과 표지의 버튼
+function renderEngine() {
+  if (engineState === 'ready') el.engine.textContent = t('ready', tts.backend, tts.source);
+  else if (engineState === 'fail') el.engine.textContent = /모델을 찾지 못했어요/.test(engineErr) ? t('loadFail') : t('loadFailMsg', engineErr);
+  else el.engine.textContent = !statusMsg ? t('loading') : isEn() ? enStatus(statusMsg) : statusMsg;
+}
 function renderLang() {
   document.documentElement.lang = lang;
   applyUI();
+  renderEngine();
   $('langBtn').setAttribute('aria-pressed', String(isEn()));
   el.openEditor.hidden = isEn(); // 내 이야기는 한국어 모드에서만
   const hasEn = HAS_EN; // 영어 원고가 없으면 버튼을 숨김
@@ -1536,7 +1546,6 @@ function switchShelf() {
   renderCover();
   if (!library.hidden) renderLibrary();
   renderPlaylist();
-  if (ready) el.engine.textContent = t('ready', tts.backend, tts.source);
 }
 $('langBtn').onclick = () => setLang(isEn() ? 'ko' : 'en');
 $('coverLang').onclick = () => setLang(isEn() ? 'ko' : 'en');
@@ -1555,7 +1564,6 @@ selectStory((loadLast() || { id: stories[0].id }).id, -1, { anim: false });
 showCover();
 // 상태 문구: 받는 중 진행률은 조각마다 오므로 0.25초에 한 번만 화면에 반영(버벅임 방지)
 let statusTimer = 0;
-let statusMsg = '';
 let lastStep = '';
 // 음성 엔진이 보내는 진행 문구(한국어)를 영문 모드에서는 영어로
 function enStatus(m) {
@@ -1570,14 +1578,15 @@ function setStatus(msg) {
   const step = msg.replace(/[\d.]+ ?\/? ?[\d.]* ?MB/g, '').trim();
   if (step !== lastStep) { lastStep = step; note('▶', [step]); }
   if (statusTimer) return;
-  statusTimer = setTimeout(() => { statusTimer = 0; el.engine.textContent = isEn() ? enStatus(statusMsg) : statusMsg; }, 250);
+  statusTimer = setTimeout(() => { statusTimer = 0; renderEngine(); }, 250);
 }
 tts.load(setStatus)
   .then(async () => {
     if (story) await tts.style(castOf(seq[0].who).voice);
     ready = true;
     clearTimeout(statusTimer); statusTimer = 0;
-    el.engine.textContent = t('ready', tts.backend, tts.source);
+    engineState = 'ready';
+    renderEngine();
     note('▶', [`${el.engine.textContent}${tts.inWorker ? ' · 워커' : ' · 화면 스레드'}`]);
     // WebGPU가 없어 CPU(WASM)로 도는 기기는 합성이 느리므로 품질 기본값을 '빠르게'로
     if (tts.backend === 'WASM') el.steps.value = '5';
@@ -1590,9 +1599,9 @@ tts.load(setStatus)
   .catch((e) => {
     console.error(e);
     clearTimeout(statusTimer); statusTimer = 0;
-    el.engine.textContent = /모델을 찾지 못했어요/.test(e.message)
-      ? t('loadFail')
-      : t('loadFailMsg', e.message);
+    engineState = 'fail';
+    engineErr = e.message;
+    renderEngine();
     el.engine.title = e.message;
     el.engine.classList.add('has-detail');
   });
