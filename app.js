@@ -99,6 +99,8 @@ const UI = {
     engMInt8: '8비트 (가벼움, 약 177MB)',
     engHint: 'PC에서만 바꿀 수 있습니다. 32비트는 원본과 같은 음질이고 WebGPU(안 되면 CPU)로, 8비트는 가볍고 CPU로 돕니다. 바꾸면 모델을 새로 받고 페이지를 다시 불러옵니다.',
     engApply: '적용', engClear: '받은 모델 지우기', engClearAsk: '이 기기에 받아 둔 음성 모델을 지울까요? 다음에 열 때 다시 받습니다.',
+    library: '📚 책장으로 보기', libTitle: '책장', libCover: '← 표지', libRead: '📖 읽기', libPutBack: '책장에 꽂기',
+    libMore: (n) => `모두 보기 · ${n}권`, libLess: '접기', libBooks: (n) => `${n}권`, libJump: '모음 바로 가기',
   },
   en: {
     shelf: '📚 Stories', kids: 'Kids', teens: 'Teens', app: 'Read Lab', toCover: 'Back to the cover', ai: '🤖 AI Voice', aiTitle: 'About the AI voice',
@@ -124,6 +126,8 @@ const UI = {
     engMInt8: '8-bit (light, ~177 MB)',
     engHint: 'Available on computers only. 32-bit sounds the same as the original and runs on WebGPU (or the CPU if WebGPU is unavailable); 8-bit is lighter and runs on the CPU. Changing this downloads the model again and reloads the page.',
     engApply: 'Apply', engClear: 'Delete saved models', engClearAsk: 'Delete the voice model saved on this device? It will download again next time.',
+    library: '📚 Bookshelf', libTitle: 'Bookshelf', libCover: '← Cover', libRead: '📖 Read', libPutBack: 'Put it back',
+    libMore: (n) => `Show all · ${n}`, libLess: 'Show less', libBooks: (n) => `${n} books`, libJump: 'Jump to a shelf',
   },
 };
 // 모음 이름(영문 모드)
@@ -612,6 +616,10 @@ function listItems() {
     return base.filter((s) => [s.title, s.koTitle, s.author, s.source, srcLabel(s.source)]
       .some((v) => v && v.toLowerCase().includes(q)));
   }
+  return groupSeries(base);
+}
+// 연재(같은 sr)는 한 묶음 { group, sr, eps } 으로. 한 화뿐인 묶음은 그냥 한 편으로
+function groupSeries(base) {
   const out = [];
   const seen = new Map();
   for (const s of base) {
@@ -620,7 +628,6 @@ function listItems() {
     if (!g) { g = { group: true, sr: s.sr, eps: [] }; seen.set(s.sr, g); out.push(g); }
     g.eps.push(s);
   }
-  // 한 화뿐인 묶음은 그냥 한 칸으로
   return out.map((x) => (x.group && x.eps.length === 1 ? x.eps[0] : x));
 }
 function storyRow(s, label) {
@@ -1167,7 +1174,7 @@ el.steps.onchange = () => {
   else { cancelPending(); warmup(idx); }
 };
 document.addEventListener('keydown', (e) => {
-  if (!cover.hidden) return; // 표지가 떠 있으면 재생 키 무시
+  if (!cover.hidden || !library.hidden) return; // 표지·책장이 떠 있으면 재생 키 무시
   if (e.code === 'Escape') closeShelf();
   if (e.target.closest('input, textarea, select, dialog, summary')) return;
   if (e.code === 'Space') { e.preventDefault(); el.play.click(); }
@@ -1222,11 +1229,273 @@ async function openBook(id, at = 0) {
   cover.classList.add('opening');
   setTimeout(() => { cover.hidden = true; cover.classList.remove('opening'); }, 900);
 }
+$('coverLib').onclick = () => { ensureCtx(); showLibrary(); };
 $('coverOpen').onclick = () => {
   srcFilter = 'all';
   try { localStorage.setItem(FILTER_KEY, 'all'); } catch (_) { /* ignore */ }
   openBook(stories[0].id, 0);
 };
+
+/* ---------- 책장으로 보기 ---------- */
+// 모음마다 책장 한 칸. 연재는 두꺼운 책 한 권. 책을 누르면 책등이 앞으로 빠져나와 돌면서 앞표지가 보이고,
+// "읽기"를 누르면 그 이야기를 펼침. 🏠 를 누르면 책장으로 돌아옴.
+const library = $('library');
+const stage = $('libStage');
+const pullBook = $('libBook');
+let fromLibrary = false;
+let pulled = null; // { item, spine, d, eps, pick }
+const hashOf = (str) => [...str].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+const colorOfSource = (src) => COVER_COLORS[Math.max(0, sources().indexOf(src)) % COVER_COLORS.length];
+// 같은 모음 안에서도 책마다 색을 조금씩 다르게(밝게·어둡게)
+function bookColor(src, key) {
+  const c = colorOfSource(src);
+  const tone = hashOf(key) % 4;
+  return tone === 0 ? c : tone === 1 ? `color-mix(in srgb, ${c} 82%, black)` : tone === 2 ? `color-mix(in srgb, ${c} 80%, white)` : `color-mix(in srgb, ${c} 68%, black)`;
+}
+const bookTitle = (x) => (x.group ? seriesTitle(x.eps[0]) : x.title);
+const bookKey = (x) => (x.group ? x.sr : x.id);
+function spineOf(x) {
+  const first = x.group ? x.eps[0] : x;
+  const title = bookTitle(x);
+  const b = document.createElement('button');
+  // 책등 모양 4가지(금박 띠·가죽 마디·이름표·덧천), 영어 제목은 옆으로 눕혀 씀
+  const latin = !/[가-힣]/.test(title);
+  b.className = `spine st${hashOf(`${bookKey(x)}#`) % 4}${latin ? ' latin' : ''}`;
+  const mins = x.group ? 0 : minutesOf(x);
+  const w = x.group ? 52 + Math.min(x.eps.length, 24) * 1.2 : 38 + Math.min(mins, 8) * 2;
+  const h = 158 + (hashOf(bookKey(x)) % 5) * 8;
+  // 제목이 한 줄에 들어가도록 글자 크기를 정하고, 그래도 길면 말줄임
+  const len = Math.max(1, [...title].length);
+  const room = h - 28 - 26 - (x.group ? 20 : 0);
+  const fs = Math.max(11, Math.min(17, room / (len * (latin ? 0.55 : 1.04))));
+  b.style.cssText = `--sw:${w}px;--sh:${h}px;--bc:${bookColor(first.source, bookKey(x))};--fs:${fs.toFixed(1)}px`;
+  const em = Object.assign(document.createElement('span'), { className: 'sp-emoji', textContent: first.emoji || '📖' });
+  em.setAttribute('aria-hidden', 'true');
+  const tt = Object.assign(document.createElement('span'), { className: 'sp-title', textContent: title });
+  b.append(em, tt);
+  if (x.group) b.append(Object.assign(document.createElement('span'), { className: 'sp-eps', textContent: t('episodes', x.eps.length) }));
+  b.setAttribute('aria-label', x.group ? `${title}, ${t('episodes', x.eps.length)}` : title);
+  b.title = title;
+  b.setAttribute('aria-current', String(x.group ? x.eps.some((e) => e.id === story?.id) : x.id === story?.id));
+  b.onclick = () => pullOut(x, b);
+  return b;
+}
+function renderLibrary() {
+  const jump = $('libJump');
+  jump.replaceChildren();
+  const shelves = sources().map((src, i) => {
+    const list = stories.filter((s) => s.source === src);
+    const items = groupSeries(list);
+    const sec = document.createElement('section');
+    sec.className = 'lib-shelf';
+    sec.id = `libShelf${i}`;
+    sec.style.setProperty('--cv', colorOfSource(src));
+    const chip = Object.assign(document.createElement('button'), { textContent: srcLabel(src) });
+    chip.style.setProperty('--cv', colorOfSource(src));
+    chip.dataset.target = sec.id;
+    chip.onclick = () => sec.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'start' });
+    jump.append(chip);
+    const sign = document.createElement('h3');
+    sign.className = 'lib-sign';
+    sign.append(srcLabel(src), Object.assign(document.createElement('small'), { textContent: t('libBooks', list.length) }));
+    const books = document.createElement('div');
+    books.className = 'lib-books collapsed';
+    books.append(...items.map(spineOf));
+    const box = Object.assign(document.createElement('div'), { className: 'lib-case' });
+    box.append(books);
+    const more = Object.assign(document.createElement('button'), { className: 'lib-more', hidden: true });
+    more.setAttribute('aria-expanded', 'false');
+    more.onclick = () => {
+      const closed = books.classList.toggle('collapsed');
+      more.textContent = closed ? t('libMore', items.length) : t('libLess');
+      more.setAttribute('aria-expanded', String(!closed));
+      if (closed) sec.scrollIntoView({ block: 'nearest' });
+    };
+    more.textContent = t('libMore', items.length);
+    sec.append(sign, box, more);
+    return sec;
+  });
+  $('libShelves').replaceChildren(...shelves);
+  // 두 줄을 넘는 책장만 "모두 보기" 단추(그린 뒤에 높이를 재야 알 수 있음)
+  requestAnimationFrame(() => {
+    for (const sec of $('libShelves').children) {
+      const books = sec.querySelector('.lib-books');
+      const fits = books.scrollHeight <= books.clientHeight + 2;
+      sec.querySelector('.lib-more').hidden = fits;
+      sec.querySelector('.lib-case').classList.toggle('whole', fits);
+    }
+    measureLibTop();
+    markJump();
+  });
+}
+// 위쪽 막대 높이(바로 가기로 옮길 때 가리지 않게)
+function measureLibTop() {
+  library.style.setProperty('--top-h', `${library.querySelector('.lib-top').offsetHeight}px`);
+}
+// 지금 보이는 책장의 바로 가기 단추를 표시
+function markJump() {
+  if (library.hidden) return;
+  const top = library.querySelector('.lib-top').offsetHeight + 24;
+  let cur = null;
+  for (const sec of $('libShelves').children) {
+    if (sec.getBoundingClientRect().top <= top) cur = sec.id;
+    else break;
+  }
+  cur = cur || $('libShelves').firstElementChild?.id;
+  const jump = $('libJump');
+  for (const b of jump.children) {
+    const on = b.dataset.target === cur;
+    if (on && b.getAttribute('aria-current') !== 'true') {
+      jump.scrollTo({ left: b.offsetLeft - jump.clientWidth / 2 + b.offsetWidth / 2, behavior: reduceMotion() ? 'auto' : 'smooth' });
+    }
+    b.setAttribute('aria-current', String(on));
+  }
+}
+let jumpTick = 0;
+library.addEventListener('scroll', () => {
+  if (jumpTick) return;
+  jumpTick = requestAnimationFrame(() => { jumpTick = 0; markJump(); });
+}, { passive: true });
+function showLibrary() {
+  pause();
+  closeShelf();
+  renderLang();
+  renderLibrary();
+  library.hidden = false;
+  fromLibrary = true;
+  // 방금 읽던 책이 보이게
+  requestAnimationFrame(() => {
+    const cur = library.querySelector('.spine[aria-current="true"]');
+    if (cur) {
+      cur.closest('.lib-books')?.classList.remove('collapsed');
+      const more = cur.closest('.lib-shelf')?.querySelector('.lib-more');
+      if (more) { more.textContent = t('libLess'); more.setAttribute('aria-expanded', 'true'); }
+      cur.scrollIntoView({ block: 'center' });
+    }
+  });
+}
+function hideLibrary() {
+  library.hidden = true;
+}
+// 꺼낸 책 크기와 위치
+function bookSize() {
+  const w = Math.round(Math.min(300, window.innerWidth * 0.62, (window.innerHeight - 260) / 1.36));
+  return { w: Math.max(150, w), h: Math.round(Math.max(150, w) * 1.36) };
+}
+const END_TILT = -12; // 꺼낸 책을 살짝 돌려 종이 옆면이 보이게
+const tf = (x, y, s, ry) => `translate(${x}px, ${y}px) scale(${s}) rotateY(${ry}deg)`;
+function spineTransform(spine, w, h, d) {
+  const r = spine.getBoundingClientRect();
+  const s = r.height / h;
+  return { start: tf(r.left + r.width / 2 - w / 2, r.top + r.height / 2 - h / 2, s, 90), s, cx: r.left + r.width / 2, cy: r.top + r.height / 2 };
+}
+function pullOut(x, spine) {
+  if (pulled) return;
+  const first = x.group ? x.eps[0] : x;
+  const { w, h } = bookSize();
+  // 책등 두께가 화면의 책등 폭과 같아 보이도록 깊이를 정함
+  const r = spine.getBoundingClientRect();
+  const d = Math.max(16, (r.width * h) / r.height);
+  stage.style.setProperty('--w', `${w}px`);
+  stage.style.setProperty('--h', `${h}px`);
+  pullBook.style.setProperty('--d', `${d}px`);
+  pullBook.style.setProperty('--bc', spine.style.getPropertyValue('--bc'));
+  pullBook.querySelector('.pb-scene').textContent = (first.scene?.items || [first.emoji || '📖']).join('');
+  pullBook.querySelector('.pb-title').textContent = bookTitle(x);
+  pullBook.querySelector('.pb-src').textContent = srcLabel(first.source);
+  pullBook.querySelector('.pb-spine').replaceChildren(...[...spine.childNodes].map((n) => n.cloneNode(true)));
+  pullBook.querySelector('.pb-spine').className = `pb-face pb-spine ${spine.className.replace(/\bout\b/, '')}`;
+  pullBook.querySelector('.pb-spine').style.cssText = spine.style.cssText;
+  // 정보: 제목, 모음·길이, 연재면 화 고르기
+  const lastId = loadLast()?.id;
+  const eps = x.group ? x.eps : [x];
+  let pick = eps.find((e) => e.id === story?.id) || eps.find((e) => e.id === lastId) || eps[0];
+  $('libInfoTitle').textContent = bookTitle(x);
+  const mins = eps.reduce((a, e) => a + minutesOf(e), 0);
+  $('libInfoMeta').textContent = [srcLabel(first.source), authorOf(first), x.group ? t('episodes', eps.length) : '', t('minutes', mins)].filter(Boolean).join(' · ');
+  const epBox = $('libEps');
+  epBox.replaceChildren();
+  if (x.group) {
+    const mark = () => { for (const b of epBox.children) b.setAttribute('aria-pressed', String(b.dataset.id === pick.id)); };
+    epBox.append(...eps.map((e) => {
+      const b = document.createElement('button');
+      b.dataset.id = e.id;
+      b.textContent = t('epLabel', e.ep);
+      b.onclick = () => { pick = e; pulled.pick = e; mark(); };
+      return b;
+    }));
+    mark();
+  }
+  pulled = { x, spine, d, pick };
+  stage.hidden = false;
+  stage.classList.remove('shown');
+  // 자리(slot)를 잡은 뒤 그 위치로 날아감
+  const slot = $('libSlot').getBoundingClientRect();
+  const end = tf(slot.left, slot.top, 1, END_TILT);
+  const st = spineTransform(spine, w, h, d);
+  spine.classList.add('out');
+  if (reduceMotion()) {
+    pullBook.style.transform = end;
+    stage.classList.add('shown');
+  } else {
+    const mid = tf(st.cx - w / 2, st.cy - h / 2 + 18, st.s * 1.25, 90);
+    pullBook.style.transform = end;
+    pullBook.animate([{ transform: st.start }, { transform: mid, offset: 0.3 }, { transform: end }],
+      { duration: 850, easing: 'cubic-bezier(.3,.7,.3,1)' }).finished
+      .then(() => stage.classList.add('shown'), () => stage.classList.add('shown'));
+  }
+  $('libRead').focus({ preventScroll: true });
+}
+async function putBack() {
+  if (!pulled) return;
+  const { spine } = pulled;
+  const { w, h } = bookSize();
+  stage.classList.remove('shown');
+  if (!reduceMotion() && spine.isConnected) {
+    const st = spineTransform(spine, w, h, pulled.d);
+    const now = pullBook.style.transform;
+    await pullBook.animate([{ transform: now }, { transform: st.start }],
+      { duration: 600, easing: 'cubic-bezier(.5,0,.6,1)' }).finished.catch(() => {});
+  }
+  spine.classList.remove('out');
+  stage.hidden = true;
+  pulled = null;
+  spine.focus({ preventScroll: true });
+}
+async function readPulled() {
+  if (!pulled) return;
+  const e = pulled.pick || (pulled.x.group ? pulled.x.eps[0] : pulled.x);
+  srcFilter = e.source;
+  try { localStorage.setItem(FILTER_KEY, e.source); } catch (_) { /* ignore */ }
+  ensureCtx();
+  if (!(await selectStory(e.id, -1, { anim: false }))) return;
+  const done = () => {
+    pulled?.spine.classList.remove('out');
+    pulled = null;
+    stage.hidden = true;
+    stage.classList.remove('shown');
+    hideLibrary();
+    cover.hidden = true;
+  };
+  if (reduceMotion()) { done(); return; }
+  // 앞표지가 펼쳐지듯 커지며 사라짐
+  const now = pullBook.style.transform;
+  pullBook.animate([{ transform: now, opacity: 1 }, { transform: `${now} scale(1.6)`, opacity: 0 }],
+    { duration: 450, easing: 'ease-in' }).finished.then(done, done);
+}
+$('libRead').onclick = readPulled;
+$('libPutBack').onclick = putBack;
+$('libClose').onclick = putBack;
+stage.addEventListener('click', (e) => { if (e.target === stage || e.target.classList.contains('lib-stage-inner')) putBack(); });
+$('libHome').onclick = () => { fromLibrary = false; hideLibrary(); showCover(); };
+document.addEventListener('keydown', (e) => {
+  if (library.hidden) return;
+  if (e.code === 'Escape') { e.preventDefault(); if (pulled) putBack(); else $('libHome').click(); }
+});
+window.addEventListener('resize', () => {
+  if (pulled) putBack();
+  if (!library.hidden) measureLibTop();
+});
 // 한국어 ↔ 영문(학습용) 모드 바꾸기: 상단과 표지의 버튼
 function renderLang() {
   document.documentElement.lang = lang;
@@ -1236,6 +1505,7 @@ function renderLang() {
   const hasEn = HAS_EN; // 영어 원고가 없으면 버튼을 숨김
   $('langBtn').hidden = !hasEn;
   $('coverLang').hidden = !hasEn;
+  $('libLang').hidden = !hasEn;
   // 어린이/청소년 고르기: 청소년 영어 원고가 없으면 영문 모드에서는 숨김
   for (const box of document.querySelectorAll('.age-tabs')) {
     box.hidden = isEn() && !HAS_TEEN_EN;
@@ -1264,16 +1534,18 @@ function switchShelf() {
   story = null;
   selectStory((loadLast() || { id: stories[0].id }).id, -1, { anim: false });
   renderCover();
+  if (!library.hidden) renderLibrary();
   renderPlaylist();
   if (ready) el.engine.textContent = t('ready', tts.backend, tts.source);
 }
 $('langBtn').onclick = () => setLang(isEn() ? 'ko' : 'en');
 $('coverLang').onclick = () => setLang(isEn() ? 'ko' : 'en');
+$('libLang').onclick = () => setLang(isEn() ? 'ko' : 'en');
 for (const b of document.querySelectorAll('.age-tabs button')) b.onclick = () => setAge(b.dataset.age);
 renderLang();
-$('homeBtn').onclick = showCover;
-$('homeTitle').onclick = showCover;
-$('homeTitle').onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); showCover(); } };
+$('homeBtn').onclick = () => (fromLibrary ? showLibrary() : showCover());
+$('homeTitle').onclick = () => { fromLibrary = false; showCover(); };
+$('homeTitle').onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fromLibrary = false; showCover(); } };
 // 엔진 상태를 표지에도 보여 줌
 new MutationObserver(() => { $('coverEngine').textContent = el.engine.textContent; })
   .observe(el.engine, { childList: true, characterData: true, subtree: true });

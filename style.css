@@ -410,3 +410,273 @@ button { cursor: pointer; }
   .transport { padding-top: 6px; padding-bottom: calc(6px + env(safe-area-inset-bottom, 0px)); }
   .tbtn.play { width: 44px; height: 44px; }
 }
+
+/* ================= 책장으로 보기 ================= */
+/* 모음마다 책장 한 칸. 선반 한 줄 높이(--row)가 같아서 판자 무늬(배경)와 책 줄이 맞음.
+   나뭇결·천 질감은 그림 파일 없이 SVG 잡음(feTurbulence)으로 그림 */
+.cover .lib-open-btn { background: #5a3a1e; color: #fffdf8; font-size: 1.25rem; }
+.library {
+  --row: 214px; --plank: 16px; --top-h: 120px;
+  --wood: #8a5a32; --wood-light: #b27a46; --wood-dark: #4f3018; --wall: #2f1f11;
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='250'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.005 0.32' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.16 0 0 0 0 0.08 0 0 0 0 0.02 1.8 0 0 0 -0.62'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+  --grain-v: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='250' height='1200'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.32 0.005' numOctaves='3' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.16 0 0 0 0 0.08 0 0 0 0 0.02 1.8 0 0 0 -0.62'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+  --cloth: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='c'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' seed='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.55 0.34'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23c)'/%3E%3C/svg%3E");
+  position: fixed; inset: 0; z-index: 61; overflow-y: auto; overscroll-behavior: contain;
+  color: #2a2f3d; padding: 0 clamp(10px, 3vw, 32px) 48px;
+  /* 방 벽: 옅은 줄무늬 벽지 + 가장자리 그늘 */
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 244, 220, 0.7), transparent 60%),
+    repeating-linear-gradient(90deg, rgba(120, 90, 50, 0.05) 0 2px, transparent 2px 26px),
+    #eadcc2;
+  background-attachment: fixed;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .library {
+    color: #ece8df;
+    background: radial-gradient(ellipse at 50% 0%, rgba(255, 200, 120, 0.08), transparent 60%),
+      repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.025) 0 2px, transparent 2px 26px), #1b1814;
+    background-attachment: fixed;
+  }
+}
+
+/* 위쪽 막대: 표지로 · 제목 · 어린이/청소년 · 언어, 그 아래 모음 바로 가기 */
+.lib-top {
+  position: sticky; top: 0; z-index: 3; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px;
+  margin: 0 calc(-1 * clamp(10px, 3vw, 32px)); padding: 10px clamp(10px, 3vw, 32px) 8px;
+  background: rgba(234, 220, 194, 0.92); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  box-shadow: 0 1px 0 rgba(90, 58, 30, 0.15), 0 6px 14px -10px rgba(60, 35, 15, 0.5);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .lib-top { background: rgba(27, 24, 20, 0.9); box-shadow: 0 1px 0 rgba(255, 255, 255, 0.06); }
+}
+.lib-title { margin: 0; font-family: var(--font-title); font-weight: 400; font-size: 1.5rem; flex: 1; white-space: nowrap; }
+.lib-top .age-tabs { margin: 0; }
+.lib-top .age-tabs button { padding: 5px 14px; }
+.library .age-tabs button[aria-pressed="true"] { background: #2a2f3d; color: #fffdf8; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .library .age-tabs button[aria-pressed="true"] { background: #ece8df; color: #1d1a16; }
+}
+.lib-home, .lib-lang {
+  border: 1.5px solid currentColor; background: transparent; color: inherit; border-radius: 999px;
+  padding: 5px 14px; font-family: var(--font-title); font-size: 0.95rem; white-space: nowrap;
+}
+.lib-home:hover, .lib-lang:hover { background: rgba(90, 58, 30, 0.08); }
+.lib-jump {
+  flex-basis: 100%; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
+  padding: 2px 0 2px; -webkit-mask-image: linear-gradient(90deg, #000 92%, transparent); mask-image: linear-gradient(90deg, #000 92%, transparent);
+}
+.lib-jump::-webkit-scrollbar { display: none; }
+.lib-jump button {
+  flex: none; display: inline-flex; align-items: center; gap: 6px; border: 0; border-radius: 999px;
+  padding: 4px 12px 4px 8px; background: rgba(90, 58, 30, 0.08); color: inherit; font-size: 0.85rem; white-space: nowrap;
+}
+.lib-jump button::before { content: ''; width: 10px; height: 10px; border-radius: 50%; background: var(--cv); box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.15); }
+.lib-jump button[aria-current="true"] { background: #2a2f3d; color: #fffdf8; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .lib-jump button { background: rgba(255, 255, 255, 0.07); }
+  :root:not([data-theme="light"]) .lib-jump button[aria-current="true"] { background: #ece8df; color: #1d1a16; }
+}
+
+.lib-shelves { display: flex; flex-direction: column; gap: 34px; max-width: 1200px; margin: 18px auto 0; }
+.lib-shelf { scroll-margin-top: calc(var(--top-h) + 10px); }
+/* 모음 이름표: 책장 위에 붙인 놋쇠 명판 */
+.lib-sign {
+  display: inline-flex; align-items: baseline; gap: 8px; margin: 0 0 -2px 22px; padding: 5px 16px 4px;
+  position: relative; z-index: 1;
+  border-radius: 4px 4px 0 0; background: linear-gradient(180deg, color-mix(in srgb, var(--cv) 85%, white), var(--cv));
+  color: #fffdf8; font-family: var(--font-title); font-weight: 400; font-size: 1.15rem; text-shadow: 0 1px 0 rgba(0, 0, 0, 0.25);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+.lib-sign small { font-family: var(--font-body); font-size: 0.78rem; opacity: 0.9; text-shadow: none; }
+
+/* 책장 틀: 위 장식 몰딩 + 양옆 기둥(세로 나뭇결) */
+.lib-case {
+  position: relative; padding: 14px 14px 0; border-radius: 6px 6px 0 0;
+  background:
+    var(--grain-v),
+    linear-gradient(90deg, var(--wood-dark), var(--wood) 4%, var(--wood-light) 9%, var(--wood) 14%, var(--wood) 86%, var(--wood-light) 91%, var(--wood) 96%, var(--wood-dark));
+  box-shadow: 0 18px 30px -12px rgba(40, 22, 8, 0.55), 0 2px 0 rgba(255, 255, 255, 0.15) inset;
+}
+.lib-case::before { /* 몰딩 */
+  content: ''; position: absolute; left: -6px; right: -6px; top: -8px; height: 14px; border-radius: 4px;
+  background: var(--grain), linear-gradient(180deg, var(--wood-light), var(--wood) 55%, var(--wood-dark));
+  box-shadow: 0 3px 4px rgba(0, 0, 0, 0.35);
+}
+/* 안쪽: 뒷판 + 줄마다 선반(윗면·앞면·밑그늘) */
+.lib-books {
+  --R: var(--row); --P: var(--plank);
+  display: flex; flex-wrap: wrap; align-content: flex-start; column-gap: 2px; row-gap: 0;
+  padding: 0 12px; position: relative;
+  background:
+    /* 선반: 윗면(밝게) · 앞면(나뭇결) · 아래 모서리 */
+    repeating-linear-gradient(to bottom,
+      transparent 0 calc(var(--R) - var(--P)),
+      #c48c57 calc(var(--R) - var(--P)) calc(var(--R) - var(--P) + 3px),
+      var(--wood) calc(var(--R) - var(--P) + 3px) calc(var(--R) - 4px),
+      var(--wood-dark) calc(var(--R) - 4px) var(--R)),
+    /* 선반 밑으로 드리운 그늘 */
+    repeating-linear-gradient(to bottom, rgba(0, 0, 0, 0.6) 0, rgba(0, 0, 0, 0) 26px, transparent 26px var(--R)),
+    /* 책이 닿는 선반 위쪽 어둠 */
+    repeating-linear-gradient(to bottom, transparent 0 calc(var(--R) - var(--P) - 50px), rgba(0, 0, 0, 0.3) calc(var(--R) - var(--P)), transparent calc(var(--R) - var(--P)) var(--R)),
+    /* 위에서 비추는 따뜻한 빛, 양옆 벽 그늘 */
+    radial-gradient(ellipse 70% 120px at 50% 0, rgba(255, 196, 120, 0.16), transparent),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.45), transparent 5%, transparent 95%, rgba(0, 0, 0, 0.45)),
+    var(--grain),
+    linear-gradient(180deg, #24170c, var(--wall) 30%, #3a2716);
+}
+.lib-books.collapsed { max-height: calc(var(--row) * 2); overflow: hidden; }
+/* 서랍 손잡이처럼 생긴 "모두 보기" */
+.lib-more {
+  display: flex; align-items: center; gap: 8px; margin: 0 auto; border: 0; border-radius: 0 0 10px 10px; padding: 7px 22px 8px;
+  background: var(--grain), linear-gradient(180deg, var(--wood), var(--wood-dark)); color: #fff3dc;
+  font-family: var(--font-title); font-size: 0.95rem; box-shadow: 0 6px 10px -4px rgba(40, 22, 8, 0.5);
+}
+.lib-more::after { content: '▾'; font-size: 0.8rem; transition: transform 0.2s ease; }
+.lib-more[aria-expanded="true"]::after { transform: rotate(180deg); }
+.lib-more[hidden] { display: none; }
+/* 틀 밑받침(모두 보기가 없을 때) */
+.lib-case.whole { padding-bottom: 0; border-radius: 6px; }
+.lib-case.whole::after {
+  content: ''; position: absolute; left: -4px; right: -4px; bottom: -10px; height: 12px; border-radius: 0 0 4px 4px;
+  background: var(--grain), linear-gradient(180deg, var(--wood), var(--wood-dark));
+}
+
+/* 책등: 둥근 등의 음영 + 천 질감 + 모양 4가지(금박 띠·가죽 마디·이름표·위아래 덧천) */
+.spine {
+  --gold: rgba(255, 216, 130, 0.85);
+  position: relative; flex: none; width: var(--sw); height: var(--sh);
+  margin: calc(var(--row) - var(--plank) - var(--sh)) 0 var(--plank);
+  border: 0; padding: 12px 0 16px; border-radius: 4px 4px 2px 2px; cursor: pointer;
+  display: flex; flex-direction: column; align-items: center; gap: 6px; overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.42) 0, rgba(255, 255, 255, 0.2) 20%, rgba(255, 255, 255, 0.06) 42%, rgba(0, 0, 0, 0.08) 72%, rgba(0, 0, 0, 0.45) 100%),
+    var(--bands, none),
+    var(--cloth),
+    var(--bc);
+  color: #fffdf8;
+  box-shadow: 3px 0 5px -1px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.25), inset 0 -2px 0 rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.spine.st0 { /* 금박 띠 위아래 두 줄 */
+  --bands:
+    linear-gradient(to bottom, transparent 5px, var(--gold) 5px 7px, transparent 7px 10px, var(--gold) 10px 11px, transparent 11px),
+    linear-gradient(to top, transparent 6px, var(--gold) 6px 8px, transparent 8px 11px, var(--gold) 11px 12px, transparent 12px);
+}
+.spine.st1 { /* 가죽 책: 도드라진 마디 */
+  --bands:
+    linear-gradient(to bottom, transparent 14%, rgba(0, 0, 0, 0.4) 14% calc(14% + 1px), rgba(255, 255, 255, 0.28) calc(14% + 1px) calc(14% + 4px), rgba(0, 0, 0, 0.35) calc(14% + 4px) calc(14% + 6px), transparent calc(14% + 6px)),
+    linear-gradient(to top, transparent 12%, rgba(0, 0, 0, 0.4) 12% calc(12% + 1px), rgba(255, 255, 255, 0.28) calc(12% + 1px) calc(12% + 4px), rgba(0, 0, 0, 0.35) calc(12% + 4px) calc(12% + 6px), transparent calc(12% + 6px));
+  color: #fff0c8;
+}
+.spine.st1 .sp-title { text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.5), 0 1px 0 rgba(255, 240, 200, 0.2); }
+.spine.st2 .sp-title { /* 이름표 붙인 책 */
+  padding: 6px 3px; border-radius: 2px; background: #f4ecd8; color: #3a2a1a; text-shadow: none;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25), inset 0 0 0 2px #f4ecd8, inset 0 0 0 3px rgba(120, 80, 40, 0.5);
+}
+.spine.st3 { /* 위아래 덧천(어두운 색) */
+  --bands:
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.38) 0 18px, var(--gold) 18px 19px, transparent 19px),
+    linear-gradient(to top, rgba(0, 0, 0, 0.38) 0 20px, var(--gold) 20px 21px, transparent 21px);
+}
+.spine:hover, .spine:focus-visible { transform: translateY(-10px); box-shadow: 3px 6px 8px -2px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.25); }
+.spine:focus-visible { outline-offset: 0; }
+.spine[aria-current="true"] { box-shadow: 0 0 0 3px var(--lamp), 0 0 18px var(--lamp); }
+.spine.out { visibility: hidden; }
+.sp-emoji { font-size: 1.15rem; line-height: 1; flex: none; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.35)); }
+.sp-title {
+  flex: 1 1 0; min-height: 0; writing-mode: vertical-rl; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  font-family: var(--font-title); font-size: var(--fs, 15px); line-height: 1.05; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.4);
+}
+.spine.latin .sp-title { text-orientation: sideways; letter-spacing: 0.01em; }
+.sp-eps {
+  flex: none; padding: 1px 4px; border-radius: 3px; font-size: 0.6rem; line-height: 1.3;
+  background: rgba(0, 0, 0, 0.28); color: #fffdf8; text-shadow: none;
+}
+
+/* 꺼낸 책 */
+.lib-stage {
+  position: fixed; inset: 0; z-index: 62; perspective: 1400px; overflow-y: auto;
+  background: radial-gradient(ellipse at 50% 40%, rgba(60, 40, 22, 0.86), rgba(14, 9, 5, 0.94));
+  -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px);
+}
+.lib-close {
+  position: fixed; top: 12px; right: 14px; z-index: 2; width: 44px; height: 44px; border-radius: 50%;
+  border: 1.5px solid rgba(255, 253, 248, 0.5); background: rgba(0, 0, 0, 0.25); color: #fffdf8; font-size: 1.2rem; line-height: 1;
+}
+.lib-close:hover { background: rgba(255, 255, 255, 0.12); }
+.lib-stage-inner {
+  min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 22px; padding: 64px 16px 32px;
+}
+.lib-slot { flex: none; width: var(--w); height: var(--h); }
+.lib-info { width: min(520px, 100%); text-align: center; color: #fffdf8; opacity: 0; transform: translateY(8px); transition: opacity 0.3s ease, transform 0.3s ease; }
+.lib-stage.shown .lib-info { opacity: 1; transform: none; }
+.lib-info-title { margin: 0; font-family: var(--font-title); font-weight: 400; font-size: 1.7rem; line-height: 1.2; }
+.lib-info-meta { margin: 4px 0 12px; font-size: 0.95rem; opacity: 0.8; }
+.lib-eps { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 0 0 14px; }
+.lib-eps:empty { display: none; }
+.lib-eps button {
+  min-width: 52px; border: 1.5px solid rgba(255, 253, 248, 0.55); background: transparent; color: #fffdf8; border-radius: 999px;
+  padding: 4px 12px; font-family: var(--font-title); font-size: 0.95rem;
+}
+.lib-eps button[aria-pressed="true"] { background: #fffdf8; border-color: #fffdf8; color: #2a2f3d; }
+.lib-info-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; }
+.lib-read { min-width: 150px; }
+.lib-putback {
+  border: 1.5px solid rgba(255, 253, 248, 0.55); background: transparent; color: #fffdf8; border-radius: 999px;
+  padding: 10px 20px; font-family: var(--font-title); font-size: 1.05rem;
+}
+.lib-putback:hover { background: rgba(255, 255, 255, 0.1); }
+
+/* 3D 책: 앞표지·책등·책장 옆면. 꺼낼 때는 책등이 보이게(90도) 시작해서 앞표지로 돌아옴.
+   끝에서 살짝 비스듬히 두어 책장 옆면(종이)이 보이게 함 */
+.pull-book {
+  position: absolute; left: 0; top: 0; width: var(--w); height: var(--h);
+  transform-style: preserve-3d; transform-origin: 50% 50%; pointer-events: none; will-change: transform;
+}
+.pb-face { position: absolute; top: 0; height: 100%; margin: 0; backface-visibility: hidden; }
+.pb-front {
+  left: 0; width: 100%; transform: translateZ(calc(var(--d) / 2));
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 22px 20px 22px 28px;
+  border-radius: 3px 10px 10px 3px; color: #fffdf8; text-align: center;
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.35) 0, rgba(0, 0, 0, 0.1) 5%, rgba(255, 255, 255, 0.18) 6.5%, transparent 9%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.14), transparent 45%, rgba(0, 0, 0, 0.25)),
+    var(--cloth),
+    var(--bc);
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.55);
+}
+.pb-front::before { /* 금박 테두리 */
+  content: ''; position: absolute; inset: 12px 12px 12px 22px; border-radius: 6px; pointer-events: none;
+  border: 2px solid rgba(255, 216, 130, 0.7); box-shadow: inset 0 0 0 4px transparent, inset 0 0 0 5px rgba(255, 216, 130, 0.35);
+}
+.pb-scene {
+  width: 80%; aspect-ratio: 4 / 3; border-radius: 8px; display: flex; align-items: center; justify-content: center; gap: 4px;
+  background: radial-gradient(ellipse at 50% 40%, #fffdf6, #f1e8d4); font-size: clamp(1.6rem, calc(var(--w) / 9), 2.6rem);
+  box-shadow: 0 0 0 4px rgba(255, 253, 248, 0.5), 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+.pb-title { font-family: var(--font-title); font-size: clamp(1.3rem, calc(var(--w) / 11), 2rem); line-height: 1.2; color: #fff3d6; text-shadow: 0 2px 0 rgba(0, 0, 0, 0.25); }
+.pb-src { font-size: 0.85rem; opacity: 0.85; letter-spacing: 0.05em; }
+.pb-spine, .pb-pages { left: calc((var(--w) - var(--d)) / 2); width: var(--d); }
+.pb-spine { transform: rotateY(-90deg) translateZ(calc(var(--w) / 2)); border-radius: 3px; }
+.pb-pages {
+  top: 1.5%; height: 97%;
+  transform: rotateY(90deg) translateZ(calc(var(--w) / 2 - 3px));
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.18), transparent 30%, transparent 70%, rgba(0, 0, 0, 0.18)), repeating-linear-gradient(180deg, #f8f2e4 0 1px, #e6dfcd 1px 2px);
+}
+
+@media (max-width: 600px) {
+  .library { --row: 188px; --plank: 14px; }
+  .lib-title { display: none; }
+  .lib-top { gap: 8px; }
+  .lib-top .age-tabs { margin-left: auto; }
+  .lib-top .age-tabs button { padding: 5px 11px; }
+  .lib-home, .lib-lang { padding: 5px 11px; }
+  .lib-case { padding: 12px 9px 0; }
+  .lib-books { padding: 0 6px; }
+  .lib-sign { margin-left: 14px; font-size: 1.05rem; }
+  .lib-info-title { font-size: 1.45rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .spine, .lib-info, .lib-more::after { transition: none; }
+}

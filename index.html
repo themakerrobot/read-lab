@@ -52,6 +52,7 @@
       <h2 class="cover-title" data-i18n="app">Read Lab</h2>
       <p id="coverSub" class="cover-sub">옛이야기를 목소리로 들려줘요</p>
       <div id="coverAge" class="age-tabs" role="group" aria-label="독자 고르기"><button data-age="kid" data-i18n="kids">어린이</button><button data-age="teen" data-i18n="teens">청소년</button></div>
+      <button id="coverLib" class="cover-btn lib-open-btn" data-i18n="library">📚 책장으로 보기</button>
       <div id="coverToc" class="cover-toc" role="group" aria-label="모음 고르기"></div>
       <div class="cover-actions">
         <button id="coverOpen" class="cover-btn" data-i18n="open">📖 책 펼치기</button>
@@ -59,6 +60,38 @@
       </div>
       <button id="coverLang" class="cover-lang" data-i18n="coverLang">A 영어로 듣기</button>
       <p id="coverEngine" class="cover-engine" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- 책장: 모음마다 책장 한 칸, 책을 누르면 꺼내서 표지를 보여 주고 펼침 -->
+  <section id="library" class="library" aria-label="책장" data-i18n-aria="libTitle" hidden>
+    <div class="lib-top">
+      <button id="libHome" class="lib-home" data-i18n="libCover">← 표지</button>
+      <h2 class="lib-title" data-i18n="libTitle">책장</h2>
+      <div id="libAge" class="age-tabs" role="group" aria-label="독자 고르기"><button data-age="kid" data-i18n="kids">어린이</button><button data-age="teen" data-i18n="teens">청소년</button></div>
+      <button id="libLang" class="lib-lang" data-i18n="langBtn">A English</button>
+      <nav id="libJump" class="lib-jump" aria-label="모음 바로 가기" data-i18n-aria="libJump"></nav>
+    </div>
+    <div id="libShelves" class="lib-shelves"></div>
+    <div id="libStage" class="lib-stage" role="dialog" aria-modal="true" aria-labelledby="libInfoTitle" hidden>
+      <button id="libClose" class="lib-close" aria-label="닫기" data-i18n-aria="close">✕</button>
+      <div class="lib-stage-inner">
+        <div id="libSlot" class="lib-slot" aria-hidden="true"></div>
+        <div class="lib-info">
+          <h3 id="libInfoTitle" class="lib-info-title"></h3>
+          <p id="libInfoMeta" class="lib-info-meta"></p>
+          <div id="libEps" class="lib-eps" role="group"></div>
+          <div class="lib-info-actions">
+            <button id="libRead" class="cover-btn lib-read" data-i18n="libRead">📖 읽기</button>
+            <button id="libPutBack" class="lib-putback" data-i18n="libPutBack">책장에 꽂기</button>
+          </div>
+        </div>
+      </div>
+      <div id="libBook" class="pull-book" aria-hidden="true">
+        <div class="pb-face pb-front"><div class="pb-scene"></div><div class="pb-title"></div><div class="pb-src"></div></div>
+        <div class="pb-face pb-spine"></div>
+        <div class="pb-face pb-pages"></div>
+      </div>
     </div>
   </section>
 
