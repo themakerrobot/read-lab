@@ -109,8 +109,8 @@ const MOODS = {
   },
 };
 
-const VOL = 0.3; // 문장 사이 음량(목소리 1 기준)
-const DUCK = 0.11; // 목소리가 나오는 동안(문장 사이보다 약 9dB 작게)
+const VOL = 0.19; // 문장 사이 음량(목소리 1 기준)
+const DUCK = 0.07; // 목소리가 나오는 동안(문장 사이보다 약 9dB 작게)
 // 배경마다 악기 수가 달라 크기가 다름 → 비슷한 크기로 맞춤
 const TRIM = { field: 0.92, forest: 0.76, sky: 1.05, river: 0.95, house: 0.98, village: 1.42, palace: 1.18, night: 1.42 };
 const AHEAD = 2.5; // 몇 초 앞까지 미리 예약할지(화면이 꺼져 타이머가 느려져도 끊기지 않게)
