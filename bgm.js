@@ -109,8 +109,10 @@ const MOODS = {
   },
 };
 
-const VOL = 0.16; // 문장 사이 음량(목소리 1 기준)
-const DUCK = 0.06; // 목소리가 나오는 동안
+const VOL = 0.3; // 문장 사이 음량(목소리 1 기준)
+const DUCK = 0.11; // 목소리가 나오는 동안(문장 사이보다 약 9dB 작게)
+// 배경마다 악기 수가 달라 크기가 다름 → 비슷한 크기로 맞춤
+const TRIM = { field: 0.92, forest: 0.76, sky: 1.05, river: 0.95, house: 0.98, village: 1.42, palace: 1.18, night: 1.42 };
 const AHEAD = 2.5; // 몇 초 앞까지 미리 예약할지(화면이 꺼져 타이머가 느려져도 끊기지 않게)
 const LOOPS = 2; // 한 곡을 몇 바퀴 돌고 다른 곡으로 넘어갈지
 
@@ -154,7 +156,15 @@ export function createBGM(getCtx, opts = {}) {
     echo.connect(fb);
     fb.connect(echo);
     fb.connect(duckGain);
-    duckGain.connect(ctx.destination);
+    // 겹친 음이 튀지 않게 마지막에 가볍게 눌러 줌
+    const lim = ctx.createDynamicsCompressor();
+    lim.threshold.value = -14;
+    lim.knee.value = 6;
+    lim.ratio.value = 8;
+    lim.attack.value = 0.005;
+    lim.release.value = 0.25;
+    duckGain.connect(lim);
+    lim.connect(ctx.destination);
   }
 
   // 악기: 모두 사인·삼각파 몇 개와 음량 곡선(envelope)으로 만듦
@@ -298,7 +308,7 @@ export function createBGM(getCtx, opts = {}) {
     release(0.6);
     out = ctx.createGain();
     out.gain.setValueAtTime(0, ctx.currentTime);
-    out.gain.linearRampToValueAtTime(1, ctx.currentTime + 1.2);
+    out.gain.linearRampToValueAtTime(TRIM[next] || 1, ctx.currentTime + 1.2);
     out.connect(master);
     if (next !== mood) curNo = -1;
     mood = next;
