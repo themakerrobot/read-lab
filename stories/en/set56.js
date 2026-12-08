@@ -47,7 +47,7 @@ export default {
     ],
     lines: [
       ['해설', 'Long ago, a shepherd boy lived in the hills.'],
-      ['해설', 'One day, people found out he was the king’s grandson.'],
+      ['해설', 'One day, he found out he was the king’s grandson.'],
       ['해설', 'Tomorrow, he would wear the crown. He would be the Young King.'],
       ['젊은왕', 'Wow! So many shiny things! My new robe will be beautiful.'],
       ['해설', 'That night, he had a dream.'],
@@ -64,7 +64,7 @@ export default {
       ['젊은왕', 'What are the rubies for?'],
       ['광부', 'They are for the Young King’s crown.'],
       ['젊은왕', 'I will not wear them. Tired people made them.'],
-      ['해설', 'He wore his old shepherd clothes and a crown of wild roses.'],
+      ['해설', 'He wore his old shepherd clothes. His crown was wild roses.'],
       ['주교', 'My king, you cannot carry everyone’s troubles. Wear the fine robe.'],
       ['젊은왕', 'I like these clothes. I will not forget the workers.'],
       ['해설', 'Then sunlight came in. His old clothes shone like gold.'],
