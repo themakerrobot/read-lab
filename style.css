@@ -297,7 +297,7 @@ button { cursor: pointer; }
 .repeat, .quality { font-size: 0.9rem; color: var(--ink-soft); display: flex; gap: 6px; align-items: center; }
 .repeat { margin-left: auto; }
 .repeat select, .quality select { border: 1px solid var(--line); background: var(--paper); border-radius: 8px; padding: 4px 6px; }
-.progress { font-size: 0.9rem; color: var(--ink-soft); min-width: 4em; text-align: right; }
+.progress { font-size: 0.9rem; color: var(--ink-soft); min-width: 4em; text-align: right; white-space: nowrap; }
 /* 좁은 화면(휴대폰): 재생바를 한 줄로 유지해 쪽 넘기기 버튼을 가리지 않게 */
 @media (max-width: 600px) {
   .transport { flex-wrap: nowrap; gap: 6px; }
@@ -311,7 +311,8 @@ button { cursor: pointer; }
   .quality { display: none; }
   .repeat { font-size: 0; gap: 0; }
   .repeat select { font-size: 0.85rem; }
-  .progress { min-width: 3.2em; font-size: 0.8rem; }
+  /* 숫자와 "문장"을 두 줄로 쌓아 폭을 아낌 */
+  .progress { min-width: 0; width: 3.4em; font-size: 0.78rem; line-height: 1.15; white-space: normal; text-align: center; }
 }
 
 /* ---------- 내 이야기 넣기 ---------- */

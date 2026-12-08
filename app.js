@@ -88,7 +88,7 @@ const UI = {
     up: '위로', down: '아래로', remove: '빼기', addOnce: '재생목록에 담기', addAgain: '재생목록에 한 번 더 담기',
     clearAsk: '재생목록을 비울까요?', slow: '목소리를 만드는 중이에요…', again: '처음부터 다시 들려줄게요.',
     nextStory: '다음 이야기로 넘어갈게요.', end: '끝! 다시 들으려면 재생을 눌러 주세요.', pic: '그림', voiceOf: '목소리', ageOf: '나이',
-    hear: '들어보기', think: '생각해 볼까요?', cover: '표지', page: (a, b) => `${a} / ${b} 쪽`,
+    hear: '들어보기', think: '생각해 볼까요?', cover: '표지', page: (a, b) => `${a} / ${b} 쪽`, prog: (a, b) => `${a}/${b} 문장`, progTitle: '읽는 문장 / 전체 문장(제목 포함)',
     tapHint: '재생을 누르거나, 듣고 싶은 문장을 눌러 주세요.', readFirst: '목소리를 준비하는 동안 먼저 읽어 보세요.',
     coverSub: (n) => (age === 'teen' ? `청소년 읽을거리 ${n}편 · 근대 소설 원문과 세계 명작을 목소리로` : `이야기 ${n}편을 인물마다 다른 목소리로 들려줘요`), resume: (t) => `▶ 이어 읽기 · ${t}`,
     ready: (b, s) => `준비 완료 (${b} · ${s})`, synthFail: (m) => `음성을 만들지 못했어요: ${m}`,
@@ -115,7 +115,7 @@ const UI = {
     count: (n) => `${n}`, up: 'up', down: 'down', remove: 'remove', addOnce: 'add to playlist', addAgain: 'add again',
     clearAsk: 'Clear the playlist?', slow: 'Making the voice…', again: 'Let’s hear it again!',
     nextStory: 'Next story!', end: 'The end! Press play to hear it again.', pic: 'picture', voiceOf: 'voice', ageOf: 'age',
-    hear: 'Listen', think: 'Let’s think!', cover: 'Cover', page: (a, b) => `Page ${a} / ${b}`,
+    hear: 'Listen', think: 'Let’s think!', cover: 'Cover', page: (a, b) => `Page ${a} / ${b}`, prog: (a, b) => `Line ${a}/${b}`, progTitle: 'Line being read / all lines (title included)',
     tapHint: 'Press play, or tap a sentence to hear it.', readFirst: 'Read first while the voice gets ready.',
     coverSub: (n) => `${n} stories in English`, resume: (t) => `▶ Keep reading · ${t}`,
     ready: (b) => `Ready (${b})`, synthFail: (m) => `Could not make the voice: ${m}`,
@@ -1099,7 +1099,7 @@ function turnPage(d) {
   idx = i;
   highlight(-1);
   flip(d > 0 ? 'fwd' : 'back', () => showPage(n));
-  el.progress.textContent = `${i + 1} / ${seq.length}`;
+  el.progress.textContent = t('prog', i + 1, seq.length);
   saveLast();
   cancelPending(i);
   warmup(i);
@@ -1171,7 +1171,7 @@ function highlight(i) {
     s.classList.toggle('now', k === i);
     s._parts?.forEach((p) => p.classList.toggle('now', k === i));
   });
-  el.progress.textContent = `${i >= 0 ? i + 1 : 0} / ${seq.length}`;
+  el.progress.textContent = t('prog', i >= 0 ? i + 1 : 0, seq.length);
   if (i < 0) return;
   if (pageOf[i] !== curPage) {
     const to = pageOf[i];
@@ -1360,7 +1360,7 @@ async function openBook(id, at = 0) {
   if (at > 0 && at < seq.length) {
     idx = at;
     showPage(pageOf[at]);
-    el.progress.textContent = `${at + 1} / ${seq.length}`;
+    el.progress.textContent = t('prog', at + 1, seq.length);
     cancelPending(at);
     warmup(at);
   }
