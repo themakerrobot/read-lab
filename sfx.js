@@ -43,6 +43,7 @@ export function createSFX(getCtx) {
   let amb = null; // 지금 자연 소리 { out, nodes, kinds, bg }
   let timer = 0;
   let on = true;
+  let wx = null; // 날씨(비가 오면 자연 소리에 빗소리를 더함)
   const pending = new Set(); // 예약된 효과음(멈추면 끔)
 
   function graph() {
@@ -218,10 +219,28 @@ export function createSFX(getCtx) {
       nodes.push(...loopNoise(out, 'bandpass', 2200, 1.5, 0.03));
     }
     if (kind.fire) nodes.push(...loopNoise(out, 'lowpass', 250, 0.5, 0.08));
-    amb = { bg, out, nodes, kind, next: { birds: ctx.currentTime + rnd(1, 3), crickets: ctx.currentTime + 0.5, water: ctx.currentTime + 0.3, fire: ctx.currentTime + 0.2 } };
+    amb = { bg, out, nodes, kind, rain: null, next: { birds: ctx.currentTime + rnd(1, 3), crickets: ctx.currentTime + 0.5, water: ctx.currentTime + 0.3, fire: ctx.currentTime + 0.2 } };
     clearInterval(timer);
     timer = setInterval(tickAmb, 300);
     tickAmb();
+    applyWx();
+  }
+  // 빗소리: 높은 소음을 자연 소리에 더하거나 서서히 뺌
+  function applyWx() {
+    if (!amb) return;
+    if (wx === 'rain' && !amb.rain) {
+      const g = ctx.createGain();
+      g.gain.setValueAtTime(0.0001, ctx.currentTime);
+      g.gain.exponentialRampToValueAtTime(1, ctx.currentTime + 2);
+      g.connect(amb.out);
+      amb.rain = { g, nodes: [...loopNoise(g, 'highpass', 1700, 0.5, 0.2), ...loopNoise(g, 'lowpass', 500, 0.5, 0.08)] };
+      amb.nodes.push(...amb.rain.nodes);
+    } else if (wx !== 'rain' && amb.rain) {
+      const { g, nodes } = amb.rain;
+      amb.rain = null;
+      g.gain.setTargetAtTime(0.0001, ctx.currentTime, 0.6);
+      setTimeout(() => { nodes.forEach((n) => { try { n.stop(); } catch (_) { /* stopped */ } }); g.disconnect(); }, 3000);
+    }
   }
   // 띄엄띄엄 나는 소리(새·풀벌레·물방울·장작)를 조금 앞서 예약
   function tickAmb() {
@@ -259,6 +278,15 @@ export function createSFX(getCtx) {
       if (!on || !FX[name]) return;
       graph();
       FX[name](Math.max(when, ctx.currentTime + 0.01), fxBus);
+    },
+    // 날씨가 바뀜('rain'이면 빗소리)
+    weather(kind) { wx = kind; if (ctx) applyWx(); },
+    // 쪽 넘김: 종이가 스치는 소리(오디오를 이미 쓰는 중일 때만)
+    page() {
+      if (!on || !ctx || ctx.state !== 'running') return;
+      const t = ctx.currentTime + 0.01;
+      burst(t, 0.26, fxBus, 0.32, { f: 2600, f1: 900, q: 0.9, attack: 0.03 });
+      burst(t + 0.16, 0.12, fxBus, 0.18, { type: 'lowpass', f: 900, attack: 0.01 });
     },
     // 멈추거나 다른 문장으로 건너뛰면 예약해 둔 효과음을 끔
     cancel() {

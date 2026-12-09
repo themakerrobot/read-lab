@@ -150,7 +150,8 @@ button { cursor: pointer; }
 
 /* ---------- 책 (한 화면에 한 쪽) ---------- */
 .page {
-  background: var(--sheet); border-radius: 6px var(--radius-lg) var(--radius-lg) 6px;
+  --paper-tex: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .34 0 0 0 0 .2 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background: var(--paper-tex), var(--sheet); border-radius: 6px var(--radius-lg) var(--radius-lg) 6px;
   padding: clamp(16px, 3vw, 32px) clamp(18px, 5vw, 56px) 14px;
   box-shadow: inset 10px 0 18px -14px rgba(0, 0, 0, 0.25), 0 2px 10px rgba(60, 50, 30, 0.08);
   display: flex; flex-direction: column; /* 쪽 넘기기 버튼을 늘 아래쪽 같은 자리에 */
@@ -165,7 +166,7 @@ button { cursor: pointer; }
 /* 삽화: 배경 그림(art/bg, 받는 동안은 단색 그라데이션) + 그림(이모지) 장면. story.image 가 있으면 그린 그림으로 대체 */
 .scene {
   position: relative; flex: 1 1 320px; max-width: 460px; aspect-ratio: 16 / 8; max-height: 24vh;
-  border-radius: 18px; overflow: hidden; background: var(--art, none) center bottom / cover no-repeat, var(--bg, #e8f2ff);
+  border-radius: 18px; overflow: hidden; background: var(--bg, #e8f2ff);
   box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.06);
 }
 .scene img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -193,8 +194,9 @@ button { cursor: pointer; }
 /* 둘째 쪽부터: 쪽마다 다른 배경 그림을 위쪽에 낮은 띠로(인물 이모지는 작게). 화면이 낮으면 띠도 숨김 */
 .page.compact .scene {
   flex: 1 1 100%; max-width: none; aspect-ratio: auto; height: clamp(56px, 12vh, 104px); max-height: none;
-  border-radius: 14px; background-position: center 58%;
+  border-radius: 14px;
 }
+.page.compact .scene::before { background-position: center 58%; }
 .page.compact .scene .item { bottom: 6%; font-size: clamp(1.5rem, 6vh, 3rem); }
 /* 실감 효과: 말하는 인물 이모지가 목소리 크기(--amp 0~1)만큼 들썩임, 위에 이름 말풍선. 읽는 낱말은 진하게 칠함 */
 .scene .item { transition: transform 0.08s linear; }
@@ -215,6 +217,124 @@ button { cursor: pointer; }
 .scene .say.free { left: 50%; }
 .scene .say.free::after { display: none; }
 ::highlight(rl-word) { background-color: #f2b33d; color: #2a2f3d; }
+
+/* 배경 그림: 듣는 동안 아주 천천히 다가가거나 옆으로 흐름(쪽마다 방향을 바꿈) */
+.scene::before {
+  content: ''; position: absolute; inset: 0; background: var(--art, none) center bottom / cover no-repeat;
+  transform-origin: 50% 85%; animation: kb-a 28s ease-in-out infinite alternate; animation-play-state: paused;
+}
+.scene.kb-b::before { animation-name: kb-b; }
+body.is-playing .scene::before { animation-play-state: running; }
+@keyframes kb-a { from { transform: none; } to { transform: scale(1.1) translateX(-3%); } }
+@keyframes kb-b { from { transform: scale(1.1) translateX(3%); } to { transform: none; } }
+.scene .say { z-index: 3; }
+/* 때: 밤이면 그림 위에 남색, 저녁이면 노을빛을 덧칠(천천히 바뀜). 인물·말풍선·날씨는 그 위에 */
+.scene::after { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: 0; transition: opacity 1.6s ease, background 1.6s ease; }
+.scene.tod-night::after { opacity: 1; background: linear-gradient(rgb(52, 66, 140), rgb(84, 100, 168)); mix-blend-mode: multiply; }
+.scene.tod-dusk::after { opacity: 1; background: linear-gradient(rgba(214, 92, 44, 0.32), rgba(120, 52, 92, 0.26)); mix-blend-mode: multiply; }
+.scene .item { z-index: 2; transition: transform 0.08s linear, filter 1.6s ease; }
+.scene.tod-night .item { filter: brightness(0.8) drop-shadow(0 4px 3px rgba(0, 0, 0, 0.18)); }
+
+/* 날씨: 그림 위에 흩날림(누르기는 그대로 통과) */
+.wx { position: absolute; inset: 0; z-index: 2; pointer-events: none; overflow: hidden; }
+.wx i { position: absolute; left: var(--x); top: -12%; display: block; font-style: normal; }
+.wx-rain i {
+  width: 1.5px; height: 16px; border-radius: 1px; background: rgba(150, 180, 230, 0.75);
+  animation: wx-fall calc(0.75s * var(--s)) linear var(--d) infinite;
+}
+.wx-snow i {
+  width: 6px; height: 6px; border-radius: 50%; background: #fff; box-shadow: 0 0 3px rgba(120, 140, 170, 0.6);
+  animation: wx-drift calc(9s * var(--s)) linear var(--d) infinite; scale: var(--s);
+}
+.wx-petals i {
+  width: 8px; height: 5px; border-radius: 60% 0; background: #f7bfd0;
+  animation: wx-drift calc(8s * var(--s)) linear var(--d) infinite, wx-spin 3s linear var(--d) infinite;
+}
+.wx-leaves i { font-size: calc(15px * var(--s)); animation: wx-drift calc(10s * var(--s)) linear var(--d) infinite, wx-spin 4s linear var(--d) infinite; }
+.wx-fireflies i {
+  top: calc(40% + var(--y) * 0.55); width: 5px; height: 5px; border-radius: 50%;
+  background: #fff7a8; box-shadow: 0 0 8px 3px rgba(255, 236, 120, 0.85);
+  animation: wx-float calc(6s * var(--s)) ease-in-out var(--d) infinite alternate, wx-blink calc(2.2s * var(--s)) ease-in-out var(--d) infinite;
+}
+.wx-stars i {
+  top: calc(var(--y) * 0.5); width: 2.5px; height: 2.5px; border-radius: 50%; background: #fff;
+  box-shadow: 0 0 4px rgba(255, 255, 255, 0.9); animation: wx-blink calc(3s * var(--s)) ease-in-out var(--d) infinite;
+}
+@keyframes wx-fall { to { transform: translate(-14px, 130cqh); } }
+@keyframes wx-drift {
+  25% { transform: translate(10px, 32cqh); } 50% { transform: translate(-6px, 64cqh); }
+  75% { transform: translate(8px, 96cqh); } to { transform: translate(0, 130cqh); }
+}
+@keyframes wx-spin { to { rotate: 360deg; } }
+@keyframes wx-float { to { transform: translate(18px, -14px); } }
+@keyframes wx-blink { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+.wx { container-type: size; }
+@media (prefers-reduced-motion: reduce) { .wx:not(.wx-stars) { display: none; } .scene::before { animation: none; } }
+
+/* 대사 말투: 외침은 굵게·크게, 속삭임은 작고 흐리게, 웃음·한숨은 읽는 동안 위에 작은 얼굴 */
+.sent.loud { font-weight: 700; }
+.sent.shout { font-weight: 800; font-size: 1.12em; letter-spacing: 0.01em; }
+.sent.soft { font-size: 0.92em; opacity: 0.8; letter-spacing: 0.02em; }
+.sent[data-face] { position: relative; }
+.sent[data-face].now::after {
+  content: attr(data-face); position: absolute; right: -0.3em; top: -1.05em; font-size: 0.8em; line-height: 1;
+  pointer-events: none; animation: face-bob 0.45s ease-in-out infinite alternate;
+}
+.sent.part[data-face]::after { display: none; } /* 쪽을 넘어 나뉜 문장은 첫 조각에만 */
+@keyframes face-bob { from { transform: translateY(0) rotate(-8deg); } to { transform: translateY(-4px) rotate(8deg); } }
+
+/* 극장 모드 */
+.theater-btn { font-size: 1.05rem; }
+body.theater-on { overflow: hidden; }
+body.theater-on .transport { z-index: 61; }
+.theater {
+  position: fixed; inset: 0; z-index: 55; background: #14151a; color: #fffdf8;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(10px, 3vh, 28px);
+  padding: calc(12px + env(safe-area-inset-top, 0px)) 14px calc(90px + env(safe-area-inset-bottom, 0px));
+}
+.th-stage { width: min(100%, calc((100vh - 14rem) * 2)); width: min(100%, calc((100dvh - 14rem) * 2)); cursor: pointer; }
+.theater .scene {
+  flex: none; width: 100%; max-width: none; max-height: none; height: auto; aspect-ratio: 2 / 1; border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+}
+.theater .scene .item { bottom: 9%; font-size: clamp(2.6rem, 9vw, 8rem); }
+.theater .scene .say { font-size: clamp(0.9rem, 2.4vw, 1.6rem); }
+.th-sub {
+  margin: 0; max-width: 40em; min-height: 3.2em; text-align: center; font-weight: 600;
+  font-size: clamp(1.2rem, 3.2vw, 2.3rem); line-height: 1.5;
+}
+.th-sub b { display: block; font-family: var(--font-title); font-weight: 400; font-size: 0.7em; color: color-mix(in srgb, var(--c) 60%, white); }
+/* 세로 화면: 그림을 세로로 길게(배경은 가운데를 잘라 씀) */
+@media (orientation: portrait) {
+  .theater { padding-top: calc(62px + env(safe-area-inset-top, 0px)); }
+  .th-stage { width: min(100%, calc((100vh - 16rem) * 0.8)); width: min(100%, calc((100dvh - 16rem) * 0.8)); }
+  .theater .scene { aspect-ratio: 4 / 5; }
+  .theater .scene .item { font-size: clamp(2.6rem, 13vw, 8rem); }
+  .theater .scene .say { font-size: clamp(0.9rem, 3.8vw, 1.6rem); }
+}
+.theater-exit {
+  position: absolute; top: calc(10px + env(safe-area-inset-top, 0px)); right: 14px; width: 44px; height: 44px; border-radius: 50%;
+  border: 1.5px solid rgba(255, 253, 248, 0.4); background: rgba(255, 253, 248, 0.08); color: #fffdf8; font-size: 1.1rem;
+}
+
+/* 책 펼침: 넓은 가로 화면의 본문 쪽은 왼쪽에 그림·제목, 오른쪽에 글(가운데 접힌 자국) */
+body.spread .page.compact {
+  --gap: clamp(32px, 4vw, 60px);
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); grid-template-rows: minmax(0, 1fr) auto auto;
+  column-gap: var(--gap); padding-left: clamp(24px, 3vw, 44px); padding-right: clamp(24px, 3vw, 44px);
+}
+body.spread .page.compact .page-head { position: relative; grid-column: 1; grid-row: 1 / 4; flex-direction: column; flex-wrap: nowrap; align-items: stretch; justify-content: center; gap: 14px; margin: 0; }
+body.spread .page.compact .page-head::after {
+  content: ''; position: absolute; top: calc(-1 * clamp(16px, 3vw, 32px)); bottom: -14px; right: calc(var(--gap) / -2 - 24px); width: 48px; pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(60, 45, 20, 0.1) 50%, transparent);
+}
+body.spread .page.compact .head-text { flex: none; }
+body.spread .page.compact .scene { flex: none; width: 100%; height: auto; aspect-ratio: 4 / 3; max-height: 58vh; border-radius: 16px; }
+body.spread .page.compact .scene::before { background-position: center bottom; }
+body.spread .page.compact .scene .item { bottom: 10%; font-size: clamp(2.4rem, 4.6vw, 4.6rem); }
+body.spread .page.compact .book { grid-column: 2; grid-row: 1; align-self: start; font-size: clamp(1.2rem, 1.9vw, 1.5rem); }
+body.spread .page.compact .pager { grid-column: 2; grid-row: 2; }
+body.spread .page.compact .hint-line { grid-column: 2; grid-row: 3; }
 @media (max-height: 640px) { .page.compact .scene { display: none; } }
 .page.compact .page-head { margin-bottom: 10px; }
 .page.compact .head-text { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 2px 14px; }

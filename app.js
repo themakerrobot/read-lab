@@ -80,7 +80,7 @@ const DEFAULT_OUTRO_EN = ['Did you like the story?', 'What part did you like bes
 // 화면 글자. 영문 모드에서는 모두 영어로(index.html 의 data-i18n* 속성 + 아래 t()).
 const UI = {
   ko: {
-    shelf: '📚 이야기 목록', kids: '어린이', teens: '청소년', app: 'Read Lab', toCover: '처음 표지로', ai: '🤖 AI 목소리', aiTitle: 'AI 목소리 안내',
+    shelf: '📚 이야기 목록', kids: '어린이', teens: '청소년', app: 'Read Lab', toCover: '처음 표지로', theater: '극장 모드', theaterExit: '극장 모드 끝내기', ai: '🤖 AI 목소리', aiTitle: 'AI 목소리 안내',
     langBtn: 'A English', langTitle: '영어로 바꾸기', coverLang: 'A 영어로 듣기',
     open: '📖 책 펼치기', close: '닫기', playlist: '재생목록', plPlay: '▶ 목록 재생', plClear: '비우기',
     plEmpty: '이야기 옆 ＋를 누르면 여기에 담겨요.', plAddShown: '아래 목록 모두 담기', choose: '이야기 고르기',
@@ -108,7 +108,7 @@ const UI = {
     libMore: (n) => `모두 보기 · ${n}권`, libLess: '접기', libBooks: (n) => `${n}권`, libJump: '모음 바로 가기', bgm: '배경음악', sfx: '효과음·자연 소리',
   },
   en: {
-    shelf: '📚 Stories', kids: 'Kids', teens: 'Teens', app: 'Read Lab', toCover: 'Back to the cover', ai: '🤖 AI Voice', aiTitle: 'About the AI voice',
+    shelf: '📚 Stories', kids: 'Kids', teens: 'Teens', app: 'Read Lab', toCover: 'Back to the cover', theater: 'Theater mode', theaterExit: 'Exit theater mode', ai: '🤖 AI Voice', aiTitle: 'About the AI voice',
     langBtn: '가 한국어', langTitle: 'Switch to Korean', coverLang: '가 한국어로 듣기',
     open: '📖 Open the Book', close: 'Close', playlist: 'Playlist', plPlay: '▶ Play list', plClear: 'Clear',
     plEmpty: 'Tap ＋ next to a story to add it here.', plAddShown: 'Add all stories below', choose: 'Choose a story',
@@ -633,7 +633,8 @@ function envelopeOf(pcm) {
 // 문장의 낱말들(쪽을 넘어 나뉜 조각까지): 글자 노드, 위치, 글자 수, 뒤의 쉼 몫
 function wordsOf(i) {
   const out = [];
-  for (const host of [sents[i], ...(sents[i]?._parts || [])]) {
+  const hosts = theater ? [$('thSubText')] : [sents[i], ...(sents[i]?._parts || [])];
+  for (const host of hosts) {
     if (!host) continue;
     const walk = document.createTreeWalker(host, NodeFilter.SHOW_TEXT);
     for (let node = walk.nextNode(); node; node = walk.nextNode()) {
@@ -725,6 +726,151 @@ function fxEnd() {
   f.fig?.classList.remove('talk');
   f.fig?.style.removeProperty('--amp');
   f.say?.remove();
+}
+
+/* ---------- 대사 말투 표시 ---------- */
+// 외침(!로 끝남)은 굵게, 바로 앞 해설이 외쳤다·소리쳤다면 크게, 속삭였다면 작고 흐리게.
+// 표현 태그 <laugh>·<sigh>가 있는 대사는 읽는 동안 위에 작은 얼굴 이모지가 들썩임(자리를 차지하지 않음)
+const SHOUT_RE = /외치|외쳤|소리치|소리쳤|고함|버럭|호통|shout|yell|cried out|roared/i;
+const SOFT_RE = /속삭|소곤|귓속말|작은 목소리|나지막|whisper|softly|quietly/i;
+function toneOf(node, i) {
+  const { text } = seq[i];
+  const prev = seq[i - 1];
+  const before = prev && prev.who === NARRATOR ? prev.text : '';
+  const plain = shown(text);
+  if (SOFT_RE.test(before)) node.classList.add('soft');
+  else if (/!$/.test(plain) && (SHOUT_RE.test(before) || /!!|!\s*\S{0,6}!$/.test(plain))) node.classList.add('shout');
+  else if (/!$/.test(plain)) node.classList.add('loud');
+  if (/<\s*laugh\s*>/i.test(text)) node.dataset.face = '😆';
+  else if (/<\s*sigh\s*>/i.test(text)) node.dataset.face = '😥';
+}
+
+/* ---------- 날씨와 때: 비·눈·낙엽·꽃잎·반딧불이, 밤에는 별, 밤·저녁 빛 ---------- */
+// 그림 이모지(❄️🌧️🍂🌸)로 처음 날씨를 정하고, 읽는 문장까지 나온 날씨 낱말 가운데 마지막 것을 따름
+const WEATHER = [
+  ['clear', /비가 (그치|그쳤|멎)|눈이 (그치|그쳤)|날이 개|해가 (떴|나|반짝)|무지개|stopped raining|sun came out/i],
+  ['rain', /(^|[\s,])비가 (내|오|쏟|주룩|억수|후드득)|빗방울|빗줄기|소나기|장대비|폭우|빗속|빗소리|\brain(ed|ing|drops?)?\b|\bstorm/i],
+  ['snow', /눈이 (내|펑|소복|쌓|오|흩날)|눈송이|함박눈|눈보라|눈밭|눈사람|\bsnow/i],
+  ['leaves', /낙엽|단풍|\bfallen leaves|\bautumn leaves/i],
+  ['petals', /꽃잎|벚꽃|\bpetals?\b|\bblossoms?\b/i],
+  ['fireflies', /반딧불|\bfireflies|\bfirefly/i],
+];
+const ITEM_WEATHER = { '❄️': 'snow', '☃️': 'snow', '⛄': 'snow', '🌨️': 'snow', '🌧️': 'rain', '☔': 'rain', '⛈️': 'rain', '🍂': 'leaves', '🍁': 'leaves', '🌸': 'petals' };
+const WX_COUNT = { rain: 46, snow: 34, leaves: 10, petals: 16, fireflies: 14, stars: 18 };
+// 때: 문장에 나온 때 낱말 가운데 가장 뒤의 것을 따름(아침은 원래 그림으로 되돌림). 밤나무·군밤 같은 낱말은 빼고 봄
+const TIME_OF_DAY = [
+  ['day', /아침|날이 (밝|새)|해가 (떴|뜨|솟)|\b(morning|dawn|sunrise|daybreak)\b|\bthe sun rose/gi],
+  ['night', /(^|[\s"“‘'(])(밤|한밤|한밤중|밤중)(에|이|은|을|의|도|까지|마다|새|,|\s|$)|밤이 (되|깊)|어두운 밤|캄캄한 밤|\b(at night|that night|one night|midnight|night fell|in the night|all night)\b/gi],
+  ['dusk', /(?<!(몇|한|두|세|여러|새|올) ?)해가 (지(고|자|기|면|는|니|며|던|려)|질|졌|져|저물)|날이 저물|저녁|노을|해 질 녘|해질녘|\b(sunset|dusk|evening|twilight)\b|\bthe sun (set|went down)/gi],
+];
+const CHESTNUT = /밤(을|이) (주|줍|따|까|구|열|떨어|익)\S*|밤(송이|톨|알|나무|껍질|가시|밭)|(군|알|생|햇)밤/g;
+function timeOf(raw) {
+  const text = raw.replace(CHESTNUT, (m) => ' '.repeat(m.length));
+  let best = null, at = -1;
+  for (const [k, re] of TIME_OF_DAY) for (const m of text.matchAll(re)) if (m.index >= at) { at = m.index; best = k; }
+  return best;
+}
+let weatherAt = []; // 문장 번호 → 날씨
+let timeAt = []; // 문장 번호 → 때(night·dusk·null)
+let wxNow = '';
+function buildWeather() {
+  const items = story.scene?.items || [];
+  let cur = items.map((e) => ITEM_WEATHER[e]).find(Boolean) || null;
+  weatherAt = seq.map(({ text }) => {
+    for (const [k, re] of WEATHER) if (re.test(text)) { cur = k === 'clear' ? null : k; break; }
+    return cur;
+  });
+  weatherAt.base = items.map((e) => ITEM_WEATHER[e]).find(Boolean) || null;
+  let tod = null;
+  timeAt = seq.map(({ text }) => {
+    const k = timeOf(text);
+    if (k) tod = k === 'day' ? null : k;
+    return tod;
+  });
+}
+function setWeather(i) {
+  if (!story) return;
+  const kind = (i >= 0 ? weatherAt[i] : weatherAt.base) || null;
+  const stars = story.scene?.bg === 'night';
+  const tod = !stars && !story.image && i >= 0 ? timeAt[i] || null : null;
+  el.scene.classList.toggle('tod-night', tod === 'night');
+  el.scene.classList.toggle('tod-dusk', tod === 'dusk');
+  const key = `${kind}|${stars}`;
+  sfx.weather(kind);
+  if (key === wxNow && el.scene.querySelector('.wx')) return;
+  wxNow = key;
+  el.scene.querySelectorAll('.wx').forEach((n) => n.remove());
+  if (story.image) return;
+  for (const k of [stars && 'stars', kind].filter(Boolean)) {
+    const box = document.createElement('div');
+    box.className = `wx wx-${k}`;
+    box.setAttribute('aria-hidden', 'true');
+    for (let n = 0; n < WX_COUNT[k]; n++) {
+      const p = document.createElement('i');
+      p.style.setProperty('--x', `${Math.random() * 100}%`);
+      p.style.setProperty('--y', `${Math.random() * 100}%`);
+      p.style.setProperty('--d', `${-Math.random() * 10}s`);
+      p.style.setProperty('--s', (0.75 + Math.random() * 0.6).toFixed(2));
+      if (k === 'leaves') p.textContent = Math.random() < 0.5 ? '🍂' : '🍁';
+      box.append(p);
+    }
+    el.scene.append(box);
+  }
+}
+
+/* ---------- 극장 모드: 그림을 크게, 글은 자막 한 줄로 ---------- */
+// 그림(#scene)을 극장 화면으로 옮겨 쓰고(인물 들썩임·말풍선·날씨가 그대로 따라옴), 끝내면 제자리로 돌려놓고 쪽을 다시 나눔
+let theater = false;
+let wentFull = false;
+const theaterEl = $('theater');
+function theaterSub(i) {
+  if (!theater || !story) return;
+  const sub = $('thSub');
+  const line = i >= 0 ? seq[i] : { who: NARRATOR, text: story.title };
+  const parts = [];
+  if (line.who !== NARRATOR) {
+    const b = document.createElement('b');
+    b.textContent = nameOf(line.who);
+    b.style.setProperty('--c', colorOf(line.who) || 'inherit');
+    parts.push(b);
+  }
+  const span = document.createElement('span');
+  span.id = 'thSubText';
+  span.textContent = shown(line.text);
+  parts.push(span);
+  sub.replaceChildren(...parts);
+}
+function setTheater(on) {
+  if (on === theater || (on && !story)) return;
+  fxEnd();
+  theater = on;
+  document.body.classList.toggle('theater-on', on);
+  if (on) {
+    $('thStage').append(el.scene);
+    theaterEl.hidden = false;
+    theaterSub(playing || idx > 0 ? idx : -1);
+    wentFull = false;
+    try {
+      document.documentElement.requestFullscreen?.()?.then(() => { wentFull = true; screen.orientation?.lock?.('landscape').catch(() => {}); }).catch(() => {});
+    } catch (_) { /* unsupported */ }
+    $('theaterExit').focus();
+  } else {
+    document.querySelector('.page-head').prepend(el.scene);
+    theaterEl.hidden = true;
+    if (document.fullscreenElement) document.exitFullscreen?.().catch(() => {});
+    repaginate();
+  }
+}
+$('theaterBtn').onclick = () => setTheater(!theater);
+$('theaterExit').onclick = () => setTheater(false);
+$('thStage').onclick = () => { if (ready && story) { ensureCtx(); el.play.click(); } };
+document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && theater && wentFull) setTheater(false); });
+
+/* ---------- 책 펼침: 넓은 가로 화면에서는 왼쪽에 그림, 오른쪽에 글 ---------- */
+// 책이 놓인 칸이 넓고(760px 이상) 화면이 가로이고 충분히 높을(660px 이상) 때만. 쪽을 나누기 전에 정함
+function checkSpread() {
+  const w = document.querySelector('.stage')?.clientWidth || 0;
+  document.body.classList.toggle('spread', w >= 760 && window.innerWidth > window.innerHeight && window.innerHeight >= 660);
 }
 
 /* ---------- 재생 루프 ---------- */
@@ -1059,6 +1205,7 @@ function renderBook() {
       s.style.setProperty('--c', color);
       s.title = nameOf(who);
     }
+    if (talk) toneOf(s, i);
     s.textContent = talk ? `“${shown(text)}”` : shown(text);
     para.append(s);
   });
@@ -1095,6 +1242,7 @@ function splitSentence(f, fits) {
 // 한 화면에 한 쪽: 재생바 위까지 들어가는 만큼 문단을 담고 넘치면 다음 쪽으로.
 // 첫 쪽은 삽화와 제목이 있어 짧고, 둘째 쪽부터는 제목을 한 줄로 줄여 더 많이 담음. 질문 상자는 늘 새 쪽.
 function paginate(keepIdx = 0) {
+  checkSpread();
   const scrollY0 = window.scrollY;
   window.scrollTo(0, 0);
   el.book.replaceChildren();
@@ -1194,6 +1342,7 @@ function showPage(n) {
   pages.forEach((p, k) => { p.hidden = k !== curPage; });
   el.page.classList.toggle('compact', curPage > 0);
   el.page.classList.toggle('cover-page', curPage === 0);
+  el.scene.classList.toggle('kb-b', curPage % 2 === 1);
   // 쪽마다 그림: 표지는 정해진 그림, 본문 쪽은 같은 배경·같은 지역의 다른 그림을 차례로. 다음 쪽 그림은 미리 받아 둠
   if (story && !story.image) {
     el.scene.style.setProperty('--art', `url("${artOf(story.scene, story.id, curPage)}")`);
@@ -1217,6 +1366,7 @@ function clearFlip() {
 }
 function flip(kind, update) {
   clearFlip();
+  if (kind !== 'new') sfx.page();
   const r = el.page.getBoundingClientRect();
   if (reduceMotion() || r.width === 0 || r.bottom < 0 || r.top > window.innerHeight) { update(); return; }
   const ghost = el.page.cloneNode(true);
@@ -1287,7 +1437,7 @@ el.pgNext.onclick = () => turnPage(1);
 let resizeTimer = 0;
 const repaginate = () => {
   clearTimeout(resizeTimer);
-  resizeTimer = setTimeout(() => { if (story) paginate(playing ? idx : firstOfPage(curPage)); }, 200);
+  resizeTimer = setTimeout(() => { checkSpread(); if (story) paginate(playing ? idx : firstOfPage(curPage)); }, 200);
 };
 window.addEventListener('resize', repaginate);
 el.voices.addEventListener('toggle', repaginate);
@@ -1334,6 +1484,8 @@ function highlight(i) {
     s._parts?.forEach((p) => p.classList.toggle('now', k === i));
   });
   el.progress.textContent = t('prog', i >= 0 ? i + 1 : 0, seq.length);
+  setWeather(i);
+  theaterSub(i);
   if (i < 0) return;
   if (pageOf[i] !== curPage) {
     const to = pageOf[i];
@@ -1345,6 +1497,7 @@ function highlight(i) {
 function renderPlayState() {
   bgm.sync(playing, story?.scene?.bg);
   sfx.sync(playing, story?.scene?.bg);
+  document.body.classList.toggle('is-playing', playing);
   el.play.textContent = playing ? '❚❚' : '▶';
   el.play.setAttribute('aria-label', playing ? t('pause') : t('play'));
   el.play.disabled = !ready || !story;
@@ -1405,6 +1558,8 @@ function showStory(full, pos) {
   renderLegend();
   renderCast();
   renderBook();
+  buildWeather();
+  wxNow = '';
   highlight(-1);
   el.hint.textContent = ready ? t('tapHint') : t('readFirst');
   renderPlayState();
@@ -1489,6 +1644,7 @@ el.steps.onchange = () => {
   else { cancelPending(); warmup(idx); }
 };
 document.addEventListener('keydown', (e) => {
+  if (theater && e.code === 'Escape') { e.preventDefault(); setTheater(false); return; }
   if (!cover.hidden || !library.hidden) return; // 표지·책장이 떠 있으면 재생 키 무시
   if (e.code === 'Escape') closeShelf();
   if (e.target.closest('input, textarea, select, dialog, summary')) return;

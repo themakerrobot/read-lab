@@ -41,6 +41,7 @@
     <h1 id="homeTitle" role="button" tabindex="0" title="처음 표지로" data-i18n="app" data-i18n-title="toCover">Read Lab</h1>
     <span class="top-br" aria-hidden="true"></span>
     <p id="engine" class="engine" aria-live="polite">음성 엔진 불러오는 중</p>
+    <button id="theaterBtn" class="home-btn theater-btn" title="극장 모드" aria-label="극장 모드" data-i18n-title="theater" data-i18n-aria="theater">🎬</button>
     <button id="langBtn" class="ai-badge lang-btn" aria-pressed="false" data-i18n="langBtn" data-i18n-title="langTitle">A English</button>
     <button id="aboutBtn" class="ai-badge" aria-haspopup="dialog" data-i18n="ai" data-i18n-title="aiTitle">🤖 AI 목소리</button>
   </header>
@@ -151,6 +152,13 @@
       </article>
     </main>
   </div>
+
+  <!-- 극장 모드: 그림을 크게, 글은 자막으로 -->
+  <section id="theater" class="theater" aria-label="극장 모드" data-i18n-aria="theater" hidden>
+    <button id="theaterExit" class="theater-exit" aria-label="극장 모드 끝내기" data-i18n-aria="theaterExit">✕</button>
+    <div id="thStage" class="th-stage"></div>
+    <p id="thSub" class="th-sub"></p>
+  </section>
 
   <nav class="transport" aria-label="재생 조작" data-i18n-aria="controls">
     <button id="prevBtn" class="tbtn" aria-label="이전 문장" data-i18n-aria="prevLine">◀◀</button>
