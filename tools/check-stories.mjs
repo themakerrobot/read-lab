@@ -21,7 +21,9 @@ for (const s of list) {
   if (!/^[a-z0-9-]+$/.test(s.id || '')) E('id 형식');
   if (ids.has(s.id)) E('id 중복'); ids.add(s.id);
   for (const k of ['source', 'emoji', 'title']) if (!s[k]) E(`${k} 없음`);
-  if ([...(s.title || '')].length > 12) E(`title 12자 초과: ${s.title}`);
+  // 시는 원제 그대로라 16자까지
+  const tmax = s.poem ? 16 : 12;
+  if ([...(s.title || '')].length > tmax) E(`title ${tmax}자 초과: ${s.title}`);
   if (!s.scene || !BGS.includes(s.scene.bg)) E(`scene.bg 잘못됨: ${s.scene?.bg}`);
   if (!Array.isArray(s.scene?.items) || s.scene.items.length < 2 || s.scene.items.length > 4) E('scene.items 2~4개');
   if (!Array.isArray(s.outro) || (s.outro.length !== 3 && !s.prose)) E('outro 3줄'); // 연재 원문의 중간 화는 1줄
