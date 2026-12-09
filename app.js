@@ -1327,10 +1327,11 @@ document.addEventListener('keydown', (e) => {
 // 들어올 때와 "Read Lab"을 누를 때 보여 줌. 표지의 버튼을 누르는 순간 오디오도 깨워 둠(브라우저 자동 재생 정책).
 const cover = $('cover');
 function renderCover() {
-  $('coverSub').textContent = t('coverSub', stories.length);
+  // 수는 작품 단위(연재 여러 화 = 1편)
+  $('coverSub').textContent = t('coverSub', groupSeries(stories).length);
   $('coverToc').replaceChildren(...sources().map((src) => {
     const b = document.createElement('button');
-    b.append(srcLabel(src), Object.assign(document.createElement('span'), { textContent: stories.filter((s) => s.source === src).length }));
+    b.append(srcLabel(src), Object.assign(document.createElement('span'), { textContent: groupSeries(stories.filter((s) => s.source === src)).length }));
     b.onclick = () => {
       srcFilter = src;
       try { localStorage.setItem(FILTER_KEY, src); } catch (_) { /* ignore */ }
@@ -1435,7 +1436,7 @@ function renderLibrary() {
     jump.append(chip);
     const sign = document.createElement('h3');
     sign.className = 'lib-sign';
-    sign.append(srcLabel(src), Object.assign(document.createElement('small'), { textContent: t('libBooks', list.length) }));
+    sign.append(srcLabel(src), Object.assign(document.createElement('small'), { textContent: t('libBooks', items.length) }));
     const books = document.createElement('div');
     books.className = 'lib-books collapsed';
     books.append(...items.map(spineOf));
