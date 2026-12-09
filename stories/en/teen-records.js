@@ -12,7 +12,7 @@ export default {
     ],
     lines: [
       ['해설', 'In 1780, a Joseon embassy left Hanyang to celebrate the seventieth birthday of the Qing emperor Qianlong.'],
-      ['해설', 'Its leader was Park Myeong-won, and his younger relative Park Ji-won traveled with him.'],
+      ['해설', 'Its leader was Park Myeong-won, and his younger cousin Park Ji-won traveled with him.'],
       ['해설', 'Park Ji-won held no office. He joined as a family member allowed to accompany the envoy.'],
       ['학생', 'Teacher, he could join an embassy without any government post?'],
       ['선생님', 'There was a way for that. With no official duties, he was free to look around as he liked.'],
