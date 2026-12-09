@@ -350,6 +350,7 @@ button { cursor: pointer; }
 .cover-deco { font-size: clamp(1.8rem, 6vw, 2.6rem); letter-spacing: 0.1em; }
 .cover-title { margin: 0; font-family: var(--font-title); font-weight: 400; font-size: clamp(3rem, 12vw, 5rem); line-height: 1.1; text-shadow: 0 3px 0 rgba(0, 0, 0, 0.15); }
 .cover-sub { margin: 0; font-size: 1.15rem; font-weight: 500; }
+.cover-total { margin: 0; padding: 3px 12px; border-radius: 999px; background: rgba(0, 0, 0, 0.14); font-size: 0.95rem; font-weight: 500; }
 .cover-toc { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 10px 0; }
 .cover-toc button {
   border: 0; border-radius: 999px; padding: 6px 14px; background: rgba(255, 253, 248, 0.92); color: #2a2f3d;

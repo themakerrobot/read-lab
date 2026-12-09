@@ -90,6 +90,7 @@ const UI = {
     nextStory: '다음 이야기로 넘어갈게요.', end: '끝! 다시 들으려면 재생을 눌러 주세요.', pic: '그림', voiceOf: '목소리', ageOf: '나이',
     hear: '들어보기', think: '생각해 볼까요?', cover: '표지', page: (a, b) => `${a} / ${b} 쪽`, prog: (a, b) => `${a}/${b} 문장`, progTitle: '읽는 문장 / 전체 문장(제목 포함)',
     tapHint: '재생을 누르거나, 듣고 싶은 문장을 눌러 주세요.', readFirst: '목소리를 준비하는 동안 먼저 읽어 보세요.',
+    coverTotal: (all, k, tn) => `모두 ${all.toLocaleString('ko-KR')}편 · 어린이 ${k.toLocaleString('ko-KR')} · 청소년 ${tn.toLocaleString('ko-KR')}`,
     coverSub: (n) => (age === 'teen' ? `청소년 읽을거리 ${n}편 · 근대 소설 원문과 세계 명작을 목소리로` : `이야기 ${n}편을 인물마다 다른 목소리로 들려줘요`), resume: (t) => `▶ 이어 읽기 · ${t}`,
     ready: (b, s) => `준비 완료 (${b} · ${s})`, synthFail: (m) => `음성을 만들지 못했어요: ${m}`,
     loadFail: '음성 엔진을 불러오지 못했어요 (모델 파일을 받지 못함)', loadFailMsg: (m) => `음성 엔진을 불러오지 못했어요: ${m}`,
@@ -117,6 +118,7 @@ const UI = {
     nextStory: 'Next story!', end: 'The end! Press play to hear it again.', pic: 'picture', voiceOf: 'voice', ageOf: 'age',
     hear: 'Listen', think: 'Let’s think!', cover: 'Cover', page: (a, b) => `Page ${a} / ${b}`, prog: (a, b) => `Line ${a}/${b}`, progTitle: 'Line being read / all lines (title included)',
     tapHint: 'Press play, or tap a sentence to hear it.', readFirst: 'Read first while the voice gets ready.',
+    coverTotal: (all, k, tn) => `${all.toLocaleString('en-US')} stories in all · Kids ${k.toLocaleString('en-US')} · Teens ${tn.toLocaleString('en-US')}`,
     coverSub: (n) => `${n} stories in English`, resume: (t) => `▶ Keep reading · ${t}`,
     ready: (b) => `Ready (${b})`, synthFail: (m) => `Could not make the voice: ${m}`,
     loadFail: 'Could not load the voice engine (model files)', loadFailMsg: (m) => `Could not load the voice engine: ${m}`,
@@ -1329,6 +1331,11 @@ const cover = $('cover');
 function renderCover() {
   // 수는 작품 단위(연재 여러 화 = 1편)
   $('coverSub').textContent = t('coverSub', groupSeries(stories).length);
+  // 전체 수: 앱에 든 이야기(직접 만든 이야기 빼고), 영문 모드는 영어 원고가 있는 것만
+  const base = INDEX.filter((s) => lang !== 'en' || s.en);
+  const kidN = groupSeries(base.filter((s) => s.age !== 'teen')).length;
+  const teenN = groupSeries(base.filter((s) => s.age === 'teen')).length;
+  $('coverTotal').textContent = t('coverTotal', kidN + teenN, kidN, teenN);
   $('coverToc').replaceChildren(...sources().map((src) => {
     const b = document.createElement('button');
     b.append(srcLabel(src), Object.assign(document.createElement('span'), { textContent: groupSeries(stories.filter((s) => s.source === src)).length }));
