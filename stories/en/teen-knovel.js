@@ -369,7 +369,7 @@ export default {
     names: SR,
     outro: [
       'After Yeongsin was gone, Donghyeok vowed to do the work of two. What does that promise mean?',
-      'At the end, Donghyeok walks toward the shade of evergreens. How does that connect to the title?',
+      'At the end, Donghyeok climbs the hill of evergreens. How does that connect to the title?',
       'What might it look like in our lives to carry on someone’s unfinished work?',
     ],
     lines: [
@@ -398,7 +398,7 @@ export default {
       ['해설', 'Standing alone before her grave, Donghyeok sank into emptiness for a time.'],
       ['동혁', 'No. While I live, I must live with worth. I will do the work of two, for her too.'],
       ['해설', 'Donghyeok returned to Hangok-ri. On the hill, the firs and pines they had planted stood green.'],
-      ['해설', 'He walked silently toward the shade of those evergreen trees.'],
+      ['해설', 'He slowly climbed the hill where those evergreen trees stood.'],
       ['해설', 'Sangnoksu won a 1935 novel contest for a newspaper’s fifteenth anniversary and ran in that paper.'],
       ['해설', 'Yeongsin was based on Choe Yongsin, who taught in a Gyeonggi village and died young in 1935.'],
       ['해설', 'In 1936, the year the serial ended, the writer Sim Hun also died of illness.'],
