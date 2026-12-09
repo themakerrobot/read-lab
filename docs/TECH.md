@@ -104,14 +104,14 @@ Tab S8(Qualcomm Adreno)에서 WebGPU 32비트로 돌리면 목소리 대신 "딴
 | 어린이 | 세계 민담 | `world.js` 외 5개 | 73 | 73 |
 | 어린이 | 세계 도시 탐방 | `city-a.js` 외 15개 | 82 | 164 |
 | 어린이 | 고사성어 | `gosa.js` `gosa2.js` `gosa3.js` | 40 | 40 |
-| 어린이 | 속담 이야기 | `proverb.js` | 10 | 10 |
+| 어린이 | 속담 이야기 | `proverb.js` `proverb2.js` | 20 | 20 |
 | 어린이 | 명작 동화 | `classics.js` `classics2.js` | 17 | 17 |
 | 어린이 | 명작 연재 | `serial-a.js` 외 6개 | 16 | 65 |
 | 어린이 | 우리 고전 | `gojeon.js` | 8 | 8 |
-| 어린이 | 신화와 역사 | `history.js` `history2.js` | 22 | 22 |
+| 어린이 | 신화와 역사 | `history.js` `history2.js` `history3.js` | 28 | 28 |
 | 어린이 | 세계 위인 | `people.js` `people2.js` | 15 | 15 |
-| 어린이 | 자연 관찰 | `nature.js` `nature2.js` `nature3.js` | 20 | 20 |
-| 어린이 | 과학 탐구 | `science.js` | 10 | 10 |
+| 어린이 | 자연 관찰 | `nature.js` `nature2.js` `nature3.js` `nature4.js` | 30 | 30 |
+| 어린이 | 과학 탐구 | `science.js` `science2.js` | 20 | 20 |
 | 청소년 | 근대 소설 | `teen-modern.js` `teen-modern2.js` `teen-modern3.js` `teen-knovel.js` | 20 | 68 |
 | 청소년 | 수필·편지 | `teen-modern.js` `teen-a.js` `teen-ideas.js` | 5 | 5 |
 | 청소년 | 고전 산문 | `teen-a.js` `teen-f.js` `teen-records.js` | 11 | 20 |
