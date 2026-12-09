@@ -1,6 +1,7 @@
 import { createTTS, VOICES, ENGINE_KEY, engineSettings, engineAdjustable } from './tts-client.js';
 import { INDEX } from './stories/index.js';
 import { createBGM } from './bgm.js';
+import { createSFX, sfxOf } from './sfx.js';
 const HAS_EN = INDEX.some((s) => s.en);
 // 청소년 영어 원고가 하나라도 있으면 영문 모드에서도 어린이/청소년을 고를 수 있음
 const HAS_TEEN_EN = INDEX.some((s) => s.en && s.age === 'teen');
@@ -36,6 +37,7 @@ const LAST_KEY = 'story-player:last'; // 이어 읽기: { id, idx }
 const AGE_KEY = 'story-player:age'; // 'kid' | 'teen'
 const LANG_KEY = 'story-player:lang'; // 'ko' | 'en' (영문 모드: 영어 학습용 원고가 있는 이야기만)
 const BGM_KEY = 'story-player:bgm'; // '1' = 배경음악 켬(기본 꺼짐)
+const SFX_KEY = 'story-player:sfx'; // '0' = 효과음·자연 소리 끔(기본 켬)
 // 전체 빠르기: 인물마다 정한 빠르기에 곱함(아이가 따라오기 쉽게 조금 천천히)
 const BASE_SPEED = 0.93;
 // 영문 모드는 영어를 처음 배우는 아이용이라 한 번 더 천천히
@@ -103,7 +105,7 @@ const UI = {
     engHint: 'PC에서만 바꿀 수 있습니다. 32비트는 원본과 같은 음질이고 WebGPU(안 되면 CPU)로, 8비트는 가볍고 CPU로 돕니다. 바꾸면 모델을 새로 받고 페이지를 다시 불러옵니다.',
     engApply: '적용', engClear: '받은 모델 지우기', engClearAsk: '이 기기에 받아 둔 음성 모델을 지울까요? 다음에 열 때 다시 받습니다.',
     library: '📚 책장으로 보기', libTitle: '책장', libCover: '← 표지', libRead: '📖 읽기', libPutBack: '책장에 꽂기',
-    libMore: (n) => `모두 보기 · ${n}권`, libLess: '접기', libBooks: (n) => `${n}권`, libJump: '모음 바로 가기', bgm: '배경음악',
+    libMore: (n) => `모두 보기 · ${n}권`, libLess: '접기', libBooks: (n) => `${n}권`, libJump: '모음 바로 가기', bgm: '배경음악', sfx: '효과음·자연 소리',
   },
   en: {
     shelf: '📚 Stories', kids: 'Kids', teens: 'Teens', app: 'Read Lab', toCover: 'Back to the cover', ai: '🤖 AI Voice', aiTitle: 'About the AI voice',
@@ -131,7 +133,7 @@ const UI = {
     engHint: 'Available on computers only. 32-bit sounds the same as the original and runs on WebGPU (or the CPU if WebGPU is unavailable); 8-bit is lighter and runs on the CPU. Changing this downloads the model again and reloads the page.',
     engApply: 'Apply', engClear: 'Delete saved models', engClearAsk: 'Delete the voice model saved on this device? It will download again next time.',
     library: '📚 Bookshelf', libTitle: 'Bookshelf', libCover: '← Cover', libRead: '📖 Read', libPutBack: 'Put it back',
-    libMore: (n) => `Show all · ${n}`, libLess: 'Show less', libBooks: (n) => `${n} books`, libJump: 'Jump to a shelf', bgm: 'Background music',
+    libMore: (n) => `Show all · ${n}`, libLess: 'Show less', libBooks: (n) => `${n} books`, libJump: 'Jump to a shelf', bgm: 'Background music', sfx: 'Sound effects',
   },
 };
 // 모음 이름(영문 모드)
@@ -234,6 +236,7 @@ let playing = false;
 let runId = 0;
 let audioCtx = null;
 const bgm = createBGM(() => ensureCtx());
+const sfx = createSFX(() => ensureCtx());
 let source = null;
 // key → { p: Promise<Float32Array>, started: boolean }
 const audioCache = new Map();
@@ -427,12 +430,15 @@ function ensureCtx() {
   return audioCtx;
 }
 function stopAudio() {
+  fxEnd();
+  sfx.cancel();
   if (source) { source.onended = null; try { source.stop(); } catch (_) { /* ended */ } source = null; }
 }
 // tail: 소리 뒤에 붙일 쉼(ms). 타이머(setTimeout)로 기다리지 않고 소리 안에 무음으로 넣음 →
 // 화면이 꺼져 타이머가 느려져도(백그라운드에서 최대 1초 단위) 쉼 길이가 그대로 유지됨
 // rate: 목소리 나이의 음 높이(재생 속도). 쉼은 rate 배 길게 넣어 실제 쉼 길이가 같게 함.
-function playPCM(pcm, tail = 0, rate = 1) {
+// fxi: 읽는 문장 번호(주면 말하는 인물·낱말 밝히기·효과음을 소리에 맞춰 보여 줌)
+function playPCM(pcm, tail = 0, rate = 1, fxi = -1) {
   const ctx = ensureCtx();
   const pad = Math.floor((tail / 1000) * tts.sampleRate * rate);
   const buf = ctx.createBuffer(1, pcm.length + pad, tts.sampleRate);
@@ -444,8 +450,10 @@ function playPCM(pcm, tail = 0, rate = 1) {
     source.connect(ctx.destination);
     source.onended = () => { source = null; resolve(); };
     source.start();
-    // 목소리가 나오는 동안만 배경음악을 줄임(뒤에 붙인 쉼 동안은 다시 키움)
+    if (fxi >= 0) fxBegin(fxi, pcm, rate, ctx.currentTime);
+    // 목소리가 나오는 동안만 배경음악·자연 소리를 줄임(뒤에 붙인 쉼 동안은 다시 키움)
     bgm.duck(ctx.currentTime, ctx.currentTime + pcm.length / tts.sampleRate / rate);
+    sfx.duck(ctx.currentTime, ctx.currentTime + pcm.length / tts.sampleRate / rate);
   });
 }
 function wait(ms) { return new Promise((r) => setTimeout(r, ms)); }
@@ -568,6 +576,157 @@ function renderFilter() {
   }));
 }
 
+/* ---------- 실감 효과: 말하는 인물, 읽는 낱말 밝히기, 효과음 ---------- */
+// 문장 소리를 받으면 소리 크기 흐름(envelope)을 뽑아, 소리가 나는 동안 화면을 그에 맞춰 움직임.
+// - 말하는 인물: 이름에 든 낱말로 그림 속 이모지를 찾아(그림에 있을 때만) 소리 크기만큼 들썩이게 하고, 위에 이름 말풍선.
+//   이모지를 못 찾으면 이름 말풍선만 그림 위쪽에. 해설은 말풍선 없음.
+// - 읽는 낱말: 소리가 나는 구간을 낱말의 글자 수(쉼표·마침표는 쉼 몫을 더함)로 나눠 어림. CSS Custom Highlight로 칠함(글자 구조는 그대로)
+// - 효과음: 문장에 "쿵", "풍덩" 같은 낱말이 있으면 그 낱말을 읽는 때에 냄(sfx.js)
+const FIGURES = [
+  [['🐉', '🐲'], /^용$|용왕|이무기/], [['🐰', '🐇'], /토끼/], [['🐢'], /거북/], [['🦊'], /여우/], [['🐯', '🐅'], /호랑이|^범$/],
+  [['🦁'], /사자/], [['🐺'], /늑대/], [['🐻'], /곰/], [['🐭', '🐁'], /쥐/], [['🐱', '🐈'], /고양이/], [['🐸'], /개구리|올챙이/],
+  [['🐶', '🐕'], /개$|강아지|누렁이|복실/], [['🐒', '🐵'], /원숭이/], [['🐴', '🐎'], /말$|망아지|당나귀/], [['🐄', '🐂'], /소$|송아지/],
+  [['🐐'], /염소/], [['🐑'], /양$/], [['🐷', '🐖'], /돼지/], [['🐣', '🐤'], /병아리/], [['🐔', '🐓'], /닭/], [['🦆'], /오리/],
+  [['🦢'], /백조|고니/], [['🦅'], /독수리|^매$/], [['🦉'], /부엉이|올빼미/], [['🦜'], /앵무/], [['🐦', '🐦‍⬛'], /새$|참새|까치|제비|비둘기|까마귀|종달/],
+  [['🐜'], /개미/], [['🐝'], /벌$/], [['🦋'], /나비/], [['🐛'], /애벌레/], [['🦗'], /베짱이|귀뚜라미|메뚜기/], [['🐌'], /달팽이/],
+  [['🕷️'], /거미/], [['🐟', '🐠'], /물고기|붕어|잉어/], [['🐳', '🐋'], /고래/], [['🦈'], /상어/], [['🐙'], /문어/], [['🦀'], /게$/],
+  [['🦐'], /새우/], [['🐚'], /조개/], [['🐍'], /뱀/], [['🐊'], /악어/], [['🐘'], /코끼리/], [['🦒'], /기린/], [['🐿️'], /다람쥐|청설모/],
+  [['🦔'], /고슴도치/], [['🦌'], /사슴|노루/], [['🐧'], /펭귄/], [['🦇'], /박쥐/], [['🦫'], /비버/], [['🐪', '🐫'], /낙타/],
+  [['🦥'], /나무늘보/], [['🦎'], /도마뱀|카멜레온/], [['🐬'], /돌고래/], [['🐗'], /멧돼지/],
+  [['👴'], /할아버지|영감|노인|훈장/], [['👵'], /할머니|노파|할멈/], [['🤴'], /왕자/], [['👸'], /공주|왕비|여왕|왕후/],
+  [['👑', '🤴'], /임금|왕$|왕님|황제|대왕/], [['👶'], /아기$/], [['👦'], /소년|아들|도령|꼬마|총각|오빠|형$|동생/],
+  [['👧'], /소녀|딸|누나|언니|아가씨/], [['👩'], /엄마|어머니|아내|부인|아주머니|여인/],
+  [['👨', '🧔'], /아빠|아버지|남편|아저씨|농부|나무꾼|어부|상인/], [['🧙', '🧙‍♀️'], /마법사|마녀/], [['🧚'], /요정/], [['👹'], /도깨비/],
+  [['☀️', '🌞'], /해님|^해$|태양/], [['🌙'], /달님|^달$/], [['🌬️'], /바람/], [['☁️'], /구름/], [['⭐', '🌟'], /별님|^별$/],
+];
+function figureOf(name) {
+  const items = [...el.scene.querySelectorAll('.item')];
+  for (const [ems, re] of FIGURES) {
+    if (!re.test(name)) continue;
+    const hit = items.find((n) => ems.includes(n.textContent));
+    if (hit) return hit;
+  }
+  return null;
+}
+const HL = window.Highlight && window.CSS?.highlights ? new Highlight() : null;
+if (HL) CSS.highlights.set('rl-word', HL);
+const FX_FPS = 40;
+let fxNow = null;
+let fxRaf = 0;
+let lastSfx = { name: '', i: -2 };
+// 소리 크기 흐름: 1/40초마다 RMS, 문장 안 가장 큰 값을 1로
+function envelopeOf(pcm) {
+  const step = Math.max(1, Math.round(tts.sampleRate / FX_FPS));
+  const env = new Float32Array(Math.ceil(pcm.length / step));
+  let max = 0;
+  for (let f = 0; f < env.length; f++) {
+    const a = f * step;
+    const b = Math.min(pcm.length, a + step);
+    let sum = 0;
+    for (let k = a; k < b; k++) sum += pcm[k] * pcm[k];
+    env[f] = Math.sqrt(sum / Math.max(1, b - a));
+    if (env[f] > max) max = env[f];
+  }
+  if (max > 0) for (let f = 0; f < env.length; f++) env[f] /= max;
+  return env;
+}
+// 문장의 낱말들(쪽을 넘어 나뉜 조각까지): 글자 노드, 위치, 글자 수, 뒤의 쉼 몫
+function wordsOf(i) {
+  const out = [];
+  for (const host of [sents[i], ...(sents[i]?._parts || [])]) {
+    if (!host) continue;
+    const walk = document.createTreeWalker(host, NodeFilter.SHOW_TEXT);
+    for (let node = walk.nextNode(); node; node = walk.nextNode()) {
+      for (const m of node.data.matchAll(/\S+/g)) {
+        const w = (m[0].match(/[\p{L}\p{N}]/gu) || []).length;
+        if (!w) continue;
+        const pause = /[,，、;:][”’"')]*$/.test(m[0]) ? 2 : /[.?!…][”’"')]*$/.test(m[0]) ? 3 : 0;
+        out.push({ node, a: m.index, b: m.index + m[0].length, w, pause });
+      }
+    }
+  }
+  return out;
+}
+function bubble(who, fig) {
+  const b = document.createElement('span');
+  b.className = 'say';
+  b.textContent = nameOf(who);
+  b.style.setProperty('--c', colorOf(who) || 'var(--ink)');
+  el.scene.append(b);
+  if (fig) {
+    fig.classList.add('talk');
+    b.style.left = fig.style.left;
+    const sr = el.scene.getBoundingClientRect();
+    const fr = fig.getBoundingClientRect();
+    b.style.top = `${Math.max(2, fr.top - sr.top - b.offsetHeight - 6)}px`;
+  } else b.classList.add('free');
+  return b;
+}
+const lettersOf = (s) => (s.replace(TAG_RE, '').match(/[\p{L}\p{N}]/gu) || []).length;
+function fxBegin(i, pcm, rate, t0) {
+  fxEnd();
+  if (!story || !seq[i]) return;
+  const env = envelopeOf(pcm);
+  // 소리가 실제로 나는 구간(앞뒤 무음 빼고), 합성 시각(초)
+  let v0 = 0;
+  let v1 = env.length - 1;
+  while (v0 < v1 && env[v0] < 0.08) v0++;
+  while (v1 > v0 && env[v1] < 0.08) v1--;
+  const s0 = v0 / FX_FPS;
+  const s1 = (v1 + 1) / FX_FPS;
+  const words = HL ? wordsOf(i) : [];
+  const total = words.reduce((a, w, k) => a + w.w + (k < words.length - 1 ? w.pause : 0), 0) || 1;
+  let cum = 0;
+  for (const w of words) { w.t = s0 + (cum / total) * (s1 - s0); cum += w.w + w.pause; }
+  const { who, text, ask } = seq[i];
+  const talk = who !== NARRATOR && !ask && !story.image;
+  const fig = talk ? figureOf(who) : null;
+  fxNow = { env, rate, t0, words, w: -1, fig, say: talk ? bubble(who, fig) : null, end: pcm.length / tts.sampleRate };
+  // 효과음: 그 낱말을 읽는 때에(같은 효과음이 바로 앞 문장에도 났으면 건너뜀). 시는 효과음 없음
+  if (sfx.enabled && !story.poem) {
+    const m = sfxOf(text, story.lang === 'en' ? 'en' : 'ko');
+    if (m && !(lastSfx.name === m.name && lastSfx.i === i - 1)) {
+      const frac = lettersOf(text.slice(0, m.at)) / Math.max(1, lettersOf(text));
+      sfx.play(m.name, t0 + (s0 + frac * (s1 - s0)) / rate);
+      lastSfx = { name: m.name, i };
+    }
+  }
+  fxRaf = requestAnimationFrame(fxTick);
+}
+function fxTick() {
+  const f = fxNow;
+  if (!f || !audioCtx) return;
+  const st = (audioCtx.currentTime - f.t0) * f.rate; // 합성 시각
+  if (st > f.end) { fxEnd(); return; }
+  const amp = reduceMotion() ? 0 : (f.env[Math.min(f.env.length - 1, Math.floor(st * FX_FPS))] || 0) ** 0.7;
+  f.fig?.style.setProperty('--amp', amp.toFixed(3));
+  f.say?.style.setProperty('--amp', amp.toFixed(3));
+  let k = f.w;
+  while (k + 1 < f.words.length && f.words[k + 1].t <= st) k++;
+  if (k !== f.w) {
+    f.w = k;
+    const w = f.words[k];
+    HL.clear();
+    if (w.node.isConnected && w.b <= w.node.length) {
+      const r = new Range();
+      r.setStart(w.node, w.a);
+      r.setEnd(w.node, w.b);
+      HL.add(r);
+    }
+  }
+  fxRaf = requestAnimationFrame(fxTick);
+}
+function fxEnd() {
+  cancelAnimationFrame(fxRaf);
+  HL?.clear();
+  const f = fxNow;
+  fxNow = null;
+  if (!f) return;
+  f.fig?.classList.remove('talk');
+  f.fig?.style.removeProperty('--amp');
+  f.say?.remove();
+}
+
 /* ---------- 재생 루프 ---------- */
 async function run(from) {
   const my = ++runId;
@@ -605,7 +764,7 @@ async function run(from) {
     const turns = turnsOf(idx, pcm.length / tts.sampleRate / rate).map(({ at, page }) => setTimeout(() => {
       if (my === runId && page >= 0 && page !== curPage) flip('fwd', () => showPage(page));
     }, at * 1000));
-    await playPCM(pcm, seq[idx].q ? THINK_MS : GAP_MS + (seq[idx + 1]?.stanza ? (story.prose ? PARA_MS : STANZA_MS) : 0), rate);
+    await playPCM(pcm, seq[idx].q ? THINK_MS : GAP_MS + (seq[idx + 1]?.stanza ? (story.prose ? PARA_MS : STANZA_MS) : 0), rate, idx);
     turns.forEach(clearTimeout);
     if (my !== runId) return;
     idx += 1;
@@ -745,6 +904,7 @@ function renderStoryList() {
 }
 // 삽화: story.image(그린 그림)가 있으면 그것을, 없으면 배경 + 그림 장면(scene)을 그림
 function renderScene() {
+  fxEnd();
   el.scene.setAttribute('aria-label', `${story.title} ${t('pic')}`);
   if (story.image) {
     const img = document.createElement('img');
@@ -1184,6 +1344,7 @@ function highlight(i) {
 }
 function renderPlayState() {
   bgm.sync(playing, story?.scene?.bg);
+  sfx.sync(playing, story?.scene?.bg);
   el.play.textContent = playing ? '❚❚' : '▶';
   el.play.setAttribute('aria-label', playing ? t('pause') : t('play'));
   el.play.disabled = !ready || !story;
@@ -1302,6 +1463,19 @@ $('bgmBtn').onclick = () => {
   if (bgm.enabled) ensureCtx();
   bgm.sync(playing, story?.scene?.bg);
   renderBgm();
+};
+function renderSfx() {
+  $('sfxBtn').setAttribute('aria-pressed', String(sfx.enabled));
+  $('sfxBtn').title = t('sfx');
+}
+try { sfx.enabled = localStorage.getItem(SFX_KEY) !== '0'; } catch (_) { /* ignore */ }
+renderSfx();
+$('sfxBtn').onclick = () => {
+  sfx.enabled = !sfx.enabled;
+  try { localStorage.setItem(SFX_KEY, sfx.enabled ? '1' : '0'); } catch (_) { /* ignore */ }
+  if (sfx.enabled) ensureCtx();
+  sfx.sync(playing, story?.scene?.bg);
+  renderSfx();
 };
 el.play.onclick = () => {
   if (!ready || !story) return;

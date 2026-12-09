@@ -196,6 +196,25 @@ button { cursor: pointer; }
   border-radius: 14px; background-position: center 58%;
 }
 .page.compact .scene .item { bottom: 6%; font-size: clamp(1.5rem, 6vh, 3rem); }
+/* 실감 효과: 말하는 인물 이모지가 목소리 크기(--amp 0~1)만큼 들썩임, 위에 이름 말풍선. 읽는 낱말은 진하게 칠함 */
+.scene .item { transition: transform 0.08s linear; }
+.scene .item.talk {
+  transform: translate(-50%, calc(var(--amp, 0) * -18%)) scale(calc(1 + var(--amp, 0) * 0.12));
+  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.95)) drop-shadow(0 4px 3px rgba(0, 0, 0, 0.18));
+}
+.scene .say {
+  top: 8px; z-index: 1; padding: 2px 10px; border-radius: 12px; white-space: nowrap;
+  background: rgba(255, 253, 248, 0.95); color: var(--c); box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  font-family: var(--font-title); font-size: clamp(0.8rem, 2.2vh, 1.05rem);
+  transform: translate(-50%, 0) scale(calc(1 + var(--amp, 0) * 0.08)); transform-origin: 50% 100%;
+}
+.scene .say::after {
+  content: ''; position: absolute; left: 50%; bottom: -5px; margin-left: -5px;
+  border: 5px solid transparent; border-bottom: 0; border-top-color: rgba(255, 253, 248, 0.95);
+}
+.scene .say.free { left: 50%; }
+.scene .say.free::after { display: none; }
+::highlight(rl-word) { background-color: #f2b33d; color: #2a2f3d; }
 @media (max-height: 640px) { .page.compact .scene { display: none; } }
 .page.compact .page-head { margin-bottom: 10px; }
 .page.compact .head-text { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 2px 14px; }
@@ -298,6 +317,16 @@ button { cursor: pointer; }
 .repeat { margin-left: auto; }
 .repeat select, .quality select { border: 1px solid var(--line); background: var(--paper); border-radius: 8px; padding: 4px 6px; }
 .progress { font-size: 0.9rem; color: var(--ink-soft); min-width: 4em; text-align: right; white-space: nowrap; }
+/* 아주 좁은 화면(폭 360px 이하): 단추를 조금 줄여 문장 수가 눌리지 않게 */
+@media (max-width: 360px) {
+  .transport { gap: 4px; padding-left: 10px; padding-right: 10px; }
+  .transport .tbtn:not(.play) { width: 36px; height: 36px; }
+  .transport .tbtn.bgm { font-size: 1rem; }
+  .transport .progress { flex-shrink: 0; }
+  .transport .repeat { min-width: 0; flex-shrink: 1; }
+  .transport .repeat select { min-width: 0; max-width: 100%; padding: 4px 2px; }
+  .tbtn.bgm[aria-pressed="false"]::after { left: 8px; right: 8px; }
+}
 /* 좁은 화면(휴대폰): 재생바를 한 줄로 유지해 쪽 넘기기 버튼을 가리지 않게 */
 @media (max-width: 600px) {
   .transport { flex-wrap: nowrap; gap: 6px; }

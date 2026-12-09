@@ -27,6 +27,7 @@
 | 글꼴 `vendor/fonts/` (`Noto Sans KR`, `Jua`) | Pages | `unicode-range` 조각, 쓰인 글자 조각만 받음 |
 | 배경 그림 `art/bg/*.svg` | Pages | 배경 8종 × 10장, 모두 약 450KB. 연 이야기에서 보는 쪽의 그림(장당 2~6KB)만 받음 |
 | 배경음악 `bgm.js` | Pages | 음원 파일 없음. Web Audio로 직접 연주(약 15KB 코드) |
+| 효과음·자연 소리 `sfx.js` | Pages | 음원 파일 없음. Web Audio로 직접 합성(약 13KB 코드) |
 | onnxruntime-web 1.22.0 | jsDelivr 먼저 → 실패 시 `vendor/ort/` | wasm 약 21.9MB. 서비스 워커가 기기에 보관 |
 | 음성 모델 `.onnx` | Hugging Face | Pages 사용량 없음 |
 
@@ -40,6 +41,8 @@
 - `app.js` — 화면·재생 로직, 한/영 문구(`app` 키가 제목)
 - `tts.js` / `tts-worker.js` / `tts-client.js` — 음성 엔진(onnxruntime-web, WebGPU/WASM)
 - `bgm.js` — 배경음악(배경 8종 × 3곡, 무작위로 돌림, 목소리 나올 때 줄임). 기본 꺼짐
+- `sfx.js` — 효과음(문장의 "쿵"·"풍덩" 같은 낱말에 맞춰)과 배경별 자연 소리(바람·물·새·풀벌레·장작). 기본 켬(🔔)
+- `app.js` 실감 효과: 말하는 인물 이모지가 목소리 크기만큼 들썩이고 이름 말풍선, 읽는 낱말 밝히기(CSS Custom Highlight)
 - `art/bg/` — 배경 그림 SVG(`<bg>-01~10`). 책(연재는 연재 전체)과 배경으로 시작 그림을 정하고 쪽마다 다음 그림으로 넘어감(같은 책·같은 쪽이면 언제나 같은 그림). 그림마다 지역 표시(`app.js` `ART_TAGS`: k 한국·동아시아, w 서양, n 어디나)가 있고, 이야기 지역(`EAST_SRC`, `KR_RE`, `EA_RE`)에 맞는 그림만 씀
 - `coi-sw.js` — 교차 출처 격리 서비스 워커
 - `stories/` — 이야기 데이터(`files.js` 목록, `index.js` 색인, `en/` 영어 원고)
@@ -51,7 +54,7 @@
 
 - 이야기 추가: `stories/<파일>.js` 작성 → `stories/files.js`에 등록 → `node tools/build-index.mjs` → `node tools/check-stories.mjs`(색인 최신 여부까지 확인). 영어 원고는 `node tools/check-en.mjs`.
 - 로컬 확인: 저장소 루트에서 `python3 -m http.server 8000` → http://localhost:8000
-- 기기 저장 키(`localStorage`)는 이름을 바꾸지 않습니다: `story-player:*`(`app.js`, 배경음악 켜기는 `story-player:bgm`), `story-play:engine`(`tts-client.js`). 옛 이름이지만, 바꾸면 사용자의 이어 읽기·설정·직접 만든 이야기가 초기화됩니다.
+- 기기 저장 키(`localStorage`)는 이름을 바꾸지 않습니다: `story-player:*`(`app.js`, 배경음악 켜기는 `story-player:bgm`, 효과음 끄기는 `story-player:sfx`), `story-play:engine`(`tts-client.js`). 옛 이름이지만, 바꾸면 사용자의 이어 읽기·설정·직접 만든 이야기가 초기화됩니다.
 - 커밋 메시지는 바꾼 기능의 카테고리만 짧게 씁니다(예: "이름 변경", "이야기 추가"). 작업 대화 내용이나 세션 링크는 커밋, 주석, 문서 어디에도 넣지 않습니다.
 - 답변은 한국어 존댓말로 합니다. 결론을 먼저 쓰고, 부품·라이브러리 이름은 영문 그대로 씁니다.
 
