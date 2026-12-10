@@ -228,6 +228,19 @@ body.is-playing .scene::before { animation-play-state: running; }
 @keyframes kb-a { from { transform: none; } to { transform: scale(1.1) translateX(-3%); } }
 @keyframes kb-b { from { transform: scale(1.1) translateX(3%); } to { transform: none; } }
 .scene .say { z-index: 3; }
+/* 깊이감: 배경은 반대로, 인물·말풍선은 마우스(재생 중엔 저절로) 쪽으로 조금 움직임(시차). 인물 발밑 그림자, 가장자리 어둡게 */
+.scene::before { inset: -3%; translate: var(--bgx, 0) var(--bgy, 0); }
+.scene .item, .scene .say { translate: var(--fgx, 0) var(--fgy, 0); }
+.scene .item img { display: block; width: auto; height: 1.4em; object-fit: contain; -webkit-user-drag: none; }
+.page.compact .scene .item img { height: 1.2em; }
+.scene .item::after {
+  content: ''; position: absolute; z-index: -1; left: 50%; bottom: -0.05em; width: 0.8em; height: 0.16em; margin-left: -0.4em;
+  border-radius: 50%; background: radial-gradient(closest-side, rgba(20, 24, 40, 0.42), rgba(20, 24, 40, 0));
+}
+.scene .vig {
+  position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: radial-gradient(ellipse 75% 85% at 50% 42%, transparent 58%, rgba(18, 22, 44, 0.24) 100%);
+}
 /* 때: 밤이면 그림 위에 남색, 저녁이면 노을빛을 덧칠(천천히 바뀜). 인물·말풍선·날씨는 그 위에 */
 .scene::after { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: 0; transition: opacity 1.6s ease, background 1.6s ease; }
 .scene.tod-night::after { opacity: 1; background: linear-gradient(rgb(52, 66, 140), rgb(84, 100, 168)); mix-blend-mode: multiply; }
@@ -844,6 +857,7 @@ body.spread .page.compact .hint-line { grid-column: 2; grid-row: 3; }
   box-shadow: 0 0 0 4px rgba(255, 253, 248, 0.5), 0 2px 6px rgba(0, 0, 0, 0.3);
 }
 .pb-scene span { filter: drop-shadow(0 3px 2px rgba(0, 0, 0, 0.2)); }
+.pb-scene img { display: block; width: auto; height: 1.35em; }
 .pb-title { font-family: var(--font-title); font-size: clamp(1.3rem, calc(var(--w) / 11), 2rem); line-height: 1.2; color: #fff3d6; text-shadow: 0 2px 0 rgba(0, 0, 0, 0.25); }
 .pb-src { font-size: 0.85rem; opacity: 0.85; letter-spacing: 0.05em; }
 .pb-spine, .pb-pages { left: calc((var(--w) - var(--d)) / 2); width: var(--d); }

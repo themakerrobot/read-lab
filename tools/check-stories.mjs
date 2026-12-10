@@ -13,6 +13,10 @@ if (files.length) {
 }
 const errs = [];
 const warn = [];
+// 인물 3D 그림(art/emoji/). 없으면 글자 이모지로 나오니 경고만
+const { existsSync } = await import('node:fs');
+const emojiFile = (e) => [...e].map((c) => c.codePointAt(0).toString(16)).filter((h) => h !== 'fe0f').join('-');
+const noArt = new Set();
 const ids = new Set();
 for (const s of list) {
   const at = `[${s.id || '?'}]`;
@@ -26,6 +30,7 @@ for (const s of list) {
   if ([...(s.title || '')].length > tmax) E(`title ${tmax}자 초과: ${s.title}`);
   if (!s.scene || !BGS.includes(s.scene.bg)) E(`scene.bg 잘못됨: ${s.scene?.bg}`);
   if (!Array.isArray(s.scene?.items) || s.scene.items.length < 2 || s.scene.items.length > 4) E('scene.items 2~4개');
+  for (const e of s.scene?.items || []) if (!existsSync(`art/emoji/${emojiFile(e)}.webp`)) noArt.add(e);
   if (!Array.isArray(s.outro) || (s.outro.length !== 3 && !s.prose)) E('outro 3줄'); // 연재 원문의 중간 화는 1줄
   const cast = s.cast || {};
   if (!cast['해설']) E('해설 없음');
@@ -81,6 +86,7 @@ for (const s of list) {
 const bySrc = {};
 for (const s of list) bySrc[s.source] = (bySrc[s.source] || 0) + 1;
 console.log(`이야기 ${list.length}편`, bySrc);
+if (noArt.size) warn.push(`인물 3D 그림 없음(글자 이모지로 나옴) ${noArt.size}개: ${[...noArt].join(' ')} → node tools/build-emoji.mjs`);
 if (warn.length) console.log(`경고 ${warn.length}\n  ` + warn.join('\n  '));
 // 전체 검사일 때: 앱이 쓰는 색인(stories/index.js)이 최신인지도 확인
 if (!files.length) {

@@ -603,7 +603,7 @@ function figureOf(name) {
   const items = [...el.scene.querySelectorAll('.item')];
   for (const [ems, re] of FIGURES) {
     if (!re.test(name)) continue;
-    const hit = items.find((n) => ems.includes(n.textContent));
+    const hit = items.find((n) => ems.includes(n.dataset.e));
     if (hit) return hit;
   }
   return null;
@@ -817,6 +817,51 @@ function setWeather(i) {
     el.scene.append(box);
   }
 }
+
+/* ---------- 깊이감: 배경과 인물이 다른 폭으로 움직여(시차) 입체처럼 보이게 ---------- */
+// 마우스를 그림 위에서 움직이면 그 방향으로, 재생 중에는 아주 천천히 저절로 흔들림. 기기 기울기(안드로이드)도 따름
+const depth = { x: 0, y: 0, tx: 0, ty: 0, hover: 0, tilt: null, raf: 0 };
+const calmMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+function depthTick(now) {
+  depth.raf = 0;
+  if (!story || story.image || calmMotion()) return depthApply(0, 0);
+  const sway = playing && now - depth.hover > 2500 && !depth.tilt;
+  if (sway) { depth.tx = Math.sin(now / 7000) * 0.7; depth.ty = Math.sin(now / 11000) * 0.4; }
+  else if (depth.tilt && now - depth.hover > 2500) { depth.tx = depth.tilt.x; depth.ty = depth.tilt.y; }
+  else if (now - depth.hover > 2500) { depth.tx = 0; depth.ty = 0; }
+  depth.x += (depth.tx - depth.x) * 0.08;
+  depth.y += (depth.ty - depth.y) * 0.08;
+  depthApply(depth.x, depth.y);
+  const moving = Math.abs(depth.tx - depth.x) + Math.abs(depth.ty - depth.y) > 0.002;
+  if (sway || moving || depth.tilt) depth.raf = requestAnimationFrame(depthTick);
+}
+function depthApply(x, y) {
+  const w = el.scene.clientWidth, h = el.scene.clientHeight;
+  const st = el.scene.style;
+  st.setProperty('--bgx', `${(-x * w * 0.014).toFixed(1)}px`);
+  st.setProperty('--bgy', `${(-y * h * 0.02).toFixed(1)}px`);
+  st.setProperty('--fgx', `${(x * w * 0.022).toFixed(1)}px`);
+  st.setProperty('--fgy', `${(y * h * 0.03).toFixed(1)}px`);
+}
+function depthWake() { if (!depth.raf) depth.raf = requestAnimationFrame(depthTick); }
+el.scene.addEventListener('pointermove', (e) => {
+  if (e.pointerType !== 'mouse') return;
+  const r = el.scene.getBoundingClientRect();
+  depth.tx = ((e.clientX - r.left) / r.width - 0.5) * 2;
+  depth.ty = ((e.clientY - r.top) / r.height - 0.5) * 2;
+  depth.hover = performance.now();
+  depthWake();
+});
+el.scene.addEventListener('pointerleave', () => { depth.hover = performance.now() - 2400; depthWake(); });
+// 기울기: 허락을 묻지 않아도 되는 기기(안드로이드 등)에서만. 처음 잡힌 자세를 기준으로 삼음
+let tiltBase = null;
+window.addEventListener('deviceorientation', (e) => {
+  if (e.beta == null || e.gamma == null) return;
+  if (!tiltBase) tiltBase = { b: e.beta, g: e.gamma };
+  const clamp = (v) => Math.max(-1, Math.min(1, v));
+  depth.tilt = { x: clamp((e.gamma - tiltBase.g) / 20), y: clamp((e.beta - tiltBase.b) / 20) };
+  depthWake();
+});
 
 /* ---------- 극장 모드: 그림을 크게, 글은 자막 한 줄로 ---------- */
 // 그림(#scene)을 극장 화면으로 옮겨 쓰고(인물 들썩임·말풍선·날씨가 그대로 따라옴), 끝내면 제자리로 돌려놓고 쪽을 다시 나눔
@@ -1048,6 +1093,17 @@ function seriesRow(g) {
 function renderStoryList() {
   el.storyList.replaceChildren(...listItems().map((x) => (x.group ? seriesRow(x) : storyRow(x))));
 }
+// 인물 이모지는 3D 그림(art/emoji/<코드포인트>.webp, Fluent Emoji 3D)으로. 그림이 없으면(직접 만든 이야기 등) 글자 이모지 그대로
+const emojiFile = (e) => [...e].map((c) => c.codePointAt(0).toString(16)).filter((h) => h !== 'fe0f').join('-');
+function emojiImg(e) {
+  const img = document.createElement('img');
+  img.alt = '';
+  img.draggable = false;
+  img.decoding = 'async';
+  img.src = `art/emoji/${emojiFile(e)}.webp`;
+  img.onerror = () => img.replaceWith(e);
+  return img;
+}
 // 삽화: story.image(그린 그림)가 있으면 그것을, 없으면 배경 + 그림 장면(scene)을 그림
 function renderScene() {
   fxEnd();
@@ -1069,11 +1125,16 @@ function renderScene() {
   const figs = items.map((e, k) => {
     const s = document.createElement('span');
     s.className = 'item';
-    s.textContent = e;
+    s.dataset.e = e;
     s.style.left = `${xs[k]}%`;
+    s.append(emojiImg(e));
     return s;
   });
-  el.scene.replaceChildren(...figs);
+  const vig = document.createElement('div');
+  vig.className = 'vig';
+  vig.setAttribute('aria-hidden', 'true');
+  el.scene.replaceChildren(vig, ...figs);
+  depthWake();
 }
 // 등장인물 이름을 글씨 색으로 보여 주는 한 줄
 function renderLegend() {
@@ -1498,6 +1559,7 @@ function renderPlayState() {
   bgm.sync(playing, story?.scene?.bg);
   sfx.sync(playing, story?.scene?.bg);
   document.body.classList.toggle('is-playing', playing);
+  depthWake();
   el.play.textContent = playing ? '❚❚' : '▶';
   el.play.setAttribute('aria-label', playing ? t('pause') : t('play'));
   el.play.disabled = !ready || !story;
@@ -1877,7 +1939,7 @@ function pullOut(x, spine) {
   pullBook.style.setProperty('--d', `${d}px`);
   pullBook.style.setProperty('--bc', spine.style.getPropertyValue('--bc'));
   const pbScene = pullBook.querySelector('.pb-scene');
-  pbScene.replaceChildren(...(first.scene?.items || [first.emoji || '📖']).slice(0, 4).map((e) => Object.assign(document.createElement('span'), { textContent: e })));
+  pbScene.replaceChildren(...(first.scene?.items || [first.emoji || '📖']).slice(0, 4).map((e) => { const sp = document.createElement('span'); sp.append(emojiImg(e)); return sp; }));
   pbScene.style.setProperty('--art', `url("${artOf(first.scene, first.id)}")`);
   pullBook.querySelector('.pb-title').textContent = bookTitle(x);
   pullBook.querySelector('.pb-src').textContent = srcLabel(first.source);
