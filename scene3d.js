@@ -16,6 +16,12 @@ const CRITTERS = {
   night: [['🦉', 1, 'fly'], ['🦇', 2, 'fly']],
 };
 const SLOW = /🐢|🐌|🐛|🦥/u; // 느릿느릿 걷는 인물
+// WebGL이 없는 기기는 3D를 건너뛰고 2D 그림 그대로
+let webgl = null;
+const hasWebGL = () => {
+  if (webgl == null) { try { const c = document.createElement('canvas'); webgl = !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (_) { webgl = false; } }
+  return webgl;
+};
 
 // 몸: 인물 그림은 머리만(👦👵), 상반신만(👨‍🌾🤴🧙), 온몸(🧚🐅)으로 나뉨
 // 동물 얼굴은 온몸 그림이 있으면 그것으로 바꾸고, 없으면(🦊🐻🐸) 두 발로 서는 몸을 붙임
@@ -501,17 +507,18 @@ export function createScene3D() {
   }
 
   return {
-    supports: (bg) => SUPPORTED.has(bg),
+    supports: (bg) => SUPPORTED.has(bg) && hasWebGL(),
     get active() { return !!cur; },
     // host: #scene, figs: [{ el, emoji, pct, src, extra, walks }], east: 한국·동아시아 이야기
     async mount(host, { bg, seed, figs, east, isPlaying, calm }) {
       const my = ++token;
       dispose();
-      if (!SUPPORTED.has(bg)) return false;
+      if (!SUPPORTED.has(bg) || !hasWebGL()) return false;
       let T, W;
       try { [T, W] = await Promise.all([loadThree(), loadWorlds()]); } catch (_) { return false; }
       if (my !== token || !host.isConnected) return false;
-      const renderer = new T.WebGLRenderer({ antialias: true, powerPreference: 'low-power' });
+      let renderer;
+      try { renderer = new T.WebGLRenderer({ antialias: true, powerPreference: 'low-power' }); } catch (_) { webgl = false; return false; }
       renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
       renderer.shadowMap.enabled = true;
       renderer.shadowMap.type = T.PCFShadowMap;

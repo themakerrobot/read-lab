@@ -39,7 +39,7 @@ const AGE_KEY = 'story-player:age'; // 'kid' | 'teen'
 const LANG_KEY = 'story-player:lang'; // 'ko' | 'en' (영문 모드: 영어 학습용 원고가 있는 이야기만)
 const BGM_KEY = 'story-player:bgm'; // '1' = 배경음악 켬(기본 꺼짐)
 const SFX_KEY = 'story-player:sfx'; // '0' = 효과음·자연 소리 끔(기본 켬)
-const S3D_KEY = 'story-player:3d'; // '1' = 3D 장면 켬(기본 끔)
+const S3D_KEY = 'story-player:3d'; // '0' = 3D 장면 끔(기본 켬)
 // 전체 빠르기: 인물마다 정한 빠르기에 곱함(아이가 따라오기 쉽게 조금 천천히)
 const BASE_SPEED = 0.93;
 // 영문 모드는 영어를 처음 배우는 아이용이라 한 번 더 천천히
@@ -1144,8 +1144,8 @@ function renderScene() {
 }
 // 3D 장면: 켜 두었고 그 배경을 3D로 만들 수 있으면 그림 자리에 실시간 3D를 깔고, 글자 인물은 숨겨 3D 인물 자리에 겹쳐 둠
 const scene3d = createScene3D();
-let use3d = false;
-try { use3d = localStorage.getItem(S3D_KEY) === '1'; } catch (_) { /* ignore */ }
+let use3d = true;
+try { use3d = localStorage.getItem(S3D_KEY) !== '0'; } catch (_) { /* ignore */ }
 function mount3d() {
   const bg = story?.scene?.bg;
   if (!use3d || !story || story.image || !scene3d.supports(bg)) { scene3d.unmount(); return; }
@@ -1182,7 +1182,7 @@ function mount3d() {
     bg, seed: hashOf(story.id), figs, east: region === 'k' || (region === 'ea' && bg === 'palace'),
     isPlaying: () => playing,
     calm: () => matchMedia('(prefers-reduced-motion: reduce)').matches,
-  }).then((ok) => { if (!ok) extras.forEach((n) => n.remove()); });
+  }).catch(() => false).then((ok) => { if (!ok) extras.forEach((n) => n.remove()); });
 }
 function render3dBtn() { $('s3dBtn').setAttribute('aria-pressed', String(use3d)); }
 render3dBtn();
