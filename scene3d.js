@@ -16,6 +16,10 @@ const CRITTERS = {
   night: [['🦉', 1, 'fly'], ['🦇', 2, 'fly']],
 };
 const SLOW = /🐢|🐌|🐛|🦥/u; // 느릿느릿 걷는 인물
+const AQUA = /🐟|🐠|🐡|🐳|🐋|🦈|🐬|🐙|🦑|🦀|🦞|🦐|🦭/u; // 물속 인물: 강에서는 물에 떠서 헤엄, 땅에서는 살짝 떠 있음
+// 그리기 품질: 0 보통, 1 해상도 낮춤, 2 그림자도 끔. 느린 기기에서 저절로 내려가고 이번 방문 동안 기억
+const PIXELS = [1.5, 1, 0.75];
+let quality = 0;
 // WebGL이 없는 기기는 3D를 건너뛰고 2D 그림 그대로
 let webgl = null;
 const hasWebGL = () => {
@@ -268,15 +272,16 @@ export function createScene3D() {
 
   // 원근 배치: 앞줄(z=7, 크게) 주인공, 뒷줄(z=1) 조연, 가장 뒤(z=-3, 작게) 나무·집 같은 물건
   // 줄마다 화면에서 다른 인물과 가장 덜 겹치는 자리를 골라 세우고, 인물마다 그 자리 둘레(겹치지 않는 만큼)에서만 왔다 갔다 함
-  const FRONT_Z = 7, BACK_Z = 1, DEEP_Z = -3, TALK_STEP = 1.4;
-  const ROW_Z = { front: FRONT_Z, back: BACK_Z, deep: DEEP_Z };
+  const FRONT_Z = 7, BACK_Z = 1, DEEP_Z = -3, WATER_Z = -6.5, TALK_STEP = 1.4;
+  const ROW_Z = { front: FRONT_Z, back: BACK_Z, deep: DEEP_Z, water: WATER_Z };
   const FRONT_Q = { 1: [0.5], 2: [0.2, 0.8], 3: [0.16, 0.5, 0.84] };
   const halfAt = (z) => Math.tan((cur.camera.fov * Math.PI) / 360) * (cur.base.z - z) * cur.camera.aspect * 0.86;
   const xAt = (q, z) => (q * 2 - 1) * halfAt(z); // 자리(0~1) → 그 깊이의 x
   const halfQ = (f, z) => (f.h * 0.92) / (4 * halfAt(z)); // 인물 몸 반쪽 너비(자리 단위)
   function rows(figs) {
     const byPct = [...figs].sort((p, q) => p.pct - q.pct);
-    const front = byPct.filter((f) => f.walks && !f.extra).slice(0, 3);
+    const wet = (f) => f.swim && !!cur.world.water; // 강 배경의 물속 인물은 물에 세움
+    const front = byPct.filter((f) => f.walks && !f.extra && !wet(f)).slice(0, 3);
     const rest = byPct.filter((f) => !front.includes(f));
     const placed = [];
     front.forEach((f, i) => { f.row = 'front'; f.q = FRONT_Q[front.length][i]; placed.push(f); });
@@ -289,9 +294,9 @@ export function createScene3D() {
       }
       return top;
     };
-    // 조연(걷는 것) 먼저, 물건은 나중에. 뒷줄에 자리가 없으면 가장 뒤로
-    for (const f of [...rest.filter((x) => x.walks), ...rest.filter((x) => !x.walks)]) {
-      let row = f.walks ? 'back' : 'deep';
+    // 물속 인물 먼저(물 줄), 조연(걷는 것), 물건 차례. 뒷줄에 자리가 없으면 가장 뒤로
+    for (const f of [...rest.filter(wet), ...rest.filter((x) => x.walks && !wet(x)), ...rest.filter((x) => !x.walks && !wet(x))]) {
+      let row = wet(f) ? 'water' : f.walks ? 'back' : 'deep';
       let pick = best(f, ROW_Z[row]);
       if (row === 'back' && pick.score < 0.01) { row = 'deep'; pick = best(f, DEEP_Z); }
       f.row = row; f.q = pick.q; placed.push(f);
@@ -318,7 +323,8 @@ export function createScene3D() {
       const z = ROW_Z[f.row];
       // 자리: 가운데 x와 왔다 갔다 할 수 있는 폭
       f.cell = { x: xAt(f.q, z), z, rx: f.qw * 2 * halfAt(z), rz: f.row === 'front' ? 0.6 : 0.8 };
-      if (f.x == null) { f.x = f.tx = f.cell.x; f.z = f.tz = z; }
+      if (f.row === 'water') { const wv = cur.world.water; f.cell.z = wv.z(f.cell.x) + wv.w(f.cell.x) * 0.4; f.cell.rz = 0.5; }
+      if (f.x == null) { f.x = f.tx = f.cell.x; f.z = f.tz = f.cell.z; }
     }
     cur.dirty = 2;
   }
@@ -326,7 +332,7 @@ export function createScene3D() {
   // 걷기: 쉬었다가 자기 칸 안의 다른 곳으로 걸어감. 말하는 인물은 멈춰 카메라 쪽으로 한 걸음 나옴
   function walk(f, dt, talking) {
     const c = f.cell;
-    if (talking) { f.tz = c.z + TALK_STEP; f.tx = f.x; f.wait = 1.5; }
+    if (talking) { f.tz = c.z + (f.row === 'water' ? 0.6 : TALK_STEP); f.tx = f.x; f.wait = 1.5; }
     else if (f.wait > 0) f.wait -= dt;
     else if (Math.hypot(f.tx - f.x, f.tz - f.z) < 0.08) {
       f.wait = 1.2 + Math.random() * 3.5;
@@ -356,6 +362,18 @@ export function createScene3D() {
       r.armL.rotation.z = -0.12 - gest * 0.45 * (1 + Math.sin(t * 5 + f.ph));
     }
     f.head.rotation.z = calm ? 0 : f.amp * 0.12 * Math.sin(t * 9 + f.ph);
+  }
+
+  function applyQuality() {
+    const { renderer, scene } = cur;
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, PIXELS[quality]));
+    const shadows = quality < 2;
+    if (renderer.shadowMap.enabled !== shadows) {
+      renderer.shadowMap.enabled = shadows;
+      scene.traverse((o) => { for (const m of [].concat(o.material || [])) m.needsUpdate = true; });
+    }
+    cur.samples = 0; cur.slow = null;
+    layout();
   }
 
   function frame(now) {
@@ -393,15 +411,19 @@ export function createScene3D() {
       const amp = calm ? 0 : Number(f.el.style.getPropertyValue('--amp') || 0);
       f.amp += (amp - f.amp) * 0.5;
       const body = !!f.rig;
+      // 물속 인물: 콩콩 뛰지 않고 둥실둥실, 꼬리 흔들듯 갸웃
+      const swim = f.swim && !calm ? Math.sin(t * 1.6 + f.ph) : 0;
       const s = f.h * (1 + f.amp * (body ? 0.04 : 0.12));
       const breathe = calm ? 0 : Math.sin(t * 2.2 + f.ph) * 0.012;
-      const hop = f.moving ? Math.abs(Math.sin(t * f.hopRate + f.ph)) * (body ? 0.06 : 0.16) : 0;
-      const y = cur.world.heightAt(f.x, f.z) + f.amp * (body ? 0.1 : 0.35) + hop;
+      const hop = f.moving && !f.swim ? Math.abs(Math.sin(t * f.hopRate + f.ph)) * (body ? 0.06 : 0.16) : 0;
+      const base = f.row === 'water' ? cur.world.water.y - f.h * 0.22 : cur.world.heightAt(f.x, f.z) + (f.swim ? 0.35 : 0);
+      const y = base + f.amp * (body ? 0.1 : 0.35) + hop + swim * (f.row === 'water' ? 0.05 : 0.12);
       f.mesh.scale.set(s * f.flip, s * (1 + breathe), s);
       f.mesh.position.set(f.x, y - 0.03, f.z);
       // 카메라를 반쯤만 따라 돌아 옆면(두께)이 보임. 걸을 때 뒤뚱, 말할 때 갸웃
       f.mesh.rotation.y = Math.atan2(camera.position.x - f.x, camera.position.z - f.z) * 0.5;
-      f.mesh.rotation.z = calm ? 0 : (f.moving ? Math.sin(t * f.hopRate * 0.5 + f.ph) * (body ? 0.035 : 0.07) : 0) + (body ? 0 : f.amp * 0.08 * Math.sin(t * 9 + f.ph));
+      f.mesh.rotation.z = calm ? 0 : f.swim ? Math.sin(t * 3 + f.ph) * 0.08 + f.amp * 0.08 * Math.sin(t * 9 + f.ph)
+        : (f.moving ? Math.sin(t * f.hopRate * 0.5 + f.ph) * (body ? 0.035 : 0.07) : 0) + (body ? 0 : f.amp * 0.08 * Math.sin(t * 9 + f.ph));
       pose(f, t, calm);
       // 숨긴 글자 인물(.item)을 3D 인물 자리에 겹쳐 둠: 말하는 인물 찾기·말풍선 자리에 씀
       v.set(f.x, y, f.z).project(camera);
@@ -421,6 +443,12 @@ export function createScene3D() {
       }
     }
     cur.renderer.render(cur.scene, camera);
+    // 느린 기기: 이어서 그린 간격이 1.5초 넘게 평균 55ms(약 18fps)보다 길면 품질을 한 단계 내림
+    if (live && !document.hidden && cur.prevDraw && now - cur.prevDraw < 500) {
+      cur.slow = cur.slow == null ? now - cur.prevDraw : cur.slow * 0.93 + (now - cur.prevDraw) * 0.07;
+      if (++cur.samples > 45 && cur.slow > 55 && quality < PIXELS.length - 1) { quality++; applyQuality(); }
+    }
+    cur.prevDraw = now;
   }
 
   // 배경 생물. 이야기 인물과 같은 이모지는 빼서 헷갈리지 않게 함
@@ -508,6 +536,9 @@ export function createScene3D() {
 
   return {
     supports: (bg) => SUPPORTED.has(bg) && hasWebGL(),
+    available: () => hasWebGL(),
+    // 미리 받기: 이야기를 고르기 전에 three.js·배경 코드를 받아 둬 첫 3D 화면을 빨리 띄움
+    warm() { if (hasWebGL()) Promise.all([loadThree(), loadWorlds()]).catch(() => {}); },
     get active() { return !!cur; },
     // host: #scene, figs: [{ el, emoji, pct, src, extra, walks }], east: 한국·동아시아 이야기
     async mount(host, { bg, seed, figs, east, isPlaying, calm }) {
@@ -519,8 +550,8 @@ export function createScene3D() {
       if (my !== token || !host.isConnected) return false;
       let renderer;
       try { renderer = new T.WebGLRenderer({ antialias: true, powerPreference: 'low-power' }); } catch (_) { webgl = false; return false; }
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
-      renderer.shadowMap.enabled = true;
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, PIXELS[quality]));
+      renderer.shadowMap.enabled = quality < 2;
       renderer.shadowMap.type = T.PCFShadowMap;
       renderer.toneMapping = T.ACESFilmicToneMapping;
       renderer.toneMappingExposure = 1.05;
@@ -529,7 +560,7 @@ export function createScene3D() {
       renderer.domElement.setAttribute('aria-hidden', 'true');
       const scene = new T.Scene();
       const camera = new T.PerspectiveCamera(36, 2, 0.1, 400);
-      cur = { T, host, renderer, scene, camera, figs: [], critters: [], raf: 0, last: 0, poke: performance.now(), dirty: 2, snap: true, look: { x: 0 }, isPlaying, calm, base: { y: 2.6, z: 16 } };
+      cur = { T, host, renderer, scene, camera, figs: [], critters: [], samples: 0, slow: null, prevDraw: 0, raf: 0, last: 0, poke: performance.now(), dirty: 2, snap: true, look: { x: 0 }, isPlaying, calm, base: { y: 2.6, z: 16 } };
       try { cur.world = W.buildWorld(T, scene, bg, seed, { east: !!east }); }
       catch (e) { console.warn('3D 장면을 만들지 못했습니다', e); cur.ro = { disconnect() {} }; dispose(); return false; }
       cur.figs = figs.map((f) => {
@@ -537,6 +568,7 @@ export function createScene3D() {
         const whole = WHOLE[f.emoji];
         return Object.assign(figure(T, f.el, whole || f.emoji, whole ? emojiPath(whole) : f.src, cur.world.fig), {
           pct: f.pct, extra: !!f.extra, walks: !!f.walks, x: null, wait: 1 + Math.random() * 3, face: 1, flip: 1, moving: false,
+          swim: AQUA.test(f.emoji),
           speed: SLOW.test(f.emoji) ? 0.35 : 0.9 + Math.random() * 0.4, hopRate: SLOW.test(f.emoji) ? 5 : 9 + Math.random() * 3,
         });
       });

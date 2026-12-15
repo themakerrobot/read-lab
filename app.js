@@ -1184,8 +1184,15 @@ function mount3d() {
     calm: () => matchMedia('(prefers-reduced-motion: reduce)').matches,
   }).catch(() => false).then((ok) => { if (!ok) extras.forEach((n) => n.remove()); });
 }
-function render3dBtn() { $('s3dBtn').setAttribute('aria-pressed', String(use3d)); }
+// WebGL이 없는 기기는 3D 단추를 숨김(눌러도 2D 그대로라서)
+function render3dBtn() { $('s3dBtn').hidden = !scene3d.available(); $('s3dBtn').setAttribute('aria-pressed', String(use3d && scene3d.available())); }
 render3dBtn();
+// 처음 누르거나 키를 칠 때 3D 파일을 미리 받아 둠
+if (use3d) {
+  const warm = () => { removeEventListener('pointerdown', warm, true); removeEventListener('keydown', warm, true); scene3d.warm(); };
+  addEventListener('pointerdown', warm, true);
+  addEventListener('keydown', warm, true);
+}
 $('s3dBtn').onclick = () => {
   use3d = !use3d;
   try { localStorage.setItem(S3D_KEY, use3d ? '1' : '0'); } catch (_) { /* ignore */ }
