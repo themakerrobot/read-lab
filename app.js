@@ -1162,6 +1162,10 @@ const PEOPLE = {
   adult: { F: ['👩', '🧑'], M: ['👨', '🧔', '🧑'] },
   old: { F: ['👵', '🧓'], M: ['👴', '🧓'] },
 };
+// 따로 그린 인물: 얼굴 그림과 옷(윗옷 줄무늬, 위에서 아래로)
+const LOOKS = {
+  정우: { e: '👦', src: 'art/emoji/p-jungwoo.webp', dress: { stripes: ['#efe4d0', '#efe4d0', '#9b5a36', '#9b5a36', '#e6b13a', '#efe4d0', '#2b2d45', '#efe4d0', '#9b5a36', '#9b5a36', '#e6b13a', '#efe4d0'] } },
+};
 const ALL_PEOPLE = new Set(Object.values(PEOPLE).flatMap((g) => [...g.F, ...g.M]));
 function peopleOf(c = {}) {
   const age = c.age === 'child' || c.age === 'teen' ? 'child' : c.age === 'old' ? 'old' : 'adult';
@@ -1209,16 +1213,17 @@ function mount3d() {
     used.add(e);
     extras.push(n);
   };
-  const later = [];
   for (const name of names) {
     const hit = FIGURES.find(([, re]) => re.test(name));
-    if (!hit) { if (!NOT_PERSON.test(name)) later.push(name); continue; }
-    const mine = items.find((n) => !claimed.has(n) && hit[0].includes(n.dataset.e));
-    if (mine) { claimed.add(mine); mine.dataset.name = name; continue; }
-    if (hit[0].some((e) => used.has(e))) continue; // 같은 모습이 이미 섰으면 하나만
-    addExtra(name, hit[0][0]);
-  }
-  for (const name of later) {
+    if (hit) {
+      const mine = items.find((n) => !claimed.has(n) && hit[0].includes(n.dataset.e));
+      if (mine) { claimed.add(mine); mine.dataset.name = name; continue; }
+      if (!hit[0].some((e) => used.has(e))) addExtra(name, hit[0][0]);
+      else if (ALL_PEOPLE.has(hit[0][0])) { const alt = peopleOf(story.cast[name]).find((e) => !used.has(e)); if (alt) addExtra(name, alt); }
+      continue; // 같은 동물은 하나만
+    }
+    if (LOOKS[name]) { addExtra(name, LOOKS[name].e); continue; }
+    if (NOT_PERSON.test(name)) continue;
     const faces = peopleOf(story.cast[name]);
     const mine = items.find((n) => !claimed.has(n) && faces.includes(n.dataset.e));
     if (mine) { claimed.add(mine); mine.dataset.name = name; continue; }
@@ -1230,7 +1235,7 @@ function mount3d() {
   const walks = (e) => walkers.has(e) || /\p{Emoji_Modifier_Base}|[\u{1F400}-\u{1F43F}\u{1F980}-\u{1F9AE}\u{1F9CC}\u{1F9DA}-\u{1F9DF}]/u.test(e);
   const figs = [...el.scene.querySelectorAll('.item')].map((n) => ({
     el: n, emoji: n.dataset.e, pct: parseFloat(n.style.left) || 50, extra: n.classList.contains('extra'), walks: walks(n.dataset.e),
-    src: `art/emoji/${emojiFile(n.dataset.e)}.webp`,
+    src: LOOKS[n.dataset.name]?.src || `art/emoji/${emojiFile(n.dataset.e)}.webp`, dress: LOOKS[n.dataset.name]?.dress,
   }));
   scene3d.mount(el.scene, {
     bg, mode, seed: hashOf(story.id), figs, east,

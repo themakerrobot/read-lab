@@ -154,7 +154,8 @@ export function createScene3D() {
   }
 
   // 몸통·팔·다리(머리만 있는 그림), 허리·다리(상반신 그림). 키 1 기준, 발이 0
-  function buildBody(T, spec, look) {
+  // dress.stripes: 윗옷 줄무늬 색(위에서 아래로)
+  function buildBody(T, spec, look, dress) {
     const tint = new T.Color(look.tint);
     const mats = [];
     const M = (c) => {
@@ -167,6 +168,18 @@ export function createScene3D() {
     const beast = spec.kind === 'beast';
     const skin = M('#ffcc4d');
     const cloth = M(beast ? '#d88a3c' : spec.clothes || '#5b8fd6');
+    if (dress?.stripes && !beast) {
+      const c = document.createElement('canvas');
+      c.width = 4; c.height = 96;
+      const g2 = c.getContext('2d'), n = dress.stripes.length;
+      dress.stripes.forEach((col, i) => { g2.fillStyle = col; g2.fillRect(0, (i * 96) / n, 4, 96 / n + 1); });
+      const tex = new T.CanvasTexture(c);
+      tex.colorSpace = T.SRGBColorSpace;
+      // 캡슐 무늬는 아래(v=0)에서 위로: 그림 위쪽이 목 쪽에 오게 뒤집음
+      tex.wrapT = T.RepeatWrapping; tex.repeat.set(1, -1);
+      cloth.map = tex; cloth.emissiveMap = tex;
+      cloth.color.set('#ffffff').multiply(tint); cloth.emissive.set('#ffffff');
+    }
     const legs = M(spec.she ? '#f4efe6' : beast ? '#d88a3c' : '#3d4a6b');
     const shoe = M(beast ? '#8a5a34' : '#5a3e2e');
     const belly = beast ? M('#f6e6cc') : null;
@@ -225,7 +238,7 @@ export function createScene3D() {
   }
 
   // 인물: look은 배경마다 인물 밝기(glow)와 빛깔(tint). 밤이면 어둡고 푸르스름하게
-  function figure(T, el, emoji, src, look) {
+  function figure(T, el, emoji, src, look, dress) {
     const spec = bodyOf(emoji);
     const [unit, chin, h] = spec ? FRAME[spec.kind] : [1, 0, 2.3];
     // 그림 색은 살리고(emissive) 부푼 면에만 빛·그늘이 살짝 지게
@@ -239,7 +252,7 @@ export function createScene3D() {
     head.scale.setScalar(unit);
     head.position.y = chin + unit * 0.45;
     group.add(head);
-    const body = spec ? buildBody(T, spec, look) : null;
+    const body = spec ? buildBody(T, spec, look, dress) : null;
     if (body) group.add(body.g);
     const f = { el, mesh: group, head, rig: body?.rig || null, h, top: chin + unit * 0.9, x: 0, amp: 0, ph: Math.random() * 6 };
     const useTex = (tex) => {
@@ -281,8 +294,8 @@ export function createScene3D() {
   function rows(figs) {
     const byPct = [...figs].sort((p, q) => p.pct - q.pct);
     const wet = (f) => f.swim && !!cur.world.water; // 강 배경의 물속 인물은 물에 세움
-    // 앞줄: 그림 속 인물 먼저, 모자라면 등장인물 표에서 데려온 인물(주인공)로 채움
-    const front = [...byPct.filter((f) => f.walks && !f.extra && !wet(f)), ...byPct.filter((f) => f.walks && f.extra && !wet(f))].slice(0, 3).sort((p, q) => p.pct - q.pct);
+    // 앞줄: 그림 속 인물 먼저, 모자라면 등장인물 표에서 데려온 인물을 말 많은 차례로 채움
+    const front = [...byPct.filter((f) => f.walks && !f.extra && !wet(f)), ...figs.filter((f) => f.walks && f.extra && !wet(f))].slice(0, 3).sort((p, q) => p.pct - q.pct);
     const rest = byPct.filter((f) => !front.includes(f));
     const placed = [];
     front.forEach((f, i) => { f.row = 'front'; f.q = FRONT_Q[front.length][i]; placed.push(f); });
@@ -541,7 +554,7 @@ export function createScene3D() {
     // 미리 받기: 이야기를 고르기 전에 three.js·배경 코드를 받아 둬 첫 3D 화면을 빨리 띄움
     warm() { if (hasWebGL()) Promise.all([loadThree(), loadWorlds()]).catch(() => {}); },
     get active() { return !!cur; },
-    // host: #scene, figs: [{ el, emoji, pct, src, extra, walks }], east: 한국·동아시아 이야기, mode: 도시의 모습(street·market·plaza·water·night)
+    // host: #scene, figs: [{ el, emoji, pct, src, extra, walks, dress? }], east: 한국·동아시아 이야기, mode: 도시의 모습(street·market·plaza·water·night)
     async mount(host, { bg, seed, figs, east, mode, isPlaying, calm }) {
       const my = ++token;
       dispose();
@@ -567,7 +580,7 @@ export function createScene3D() {
       cur.figs = figs.map((f) => {
         // 온몸 그림이 있는 동물 얼굴은 온몸 그림으로
         const whole = WHOLE[f.emoji];
-        return Object.assign(figure(T, f.el, whole || f.emoji, whole ? emojiPath(whole) : f.src, cur.world.fig), {
+        return Object.assign(figure(T, f.el, whole || f.emoji, whole ? emojiPath(whole) : f.src, cur.world.fig, f.dress), {
           pct: f.pct, extra: !!f.extra, walks: !!f.walks, x: null, wait: 1 + Math.random() * 3, face: 1, flip: 1, moving: false,
           swim: AQUA.test(f.emoji),
           speed: SLOW.test(f.emoji) ? 0.35 : 0.9 + Math.random() * 0.4, hopRate: SLOW.test(f.emoji) ? 5 : 9 + Math.random() * 3,
