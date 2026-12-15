@@ -586,17 +586,24 @@ function renderFilter() {
 //   이모지를 못 찾으면 이름 말풍선만 그림 위쪽에. 해설은 말풍선 없음.
 // - 읽는 낱말: 소리가 나는 구간을 낱말의 글자 수(쉼표·마침표는 쉼 몫을 더함)로 나눠 어림. CSS Custom Highlight로 칠함(글자 구조는 그대로)
 // - 효과음: 문장에 "쿵", "풍덩" 같은 낱말이 있으면 그 낱말을 읽는 때에 냄(sfx.js)
+// 앞에서부터 처음 맞는 줄을 씀. 낱말이 겹치는 것(다람쥐·박쥐·콩쥐, 염소, 조개·물개, 도마뱀, 곰치)은 먼저 둠
 const FIGURES = [
-  [['🐉', '🐲'], /^용$|용왕|이무기/], [['🐰', '🐇'], /토끼/], [['🐢'], /거북/], [['🦊'], /여우/], [['🐯', '🐅'], /호랑이|^범$/],
-  [['🦁'], /사자/], [['🐺'], /늑대/], [['🐻'], /곰/], [['🐭', '🐁'], /쥐/], [['🐱', '🐈'], /고양이/], [['🐸'], /개구리|올챙이/],
-  [['🐶', '🐕'], /개$|강아지|누렁이|복실/], [['🐒', '🐵'], /원숭이/], [['🐴', '🐎'], /말$|망아지|당나귀/], [['🐄', '🐂'], /소$|송아지/],
-  [['🐐'], /염소/], [['🐑'], /양$/], [['🐷', '🐖'], /돼지/], [['🐣', '🐤'], /병아리/], [['🐔', '🐓'], /닭/], [['🦆'], /오리/],
-  [['🦢'], /백조|고니/], [['🦅'], /독수리|^매$/], [['🦉'], /부엉이|올빼미/], [['🦜'], /앵무/], [['🐦', '🐦‍⬛'], /새$|참새|까치|제비|비둘기|까마귀|종달/],
-  [['🐜'], /개미/], [['🐝'], /벌$/], [['🦋'], /나비/], [['🐛'], /애벌레/], [['🦗'], /베짱이|귀뚜라미|메뚜기/], [['🐌'], /달팽이/],
-  [['🕷️'], /거미/], [['🐟', '🐠'], /물고기|붕어|잉어/], [['🐳', '🐋'], /고래/], [['🦈'], /상어/], [['🐙'], /문어/], [['🦀'], /게$/],
-  [['🦐'], /새우/], [['🐚'], /조개/], [['🐍'], /뱀/], [['🐊'], /악어/], [['🐘'], /코끼리/], [['🦒'], /기린/], [['🐿️'], /다람쥐|청설모/],
-  [['🦔'], /고슴도치/], [['🦌'], /사슴|노루/], [['🐧'], /펭귄/], [['🦇'], /박쥐/], [['🦫'], /비버/], [['🐪', '🐫'], /낙타/],
-  [['🦥'], /나무늘보/], [['🦎'], /도마뱀|카멜레온/], [['🐬'], /돌고래/], [['🐗'], /멧돼지/],
+  [['👧'], /^(콩쥐|팥쥐)$/], [['🐿️'], /다람쥐|청설모/], [['🦇'], /박쥐/], [['🐐'], /염소/], [['🐗'], /멧돼지/], [['🐚'], /조개/],
+  [['🦭'], /물개|물범/], [['🦎'], /도마뱀|카멜레온/], [['🦡'], /오소리|족제비/], [['🦓'], /얼룩말/], [['🦏'], /코뿔소/],
+  [['🐟', '🐠'], /물고기|붕어|잉어|연어|송사리|멸치|가자미|메기|넙치|곰치/], [['🐬'], /돌고래/], [['🦥'], /나무늘보/],
+  [['🐉', '🐲'], /^용$|용왕|이무기/], [['🐰', '🐇'], /토끼/], [['🐢'], /거북|^자라$/], [['🦊'], /여우/], [['🐯', '🐅'], /호랑이|^범$|시어칸|^산군$/],
+  [['🦁'], /사자$/], [['🐆'], /표범|재규어|바기라/], [['🐺'], /늑대|아켈라/], [['🐻'], /곰|발루/], [['🐭', '🐁'], /쥐(들)?$|서대주/],
+  [['🐱', '🐈'], /고양이/], [['🐸'], /개구리|올챙이|두꺼비/],
+  [['🐶', '🐕'], /^개$|^(사냥|양치기|늙은|불|들|흰|검은|떠돌이)개$|강아지|누렁이|복실/], [['🐒', '🐵'], /원숭이/],
+  [['🐴', '🐎'], /말$|망아지|당나귀/], [['🐄', '🐂'], /^소$|송아지|황소|젖소|암소/],
+  [['🐑'], /^(아기|엄마|아빠|어린|새끼|흰|검은|늙은)?양$/], [['🐷', '🐖'], /돼지/], [['🐣', '🐤'], /병아리/], [['🐔', '🐓'], /닭|꼬꼬댁/],
+  [['🦃'], /칠면조/], [['🦆'], /오리/], [['🦢'], /백조|고니|거위/], [['🦩', '🦢'], /두루미|황새/], [['🦅'], /독수리|^매$/], [['🦉'], /부엉이|올빼미/],
+  [['🦜'], /앵무/], [['🐦', '🐦‍⬛'], /새$|참새|까치|제비|비둘기|까마귀|종달|꿩|까투리|장끼|딱따구리|나이팅게일/],
+  [['🐜'], /개미/], [['🐝'], /벌$/], [['🦋'], /나비/], [['🐛'], /애벌레|지네/], [['🦗'], /베짱이|귀뚜라미|메뚜기|매미/], [['🐞'], /무당벌레/],
+  [['🪲'], /쇠똥구리|딱정벌레/], [['🦟'], /모기|날파리/], [['🐌'], /달팽이/], [['🕷️'], /거미/], [['🦑'], /꼴뚜기|오징어/],
+  [['🐳', '🐋'], /고래/], [['🦈'], /상어/], [['🐙'], /문어/], [['🦀'], /게$/], [['🦐'], /새우/], [['🐍'], /뱀|^카$/], [['🐊'], /악어/],
+  [['🐘'], /코끼리/], [['🦒'], /기린/], [['🦔'], /고슴도치/], [['🦌'], /사슴|노루|순록/], [['🐧'], /펭귄/], [['🦫'], /비버/], [['🐪', '🐫'], /낙타/],
+  [['🦝'], /너구리/],
   [['👴'], /할아버지|영감|노인|훈장/], [['👵'], /할머니|노파|할멈/], [['🤴'], /왕자/], [['👸'], /공주|왕비|여왕|왕후/],
   [['👑', '🤴'], /임금|왕$|왕님|황제|대왕/], [['👶'], /아기$/], [['👦'], /소년|아들|도령|꼬마|총각|오빠|형$|동생/],
   [['👧'], /소녀|딸|누나|언니|아가씨/], [['👩'], /엄마|어머니|아내|부인|아주머니|여인/],
@@ -605,6 +612,8 @@ const FIGURES = [
 ];
 function figureOf(name) {
   const items = [...el.scene.querySelectorAll('.item')];
+  const own = items.find((n) => n.dataset.name === name); // 3D 장면에서 이름을 붙여 세운 인물
+  if (own) return own;
   for (const [ems, re] of FIGURES) {
     if (!re.test(name)) continue;
     const hit = items.find((n) => ems.includes(n.dataset.e));
@@ -1146,43 +1155,92 @@ function renderScene() {
 const scene3d = createScene3D();
 let use3d = true;
 try { use3d = localStorage.getItem(S3D_KEY) !== '0'; } catch (_) { /* ignore */ }
+// 표에 없는 등장인물은 사람으로 세움(목소리 성별·나이로 얼굴을 고름). 물건·식물·유령처럼 사람이 아닌 이름은 빼고
+const NOT_PERSON = /나무|꽃|갈대|콩|씨앗|새싹|도토리|알밤|해바라기|민들레|항아리|주전자|찻잔|바늘|조각|껍질|^솜$|^짚$|^숯$|멍석|거울|^빵$|저금통|눈사람|로켓|불꽃|하프|종소리|진저브레드|돌부처|유령|정령|괴물|창귀|^머리$|^꼬리$|두더지|반디|나방|벼룩|래기러그|^왑$|^이야기$|^돌$/;
+const PEOPLE = {
+  child: { F: ['👧', '🧒'], M: ['👦', '🧒'] },
+  adult: { F: ['👩', '🧑'], M: ['👨', '🧔', '🧑'] },
+  old: { F: ['👵', '🧓'], M: ['👴', '🧓'] },
+};
+const ALL_PEOPLE = new Set(Object.values(PEOPLE).flatMap((g) => [...g.F, ...g.M]));
+function peopleOf(c = {}) {
+  const age = c.age === 'child' || c.age === 'teen' ? 'child' : c.age === 'old' ? 'old' : 'adult';
+  return PEOPLE[age][String(c.voice || '').startsWith('F') ? 'F' : 'M'];
+}
+// 3D 배경: 세계 도시 탐방은 이야기 배경이 마을·하늘·밤·강이면 도시(시장·거리·밤거리·강변)로,
+// 궁궐이라도 동아시아 전각이나 성(🏰)이 아니면 도시 광장으로. 집 안·들판·숲은 그대로
+const FOOD = /[\u{1F32D}-\u{1F37F}\u{1F950}-\u{1F96F}\u{1F9C0}-\u{1F9CB}]/u;
+function worldOf(sc, meta, east) {
+  if (meta.source !== '세계 도시 탐방') return { bg: sc.bg };
+  const items = sc.items || [];
+  const mode = sc.bg === 'village' ? (items.some((e) => FOOD.test(e)) ? 'market' : 'street')
+    : sc.bg === 'sky' ? 'street' : sc.bg === 'night' ? 'night' : sc.bg === 'river' ? 'water'
+      : sc.bg === 'palace' && !east && !items.includes('🏰') ? 'plaza' : null;
+  return mode ? { bg: 'city', mode } : { bg: sc.bg };
+}
 function mount3d() {
-  const bg = story?.scene?.bg;
-  if (!use3d || !story || story.image || !scene3d.supports(bg)) { scene3d.unmount(); return; }
-  // 그림에 없는 등장인물도 말하는 인물 표(FIGURES)로 찾아 함께 세움(모두 6명까지). 숨긴 글자 인물을 더해 말풍선·들썩임이 따라가게 함
-  const have = new Set([...el.scene.querySelectorAll('.item')].map((n) => n.dataset.e));
-  const taken = [...el.scene.querySelectorAll('.item')].map((n) => parseFloat(n.style.left) || 50);
-  const spots = [36, 64, 8, 92].filter((p) => taken.every((q) => Math.abs(p - q) >= 12)); // 빈자리에서 나옴
+  if (!use3d || !story || story.image || !story.scene) { scene3d.unmount(); return; }
+  const meta = INDEX_BY_ID.get(story.id) || story;
+  const region = regionOf(meta);
+  // 집 안·마을·궁궐은 한국 이야기면 한옥·초가·전각, 한국 밖 동아시아는 궁궐만 전각, 그 밖은 서양식
+  const east = region === 'k' || (region === 'ea' && story.scene.bg === 'palace');
+  const { bg, mode } = worldOf(story.scene, meta, east);
+  if (!scene3d.supports(bg)) { scene3d.unmount(); return; }
+  // 등장인물을 3D로 세움(말을 많이 하는 차례로). 그림 속 인물과 같으면 그 인물에 이름을 붙이고,
+  // 없으면 숨긴 글자 인물을 더해 세움(4명까지). 말풍선·들썩임이 이름으로 그 인물을 따라감
+  const items = [...el.scene.querySelectorAll('.item')];
+  const taken = items.map((n) => parseFloat(n.style.left) || 50);
+  // 나올 자리: 이미 선 인물과 가장 먼 곳(3D가 줄과 간격을 다시 맞춤)
+  const spot = () => { let best = 50, gap = -1; for (let p = 6; p <= 94; p += 2) { const g = Math.min(...taken.map((q) => Math.abs(p - q)), 99); if (g > gap) { gap = g; best = p; } } taken.push(best); return best; };
+  const talk = new Map();
+  for (const [who] of story.lines || []) talk.set(who, (talk.get(who) || 0) + 1);
+  const names = Object.keys(story.cast || {}).filter((n) => n !== NARRATOR).sort((a, b) => (talk.get(b) || 0) - (talk.get(a) || 0));
+  const claimed = new Set();
   const extras = [];
-  for (const name of Object.keys(story.cast || {})) {
-    if (name === NARRATOR || have.size + extras.length >= 6 || !spots.length) continue;
-    const hit = FIGURES.find(([, re]) => re.test(name));
-    if (!hit || hit[0].some((e) => have.has(e))) continue;
+  const used = new Set(items.map((n) => n.dataset.e));
+  const addExtra = (name, e) => {
+    if (extras.length >= 4) return;
     const n = document.createElement('span');
     n.className = 'item extra';
-    n.dataset.e = hit[0][0];
-    const at = spots.shift();
-    n.style.left = `${at}%`;
-    spots.splice(0, spots.length, ...spots.filter((p) => Math.abs(p - at) >= 12));
-    n.append(emojiImg(hit[0][0]));
-    hit[0].forEach((e) => have.add(e));
+    n.dataset.e = e;
+    n.dataset.name = name;
+    n.style.left = `${spot()}%`;
+    n.append(emojiImg(e));
+    used.add(e);
     extras.push(n);
+  };
+  const later = [];
+  for (const name of names) {
+    const hit = FIGURES.find(([, re]) => re.test(name));
+    if (!hit) { if (!NOT_PERSON.test(name)) later.push(name); continue; }
+    const mine = items.find((n) => !claimed.has(n) && hit[0].includes(n.dataset.e));
+    if (mine) { claimed.add(mine); mine.dataset.name = name; continue; }
+    if (hit[0].some((e) => used.has(e))) continue; // 같은 모습이 이미 섰으면 하나만
+    addExtra(name, hit[0][0]);
+  }
+  for (const name of later) {
+    const faces = peopleOf(story.cast[name]);
+    const mine = items.find((n) => !claimed.has(n) && faces.includes(n.dataset.e));
+    if (mine) { claimed.add(mine); mine.dataset.name = name; continue; }
+    addExtra(name, faces.find((e) => !used.has(e)) || faces[0]);
   }
   el.scene.append(...extras);
   // 걸어 다니는 것: 동물·사람(말하는 인물 표, 피부색을 고를 수 있는 사람 이모지, 동물 이모지 구역). 나무·집·물건은 제자리
-  const walkers = new Set(FIGURES.flatMap(([ems]) => ems));
+  const walkers = new Set([...FIGURES.flatMap(([ems]) => ems), ...ALL_PEOPLE]);
   const walks = (e) => walkers.has(e) || /\p{Emoji_Modifier_Base}|[\u{1F400}-\u{1F43F}\u{1F980}-\u{1F9AE}\u{1F9CC}\u{1F9DA}-\u{1F9DF}]/u.test(e);
   const figs = [...el.scene.querySelectorAll('.item')].map((n) => ({
     el: n, emoji: n.dataset.e, pct: parseFloat(n.style.left) || 50, extra: n.classList.contains('extra'), walks: walks(n.dataset.e),
     src: `art/emoji/${emojiFile(n.dataset.e)}.webp`,
   }));
-  // 집 안·마을·궁궐은 한국 이야기면 한옥·초가·전각, 한국 밖 동아시아는 궁궐만 전각, 그 밖은 서양식
-  const region = regionOf(INDEX_BY_ID.get(story.id) || story);
   scene3d.mount(el.scene, {
-    bg, seed: hashOf(story.id), figs, east: region === 'k' || (region === 'ea' && bg === 'palace'),
+    bg, mode, seed: hashOf(story.id), figs, east,
     isPlaying: () => playing,
     calm: () => matchMedia('(prefers-reduced-motion: reduce)').matches,
-  }).catch(() => false).then((ok) => { if (!ok) extras.forEach((n) => n.remove()); });
+  }).catch(() => false).then((ok) => {
+    if (ok) return;
+    extras.forEach((n) => n.remove());
+    items.forEach((n) => delete n.dataset.name);
+  });
 }
 // WebGL이 없는 기기는 3D 단추를 숨김(눌러도 2D 그대로라서)
 function render3dBtn() { $('s3dBtn').hidden = !scene3d.available(); $('s3dBtn').setAttribute('aria-pressed', String(use3d && scene3d.available())); }

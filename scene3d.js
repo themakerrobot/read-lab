@@ -1,9 +1,9 @@
 // 3D 장면: 배경을 코드로 실시간 생성(three.js, WebGL)하고 인물 3D 그림을 땅 위에 세움
-// three.js(jsDelivr 먼저, 안 되면 vendor/three 사본)와 배경 8종(scene3d-worlds.js)은 3D를 켤 때만 받음. 모델 파일 없음
+// three.js(jsDelivr 먼저, 안 되면 vendor/three 사본)와 배경 9종(scene3d-worlds.js)은 3D를 켤 때만 받음. 모델 파일 없음
 const THREE_VERSION = '0.187.0';
 const THREE_CDN = `https://cdn.jsdelivr.net/npm/three@${THREE_VERSION}/build/three.module.js`;
 const THREE_LOCAL = new URL('./vendor/three/three.module.js', import.meta.url).href;
-const SUPPORTED = new Set(['field', 'forest', 'sky', 'river', 'house', 'village', 'palace', 'night']);
+const SUPPORTED = new Set(['field', 'forest', 'sky', 'river', 'house', 'village', 'palace', 'night', 'city']);
 // 배경마다 돌아다니는 작은 생물: [이모지, 수, 움직임]
 // flutter 나풀나풀(꽃 둘레), fly 먼 하늘을 가로지름, roam 땅을 종종 걸으며 쪼음, float 물에 떠다님, jump 물 위로 뛰어오름
 const CRITTERS = {
@@ -281,7 +281,8 @@ export function createScene3D() {
   function rows(figs) {
     const byPct = [...figs].sort((p, q) => p.pct - q.pct);
     const wet = (f) => f.swim && !!cur.world.water; // 강 배경의 물속 인물은 물에 세움
-    const front = byPct.filter((f) => f.walks && !f.extra && !wet(f)).slice(0, 3);
+    // 앞줄: 그림 속 인물 먼저, 모자라면 등장인물 표에서 데려온 인물(주인공)로 채움
+    const front = [...byPct.filter((f) => f.walks && !f.extra && !wet(f)), ...byPct.filter((f) => f.walks && f.extra && !wet(f))].slice(0, 3).sort((p, q) => p.pct - q.pct);
     const rest = byPct.filter((f) => !front.includes(f));
     const placed = [];
     front.forEach((f, i) => { f.row = 'front'; f.q = FRONT_Q[front.length][i]; placed.push(f); });
@@ -456,7 +457,7 @@ export function createScene3D() {
     const out = [];
     const tint = new T.Color(world.fig.tint).multiplyScalar(Math.min(1, world.fig.glow / 0.62 + 0.15));
     const face = (m, cam, x, z) => { m.rotation.y = Math.atan2(cam.position.x - x, cam.position.z - z); };
-    for (const [emoji, count, kind] of CRITTERS[bg] || []) {
+    for (const [emoji, count, kind] of world.critters || CRITTERS[bg] || []) {
       if (skip.has(emoji)) continue;
       if ((kind === 'float' || kind === 'jump') && !world.water) continue;
       const tex = new T.TextureLoader().load(emojiPath(emoji), (x) => { x.colorSpace = T.SRGBColorSpace; if (cur) cur.dirty = 1; });
@@ -540,8 +541,8 @@ export function createScene3D() {
     // 미리 받기: 이야기를 고르기 전에 three.js·배경 코드를 받아 둬 첫 3D 화면을 빨리 띄움
     warm() { if (hasWebGL()) Promise.all([loadThree(), loadWorlds()]).catch(() => {}); },
     get active() { return !!cur; },
-    // host: #scene, figs: [{ el, emoji, pct, src, extra, walks }], east: 한국·동아시아 이야기
-    async mount(host, { bg, seed, figs, east, isPlaying, calm }) {
+    // host: #scene, figs: [{ el, emoji, pct, src, extra, walks }], east: 한국·동아시아 이야기, mode: 도시의 모습(street·market·plaza·water·night)
+    async mount(host, { bg, seed, figs, east, mode, isPlaying, calm }) {
       const my = ++token;
       dispose();
       if (!SUPPORTED.has(bg) || !hasWebGL()) return false;
@@ -561,7 +562,7 @@ export function createScene3D() {
       const scene = new T.Scene();
       const camera = new T.PerspectiveCamera(36, 2, 0.1, 400);
       cur = { T, host, renderer, scene, camera, figs: [], critters: [], samples: 0, slow: null, prevDraw: 0, raf: 0, last: 0, poke: performance.now(), dirty: 2, snap: true, look: { x: 0 }, isPlaying, calm, base: { y: 2.6, z: 16 } };
-      try { cur.world = W.buildWorld(T, scene, bg, seed, { east: !!east }); }
+      try { cur.world = W.buildWorld(T, scene, bg, seed, { east: !!east, mode }); }
       catch (e) { console.warn('3D 장면을 만들지 못했습니다', e); cur.ro = { disconnect() {} }; dispose(); return false; }
       cur.figs = figs.map((f) => {
         // 온몸 그림이 있는 동물 얼굴은 온몸 그림으로

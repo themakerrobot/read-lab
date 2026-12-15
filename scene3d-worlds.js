@@ -1,6 +1,6 @@
-// 3D 장면의 배경 8종: 들판·숲·하늘·강·집 안·마을·궁궐·밤. 모두 코드로 만듦(모델·그림 파일 없음)
+// 3D 장면의 배경 9종: 들판·숲·하늘·강·집 안·마을·궁궐·밤·도시. 모두 코드로 만듦(모델·그림 파일 없음)
 // 3D를 켤 때만 받음(scene3d.js가 불러옴)
-// 배경마다 { heightAt(x, z), tick(t), fig: { glow, tint }, water? }를 돌려줌
+// 배경마다 { heightAt(x, z), tick(t), fig: { glow, tint }, water?, critters? }를 돌려줌
 // east: 한국·동아시아 이야기면 집 안·마을·궁궐을 한옥·초가·전각으로, 아니면 서양식으로
 // 인물이 서는 곳(x -15~15, z -6~10)은 언제나 평평하게 비워 둠
 
@@ -1068,7 +1068,320 @@ function night(k, { east }) {
   };
 }
 
-const BUILD = { field, forest, sky: skyland, river, house, village, palace, night };
+// ── 도시: 돌 포장 광장·차도(건널목·달리는 차)·가게 거리·빌딩 줄·먼 고층 빌딩
+// mode: street 거리, market 시장(노점·차양·먹거리), plaza 광장(분수·꽃밭·낮은 돌 건물), water 강변(난간·강·다리·배), night 밤거리(불 켜진 창·가로등·간판)
+function city(k, { east, mode = 'street' }) {
+  const { T, C, fbm, rnd, add, box, G, M, pick, canvasTex } = k;
+  const night = mode === 'night', water = mode === 'water', market = mode === 'market', plaza = mode === 'plaza';
+  const RZ0 = -9, RZ1 = -16; // 차도(물가 모드에서는 강둑부터 물)
+  const SHORE = -52; // 강 건너편
+  const heightAt = (x, z) => (water && z < -9.2 && z > SHORE + 3 ? -3 : 0);
+  if (night) {
+    k.sky(['#070d26', '#18264f', '#3a4878'], '#1d2647', 40, 170);
+    k.lights({ hemi: ['#7488cc', '#2b2b38', 1.05], sun: ['#c6d4ff', 1.2, [-14, 26, 16]], span: 40 });
+  } else {
+    k.sky(['#6fb2ee', '#b8dbf5', '#eaf3f9'], '#d9e7f1', 45, 175);
+    k.lights({ hemi: ['#eaf4ff', '#8f8a80', 1.3], sun: ['#fff1d2', 2.5, [-18, 30, 14]], span: 40 });
+  }
+  // 바닥: 보도블록(엇갈려 쌓은 네모 돌)
+  const tile = canvasTex(128, 128, (g) => {
+    g.fillStyle = '#ffffff'; g.fillRect(0, 0, 128, 128);
+    for (let r = 0; r < 4; r++) for (let c = -1; c < 3; c++) {
+      const x = c * 64 + (r % 2) * 32, l = 86 + rnd() * 10;
+      g.fillStyle = `hsl(35, 8%, ${l}%)`; g.fillRect(x + 2, r * 32 + 2, 60, 28);
+    }
+  }, 60, 50);
+  const paveA = C(night ? '#8d8a86' : '#dcd5c8'), paveB = C(night ? '#7d7a78' : '#cfc4b2');
+  k.ground(heightAt, (x, z, c) => c.copy(paveA).lerp(paveB, fbm(x * 0.05 + 3, z * 0.05)), { mat: { map: tile } });
+
+  // 빌딩 벽: 창문 무늬(4칸×4층)를 크기에 맞춰 이어 붙임. 여러 빌딩을 한 덩어리로 그림
+  const CW = 2.2, CH = 3.2;
+  const lit = [];
+  const facade = (glass) => canvasTex(256, 256, (g) => {
+    g.fillStyle = '#ffffff'; g.fillRect(0, 0, 256, 256);
+    for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++) {
+      const x = c * 64, y = r * 64;
+      g.fillStyle = '#d9d9d9'; g.fillRect(x + 10, y + 10, 44, 42);
+      if (glass) {
+        const gr = g.createLinearGradient(x, y + 12, x + 40, y + 50);
+        if (night) { gr.addColorStop(0, '#2c3656'); gr.addColorStop(1, '#1a2036'); } else { gr.addColorStop(0, '#9ec3df'); gr.addColorStop(0.55, '#6d8eab'); gr.addColorStop(1, '#5a7790'); }
+        g.fillStyle = gr; g.fillRect(x + 13, y + 13, 38, 36);
+        g.fillStyle = '#d9d9d9'; g.fillRect(x + 31, y + 13, 2, 36);
+      }
+      g.fillStyle = '#bdbdbd'; g.fillRect(x + 8, y + 52, 48, 4);
+    }
+  });
+  const facadeLit = () => canvasTex(256, 256, (g) => {
+    g.fillStyle = '#000000'; g.fillRect(0, 0, 256, 256);
+    for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++) {
+      if (rnd() < 0.45) continue;
+      g.fillStyle = pick(['#ffd88a', '#ffe7b0', '#ffcf7a', '#fff1d0', '#bfe3ff']);
+      g.fillRect(c * 64 + 13, r * 64 + 13, 38, 36);
+    }
+  });
+  const tower = (glass) => canvasTex(128, 256, (g) => {
+    const gr = g.createLinearGradient(0, 0, 128, 256);
+    if (night) { gr.addColorStop(0, '#26304e'); gr.addColorStop(1, '#141a2e'); } else { gr.addColorStop(0, '#b7d4ea'); gr.addColorStop(0.5, '#7fa2c2'); gr.addColorStop(1, '#a9c6de'); }
+    g.fillStyle = gr; g.fillRect(0, 0, 128, 256);
+    g.fillStyle = glass ? 'rgba(235,240,245,0.9)' : '#ffffff';
+    for (let c = 0; c <= 4; c++) g.fillRect(c * 32 - 1, 0, 3, 256);
+    for (let r = 0; r <= 8; r++) g.fillRect(0, r * 32 - 2, 128, 4);
+  });
+  const towerLit = () => canvasTex(128, 256, (g) => {
+    g.fillStyle = '#000000'; g.fillRect(0, 0, 128, 256);
+    for (let r = 0; r < 8; r++) for (let c = 0; c < 4; c++) if (rnd() < 0.4) { g.fillStyle = pick(['#ffe2a0', '#dff0ff', '#ffd27a']); g.fillRect(c * 32 + 3, r * 32 + 3, 27, 26); }
+  });
+  const wallMat = k.std('#ffffff', { map: facade(true), vertexColors: true, roughness: 0.8, ...(night ? { emissive: '#ffffff', emissiveMap: facadeLit(), emissiveIntensity: 1 } : {}) });
+  const towerMat = k.std('#ffffff', { map: tower(true), vertexColors: true, roughness: 0.3, metalness: 0.25, ...(night ? { emissive: '#ffffff', emissiveMap: towerLit(), emissiveIntensity: 1 } : {}) });
+  const blocks = new Map([[wallMat, []], [towerMat, []]]);
+  // x, z(앞면), 폭 칸 수, 층 수, 깊이, 색
+  const building = (mat, x, front, cols, floors, d, color, cw = CW, ch = CH) => {
+    const w = cols * cw, h = floors * ch;
+    blocks.get(mat).push({ x, y: h / 2, z: front - d / 2, w, h, d, color, cw: cw * 4, ch: ch * (mat === towerMat ? 8 : 4), uo: Math.floor(rnd() * 4) / 4, vo: Math.floor(rnd() * 4) / 4 });
+    return { w, h };
+  };
+  const solid = (mat, list) => {
+    if (!list.length) return;
+    const pos = [], nor = [], uv = [], col = [], idx = [], c = new T.Color();
+    for (const b of list) {
+      const g = new T.BoxGeometry(b.w, b.h, b.d);
+      const p = g.attributes.position, n = g.attributes.normal, u = g.attributes.uv, base = pos.length / 3;
+      c.set(b.color);
+      for (let i = 0; i < p.count; i++) {
+        const nx = n.getX(i), ny = n.getY(i);
+        pos.push(p.getX(i) + b.x, p.getY(i) + b.y, p.getZ(i) + b.z);
+        nor.push(nx, ny, n.getZ(i));
+        if (ny !== 0) uv.push(0.01, 0.01); // 지붕은 벽 색
+        else uv.push(u.getX(i) * (nx !== 0 ? b.d : b.w) / b.cw + b.uo, u.getY(i) * b.h / b.ch + b.vo);
+        col.push(c.r, c.g, c.b);
+      }
+      for (const i of g.index.array) idx.push(base + i);
+      g.dispose();
+    }
+    const geo = new T.BufferGeometry();
+    geo.setAttribute('position', new T.Float32BufferAttribute(pos, 3));
+    geo.setAttribute('normal', new T.Float32BufferAttribute(nor, 3));
+    geo.setAttribute('uv', new T.Float32BufferAttribute(uv, 2));
+    geo.setAttribute('color', new T.Float32BufferAttribute(col, 3));
+    geo.setIndex(idx);
+    const m = new T.Mesh(geo, mat);
+    m.castShadow = m.receiveShadow = true;
+    k.scene.add(m);
+  };
+  const WALLS = plaza ? ['#e8dcc4', '#ddd0b6', '#efe6d4', '#d7c7a8', '#e3d8c2'] : ['#ece5da', '#dccdb9', '#c9d3dc', '#efe7dc', '#d8b9a0', '#bcc8cd', '#e5d6c2', '#c9b39b', '#f1e2c9', '#d6dde3'];
+  const SIGNS = ['#e8524a', '#f2a93b', '#3aa1d8', '#4cb36d', '#8e6bd8', '#f06ea0', '#2fbfb0'];
+  const lightPost = [];
+  let ripple = null;
+
+  // 길가 빌딩 줄: 1층은 가게(유리 진열창·차양·간판), 위층은 창문
+  const row = (front, x0, x1, { f0, f1, shops, d = 10, skip = 0 }) => {
+    for (let x = x0; x < x1;) {
+      const cols = 3 + Math.floor(rnd() * 4), floors = f0 + Math.floor(rnd() * (f1 - f0 + 1)), w = cols * CW;
+      if (rnd() < skip) { x += w; continue; } // 빈터: 뒤 빌딩·하늘이 보이게
+      const cx = x + w / 2, color = pick(WALLS);
+      const { h } = building(wallMat, cx, front, cols, floors, d, color);
+      box(cx, h + 0.15, front - d / 2, w + 0.3, 0.3, d + 0.3, plaza ? '#cbbd9f' : '#a9a49b'); // 처마 돌림띠
+      if (!plaza && rnd() < 0.5) box(cx + (rnd() - 0.5) * w * 0.5, h + 0.75, front - d / 2 - 1, 1.6, 1.2, 1.4, '#c8c8c4'); // 옥상 실외기·물탱크
+      if (plaza) for (let j = 0; j < cols * 2; j++) add(G.cyl, M.tint, cx - w / 2 + (j + 0.5) * w / (cols * 2), 1.6, front + 0.25, 0.42, 3.2, 0.42, 0, 0, 0, '#efe6d2'); // 기둥
+      if (shops) {
+        const sw = w - 0.7;
+        box(cx, 1.45, front + 0.07, sw, 2.5, 0.14, night ? '#ffe0a0' : '#5b7286', 0, night ? M.lit : M.gloss);
+        box(cx, 2.82, front + 0.1, sw + 0.2, 0.28, 0.2, '#6b625a');
+        const awn = pick(SIGNS);
+        add(G.box, M.tint, cx, 3.05, front + 0.75, sw, 0.07, 1.5, 0, 0.32, 0, market || rnd() < 0.5 ? awn : '#5d6670');
+        box(cx, 3.75, front + 0.08, Math.min(sw - 0.6, 3.2), 0.62, 0.12, pick(SIGNS), 0, night ? M.lit : M.tint);
+      }
+      x += w + 0.15 + rnd() * 0.5;
+    }
+  };
+
+  if (!water) {
+    // 차도: 아스팔트, 가운데 점선, 양쪽 연석, 건널목
+    const asphalt = canvasTex(256, 64, (g) => {
+      g.fillStyle = night ? '#3a3d44' : '#5b5e64'; g.fillRect(0, 0, 256, 64);
+      for (let i = 0; i < 500; i++) { g.fillStyle = `rgba(${rnd() < 0.5 ? '255,255,255' : '0,0,0'},0.08)`; g.fillRect(rnd() * 256, rnd() * 64, 2, 2); }
+      g.fillStyle = '#f0c94a'; g.fillRect(0, 30, 256, 2); g.fillRect(0, 34, 256, 2);
+      g.fillStyle = '#eeeeee'; for (let x = 0; x < 256; x += 64) { g.fillRect(x, 15, 34, 2); g.fillRect(x, 48, 34, 2); }
+    }, 24, 1);
+    const road = new T.Mesh(new T.PlaneGeometry(240, RZ0 - RZ1), k.std('#ffffff', { map: asphalt, roughness: 0.92, polygonOffset: true, polygonOffsetFactor: -2 }));
+    road.rotation.x = -Math.PI / 2; road.position.set(0, 0.02, (RZ0 + RZ1) / 2); road.receiveShadow = true;
+    k.scene.add(road);
+    for (const z of [RZ0, RZ1]) box(0, 0.08, z, 240, 0.16, 0.3, '#bdb7ab');
+    const cx = side(k, 3, 7);
+    for (let i = -3; i <= 3; i++) add(G.box, M.tint, cx + i * 0.95, 0.04, (RZ0 + RZ1) / 2, 0.5, 0.02, RZ0 - RZ1 - 0.8, 0, 0, 0, '#f2f2f2', false);
+    row(-20, -90, 90, { f0: 2, f1: plaza ? 3 : 5, shops: !plaza });
+    row(-34, -100, 100, { f0: 3, f1: 6, shops: false, skip: 0.35 });
+  } else {
+    // 강변: 돌 강둑과 난간, 넓은 강물, 건너편 빌딩, 강을 건너는 다리
+    box(0, -1.3, -9.1, 260, 2.6, 0.8, '#a9a294', 0, M.rough);
+    box(0, 0.05, -8.6, 260, 0.1, 0.5, '#c9c2b3');
+    for (let x = -60; x <= 60; x += 1.6) box(x, 0.55, -8.55, 0.1, 1, 0.1, '#55606a');
+    for (const y of [1.02, 0.55]) box(0, y, -8.55, 120, 0.07, 0.07, '#55606a');
+    box(0, -1.3, SHORE + 2.6, 260, 2.6, 0.8, '#a9a294', 0, M.rough);
+    ripple = canvasTex(128, 128, (g) => {
+      g.fillStyle = '#808080'; g.fillRect(0, 0, 128, 128);
+      for (let i = 0; i < 260; i++) {
+        g.fillStyle = `rgba(${rnd() < 0.5 ? '255,255,255' : '0,0,0'},${0.08 + rnd() * 0.12})`;
+        g.beginPath(); g.ellipse(rnd() * 128, rnd() * 128, 4 + rnd() * 10, 1 + rnd() * 2, 0, 0, Math.PI * 2); g.fill();
+      }
+    }, 30, 6);
+    ripple.colorSpace = T.NoColorSpace;
+    const sea = new T.Mesh(new T.PlaneGeometry(320, 44), k.std('#4c93c4', { roughness: 0.15, metalness: 0.1, bumpMap: ripple, bumpScale: 0.6, emissive: '#22608a', emissiveIntensity: 0.2 }));
+    sea.rotation.x = -Math.PI / 2; sea.position.set(0, -1.2, (-9.4 + SHORE + 2.2) / 2); sea.receiveShadow = true;
+    k.scene.add(sea);
+    // 다리: 상판·난간·교각·주탑과 케이블
+    const BZ = -30, by = 3.4;
+    box(0, by, BZ, 300, 0.7, 3.2, '#c7c2b8');
+    for (const s of [-1, 1]) box(0, by + 0.55, BZ + s * 1.5, 300, 0.4, 0.12, '#8a8f96');
+    for (let x = -120; x <= 120; x += 24) add(G.cyl, M.tint, x, (by - 1.2) / 2 - 0.6, BZ, 1.4, by + 1.2, 1.4, 0, 0, 0, '#b4aea2');
+    for (const tx of [-26, 26]) {
+      for (const s of [-1, 1]) box(tx, by + 6, BZ + s * 1.2, 0.8, 12, 0.8, '#d8d2c6');
+      box(tx, by + 11.5, BZ, 0.8, 0.8, 3.2, '#d8d2c6');
+      for (let j = 1; j <= 6; j++) for (const d of [-1, 1]) {
+        const len = j * 3.6, a = Math.atan2(len, 11 - j * 0.6);
+        add(G.box, M.tint, tx + d * len / 2, by + 0.4 + (11 - j * 0.6) / 2, BZ, 0.05, Math.hypot(len, 11 - j * 0.6), 0.05, 0, 0, -d * a, '#eceae4', false);
+      }
+    }
+    row(SHORE, -110, 110, { f0: 3, f1: 8, shops: false, d: 12, skip: 0.15 });
+  }
+  // 먼 고층 빌딩: 유리벽
+  for (let i = 0; i < 16; i++) {
+    const x = (rnd() - 0.5) * 220, z = (water ? -78 : -58) - rnd() * 50, cols = 3 + Math.floor(rnd() * 4), floors = 8 + Math.floor(rnd() * 15);
+    const { h } = building(towerMat, x, z, cols, floors, 8 + rnd() * 6, pick(['#ffffff', '#e8f1f8', '#f4f0ea', '#dfe9e6']), 2, 3.2);
+    if (rnd() < 0.3) add(G.cyl, M.tint, x, h + 2, z - 4, 0.15, 4, 0.15, 0, 0, 0, '#bfc4c8', false);
+  }
+  if (east && !water && !plaza) {
+    // 동아시아 도시: 먼 산
+    for (let i = 0; i < 6; i++) {
+      const x = (i - 2.5) * 45 + (rnd() - 0.5) * 20, z = -130 - rnd() * 20, r = 22 + rnd() * 12, h = 26 + rnd() * 12;
+      add(G.peak, M.rough, x, h / 2 - 4, z, r, h, r, rnd() * 6, 0, 0, pick(['#9fb2c6', '#93a8be']), false);
+    }
+  }
+
+  // 광장 앞쪽 거리 살림: 가로등, 화분 속 가로수, 긴 의자, 볼라드
+  const lampHead = night ? M.lit : M.tint;
+  const lamp = (x, z) => {
+    add(G.cyl, M.tint, x, 2.25, z, 0.16, 4.5, 0.16, 0, 0, 0, '#3d454e');
+    box(x + 0.45, 4.45, z, 0.9, 0.08, 0.1, '#3d454e');
+    add(G.ball, lampHead, x + 0.85, 4.3, z, 0.24, 0.2, 0.24, 0, 0, 0, night ? '#ffe2a6' : '#f3f1e8', false);
+    lightPost.push([x + 0.85, 4.3, z]);
+  };
+  const edge = water ? -7.6 : RZ0 + 1;
+  for (const x of [-21, -9.5, 9.5, 21]) lamp(x, edge);
+  for (const [x, z] of [[-13, 3.5], [13, 2.5], [-16, -3], [16, -4]]) {
+    add(G.cyl, M.tint, x, 0.3, z, 1.6, 0.6, 1.6, 0, 0, 0, '#b9b2a6');
+    add(G.cyl, M.tint, x, 0.62, z, 1.45, 0.04, 1.45, 0, 0, 0, '#6b4f38', false);
+    k.tree(x, 0.55, z, 1.15, 'round', pick(['#4f9a43', '#5fae4c', '#3f8a3c']), 1.25);
+  }
+  for (const [x, z, ry] of [[-11, 6.5, 0.3], [11, 6, -0.3]]) {
+    const at = (lx, lz) => [x + Math.cos(ry) * lx + Math.sin(ry) * lz, z - Math.sin(ry) * lx + Math.cos(ry) * lz];
+    for (const lx of [-0.8, 0.8]) { const [px, pz] = at(lx, 0); box(px, 0.22, pz, 0.12, 0.44, 0.5, '#3d454e', ry); }
+    let [px, pz] = at(0, 0); box(px, 0.46, pz, 2, 0.08, 0.55, '#a8774f', ry);
+    [px, pz] = at(0, -0.25); add(G.box, M.tint, px, 0.75, pz, 2, 0.5, 0.06, ry, -0.15, 0, '#a8774f');
+  }
+  if (plaza) {
+    // 분수와 꽃밭
+    const fx = side(k, 11, 14), fz = -4;
+    add(G.cyl, M.rough, fx, 0.3, fz, 4.6, 0.6, 4.6, 0, 0, 0, '#d6cdbd');
+    add(G.cyl, M.gloss, fx, 0.55, fz, 4.2, 0.06, 4.2, 0, 0, 0, '#7cc0e6', false);
+    add(G.cyl, M.tint, fx, 1.1, fz, 0.5, 1.4, 0.5, 0, 0, 0, '#d6cdbd');
+    add(G.cyl, M.tint, fx, 1.85, fz, 1.7, 0.2, 1.7, 0, 0, 0, '#d6cdbd');
+    add(G.peak, k.std('#dff2ff', { transparent: true, opacity: 0.6, roughness: 0.1 }), fx, 2.6, fz, 0.6, 1.4, 0.6, 0, 0, 0, null, false);
+    k.flowers(70, () => [side(k, 8, 18), 9 - rnd() * 4], heightAt);
+  }
+  if (market) {
+    // 노점: 기둥 넷·줄무늬 지붕·좌판 위 먹거리(알록달록)
+    for (const [x, z] of [[-12.5, -5], [-18, -2.5], [12.5, -5.5], [18.5, -2]]) {
+      const c = pick(SIGNS);
+      for (const [dx, dz] of [[-1.1, -0.8], [1.1, -0.8], [-1.1, 0.8], [1.1, 0.8]]) box(x + dx, 1.1, z + dz, 0.08, 2.2, 0.08, '#6b5a4a');
+      add(G.gable, M.tint, x, 2.2, z, 2.6, 0.7, 2.1, 0, 0, 0, c);
+      box(x, 0.85, z + 0.4, 2.3, 0.12, 0.9, '#a8774f');
+      box(x, 0.45, z + 0.4, 2.2, 0.8, 0.8, '#8a6243');
+      for (let j = 0; j < 12; j++) add(G.ball, M.gloss, x - 0.95 + (j % 6) * 0.38, 1.02, z + 0.15 + Math.floor(j / 6) * 0.4, 0.16, 0.14, 0.16, 0, 0, 0, pick(['#e8473c', '#f2a93b', '#f4d35e', '#7cbf4a', '#b35fd1', '#f08a5d']));
+    }
+    if (east) {
+      // 등불 줄
+      for (const sx of [-1, 1]) {
+        const x0 = sx * 9.5, x1 = sx * 21, z = -7;
+        box((x0 + x1) / 2 + 0.85, 4.35, z, Math.abs(x1 - x0), 0.03, 0.03, '#3d454e');
+        for (let i = 1; i < 8; i++) add(G.smooth, night ? M.lit : M.gloss, x0 + 0.85 + (x1 - x0) * i / 8, 4.05, z, 0.2, 0.26, 0.2, 0, 0, 0, '#e8402f', false);
+      }
+    }
+  }
+  // 움직이는 것: 차(물가는 배)
+  const movers = [];
+  const shared = { body: new T.BoxGeometry(1, 1, 1), wheel: new T.CylinderGeometry(0.34, 0.34, 0.28, 12) };
+  const glassMat = k.std('#2f3e4e', { roughness: 0.2, metalness: 0.3 });
+  const tyre = k.std('#222222', { roughness: 0.9 });
+  const headMat = night ? new T.MeshBasicMaterial({ color: '#fff2c4', toneMapped: false }) : k.std('#f4f4f0');
+  const tailMat = new T.MeshBasicMaterial({ color: night ? '#ff3a2a' : '#c43a2a', toneMapped: false });
+  const part = (grp, geo, mat, x, y, z, sx, sy, sz, rx = 0) => {
+    const m = new T.Mesh(geo, mat); m.position.set(x, y, z); m.scale.set(sx, sy, sz); m.rotation.x = rx; m.castShadow = true; grp.add(m); return m;
+  };
+  if (!water) {
+    const lanes = [[RZ0 - 1.8, 1], [RZ1 + 1.8, -1]];
+    for (let i = 0; i < 7; i++) {
+      const [z, dir] = lanes[i % 2], bus = rnd() < 0.2, L = bus ? 9 : 3.9 + rnd() * 0.6, g = new T.Group();
+      const paint = k.std(bus ? pick(['#3a8fd8', '#4cb36d', '#e8a33a']) : pick(['#e8473c', '#f4f1ea', '#2f5f9e', '#3a3d44', '#f2c94c', '#8fb7c9', '#b0b5ba']), { roughness: 0.35, metalness: 0.2 });
+      const H = bus ? 2.6 : 0.85;
+      part(g, shared.body, paint, 0, 0.35 + H / 2, 0, L, H, 1.8);
+      if (bus) part(g, shared.body, glassMat, 0, 1.95, 0, L - 0.6, 0.9, 1.84);
+      else part(g, shared.body, glassMat, -0.2, 1.42, 0, 2.1, 0.66, 1.6);
+      if (!bus) part(g, shared.body, paint, -0.2, 1.78, 0, 2, 0.08, 1.62);
+      for (const [wx, wz] of [[L * 0.32, 0.8], [L * 0.32, -0.8], [-L * 0.32, 0.8], [-L * 0.32, -0.8]]) part(g, shared.wheel, tyre, wx, 0.34, wz, 1, 1, 1, Math.PI / 2);
+      for (const wz of [-0.6, 0.6]) { part(g, shared.body, headMat, L / 2 + 0.01, 0.75, wz, 0.04, 0.2, 0.35); part(g, shared.body, tailMat, -L / 2 - 0.01, 0.75, wz, 0.04, 0.18, 0.3); }
+      g.rotation.y = dir > 0 ? 0 : Math.PI;
+      k.scene.add(g);
+      movers.push({ g, z, dir, x0: rnd() * 200, v: bus ? 4.5 : 6 + rnd() * 4, span: 200 });
+    }
+  } else {
+    for (let i = 0; i < 4; i++) {
+      const g = new T.Group(), L = 5 + rnd() * 6, dir = rnd() < 0.5 ? 1 : -1;
+      const hull = k.std(pick(['#f4f1ea', '#e8473c', '#2f5f9e', '#3a3d44']), { roughness: 0.5 });
+      part(g, shared.body, hull, 0, 0.3, 0, L, 1, 2.2);
+      part(g, shared.body, k.std('#f7f7f4'), -L * 0.1, 1.2, 0, L * 0.5, 0.9, 1.8);
+      part(g, shared.body, glassMat, -L * 0.1, 1.25, 0, L * 0.52, 0.35, 1.84);
+      g.rotation.y = dir > 0 ? 0 : Math.PI;
+      k.scene.add(g);
+      movers.push({ g, z: -14 - i * 4 - rnd(), dir, x0: rnd() * 220, v: 1.4 + rnd() * 1.4, span: 220, boat: true, ph: rnd() * 6 });
+    }
+  }
+  // 밤: 가로등 빛 번짐과 따뜻한 빛, 달
+  const glows = [];
+  if (night) {
+    const tex = canvasTex(64, 64, (g) => {
+      const rg = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+      rg.addColorStop(0, 'rgba(255,226,160,0.9)'); rg.addColorStop(0.4, 'rgba(255,210,130,0.3)'); rg.addColorStop(1, 'rgba(255,200,120,0)');
+      g.fillStyle = rg; g.fillRect(0, 0, 64, 64);
+    });
+    const sm = new T.SpriteMaterial({ map: tex, depthWrite: false, blending: T.AdditiveBlending, toneMapped: false });
+    for (const [x, y, z] of lightPost) { const s = new T.Sprite(sm); s.position.set(x, y, z); s.scale.set(3.2, 3.2, 1); k.scene.add(s); glows.push(s); }
+    for (const [x, y, z] of lightPost.slice(1, 3)) { const p = new T.PointLight('#ffd39a', 40, 26, 1.6); p.position.set(x, y - 0.4, z + 0.5); k.scene.add(p); }
+    k.glow([[0, 'rgba(255,252,236,1)'], [0.22, 'rgba(255,248,220,1)'], [0.25, 'rgba(220,230,255,0.35)'], [1, 'rgba(160,180,255,0)']], [34, 40, -150], 30);
+  }
+  solid(wallMat, blocks.get(wallMat));
+  solid(towerMat, blocks.get(towerMat));
+  const clouds = night ? null : k.clouds([[-40, 30, -120, 3], [10, 36, -140, 3.4], [50, 28, -110, 2.6]]);
+  if (!night) k.glow(SUN, [40, 44, -150], 30);
+  k.flush();
+  return {
+    heightAt,
+    fig: night ? { glow: 0.5, tint: '#dfe2ff' } : { glow: 0.62 },
+    water: water ? { y: -1.2, z: () => -15, w: () => 5 } : null,
+    critters: night ? [['🦇', 1, 'fly']] : water ? [['🕊️', 2, 'fly'], ['🐦', 1, 'fly']] : [['🕊️', 3, 'fly'], ['🐦', 1, 'fly']],
+    tick: (t) => {
+      for (const m of movers) {
+        const x = ((m.x0 + t * m.v) % m.span) - m.span / 2;
+        m.g.position.set(x * m.dir, m.boat ? -1.25 + Math.sin(t * 1.3 + m.ph) * 0.06 : 0, m.z);
+        if (m.boat) m.g.rotation.z = Math.sin(t * 0.9 + m.ph) * 0.03;
+      }
+      if (ripple) ripple.offset.set(t * 0.03, t * 0.008);
+      if (clouds) clouds.position.x = Math.sin(t * 0.02) * 8;
+    },
+  };
+}
+
+const BUILD = { field, forest, sky: skyland, river, house, village, palace, night, city };
 export const WORLDS = new Set(Object.keys(BUILD));
 
 export function buildWorld(T, scene, bg, seed, opts = {}) {
