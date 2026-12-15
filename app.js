@@ -82,7 +82,7 @@ const DEFAULT_OUTRO_EN = ['Did you like the story?', 'What part did you like bes
 // 화면 글자. 영문 모드에서는 모두 영어로(index.html 의 data-i18n* 속성 + 아래 t()).
 const UI = {
   ko: {
-    shelf: '📚 이야기 목록', kids: '어린이', teens: '청소년', app: 'Read Lab', toCover: '처음 표지로', theater: '극장 모드', theaterExit: '극장 모드 끝내기', scene3d: '3D 장면(들판)', ai: '🤖 AI 목소리', aiTitle: 'AI 목소리 안내',
+    shelf: '📚 이야기 목록', kids: '어린이', teens: '청소년', app: 'Read Lab', toCover: '처음 표지로', theater: '극장 모드', theaterExit: '극장 모드 끝내기', scene3d: '3D 장면', ai: '🤖 AI 목소리', aiTitle: 'AI 목소리 안내',
     langBtn: 'A English', langTitle: '영어로 바꾸기', coverLang: 'A 영어로 듣기',
     open: '📖 책 펼치기', close: '닫기', playlist: '재생목록', plPlay: '▶ 목록 재생', plClear: '비우기',
     plEmpty: '이야기 옆 ＋를 누르면 여기에 담겨요.', plAddShown: '아래 목록 모두 담기', choose: '이야기 고르기',
@@ -110,7 +110,7 @@ const UI = {
     libMore: (n) => `모두 보기 · ${n}권`, libLess: '접기', libBooks: (n) => `${n}권`, libJump: '모음 바로 가기', bgm: '배경음악', sfx: '효과음·자연 소리',
   },
   en: {
-    shelf: '📚 Stories', kids: 'Kids', teens: 'Teens', app: 'Read Lab', toCover: 'Back to the cover', theater: 'Theater mode', theaterExit: 'Exit theater mode', scene3d: '3D scene (fields)', ai: '🤖 AI Voice', aiTitle: 'About the AI voice',
+    shelf: '📚 Stories', kids: 'Kids', teens: 'Teens', app: 'Read Lab', toCover: 'Back to the cover', theater: 'Theater mode', theaterExit: 'Exit theater mode', scene3d: '3D scene', ai: '🤖 AI Voice', aiTitle: 'About the AI voice',
     langBtn: '가 한국어', langTitle: 'Switch to Korean', coverLang: '가 한국어로 듣기',
     open: '📖 Open the Book', close: 'Close', playlist: 'Playlist', plPlay: '▶ Play list', plClear: 'Clear',
     plEmpty: 'Tap ＋ next to a story to add it here.', plAddShown: 'Add all stories below', choose: 'Choose a story',
@@ -177,9 +177,11 @@ function hashOf(str) {
 }
 const INDEX_BY_ID = new Map(INDEX.map((s) => [s.id, s]));
 // 이 이야기·배경에서 쓸 그림 번호 목록(0~9)
+// 이야기 지역: k 한국, ea 한국 밖 동아시아, w 서양·그 밖
+const regionOf = (meta) => (EAST_SRC.has(meta.source) || KR_RE.test(meta.title || '') ? 'k' : EA_RE.test(meta.title || '') ? 'ea' : 'w');
 function artPool(bg, meta) {
   const tags = ART_TAGS[bg];
-  const region = EAST_SRC.has(meta.source) || KR_RE.test(meta.title || '') ? 'k' : EA_RE.test(meta.title || '') ? 'ea' : 'w';
+  const region = regionOf(meta);
   const ok = region === 'k' ? 'kn' : region === 'w' ? 'wn' : bg === 'palace' ? 'k' : 'n';
   const pool = [...tags].map((c, i) => (ok.includes(c) ? i : -1)).filter((i) => i >= 0);
   return pool.length ? pool : [...tags].map((_, i) => i);
@@ -1174,8 +1176,10 @@ function mount3d() {
     el: n, emoji: n.dataset.e, pct: parseFloat(n.style.left) || 50, extra: n.classList.contains('extra'), walks: walks(n.dataset.e),
     src: `art/emoji/${emojiFile(n.dataset.e)}.webp`,
   }));
+  // 집 안·마을·궁궐은 한국 이야기면 한옥·초가·전각, 한국 밖 동아시아는 궁궐만 전각, 그 밖은 서양식
+  const region = regionOf(INDEX_BY_ID.get(story.id) || story);
   scene3d.mount(el.scene, {
-    bg, seed: hashOf(story.id), figs,
+    bg, seed: hashOf(story.id), figs, east: region === 'k' || (region === 'ea' && bg === 'palace'),
     isPlaying: () => playing,
     calm: () => matchMedia('(prefers-reduced-motion: reduce)').matches,
   }).then((ok) => { if (!ok) extras.forEach((n) => n.remove()); });

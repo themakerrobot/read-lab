@@ -1,13 +1,19 @@
 // 3D 장면: 배경을 코드로 실시간 생성(three.js, WebGL)하고 인물 3D 그림을 땅 위에 세움
-// three.js는 3D를 켤 때만 받음(jsDelivr 먼저, 안 되면 vendor/three 사본). 모델 파일 없음
-// 지금은 들판(field)만. 다른 배경은 2D 그림 그대로
+// three.js(jsDelivr 먼저, 안 되면 vendor/three 사본)와 배경 8종(scene3d-worlds.js)은 3D를 켤 때만 받음. 모델 파일 없음
 const THREE_VERSION = '0.187.0';
 const THREE_CDN = `https://cdn.jsdelivr.net/npm/three@${THREE_VERSION}/build/three.module.js`;
 const THREE_LOCAL = new URL('./vendor/three/three.module.js', import.meta.url).href;
-const SUPPORTED = new Set(['field']);
+const SUPPORTED = new Set(['field', 'forest', 'sky', 'river', 'house', 'village', 'palace', 'night']);
 // 배경마다 돌아다니는 작은 생물: [이모지, 수, 움직임]
+// flutter 나풀나풀(꽃 둘레), fly 먼 하늘을 가로지름, roam 땅을 종종 걸으며 쪼음, float 물에 떠다님, jump 물 위로 뛰어오름
 const CRITTERS = {
   field: [['🦋', 3, 'flutter'], ['🐝', 1, 'flutter'], ['🐦', 2, 'fly']],
+  forest: [['🦋', 2, 'flutter'], ['🐦', 2, 'fly'], ['🐿️', 1, 'roam']],
+  sky: [['🕊️', 2, 'fly'], ['🐦', 2, 'fly']],
+  river: [['🦆', 2, 'float'], ['🐟', 2, 'jump'], ['🦋', 1, 'flutter'], ['🐦', 1, 'fly']],
+  village: [['🐓', 1, 'roam'], ['🦋', 2, 'flutter'], ['🐦', 1, 'fly']],
+  palace: [['🕊️', 2, 'fly'], ['🦋', 1, 'flutter']],
+  night: [['🦉', 1, 'fly'], ['🦇', 2, 'fly']],
 };
 const SLOW = /🐢|🐌|🐛|🦥/u; // 느릿느릿 걷는 인물
 let THREE = null;
@@ -21,212 +27,12 @@ function loadThree() {
     catch (_) { THREE = await import(THREE_LOCAL); }
     return THREE;
   })();
+  loading.catch(() => { loading = null; });
   return loading;
 }
-
-// 씨앗이 같으면 같은 장면
-function rng(seed) {
-  let s = (seed % 2147483646) + 1;
-  return () => { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; };
-}
-function noiseOf(rnd) {
-  const P = Array.from({ length: 512 }, rnd);
-  const hash = (x, y) => P[((x * 73856093) ^ (y * 19349663)) & 511];
-  const sm = (t) => t * t * (3 - 2 * t);
-  const noise = (x, y) => {
-    const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi;
-    const a = hash(xi, yi), b = hash(xi + 1, yi), c = hash(xi, yi + 1), d = hash(xi + 1, yi + 1);
-    return a + (b - a) * sm(xf) + (c - a) * sm(yf) + (a - b - c + d) * sm(xf) * sm(yf);
-  };
-  return (x, y) => noise(x, y) * 0.6 + noise(x * 2.1, y * 2.1) * 0.3 + noise(x * 4.3, y * 4.3) * 0.1;
-}
-
-// 들판: 앞은 평평(인물이 서는 곳), 멀수록 언덕. 굽은 흙길, 양옆 나무·덤불·꽃·풀, 구름, 해
-function buildField(T, scene, seed) {
-  const rnd = rng(seed);
-  const fbm = noiseOf(rnd);
-  const phase = rnd() * 6;
-  const pathX = (z) => Math.sin(z * 0.06 + phase) * 4.5 * Math.min(1, Math.max(0, (14 - z) / 40));
-  const heightAt = (x, z) => {
-    const far = Math.min(1, Math.max(0, (4 - z) / 40));
-    return fbm(x * 0.045 + 3, z * 0.045 + 7) * 9 * far * far + fbm(x * 0.2, z * 0.2) * 0.3 * far;
-  };
-  const C = (c) => new T.Color(c);
-
-  // 하늘·안개
-  const sky = document.createElement('canvas');
-  sky.width = 4; sky.height = 256;
-  const g = sky.getContext('2d');
-  const gr = g.createLinearGradient(0, 0, 0, 256);
-  gr.addColorStop(0, '#7fbdf0'); gr.addColorStop(0.55, '#bfe0f8'); gr.addColorStop(1, '#eef7fc');
-  g.fillStyle = gr; g.fillRect(0, 0, 4, 256);
-  const skyTex = new T.CanvasTexture(sky);
-  skyTex.colorSpace = T.SRGBColorSpace;
-  scene.background = skyTex;
-  scene.fog = new T.Fog(C('#dcecf6'), 30, 120);
-
-  // 빛: 하늘빛 + 왼쪽 위 햇빛(그림자)
-  scene.add(new T.HemisphereLight('#e4f3ff', '#5d8a45', 1.35));
-  const sun = new T.DirectionalLight('#fff1d2', 2.6);
-  sun.position.set(-18, 26, 14);
-  sun.castShadow = true;
-  sun.shadow.mapSize.set(2048, 2048);
-  Object.assign(sun.shadow.camera, { left: -26, right: 26, top: 26, bottom: -26, near: 1, far: 90 });
-  sun.shadow.bias = -0.0005;
-  sun.shadow.normalBias = 0.02;
-  scene.add(sun);
-
-  // 땅(꼭짓점 색으로 풀빛 얼룩)
-  const geo = new T.PlaneGeometry(240, 200, 150, 125);
-  geo.rotateX(-Math.PI / 2);
-  geo.translate(0, 0, -70);
-  const pos = geo.attributes.position;
-  const col = new Float32Array(pos.count * 3);
-  const c1 = C('#8cc85e'), c2 = C('#5fa448'), c3 = C('#b9dc7a'), tmp = new T.Color();
-  for (let i = 0; i < pos.count; i++) {
-    const x = pos.getX(i), z = pos.getZ(i);
-    pos.setY(i, heightAt(x, z));
-    tmp.copy(c2).lerp(c1, fbm(x * 0.08 + 11, z * 0.08)).lerp(c3, Math.max(0, fbm(x * 0.03, z * 0.03 + 5) - 0.45));
-    col.set([tmp.r, tmp.g, tmp.b], i * 3);
-  }
-  geo.setAttribute('color', new T.BufferAttribute(col, 3));
-  geo.computeVertexNormals();
-  const ground = new T.Mesh(geo, new T.MeshStandardMaterial({ vertexColors: true, roughness: 0.95 }));
-  ground.receiveShadow = true;
-  scene.add(ground);
-
-  // 흙길: 땅 위에 띠를 얹음
-  const pv = [], pi = [];
-  let n = 0;
-  for (let z = 15; z >= -48; z -= 0.6) {
-    const w = 1.25 + Math.max(0, z) * 0.025;
-    const x = pathX(z);
-    pv.push(x - w, heightAt(x - w, z) + 0.03, z, x + w, heightAt(x + w, z) + 0.03, z);
-    if (n) pi.push(n * 2 - 2, n * 2 - 1, n * 2, n * 2 - 1, n * 2 + 1, n * 2);
-    n++;
-  }
-  const pg = new T.BufferGeometry();
-  pg.setAttribute('position', new T.Float32BufferAttribute(pv, 3));
-  pg.setIndex(pi);
-  pg.computeVertexNormals();
-  const path = new T.Mesh(pg, new T.MeshStandardMaterial({ color: '#e6d3a0', roughness: 1, polygonOffset: true, polygonOffsetFactor: -2 }));
-  path.receiveShadow = true;
-  scene.add(path);
-
-  const offPath = (x, z, gap) => Math.abs(x - pathX(z)) > gap;
-  const m4 = new T.Matrix4(), q = new T.Quaternion(), e = new T.Euler(), v = new T.Vector3(), s3 = new T.Vector3();
-  const place = (mesh, k, x, y, z, sx = 1, sy = sx, sz = sx, ry = 0, rx = 0, rz = 0) => {
-    q.setFromEuler(e.set(rx, ry, rz));
-    mesh.setMatrixAt(k, m4.compose(v.set(x, y, z), q, s3.set(sx, sy, sz)));
-  };
-  const instanced = (geom, mat, count, shadow = true) => {
-    const m = new T.InstancedMesh(geom, mat, count);
-    m.castShadow = shadow; m.receiveShadow = true;
-    scene.add(m);
-    return m;
-  };
-
-  // 나무: 둥근 나무(공 3개)와 바늘잎나무(원뿔 3개). 가운데 앞은 비움
-  const trees = [[-13.5, 4, 1.5], [13, 2, 1.4], [-9.5, -6, 1.1], [10.5, -9, 1.2]];
-  for (let k = 0; k < 70; k++) {
-    const z = -18 - rnd() * 50, x = (rnd() - 0.5) * 110;
-    if (offPath(x, z, 3)) trees.push([x, z, 0.9 + rnd() * 0.7]);
-  }
-  const kinds = trees.map(() => (rnd() < 0.7 ? 'round' : 'pine'));
-  const leaf = ['#4f9a43', '#5fae4c', '#3f8a3c', '#6dbb55'].map(C);
-  const trunks = instanced(new T.CylinderGeometry(0.16, 0.24, 1.6, 8), new T.MeshStandardMaterial({ color: '#8a5a3c', roughness: 0.9 }), trees.length);
-  const nRound = kinds.filter((k) => k === 'round').length;
-  const balls = instanced(new T.IcosahedronGeometry(1, 1), new T.MeshStandardMaterial({ roughness: 0.8, flatShading: true }), nRound * 3);
-  const cones = instanced(new T.ConeGeometry(1, 1.5, 8), new T.MeshStandardMaterial({ roughness: 0.8, flatShading: true }), (trees.length - nRound) * 3);
-  let bi = 0, ci = 0;
-  trees.forEach(([x, z, s], k) => {
-    const y = heightAt(x, z) - 0.05;
-    place(trunks, k, x, y + 0.8 * s, z, s);
-    const lc = leaf[Math.floor(rnd() * leaf.length)];
-    if (kinds[k] === 'round') {
-      for (let j = 0; j < 3; j++) {
-        const r = (0.9 + rnd() * 0.4) * s;
-        place(balls, bi, x + (rnd() - 0.5) * 0.9 * s, y + (2 + rnd() * 0.7) * s, z + (rnd() - 0.5) * 0.6 * s, r, r, r, rnd() * 6);
-        balls.setColorAt(bi++, lc);
-      }
-    } else {
-      for (let j = 0; j < 3; j++) {
-        const r = (1.15 - j * 0.3) * s;
-        place(cones, ci, x, y + (1.6 + j * 0.85) * s, z, r, s, r);
-        cones.setColorAt(ci++, lc);
-      }
-    }
-  });
-
-  // 덤불
-  const bushes = instanced(new T.IcosahedronGeometry(1, 1), new T.MeshStandardMaterial({ color: '#5aa64a', roughness: 0.85, flatShading: true }), 18);
-  for (let k = 0; k < 18; k++) {
-    const side = rnd() < 0.5 ? -1 : 1, x = side * (6 + rnd() * 12), z = 6 - rnd() * 26, r = 0.5 + rnd() * 0.5;
-    place(bushes, k, x, heightAt(x, z) + 0.2, z, r, r * 0.7, r, rnd() * 6);
-  }
-
-  // 꽃: 줄기 + 꽃잎 5장 + 가운데. 앞쪽 양옆에만
-  const NF = 140;
-  const stems = instanced(new T.CylinderGeometry(0.018, 0.022, 0.4, 5), new T.MeshStandardMaterial({ color: '#4c8f3a', roughness: 0.9 }), NF, false);
-  const petals = instanced(new T.SphereGeometry(0.11, 8, 6), new T.MeshStandardMaterial({ roughness: 0.55 }), NF * 5);
-  const cores = instanced(new T.SphereGeometry(0.075, 8, 6), new T.MeshStandardMaterial({ color: '#ffcf3a', roughness: 0.6 }), NF, false);
-  const pcol = ['#ff8fb1', '#ffd34d', '#ffffff', '#c39bff', '#ff9d5c'].map(C);
-  for (let k = 0; k < NF; k++) {
-    const side = rnd() < 0.5 ? -1 : 1, x = side * (4.5 + rnd() * 14), z = 10 - rnd() * 22;
-    const s = 0.8 + rnd() * 0.6, y = heightAt(x, z), c = pcol[Math.floor(rnd() * pcol.length)];
-    place(stems, k, x, y + 0.2 * s, z, s);
-    place(cores, k, x, y + 0.42 * s, z, s);
-    for (let j = 0; j < 5; j++) {
-      const a = (j / 5) * Math.PI * 2;
-      place(petals, k * 5 + j, x + Math.cos(a) * 0.11 * s, y + 0.42 * s, z + Math.sin(a) * 0.11 * s, s, s * 0.45, s);
-      petals.setColorAt(k * 5 + j, c);
-    }
-  }
-
-  // 풀 포기: 가는 원뿔 5개씩
-  const NG = 110;
-  const blades = instanced(new T.ConeGeometry(0.05, 0.5, 4), new T.MeshStandardMaterial({ color: '#4f9640', roughness: 0.9 }), NG * 5, false);
-  for (let k = 0; k < NG; k++) {
-    let x = (rnd() - 0.5) * 36, z = 12 - rnd() * 24;
-    if (!offPath(x, z, 2.2)) x += 4.5 * Math.sign(x || 1);
-    for (let j = 0; j < 5; j++) place(blades, k * 5 + j, x + (rnd() - 0.5) * 0.25, heightAt(x, z) + 0.22, z + (rnd() - 0.5) * 0.25, 1, 1, 1, 0, (rnd() - 0.5) * 0.6, (rnd() - 0.5) * 0.6);
-  }
-
-  // 구름(공을 뭉침, 천천히 흐름)
-  const clouds = new T.Group();
-  const cloudMat = new T.MeshStandardMaterial({ color: '#ffffff', roughness: 1, emissive: '#dfeaf5', emissiveIntensity: 0.55 });
-  const cgeo = new T.SphereGeometry(1, 16, 12);
-  for (const [x, y, z, s] of [[-22, 17, -60, 2.2], [8, 20, -70, 2.6], [30, 15, -55, 1.8], [-45, 22, -80, 2.4]]) {
-    const cl = new T.Group();
-    for (let k = 0; k < 6; k++) {
-      const b = new T.Mesh(cgeo, cloudMat);
-      const r = (0.8 + rnd() * 0.9) * s;
-      b.scale.set(r, r * 0.75, r);
-      b.position.set((k - 2.5) * 0.9 * s, (rnd() * 0.6 - (k === 0 || k === 5 ? 0.3 : 0)) * s, rnd() * 0.5 * s);
-      cl.add(b);
-    }
-    cl.position.set(x, y, z);
-    clouds.add(cl);
-  }
-  scene.add(clouds);
-
-  // 해: 빛 번짐
-  const glow = document.createElement('canvas');
-  glow.width = glow.height = 128;
-  const gg = glow.getContext('2d');
-  const rg = gg.createRadialGradient(64, 64, 0, 64, 64, 64);
-  rg.addColorStop(0, 'rgba(255,248,214,1)'); rg.addColorStop(0.28, 'rgba(255,236,160,0.95)');
-  rg.addColorStop(0.32, 'rgba(255,240,190,0.45)'); rg.addColorStop(1, 'rgba(255,240,200,0)');
-  gg.fillStyle = rg; gg.fillRect(0, 0, 128, 128);
-  const sunTex = new T.CanvasTexture(glow);
-  sunTex.colorSpace = T.SRGBColorSpace;
-  const sp = new T.Sprite(new T.SpriteMaterial({ map: sunTex, fog: false, depthWrite: false, toneMapped: false }));
-  sp.position.set(34, 30, -90);
-  sp.scale.set(26, 26, 1);
-  scene.add(sp);
-
-  return { heightAt, tick: (t) => { clouds.position.x = Math.sin(t * 0.02) * 6; } };
-}
+let worldsMod = null;
+const loadWorlds = () => (worldsMod ||= import('./scene3d-worlds.js').catch((e) => { worldsMod = null; throw e; }));
+const emojiPath = (emoji) => `art/emoji/${[...emoji].map((c) => c.codePointAt(0).toString(16)).filter((h) => h !== 'fe0f').join('-')}.webp`;
 
 export function createScene3D() {
   let cur = null; // { host, renderer, scene, camera, world, figs, ro, raf, ... }
@@ -238,7 +44,7 @@ export function createScene3D() {
     cur.ro.disconnect();
     cur.scene.traverse((o) => {
       o.geometry?.dispose();
-      for (const m of [].concat(o.material || [])) { m.map?.dispose(); m.dispose(); }
+      for (const m of [].concat(o.material || [])) { m.map?.dispose(); m.bumpMap?.dispose(); m.dispose(); }
     });
     cur.scene.background?.dispose?.();
     cur.renderer.dispose();
@@ -278,9 +84,10 @@ export function createScene3D() {
     geo.computeVertexNormals();
     return geo;
   }
-  function figure(T, el, emoji, src) {
+  // look: 배경마다 인물 밝기(glow)와 빛깔(tint). 밤이면 어둡고 푸르스름하게
+  function figure(T, el, emoji, src, look) {
     // 그림 색은 살리고(emissive) 부푼 면에만 빛·그늘이 살짝 지게
-    const mat = new T.MeshStandardMaterial({ alphaTest: 0.5, side: T.DoubleSide, roughness: 0.55, color: '#9a9a9a', emissive: '#ffffff', emissiveIntensity: 0.62, toneMapped: false });
+    const mat = new T.MeshStandardMaterial({ alphaTest: 0.5, side: T.DoubleSide, roughness: 0.55, color: '#9a9a9a', emissive: look.tint, emissiveIntensity: look.glow, toneMapped: false });
     const group = new T.Group();
     const front = new T.Mesh(new T.PlaneGeometry(1, 1), mat);
     const back = new T.Mesh(front.geometry, mat);
@@ -409,8 +216,8 @@ export function createScene3D() {
     camera.position.z += (tz - camera.position.z) * k;
     cur.look.x += ((talk ? talk.x * 0.6 : 0) - cur.look.x) * k;
     camera.lookAt(cur.look.x, 1.8, -8);
-    cur.world.tick(t);
-    for (const c of cur.critters) c.tick(t, camera);
+    if (!calm) cur.world.tick?.(t);
+    for (const c of cur.critters) c.tick(t, camera, calm);
     const rect = cur.host.getBoundingClientRect();
     const v = new T.Vector3();
     for (const f of figs) {
@@ -445,31 +252,81 @@ export function createScene3D() {
     cur.renderer.render(cur.scene, camera);
   }
 
-  // 배경 생물: 꽃 둘레를 나풀대는 나비·벌, 먼 하늘을 가로지르는 새
-  function critters(T, scene, bg) {
+  // 배경 생물. 이야기 인물과 같은 이모지는 빼서 헷갈리지 않게 함
+  function critters(T, scene, bg, world, skip) {
     const out = [];
+    const tint = new T.Color(world.fig.tint).multiplyScalar(Math.min(1, world.fig.glow / 0.62 + 0.15));
+    const face = (m, cam, x, z) => { m.rotation.y = Math.atan2(cam.position.x - x, cam.position.z - z); };
     for (const [emoji, count, kind] of CRITTERS[bg] || []) {
-      const tex = new T.TextureLoader().load(`art/emoji/${[...emoji].map((c) => c.codePointAt(0).toString(16)).filter((h) => h !== 'fe0f').join('-')}.webp`, (x) => { x.colorSpace = T.SRGBColorSpace; if (cur) cur.dirty = 1; });
-      const mat = new T.MeshBasicMaterial({ map: tex, alphaTest: 0.5, side: T.DoubleSide, toneMapped: false });
+      if (skip.has(emoji)) continue;
+      if ((kind === 'float' || kind === 'jump') && !world.water) continue;
+      const tex = new T.TextureLoader().load(emojiPath(emoji), (x) => { x.colorSpace = T.SRGBColorSpace; if (cur) cur.dirty = 1; });
+      const mat = new T.MeshBasicMaterial({ map: tex, alphaTest: 0.5, side: T.DoubleSide, toneMapped: false, color: tint });
       for (let k = 0; k < count; k++) {
         const m = new T.Mesh(new T.PlaneGeometry(1, 1), mat);
         const ph = Math.random() * 100;
+        const R = Math.random;
         if (kind === 'flutter') {
-          const cx = (Math.random() < 0.5 ? -1 : 1) * (4 + Math.random() * 7), cz = 2 + Math.random() * 8, sz = 0.42;
+          const cx = (R() < 0.5 ? -1 : 1) * (4 + R() * 7), cz = 2 + R() * 8, sz = 0.42;
           m.castShadow = true;
           out.push({ tick(t, cam) {
             const x = cx + Math.sin(t * 0.35 + ph) * 2.2, z = cz + Math.sin(t * 0.27 + ph * 2) * 1.6;
-            m.position.set(x, 1 + Math.sin(t * 1.3 + ph) * 0.4 + Math.abs(Math.sin(t * 7 + ph)) * 0.15, z);
+            m.position.set(x, world.heightAt(x, z) + 1 + Math.sin(t * 1.3 + ph) * 0.4 + Math.abs(Math.sin(t * 7 + ph)) * 0.15, z);
             m.scale.set(sz * (0.55 + 0.45 * Math.abs(Math.cos(t * 14 + ph))) * (Math.cos(t * 0.35 + ph) > 0 ? -1 : 1), sz, 1);
-            m.rotation.y = Math.atan2(cam.position.x - x, cam.position.z - z);
+            face(m, cam, x, z);
           } });
-        } else {
-          const y = 9 + Math.random() * 4, z = -12 - Math.random() * 20, sp = 2.5 + Math.random() * 1.5, sz = 0.9;
+        } else if (kind === 'fly') {
+          const y = 9 + R() * 4, z = -12 - R() * 20, sp = 2.5 + R() * 1.5, sz = 0.9;
           out.push({ tick(t, cam) {
             const span = 90, x = (((t * sp + ph * 9) % span) + span) % span - span / 2;
             m.position.set(x, y + Math.sin(t * 0.8 + ph) * 0.6, z);
             m.scale.set(-sz, sz * (0.75 + 0.25 * Math.sin(t * 8 + ph)), 1);
-            m.rotation.y = Math.atan2(cam.position.x - x, cam.position.z - z);
+            face(m, cam, x, z);
+          } });
+        } else if (kind === 'roam') {
+          // 무대 뒤 옆쪽에서 종종걸음, 멈추면 고개를 숙여 쪼음
+          const cx = (R() < 0.5 ? -1 : 1) * (7 + R() * 4), cz = -6 - R() * 3, sz = 0.75;
+          let x = cx, z = cz, tx = x, tz = z, wait = R() * 2, dir = 1, last = 0;
+          m.castShadow = true;
+          out.push({ tick(t, cam, calm) {
+            const dt = Math.min(0.1, Math.max(0, t - last)); last = t;
+            let moving = false;
+            if (!calm) {
+              if (wait > 0) wait -= dt;
+              else {
+                const dx = tx - x, dz = tz - z, d = Math.hypot(dx, dz);
+                if (d < 0.05) { wait = 1 + R() * 3; tx = cx + (R() - 0.5) * 6; tz = cz + (R() - 0.5) * 3; }
+                else { const st = Math.min(d, 1.1 * dt); x += (dx / d) * st; z += (dz / d) * st; moving = true; if (Math.abs(dx) > 0.05) dir = dx > 0 ? -1 : 1; }
+              }
+            }
+            const hop = moving ? Math.abs(Math.sin(t * 14 + ph)) * 0.12 : 0;
+            m.position.set(x, world.heightAt(x, z) + sz / 2 - 0.03 + hop, z);
+            m.scale.set(sz * dir, sz, 1);
+            face(m, cam, x, z);
+            m.rotation.z = !moving && !calm && Math.sin(t * 1.7 + ph) > 0.4 ? dir * 0.35 * Math.abs(Math.sin(t * 9)) : 0;
+          } });
+        } else if (kind === 'float') {
+          const w = world.water, x0 = (R() - 0.5) * 22, sz = 0.85;
+          out.push({ tick(t, cam) {
+            const x = x0 + Math.sin(t * 0.06 + ph) * 7, z = w.z(x) + Math.sin(t * 0.2 + ph) * w.w(x) * 0.35;
+            m.position.set(x, w.y + sz * 0.32 + Math.sin(t * 1.5 + ph) * 0.03, z);
+            m.scale.set(sz * (Math.cos(t * 0.06 + ph) > 0 ? -1 : 1), sz, 1);
+            face(m, cam, x, z);
+            m.rotation.z = Math.sin(t * 1.2 + ph) * 0.05;
+          } });
+        } else if (kind === 'jump') {
+          // 물고기: 몇 초마다 물 위로 둥글게 뛰어오름
+          const w = world.water, P = 5 + R() * 4, sz = 0.6;
+          out.push({ tick(t, cam) {
+            const n = Math.floor((t + ph) / P), u = ((t + ph) % P) / 0.9;
+            if (u > 1) { m.visible = false; return; }
+            const r = Math.abs(Math.sin(n * 12.9898 + ph) * 43758.5453) % 1, dir = r < 0.5 ? 1 : -1;
+            const x = (r - 0.5) * 24 + u * 1.6 * dir, z = w.z(x) + (r - 0.5) * w.w(x);
+            m.visible = true;
+            m.position.set(x, w.y + Math.sin(Math.PI * u) * 1.2, z);
+            m.scale.set(sz * -dir, sz, 1);
+            face(m, cam, x, z);
+            m.rotation.z = dir * (0.5 - u) * 1.6;
           } });
         }
         scene.add(m);
@@ -481,18 +338,18 @@ export function createScene3D() {
   return {
     supports: (bg) => SUPPORTED.has(bg),
     get active() { return !!cur; },
-    // host: #scene, figs: [{ el, emoji, pct, src }]
-    async mount(host, { bg, seed, figs, isPlaying, calm }) {
+    // host: #scene, figs: [{ el, emoji, pct, src, extra, walks }], east: 한국·동아시아 이야기
+    async mount(host, { bg, seed, figs, east, isPlaying, calm }) {
       const my = ++token;
       dispose();
       if (!SUPPORTED.has(bg)) return false;
-      let T;
-      try { T = await loadThree(); } catch (_) { return false; }
+      let T, W;
+      try { [T, W] = await Promise.all([loadThree(), loadWorlds()]); } catch (_) { return false; }
       if (my !== token || !host.isConnected) return false;
       const renderer = new T.WebGLRenderer({ antialias: true, powerPreference: 'low-power' });
       renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
       renderer.shadowMap.enabled = true;
-      renderer.shadowMap.type = T.PCFSoftShadowMap;
+      renderer.shadowMap.type = T.PCFShadowMap;
       renderer.toneMapping = T.ACESFilmicToneMapping;
       renderer.toneMappingExposure = 1.05;
       renderer.outputColorSpace = T.SRGBColorSpace;
@@ -500,13 +357,14 @@ export function createScene3D() {
       renderer.domElement.setAttribute('aria-hidden', 'true');
       const scene = new T.Scene();
       const camera = new T.PerspectiveCamera(36, 2, 0.1, 400);
-      cur = { T, host, renderer, scene, camera, figs: [], raf: 0, last: 0, poke: performance.now(), dirty: 2, snap: true, look: { x: 0 }, isPlaying, calm, base: { y: 2.6, z: 16 } };
-      cur.world = buildField(T, scene, seed);
-      cur.figs = figs.map((f) => Object.assign(figure(T, f.el, f.emoji, f.src), {
+      cur = { T, host, renderer, scene, camera, figs: [], critters: [], raf: 0, last: 0, poke: performance.now(), dirty: 2, snap: true, look: { x: 0 }, isPlaying, calm, base: { y: 2.6, z: 16 } };
+      try { cur.world = W.buildWorld(T, scene, bg, seed, { east: !!east }); }
+      catch (e) { console.warn('3D 장면을 만들지 못했습니다', e); cur.ro = { disconnect() {} }; dispose(); return false; }
+      cur.figs = figs.map((f) => Object.assign(figure(T, f.el, f.emoji, f.src, cur.world.fig), {
         pct: f.pct, extra: !!f.extra, walks: !!f.walks, x: null, wait: 1 + Math.random() * 3, face: 1, flip: 1, moving: false,
         speed: SLOW.test(f.emoji) ? 0.35 : 0.9 + Math.random() * 0.4, hopRate: SLOW.test(f.emoji) ? 5 : 9 + Math.random() * 3,
       }));
-      cur.critters = critters(T, scene, bg);
+      cur.critters = critters(T, scene, bg, cur.world, new Set(figs.map((f) => f.emoji)));
       for (const f of cur.figs) scene.add(f.mesh);
       host.prepend(renderer.domElement);
       host.classList.add('is3d');
