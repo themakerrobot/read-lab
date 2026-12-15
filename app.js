@@ -2,6 +2,7 @@ import { createTTS, VOICES, ENGINE_KEY, engineSettings, engineAdjustable } from 
 import { INDEX } from './stories/index.js';
 import { createBGM } from './bgm.js';
 import { createSFX, sfxOf } from './sfx.js';
+import { createScene3D } from './scene3d.js';
 const HAS_EN = INDEX.some((s) => s.en);
 // 청소년 영어 원고가 하나라도 있으면 영문 모드에서도 어린이/청소년을 고를 수 있음
 const HAS_TEEN_EN = INDEX.some((s) => s.en && s.age === 'teen');
@@ -38,6 +39,7 @@ const AGE_KEY = 'story-player:age'; // 'kid' | 'teen'
 const LANG_KEY = 'story-player:lang'; // 'ko' | 'en' (영문 모드: 영어 학습용 원고가 있는 이야기만)
 const BGM_KEY = 'story-player:bgm'; // '1' = 배경음악 켬(기본 꺼짐)
 const SFX_KEY = 'story-player:sfx'; // '0' = 효과음·자연 소리 끔(기본 켬)
+const S3D_KEY = 'story-player:3d'; // '1' = 3D 장면 켬(기본 끔)
 // 전체 빠르기: 인물마다 정한 빠르기에 곱함(아이가 따라오기 쉽게 조금 천천히)
 const BASE_SPEED = 0.93;
 // 영문 모드는 영어를 처음 배우는 아이용이라 한 번 더 천천히
@@ -80,7 +82,7 @@ const DEFAULT_OUTRO_EN = ['Did you like the story?', 'What part did you like bes
 // 화면 글자. 영문 모드에서는 모두 영어로(index.html 의 data-i18n* 속성 + 아래 t()).
 const UI = {
   ko: {
-    shelf: '📚 이야기 목록', kids: '어린이', teens: '청소년', app: 'Read Lab', toCover: '처음 표지로', theater: '극장 모드', theaterExit: '극장 모드 끝내기', ai: '🤖 AI 목소리', aiTitle: 'AI 목소리 안내',
+    shelf: '📚 이야기 목록', kids: '어린이', teens: '청소년', app: 'Read Lab', toCover: '처음 표지로', theater: '극장 모드', theaterExit: '극장 모드 끝내기', scene3d: '3D 장면(들판)', ai: '🤖 AI 목소리', aiTitle: 'AI 목소리 안내',
     langBtn: 'A English', langTitle: '영어로 바꾸기', coverLang: 'A 영어로 듣기',
     open: '📖 책 펼치기', close: '닫기', playlist: '재생목록', plPlay: '▶ 목록 재생', plClear: '비우기',
     plEmpty: '이야기 옆 ＋를 누르면 여기에 담겨요.', plAddShown: '아래 목록 모두 담기', choose: '이야기 고르기',
@@ -108,7 +110,7 @@ const UI = {
     libMore: (n) => `모두 보기 · ${n}권`, libLess: '접기', libBooks: (n) => `${n}권`, libJump: '모음 바로 가기', bgm: '배경음악', sfx: '효과음·자연 소리',
   },
   en: {
-    shelf: '📚 Stories', kids: 'Kids', teens: 'Teens', app: 'Read Lab', toCover: 'Back to the cover', theater: 'Theater mode', theaterExit: 'Exit theater mode', ai: '🤖 AI Voice', aiTitle: 'About the AI voice',
+    shelf: '📚 Stories', kids: 'Kids', teens: 'Teens', app: 'Read Lab', toCover: 'Back to the cover', theater: 'Theater mode', theaterExit: 'Exit theater mode', scene3d: '3D scene (fields)', ai: '🤖 AI Voice', aiTitle: 'About the AI voice',
     langBtn: '가 한국어', langTitle: 'Switch to Korean', coverLang: '가 한국어로 듣기',
     open: '📖 Open the Book', close: 'Close', playlist: 'Playlist', plPlay: '▶ Play list', plClear: 'Clear',
     plEmpty: 'Tap ＋ next to a story to add it here.', plAddShown: 'Add all stories below', choose: 'Choose a story',
@@ -1115,6 +1117,7 @@ function renderScene() {
     el.scene.className = 'scene';
     el.scene.style.removeProperty('--art');
     el.scene.replaceChildren(img);
+    scene3d.unmount();
     return;
   }
   const sc = story.scene || { bg: 'field', items: [story.emoji || '📖'] };
@@ -1135,7 +1138,57 @@ function renderScene() {
   vig.setAttribute('aria-hidden', 'true');
   el.scene.replaceChildren(vig, ...figs);
   depthWake();
+  mount3d();
 }
+// 3D 장면: 켜 두었고 그 배경을 3D로 만들 수 있으면 그림 자리에 실시간 3D를 깔고, 글자 인물은 숨겨 3D 인물 자리에 겹쳐 둠
+const scene3d = createScene3D();
+let use3d = false;
+try { use3d = localStorage.getItem(S3D_KEY) === '1'; } catch (_) { /* ignore */ }
+function mount3d() {
+  const bg = story?.scene?.bg;
+  if (!use3d || !story || story.image || !scene3d.supports(bg)) { scene3d.unmount(); return; }
+  // 그림에 없는 등장인물도 말하는 인물 표(FIGURES)로 찾아 함께 세움(모두 6명까지). 숨긴 글자 인물을 더해 말풍선·들썩임이 따라가게 함
+  const have = new Set([...el.scene.querySelectorAll('.item')].map((n) => n.dataset.e));
+  const taken = [...el.scene.querySelectorAll('.item')].map((n) => parseFloat(n.style.left) || 50);
+  const spots = [36, 64, 8, 92].filter((p) => taken.every((q) => Math.abs(p - q) >= 12)); // 빈자리에서 나옴
+  const extras = [];
+  for (const name of Object.keys(story.cast || {})) {
+    if (name === NARRATOR || have.size + extras.length >= 6 || !spots.length) continue;
+    const hit = FIGURES.find(([, re]) => re.test(name));
+    if (!hit || hit[0].some((e) => have.has(e))) continue;
+    const n = document.createElement('span');
+    n.className = 'item extra';
+    n.dataset.e = hit[0][0];
+    const at = spots.shift();
+    n.style.left = `${at}%`;
+    spots.splice(0, spots.length, ...spots.filter((p) => Math.abs(p - at) >= 12));
+    n.append(emojiImg(hit[0][0]));
+    hit[0].forEach((e) => have.add(e));
+    extras.push(n);
+  }
+  el.scene.append(...extras);
+  // 걸어 다니는 것: 동물·사람(말하는 인물 표, 피부색을 고를 수 있는 사람 이모지, 동물 이모지 구역). 나무·집·물건은 제자리
+  const walkers = new Set(FIGURES.flatMap(([ems]) => ems));
+  const walks = (e) => walkers.has(e) || /\p{Emoji_Modifier_Base}|[\u{1F400}-\u{1F43F}\u{1F980}-\u{1F9AE}\u{1F9CC}\u{1F9DA}-\u{1F9DF}]/u.test(e);
+  const figs = [...el.scene.querySelectorAll('.item')].map((n) => ({
+    el: n, emoji: n.dataset.e, pct: parseFloat(n.style.left) || 50, extra: n.classList.contains('extra'), walks: walks(n.dataset.e),
+    src: `art/emoji/${emojiFile(n.dataset.e)}.webp`,
+  }));
+  scene3d.mount(el.scene, {
+    bg, seed: hashOf(story.id), figs,
+    isPlaying: () => playing,
+    calm: () => matchMedia('(prefers-reduced-motion: reduce)').matches,
+  }).then((ok) => { if (!ok) extras.forEach((n) => n.remove()); });
+}
+function render3dBtn() { $('s3dBtn').setAttribute('aria-pressed', String(use3d)); }
+render3dBtn();
+$('s3dBtn').onclick = () => {
+  use3d = !use3d;
+  try { localStorage.setItem(S3D_KEY, use3d ? '1' : '0'); } catch (_) { /* ignore */ }
+  render3dBtn();
+  if (story) { renderScene(); highlight(idx); }
+};
+el.scene.addEventListener('pointermove', () => scene3d.poke());
 // 등장인물 이름을 글씨 색으로 보여 주는 한 줄
 function renderLegend() {
   el.legend.replaceChildren(...characters().map((name) => {
@@ -1560,6 +1613,7 @@ function renderPlayState() {
   sfx.sync(playing, story?.scene?.bg);
   document.body.classList.toggle('is-playing', playing);
   depthWake();
+  scene3d.poke();
   el.play.textContent = playing ? '❚❚' : '▶';
   el.play.setAttribute('aria-label', playing ? t('pause') : t('play'));
   el.play.disabled = !ready || !story;
