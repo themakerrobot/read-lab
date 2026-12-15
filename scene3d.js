@@ -308,9 +308,43 @@ export function createScene3D() {
     return { el, mesh: group, h: 2.3, x: 0, amp: 0, ph: Math.random() * 6 };
   }
 
-  // 인물이 다닐 수 있는 곳: 앞뒤(z) 3.5~9, 옆은 그 깊이에서 화면 안쪽
-  const ZMIN = 3.5, ZMAX = 9, WANDER_Z = 7.6;
-  const halfAt = (z) => Math.tan((cur.camera.fov * Math.PI) / 360) * (cur.base.z - z) * cur.camera.aspect * 0.82;
+  // 원근 배치: 앞줄(z=7, 크게) 주인공, 뒷줄(z=1) 조연, 가장 뒤(z=-3, 작게) 나무·집 같은 물건
+  // 줄마다 화면에서 다른 인물과 가장 덜 겹치는 자리를 골라 세우고, 인물마다 그 자리 둘레(겹치지 않는 만큼)에서만 왔다 갔다 함
+  const FRONT_Z = 7, BACK_Z = 1, DEEP_Z = -3, TALK_STEP = 1.4;
+  const ROW_Z = { front: FRONT_Z, back: BACK_Z, deep: DEEP_Z };
+  const FRONT_Q = { 1: [0.5], 2: [0.2, 0.8], 3: [0.16, 0.5, 0.84] };
+  const halfAt = (z) => Math.tan((cur.camera.fov * Math.PI) / 360) * (cur.base.z - z) * cur.camera.aspect * 0.86;
+  const xAt = (q, z) => (q * 2 - 1) * halfAt(z); // 자리(0~1) → 그 깊이의 x
+  const halfQ = (f, z) => (f.h * 0.92) / (4 * halfAt(z)); // 인물 몸 반쪽 너비(자리 단위)
+  function rows(figs) {
+    const byPct = [...figs].sort((p, q) => p.pct - q.pct);
+    const front = byPct.filter((f) => f.walks && !f.extra).slice(0, 3);
+    const rest = byPct.filter((f) => !front.includes(f));
+    const placed = [];
+    front.forEach((f, i) => { f.row = 'front'; f.q = FRONT_Q[front.length][i]; placed.push(f); });
+    const clear = (f, q, z, list) => Math.min(1, ...list.map((o) => Math.abs(q - o.q) - halfQ(f, z) - halfQ(o, ROW_Z[o.row])));
+    const best = (f, z) => {
+      let top = { q: 0.5, score: -9 };
+      for (let q = 0.06; q <= 0.941; q += 0.01) {
+        const score = clear(f, q, z, placed) - Math.abs(q - f.pct / 100) * 0.02;
+        if (score > top.score) top = { q, score };
+      }
+      return top;
+    };
+    // 조연(걷는 것) 먼저, 물건은 나중에. 뒷줄에 자리가 없으면 가장 뒤로
+    for (const f of [...rest.filter((x) => x.walks), ...rest.filter((x) => !x.walks)]) {
+      let row = f.walks ? 'back' : 'deep';
+      let pick = best(f, ROW_Z[row]);
+      if (row === 'back' && pick.score < 0.01) { row = 'deep'; pick = best(f, DEEP_Z); }
+      f.row = row; f.q = pick.q; placed.push(f);
+    }
+    // 왔다 갔다 할 폭: 이웃과 남은 틈의 반, 화면 가장자리 안쪽
+    for (const f of figs) {
+      const z = ROW_Z[f.row], hq = halfQ(f, z);
+      const room = Math.min(clear(f, f.q, z, figs.filter((o) => o !== f)) / 2, f.q - hq + 0.07, 1.07 - f.q - hq);
+      f.qw = Math.max(0, room);
+    }
+  }
   function layout() {
     const { renderer, camera, host, figs } = cur;
     const w = host.clientWidth, h = host.clientHeight;
@@ -321,34 +355,30 @@ export function createScene3D() {
     camera.fov = portrait ? 58 : w / h > 3 ? 24 : 36;
     camera.updateProjectionMatrix();
     cur.base = portrait ? { y: 3.2, z: 17 } : { y: 2.6, z: 16 };
-    // 처음 자리: 화면 가로 비율(%)을 z=7 깊이의 너비에 맞춤. 그 뒤로는 그 둘레를 걸어 다님
+    rows(figs);
     for (const f of figs) {
-      f.home = ((f.pct - 50) / 50) * halfAt(7);
-      if (f.x == null) { f.x = f.tx = f.home; f.z = f.tz = f.extra ? ZMIN + 0.5 : 7; }
+      const z = ROW_Z[f.row];
+      // 자리: 가운데 x와 왔다 갔다 할 수 있는 폭
+      f.cell = { x: xAt(f.q, z), z, rx: f.qw * 2 * halfAt(z), rz: f.row === 'front' ? 0.6 : 0.8 };
+      if (f.x == null) { f.x = f.tx = f.cell.x; f.z = f.tz = z; }
     }
     cur.dirty = 2;
   }
 
-  // 걷기: 쉬었다가 근처 다른 곳으로 걸어감. 말하는 인물은 멈춰 카메라 쪽으로 한 걸음 나옴
-  function walk(f, dt, talking, others) {
-    if (talking) { f.tz = Math.min(ZMAX, 8.6); f.tx = f.x; f.wait = 1.5; }
+  // 걷기: 쉬었다가 자기 칸 안의 다른 곳으로 걸어감. 말하는 인물은 멈춰 카메라 쪽으로 한 걸음 나옴
+  function walk(f, dt, talking) {
+    const c = f.cell;
+    if (talking) { f.tz = c.z + TALK_STEP; f.tx = f.x; f.wait = 1.5; }
     else if (f.wait > 0) f.wait -= dt;
     else if (Math.hypot(f.tx - f.x, f.tz - f.z) < 0.08) {
       f.wait = 1.2 + Math.random() * 3.5;
-      f.tz = ZMIN + Math.random() * (WANDER_Z - ZMIN); // 앞쪽(ZMAX)은 말하는 인물 자리
-      const lim = halfAt(f.tz);
-      f.tx = Math.max(-lim, Math.min(lim, f.home + (Math.random() - 0.5) * 4.5));
+      f.tx = c.x + (Math.random() * 2 - 1) * c.rx;
+      f.tz = c.z + (Math.random() * 2 - 1) * c.rz;
     }
     const dx = f.tx - f.x, dz = f.tz - f.z, dist = Math.hypot(dx, dz);
     const step = Math.min(dist, f.speed * dt);
-    f.moving = step > 0.002 && (!talking || dist > 0.05);
+    f.moving = step > 0.002 && dist > 0.05;
     if (dist > 0) { f.x += (dx / dist) * step; f.z += (dz / dist) * step; }
-    // 서로 겹치지 않게 살짝 밀어냄
-    for (const o of others) {
-      if (o === f) continue;
-      const ox = f.x - o.x, oz = (f.z - o.z) * 2, d = Math.hypot(ox, oz);
-      if (d < 2 && d > 0) { f.x += (ox / d) * (2 - d) * 0.12; f.z += (oz / d) * (2 - d) * 0.03; }
-    }
     if (Math.abs(dx) > 0.05) f.face = dx > 0 ? -1 : 1; // 그림은 대개 왼쪽을 봄: 오른쪽으로 갈 때 뒤집음
     f.flip += (f.face - f.flip) * Math.min(1, dt * 6);
   }
@@ -366,7 +396,7 @@ export function createScene3D() {
     const t = now / 1000;
     const calm = cur.calm();
     const talk = figs.find((f) => f.el.classList.contains('talk'));
-    for (const f of figs) if (!calm && f.walks) walk(f, dt, f === talk, figs);
+    for (const f of figs) if (!calm && (f.walks || f === talk)) walk(f, dt, f === talk);
     // 카메라: 천천히 흔들리고, 말하는 인물 쪽으로 조금 다가감
     const drift = calm ? 0 : Math.sin(t * 0.13) * 0.9;
     const tx = (talk ? talk.x * 0.45 : 0) + drift;
