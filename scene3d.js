@@ -16,9 +16,34 @@ const CRITTERS = {
   night: [['🦉', 1, 'fly'], ['🦇', 2, 'fly']],
 };
 const SLOW = /🐢|🐌|🐛|🦥/u; // 느릿느릿 걷는 인물
+
+// 몸: 인물 그림은 머리만(👦👵), 상반신만(👨‍🌾🤴🧙), 온몸(🧚🐅)으로 나뉨
+// 동물 얼굴은 온몸 그림이 있으면 그것으로 바꾸고, 없으면(🦊🐻🐸) 두 발로 서는 몸을 붙임
+const WHOLE = { '🐯': '🐅', '🐰': '🐇', '🐭': '🐁', '🐱': '🐈', '🐶': '🐕', '🐷': '🐖', '🐮': '🐄', '🐵': '🐒', '🐴': '🐎', '🐲': '🐉' };
+const HEADS = new Set([0x1f476, 0x1f9d2, 0x1f466, 0x1f467, 0x1f9d1, 0x1f471, 0x1f468, 0x1f9d4, 0x1f469, 0x1f9d3, 0x1f474, 0x1f475, 0x1f47c, 0x1f385, 0x1f936]);
+const HAIR = new Set([0x1f9b0, 0x1f9b1, 0x1f9b2, 0x1f9b3, 0x2640, 0x2642]); // 머리색·성별만 바꾼 얼굴
+const BEASTS = new Set([0x1f98a, 0x1f43b, 0x1f438, 0x1f981, 0x1f43a, 0x1f43c, 0x1f428, 0x1f439, 0x1f417]);
+const BUSTS = new Set([0x1f46e, 0x1f477, 0x1f482, 0x1f575, 0x1f473, 0x1f472, 0x1f9d5, 0x1f935, 0x1f470, 0x1f9d9, 0x1f9db, 0x1f9de, 0x1f934, 0x1f478,
+  0x1f64b, 0x1f481, 0x1f645, 0x1f646, 0x1f64d, 0x1f64e, 0x1f926, 0x1f937, 0x1f46a]);
+const SHE = new Set([0x1f467, 0x1f469, 0x1f475, 0x1f478, 0x1f470, 0x1f9d5, 0x1f936]);
+const CLOTHES = {
+  0x1f474: '#8a6e52', 0x1f475: '#9b7bc4', 0x1f466: '#4d8fe0', 0x1f467: '#ef6f9a', 0x1f476: '#ffd25a', 0x1f468: '#4fa36b', 0x1f469: '#f08a4b',
+  0x1f9d1: '#45a7b8', 0x1f9d4: '#a0603a', 0x1f471: '#6c7fd8', 0x1f9d3: '#8a8fa0', 0x1f9d2: '#f2b33d', 0x1f47c: '#ffffff', 0x1f385: '#d63a3a', 0x1f936: '#d63a3a',
+};
+function bodyOf(emoji) {
+  const c = [...emoji].map((x) => x.codePointAt(0)).filter((x) => x !== 0xfe0f && !(x >= 0x1f3fb && x <= 0x1f3ff));
+  const plain = c.length === 1 || (c.length === 3 && c[1] === 0x200d && HAIR.has(c[2]));
+  const she = SHE.has(c[0]) || c.includes(0x2640);
+  if (plain && HEADS.has(c[0])) return { kind: 'person', she, clothes: CLOTHES[c[0]] || '#5b8fd6' };
+  if (BEASTS.has(c[0]) && c.length <= 3) return { kind: 'beast', she: false };
+  if (BUSTS.has(c[0]) || ((c[0] === 0x1f468 || c[0] === 0x1f469 || c[0] === 0x1f9d1) && c[1] === 0x200d)) return { kind: 'bust', she };
+  return null;
+}
+// 몸 붙일 때 머리 그림 크기와 턱 높이(발=0, 키=1 기준)
+const FRAME = { person: [0.56, 0.49, 2.6], beast: [0.6, 0.47, 2.55], bust: [0.78, 0.3, 2.6] };
+
 let THREE = null;
 let loading = null;
-
 function loadThree() {
   if (THREE) return Promise.resolve(THREE);
   loading ||= (async () => {
@@ -55,10 +80,10 @@ export function createScene3D() {
     cur = null;
   }
 
-  // 인물: 그림의 윤곽(투명도)에서 가장자리까지 거리를 재어 가운데를 부풀린 입체(앞·뒤 두 겹)로 세움
-  // 카메라가 움직이면 두께와 그늘이 보이고, 실제 그림자를 드리움. 그림을 못 받으면 글자 이모지를 그려 씀
+  // 그림 읽기: 윤곽(투명도)에서 가장자리까지 거리를 재어 가운데를 부풀린 입체 모양,
+  // 그려진 범위(위·아래·좌·우), 가장 많은 색(피부·털), 맨 아래 줄 색과 너비(상반신 그림의 옷)
   const GRID = 72;
-  function inflated(T, img) {
+  function readArt(T, img) {
     const N = GRID;
     const c = document.createElement('canvas');
     c.width = c.height = N;
@@ -66,7 +91,10 @@ export function createScene3D() {
     g.drawImage(img, 0, 0, N, N);
     const a = g.getImageData(0, 0, N, N).data;
     const D = new Float32Array(N * N);
-    for (let i = 0; i < N * N; i++) D[i] = a[i * 4 + 3] > 100 ? 1e9 : 0;
+    let top = N, bot = -1;
+    for (let i = 0; i < N * N; i++) {
+      if (a[i * 4 + 3] > 100) { D[i] = 1e9; const y = Math.floor(i / N); top = Math.min(top, y); bot = Math.max(bot, y); }
+    }
     const at = (x, y) => (x < 0 || y < 0 || x >= N || y >= N ? 0 : D[y * N + x]);
     for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
       const i = y * N + x;
@@ -82,25 +110,142 @@ export function createScene3D() {
     const pos = geo.attributes.position;
     for (let i = 0; i < pos.count; i++) pos.setZ(i, Math.sqrt(D[i] / max) * 0.16);
     geo.computeVertexNormals();
-    return geo;
+    // 가장 많은 색: 8단계로 묶어 세고 그 묶음의 평균
+    const bins = new Map(), furBins = new Map();
+    const lowRGB = [0, 0, 0];
+    const furTop = top + (bot - top) * 0.22, furBot = top + (bot - top) * 0.55;
+    let lowN = 0, lowW = 0;
+    for (let i = 0; i < N * N; i++) {
+      if (a[i * 4 + 3] < 200) continue;
+      const r = a[i * 4], gg = a[i * 4 + 1], b = a[i * 4 + 2];
+      const key = (r >> 5) * 64 + (gg >> 5) * 8 + (b >> 5);
+      const e = bins.get(key) || [0, 0, 0, 0];
+      e[0] += r; e[1] += gg; e[2] += b; e[3]++;
+      bins.set(key, e);
+      const y = Math.floor(i / N);
+      // 털빛: 얼굴 가운데 띠에서 흰색·검은색(눈·주둥이)을 뺀 색
+      const hi = Math.max(r, gg, b), lo = Math.min(r, gg, b);
+      if (y >= furTop && y <= furBot && hi > 60 && !(lo > 200)) {
+        const fe = furBins.get(key) || [0, 0, 0, 0];
+        fe[0] += r; fe[1] += gg; fe[2] += b; fe[3]++;
+        furBins.set(key, fe);
+      }
+      if (y >= bot - 3) { lowRGB[0] += r; lowRGB[1] += gg; lowRGB[2] += b; lowN++; if (y === bot - 2) lowW++; }
+    }
+    let best = [255, 204, 77, 1];
+    for (const e of bins.values()) if (e[3] > best[3]) best = e;
+    let fur = best;
+    for (const e of furBins.values()) if (e[3] > (fur === best ? 0 : fur[3])) fur = e;
+    const rgb = (v, n) => new T.Color(v[0] / n / 255, v[1] / n / 255, v[2] / n / 255).convertSRGBToLinear();
+    return {
+      geo, top: top / N, bottom: (bot + 1) / N,
+      main: rgb(best, best[3]), fur: rgb(fur, fur[3]), low: lowN ? rgb(lowRGB, lowN) : null, lowWidth: lowW / N,
+    };
   }
-  // look: 배경마다 인물 밝기(glow)와 빛깔(tint). 밤이면 어둡고 푸르스름하게
+
+  // 몸통·팔·다리(머리만 있는 그림), 허리·다리(상반신 그림). 키 1 기준, 발이 0
+  function buildBody(T, spec, look) {
+    const tint = new T.Color(look.tint);
+    const mats = [];
+    const M = (c) => {
+      const m = new T.MeshStandardMaterial({ color: c, roughness: 0.6, emissive: c, emissiveIntensity: look.glow * 0.45, toneMapped: false });
+      m.color.multiply(tint);
+      mats.push(m);
+      return m;
+    };
+    const setC = (m, c) => { m.color.copy(c).multiply(tint); m.emissive.copy(c); };
+    const beast = spec.kind === 'beast';
+    const skin = M('#ffcc4d');
+    const cloth = M(beast ? '#d88a3c' : spec.clothes || '#5b8fd6');
+    const legs = M(spec.she ? '#f4efe6' : beast ? '#d88a3c' : '#3d4a6b');
+    const shoe = M(beast ? '#8a5a34' : '#5a3e2e');
+    const belly = beast ? M('#f6e6cc') : null;
+    const g = new T.Group();
+    const cap = (r, len) => new T.CapsuleGeometry(r, len, 4, 12);
+    const mesh = (geo, mat, x, y, z, sx = 1, sy = 1, sz = 1, parent = g) => {
+      const m = new T.Mesh(geo, mat);
+      m.position.set(x, y, z); m.scale.set(sx, sy, sz); m.castShadow = true;
+      parent.add(m);
+      return m;
+    };
+    const pivot = (x, y) => { const p = new T.Group(); p.position.set(x, y, 0); g.add(p); return p; };
+    const rig = {};
+    if (spec.kind === 'bust') {
+      // 상반신 아래: 허리(그림 맨 아래 옷 색), 치마 또는 바지
+      if (spec.she) mesh(new T.CylinderGeometry(0.13, 0.22, 0.24, 18), cloth, 0, 0.2, 0);
+      else mesh(new T.CylinderGeometry(0.15, 0.13, 0.14, 18), cloth, 0, 0.27, 0, 1, 1, 0.75);
+    } else {
+      mesh(cap(0.12, 0.12), cloth, 0, 0.32, 0, 1.15, 1, 0.85);
+      if (spec.she) mesh(new T.CylinderGeometry(0.11, 0.21, 0.2, 18), cloth, 0, 0.21, 0);
+      if (beast) {
+        mesh(new T.SphereGeometry(0.1, 14, 10), belly, 0, 0.3, 0.075, 1, 1.3, 0.5);
+        const tail = mesh(cap(0.05, 0.14), cloth, 0, 0.2, -0.13, 1, 1, 1);
+        tail.rotation.x = -0.9;
+      }
+      for (const side of [-1, 1]) {
+        const arm = pivot(side * 0.155, 0.46);
+        mesh(cap(0.042, 0.13), cloth, 0, -0.1, 0, 1, 1, 1, arm);
+        mesh(new T.SphereGeometry(0.048, 12, 8), beast ? shoe : skin, 0, -0.2, 0, 1, 1, 1, arm);
+        arm.rotation.z = side * 0.12;
+        rig[side < 0 ? 'armL' : 'armR'] = arm;
+      }
+    }
+    for (const side of [-1, 1]) {
+      const leg = pivot(side * 0.065, spec.kind === 'bust' ? 0.21 : 0.19);
+      mesh(cap(0.048, 0.1), legs, 0, -0.08, 0, 1, 1, 1, leg);
+      mesh(new T.SphereGeometry(0.06, 12, 8), shoe, 0, -0.17, 0.025, 1, 0.65, 1.35, leg);
+      rig[side < 0 ? 'legL' : 'legR'] = leg;
+    }
+    // 그림을 읽은 뒤 색 맞춤: 사람은 손=피부, 동물은 털빛, 상반신은 아래 옷 색
+    const paint = (art) => {
+      if (spec.kind === 'person') setC(skin, art.main);
+      else if (beast) {
+        const fur = art.fur.clone();
+        setC(cloth, fur); setC(legs, fur);
+        setC(shoe, fur.clone().multiplyScalar(0.6));
+        setC(belly, fur.clone().lerp(new T.Color(1, 1, 1), 0.65));
+      } else if (art.low) {
+        setC(cloth, art.low);
+        if (!spec.she) setC(legs, art.low.clone().multiplyScalar(0.55));
+        const w = Math.min(1.25, Math.max(0.8, art.lowWidth * 0.78 / 0.3));
+        g.children[0].scale.x = w;
+      }
+    };
+    return { g, rig, paint };
+  }
+
+  // 인물: look은 배경마다 인물 밝기(glow)와 빛깔(tint). 밤이면 어둡고 푸르스름하게
   function figure(T, el, emoji, src, look) {
+    const spec = bodyOf(emoji);
+    const [unit, chin, h] = spec ? FRAME[spec.kind] : [1, 0, 2.3];
     // 그림 색은 살리고(emissive) 부푼 면에만 빛·그늘이 살짝 지게
     const mat = new T.MeshStandardMaterial({ alphaTest: 0.5, side: T.DoubleSide, roughness: 0.55, color: '#9a9a9a', emissive: look.tint, emissiveIntensity: look.glow, toneMapped: false });
     const group = new T.Group();
+    const head = new T.Group();
     const front = new T.Mesh(new T.PlaneGeometry(1, 1), mat);
     const back = new T.Mesh(front.geometry, mat);
     back.scale.z = -1;
-    for (const m of [front, back]) { m.castShadow = true; group.add(m); }
+    for (const m of [front, back]) { m.castShadow = true; head.add(m); }
+    head.scale.setScalar(unit);
+    head.position.y = chin + unit * 0.45;
+    group.add(head);
+    const body = spec ? buildBody(T, spec, look) : null;
+    if (body) group.add(body.g);
+    const f = { el, mesh: group, head, rig: body?.rig || null, h, top: chin + unit * 0.9, x: 0, amp: 0, ph: Math.random() * 6 };
     const useTex = (tex) => {
       tex.colorSpace = T.SRGBColorSpace;
       tex.anisotropy = 4;
       mat.map = tex; mat.emissiveMap = tex; mat.needsUpdate = true;
       try {
-        const geo = inflated(T, tex.image);
+        const art = readArt(T, tex.image);
         front.geometry.dispose();
-        front.geometry = back.geometry = geo;
+        front.geometry = back.geometry = art.geo;
+        // 그림 맨 아래(발·턱·옷자락)가 땅·목에 닿게 내리고, 그림 꼭대기를 말풍선 자리로
+        head.position.y = chin + unit * (art.bottom - 0.5);
+        f.top = chin + unit * (art.bottom - art.top);
+        // 몸 없는 그림이 납작하면(옆으로 긴 동물) 조금 키움
+        if (!spec) { f.h = 2.3 * Math.min(1.35, Math.max(1, 0.82 / Math.max(0.3, art.bottom - art.top))); if (cur) cur.relayout = true; }
+        body?.paint(art);
       } catch (_) { /* 판 그대로 */ }
       if (cur) cur.dirty = 1;
     };
@@ -112,7 +257,7 @@ export function createScene3D() {
       g.fillText(emoji, 128, 140);
       useTex(new T.CanvasTexture(c));
     });
-    return { el, mesh: group, h: 2.3, x: 0, amp: 0, ph: Math.random() * 6 };
+    return f;
   }
 
   // 원근 배치: 앞줄(z=7, 크게) 주인공, 뒷줄(z=1) 조연, 가장 뒤(z=-3, 작게) 나무·집 같은 물건
@@ -190,9 +335,27 @@ export function createScene3D() {
     f.flip += (f.face - f.flip) * Math.min(1, dt * 6);
   }
 
+  // 팔다리: 걸을 때 번갈아 흔들고, 말할 때 목소리 크기만큼 손짓하고 고개를 갸웃
+  function pose(f, t, calm) {
+    const r = f.rig;
+    if (!r) return;
+    const sw = f.moving && !calm ? Math.sin(t * f.hopRate * 0.5 + f.ph) : 0;
+    r.legL.rotation.x = sw * 0.75;
+    r.legR.rotation.x = -sw * 0.75;
+    if (r.armL) {
+      const gest = calm ? 0 : f.amp;
+      r.armL.rotation.x = -sw * 0.6;
+      r.armR.rotation.x = sw * 0.6 - gest * 0.5;
+      r.armR.rotation.z = 0.12 + gest * (1.3 + 0.5 * Math.sin(t * 7 + f.ph));
+      r.armL.rotation.z = -0.12 - gest * 0.45 * (1 + Math.sin(t * 5 + f.ph));
+    }
+    f.head.rotation.z = calm ? 0 : f.amp * 0.12 * Math.sin(t * 9 + f.ph);
+  }
+
   function frame(now) {
     if (!cur) return;
     cur.raf = requestAnimationFrame(frame);
+    if (cur.relayout) { cur.relayout = false; layout(); }
     const live = cur.isPlaying() || now - cur.poke < 4000;
     if (!live && !cur.dirty) { cur.lastT = now; return; }
     if (now - cur.last < 33 && !cur.dirty) return; // 30fps
@@ -223,19 +386,21 @@ export function createScene3D() {
     for (const f of figs) {
       const amp = calm ? 0 : Number(f.el.style.getPropertyValue('--amp') || 0);
       f.amp += (amp - f.amp) * 0.5;
-      const s = f.h * (1 + f.amp * 0.12);
+      const body = !!f.rig;
+      const s = f.h * (1 + f.amp * (body ? 0.04 : 0.12));
       const breathe = calm ? 0 : Math.sin(t * 2.2 + f.ph) * 0.012;
-      const hop = f.moving ? Math.abs(Math.sin(t * f.hopRate + f.ph)) * 0.16 : 0;
-      const y = cur.world.heightAt(f.x, f.z) + s / 2 + f.amp * 0.35 + hop;
+      const hop = f.moving ? Math.abs(Math.sin(t * f.hopRate + f.ph)) * (body ? 0.06 : 0.16) : 0;
+      const y = cur.world.heightAt(f.x, f.z) + f.amp * (body ? 0.1 : 0.35) + hop;
       f.mesh.scale.set(s * f.flip, s * (1 + breathe), s);
-      f.mesh.position.set(f.x, y - 0.06, f.z);
+      f.mesh.position.set(f.x, y - 0.03, f.z);
       // 카메라를 반쯤만 따라 돌아 옆면(두께)이 보임. 걸을 때 뒤뚱, 말할 때 갸웃
       f.mesh.rotation.y = Math.atan2(camera.position.x - f.x, camera.position.z - f.z) * 0.5;
-      f.mesh.rotation.z = calm ? 0 : (f.moving ? Math.sin(t * f.hopRate * 0.5 + f.ph) * 0.07 : 0) + f.amp * 0.08 * Math.sin(t * 9 + f.ph);
+      f.mesh.rotation.z = calm ? 0 : (f.moving ? Math.sin(t * f.hopRate * 0.5 + f.ph) * (body ? 0.035 : 0.07) : 0) + (body ? 0 : f.amp * 0.08 * Math.sin(t * 9 + f.ph));
+      pose(f, t, calm);
       // 숨긴 글자 인물(.item)을 3D 인물 자리에 겹쳐 둠: 말하는 인물 찾기·말풍선 자리에 씀
-      v.set(f.x, y - s / 2, f.z).project(camera);
+      v.set(f.x, y, f.z).project(camera);
       const sx = (v.x + 1) / 2, sb = (v.y + 1) / 2;
-      v.set(f.x, y + s / 2, f.z).project(camera);
+      v.set(f.x, y + s * f.top, f.z).project(camera);
       const top = (v.y + 1) / 2;
       const hpx = (top - sb) * rect.height;
       f.el.style.left = `${(sx * 100).toFixed(2)}%`;
@@ -360,11 +525,15 @@ export function createScene3D() {
       cur = { T, host, renderer, scene, camera, figs: [], critters: [], raf: 0, last: 0, poke: performance.now(), dirty: 2, snap: true, look: { x: 0 }, isPlaying, calm, base: { y: 2.6, z: 16 } };
       try { cur.world = W.buildWorld(T, scene, bg, seed, { east: !!east }); }
       catch (e) { console.warn('3D 장면을 만들지 못했습니다', e); cur.ro = { disconnect() {} }; dispose(); return false; }
-      cur.figs = figs.map((f) => Object.assign(figure(T, f.el, f.emoji, f.src, cur.world.fig), {
-        pct: f.pct, extra: !!f.extra, walks: !!f.walks, x: null, wait: 1 + Math.random() * 3, face: 1, flip: 1, moving: false,
-        speed: SLOW.test(f.emoji) ? 0.35 : 0.9 + Math.random() * 0.4, hopRate: SLOW.test(f.emoji) ? 5 : 9 + Math.random() * 3,
-      }));
-      cur.critters = critters(T, scene, bg, cur.world, new Set(figs.map((f) => f.emoji)));
+      cur.figs = figs.map((f) => {
+        // 온몸 그림이 있는 동물 얼굴은 온몸 그림으로
+        const whole = WHOLE[f.emoji];
+        return Object.assign(figure(T, f.el, whole || f.emoji, whole ? emojiPath(whole) : f.src, cur.world.fig), {
+          pct: f.pct, extra: !!f.extra, walks: !!f.walks, x: null, wait: 1 + Math.random() * 3, face: 1, flip: 1, moving: false,
+          speed: SLOW.test(f.emoji) ? 0.35 : 0.9 + Math.random() * 0.4, hopRate: SLOW.test(f.emoji) ? 5 : 9 + Math.random() * 3,
+        });
+      });
+      cur.critters = critters(T, scene, bg, cur.world, new Set(figs.flatMap((f) => [f.emoji, WHOLE[f.emoji]])));
       for (const f of cur.figs) scene.add(f.mesh);
       host.prepend(renderer.domElement);
       host.classList.add('is3d');
