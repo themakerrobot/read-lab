@@ -164,10 +164,11 @@ Tab S8(Qualcomm Adreno)에서 WebGPU 32비트로 돌리면 목소리 대신 "딴
 
 ## PiBrain 묶음
 
-- 만들기: 저장소 루트에서 `python3 -m http.server 8765`를 켜 두고 `node tools/pibrain/export-all.mjs [--jobs 3] [--only id1,id2] [--force]`. 이미 있는 zip은 건너뜀(중간에 끊겨도 다시 실행하면 이어서). 이 컨테이너(4코어, swiftshader)에서 편당 약 16초.
-- 묶음 `pibrain/<id>.zip`: `<id>/script.json`(한글), `<id>/script.en.json`(영어), `<id>/img/scene.jpg`(전체 장면), `<id>/img/who-NN.jpg`(말하는 인물마다). 그림은 240×180(PiBrain LCD 240×320의 위쪽). 목록은 `pibrain/list.json`.
-- 그림: 이야기를 열고(`#coverResume`) 장면을 240×180으로 줄여 찍음. 말하는 인물은 `.talk`를 붙여 앞으로 나오고 카메라가 다가간 모습. 3KB 아래 빈 그림이면 다시 찍음. 3D 배경은 쪽이 바뀌어도 같아서 문장·쪽마다 찍지 않음.
-- 대본: `cast`(인물마다 `name`·`voice` f1~f5/m1~m5·`speed`·`color`·`img`)와 `lines`(`who`·`text`, 표현 태그가 있으면 읽을 글 `say`, 제목·마무리 질문은 `kind`). 목소리·빠르기·색은 앱과 같은 규칙(`app.js`의 `COLORS`, `BASE_SPEED`, `AGES`, `EN_SPEED*`, 기본 마무리 질문을 그대로 읽어 씀). PiBrain에는 음 높이 조절이 없어 빠르기를 `pitch`로 나누지 않음.
+- 만들기: 저장소 루트에서 `python3 -m http.server 8765`를 켜 두고 `node tools/pibrain/export-all.mjs [--jobs 3] [--only id1,id2] [--force]`. 이미 있는 zip은 건너뜀(중간에 끊겨도 다시 실행하면 이어서). 이 컨테이너(4코어, swiftshader)에서 "세 친구"(32문장) 한 편에 약 1분 40초.
+- 묶음 `pibrain/<id>.zip`: `<id>/script.json`(한글), `<id>/script.en.json`(영어), `<id>/img/NNNN.jpg`. 목록은 `pibrain/list.json`.
+- 그림: 한글 대본 문장마다 한 장(`lines[i]` → `img/{i:04d}.jpg`). 이야기를 열고(`#coverResume`) 장면을 240×180으로 줄인 뒤, 문장마다 말하는 인물에 `.talk`를 붙여(해설·제목·질문은 아무도 안 붙임) 2초 기다려 JPEG 품질 50으로 찍음. 2KB 아래면 빈 그림으로 보고 다시 찍음(정상 그림은 4KB 넘음).
+- 영어 대본은 문장 수가 달라서 문장마다 `img`로 한글 그림을 가리킴(같은 인물의 k번째 대사 → 한글 같은 인물의 k번째 대사 그림, 제목은 제목, 마무리 질문은 k번째 질문). 그림에 글씨가 없어 따로 찍지 않음.
+- 대본: `cast`가 맨 위(인물마다 `name`·`voice` f1~f5/m1~m5·`speed`·`color`), `lines`(`who`·`text`, 표현 태그가 있으면 읽을 글 `say`, 제목·마무리 질문은 `kind`). 목소리·빠르기·색은 앱과 같은 규칙(`app.js`의 `COLORS`, `BASE_SPEED`, `AGES`, `EN_SPEED*`, 기본 마무리 질문을 그대로 읽어 씀). PiBrain에는 음 높이 조절이 없어 빠르기를 `pitch`로 나누지 않음.
 - 음성은 넣지 않음. 측정(32비트·steps 12·빠르기 0.93, 한글 초당 5.79자, 44.1kHz): 한글 전체 약 90시간(WAV 약 28.7GB, MP3 64kbps 약 2.6GB), 한 편 평균 3.4분. 영어는 추정 약 62시간. Pages 한도(1GB)를 넘어 PiBrain에서 `openpibo.speech.SpeechOnDevice`로 만드는 것을 전제로 함.
 
 ## 태블릿 확인 목록 (다음 확인 때)

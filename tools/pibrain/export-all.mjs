@@ -1,4 +1,4 @@
-// PiBrain용 묶음 일괄 만들기: 이야기마다 <out>/<id>.zip — script.json(한글) + img/NNNN.jpg, script.en.json(영어) + img-en/NNNN.jpg (문장마다 한 장, 240x180)
+// PiBrain용 묶음 일괄 만들기: 이야기마다 <out>/<id>.zip — script.json(한글) + img/NNNN.jpg(한글 문장마다 한 장, 240x180) + script.en.json(영어, 문장마다 img 로 한글 그림을 가리킴)
 // 그림은 앱 화면(3D 장면)을 Playwright로 열어 찍음. 앱 코드는 고치지 않음.
 //
 // 쓰는 법(저장소 루트에서, 다른 창에서 python3 -m http.server 8765 를 켜 둔 상태):
@@ -63,7 +63,7 @@ async function storyEnOf(meta, ko) {
 }
 
 // 대본: 인물마다 목소리·빠르기·색(앱이 쓰는 값 그대로), 문장마다 보일 글(text)·읽을 글(say)
-// 그림은 대본에 적지 않음: 문장마다 한 장, lines[i] → img/NNNN.jpg(영어 대본은 img-en/NNNN.jpg)
+// 그림: 한글 대본은 문장 번호로(lines[i] → img/NNNN.jpg), 영어 대본은 문장마다 img 로 한글 그림을 가리킴
 function scriptOf(story, meta) {
   const en = story.lang === 'en';
   const langSpeed = en ? (meta.age === 'teen' ? EN_SPEED_TEEN : EN_SPEED) : 1;
@@ -183,22 +183,49 @@ async function shootOk(p, meta, who) {
   return img;
 }
 
+const imgName = (i) => `img/${String(i).padStart(4, '0')}.jpg`;
+// 영어 문장 → 한글 문장 번호: 제목은 제목, 마무리 질문은 k번째 질문, 그 밖에는 같은 인물의 k번째 문장
+// (한글에 그만큼 없으면 그 인물의 마지막 문장, 그 인물이 한글에 없으면 첫 해설 문장)
+function imgPicker(koLines) {
+  const at = new Map();
+  for (const [i, l] of koLines.entries()) {
+    const k = l.kind || l.who;
+    if (!at.has(k)) at.set(k, []);
+    at.get(k).push(i);
+  }
+  const seen = new Map();
+  return (l) => {
+    const k = l.kind || l.who;
+    const n = seen.get(k) || 0;
+    seen.set(k, n + 1);
+    const list = at.get(k) || at.get(NARRATOR) || [0];
+    return list[Math.min(n, list.length - 1)];
+  };
+}
+
 async function make(p, meta) {
   const story = await storyOf(meta);
   if (!story) throw new Error('이야기 파일에 없음');
   await openStory(p, meta);
   // 문장마다 한 장: 그 문장이 나오는 순간의 장면(말하는 인물이 앞으로 나온 모습, 해설·제목·질문은 아무도 안 나옴)
-  // 한글 script.json → img/NNNN.jpg, 영어 script.en.json → img-en/NNNN.jpg (문장 수가 달라 따로 찍음)
+  // 그림은 한글 대본 기준으로만 찍음: script.json 의 lines[i] → img/NNNN.jpg
+  // 영어 대본은 문장 수가 달라 문장마다 쓸 한글 그림을 img 로 적음(같은 인물의 같은 차례 대사 그림)
   const json = (o) => Buffer.from(`${JSON.stringify(o, null, 2)}\n`);
+  const ko = scriptOf(story, meta);
+  const entries = [{ name: `${story.id}/script.json`, data: json(ko) }];
+  for (const [i, l] of ko.lines.entries()) {
+    const who = l.kind || l.who === NARRATOR ? null : l.who;
+    entries.push({ name: `${story.id}/${imgName(i)}`, data: await shootOk(p, meta, who) });
+  }
   const en = await storyEnOf(meta, story);
-  const entries = [];
-  for (const [st, file, dir] of [[story, 'script.json', 'img'], ...(en ? [[en, 'script.en.json', 'img-en']] : [])]) {
-    const script = scriptOf(st, meta);
-    entries.push({ name: `${story.id}/${file}`, data: json(script) });
-    for (const [i, l] of script.lines.entries()) {
-      const who = l.kind || l.who === NARRATOR ? null : l.who;
-      entries.push({ name: `${story.id}/${dir}/${String(i).padStart(4, '0')}.jpg`, data: await shootOk(p, meta, who) });
-    }
+  if (en) {
+    const script = scriptOf(en, meta);
+    const pick = imgPicker(ko.lines);
+    script.lines = script.lines.map((l) => {
+      const { kind, ...rest } = l;
+      return { ...rest, img: imgName(pick(l)), ...(kind ? { kind } : {}) };
+    });
+    entries.splice(1, 0, { name: `${story.id}/script.en.json`, data: json(script) });
   }
   const file = path.join(OUT, `${story.id}.zip`);
   fs.writeFileSync(`${file}.part`, zip(entries));
