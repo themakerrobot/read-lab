@@ -1222,7 +1222,11 @@ function mount3d() {
       else if (ALL_PEOPLE.has(hit[0][0])) { const alt = peopleOf(story.cast[name]).find((e) => !used.has(e)); if (alt) addExtra(name, alt); }
       continue; // 같은 동물은 하나만
     }
-    if (LOOKS[name]) { addExtra(name, LOOKS[name].e); continue; }
+    if (LOOKS[name]) {
+      const mine = items.find((n) => !claimed.has(n) && n.dataset.e === LOOKS[name].e);
+      if (mine) { claimed.add(mine); mine.dataset.name = name; } else addExtra(name, LOOKS[name].e);
+      continue;
+    }
     if (NOT_PERSON.test(name)) continue;
     const faces = peopleOf(story.cast[name]);
     const mine = items.find((n) => !claimed.has(n) && faces.includes(n.dataset.e));
