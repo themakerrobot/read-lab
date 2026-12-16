@@ -90,7 +90,9 @@ function scriptOf(story, meta, imgOf) {
       img: imgOf[who] || 'img/scene.jpg',
     };
   }
+  // 인물 표(cast)를 맨 앞에: 수업에서 목소리(voice)·빠르기(speed)만 고치기 쉽게
   return {
+    cast: out,
     format: 'readlab-script/1',
     id: story.id,
     title: story.title,
@@ -99,7 +101,6 @@ function scriptOf(story, meta, imgOf) {
     lang: en ? 'en' : 'ko',
     age: meta.age === 'teen' ? 'teen' : 'kid',
     screen: { w: W, h: H, img: [W, PIC_H] },
-    cast: out,
     lines: lines.map((l) => {
       const text = shown(l.text);
       return { who: l.who, text, ...(text !== l.text.trim() ? { say: l.text.trim() } : {}), ...(l.kind ? { kind: l.kind } : {}) };
