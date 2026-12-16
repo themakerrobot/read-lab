@@ -1,4 +1,4 @@
-// PiBrain용 묶음 일괄 만들기: 이야기마다 <out>/<id>.zip — script.json(한글) + script.en.json(영어) + img/<인물 id>.jpg(240x180)
+// PiBrain용 묶음 일괄 만들기: 이야기마다 <out>/<id>.zip — script.json(한글) + img/NNNN.jpg, script.en.json(영어) + img-en/NNNN.jpg (문장마다 한 장, 240x180)
 // 그림은 앱 화면(3D 장면)을 Playwright로 열어 찍음. 앱 코드는 고치지 않음.
 //
 // 쓰는 법(저장소 루트에서, 다른 창에서 python3 -m http.server 8765 를 켜 둔 상태):
@@ -23,7 +23,7 @@ const JOBS = Number(arg('jobs', 3));
 const LIMIT = Number(arg('limit', 0));
 const ONLY = arg('only', '') ? new Set(arg('only').split(',')) : null;
 const FORCE = has('force');
-const SETTLE = Number(arg('settle', 3000)); // 인물이 앞으로 나오고 카메라가 다가가는 시간(ms)
+const SETTLE = Number(arg('settle', 2000)); // 문장이 바뀐 뒤 말하는 인물이 앞으로 나오고 카메라가 다가가는 시간(ms)
 
 const W = 240, H = 320, PIC_H = 180;
 
@@ -63,7 +63,7 @@ async function storyEnOf(meta, ko) {
 }
 
 // 대본: 인물마다 목소리·빠르기·색(앱이 쓰는 값 그대로), 문장마다 보일 글(text)·읽을 글(say)
-// 그림은 대본에 적지 않음: img/<인물 id>.jpg, 해설·제목·마무리 질문·그림 없는 인물은 img/해설.jpg
+// 그림은 대본에 적지 않음: 문장마다 한 장, lines[i] → img/NNNN.jpg(영어 대본은 img-en/NNNN.jpg)
 function scriptOf(story, meta) {
   const en = story.lang === 'en';
   const langSpeed = en ? (meta.age === 'teen' ? EN_SPEED_TEEN : EN_SPEED) : 1;
@@ -187,23 +187,19 @@ async function make(p, meta) {
   const story = await storyOf(meta);
   if (!story) throw new Error('이야기 파일에 없음');
   await openStory(p, meta);
-  const named = await p.evaluate(() => [...document.querySelectorAll('#scene .item')].map((n) => n.dataset.name).filter(Boolean));
-  const speakers = new Set(story.lines.map(([w]) => w));
-  // 그림 이름 = 인물 id(대본의 who). 해설 = 전체 장면
-  const entries = [{ name: `${story.id}/img/${NARRATOR}.jpg`, data: await shootOk(p, meta, null) }];
-  const shot = new Set();
-  for (const who of named) {
-    if (!speakers.has(who) || who === NARRATOR || shot.has(who) || /[\\/]/.test(who)) continue;
-    entries.push({ name: `${story.id}/img/${who}.jpg`, data: await shootOk(p, meta, who) });
-    shot.add(who);
-  }
-  // 한 묶음에 한글 대본(script.json)과 영어 대본(script.en.json), 그림은 함께 씀
+  // 문장마다 한 장: 그 문장이 나오는 순간의 장면(말하는 인물이 앞으로 나온 모습, 해설·제목·질문은 아무도 안 나옴)
+  // 한글 script.json → img/NNNN.jpg, 영어 script.en.json → img-en/NNNN.jpg (문장 수가 달라 따로 찍음)
   const json = (o) => Buffer.from(`${JSON.stringify(o, null, 2)}\n`);
   const en = await storyEnOf(meta, story);
-  entries.unshift(
-    { name: `${story.id}/script.json`, data: json(scriptOf(story, meta)) },
-    ...(en ? [{ name: `${story.id}/script.en.json`, data: json(scriptOf(en, meta)) }] : []),
-  );
+  const entries = [];
+  for (const [st, file, dir] of [[story, 'script.json', 'img'], ...(en ? [[en, 'script.en.json', 'img-en']] : [])]) {
+    const script = scriptOf(st, meta);
+    entries.push({ name: `${story.id}/${file}`, data: json(script) });
+    for (const [i, l] of script.lines.entries()) {
+      const who = l.kind || l.who === NARRATOR ? null : l.who;
+      entries.push({ name: `${story.id}/${dir}/${String(i).padStart(4, '0')}.jpg`, data: await shootOk(p, meta, who) });
+    }
+  }
   const file = path.join(OUT, `${story.id}.zip`);
   fs.writeFileSync(`${file}.part`, zip(entries));
   fs.renameSync(`${file}.part`, file);
