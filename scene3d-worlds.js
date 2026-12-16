@@ -252,8 +252,11 @@ function kit(T, scene, seed) {
     scene.add(group);
     return group;
   };
+  // 하늘에 그린 큰 것(해·달·떠 있는 섬): 이야기의 하늘 그림(☀️🌙)이 겹치지 않게 피해 갈 자리
+  const skyObjs = [];
   // 빛 번짐(해·달)
   const glow = (stops, pos, size) => {
+    skyObjs.push({ x: pos[0], y: pos[1], z: pos[2], r: size * 0.2 });
     const tex = canvasTex(128, 128, (g) => {
       const rg = g.createRadialGradient(64, 64, 0, 64, 64, 64);
       for (const [at, c] of stops) rg.addColorStop(at, c);
@@ -360,7 +363,7 @@ function kit(T, scene, seed) {
     }
   };
 
-  return { T, scene, rnd, fbm, C, pick, std, canvasTex, G, M, add, box, flush, sky, lights, ground, path, tree, woods, bushes, flowers, grass, clouds, glow, motes, hanok, westHouse };
+  return { T, scene, rnd, fbm, C, pick, std, canvasTex, G, M, add, box, flush, sky, lights, ground, path, tree, woods, bushes, flowers, grass, clouds, glow, motes, hanok, westHouse, skyObjs };
 }
 
 // 들판 생김새(언덕·흙길): 들판·마을·밤이 같이 씀
@@ -498,6 +501,7 @@ function skyland(k) {
   // 떠 있는 섬
   for (let i = 0; i < 3; i++) {
     const x = side(k, 14, 45), y = 6 + rnd() * 8, z = -45 - rnd() * 35, r = 2.5 + rnd() * 2;
+    k.skyObjs.push({ x, y: y - r * 0.4, z, r: r * 1.6 });
     add(G.peak, M.rough, x, y - r * 0.8, z, r, r * 1.6, r, rnd() * 6, Math.PI, 0, pick(['#a87a52', '#9a6e48']));
     add(G.cyl, M.tint, x, y + 0.1, z, r * 2, 0.4, r * 2, 0, 0, 0, '#79c25a');
     k.tree(x + (rnd() - 0.5) * r, y + 0.25, z + (rnd() - 0.5) * r * 0.5, 0.7 + rnd() * 0.4, rnd() < 0.7 ? 'round' : 'pine', pick(['#5fae4c', '#4f9a43']));
@@ -1387,5 +1391,5 @@ export const WORLDS = new Set(Object.keys(BUILD));
 export function buildWorld(T, scene, bg, seed, opts = {}) {
   const k = kit(T, scene, seed);
   const w = BUILD[bg](k, opts);
-  return { water: null, ...w, fig: { glow: 0.62, tint: '#ffffff', ...(w.fig || {}) } };
+  return { water: null, skyObjs: k.skyObjs, ...w, fig: { glow: 0.62, tint: '#ffffff', ...(w.fig || {}) } };
 }

@@ -328,6 +328,37 @@ export function createScene3D() {
       f.qw = Math.max(0, room);
     }
   }
+  // 하늘 그림 자리: 배경의 해·달·떠 있는 섬과 서로를 피해, 화면에서 가장 덜 겹치는 곳(처음 고른 자리에 가까울수록 조금 더)
+  function skyPlace(figs, aspect) {
+    const sky = figs.filter((f) => f.sky);
+    if (!sky.length) return;
+    const { T, camera } = cur;
+    const cam = camera.clone();
+    cam.position.set(0, cur.base.y, cur.base.z);
+    cam.lookAt(0, 1.8, -8);
+    cam.updateMatrixWorld();
+    const v = new T.Vector3();
+    // 화면 위 동그라미(가로는 화면 비율만큼 늘려 실제 거리로)
+    const disc = (x, y, z, r) => {
+      v.set(x, y, z).project(cam);
+      const cx = v.x * aspect, cy = v.y;
+      v.set(x + r, y, z).project(cam);
+      return { cx, cy, r: Math.abs(v.x * aspect - cx), back: v.z > 1 };
+    };
+    const busy = (cur.world.skyObjs || []).map((o) => disc(o.x, o.y, o.z, o.r)).filter((d) => !d.back);
+    for (const f of sky) {
+      const size = f.h * 1.5;
+      let top = { q: f.q, score: -9 };
+      for (let q = 0.08; q <= 0.921; q += 0.01) {
+        const d = disc(xAt(q, SKY_Z), cur.skyY + size * 0.45, SKY_Z, size * 0.42);
+        const gap = Math.min(9, ...busy.map((b) => Math.hypot(d.cx - b.cx, d.cy - b.cy) - d.r - b.r));
+        const score = Math.min(gap, 0.12) - Math.abs(q - f.q) * 0.05;
+        if (score > top.score) top = { q, score, d };
+      }
+      f.q = top.q;
+      if (top.d) busy.push(top.d);
+    }
+  }
   function layout() {
     const { renderer, camera, host, figs } = cur;
     const w = host.clientWidth, h = host.clientHeight;
@@ -343,6 +374,7 @@ export function createScene3D() {
     cur.skyY = 1.8 + Math.tan((camera.fov * Math.PI) / 360) * (cur.base.z - SKY_Z) * 0.78 - 3.6;
     camera.updateProjectionMatrix();
     rows(figs);
+    skyPlace(figs, w / h);
     for (const f of figs) {
       const z = ROW_Z[f.row];
       // 자리: 가운데 x와 왔다 갔다 할 수 있는 폭
