@@ -16,6 +16,8 @@ const CRITTERS = {
   night: [['🦉', 1, 'fly'], ['🦇', 2, 'fly']],
 };
 const SLOW = /🐢|🐌|🐛|🦥/u; // 느릿느릿 걷는 인물
+// 하늘에 뜨는 것(해·달·별·구름·비·눈·무지개): 땅에 세우지 않고 먼 하늘에 띄움
+const SKY = /[☀🌞🌙🌛🌜🌝🌚🌕🌖🌗🌘🌑🌒🌓🌔⭐🌟✨💫🌠☄🪐☁⛅🌤🌥🌦🌧⛈🌩🌨❄🌈]/u;
 const AQUA = /🐟|🐠|🐡|🐳|🐋|🦈|🐬|🐙|🦑|🦀|🦞|🦐|🦭/u; // 물속 인물: 강에서는 물에 떠서 헤엄, 땅에서는 살짝 떠 있음
 // 그리기 품질: 0 보통, 1 해상도 낮춤, 2 그림자도 끔. 느린 기기에서 저절로 내려가고 이번 방문 동안 기억
 const PIXELS = [1.5, 1, 0.75];
@@ -285,13 +287,17 @@ export function createScene3D() {
 
   // 원근 배치: 앞줄(z=7, 크게) 주인공, 뒷줄(z=1) 조연, 가장 뒤(z=-3, 작게) 나무·집 같은 물건
   // 줄마다 화면에서 다른 인물과 가장 덜 겹치는 자리를 골라 세우고, 인물마다 그 자리 둘레(겹치지 않는 만큼)에서만 왔다 갔다 함
-  const FRONT_Z = 7, BACK_Z = 1, DEEP_Z = -3, WATER_Z = -6.5, TALK_STEP = 1.4;
-  const ROW_Z = { front: FRONT_Z, back: BACK_Z, deep: DEEP_Z, water: WATER_Z };
+  const FRONT_Z = 7, BACK_Z = 1, DEEP_Z = -3, WATER_Z = -6.5, SKY_Z = -12, TALK_STEP = 1.4;
+  const ROW_Z = { front: FRONT_Z, back: BACK_Z, deep: DEEP_Z, water: WATER_Z, sky: SKY_Z };
   const FRONT_Q = { 1: [0.5], 2: [0.2, 0.8], 3: [0.16, 0.5, 0.84] };
   const halfAt = (z) => Math.tan((cur.camera.fov * Math.PI) / 360) * (cur.base.z - z) * cur.camera.aspect * 0.86;
   const xAt = (q, z) => (q * 2 - 1) * halfAt(z); // 자리(0~1) → 그 깊이의 x
   const halfQ = (f, z) => (f.h * 0.92) / (4 * halfAt(z)); // 인물 몸 반쪽 너비(자리 단위)
-  function rows(figs) {
+  function rows(all) {
+    // 하늘 것은 땅 인물과 겹침을 따지지 않고 하늘에 고르게 벌려 둠(가운데는 비워 말풍선 자리)
+    const sky = all.filter((f) => f.sky).sort((p, q) => p.pct - q.pct);
+    sky.forEach((f, i) => { f.row = 'sky'; f.q = sky.length === 1 ? (f.pct < 50 ? 0.22 : 0.78) : 0.12 + (0.76 * i) / (sky.length - 1); f.qw = 0; });
+    const figs = all.filter((f) => !f.sky);
     const byPct = [...figs].sort((p, q) => p.pct - q.pct);
     const wet = (f) => f.swim && !!cur.world.water; // 강 배경의 물속 인물은 물에 세움
     // 앞줄: 그림 속 인물 먼저, 모자라면 등장인물 표에서 데려온 인물을 말 많은 차례로 채움
@@ -329,16 +335,22 @@ export function createScene3D() {
     renderer.setSize(w, h, false);
     const portrait = w / h < 1.3;
     camera.aspect = w / h;
-    camera.fov = portrait ? 58 : w / h > 3 ? 24 : 36;
-    camera.updateProjectionMatrix();
     cur.base = portrait ? { y: 3.2, z: 17 } : { y: 2.6, z: 16 };
+    // 가로 화면: 그림이 4:3처럼 좁아져도 앞줄 너비(2:1 화면과 같은 만큼)가 다 들어오게 시야를 넓힘
+    const fit = (2 * Math.atan(5.85 / ((w / h) * (cur.base.z - FRONT_Z))) * 180) / Math.PI;
+    camera.fov = portrait ? 58 : w / h > 3 ? 32 : Math.min(56, Math.max(36, fit));
+    // 하늘 것 높이: 보이는 하늘의 위쪽 4분의 1쯤에 오게(그림이 낮은 띠여도 잘리지 않게)
+    cur.skyY = 1.8 + Math.tan((camera.fov * Math.PI) / 360) * (cur.base.z - SKY_Z) * 0.78 - 3.6;
+    camera.updateProjectionMatrix();
     rows(figs);
     for (const f of figs) {
       const z = ROW_Z[f.row];
       // 자리: 가운데 x와 왔다 갔다 할 수 있는 폭
       f.cell = { x: xAt(f.q, z), z, rx: f.qw * 2 * halfAt(z), rz: f.row === 'front' ? 0.6 : 0.8 };
       if (f.row === 'water') { const wv = cur.world.water; f.cell.z = wv.z(f.cell.x) + wv.w(f.cell.x) * 0.4; f.cell.rz = 0.5; }
-      if (f.x == null) { f.x = f.tx = f.cell.x; f.z = f.tz = f.cell.z; }
+      // 처음이거나 제자리 물건이면 바로 그 자리에. 걷는 인물은 화면 크기가 바뀌어 칸 밖에 있으면 칸 가운데로 걸어 들어옴
+      if (f.x == null || !f.walks) { f.x = f.tx = f.cell.x; f.z = f.tz = f.cell.z; }
+      else if (Math.abs(f.x - f.cell.x) > f.cell.rx + 0.05) { f.tx = f.cell.x; f.tz = f.cell.z; f.wait = 0; }
     }
     cur.dirty = 2;
   }
@@ -395,7 +407,9 @@ export function createScene3D() {
     cur.raf = requestAnimationFrame(frame);
     if (cur.relayout) { cur.relayout = false; layout(); }
     const live = cur.isPlaying() || now - cur.poke < 4000;
-    if (!live && !cur.dirty) { cur.lastT = now; return; }
+    // 쉴 때도 몸 돌리기(좌우 뒤집기)는 끝까지 마침: 도중에 멈추면 종잇장처럼 얇게 남음
+    const turning = cur.figs.some((f) => Math.abs(f.face - f.flip) > 0.01 || f.moving);
+    if (!live && !cur.dirty && !turning) { cur.lastT = now; return; }
     if (now - cur.last < 33 && !cur.dirty) return; // 30fps
     const dt = Math.min(0.1, (now - (cur.lastT || now)) / 1000);
     cur.last = cur.lastT = now;
@@ -404,7 +418,10 @@ export function createScene3D() {
     const t = now / 1000;
     const calm = cur.calm();
     const talk = figs.find((f) => f.el.classList.contains('talk'));
-    for (const f of figs) if (!calm && (f.walks || f === talk)) walk(f, dt, f === talk);
+    for (const f of figs) {
+      if (live && !calm && (f.walks || f === talk)) walk(f, dt, f === talk);
+      else { f.moving = false; f.flip += (f.face - f.flip) * Math.min(1, dt * 6); if (Math.abs(f.face - f.flip) <= 0.01) f.flip = f.face; }
+    }
     // 카메라: 천천히 흔들리고, 말하는 인물 쪽으로 조금 다가감
     const drift = calm ? 0 : Math.sin(t * 0.13) * 0.9;
     const tx = (talk ? talk.x * 0.45 : 0) + drift;
@@ -427,15 +444,16 @@ export function createScene3D() {
       const body = !!f.rig;
       // 물속 인물: 콩콩 뛰지 않고 둥실둥실, 꼬리 흔들듯 갸웃
       const swim = f.swim && !calm ? Math.sin(t * 1.6 + f.ph) : 0;
-      const s = f.h * (1 + f.amp * (body ? 0.04 : 0.12));
+      const s = f.h * (f.sky ? 1.5 : 1) * (1 + f.amp * (body ? 0.04 : 0.12));
       const breathe = calm ? 0 : Math.sin(t * 2.2 + f.ph) * 0.012;
       const hop = f.moving && !f.swim ? Math.abs(Math.sin(t * f.hopRate + f.ph)) * (body ? 0.06 : 0.16) : 0;
-      const base = f.row === 'water' ? cur.world.water.y - f.h * 0.22 : cur.world.heightAt(f.x, f.z) + (f.swim ? 0.35 : 0);
+      const base = f.row === 'sky' ? cur.skyY + (calm ? 0 : Math.sin(t * 0.7 + f.ph) * 0.18)
+        : f.row === 'water' ? cur.world.water.y - f.h * 0.22 : cur.world.heightAt(f.x, f.z) + (f.swim ? 0.35 : 0);
       const y = base + f.amp * (body ? 0.1 : 0.35) + hop + swim * (f.row === 'water' ? 0.05 : 0.12);
       f.mesh.scale.set(s * f.flip, s * (1 + breathe), s);
       f.mesh.position.set(f.x, y - 0.03, f.z);
       // 카메라를 반쯤만 따라 돌아 옆면(두께)이 보임. 걸을 때 뒤뚱, 말할 때 갸웃
-      f.mesh.rotation.y = Math.atan2(camera.position.x - f.x, camera.position.z - f.z) * 0.5;
+      f.mesh.rotation.y = Math.atan2(camera.position.x - f.x, camera.position.z - f.z) * (f.sky ? 1 : 0.5);
       f.mesh.rotation.z = calm ? 0 : f.swim ? Math.sin(t * 3 + f.ph) * 0.08 + f.amp * 0.08 * Math.sin(t * 9 + f.ph)
         : (f.moving ? Math.sin(t * f.hopRate * 0.5 + f.ph) * (body ? 0.035 : 0.07) : 0) + (body ? 0 : f.amp * 0.08 * Math.sin(t * 9 + f.ph));
       pose(f, t, calm);
@@ -582,12 +600,15 @@ export function createScene3D() {
         const whole = WHOLE[f.emoji];
         return Object.assign(figure(T, f.el, whole || f.emoji, whole ? emojiPath(whole) : f.src, cur.world.fig, f.dress), {
           pct: f.pct, extra: !!f.extra, walks: !!f.walks, x: null, wait: 1 + Math.random() * 3, face: 1, flip: 1, moving: false,
-          swim: AQUA.test(f.emoji),
+          swim: AQUA.test(f.emoji), sky: SKY.test(f.emoji) && !f.extra,
           speed: SLOW.test(f.emoji) ? 0.35 : 0.9 + Math.random() * 0.4, hopRate: SLOW.test(f.emoji) ? 5 : 9 + Math.random() * 3,
         });
       });
       cur.critters = critters(T, scene, bg, cur.world, new Set(figs.flatMap((f) => [f.emoji, WHOLE[f.emoji]])));
-      for (const f of cur.figs) scene.add(f.mesh);
+      for (const f of cur.figs) {
+        if (f.sky) { f.walks = false; f.mesh.traverse((o) => { o.castShadow = false; }); }
+        scene.add(f.mesh);
+      }
       host.prepend(renderer.domElement);
       host.classList.add('is3d');
       cur.ro = new ResizeObserver(() => cur && layout());

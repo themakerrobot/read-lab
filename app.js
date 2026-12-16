@@ -925,10 +925,11 @@ $('thStage').onclick = () => { if (ready && story) { ensureCtx(); el.play.click(
 document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && theater && wentFull) setTheater(false); });
 
 /* ---------- 책 펼침: 넓은 가로 화면에서는 왼쪽에 그림, 오른쪽에 글 ---------- */
-// 책이 놓인 칸이 넓고(760px 이상) 화면이 가로이고 충분히 높을(660px 이상) 때만. 쪽을 나누기 전에 정함
+// 왼쪽 그림이 작아지지 않을 만큼 책이 놓인 칸이 넓고(1050px 이상) 화면이 가로이고 충분히 높을(660px 이상) 때만.
+// 그보다 좁으면 그림은 늘 위쪽에 넓게. 쪽을 나누기 전에 정함
 function checkSpread() {
   const w = document.querySelector('.stage')?.clientWidth || 0;
-  document.body.classList.toggle('spread', w >= 760 && window.innerWidth > window.innerHeight && window.innerHeight >= 660);
+  document.body.classList.toggle('spread', w >= 1050 && window.innerWidth > window.innerHeight && window.innerHeight >= 660);
 }
 
 /* ---------- 재생 루프 ---------- */

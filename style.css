@@ -191,9 +191,9 @@ button { cursor: pointer; }
 
 /* 둘째 쪽부터: 삽화를 숨기고 제목을 한 줄로 */
 .page.compact .source { display: none; }
-/* 둘째 쪽부터: 쪽마다 다른 배경 그림을 위쪽에 낮은 띠로(인물 이모지는 작게). 화면이 낮으면 띠도 숨김 */
+/* 둘째 쪽부터: 쪽마다 다른 배경 그림을 위쪽에 넓게(첫 쪽 그림과 같은 자리). 화면이 낮으면 숨김 */
 .page.compact .scene {
-  flex: 1 1 100%; max-width: none; aspect-ratio: auto; height: clamp(56px, 12vh, 104px); max-height: none;
+  flex: 1 1 100%; max-width: none; aspect-ratio: auto; height: clamp(110px, 24vh, 240px); max-height: none;
   border-radius: 14px;
 }
 .page.compact .scene::before { background-position: center 58%; }
