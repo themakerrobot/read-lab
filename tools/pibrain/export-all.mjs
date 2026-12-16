@@ -62,7 +62,7 @@ async function storyEnOf(meta, ko) {
   return en ? { ...ko, ...en, cast: ko.cast, lang: 'en' } : null;
 }
 
-// 대본: 인물마다 목소리·빠르기·색(앱이 쓰는 값 그대로), 문장마다 읽을 글(say)과 보일 글(text)
+// 대본: 인물마다 목소리·빠르기·색(앱이 쓰는 값 그대로), 문장마다 보일 글(text)·읽을 글(say)·띄울 그림(img)
 function scriptOf(story, meta, imgOf) {
   const en = story.lang === 'en';
   const langSpeed = en ? (meta.age === 'teen' ? EN_SPEED_TEEN : EN_SPEED) : 1;
@@ -87,7 +87,6 @@ function scriptOf(story, meta, imgOf) {
       voice: c.voice.toLowerCase(),
       speed: Math.round(BASE_SPEED * c.speed * AGES[age].speed * langSpeed * 100) / 100,
       color: who === NARRATOR ? NARRATOR_COLOR : COLORS[people.indexOf(who) % COLORS.length],
-      img: imgOf[who] || 'img/scene.jpg',
     };
   }
   // 인물 표(cast)를 맨 앞에: 수업에서 목소리(voice)·빠르기(speed)만 고치기 쉽게
@@ -103,7 +102,9 @@ function scriptOf(story, meta, imgOf) {
     screen: { w: W, h: H, img: [W, PIC_H] },
     lines: lines.map((l) => {
       const text = shown(l.text);
-      return { who: l.who, text, ...(text !== l.text.trim() ? { say: l.text.trim() } : {}), ...(l.kind ? { kind: l.kind } : {}) };
+      // 그림: 인물 대사는 그 인물이 앞으로 나온 스냅샷, 해설·제목·마무리 질문은 전체 장면
+      const img = (!l.kind && imgOf[l.who]) || 'img/scene.jpg';
+      return { who: l.who, text, ...(text !== l.text.trim() ? { say: l.text.trim() } : {}), img, ...(l.kind ? { kind: l.kind } : {}) };
     }),
   };
 }
