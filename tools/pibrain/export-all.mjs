@@ -169,10 +169,10 @@ async function shoot(p, who) {
     await p.evaluate(() => document.getElementById('scene').dispatchEvent(new PointerEvent('pointermove')));
     await p.waitForTimeout(300);
   }
-  return p.locator('#scene').screenshot({ type: 'jpeg', quality: 85 });
+  return p.locator('#scene').screenshot({ type: 'jpeg', quality: 50 });
 }
-// 빈 그림(하늘·땅 색만, 3KB 아래)이면 장면을 다시 열어 한 번 더 찍음
-const BLANK = 3000;
+// 빈 그림(하늘·땅 색만, JPEG q50에서 2KB 아래)이면 장면을 다시 열어 한 번 더 찍음
+const BLANK = 2000;
 async function shootOk(p, meta, who) {
   let img = await shoot(p, who);
   if (img.length < BLANK) {
