@@ -3,7 +3,7 @@
 - 그림: Fluent Emoji (3D) — Microsoft, MIT 라이선스 (github.com/microsoft/fluentui-emoji)
 - webp 변환본: @lobehub/fluent-emoji-3d 1.1.0 — LobeHub, MIT 라이선스
 - 이야기에 쓰인 것만 `tools/build-emoji.mjs`로 복사했습니다. 파일 이름은 코드포인트(FE0F 뺌)입니다.
-- `p-jungwoo.webp`: 세계 도시 탐방의 정우. 👦🏻(`1f466-1f3fb`)에 일자 앞머리와 둥근 안경을 덧그린 것입니다(같은 MIT 라이선스).
+- `p-jungwoo.webp`: 세계 도시 탐방·강연 모음의 정우. 👦🏻(`1f466-1f3fb`)에 일자 앞머리와 둥근 안경을 덧그린 것입니다(같은 MIT 라이선스).
 
 ```
 MIT License

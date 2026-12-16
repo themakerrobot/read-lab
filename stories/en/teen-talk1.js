@@ -3,7 +3,7 @@
 export default {
   'tk1-atom': {
     title: 'Inside the Atom',
-    names: { 해설: 'Narrator', 강연자: 'Lecturer', 학생: 'Student' },
+    names: { 해설: 'Narrator', 강연자: 'Lecturer', 정우: 'Jungwoo' },
     outro: [
       'What do we count inside an atom to decide which element it is?',
       'If an atom is almost empty, why doesn’t your hand pass through the desk when you press on it?',
@@ -17,7 +17,7 @@ export default {
       ['강연자', 'For a long time, people thought atoms could not be broken into smaller parts.'],
       ['강연자', 'But in 1897, the British scientist J. J. Thomson found the electron, far lighter than any atom.'],
       ['강연자', 'For the first time, people learned that something smaller was hidden inside the atom.'],
-      ['학생', 'Then what does the inside of an atom look like? Is it packed full of electrons?'],
+      ['정우', 'Then what does the inside of an atom look like? Is it packed full of electrons?'],
       ['강연자', 'Good question. Rutherford’s team answered it with the famous gold foil experiment.'],
       ['강연자', 'They shot tiny particles at a very thin sheet of gold. Most of them went straight through.'],
       ['강연자', 'But once in a while, a few particles bounced sharply back.'],
@@ -27,7 +27,7 @@ export default {
       ['강연자', 'James Chadwick found the neutron in 1932. Around the nucleus are the electrons.'],
       ['강연자', 'Electrons are negative, and they are about 1,800 times lighter than protons.'],
       ['강연자', 'A normal atom has the same number of protons and electrons, so it has no overall charge.'],
-      ['학생', 'So what makes a gold atom different from an oxygen atom?'],
+      ['정우', 'So what makes a gold atom different from an oxygen atom?'],
       ['강연자', 'The number of protons in the nucleus. We call it the atomic number.'],
       ['강연자', 'One proton means hydrogen. Six means carbon, eight means oxygen, and seventy-nine means gold.'],
       ['강연자', 'Atoms with the same number of protons but different numbers of neutrons are called isotopes.'],
@@ -43,7 +43,7 @@ export default {
 
   'tk1-plates': {
     title: 'The Moving Ground: Plate Tectonics',
-    names: { 해설: 'Narrator', 강연자: 'Lecturer', 학생: 'Student' },
+    names: { 해설: 'Narrator', 강연자: 'Lecturer', 정우: 'Jungwoo' },
     outro: [
       'Why are earthquakes and volcanoes gathered along plate boundaries instead of spread evenly over the Earth?',
       'Why was Wegener’s idea rejected at first, and what brought it back to life?',
@@ -57,7 +57,7 @@ export default {
       ['강연자', 'In 1912, a German scientist, Alfred Wegener, said the continents were once one piece of land.'],
       ['강연자', 'He called this giant land Pangaea.'],
       ['강연자', 'He also pointed out that the same ancient fossils are found on continents across the ocean.'],
-      ['학생', 'If he had evidence, why didn’t people accept it right away?'],
+      ['정우', 'If he had evidence, why didn’t people accept it right away?'],
       ['강연자', 'Because he could not explain what force could move whole continents.'],
       ['강연자', 'Then, in the mid-twentieth century, scientists began to study the ocean floor.'],
       ['강연자', 'In the middle of the Atlantic, they found a long underwater mountain chain, called a ridge.'],
@@ -73,7 +73,7 @@ export default {
       ['강연자', 'When stress built up at a boundary is suddenly released, the ground shakes. That is an earthquake.'],
       ['강연자', 'Near places where one plate dives under another, magma forms, and lines of volcanoes appear.'],
       ['강연자', 'The belt of earthquakes and volcanoes around the Pacific is called the Ring of Fire.'],
-      ['학생', 'Korea is far from a plate boundary, so we don’t need to worry about earthquakes, right?'],
+      ['정우', 'Korea is far from a plate boundary, so we don’t need to worry about earthquakes, right?'],
       ['강연자', 'Big earthquakes are rare here because we are far from a boundary, but they still happen.'],
       ['강연자', 'In 2016, a magnitude 5.8 earthquake struck Gyeongju. So please learn what to do.'],
       ['강연자', 'While it shakes, protect your head under a table. When it stops, take the stairs to an open area.'],
@@ -84,7 +84,7 @@ export default {
 
   'tk1-cell': {
     title: 'Cells and DNA',
-    names: { 해설: 'Narrator', 강연자: 'Lecturer', 학생: 'Student' },
+    names: { 해설: 'Narrator', 강연자: 'Lecturer', 정우: 'Jungwoo' },
     outro: [
       'Which bases pair up in DNA, and why are these pairs important for copying information?',
       'If cells share the same DNA, why do they do different jobs, like muscle, nerve, and skin cells?',
@@ -97,7 +97,7 @@ export default {
       ['강연자', 'He saw rows of tiny rooms, so he called them cells, from a word for a small room.'],
       ['강연자', 'By the nineteenth century, scientists agreed that all living things are made of cells.'],
       ['강연자', 'Some living things, like bacteria, are just one cell. We are made of tens of trillions.'],
-      ['학생', 'Do all those cells look the same?'],
+      ['정우', 'Do all those cells look the same?'],
       ['강연자', 'No. Muscle cells are long, and nerve cells spread out like tree branches.'],
       ['강연자', 'But the nucleus of most cells holds the very same blueprint.'],
       ['강연자', 'That blueprint is a long molecule called DNA.'],
@@ -107,13 +107,13 @@ export default {
       ['강연자', 'There are four bases, A, T, G, and C. A pairs with T, and G pairs with C.'],
       ['강연자', 'So if you know one side of the ladder, you can rebuild the other side exactly.'],
       ['강연자', 'That is the secret of how a cell copies its DNA so well when it divides in two.'],
-      ['학생', 'How can only four letters hold the information to build a person?'],
+      ['정우', 'How can only four letters hold the information to build a person?'],
       ['강연자', 'Even four letters can write countless sentences if you line up enough of them.'],
       ['강연자', 'Certain parts of DNA, called genes, carry the instructions for making proteins.'],
       ['강연자', 'Proteins build our bodies, and they also help chemical reactions inside us.'],
       ['강연자', 'If you joined all the DNA from one cell end to end, it would be about two meters long.'],
       ['강연자', 'This long DNA wraps around proteins and is packed into bundles called chromosomes.'],
-      ['학생', 'If the blueprint is the same, why do cells have different shapes?'],
+      ['정우', 'If the blueprint is the same, why do cells have different shapes?'],
       ['강연자', 'Because each cell reads different pages of the blueprint.'],
       ['강연자', 'It is like using one cookbook. Different pages give you different dishes.'],
       ['강연자', 'Right now, the cells in your body are each reading their own pages.'],
@@ -124,7 +124,7 @@ export default {
 
   'tk1-evolution': {
     title: 'How Natural Selection Works',
-    names: { 해설: 'Narrator', 강연자: 'Lecturer', 학생: 'Student' },
+    names: { 해설: 'Narrator', 강연자: 'Lecturer', 정우: 'Jungwoo' },
     outro: [
       'What conditions must a group of living things have for natural selection to happen?',
       'What does it mean to say evolution favors the better fit for the environment, not simply the stronger?',
@@ -136,7 +136,7 @@ export default {
       ['강연자', 'Why did giraffes get long necks? Let us compare two explanations.'],
       ['강연자', 'One. They stretched to reach high leaves, their necks grew longer, and they passed this on.'],
       ['강연자', 'Two. Neck lengths were already different, and those with longer necks survived and had more young.'],
-      ['학생', 'The first one sounds more likely to me.'],
+      ['정우', 'The first one sounds more likely to me.'],
       ['강연자', 'Many people feel that way. But features gained during life are usually not passed on.'],
       ['강연자', 'Muscles you build at the gym are not handed down to your children.'],
       ['강연자', 'The explanation science accepts today is the second one, natural selection.'],
@@ -150,7 +150,7 @@ export default {
       ['강연자', 'Antibiotics kill most bacteria, but a few tougher ones may survive.'],
       ['강연자', 'When the survivors multiply, the new group is hard to kill with that medicine.'],
       ['강연자', 'Sometimes people do the choosing. Dogs came from ancient wolves that people tamed and bred over a long time.'],
-      ['학생', 'So did humans evolve from monkeys?'],
+      ['정우', 'So did humans evolve from monkeys?'],
       ['강연자', 'That is a common mistake. Humans and today’s apes are relatives with a shared ancestor long ago.'],
       ['강연자', 'Evolution is not like climbing a ladder. It is more like a tree with spreading branches.'],
       ['강연자', 'Also, evolution has no goal set in advance. When the environment changes, the answer changes too.'],
@@ -164,7 +164,7 @@ export default {
 
   'tk1-light': {
     title: 'The Secrets of Light and Color',
-    names: { 해설: 'Narrator', 강연자: 'Lecturer', 학생: 'Student' },
+    names: { 해설: 'Narrator', 강연자: 'Lecturer', 정우: 'Jungwoo' },
     outro: [
       'What does a red apple do with light that makes it look red?',
       'Can you explain why the sky turns red at sunset, comparing it with the blue sky at noon?',
@@ -179,7 +179,7 @@ export default {
       ['강연자', 'The light our eyes can see has wavelengths of about 400 to 700 nanometers.'],
       ['강연자', 'We see the longer waves as red and the shorter waves as violet.'],
       ['강연자', 'Longer than that is infrared, and shorter is ultraviolet. Our eyes cannot see either one.'],
-      ['학생', 'So is an apple red because it gives off red light?'],
+      ['정우', 'So is an apple red because it gives off red light?'],
       ['강연자', 'An apple makes no light of its own. It takes in sunlight and sends only part of it back.'],
       ['강연자', 'It absorbs much of the other colors and mostly reflects red light.'],
       ['강연자', 'That reflected light enters our eyes, and we see red.'],
@@ -189,7 +189,7 @@ export default {
       ['강연자', 'The brain compares how strongly the three react, and it tells apart a huge number of colors.'],
       ['강연자', 'That is why mixing only red, green, and blue light can make almost any color.'],
       ['강연자', 'Look at a phone screen through a magnifying glass, and you will see tiny dots of these three colors.'],
-      ['학생', 'What color do you get if you mix red light and green light?'],
+      ['정우', 'What color do you get if you mix red light and green light?'],
       ['강연자', 'It looks yellow. And if you mix all three, you get white.'],
       ['강연자', 'Paint works the other way. It gets darker as you mix, because each paint takes away light.'],
       ['강연자', 'Lastly, why is the sky blue? Sunlight hits tiny air molecules and scatters.'],
@@ -204,7 +204,7 @@ export default {
 
   'tk1-sound': {
     title: 'Sound Is a Vibration',
-    names: { 해설: 'Narrator', 강연자: 'Lecturer', 학생: 'Student' },
+    names: { 해설: 'Narrator', 강연자: 'Lecturer', 정우: 'Jungwoo' },
     outro: [
       'Which properties of a wave decide how high or low a sound is, and how loud it is?',
       'Why can’t we hear the sound of a huge explosion in outer space from the Earth?',
@@ -218,14 +218,14 @@ export default {
       ['강연자', 'A vibrating object pushes and pulls the air around it.'],
       ['강연자', 'This makes crowded and spread-out areas of air, one after another, that travel outward.'],
       ['강연자', 'A vibration passed along like this is called a wave.'],
-      ['학생', 'So does the air fly all the way to my ears?'],
+      ['정우', 'So does the air fly all the way to my ears?'],
       ['강연자', 'No. The bits of air only shake back and forth in place. Only the vibration travels.'],
       ['강연자', 'Water waves are similar. A floating leaf bobs up and down, but it does not drift away.'],
       ['강연자', 'So sound needs some material to carry the vibration. We call it a medium.'],
       ['강연자', 'If you pump the air out of a glass jar, a bell ringing inside gets quieter and quieter.'],
       ['강연자', 'In space, where there is almost no air, sound cannot travel.'],
       ['강연자', 'In air, sound travels about 340 meters a second. In water, it goes even faster.'],
-      ['학생', 'Is that why we hear thunder long after we see lightning?'],
+      ['정우', 'Is that why we hear thunder long after we see lightning?'],
       ['강연자', 'Right. Light arrives almost at once, but sound arrives later.'],
       ['강연자', 'If you hear thunder about three seconds after the flash, the lightning is about one kilometer away.'],
       ['강연자', 'We can describe a sound in three ways.'],
@@ -244,7 +244,7 @@ export default {
 
   'tk1-energy': {
     title: 'Energy Never Disappears',
-    names: { 해설: 'Narrator', 강연자: 'Lecturer', 학생: 'Student' },
+    names: { 해설: 'Narrator', 강연자: 'Lecturer', 정우: 'Jungwoo' },
     outro: [
       'According to the law of conservation of energy, can energy be created or destroyed?',
       'If energy never disappears, why do we still say we must save energy?',
@@ -257,7 +257,7 @@ export default {
       ['강연자', 'Something high up has the ability to fall. We call this potential energy.'],
       ['강연자', 'As it goes down, it speeds up. Potential energy turns into the energy of motion, kinetic energy.'],
       ['강연자', 'When it climbs again, kinetic energy turns back into potential energy.'],
-      ['학생', 'Then can a roller coaster go up and down forever after one push?'],
+      ['정우', 'Then can a roller coaster go up and down forever after one push?'],
       ['강연자', 'No. The wheels rub against the rails, and the train pushes against the air.'],
       ['강연자', 'Then some of the energy turns into heat and sound and spreads out around it.'],
       ['강연자', 'That is why each later hill must be built lower than the first one.'],
@@ -269,7 +269,7 @@ export default {
       ['강연자', 'Here comes the law. Energy only changes form. The total amount always stays the same.'],
       ['강연자', 'This is the law of conservation of energy. No one has ever found an exception.'],
       ['강연자', 'So we cannot build a perpetual motion machine, which works forever with no energy put in.'],
-      ['학생', 'But if energy never disappears, why do you tell us to save it?'],
+      ['정우', 'But if energy never disappears, why do you tell us to save it?'],
       ['강연자', 'Sharp question. After we use energy, it usually becomes heat that spreads out.'],
       ['강연자', 'Spread-out heat is very hard to gather and use again. The amount is the same, but it is less useful.'],
       ['강연자', 'Saving energy means saving energy in a useful form.'],
@@ -284,7 +284,7 @@ export default {
 
   'tk1-star': {
     title: 'The Life of a Star',
-    names: { 해설: 'Narrator', 강연자: 'Lecturer', 학생: 'Student' },
+    names: { 해설: 'Narrator', 강연자: 'Lecturer', 정우: 'Jungwoo' },
     outro: [
       'How is the energy that lets a star shine for so long made in its center?',
       'You might think heavier stars live longer, so why do they actually live shorter lives?',
@@ -298,7 +298,7 @@ export default {
       ['강연자', 'When the center becomes hot and dense enough, something amazing begins.'],
       ['강연자', 'Hydrogen nuclei join together to become helium. This is called nuclear fusion.'],
       ['강연자', 'It releases a huge amount of energy, and the star finally shines by itself.'],
-      ['학생', 'So is the Sun burning like that too? Like a fire?'],
+      ['정우', 'So is the Sun burning like that too? Like a fire?'],
       ['강연자', 'Fire is a chemical reaction with oxygen. The Sun shines because atomic nuclei join together.'],
       ['강연자', 'The Sun has been shining like this for about 4.6 billion years.'],
       ['강연자', 'Scientists expect it to keep shining like this for about five billion more years.'],
@@ -306,7 +306,7 @@ export default {
       ['강연자', 'After that, its outer layers will drift off into space, leaving only a small, hot core.'],
       ['강연자', 'This leftover star is called a white dwarf. It slowly cools down.'],
       ['강연자', 'Stars much heavier than the Sun end in a different way.'],
-      ['학생', 'Heavy stars have more fuel, so they must live longer, right?'],
+      ['정우', 'Heavy stars have more fuel, so they must live longer, right?'],
       ['강연자', 'The opposite. Heavy stars burn their fuel much faster, so their lives are shorter.'],
       ['강연자', 'In the end, they blow up in a giant explosion called a supernova.'],
       ['강연자', 'What is left is a very dense neutron star or a black hole.'],
@@ -324,7 +324,7 @@ export default {
 
   'tk1-climate': {
     title: 'Weather and Climate Are Different',
-    names: { 해설: 'Narrator', 강연자: 'Lecturer', 학생: 'Student' },
+    names: { 해설: 'Narrator', 강연자: 'Lecturer', 정우: 'Jungwoo' },
     outro: [
       'What is the most important difference between weather and climate?',
       'If one winter is unusually cold, can we say the Earth is not getting warmer?',
@@ -337,7 +337,7 @@ export default {
       ['강연자', 'Weather is the state of the air over a few hours or a few days.'],
       ['강연자', 'Climate is the average pattern of weather in one place over many years.'],
       ['강연자', 'People often say weather is like your mood today, and climate is like your personality.'],
-      ['학생', 'How long is many years?'],
+      ['정우', 'How long is many years?'],
       ['강연자', 'The World Meteorological Organization usually uses the average over thirty years.'],
       ['강연자', 'Let us look at Korea. It has four clear seasons, spring, summer, fall, and winter.'],
       ['강연자', 'In summer, hot and humid winds blow in from the ocean and bring a lot of rain.'],
@@ -349,7 +349,7 @@ export default {
       ['강연자', 'We forecast weather, but we study climate by collecting and analyzing records.'],
       ['강연자', 'The further ahead a weather forecast looks, the harder it is to get it right.'],
       ['강연자', 'That is because in the air, small differences can grow much bigger over time.'],
-      ['학생', 'Then what about climate change? What if this winter was really cold?'],
+      ['정우', 'Then what about climate change? What if this winter was really cold?'],
       ['강연자', 'The weather of one day or one year is not enough to tell us about climate.'],
       ['강연자', 'To see climate, we must collect decades of records and see how the average moves.'],
       ['강연자', 'Records like these show that the Earth’s average temperature has risen since industrialization.'],
@@ -364,7 +364,7 @@ export default {
 
   'tk1-vaccine': {
     title: 'Microbes and Vaccines',
-    names: { 해설: 'Narrator', 강연자: 'Lecturer', 학생: 'Student' },
+    names: { 해설: 'Narrator', 강연자: 'Lecturer', 정우: 'Jungwoo' },
     outro: [
       'After a vaccine, what stays in the immune system to protect us the next time an infection comes?',
       'How does herd immunity work to protect even people who cannot get vaccines?',
@@ -378,7 +378,7 @@ export default {
       ['강연자', 'Living things too small to see with the naked eye are called microbes.'],
       ['강연자', 'The main ones are bacteria and fungi, and viruses are often studied with them.'],
       ['강연자', 'Viruses are much smaller than bacteria, and they can multiply only inside the cells of other living things.'],
-      ['학생', 'When I hear the word microbe, I think of germs first.'],
+      ['정우', 'When I hear the word microbe, I think of germs first.'],
       ['강연자', 'In fact, most microbes are harmless, and many are helpful.'],
       ['강연자', 'Kimchi ripens thanks to lactic acid bacteria, and bread rises thanks to yeast.'],
       ['강연자', 'Microbes also break down dead living things and return them to the soil.'],
@@ -388,7 +388,7 @@ export default {
       ['강연자', 'Fighting a new pathogen takes time, so we get sick for a while.'],
       ['강연자', 'But even after the fight ends, cells that remember the pathogen stay in our body.'],
       ['강연자', 'If the same pathogen comes back, the body can stop it much faster and more strongly.'],
-      ['학생', 'So does a vaccine make that memory in advance?'],
+      ['정우', 'So does a vaccine make that memory in advance?'],
       ['강연자', 'Exactly. It gives you the memory without the illness.'],
       ['강연자', 'It trains the immune system with weakened or killed pathogens, or just a part of them.'],
       ['강연자', 'For vaccines to protect the whole community, it also matters that many people get them.'],

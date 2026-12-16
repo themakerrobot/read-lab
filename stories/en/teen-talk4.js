@@ -4,7 +4,7 @@
 export default {
   'tk4-perspective': {
     title: 'The Discovery of Perspective',
-    names: { 해설: 'Narrator', 강연자: 'Lecturer', 학생: 'Student' },
+    names: { 해설: 'Narrator', 강연자: 'Lecturer', 정우: 'Jungwoo' },
     outro: [
       'What is a vanishing point, and what role does it play in a perspective drawing?',
       'What does single-point perspective show well, and what do landscapes with many viewpoints show well?',
@@ -21,7 +21,7 @@ export default {
       ['강연자', 'It is said that the architect Brunelleschi showed this principle with an experiment.'],
       ['강연자', 'He reportedly made a small hole in the middle of a panel painting of the Florence Baptistery.'],
       ['강연자', 'Through the hole, people saw the painting in a mirror and compared it with the real building.'],
-      ['학생', 'So the painting matched the real building exactly?'],
+      ['정우', 'So the painting matched the real building exactly?'],
       ['강연자', 'That is the story. But the panel no longer exists, so we cannot know the details.'],
       ['강연자', 'Around 1435, Alberti explained this method in writing in his book On Painting.'],
       ['강연자', 'He said to think of a picture as an open window looking out on the world.'],
@@ -31,7 +31,7 @@ export default {
       ['강연자', 'This naturally pulls the viewer’s eyes to the center of the picture.'],
       ['강연자', 'Perspective is not only about lines. Faraway mountains look pale and bluish.'],
       ['강연자', 'Using this effect in painting is called aerial perspective, or atmospheric perspective.'],
-      ['학생', 'Then are pictures without perspective less advanced?'],
+      ['정우', 'Then are pictures without perspective less advanced?'],
       ['강연자', 'Good question. We can’t say that.'],
       ['강연자', 'East Asian landscape paintings sometimes show mountains from several viewpoints in one picture.'],
       ['강연자', 'Guo Xi of the Northern Song divided the ways of viewing mountains into three: high, deep, and level.'],
@@ -44,7 +44,7 @@ export default {
 
   'tk4-impression': {
     title: 'What Was New About Impressionism',
-    names: { 해설: 'Narrator', 강연자: 'Lecturer', 학생: 'Student' },
+    names: { 해설: 'Narrator', 강연자: 'Lecturer', 정우: 'Jungwoo' },
     outro: [
       'What did the Impressionists want to paint more than the objects themselves?',
       'What does it tell us that a name meant as a joke became the name of an art movement?',
@@ -60,7 +60,7 @@ export default {
       ['강연자', 'One of Monet’s paintings there was called Impression, Sunrise.'],
       ['강연자', 'It is said that a critic mocked this title and called them Impressionists.'],
       ['강연자', 'So a name meant as a joke became the name of this art.'],
-      ['학생', 'What was so strange about those paintings?'],
+      ['정우', 'What was so strange about those paintings?'],
       ['강연자', 'First, the subjects were different. They painted the city life of their time, like train stations, cafes, and riverside outings.'],
       ['강연자', 'Second, they often left the studio and painted outdoors, looking at real light.'],
       ['강연자', 'Just then, paint in metal tubes appeared, which made it easy to carry.'],
@@ -68,7 +68,7 @@ export default {
       ['강연자', 'Instead of mixing all colors on the palette, they placed them side by side to blend in the eye.'],
       ['강연자', 'Fourth, they sometimes painted shadows blue or purple instead of black.'],
       ['강연자', 'If you look closely at shadows in sunlight, they really contain many colors.'],
-      ['학생', 'So what were the Impressionists really trying to paint?'],
+      ['정우', 'So what were the Impressionists really trying to paint?'],
       ['강연자', 'You could say it was the light and air touching things at that moment, more than the things themselves.'],
       ['강연자', 'Monet painted Rouen Cathedral and haystacks many times, in different hours and weather.'],
       ['강연자', 'He showed that the same subject becomes a totally different picture when the light changes.'],
@@ -84,7 +84,7 @@ export default {
 
   'tk4-joseon-art': {
     title: 'Paintings of Joseon',
-    names: { 해설: 'Narrator', 강연자: 'Lecturer', 학생: 'Student' },
+    names: { 해설: 'Narrator', 강연자: 'Lecturer', 정우: 'Jungwoo' },
     outro: [
       'How was true-view landscape painting different from earlier landscape painting?',
       'How did Jeong Seon, Kim Hong-do, and Shin Yun-bok each try to show something different?',
@@ -100,7 +100,7 @@ export default {
       ['강연자', 'His masterpiece, Inwang Jesaekdo, shows Mount Inwang after the rain has cleared.'],
       ['강연자', 'He swept dark ink boldly down the wet rocks, giving them a heavy weight.'],
       ['강연자', 'In Geumgang Jeondo, he gathered the many peaks of the Diamond Mountains into one round picture.'],
-      ['학생', 'If they are real views, did he paint them exactly, like a photo?'],
+      ['정우', 'If they are real views, did he paint them exactly, like a photo?'],
       ['강연자', 'No. He combined views from several places and boldly stressed some parts.'],
       ['강연자', 'You could say he painted our mountains as he felt them, more than as he saw them.'],
       ['강연자', 'Now let’s turn to people. Kim Hong-do, known as Danwon, was a court painter at the Dohwaseo.'],
@@ -111,7 +111,7 @@ export default {
       ['강연자', 'Shin Yun-bok, known as Hyewon, loved to paint the style and fun of city men and women.'],
       ['강연자', 'In Dano Pungjeong, women wash their hair by a stream and ride swings on the Dano holiday.'],
       ['강연자', 'Clear, lovely colors and fine lines are seen as features of his paintings.'],
-      ['학생', 'Why did so many of these paintings appear at that time?'],
+      ['정우', 'Why did so many of these paintings appear at that time?'],
       ['강연자', 'Under Kings Yeongjo and Jeongjo, culture flourished, and people tried to see their own things in a new way.'],
       ['강연자', 'Trade grew, and more people bought and enjoyed paintings. That is also named as a reason.'],
       ['강연자', 'But it is better to see several causes together than to name just one.'],
@@ -124,7 +124,7 @@ export default {
 
   'tk4-scale': {
     title: 'Scales and Chords',
-    names: { 해설: 'Narrator', 강연자: 'Lecturer', 학생: 'Student' },
+    names: { 해설: 'Narrator', 강연자: 'Lecturer', 정우: 'Jungwoo' },
     outro: [
       'What do the words octave, scale, and chord each mean?',
       'Does the order of numbers hidden in music make it more beautiful, or does it lock it in a frame?',
@@ -138,7 +138,7 @@ export default {
       ['강연자', 'If you hold the string at half its length and pluck it, the frequency doubles.'],
       ['강연자', 'That sound has the same name as the first one, but it sounds one level higher.'],
       ['강연자', 'This distance is called an octave. From low do to high do is one octave.'],
-      ['학생', 'Who first found the rule between string length and pitch?'],
+      ['정우', 'Who first found the rule between string length and pitch?'],
       ['강연자', 'It is said that Pythagoras of ancient Greece and his followers studied these ratios.'],
       ['강연자', 'If you make the string two thirds as long, you get notes that blend well, like do and sol.'],
       ['강연자', 'This interval is called a perfect fifth. The simpler the ratio, the better the notes blend.'],
@@ -152,7 +152,7 @@ export default {
       ['강연자', 'Now let’s sound several notes at once. This is called a chord.'],
       ['강연자', 'Press do, mi, and sol together, and you get a bright, stable sound: a major chord.'],
       ['강연자', 'Press la, do, and mi, and you get a minor chord that sounds a little lonely.'],
-      ['학생', 'Does major sound happy and minor sound sad to everyone?'],
+      ['정우', 'Does major sound happy and minor sound sad to everyone?'],
       ['강연자', 'Many people feel that way, but it can depend on the music you grew up with.'],
       ['강연자', 'Remember, too, that music around the world has used many different scales.'],
       ['강연자', 'Korean traditional music often uses a five-note scale.'],
@@ -164,7 +164,7 @@ export default {
 
   'tk4-beethoven': {
     title: 'Beethoven and Romanticism',
-    names: { 해설: 'Narrator', 강연자: 'Lecturer', 학생: 'Student' },
+    names: { 해설: 'Narrator', 강연자: 'Lecturer', 정우: 'Jungwoo' },
     outro: [
       'What did Classical music and Romantic music each value more?',
       'Why is Beethoven called a bridge between two periods?',
@@ -182,7 +182,7 @@ export default {
       ['강연자', 'But from his late twenties, a great trial came. He slowly began to lose his hearing.'],
       ['강연자', 'In 1802, in Heiligenstadt, he wrote a letter to his brothers, almost like a will.'],
       ['강연자', 'It shows his despair, but also his will to endure for the sake of his art.'],
-      ['학생', 'How could he keep composing when he couldn’t hear?'],
+      ['정우', 'How could he keep composing when he couldn’t hear?'],
       ['강연자', 'He was trained so deeply that he could imagine sounds in his head and write them down.'],
       ['강연자', 'From around this time, his music grew bigger, more dramatic, and more personal.'],
       ['강연자', 'There is a story that he first meant to dedicate his Third Symphony to Napoleon.'],
@@ -191,7 +191,7 @@ export default {
       ['강연자', 'In his last symphony, the Ninth, he added solo singers and a choir to the final movement.'],
       ['강연자', 'The words came from Ode to Joy, a poem by the German poet Schiller.'],
       ['강연자', 'It is said that at the 1824 premiere, he could not hear the applause, so someone turned him around.'],
-      ['학생', 'So is Beethoven a Classical composer or a Romantic composer?'],
+      ['정우', 'So is Beethoven a Classical composer or a Romantic composer?'],
       ['강연자', 'You could say both. On top of Classical forms, he built a bridge to the next age.'],
       ['강연자', 'Romantic music put personal feelings, imagination, nature, and stories ahead of form.'],
       ['강연자', 'Composers who followed, like Schubert, Chopin, and Schumann, widened that road.'],
@@ -204,7 +204,7 @@ export default {
 
   'tk4-pansori': {
     title: 'Pansori and Korean Folk Songs',
-    names: { 해설: 'Narrator', 강연자: 'Lecturer', 학생: 'Student' },
+    names: { 해설: 'Narrator', 강연자: 'Lecturer', 정우: 'Jungwoo' },
     outro: [
       'In pansori, what roles do the singer, the drummer, and the audience play?',
       'What strengths and weaknesses do songs passed down by memory, without written music, have?',
@@ -218,7 +218,7 @@ export default {
       ['강연자', 'With a fan in hand, the singer acts out rowing a boat or swinging a sword.'],
       ['강연자', 'The sung parts are called sori, and the spoken parts are called aniri.'],
       ['강연자', 'Telling the story with body movements is called ballim.'],
-      ['학생', 'Since when has pansori been sung?'],
+      ['정우', 'Since when has pansori been sung?'],
       ['강연자', 'It is thought to have taken root among common people in late Joseon.'],
       ['강연자', 'There are few records of its exact beginning, so there are several views.'],
       ['강연자', 'It is said there were once twelve works, but only five are fully sung today.'],
@@ -232,7 +232,7 @@ export default {
       ['강연자', 'Many came from life and work, like work songs sung while planting or weeding rice.'],
       ['강연자', 'Often one person sings a leading line, and many others answer. This is call and response.'],
       ['강연자', 'Arirang has different tunes and words in each region. Jeongseon, Jindo, and Miryang Arirang are famous.'],
-      ['학생', 'Why is the same Arirang different in each region?'],
+      ['정우', 'Why is the same Arirang different in each region?'],
       ['강연자', 'As it passed from mouth to mouth, each region’s way of speaking and living seeped into it.'],
       ['강연자', 'So folk songs came to have a different sound color in each region.'],
       ['강연자', 'Pansori and minyo are alike in that they were passed down through voices and memory more than written music.'],
@@ -244,7 +244,7 @@ export default {
 
   'tk4-arch': {
     title: 'Columns and Arches',
-    names: { 해설: 'Narrator', 강연자: 'Lecturer', 학생: 'Student' },
+    names: { 해설: 'Narrator', 강연자: 'Lecturer', 정우: 'Jungwoo' },
     outro: [
       'How does an arch spread and carry weight better than posts and beams?',
       'Did Gothic cathedrals become tall and bright because of new technology, or new ideas?',
@@ -259,7 +259,7 @@ export default {
       ['강연자', 'Greek columns come in three orders: Doric, Ionic, and Corinthian.'],
       ['강연자', 'Doric is thick and simple. Ionic has scroll shapes at the top.'],
       ['강연자', 'Corinthian is the fanciest, carved with layers of acanthus leaves.'],
-      ['학생', 'But why are the columns of temples so close together?'],
+      ['정우', 'But why are the columns of temples so close together?'],
       ['강연자', 'Because stone is strong when pressed, but weak when bent or pulled.'],
       ['강연자', 'If the columns are too far apart, the stone beam on top may break in the middle.'],
       ['강연자', 'The arch broke through this limit. The Romans developed the arch greatly.'],
@@ -271,7 +271,7 @@ export default {
       ['강연자', 'In the Middle Ages, large stone churches rose all over Europe.'],
       ['강연자', 'At first they were Romanesque, with round arches, thick walls, and small windows.'],
       ['강연자', 'When the Gothic style appeared in twelfth-century France, churches became much taller and brighter.'],
-      ['학생', 'Walls need to be thick to stand. How did they make them tall and bright?'],
+      ['정우', 'Walls need to be thick to stand. How did they make them tall and bright?'],
       ['강연자', 'First, a pointed arch sends more weight down rather than out to the sides.'],
       ['강연자', 'Second, stone ribs in the ceiling, like a rib cage, gather the weight onto the columns.'],
       ['강연자', 'Third, they added supports that hold up the walls from outside, called flying buttresses.'],
@@ -284,7 +284,7 @@ export default {
 
   'tk4-river-city': {
     title: 'Cities by the River',
-    names: { 해설: 'Narrator', 강연자: 'Lecturer', 학생: 'Student' },
+    names: { 해설: 'Narrator', 강연자: 'Lecturer', 정우: 'Jungwoo' },
     outro: [
       'Can I give three reasons why early cities grew up by big rivers?',
       'If rivers helped civilizations grow, what troubles did rivers bring them?',
@@ -296,7 +296,7 @@ export default {
       ['강연자', 'These lines are the Tigris and Euphrates, the Nile, the Indus, and the Yellow River.'],
       ['강연자', 'Most early human civilizations arose in the valleys of big rivers like these.'],
       ['강연자', 'We often call them the four great civilizations, but there were early civilizations in other places, too.'],
-      ['학생', 'Why rivers, of all places? There must have been floods.'],
+      ['정우', 'Why rivers, of all places? There must have been floods.'],
       ['강연자', 'Good question. In fact, those floods are the first reason.'],
       ['강연자', 'When rivers overflowed, rich soil from upstream settled on the fields, so crops grew well.'],
       ['강연자', 'Second, people and crops need water, and river water could be led to the fields.'],
@@ -309,7 +309,7 @@ export default {
       ['강연자', 'And they made and used a calendar with three hundred sixty-five days in a year.'],
       ['강연자', 'Mohenjo-daro, in the Indus valley, had straight streets and drains.'],
       ['강연자', 'In the Yellow River valley, the Shang dynasty carved oracle bone script on turtle shells and animal bones.'],
-      ['학생', 'Floods are dangerous, so everyone must have had to work together to stop them.'],
+      ['정우', 'Floods are dangerous, so everyone must have had to work together to stop them.'],
       ['강연자', 'Right. Building banks and digging channels took the strength of many people.'],
       ['강연자', 'Some scholars think this kind of work helped states grow.'],
       ['강연자', 'But others argue that it cannot explain the birth of states by itself.'],
@@ -324,7 +324,7 @@ export default {
 
   'tk4-sanitation': {
     title: 'Cholera and Clean Water',
-    names: { 해설: 'Narrator', 강연자: 'Lecturer', 학생: 'Student' },
+    names: { 해설: 'Narrator', 강연자: 'Lecturer', 정우: 'Jungwoo' },
     outro: [
       'How did John Snow come to suspect that water caused cholera?',
       'Which saved more lives, doctors’ treatments or engineers’ sewers?',
@@ -338,13 +338,13 @@ export default {
       ['강연자', 'Waste flowed straight into the river, and people sometimes drank that water again.'],
       ['강연자', 'The disease that struck such cities again and again was cholera.'],
       ['강연자', 'Cholera causes severe diarrhea. People lost water from their bodies and sometimes died.'],
-      ['학생', 'What did people back then think caused the disease?'],
+      ['정우', 'What did people back then think caused the disease?'],
       ['강연자', 'Many believed it came from bad air that smelled of rot.'],
       ['강연자', 'This is called the miasma theory. But a doctor, John Snow, thought differently.'],
       ['강연자', 'When cholera spread in Soho, London, in 1854, he marked the homes of the dead on a map.'],
       ['강연자', 'The deaths were clustered around one public pump on Broad Street.'],
       ['강연자', 'He blamed the water from that pump and had its handle removed.'],
-      ['학생', 'Did blocking the pump really reduce the number of patients?'],
+      ['정우', 'Did blocking the pump really reduce the number of patients?'],
       ['강연자', 'The outbreak was already falling, so we can’t be sure of the effect. But his judgment was right.'],
       ['강연자', 'Finding the cause of disease with maps and data is often called a starting point of epidemiology.'],
       ['강연자', 'In the summer of 1858, the Thames smelled so bad that it was called the Great Stink.'],
@@ -353,7 +353,7 @@ export default {
       ['강연자', 'Around the same time, Paris was also rebuilt with wide streets and sewers.'],
       ['강연자', 'In the 1880s, Robert Koch of Germany identified the germ that causes cholera.'],
       ['강연자', 'It became clear that the cause was germs in water, not bad air.'],
-      ['학생', 'So what is the difference between water supply and sewers?'],
+      ['정우', 'So what is the difference between water supply and sewers?'],
       ['강연자', 'Water supply pipes bring clean water to homes. Sewers carry used water away.'],
       ['강연자', 'By separating the two and filtering and cleaning the water, cities became much safer.'],
       ['강연자', 'When we turn on a tap and wash our hands today, we stand on this long history.'],
@@ -365,7 +365,7 @@ export default {
 
   'tk4-hanyang': {
     title: 'The Story of the Hanyang City Wall',
-    names: { 해설: 'Narrator', 강연자: 'Lecturer', 학생: 'Student' },
+    names: { 해설: 'Narrator', 강연자: 'Lecturer', 정우: 'Jungwoo' },
     outro: [
       'Why did Joseon make Hanyang its capital and build the wall along the mountain ridges?',
       'How can we look at the modern changes that tore down parts of the wall and gates?',
@@ -382,7 +382,7 @@ export default {
       ['강연자', 'The wall follows the ridges of the four mountains and runs about eighteen kilometers around.'],
       ['강연자', 'The wall had four large gates and four small gates.'],
       ['강연자', 'The great gates were Heunginjimun to the east, Donuimun to the west, Sungnyemun to the south, Sukjeongmun to the north.'],
-      ['학생', 'What do the in, ui, and ye in the gate names mean?'],
+      ['정우', 'What do the in, ui, and ye in the gate names mean?'],
       ['강연자', 'They come from in, ui, ye, and ji, the virtues that Confucianism valued.'],
       ['강연자', 'In means kindness, ui means rightness, and ye means courtesy. Even the gates carried the nation’s ideals.'],
       ['강연자', 'A big bell hung in the bell pavilion on Jongno to tell when to open and close the gates.'],
@@ -391,7 +391,7 @@ export default {
       ['강연자', 'After it was first built under King Taejo, it was rebuilt several times, under King Sejong, King Sukjong, and others.'],
       ['강연자', 'Each period shaped stones differently, so the stones show which period they came from.'],
       ['강연자', 'Under King Yeongjo, there was a big project called juncheon to dig out the mud in the stream.'],
-      ['학생', 'But now the wall is broken in many places.'],
+      ['정우', 'But now the wall is broken in many places.'],
       ['강연자', 'In modern times, parts of the wall and gates were torn down to make roads and tram lines.'],
       ['강연자', 'Donuimun was torn down during the Japanese colonial period and no longer exists.'],
       ['강연자', 'Today, broken sections have been repaired and joined, and there is a trail along the wall.'],
