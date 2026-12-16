@@ -1,4 +1,4 @@
-// PiBrain용 묶음 일괄 만들기: 이야기마다 <out>/<id>.zip — script.json(한글) + script.en.json(영어) + img/*.jpg(240x180)
+// PiBrain용 묶음 일괄 만들기: 이야기마다 <out>/<id>.zip — script.json(한글) + script.en.json(영어) + img/<인물 id>.jpg(240x180)
 // 그림은 앱 화면(3D 장면)을 Playwright로 열어 찍음. 앱 코드는 고치지 않음.
 //
 // 쓰는 법(저장소 루트에서, 다른 창에서 python3 -m http.server 8765 를 켜 둔 상태):
@@ -62,8 +62,9 @@ async function storyEnOf(meta, ko) {
   return en ? { ...ko, ...en, cast: ko.cast, lang: 'en' } : null;
 }
 
-// 대본: 인물마다 목소리·빠르기·색(앱이 쓰는 값 그대로), 문장마다 보일 글(text)·읽을 글(say)·띄울 그림(img)
-function scriptOf(story, meta, imgOf) {
+// 대본: 인물마다 목소리·빠르기·색(앱이 쓰는 값 그대로), 문장마다 보일 글(text)·읽을 글(say)
+// 그림은 대본에 적지 않음: img/<인물 id>.jpg, 해설·제목·마무리 질문·그림 없는 인물은 img/해설.jpg
+function scriptOf(story, meta) {
   const en = story.lang === 'en';
   const langSpeed = en ? (meta.age === 'teen' ? EN_SPEED_TEEN : EN_SPEED) : 1;
   const cast = structuredClone(story.cast || {});
@@ -102,9 +103,7 @@ function scriptOf(story, meta, imgOf) {
     screen: { w: W, h: H, img: [W, PIC_H] },
     lines: lines.map((l) => {
       const text = shown(l.text);
-      // 그림: 인물 대사는 그 인물이 앞으로 나온 스냅샷, 해설·제목·마무리 질문은 전체 장면
-      const img = (!l.kind && imgOf[l.who]) || 'img/scene.jpg';
-      return { who: l.who, text, ...(text !== l.text.trim() ? { say: l.text.trim() } : {}), img, ...(l.kind ? { kind: l.kind } : {}) };
+      return { who: l.who, text, ...(text !== l.text.trim() ? { say: l.text.trim() } : {}), ...(l.kind ? { kind: l.kind } : {}) };
     }),
   };
 }
@@ -190,21 +189,20 @@ async function make(p, meta) {
   await openStory(p, meta);
   const named = await p.evaluate(() => [...document.querySelectorAll('#scene .item')].map((n) => n.dataset.name).filter(Boolean));
   const speakers = new Set(story.lines.map(([w]) => w));
-  const entries = [{ name: `${story.id}/img/scene.jpg`, data: await shootOk(p, meta, null) }];
-  const imgOf = {};
-  let k = 0;
+  // 그림 이름 = 인물 id(대본의 who). 해설 = 전체 장면
+  const entries = [{ name: `${story.id}/img/${NARRATOR}.jpg`, data: await shootOk(p, meta, null) }];
+  const shot = new Set();
   for (const who of named) {
-    if (!speakers.has(who) || who === NARRATOR || imgOf[who]) continue;
-    const f = `img/who-${String(++k).padStart(2, '0')}.jpg`;
-    entries.push({ name: `${story.id}/${f}`, data: await shootOk(p, meta, who) });
-    imgOf[who] = f;
+    if (!speakers.has(who) || who === NARRATOR || shot.has(who) || /[\\/]/.test(who)) continue;
+    entries.push({ name: `${story.id}/img/${who}.jpg`, data: await shootOk(p, meta, who) });
+    shot.add(who);
   }
   // 한 묶음에 한글 대본(script.json)과 영어 대본(script.en.json), 그림은 함께 씀
   const json = (o) => Buffer.from(`${JSON.stringify(o, null, 2)}\n`);
   const en = await storyEnOf(meta, story);
   entries.unshift(
-    { name: `${story.id}/script.json`, data: json(scriptOf(story, meta, imgOf)) },
-    ...(en ? [{ name: `${story.id}/script.en.json`, data: json(scriptOf(en, meta, imgOf)) }] : []),
+    { name: `${story.id}/script.json`, data: json(scriptOf(story, meta)) },
+    ...(en ? [{ name: `${story.id}/script.en.json`, data: json(scriptOf(en, meta)) }] : []),
   );
   const file = path.join(OUT, `${story.id}.zip`);
   fs.writeFileSync(`${file}.part`, zip(entries));
