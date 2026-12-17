@@ -43,6 +43,7 @@
     <p id="engine" class="engine" aria-live="polite">음성 엔진 불러오는 중</p>
     <button id="s3dBtn" class="home-btn s3d-btn" aria-pressed="false" title="3D 장면" aria-label="3D 장면" data-i18n-title="scene3d" data-i18n-aria="scene3d">3D</button>
     <button id="theaterBtn" class="home-btn theater-btn" title="극장 모드" aria-label="극장 모드" data-i18n-title="theater" data-i18n-aria="theater">🎬</button>
+    <button id="videoBtn" class="home-btn video-btn" title="영상(MP4)으로 저장" aria-label="영상(MP4)으로 저장" data-i18n-title="video" data-i18n-aria="video" hidden>MP4</button>
     <button id="langBtn" class="ai-badge lang-btn" aria-pressed="false" data-i18n="langBtn" data-i18n-title="langTitle">A English</button>
     <button id="aboutBtn" class="ai-badge" aria-haspopup="dialog" data-i18n="ai" data-i18n-title="aiTitle">🤖 AI 목소리</button>
   </header>
@@ -160,6 +161,16 @@
     <div id="thStage" class="th-stage"></div>
     <p id="thSub" class="th-sub"></p>
   </section>
+
+  <!-- 영상(MP4) 만드는 중 -->
+  <div id="vidBox" class="vid-box" role="dialog" aria-modal="true" aria-labelledby="vidMsg" hidden>
+    <div class="vid-card">
+      <p id="vidMsg" class="vid-msg" aria-live="polite"></p>
+      <progress id="vidBar" class="vid-bar" max="1" value="0"></progress>
+      <p id="vidNote" class="vid-note"></p>
+      <button id="vidCancel" class="vid-cancel" data-i18n="videoCancel">그만두기</button>
+    </div>
+  </div>
 
   <nav class="transport" aria-label="재생 조작" data-i18n-aria="controls">
     <button id="prevBtn" class="tbtn" aria-label="이전 문장" data-i18n-aria="prevLine">◀◀</button>

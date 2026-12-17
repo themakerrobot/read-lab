@@ -3,6 +3,7 @@ import { INDEX } from './stories/index.js';
 import { createBGM } from './bgm.js';
 import { createSFX, sfxOf } from './sfx.js';
 import { createScene3D } from './scene3d.js';
+import { videoSupported, makeVideo } from './video.js';
 const HAS_EN = INDEX.some((s) => s.en);
 // 청소년 영어 원고가 하나라도 있으면 영문 모드에서도 어린이/청소년을 고를 수 있음
 const HAS_TEEN_EN = INDEX.some((s) => s.en && s.age === 'teen');
@@ -82,7 +83,7 @@ const DEFAULT_OUTRO_EN = ['Did you like the story?', 'What part did you like bes
 // 화면 글자. 영문 모드에서는 모두 영어로(index.html 의 data-i18n* 속성 + 아래 t()).
 const UI = {
   ko: {
-    shelf: '📚 이야기 목록', kids: '어린이', teens: '청소년', app: 'Read Lab', toCover: '처음 표지로', theater: '극장 모드', theaterExit: '극장 모드 끝내기', scene3d: '3D 장면', ai: '🤖 AI 목소리', aiTitle: 'AI 목소리 안내',
+    shelf: '📚 이야기 목록', kids: '어린이', teens: '청소년', app: 'Read Lab', toCover: '처음 표지로', theater: '극장 모드', theaterExit: '극장 모드 끝내기', video: '영상(MP4)으로 저장', videoVoice: (n, m) => `목소리 만드는 중 ${n}/${m}`, videoSound: '소리 섞는 중', videoFrames: (p) => `영상 만드는 중 ${p}%`, videoCancel: '그만두기', videoDone: '영상을 저장했어요', videoNeed: '이야기를 열고 AI 목소리가 준비되면 만들 수 있어요', videoNeed3d: '3D 장면이 켜져 있어야 영상을 만들 수 있어요', videoFail: (m) => `영상을 만들지 못했어요 (${m})`, videoNote: '한 번 만들어 두면 볼 때는 목소리 합성이 없어요. 화면을 켜 둔 채 기다려 주세요.', scene3d: '3D 장면', ai: '🤖 AI 목소리', aiTitle: 'AI 목소리 안내',
     langBtn: 'A English', langTitle: '영어로 바꾸기', coverLang: 'A 영어로 듣기',
     open: '📖 책 펼치기', close: '닫기', playlist: '재생목록', plPlay: '▶ 목록 재생', plClear: '비우기',
     plEmpty: '이야기 옆 ＋를 누르면 여기에 담겨요.', plAddShown: '아래 목록 모두 담기', choose: '이야기 고르기',
@@ -110,7 +111,7 @@ const UI = {
     libMore: (n) => `모두 보기 · ${n}권`, libLess: '접기', libBooks: (n) => `${n}권`, libJump: '모음 바로 가기', bgm: '배경음악', sfx: '효과음·자연 소리',
   },
   en: {
-    shelf: '📚 Stories', kids: 'Kids', teens: 'Teens', app: 'Read Lab', toCover: 'Back to the cover', theater: 'Theater mode', theaterExit: 'Exit theater mode', scene3d: '3D scene', ai: '🤖 AI Voice', aiTitle: 'About the AI voice',
+    shelf: '📚 Stories', kids: 'Kids', teens: 'Teens', app: 'Read Lab', toCover: 'Back to the cover', theater: 'Theater mode', theaterExit: 'Exit theater mode', video: 'Save as video (MP4)', videoVoice: (n, m) => `Making voices ${n}/${m}`, videoSound: 'Mixing sound', videoFrames: (p) => `Making the video ${p}%`, videoCancel: 'Cancel', videoDone: 'Video saved', videoNeed: 'Open a story and wait for the AI voice to be ready', videoNeed3d: 'Turn on the 3D scene to make a video', videoFail: (m) => `Could not make the video (${m})`, videoNote: 'Once saved, watching it needs no voice making. Keep the screen on while it works.', scene3d: '3D scene', ai: '🤖 AI Voice', aiTitle: 'About the AI voice',
     langBtn: '가 한국어', langTitle: 'Switch to Korean', coverLang: '가 한국어로 듣기',
     open: '📖 Open the Book', close: 'Close', playlist: 'Playlist', plPlay: '▶ Play list', plClear: 'Clear',
     plEmpty: 'Tap ＋ next to a story to add it here.', plAddShown: 'Add all stories below', choose: 'Choose a story',
@@ -875,6 +876,91 @@ window.addEventListener('deviceorientation', (e) => {
   depth.tilt = { x: clamp((e.gamma - tiltBase.g) / 20), y: clamp((e.beta - tiltBase.b) / 20) };
   depthWake();
 });
+
+/* ---------- 영상(MP4)으로 저장: 3D 장면·자막·목소리를 이 기기 안에서 MP4로 ---------- */
+let making = null;
+$('videoBtn').hidden = !videoSupported();
+$('videoBtn').onclick = () => saveVideo();
+$('vidCancel').onclick = () => { if (making) making.cancel = true; };
+const fileName = (s) => s.replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 80) || 'story';
+async function saveVideo() {
+  if (making) return;
+  if (!story || !ready) { el.hint.textContent = t('videoNeed'); return; }
+  if (!scene3d.active) { el.hint.textContent = t('videoNeed3d'); return; }
+  const title = story.title;
+  // PC 크롬·엣지: 누르자마자 저장할 곳을 고름(다 만든 뒤에는 누른 효력이 끝나 창을 못 띄움). 없으면 내려받기로
+  let handle = null;
+  if (window.showSaveFilePicker) {
+    try { handle = await window.showSaveFilePicker({ suggestedName: `${fileName(title)}.mp4`, types: [{ description: 'MP4', accept: { 'video/mp4': ['.mp4'] } }] }); }
+    catch (e) { if (e.name === 'AbortError') return; handle = null; }
+  }
+  if (making || story?.title !== title) return;
+  pause();
+  const job = (making = { cancel: false });
+  const box = $('vidBox');
+  const show = (msg, v) => { $('vidMsg').textContent = msg; $('vidBar').value = v; };
+  $('vidNote').textContent = t('videoNote');
+  show(t('videoVoice', 0, seq.length), 0);
+  box.hidden = false;
+  $('vidCancel').focus();
+  // 화면이 꺼지면 만들기가 멈추므로 켜 둠(지원하는 브라우저만)
+  let lock = null;
+  try { lock = await navigator.wakeLock?.request('screen'); } catch (_) { /* unsupported */ }
+  let prevFx = null;
+  const lines = seq.map((l, i) => {
+    const talk = l.who !== NARRATOR && !l.ask && !story.image;
+    let fx = null;
+    if (sfx.enabled && !story.poem) {
+      const m = sfxOf(l.text, story.lang === 'en' ? 'en' : 'ko');
+      if (m && !(prevFx && prevFx.name === m.name && prevFx.i === i - 1)) {
+        fx = { name: m.name, frac: lettersOf(l.text.slice(0, m.at)) / Math.max(1, lettersOf(l.text)) };
+        prevFx = { name: m.name, i };
+      }
+    }
+    return {
+      text: shown(l.text), title: !!l.title, name: l.who === NARRATOR || l.title ? '' : nameOf(l.who), color: colorOf(l.who) || '#6b5b45',
+      fig: talk ? figureOf(l.who) : null, weather: weatherAt[i] || null,
+      tod: !story.image && story.scene?.bg !== 'night' ? timeAt[i] || null : null, sfx: fx, rate: ageOf(castOf(l.who)).pitch,
+      gapMs: l.q ? THINK_MS : GAP_MS + (seq[i + 1]?.stanza ? (story.prose ? PARA_MS : STANZA_MS) : 0),
+    };
+  });
+  try {
+    const blob = await makeVideo({
+      title, sub: authorOf(story) ? `${srcLabel(story.source)} · ${authorOf(story)}` : srcLabel(story.source),
+      lines, synth: (i) => audioFor(i), srcRate: tts.sampleRate, scene: scene3d,
+      stars: story.scene?.bg === 'night', reduce: reduceMotion(),
+      makeSfx: sfx.enabled ? (get) => createSFX(get) : null,
+      isCancelled: () => job.cancel,
+      onProgress: (kind, n, m) => {
+        if (kind === 'voice') show(t('videoVoice', n, m), (n / m) * 0.6);
+        else if (kind === 'sound') show(t('videoSound'), 0.6);
+        else show(t('videoFrames', Math.floor((n / m) * 100)), 0.6 + (n / m) * 0.4);
+      },
+    });
+    if (handle) {
+      const w = await handle.createWritable();
+      await w.write(blob);
+      await w.close();
+    } else {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `${fileName(title)}.mp4`;
+      document.body.append(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    }
+    el.hint.textContent = t('videoDone');
+    console.info(`[video] ${title} ${(blob.size / 1048576).toFixed(1)}MB`);
+  } catch (e) {
+    if (!job.cancel) { console.error(e); el.hint.textContent = t('videoFail', e.message); }
+    else el.hint.textContent = '';
+  } finally {
+    making = null;
+    box.hidden = true;
+    lock?.release?.().catch?.(() => {});
+  }
+}
 
 /* ---------- 극장 모드: 그림을 크게, 글은 자막 한 줄로 ---------- */
 // 그림(#scene)을 극장 화면으로 옮겨 쓰고(인물 들썩임·말풍선·날씨가 그대로 따라옴), 끝내면 제자리로 돌려놓고 쪽을 다시 나눔
@@ -1839,6 +1925,7 @@ el.steps.onchange = () => {
   else { cancelPending(); warmup(idx); }
 };
 document.addEventListener('keydown', (e) => {
+  if (making) return; // 영상 만드는 중에는 재생 키 무시
   if (theater && e.code === 'Escape') { e.preventDefault(); setTheater(false); return; }
   if (!cover.hidden || !library.hidden) return; // 표지·책장이 떠 있으면 재생 키 무시
   if (e.code === 'Escape') closeShelf();
