@@ -361,7 +361,8 @@ export function createScene3D() {
   }
   function layout() {
     const { renderer, camera, host, figs } = cur;
-    const w = host.clientWidth, h = host.clientHeight;
+    // 영상 만들기 중이면 화면 크기 대신 영상 크기로
+    const w = cur.rec ? cur.rec.w : host.clientWidth, h = cur.rec ? cur.rec.h : host.clientHeight;
     if (!w || !h) return;
     renderer.setSize(w, h, false);
     const portrait = w / h < 1.3;
@@ -424,7 +425,7 @@ export function createScene3D() {
 
   function applyQuality() {
     const { renderer, scene } = cur;
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, PIXELS[quality]));
+    renderer.setPixelRatio(cur.rec ? 1 : Math.min(window.devicePixelRatio || 1, PIXELS[quality]));
     const shadows = quality < 2;
     if (renderer.shadowMap.enabled !== shadows) {
       renderer.shadowMap.enabled = shadows;
@@ -435,14 +436,20 @@ export function createScene3D() {
   }
 
   function frame(now) {
-    if (!cur) return;
+    if (!cur || cur.rec) return;
     cur.raf = requestAnimationFrame(frame);
+    draw(now, false);
+  }
+  // 한 장면 그리기. rec: 영상 만들기(받은 시각대로, 건너뛰지 않고 그림)
+  function draw(now, rec) {
     if (cur.relayout) { cur.relayout = false; layout(); }
-    const live = cur.isPlaying() || now - cur.poke < 4000;
+    const live = rec || cur.isPlaying() || now - cur.poke < 4000;
     // 쉴 때도 몸 돌리기(좌우 뒤집기)는 끝까지 마침: 도중에 멈추면 종잇장처럼 얇게 남음
     const turning = cur.figs.some((f) => Math.abs(f.face - f.flip) > 0.01 || f.moving);
-    if (!live && !cur.dirty && !turning) { cur.lastT = now; return; }
-    if (now - cur.last < 33 && !cur.dirty) return; // 30fps
+    if (!rec) {
+      if (!live && !cur.dirty && !turning) { cur.lastT = now; return; }
+      if (now - cur.last < 33 && !cur.dirty) return; // 30fps
+    }
     const dt = Math.min(0.1, (now - (cur.lastT || now)) / 1000);
     cur.last = cur.lastT = now;
     cur.dirty = Math.max(0, cur.dirty - 1);
@@ -468,7 +475,7 @@ export function createScene3D() {
     camera.lookAt(cur.look.x, 1.8, -8);
     if (!calm) cur.world.tick?.(t);
     for (const c of cur.critters) c.tick(t, camera, calm);
-    const rect = cur.host.getBoundingClientRect();
+    const rect = cur.rec ? { height: cur.rec.h } : cur.host.getBoundingClientRect();
     const v = new T.Vector3();
     for (const f of figs) {
       const amp = calm ? 0 : Number(f.el.style.getPropertyValue('--amp') || 0);
@@ -494,6 +501,7 @@ export function createScene3D() {
       const sx = (v.x + 1) / 2, sb = (v.y + 1) / 2;
       v.set(f.x, y + s * f.top, f.z).project(camera);
       const top = (v.y + 1) / 2;
+      f.scr = { x: sx, b: sb, top };
       const hpx = (top - sb) * rect.height;
       f.el.style.left = `${(sx * 100).toFixed(2)}%`;
       f.el.style.bottom = `${(sb * 100).toFixed(2)}%`;
@@ -508,7 +516,7 @@ export function createScene3D() {
     }
     cur.renderer.render(cur.scene, camera);
     // 느린 기기: 이어서 그린 간격이 1.5초 넘게 평균 55ms(약 18fps)보다 길면 품질을 한 단계 내림
-    if (live && !document.hidden && cur.prevDraw && now - cur.prevDraw < 500) {
+    if (!rec && live && !document.hidden && cur.prevDraw && now - cur.prevDraw < 500) {
       cur.slow = cur.slow == null ? now - cur.prevDraw : cur.slow * 0.93 + (now - cur.prevDraw) * 0.07;
       if (++cur.samples > 45 && cur.slow > 55 && quality < PIXELS.length - 1) { quality++; applyQuality(); }
     }
@@ -651,6 +659,32 @@ export function createScene3D() {
       return true;
     },
     unmount() { token++; dispose(); },
+    // 영상 만들기: 화면 크기와 상관없이 w×h로, 실제 시계 대신 받은 시각(ms)으로 한 장면씩 그림
+    record(w, h) {
+      if (!cur) return null;
+      cancelAnimationFrame(cur.raf);
+      cur.rec = { w, h };
+      cur.renderer.setPixelRatio(1);
+      cur.lastT = null;
+      cur.snap = true;
+      layout();
+      return cur.renderer.domElement;
+    },
+    // 한 장면을 그리고 인물마다 화면 자리(0~1, 아래에서부터)를 돌려줌
+    step(ms) {
+      if (!cur?.rec) return null;
+      draw(ms, true);
+      return cur.figs.map((f) => ({ el: f.el, x: f.scr?.x ?? 0.5, b: f.scr?.b ?? 0, top: f.scr?.top ?? 0.5 }));
+    },
+    stopRecord() {
+      if (!cur?.rec) return;
+      cur.rec = null;
+      applyQuality();
+      cur.snap = true;
+      cur.lastT = null;
+      cur.poke = performance.now();
+      cur.raf = requestAnimationFrame(frame);
+    },
     // 재생 상태가 바뀌거나 마우스가 움직이면 잠시 움직임을 이어 감
     poke() { if (cur) cur.poke = performance.now(); },
   };

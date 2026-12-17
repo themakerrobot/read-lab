@@ -1,0 +1,350 @@
+// 영상(MP4) 만들기: 지금 연 이야기를 3D 장면 그대로(걷기·말할 때 들썩임·카메라 다가감) 자막·이름 말풍선·날씨와 함께
+// 그리고, AI 목소리와 효과음을 섞어 이 기기 안에서 MP4로 만듦(서버로 보내지 않음).
+// - 그림: scene3d 를 1/24초씩 넘기며 1280×720 으로 그림 → 자막 등을 덧그림 → WebCodecs VideoEncoder(H.264, 안 되면 VP9·AV1)
+// - 소리: 문장 소리를 OfflineAudioContext 에 차례로 놓고(나이 음높이는 재생 속도로) 효과음을 그 낱말 자리에 더함
+//         → AudioEncoder(AAC, 안 되면 Opus)
+// - 묶기: mp4-muxer 5.2.1(MIT, vendor/mp4-muxer)
+// 만든 뒤에는 MP4만 보면 되므로 다시 볼 때 목소리 합성·3D 그리기가 없음.
+
+const W = 1280, H = 720, FPS = 24, RATE = 48000;
+const LEAD = 0.8; // 처음 쉼(초)
+const TAIL = 1.6; // 끝 쉼
+const FADE = 0.6; // 처음·끝 어둡게
+const ENV_FPS = 40; // 소리 크기 흐름(초당)
+const VBR = 2_500_000, ABR = 96_000;
+const FONT_T = "'Jua', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif";
+const FONT_B = "'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif";
+
+export function videoSupported() {
+  return typeof VideoEncoder === 'function' && typeof AudioEncoder === 'function' && typeof VideoFrame === 'function'
+    && typeof AudioData === 'function' && typeof OfflineAudioContext === 'function';
+}
+
+let muxerP = null;
+function loadMuxer() {
+  if (window.Mp4Muxer) return Promise.resolve(window.Mp4Muxer);
+  muxerP ||= new Promise((ok, no) => {
+    const s = document.createElement('script');
+    s.src = new URL('./vendor/mp4-muxer/mp4-muxer.min.js', import.meta.url).href;
+    s.onload = () => (window.Mp4Muxer ? ok(window.Mp4Muxer) : no(new Error('mp4-muxer')));
+    s.onerror = () => { muxerP = null; no(new Error('mp4-muxer')); };
+    document.head.append(s);
+  });
+  return muxerP;
+}
+async function pickVideo() {
+  const list = [['avc1.640028', 'avc'], ['avc1.4d0028', 'avc'], ['avc1.42001f', 'avc'], ['vp09.00.31.08', 'vp9'], ['av01.0.05M.08', 'av1']];
+  for (const [codec, kind] of list) {
+    const cfg = { codec, width: W, height: H, bitrate: VBR, framerate: FPS, ...(kind === 'avc' ? { avc: { format: 'avc' } } : {}) };
+    try { if ((await VideoEncoder.isConfigSupported(cfg)).supported) return { cfg, kind }; } catch (_) { /* next */ }
+  }
+  return null;
+}
+async function pickAudio() {
+  for (const [codec, kind] of [['mp4a.40.2', 'aac'], ['opus', 'opus']]) {
+    const cfg = { codec, sampleRate: RATE, numberOfChannels: 1, bitrate: ABR };
+    try { if ((await AudioEncoder.isConfigSupported(cfg)).supported) return { cfg, kind }; } catch (_) { /* next */ }
+  }
+  return null;
+}
+
+// 소리 크기 흐름: 1/40초마다 RMS, 가장 큰 값을 1로(앱의 들썩임과 같은 계산)
+function envelopeOf(pcm, sr) {
+  const step = Math.max(1, Math.round(sr / ENV_FPS));
+  const env = new Float32Array(Math.ceil(pcm.length / step));
+  let max = 0;
+  for (let f = 0; f < env.length; f++) {
+    const a = f * step, b = Math.min(pcm.length, a + step);
+    let sum = 0;
+    for (let k = a; k < b; k++) sum += pcm[k] * pcm[k];
+    env[f] = Math.sqrt(sum / Math.max(1, b - a));
+    if (env[f] > max) max = env[f];
+  }
+  if (max > 0) for (let f = 0; f < env.length; f++) env[f] /= max;
+  return env;
+}
+// 낱말마다 읽는 때(합성 시각): 소리가 나는 구간을 글자 수(문장부호 뒤 쉼 몫 포함)로 나눔
+function wordTimes(text, s0, s1) {
+  const words = [];
+  for (const m of text.matchAll(/\S+/g)) {
+    const w = (m[0].match(/[\p{L}\p{N}]/gu) || []).length;
+    const pause = /[,，、;:][”’"')]*$/.test(m[0]) ? 2 : /[.?!…][”’"')]*$/.test(m[0]) ? 3 : 0;
+    words.push({ s: m[0], w, pause, t: 0 });
+  }
+  const total = words.reduce((a, x, k) => a + x.w + (k < words.length - 1 ? x.pause : 0), 0) || 1;
+  let cum = 0;
+  for (const x of words) { x.t = s0 + (cum / total) * (s1 - s0); cum += x.w + x.pause; }
+  return words;
+}
+const tick = () => new Promise((r) => setTimeout(r, 0));
+const mixWhite = (hex, k) => {
+  const n = parseInt(hex.slice(1), 16);
+  const c = [n >> 16, (n >> 8) & 255, n & 255].map((v) => Math.round(v * k + 255 * (1 - k)));
+  return `rgb(${c.join(',')})`;
+};
+function rrect(g, x, y, w, h, r) {
+  g.beginPath();
+  g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r);
+  g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath();
+}
+
+// 날씨 알갱이(앱의 CSS 날씨와 비슷한 모양·빠르기). 시각 t로 자리가 정해져 영상마다 같게 나옴
+function makeWeather() {
+  let seed = 7;
+  const R = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  const mk = (n) => Array.from({ length: n }, () => ({ x: R(), y: R(), d: R() * 10, s: 0.75 + R() * 0.6, k: R() }));
+  const P = { rain: mk(46), snow: mk(34), leaves: mk(10), petals: mk(16), fireflies: mk(14), stars: mk(18) };
+  return function draw(g, kind, t) {
+    const ps = P[kind];
+    if (!ps) return;
+    g.save();
+    for (const p of ps) {
+      if (kind === 'rain') {
+        const dur = 0.7 * p.s, u = ((t + p.d) / dur) % 1;
+        const x = p.x * W - 14 * u * 1.3, y = -0.15 * H + u * 1.3 * H;
+        g.strokeStyle = 'rgba(200,215,255,0.55)'; g.lineWidth = 2;
+        g.beginPath(); g.moveTo(x, y); g.lineTo(x - 3, y + 26 * p.s); g.stroke();
+      } else if (kind === 'snow' || kind === 'petals' || kind === 'leaves') {
+        const dur = (kind === 'snow' ? 9 : kind === 'petals' ? 9 : 10) * p.s, u = ((t + p.d) / dur) % 1;
+        const x = p.x * W + Math.sin((t + p.d) * 1.3 + p.k * 6) * 30, y = -0.1 * H + u * 1.2 * H;
+        if (kind === 'snow') { g.fillStyle = 'rgba(255,255,255,0.9)'; g.beginPath(); g.arc(x, y, 3 + 4 * p.s, 0, 7); g.fill(); }
+        else if (kind === 'petals') {
+          g.save(); g.translate(x, y); g.rotate((t + p.d) * 1.5); g.fillStyle = 'rgba(255,183,205,0.9)';
+          g.beginPath(); g.ellipse(0, 0, 9 * p.s, 5 * p.s, 0, 0, 7); g.fill(); g.restore();
+        } else {
+          g.save(); g.translate(x, y); g.rotate(((t + p.d) / 4) * Math.PI * 2);
+          g.font = `${Math.round(30 * p.s)}px sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle';
+          g.fillText(p.k < 0.5 ? '🍂' : '🍁', 0, 0); g.restore();
+        }
+      } else if (kind === 'fireflies' || kind === 'stars') {
+        const a = 0.25 + 0.75 * (0.5 + 0.5 * Math.sin(((t + p.d) / (kind === 'stars' ? 3 : 2.2)) * Math.PI * 2));
+        const x = p.x * W + (kind === 'fireflies' ? Math.sin((t + p.d) * 0.5) * 18 : 0);
+        const y = (kind === 'stars' ? p.y * 0.45 : 0.35 + p.y * 0.6) * H + (kind === 'fireflies' ? Math.cos((t + p.d) * 0.4) * 14 : 0);
+        const r = kind === 'stars' ? 2 + 1.5 * p.s : 3 + 2 * p.s;
+        g.globalAlpha = a;
+        g.shadowColor = kind === 'stars' ? '#fff' : '#ffe96a'; g.shadowBlur = 12;
+        g.fillStyle = kind === 'stars' ? '#fffbe6' : '#fff27a';
+        g.beginPath(); g.arc(x, y, r, 0, 7); g.fill();
+        g.shadowBlur = 0; g.globalAlpha = 1;
+      }
+    }
+    g.restore();
+  };
+}
+
+// 자막 줄 나누기(낱말 단위, 한 낱말이 너무 길면 글자 단위)
+function wrapWords(g, words, maxW) {
+  const lines = [[]];
+  let w = 0;
+  const space = g.measureText(' ').width;
+  for (let i = 0; i < words.length; i++) {
+    const ww = g.measureText(words[i].s).width;
+    if (w > 0 && w + space + ww > maxW) { lines.push([]); w = 0; }
+    lines[lines.length - 1].push({ i, ww });
+    w += (w > 0 ? space : 0) + ww;
+  }
+  return lines;
+}
+
+/**
+ * o: {
+ *   title, sub(출처·지은이), lines: [{ text, title, name, color, fig, weather, tod, sfx:{name,frac}|null, gapMs, rate }],
+ *   synth(i) → Promise<Float32Array>, srcRate, scene(scene3d), stars, reduce, makeSfx(getCtx)|null,
+ *   onProgress(kind, n, total), isCancelled()
+ * } → Promise<Blob>
+ */
+export async function makeVideo(o) {
+  const stop = () => { if (o.isCancelled()) throw new Error('cancel'); };
+  const [Mux, vPick, aPick] = await Promise.all([loadMuxer(), pickVideo(), pickAudio()]);
+  if (!vPick || !aPick) throw new Error('no codec');
+  const L = o.lines;
+
+  // 1) 목소리: 문장마다 합성(앱의 합성 캐시를 그대로 씀)
+  const pcms = [];
+  for (let i = 0; i < L.length; i++) {
+    stop();
+    o.onProgress('voice', i, L.length);
+    pcms.push(await o.synth(i));
+  }
+  stop();
+  o.onProgress('sound', 0, 1);
+
+  // 2) 시간표: 문장마다 시작 시각, 소리 길이, 소리 크기 흐름, 낱말 시각
+  const plan = [];
+  let t = LEAD;
+  L.forEach((l, i) => {
+    const pcm = pcms[i];
+    const len = pcm.length / o.srcRate; // 합성 시각 길이
+    const env = envelopeOf(pcm, o.srcRate);
+    let v0 = 0, v1 = env.length - 1;
+    while (v0 < v1 && env[v0] < 0.08) v0++;
+    while (v1 > v0 && env[v1] < 0.08) v1--;
+    const s0 = v0 / ENV_FPS, s1 = (v1 + 1) / ENV_FPS;
+    plan.push({ t0: t, len, dur: len / l.rate, env, s0, s1, words: wordTimes(l.text, s0, s1) });
+    t += len / l.rate + (i < L.length - 1 ? l.gapMs / 1000 : 0);
+  });
+  const total = t + TAIL;
+
+  // 3) 소리 섞기
+  const oc = new OfflineAudioContext(1, Math.ceil(total * RATE), RATE);
+  plan.forEach((p, i) => {
+    const buf = oc.createBuffer(1, pcms[i].length, o.srcRate);
+    buf.copyToChannel(pcms[i], 0);
+    const src = oc.createBufferSource();
+    src.buffer = buf;
+    src.playbackRate.value = L[i].rate;
+    src.connect(oc.destination);
+    src.start(p.t0);
+  });
+  if (o.makeSfx) {
+    try {
+      const fx = o.makeSfx(() => oc);
+      plan.forEach((p, i) => { const s = L[i].sfx; if (s) fx.play(s.name, p.t0 + (p.s0 + s.frac * (p.s1 - p.s0)) / L[i].rate); });
+    } catch (e) { console.warn('[video] 효과음을 넣지 못했습니다', e); }
+  }
+  const track = (await oc.startRendering()).getChannelData(0);
+  for (let k = 0; k < track.length; k++) { const a = Math.abs(track[k]); if (a > 0.9) track[k] = Math.sign(track[k]) * (0.9 + 0.1 * Math.tanh((a - 0.9) / 0.1)); }
+  stop();
+
+  // 4) 인코더
+  const target = new Mux.ArrayBufferTarget();
+  const muxer = new Mux.Muxer({
+    target, video: { codec: vPick.kind, width: W, height: H }, audio: { codec: aPick.kind, numberOfChannels: 1, sampleRate: RATE },
+    fastStart: 'in-memory', firstTimestampBehavior: 'offset',
+  });
+  let encErr = null;
+  const venc = new VideoEncoder({ output: (c, m) => muxer.addVideoChunk(c, m), error: (e) => { encErr = e; } });
+  venc.configure(vPick.cfg);
+  const aenc = new AudioEncoder({ output: (c, m) => muxer.addAudioChunk(c, m), error: (e) => { encErr = e; } });
+  aenc.configure(aPick.cfg);
+  for (let a0 = 0; a0 < track.length; a0 += RATE) {
+    const chunk = track.slice(a0, Math.min(track.length, a0 + RATE));
+    const ad = new AudioData({ format: 'f32', sampleRate: RATE, numberOfFrames: chunk.length, numberOfChannels: 1, timestamp: Math.round((a0 / RATE) * 1e6), data: chunk });
+    aenc.encode(ad);
+    ad.close();
+  }
+
+  // 5) 그림: 3D를 1/24초씩 넘기며 그리고 덧그림
+  const cvs = document.createElement('canvas');
+  cvs.width = W; cvs.height = H;
+  const g = cvs.getContext('2d');
+  const all = [o.title, o.sub || '', ...L.map((l) => `${l.name} ${l.text}`)].join(' ');
+  try { await Promise.all([document.fonts.load(`36px ${FONT_B}`, all), document.fonts.load(`700 36px ${FONT_B}`, all), document.fonts.load(`36px ${FONT_T}`, all)]); } catch (_) { /* 기본 글꼴 */ }
+  const weather = makeWeather();
+  const figs = [...new Set(L.map((l) => l.fig).filter(Boolean))];
+  const gl = o.scene.record(W, H);
+  if (!gl) throw new Error('no 3d');
+  const base = performance.now();
+  const frames = Math.ceil(total * FPS);
+  let li = 0;
+  try {
+    for (let k = 0; k < frames; k++) {
+      if (encErr) throw encErr;
+      if (k % 6 === 0) { stop(); o.onProgress('frames', k, frames); await tick(); }
+      const tt = k / FPS;
+      while (li + 1 < plan.length && tt >= plan[li + 1].t0) li++;
+      const p = plan[li], l = L[li];
+      const st = (tt - p.t0) * l.rate; // 합성 시각
+      const speaking = st >= 0 && st <= p.len;
+      const amp = speaking && !o.reduce ? (p.env[Math.min(p.env.length - 1, Math.floor(st * ENV_FPS))] || 0) ** 0.7 : 0;
+      const talkFig = speaking ? l.fig : null;
+      for (const f of figs) {
+        if (f === talkFig) { f.classList.add('talk'); f.style.setProperty('--amp', amp.toFixed(3)); }
+        else { f.classList.remove('talk'); f.style.removeProperty('--amp'); }
+      }
+      const pos = o.scene.step(base + tt * 1000) || [];
+      g.globalCompositeOperation = 'source-over';
+      g.drawImage(gl, 0, 0, W, H);
+      // 때: 밤·저녁 덧칠(앱의 CSS와 같은 색, 곱하기)
+      if (l.tod === 'night' || l.tod === 'dusk') {
+        const gr = g.createLinearGradient(0, 0, 0, H);
+        if (l.tod === 'night') { gr.addColorStop(0, 'rgb(52,66,140)'); gr.addColorStop(1, 'rgb(84,100,168)'); }
+        else { gr.addColorStop(0, 'rgba(214,92,44,0.32)'); gr.addColorStop(1, 'rgba(120,52,92,0.26)'); }
+        g.globalCompositeOperation = 'multiply';
+        g.fillStyle = gr; g.fillRect(0, 0, W, H);
+        g.globalCompositeOperation = 'source-over';
+      }
+      if (o.stars) weather(g, 'stars', tt);
+      if (l.weather && !o.reduce) weather(g, l.weather, tt);
+      // 이름 말풍선: 말하는 인물 머리 위
+      const fp = talkFig && pos.find((q) => q.el === talkFig);
+      if (fp && l.name) {
+        g.font = `34px ${FONT_T}`;
+        const tw = g.measureText(l.name).width, bw = tw + 36, bh = 52;
+        const sc = 1 + amp * 0.08;
+        const cx = Math.max(bw / 2 + 8, Math.min(W - bw / 2 - 8, fp.x * W));
+        const by = Math.max(bh + 12, (1 - fp.top) * H - 12);
+        g.save();
+        g.translate(cx, by); g.scale(sc, sc);
+        g.shadowColor = 'rgba(0,0,0,0.18)'; g.shadowBlur = 10; g.shadowOffsetY = 3;
+        g.fillStyle = 'rgba(255,253,248,0.95)';
+        rrect(g, -bw / 2, -bh, bw, bh, 18); g.fill();
+        g.shadowColor = 'transparent';
+        g.beginPath(); g.moveTo(-9, -1); g.lineTo(9, -1); g.lineTo(0, 10); g.closePath(); g.fill();
+        g.fillStyle = l.color; g.textAlign = 'center'; g.textBaseline = 'middle';
+        g.fillText(l.name, 0, -bh / 2 + 2);
+        g.restore();
+      }
+      if (l.title) {
+        // 제목 화면
+        g.fillStyle = 'rgba(0,0,0,0.35)'; g.fillRect(0, 0, W, H);
+        g.textAlign = 'center'; g.textBaseline = 'middle';
+        g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 16;
+        let fs = 84;
+        g.font = `${fs}px ${FONT_T}`;
+        while (g.measureText(o.title).width > W - 160 && fs > 40) { fs -= 4; g.font = `${fs}px ${FONT_T}`; }
+        g.fillStyle = '#fffdf8'; g.fillText(o.title, W / 2, H / 2 - 20);
+        if (o.sub) { g.font = `32px ${FONT_T}`; g.fillStyle = 'rgba(255,253,248,0.85)'; g.fillText(o.sub, W / 2, H / 2 + 58); }
+        g.shadowBlur = 0; g.shadowColor = 'transparent';
+      } else {
+        // 자막: 아래 띠, 이름은 인물 색, 읽는 낱말은 노랗게
+        let fs = 40;
+        g.font = `500 ${fs}px ${FONT_B}`;
+        let rows = wrapWords(g, p.words, W - 200);
+        while (rows.length > 3 && fs > 28) { fs -= 3; g.font = `500 ${fs}px ${FONT_B}`; rows = wrapWords(g, p.words, W - 200); }
+        const lh = fs * 1.42, nameH = l.name ? 42 : 0;
+        const boxH = rows.length * lh + nameH + 44;
+        const gr = g.createLinearGradient(0, H - boxH - 60, 0, H);
+        gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(0.35, 'rgba(0,0,0,0.5)'); gr.addColorStop(1, 'rgba(0,0,0,0.72)');
+        g.fillStyle = gr; g.fillRect(0, H - boxH - 60, W, boxH + 60);
+        let y = H - boxH + 14;
+        g.textBaseline = 'top'; g.textAlign = 'center';
+        if (l.name) { g.font = `36px ${FONT_T}`; g.fillStyle = mixWhite(l.color, 0.55); g.fillText(l.name, W / 2, y); y += nameH; }
+        let cw = -1;
+        if (speaking) for (let w = 0; w < p.words.length && p.words[w].t <= st; w++) cw = w;
+        g.font = `500 ${fs}px ${FONT_B}`;
+        g.textAlign = 'left';
+        g.shadowColor = 'rgba(0,0,0,0.6)'; g.shadowBlur = 6;
+        const space = g.measureText(' ').width;
+        for (const row of rows) {
+          const rw = row.reduce((a, c, n) => a + c.ww + (n ? space : 0), 0);
+          let x = (W - rw) / 2;
+          for (const c of row) {
+            g.fillStyle = c.i === cw ? '#ffd24a' : '#fffdf8';
+            g.fillText(p.words[c.i].s, x, y);
+            x += c.ww + space;
+          }
+          y += lh;
+        }
+        g.shadowBlur = 0; g.shadowColor = 'transparent';
+      }
+      // 처음·끝 어둡게
+      const fade = Math.max(0, 1 - tt / FADE, 1 - (total - tt) / FADE);
+      if (fade > 0) { g.fillStyle = `rgba(0,0,0,${Math.min(1, fade).toFixed(3)})`; g.fillRect(0, 0, W, H); }
+      const vf = new VideoFrame(cvs, { timestamp: Math.round((k * 1e6) / FPS), duration: Math.round(1e6 / FPS) });
+      venc.encode(vf, { keyFrame: k % (FPS * 2) === 0 });
+      vf.close();
+      while (venc.encodeQueueSize > 6) await new Promise((r) => setTimeout(r, 4));
+    }
+    o.onProgress('frames', frames, frames);
+    await venc.flush();
+    await aenc.flush();
+    if (encErr) throw encErr;
+    muxer.finalize();
+    return new Blob([target.buffer], { type: 'video/mp4' });
+  } finally {
+    for (const f of figs) { f.classList.remove('talk'); f.style.removeProperty('--amp'); }
+    o.scene.stopRecord();
+    for (const e of [venc, aenc]) { try { if (e.state !== 'closed') e.close(); } catch (_) { /* closed */ } }
+  }
+}
