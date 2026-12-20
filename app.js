@@ -606,7 +606,7 @@ const FIGURES = [
   [['🐘'], /코끼리/], [['🦒'], /기린/], [['🦔'], /고슴도치/], [['🦌'], /사슴|노루|순록/], [['🐧'], /펭귄/], [['🦫'], /비버/], [['🐪', '🐫'], /낙타/],
   [['🦝'], /너구리/],
   [['👴'], /할아버지|영감|노인|훈장/], [['👵'], /할머니|노파|할멈/], [['🤴'], /왕자/], [['👸'], /공주|왕비|여왕|왕후/],
-  [['👑', '🤴'], /임금|왕$|왕님|황제|대왕/], [['👶'], /아기$/], [['👦'], /소년|아들|도령|꼬마|총각|오빠|형$|동생/],
+  [['🫅', '🤴'], /임금|왕$|왕님|황제|대왕/], [['👶'], /아기$/], [['👦'], /소년|아들|도령|꼬마|총각|오빠|형$|동생/],
   [['👧'], /소녀|딸|누나|언니|아가씨/], [['👩'], /엄마|어머니|아내|부인|아주머니|여인/],
   [['👨', '🧔'], /아빠|아버지|남편|아저씨|농부|나무꾼|어부|상인/], [['🧙', '🧙‍♀️'], /마법사|마녀/], [['🧚'], /요정/], [['👹'], /도깨비/],
   [['☀️', '🌞'], /해님|^해$|태양/], [['🌙'], /달님|^달$/], [['🌬️'], /바람/], [['☁️'], /구름/], [['⭐', '🌟'], /별님|^별$/],
@@ -796,8 +796,9 @@ function buildWeather() {
   });
   weatherAt.base = items.map((e) => ITEM_WEATHER[e]).find(Boolean) || null;
   let tod = null;
-  timeAt = seq.map(({ text }) => {
-    const k = timeOf(text);
+  // 때는 해설 문장만 봄: 대사 속 "밤에 집을 지켜", "저녁 먹자"는 장면의 때가 아님
+  timeAt = seq.map(({ who, text }) => {
+    const k = who === NARRATOR ? timeOf(text) : null;
     if (k) tod = k === 'day' ? null : k;
     return tod;
   });
@@ -1306,6 +1307,7 @@ function mount3d() {
       const mine = items.find((n) => !claimed.has(n) && hit[0].includes(n.dataset.e));
       if (mine) { claimed.add(mine); mine.dataset.name = name; continue; }
       if (!hit[0].some((e) => used.has(e))) addExtra(name, hit[0][0]);
+      else if (hit[0][0] === '🫅' && !used.has('🫅')) addExtra(name, '🫅'); // 왕자(🤴)가 이미 서 있어도 임금은 따로
       else if (ALL_PEOPLE.has(hit[0][0])) { const alt = peopleOf(story.cast[name]).find((e) => !used.has(e)); if (alt) addExtra(name, alt); }
       continue; // 같은 동물은 하나만
     }

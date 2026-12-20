@@ -235,6 +235,9 @@ export async function makeVideo(o) {
   const gl = o.scene.record(W, H);
   if (!gl) throw new Error('no 3d');
   const base = performance.now();
+  // 밤·저녁 덧칠 세기(0~1): 앱의 CSS처럼 1.6초에 걸쳐 바뀜
+  const tint = { night: L[0].tod === 'night' ? 1 : 0, dusk: L[0].tod === 'dusk' ? 1 : 0 };
+  const TINT_STEP = 1 / (1.6 * FPS);
   const frames = Math.ceil(total * FPS);
   let li = 0;
   try {
@@ -255,13 +258,18 @@ export async function makeVideo(o) {
       const pos = o.scene.step(base + tt * 1000) || [];
       g.globalCompositeOperation = 'source-over';
       g.drawImage(gl, 0, 0, W, H);
-      // 때: 밤·저녁 덧칠(앱의 CSS와 같은 색, 곱하기)
-      if (l.tod === 'night' || l.tod === 'dusk') {
+      // 때: 밤·저녁 덧칠(앱의 CSS와 같은 색, 곱하기). 갑자기 어두워지지 않게 서서히
+      for (const kind of ['night', 'dusk']) {
+        const goal = l.tod === kind ? 1 : 0;
+        tint[kind] += Math.max(-TINT_STEP, Math.min(TINT_STEP, goal - tint[kind]));
+        if (tint[kind] <= 0.001) continue;
         const gr = g.createLinearGradient(0, 0, 0, H);
-        if (l.tod === 'night') { gr.addColorStop(0, 'rgb(52,66,140)'); gr.addColorStop(1, 'rgb(84,100,168)'); }
+        if (kind === 'night') { gr.addColorStop(0, 'rgb(52,66,140)'); gr.addColorStop(1, 'rgb(84,100,168)'); }
         else { gr.addColorStop(0, 'rgba(214,92,44,0.32)'); gr.addColorStop(1, 'rgba(120,52,92,0.26)'); }
         g.globalCompositeOperation = 'multiply';
+        g.globalAlpha = tint[kind];
         g.fillStyle = gr; g.fillRect(0, 0, W, H);
+        g.globalAlpha = 1;
         g.globalCompositeOperation = 'source-over';
       }
       if (o.stars) weather(g, 'stars', tt);
