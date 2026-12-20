@@ -26,7 +26,7 @@
 | 이야기 본문 `stories/*.js` | Pages | 열 때 그 파일 하나만 받음 |
 | 글꼴 `vendor/fonts/` (`Noto Sans KR`, `Jua`) | Pages | `unicode-range` 조각, 쓰인 글자 조각만 받음 |
 | 배경 그림 `art/bg/*.svg` | Pages | 배경 8종 × 10장, 모두 약 450KB. 연 이야기에서 보는 쪽의 그림(장당 2~6KB)만 받음 |
-| 인물 3D 그림 `art/emoji/*.webp` | Pages | Fluent Emoji 3D(MIT), 이야기·등장인물 표·배경 생물에 쓰인 652장 약 3MB. 연 이야기의 인물 2~4장(장당 약 4KB)만 받음 |
+| 인물 3D 그림 `art/emoji/*.webp` | Pages | Fluent Emoji 3D(MIT), 이야기·등장인물 표·배경 생물에 쓰인 653장 약 3MB. 연 이야기의 인물 2~4장(장당 약 4KB)만 받음 |
 | 배경음악 `bgm.js` | Pages | 음원 파일 없음. Web Audio로 직접 연주(약 15KB 코드) |
 | 효과음·자연 소리 `sfx.js` | Pages | 음원 파일 없음. Web Audio로 직접 합성(약 13KB 코드) |
 | three.js 0.187.0 (3D 장면) | jsDelivr 먼저 → 실패 시 `vendor/three/` | 약 2.1MB. 이야기를 처음 열 때 받음(3D를 끄면 안 받음) |
