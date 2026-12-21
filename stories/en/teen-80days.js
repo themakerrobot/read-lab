@@ -9,6 +9,10 @@ export default {
       'Why do you think the author paired the precise Fogg with the talkative Passepartout?',
       'When do you feel that the world has become smaller these days?',
     ],
+    quiz: [
+      { q: 'Passepartout had been a circus ‘acrobat’. What is an ‘acrobat’?', c: ['a soldier who guards a palace', 'a cook in a large house', 'a clerk at a bank', 'a performer who does jumps and balancing tricks'], a: 3 },
+      { q: 'Why did Fogg fire his old servant?', c: ['The shaving water was two degrees too cold.', 'He came to work twenty-nine minutes late.', 'He stole money from the Bank of England.', 'He left the gas lamp burning.'], a: 0 },
+    ],
     lines: [
       ['해설', 'In 1872, a gentleman named Phileas Fogg lived at No. 7, Savile Row, London.'],
       ['해설', 'He was rich, but nobody knew how he had made his money.'],
@@ -51,6 +55,10 @@ export default {
       'How does Passepartout’s chatter make the story more tense?',
       'Have you ever judged someone by their looks and later changed your mind?',
     ],
+    quiz: [
+      { q: '“What a strange coincidence!” What does ‘coincidence’ mean?', c: ['a promise made between friends', 'two things happening together by chance', 'a plan made in secret', 'a long trip by sea'], a: 1 },
+      { q: 'Why could Fix not arrest Fogg in Suez?', c: ['He did not know what Fogg looked like.', 'Fogg had already left for London.', 'He had no arrest warrant yet.', 'Passepartout hid the passport.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Fogg made a bet to go around the world in eighty days and left London with Passepartout.'],
       ['해설', 'On October 9th, a thin man was walking up and down the docks of Suez in Egypt.'],
@@ -92,6 +100,10 @@ export default {
       'What does Passepartout’s trouble at the temple say about respecting the customs of other cultures?',
       'Why is it important to learn the rules of a place before you travel there?',
     ],
+    quiz: [
+      { q: 'A ‘procession’ with torches was coming closer. What is a ‘procession’?', c: ['a sudden attack in the night', 'a line of people moving forward slowly', 'a market full of noisy sellers', 'a small hut in the woods'], a: 1 },
+      { q: 'How much did Fogg pay for the elephant Kiouni?', c: ['twenty thousand pounds', 'two hundred pounds', 'two thousand pounds', 'fifty-five thousand pounds'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Detective Fix suspected Fogg of being the bank thief and followed him to Bombay.'],
       ['해설', 'Passepartout had entered a sacred temple with his shoes on. There, it was a serious insult.'],
@@ -131,6 +143,10 @@ export default {
       'Fogg valued time so much, so why did he risk losing a day to save Aouda?',
       'How should we read the way European novels of the 1870s described other cultures?',
       'Have you ever had to put a person before your rules or plans?',
+    ],
+    quiz: [
+      { q: '“I still have twelve hours to spare.” What does ‘spare’ mean here?', c: ['lost and gone forever', 'wasted on sightseeing', 'owed to someone else', 'extra, not yet needed'], a: 3 },
+      { q: 'What did Fogg give the guide at Allahabad?', c: ['the elephant Kiouni', 'two thousand pounds in bail', 'his own watch', 'a ticket to Hong Kong'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, when the railway ended, Fogg and his group bought an elephant and crossed the forests of India.'],
@@ -174,6 +190,10 @@ export default {
       'What effect does it have that Fogg never looks rushed, even after missing the ship?',
       'When your mistake caused trouble for someone else, how did you try to fix it?',
     ],
+    quiz: [
+      { q: '“He is not the kind of man to abandon us.” What does ‘abandon’ mean?', c: ['help someone in trouble', 'follow someone closely', 'pay someone well', 'leave someone behind for good'], a: 3 },
+      { q: 'Why was the Carnatic already gone when Fogg reached the dock?', c: ['A storm sank it before it sailed.', 'Fix had bought every cabin on it.', 'It left early, and Passepartout never told him.', 'Fogg chose to wait for Aouda’s relative.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Fogg’s group saved Aouda, went through a court in Calcutta, and boarded a ship to Hong Kong.'],
       ['해설', 'On the ship, Aouda slowly opened her heart to Fogg’s cool but polite kindness.'],
@@ -214,6 +234,10 @@ export default {
       'Was Fix being honest when he said he would help Fogg now, or was it another calculation?',
       'Why is it fun that a falling human pyramid becomes the moment of reunion?',
       'Have you ever met someone or found a chance again in an unexpected place?',
+    ],
+    quiz: [
+      { q: 'Passepartout saw a poster for an acrobat ‘troupe’. What is a ‘troupe’?', c: ['a small boat for the harbor', 'a group of performers who travel together', 'a crowd at an election', 'a band of soldiers'], a: 1 },
+      { q: 'Why did Fix now want to get Fogg to England quickly?', c: ['He wanted to marry Aouda.', 'Passepartout paid him to help.', 'The warrant only works on British land.', 'He wanted to return to Hong Kong.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Passepartout fell for Fix’s trick and sailed alone, and Fogg hired a small boat.'],
@@ -256,6 +280,10 @@ export default {
       'What does Fogg’s wish to stand up to Colonel Proctor’s rudeness show about him?',
       'When you must choose between going fast and going safely, what guides your choice?',
     ],
+    quiz: [
+      { q: 'The group was caught in a ‘brawl’. What is a ‘brawl’?', c: ['a quiet talk', 'a fast train', 'a rough, noisy fight', 'a long speech'], a: 2 },
+      { q: 'Why did the train stop for more than three hours on the plains?', c: ['Thousands of buffalo were crossing the tracks.', 'The bridge ahead was shaking.', 'Colonel Proctor wanted a duel.', 'Snow had covered the tracks.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, the group came together again in Yokohama and crossed the Pacific to San Francisco.'],
       ['해설', 'In a San Francisco square, an election rally was in full swing. Two groups of supporters shouted at each other.'],
@@ -295,6 +323,10 @@ export default {
       'How is the Fogg who chose to save Passepartout over his bet different from the Fogg at the start?',
       'If this scene shows only one side’s view of the Native Americans, what might their side of the story be?',
       'When someone accepted a loss to help you, how did you feel?',
+    ],
+    quiz: [
+      { q: 'Mudge had a ‘sledge’ with sails. What is a ‘sledge’?', c: ['a boat for crossing rivers', 'a horse cart with four wheels', 'a small steam engine', 'a vehicle that slides over snow'], a: 3 },
+      { q: 'What did Fogg do when Passepartout was taken by the attackers?', c: ['He took the next train to New York.', 'He went after him with thirty soldiers.', 'He sent Fix to find him alone.', 'He waited at the station for news.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, the train barely crossed a falling bridge, and Fogg was about to duel Colonel Proctor.'],
@@ -336,6 +368,10 @@ export default {
       'When the misunderstanding cleared, Fogg punched Fix. How does this change the way we see this calm man?',
       'If you were treated unfairly because of a misunderstanding, how did you handle your feelings?',
     ],
+    quiz: [
+      { q: 'Captain Speedy shouted, “This is piracy!” What does ‘piracy’ mean?', c: ['robbing or seizing a ship at sea', 'fishing in deep water', 'building a new ship', 'trading goods at a port'], a: 0 },
+      { q: 'Why was Fix wrong to arrest Fogg in Liverpool?', c: ['Fogg was not on British land.', 'The real thief had been caught three days earlier.', 'Fix had the wrong passport.', 'The warrant was for Passepartout.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, the group rescued Passepartout and reached New York, but missed the Liverpool ship by forty-five minutes.'],
       ['해설', 'The ship Fogg found was the Henrietta, a cargo ship going to Bordeaux in France. Its captain was Speedy.'],
@@ -376,6 +412,10 @@ export default {
       'What was the greatest thing Fogg gained from this journey: the bet money, or something else?',
       'Which earlier scenes prepare us for the twist where a single date changes the ending?',
       'Right now, which do I need more: a precise plan, or an unexpected meeting?',
+    ],
+    quiz: [
+      { q: '“Just as the pendulum swung for the last time…” What is a ‘pendulum’?', c: ['the door of a club', 'a page in a minister’s book', 'a cab driver’s whip', 'the swinging weight of a clock'], a: 3 },
+      { q: 'When Fogg said he could no longer give Aouda a comfortable life, what did she tell him?', c: ['She would return to India.', 'She would look for her relative.', 'She wanted to be his wife.', 'She wanted him to pay her back.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Fogg was wrongly arrested in Liverpool and reached London five minutes late.'],

@@ -9,6 +9,10 @@ export default {
       'How did society change after writing appeared, and who held its power first?',
       'Which of your own writings would you like someone to read a thousand years from now?',
     ],
+    quiz: [
+      { q: 'What does ‘deciphered’ mean?', c: ['worked out the meaning of', 'carved into wet clay', 'forgot for a long time', 'copied by hand'], a: 0 },
+      { q: 'What was new about the Phoenician way of writing?', c: ['They used one sign for each word.', 'They used one sign for each sound.', 'They carved signs on turtle shells.', 'They added letters for vowels.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Today’s talk is about how people first invented writing.'],
       ['강연자', 'Humans have spoken for hundreds of thousands of years, but we have written for only about five thousand.'],
@@ -50,6 +54,10 @@ export default {
       'How does a design that puts the rules of sound into the shapes of letters help learners?',
       'When you make something, what principles could you build in to help the people who use it?',
     ],
+    quiz: [
+      { q: 'What is a ‘syllable’?', c: ['a short line added to a letter', 'a dot that stands for heaven', 'a page in an old book', 'one unit of sound in a word'], a: 3 },
+      { q: 'Why did four of the first letters fall out of use?', c: ['The sounds of the language changed.', 'The king banned them.', 'They were too hard to write.', 'Chinese characters replaced them.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Today we look at the design behind Hangeul, the Korean alphabet.'],
       ['강연자', 'Hangeul is a rare writing system whose maker and design principles were recorded in a book.'],
@@ -89,6 +97,10 @@ export default {
       'How is woodblock printing different from printing with movable type?',
       'Why did metal type in Goryeo and in Europe lead to such different results?',
       'How do I use today’s tools that spread information quickly?',
+    ],
+    quiz: [
+      { q: '“They poured melted metal into molds.” What are ‘molds’?', c: ['thin wooden boards for carving', 'hollow shapes that liquid is poured into', 'machines that press paper', 'jars for storing ink'], a: 1 },
+      { q: 'Why was a woodblock less useful than movable type?', c: ['It broke when baked in a fire.', 'It needed oil-based ink.', 'It could print only pictures.', 'It worked for only one book.'], a: 3 },
     ],
     lines: [
       ['해설', 'Today’s talk is about the history of printing, the art of making books.'],
@@ -131,6 +143,10 @@ export default {
       'What were the good and bad points of trade in which many merchants passed goods along like a relay race?',
       'What road did one thing I use today take to reach my hands?',
     ],
+    quiz: [
+      { q: 'What are ‘bandits’?', c: ['traders who lead camels', 'robbers who attack travelers', 'monks who travel far', 'guards who protect cities'], a: 1 },
+      { q: 'Which way did papermaking spread along these routes?', c: ['from west to east', 'from India to China', 'from Rome to Silla', 'from east to west'], a: 3 },
+    ],
     lines: [
       ['해설', 'Today we follow the Silk Road, the old routes that linked East and West.'],
       ['강연자', 'The Silk Road was not a single road. It was many roads, tangled like a spider’s web.'],
@@ -170,6 +186,10 @@ export default {
       'What crossed the Atlantic in both directions during the Columbian Exchange?',
       'What changes when we call the same event a discovery, an encounter, or an invasion?',
       'Which foods on my table came from across the sea, and what are their stories?',
+    ],
+    quiz: [
+      { q: 'What are ‘plantations’?', c: ['ships that carry goods', 'mines where silver is dug', 'markets that sell spices', 'large farms worked by many laborers'], a: 3 },
+      { q: 'Why did native peoples suffer terribly from smallpox and measles?', c: ['They had never faced these diseases.', 'They ate too many potatoes.', 'They had no horses or cattle.', 'They lived too far from the sea.'], a: 0 },
     ],
     lines: [
       ['해설', 'Today we look at the Age of Exploration, which began in the late fifteenth century.'],
@@ -211,6 +231,10 @@ export default {
       'How is the fear that machines will take our jobs the same now as it was then, and how is it different?',
       'Is there anything I used today that was not made in a factory?',
     ],
+    quiz: [
+      { q: '“workers smashed them” What does ‘smashed’ mean?', c: ['fixed carefully', 'bought cheaply', 'broke into pieces', 'turned on'], a: 2 },
+      { q: 'What did the Factory Act of 1833 do?', c: ['It stopped mills hiring children under nine.', 'It opened the first public railway.', 'It gave money to factory owners.', 'It moved factories away from rivers.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Today’s talk is about the Industrial Revolution, which changed the world.'],
       ['강연자', 'In the late eighteenth century, the way things were made in Britain began to change greatly.'],
@@ -250,6 +274,10 @@ export default {
       'What methods did the abolition movement use to change public opinion?',
       'How can we judge, in terms of justice, the decision to pay only the slave owners?',
       'How can I find out whose labor made the things I buy?',
+    ],
+    quiz: [
+      { q: 'What is a ‘boycott’?', c: ['a ship that carries sugar', 'refusing to buy something as a protest', 'a law passed by Parliament', 'a drawing of a crowded ship'], a: 1 },
+      { q: 'How did Thomas Clarkson help the movement?', c: ['He gathered evidence from sailors and doctors.', 'He wrote a book about being enslaved.', 'He brought bills into Parliament.', 'He led an uprising in Haiti.'], a: 0 },
     ],
     lines: [
       ['해설', 'Today we hear the story of the people who worked to end slavery.'],
@@ -291,6 +319,10 @@ export default {
       'As the right to vote expanded step by step, what drove those changes?',
       'What is needed so that everyone’s voice is heard in my school or group?',
     ],
+    quiz: [
+      { q: '“without the consent of Parliament” What does ‘consent’ mean?', c: ['strong anger', 'permission or agreement', 'a written diary', 'a secret vote'], a: 1 },
+      { q: 'Who could vote in ancient Athens?', c: ['all adults living there', 'only women and foreigners', 'only adult male citizens', 'only kings and nobles'], a: 2 },
+    ],
     lines: [
       ['해설', 'Today we follow the long road that democracy has traveled.'],
       ['강연자', 'The word democracy comes from Greek and means rule by the people.'],
@@ -331,6 +363,10 @@ export default {
       'What were people trying to protect by keeping a government going outside the country for twenty-seven years?',
       'Have I ever tried to keep to my principles even in a difficult situation?',
     ],
+    quiz: [
+      { q: '“lost its sovereignty to Japan” What does ‘sovereignty’ mean?', c: ['a large and strong army', 'a famous capital city', 'the power of a country to rule itself', 'a written history book'], a: 2 },
+      { q: 'When did the Provisional Government have to leave Shanghai?', c: ['right after it was founded in 1919', 'after Yun Bong-gil’s attack in 1932', 'after it declared war in 1941', 'after liberation in 1945'], a: 1 },
+    ],
     lines: [
       ['해설', 'Today we look at the path of the Provisional Government of the Republic of Korea, focusing on the facts.'],
       ['강연자', 'In 1910, the Korean Empire lost its sovereignty to Japan.'],
@@ -370,6 +406,10 @@ export default {
       'What does World Heritage protect, and what does the Memory of the World protect?',
       'Why did people come to believe that all of humanity should protect one country’s heritage?',
       'What in my neighborhood would I most like to leave to the next generation?',
+    ],
+    quiz: [
+      { q: 'What does ‘intangible’ mean?', c: ['very old and grand', 'not able to be touched', 'made of stone', 'found under water'], a: 1 },
+      { q: 'What does a country promise when its heritage is put on the list?', c: ['to open it to more tourists', 'to move it to higher ground', 'to give it to another country', 'to take care of that heritage'], a: 3 },
     ],
     lines: [
       ['해설', 'Today we talk about what World Heritage protects, and why.'],

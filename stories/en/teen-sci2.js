@@ -9,6 +9,10 @@ export default {
       'How does the running track example make the backward motion of planets easy to understand?',
       'What courage and evidence do we need to disagree with an idea everyone has believed for a long time?',
     ],
+    quiz: [
+      { q: 'Copernicus hesitated for years before publishing. What does ‘hesitated’ mean?', c: ['worked very quickly', 'traveled far away', 'felt very proud', 'waited because he was unsure'], a: 3 },
+      { q: 'In Copernicus’s system, why did Mars seem to go backward?', c: ['Mars really turned around in its orbit.', 'The Earth passed Mars, so it only looked that way.', 'The Sun pulled Mars backward.', 'Mars stopped moving for a while.'], a: 1 },
+    ],
     lines: [
       ['해설', 'In 1543, an astronomy book came out in Nuremberg, Germany.'],
       ['해설', 'It was On the Revolutions of the Heavenly Spheres, by Nicolaus Copernicus, a Polish churchman and astronomer.'],
@@ -51,6 +55,10 @@ export default {
       'How does drawing an ellipse with two pins and a string make the first law easy to see?',
       'Have you ever had to admit that the data was right and your idea was wrong?',
     ],
+    quiz: [
+      { q: '“That is a very precious attitude in science.” What does ‘precious’ mean?', c: ['very strange', 'very valuable', 'very dangerous', 'very common'], a: 1 },
+      { q: 'According to Kepler’s second law, when does a planet move fastest?', c: ['When it is far from the Sun.', 'When it passes the Earth.', 'It always moves at the same speed.', 'When it is near the Sun.'], a: 3 },
+    ],
     lines: [
       ['해설', 'In 1600, the German mathematician Johannes Kepler went to a place near Prague.'],
       ['해설', 'He went there to work with the Danish astronomer Tycho Brahe.'],
@@ -92,6 +100,10 @@ export default {
       'Why is weighing in water more accurate than measuring the water that spills over?',
       'Why is it important to tell a fun anecdote apart from a proven fact?',
     ],
+    quiz: [
+      { q: 'The teacher says the bath story is a legend. What is a ‘legend’?', c: ['a record written by an eyewitness', 'a law proved by experiment', 'a list of a king’s orders', 'a story passed down that may not be true'], a: 3 },
+      { q: 'In the balance test in water, what shows that silver was mixed into the crown?', c: ['The gold side rises.', 'Both sides sink together.', 'The crown side rises.', 'The water turns cloudy.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In the third century BC, a scholar named Archimedes lived in Syracuse, a city on the island of Sicily.'],
       ['해설', 'In his work On Floating Bodies, he carefully studied the force on objects floating in water.'],
@@ -131,6 +143,10 @@ export default {
       'How did learning that lightning is electricity change people’s lives?',
       'Why did Franklin tie a dry silk ribbon at the end he held?',
       'When we hear about dangerous experiments, what should we learn, and what should we never copy?',
+    ],
+    quiz: [
+      { q: '“A small spark jumped.” What is a ‘spark’?', c: ['a loud roll of thunder', 'a drop of rain', 'a tiny flash of fire or light', 'a thin metal wire'], a: 2 },
+      { q: 'According to the teacher, how did electricity reach the key?', c: ['It came slowly down the wet string.', 'Lightning struck the kite directly.', 'It came from a Leyden jar in his pocket.', 'It came up from the wet ground.'], a: 0 },
     ],
     lines: [
       ['해설', 'In the mid-eighteenth century, electricity experiments were very popular in Europe and America.'],
@@ -172,6 +188,10 @@ export default {
       'Faraday thought by drawing lines of force instead of formulas. What was good about that way of thinking?',
       'A man without much schooling became a great scientist. What does that mean for us today?',
     ],
+    quiz: [
+      { q: 'Faraday spun a copper disk and made a steady current. What does ‘steady’ mean?', c: ['very weak and faint', 'changing direction often', 'continuing without stopping', 'dangerously strong'], a: 2 },
+      { q: 'How does wireless phone charging work, according to the teacher?', c: ['Changing magnetism in the pad makes current in the phone.', 'A hidden wire in the pad touches the battery.', 'Light from the pad shines into the phone.', 'Heat from the pad turns into electricity.'], a: 0 },
+    ],
     lines: [
       ['해설', 'In 1820, Oersted in Denmark saw a compass needle move next to a wire carrying electric current.'],
       ['해설', 'Electricity could make magnetism. So many people wondered whether magnetism could make electricity.'],
@@ -212,6 +232,10 @@ export default {
       'What did the sealed vessel show before it was opened and after it was opened?',
       'A great scientist was executed during a revolution. What does this make you think about science and society?',
     ],
+    quiz: [
+      { q: 'Lavoisier sealed the glass vessel tightly. What does ‘sealed’ mean?', c: ['painted brightly', 'broke open', 'closed so nothing can get in or out', 'filled with water'], a: 2 },
+      { q: 'According to Lavoisier, why does wood get lighter when it burns?', c: ['Phlogiston escapes from it.', 'Its oxygen turns into ash.', 'Fire destroys part of its mass.', 'It makes gases that go into the air.'], a: 3 },
+    ],
     lines: [
       ['해설', 'In eighteenth-century Paris, there lived a chemist named Antoine Lavoisier.'],
       ['해설', 'In every experiment, he carefully weighed his materials on precise scales.'],
@@ -250,6 +274,10 @@ export default {
       'Why did Humboldt see nature as one connected web, not as separate pieces?',
       'A drawing of a mountain with plants written on it. What does it show better than words?',
       'Exploration and colonial rule were tied together then. How should we read the records of that time today?',
+    ],
+    quiz: [
+      { q: 'Humboldt criticized the exploitation of Indigenous people. What does ‘exploitation’ mean?', c: ['studying people carefully', 'teaching people new skills', 'using people unfairly for profit', 'guiding people on a journey'], a: 2 },
+      { q: 'What did Humboldt notice as he climbed Chimborazo?', c: ['The air grew warmer near the top.', 'The same plants grew everywhere.', 'He reached the very top.', 'The plants changed with height.'], a: 3 },
     ],
     lines: [
       ['해설', 'In 1799, the German scholar Alexander von Humboldt set sail with the French botanist Bonpland.'],
@@ -291,6 +319,10 @@ export default {
       'If a pendulum is four times longer, its period doubles. How could you check this?',
       'One person starts an idea, and the next person finishes it. What does this mean in science?',
     ],
+    quiz: [
+      { q: 'Huygens got a patent for his clock. What is a ‘patent’?', c: ['a book about science', 'an official right to own an invention', 'a kind of clock spring', 'a prize for teachers'], a: 1 },
+      { q: 'If a pendulum is made four times longer, what happens to its period?', c: ['It doubles.', 'It becomes four times longer.', 'It stays the same.', 'It becomes half as long.'], a: 0 },
+    ],
     lines: [
       ['해설', 'In 1656, the Dutch scientist Christiaan Huygens designed a clock driven by a pendulum.'],
       ['해설', 'In this story, a teacher tells Jungwoo about Huygens’s clock and his book.'],
@@ -331,6 +363,10 @@ export default {
       'What role did the black cardboard around the tube play in the experiment?',
       'People did not know the dangers of a new technology at first. What can we learn from that?',
     ],
+    quiz: [
+      { q: 'The screen began to shine faintly. What does ‘faintly’ mean?', c: ['weakly and hard to see', 'brightly and clearly', 'in many colors', 'with a loud noise'], a: 0 },
+      { q: 'Why do people today cover other parts of the body with a lead apron?', c: ['X-rays make the picture blurry.', 'X-rays can damage cells.', 'Lead makes the X-rays stronger.', 'The body must stay warm.'], a: 1 },
+    ],
     lines: [
       ['해설', 'In November 1895, Wilhelm Röntgen, a physicist at the University of Würzburg in Germany, was testing a cathode ray tube.'],
       ['선생님', 'A cathode ray tube is a glass tube with almost no air inside. A high voltage is put across its two ends.'],
@@ -369,6 +405,10 @@ export default {
       'The speed of light is the same for everyone. Why did this rule change our common sense about time?',
       'How does the light clock thought experiment show time dilation without any lab equipment?',
       'A patent office clerk changed physics. What does that make you think about study, work, and dreams?',
+    ],
+    quiz: [
+      { q: 'Brownian motion is the jiggling of tiny grains in water. What does ‘jiggling’ mean?', c: ['sinking slowly to the bottom', 'growing larger over time', 'shaking with small quick movements', 'melting into the water'], a: 2 },
+      { q: 'Why can muons reach the ground before they disappear?', c: ['They are much heavier than light.', 'Satellites push them toward the Earth.', 'They last for many years.', 'They fly near light speed, so their time slows.'], a: 3 },
     ],
     lines: [
       ['해설', 'In 1905, Albert Einstein, a clerk at the patent office in Bern, Switzerland, published one paper after another.'],

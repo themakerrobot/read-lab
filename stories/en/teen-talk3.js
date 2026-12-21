@@ -10,6 +10,10 @@ export default {
       'Why can paper or numbers in a record work as money?',
       'When I spend money, what promises am I trusting?',
     ],
+    quiz: [
+      { q: 'What is ‘barter’?', c: ['paying with a card', 'making coins from metal', 'trading goods directly without money', 'saving money in a bank'], a: 2 },
+      { q: 'Why did people turn to metal for money?', c: ['It was lighter than shells or cloth.', 'It could be grown in fields.', 'It was given free by the king.', 'It lasts long and is easy to divide.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Today’s lecture is about something we use every day: money.'],
       ['해설', 'When and why did money appear? Let’s listen to the lecturer.'],
@@ -49,6 +53,10 @@ export default {
       'How is the equilibrium price decided?',
       'What costs are not shown in a price?',
       'When I decide whether to buy something, what signal does the price give me?',
+    ],
+    quiz: [
+      { q: '“prices become a signal” What is a ‘signal’?', c: ['a large amount left over', 'a fixed number of seats', 'something that gives a message', 'a hidden cost'], a: 2 },
+      { q: 'What happens when the price is above the equilibrium price?', c: ['Too many buyers line up.', 'Goods are left over.', 'Goods quickly run out.', 'Sellers raise the price more.'], a: 1 },
     ],
     lines: [
       ['해설', 'Today’s lecture is about markets and prices. Who decides how much things cost?'],
@@ -90,6 +98,10 @@ export default {
       'What does the rule that taxes must be set by law try to prevent?',
       'What taxes did I pay today, and what public services did I enjoy?',
     ],
+    quiz: [
+      { q: '“welfare for neighbors in need” What does ‘welfare’ mean?', c: ['a kind of traffic light', 'a tax on snacks', 'help for people in need', 'a group of firefighters'], a: 2 },
+      { q: 'Why is it hard to make only users pay for a streetlight?', c: ['You cannot stop non-payers from seeing its light.', 'Streetlights are too expensive to build.', 'Only firefighters use streetlights.', 'The law bans paying for light.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Today’s topic is taxes. Why do we have to pay them?'],
       ['강연자', 'Think of the road you took to school. There were streets and traffic lights.'],
@@ -129,6 +141,10 @@ export default {
       'How are a constitution and ordinary laws made differently?',
       'Why was the process of changing the Constitution made hard on purpose?',
       'Are there any rules in my class that clash with a higher rule?',
+    ],
+    quiz: [
+      { q: 'What does ‘proclaimed’ mean?', c: ['announced officially', 'changed again', 'kept secret', 'voted down'], a: 0 },
+      { q: 'What can the Constitutional Court do?', c: ['make new laws by its own vote', 'run the national government', 'judge whether a law fits the Constitution', 'choose members of the Assembly'], a: 2 },
     ],
     lines: [
       ['해설', 'Today’s lecture looks at how laws and the Constitution are different.'],
@@ -170,6 +186,10 @@ export default {
       'Why did people not only divide power but also make each branch check the others?',
       'What would happen in my class if the same person made the rules and judged them?',
     ],
+    quiz: [
+      { q: 'What is a ‘referee’?', c: ['a player on a team', 'a person who makes laws', 'a person who judges a game', 'a fan who watches'], a: 2 },
+      { q: 'What is the veto, according to the lecturer?', c: ['The Assembly checks how the government works.', 'Courts ask if a law fits the Constitution.', 'The Assembly removes high officials.', 'The president asks the Assembly to vote again on a bill.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Today’s lecture is about the separation of powers, which divides a country’s power into three.'],
       ['강연자', 'What if one person made the rules, carried them out, and also judged who broke them?'],
@@ -209,6 +229,10 @@ export default {
       'Why did the Universal Declaration of Human Rights come after two world wars?',
       'What does it mean that the old rights documents were big steps but also had limits?',
       'When are dignity and rights not respected around me?',
+    ],
+    quiz: [
+      { q: '“human dignity was badly trampled” What does ‘trampled’ mean?', c: ['carefully protected', 'written into law', 'quietly praised', 'crushed and treated with no respect'], a: 3 },
+      { q: 'Who was mainly protected by the Magna Carta at first?', c: ['nobles and some free men', 'women and enslaved people', 'all people equally', 'the poor and farmers'], a: 0 },
     ],
     lines: [
       ['해설', 'Today we look at how human rights came to take their present shape.'],
@@ -250,6 +274,10 @@ export default {
       'Why must we give something up when we put the round Earth on a flat surface?',
       'What does the map I often use show large, and what does it shrink?',
     ],
+    quiz: [
+      { q: '“imaginary lines on the Earth” What does ‘imaginary’ mean?', c: ['painted on the ground', 'very long and straight', 'not real, only in the mind', 'drawn by satellites'], a: 2 },
+      { q: 'How did Eratosthenes work out the size of the Earth?', c: ['He sailed all the way around the Earth.', 'He used photos from satellites.', 'He measured the line through Greenwich.', 'He compared sun shadow angles in two cities.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Today’s lecture is about the rules behind how maps are drawn.'],
       ['강연자', 'In the middle of a wide ocean, how could you tell someone where you are?'],
@@ -289,6 +317,10 @@ export default {
       'What is the historical nature of language, and what examples can you give?',
       'How can language change while we still keep the shared rules that help us understand each other?',
       'Which words do I use that mean something different to my parents’ generation?',
+    ],
+    quiz: [
+      { q: 'What does ‘pitiful’ mean?', c: ['very pretty', 'very foolish', 'very young', 'making you feel sorry'], a: 3 },
+      { q: 'What does the lecturer say about dialects?', c: ['They are wrong ways of speaking.', 'They hold the history and life of a region.', 'They will soon replace standard language.', 'They all came from other countries.'], a: 1 },
     ],
     lines: [
       ['해설', 'Today we look at how the language we speak has changed over time.'],
@@ -330,6 +362,10 @@ export default {
       'How is doubting everything different from checking the evidence?',
       'Have I recently shared any news without checking it first?',
     ],
+    quiz: [
+      { q: 'What does ‘reliable’ mean?', c: ['able to be trusted', 'very new', 'very exciting', 'easy to share'], a: 0 },
+      { q: 'How are opinions checked, according to the lecturer?', c: ['by checking them against data only', 'by asking whether the reasons are strong', 'by counting how many people share them', 'by looking at the photos'], a: 1 },
+    ],
     lines: [
       ['해설', 'Today we learn how to pick out reliable information from a flood of news.'],
       ['강연자', 'How many news headlines do you see on your phone each day? Probably too many to count.'],
@@ -369,6 +405,10 @@ export default {
       'How does the greenhouse effect keep the Earth warm?',
       'Why does it matter that many independent kinds of evidence point the same way?',
       'How can I tell the facts science gives us from the choices society must make?',
+    ],
+    quiz: [
+      { q: '“many independent kinds of evidence” What does ‘independent’ mean?', c: ['all from the same source', 'very old and forgotten', 'separate and not relying on each other', 'decided by the government'], a: 2 },
+      { q: 'What does the IPCC do, according to the lecturer?', c: ['It runs its own experiments.', 'It reviews studies and writes reports.', 'It measures the air on Mauna Loa.', 'It decides each country’s laws.'], a: 1 },
     ],
     lines: [
       ['해설', 'Today we look at the evidence scientists use to study climate change.'],

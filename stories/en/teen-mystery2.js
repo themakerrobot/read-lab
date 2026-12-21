@@ -9,6 +9,10 @@ export default {
       'Valentin follows strange things when he has no clues. How is this method wise, and how is it risky?',
       'Have you ever thought someone was foolish because of their looks, and then been surprised?',
     ],
+    quiz: [
+      { q: 'The priest carried many brown paper ‘parcels’. What are ‘parcels’?', c: ['small church bells', 'things wrapped up in paper', 'large umbrellas', 'bus tickets'], a: 1 },
+      { q: 'What was strange at the fruit stall?', c: ['All the apples were painted blue.', 'The fruit seller was dressed as a priest.', 'The oranges were full of salt.', 'The signs for nuts and oranges were switched.'], a: 3 },
+    ],
     lines: [
       ['해설', 'One summer morning, a boat arrived at the English port of Harwich.'],
       ['해설', 'Among the passengers was Valentin, head of the Paris police and the greatest detective in Europe.'],
@@ -48,6 +52,10 @@ export default {
       'Father Brown knew the priest was false because he attacked reason. What does this scene tell us?',
       'How did Chesterton turn readers’ ideas upside down by making a simple-looking priest a clever detective?',
       'Can a person who has heard about many mistakes understand and help others better?',
+    ],
+    quiz: [
+      { q: '“It is bad theology.” What is ‘theology’?', c: ['the study of the stars', 'the study of crimes', 'the study of God and religion', 'the study of plants'], a: 2 },
+      { q: 'What was inside the parcel Flambeau opened?', c: ['the real blue cross', 'only lead and paper', 'candy from the shop', 'a letter from Valentin'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Valentin followed strange marks through London, chasing two priests.'],
@@ -90,6 +98,10 @@ export default {
       'Laura said she would only marry a man who succeeded. What did this lead to for the two men?',
       'Have you ever said something to avoid hurting someone, only to make things worse?',
     ],
+    quiz: [
+      { q: 'Laura said she would only marry a ‘self-made’ man. What is a ‘self-made’ man?', c: ['a man born into a rich family', 'a man made of clockwork parts', 'a man chosen by her father', 'a man who succeeds by his own work'], a: 3 },
+      { q: 'How did Smythe make his fortune?', c: ['by running a cake shop', 'by selling chestnuts', 'with clockwork machine servants', 'by working as a detective'], a: 2 },
+    ],
     lines: [
       ['해설', 'On a street corner in Camden Town, London, there was a small cake shop. The winter sun was setting.'],
       ['해설', 'Young John Angus came in, ordered bread and coffee, and spoke to Laura, who worked there.'],
@@ -131,6 +143,10 @@ export default {
       'Father Brown knew who the killer was, yet walked beside him. What kind of person does he seem?',
       'How much attention do I pay to people who work near us every day but go unnoticed?',
     ],
+    quiz: [
+      { q: '“That is how he became invisible.” What does ‘invisible’ mean?', c: ['not able to be seen', 'very tall and strong', 'dressed in a uniform', 'very quick and quiet'], a: 0 },
+      { q: 'According to Father Brown, how could the killer carry Smythe out?', c: ['inside a machine servant', 'in a car parked outside', 'down a ladder from the window', 'in a big mail sack'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Angus asked four people to guard Smythe’s building, then went to bring his friends.'],
       ['해설', 'Footprints covered the snow in front of the building. Angus asked the porter what he had seen.'],
@@ -170,6 +186,10 @@ export default {
       'How did Poe build tension with the puzzle of a gold bug and a skull drawing?',
       'The original story shows Jupiter as a figure of fun. What prejudice of that time does this reveal?',
       'What do you think of the narrator, who worried about his friend but still went all the way with him?',
+    ],
+    quiz: [
+      { q: '“He was a learned man.” What does ‘learned’ mean here?', c: ['having much knowledge from study', 'very rich and proud', 'young and strong', 'sick and weak'], a: 0 },
+      { q: 'What did Jupiter find at the end of the seventh branch?', c: ['a gold beetle', 'a wooden chest', 'a skull nailed to it', 'a bird’s nest'], a: 2 },
     ],
     lines: [
       ['해설', 'Near Charleston, South Carolina, there was a long, sandy island called Sullivan’s Island.'],
@@ -212,6 +232,10 @@ export default {
       'Legrand quietly played a trick on the friend who thought he was mad. What do you think of that?',
       'Where in our daily lives do we use technology that protects codes and information today?',
     ],
+    quiz: [
+      { q: 'Legrand broke the code with letter ‘frequency’. What does ‘frequency’ mean?', c: ['how loud something sounds', 'how old something is', 'how often something appears', 'how far away something is'], a: 2 },
+      { q: 'Why was the baby goat on the paper important?', c: ['It was the mark of the pirate Captain Kidd.', 'It showed where the tulip tree stood.', 'It was the sign of the Bessop family.', 'It meant Jupiter should climb the tree.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Legrand followed the gold bug dropped through a skull’s eye and found a treasure chest.'],
       ['해설', 'Two human skeletons were also buried in the pit. It was an old secret of those who hid the treasure.'],
@@ -252,6 +276,10 @@ export default {
       'How does the scene where sounds in the story match real sounds make the fear grow?',
       'When fear traps us and we cannot act, how can we break free from it?',
     ],
+    quiz: [
+      { q: '“I will keep her in the vault under the house.” What is a ‘vault’?', c: ['a tall tower on the roof', 'a room under the ground', 'a garden by the lake', 'a bedroom for guests'], a: 1 },
+      { q: 'What happened to the House of Usher at the end?', c: ['It burned down in the storm.', 'It was sold to a stranger.', 'It was blown away by the wind.', 'It sank into the black lake.'], a: 3 },
+    ],
     lines: [
       ['해설', 'On a dark autumn day, I rode for hours and reached the House of Usher by a lonely plain.'],
       ['해설', 'As soon as I saw it, a heavy gloom filled my heart. The house was reflected in a black lake.'],
@@ -291,6 +319,10 @@ export default {
       'Through the terrible way wishes come true, what did the writer want to say about fate and greed?',
       'How does an ending with only a knock create more fear than a scene that shows everything?',
       'What attitude should we have toward easy luck or wishes that seem to cost nothing?',
+    ],
+    quiz: [
+      { q: '“Wish for something sensible.” What does ‘sensible’ mean?', c: ['very large and costly', 'strange and magical', 'wise and reasonable', 'quick and secret'], a: 2 },
+      { q: 'What did Herbert’s company give the Whites after the accident?', c: ['a new house', 'a monkey’s paw', 'a job at the factory', 'two hundred pounds'], a: 3 },
     ],
     lines: [
       ['해설', 'On a windy night, in a lonely house, Mr. White played chess with his son Herbert. His wife was knitting.'],

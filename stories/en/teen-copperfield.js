@@ -9,6 +9,10 @@ export default {
       'What kind of person is Aunt Betsey, who left at once when she heard the baby was a boy?',
       'Families look different from one another. What do you think makes a good family?',
     ],
+    quiz: [
+      { q: '“Here, the sound of the waves is our lullaby.” What is a ‘lullaby’?', c: ['a loud warning before a storm', 'a fisherman’s rope for boats', 'a prayer said before dinner', 'a gentle song that helps a child sleep'], a: 3 },
+      { q: 'Why were Ham and Em’ly living with Mr. Peggotty?', c: ['Their mothers had sent them to work.', 'David’s mother had asked him to raise them.', 'They had both lost their fathers at sea.', 'They had run away from a workhouse.'], a: 2 },
+    ],
     lines: [
       ['해설', 'David Copperfield was born at midnight on a Friday, in the village of Blunderstone in Suffolk, England.'],
       ['해설', 'His father had died six months before he was born.'],
@@ -48,6 +52,10 @@ export default {
       'What did Mr. Murdstone really mean when he spoke of firmness?',
       'How are Steerforth’s kindness and Traddles’ kindness shown differently?',
       'What harm is done when adults frighten children in the name of discipline?',
+    ],
+    quiz: [
+      { q: '“David had to recite his lessons.” What does ‘recite’ mean?', c: ['copy neatly into a notebook', 'read silently to oneself', 'say aloud from memory', 'forget completely'], a: 2 },
+      { q: 'What did Steerforth do with David’s pocket money?', c: ['He gave it to Mr. Creakle.', 'He spent it on cakes and drinks for the room.', 'He sent it home to David’s mother.', 'He hid it under his bed.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, David’s mother married Mr. Murdstone.'],
@@ -91,6 +99,10 @@ export default {
       'Mr. Micawber is always in debt yet always confident. Why is he both funny and sad?',
       'How is today different from a time when children went to work instead of school?',
     ],
+    quiz: [
+      { q: '“When creditors shouted at the door, Mr. Micawber despaired.” Who are ‘creditors’?', c: ['people who are owed money', 'people who sell bread and milk', 'people who guard a prison', 'people who write for newspapers'], a: 0 },
+      { q: 'Why was Mr. Micawber sent to prison?', c: ['He stole wine from the warehouse.', 'He could not pay his debts.', 'He hurt a man in a fight.', 'He lied to the headmaster.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, David was sent to boarding school and met Steerforth and Traddles.'],
       ['해설', 'In March, on David’s birthday, the headmaster’s wife quietly called him in.'],
@@ -130,6 +142,10 @@ export default {
       'Having lost everything, what gave David the strength to walk all the way to his aunt?',
       'What role do Mr. Dick’s short answers play when the aunt takes David in?',
       'What kind of adult must be nearby so that a child in need can ask for help?',
+    ],
+    quiz: [
+      { q: '“You tormented that sweet mother and this boy too.” What does ‘tormented’ mean?', c: ['helped someone through hard times', 'made someone suffer again and again', 'taught someone good manners', 'sent someone a kind letter'], a: 1 },
+      { q: 'When Aunt Betsey first asked what to do with David, what did Mr. Dick say?', c: ['Wash him.', 'Send him back to Mr. Murdstone.', 'Buy him a kite.', 'Give him a new name.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, David worked in a London warehouse and lodged with the Micawbers.'],
@@ -172,6 +188,10 @@ export default {
       'Why does Uriah’s constant talk of being humble feel creepy rather than modest?',
       'How can we tell true humility from someone only pretending to be humble?',
     ],
+    quiz: [
+      { q: '“In that old, cozy house lived Mr. Wickfield and his daughter.” What does ‘cozy’ mean?', c: ['dark and frightening', 'huge and empty', 'warm and comfortable', 'new and expensive'], a: 2 },
+      { q: 'What did Aunt Betsey tell Trot he must never be?', c: ['late, lazy, or loud', 'mean, false, or cruel', 'poor, sad, or lonely', 'proud, rich, or famous'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, David was taken in by Aunt Betsey in Dover.'],
       ['해설', 'His aunt decided to send David to a good school in Canterbury.'],
@@ -213,6 +233,10 @@ export default {
       'How do Steerforth’s confessions on the dark beach change the way we see him?',
       'When you introduce someone as your friend, how well do you really know them?',
     ],
+    quiz: [
+      { q: '“Ham and Em’ly were engaged.” What does ‘engaged’ mean?', c: ['angry with each other', 'working on the same boat', 'moving to another town', 'promised to marry each other'], a: 3 },
+      { q: 'What did Steerforth say frightened him about himself?', c: ['He grew tired of whatever he got so quickly.', 'He could never win anyone’s heart.', 'He was afraid of the dark sea.', 'He did not like his studies at Oxford.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, David met Agnes and Uriah in Canterbury and finished school.'],
       ['해설', 'In London, at an inn, David unexpectedly met his old friend Steerforth again.'],
@@ -252,6 +276,10 @@ export default {
       'What does Mr. Peggotty’s response to Em’ly leaving show about him?',
       'What do you think of David’s response when his aunt said she had lost everything?',
       'When someone close hurts us and leaves, which is stronger, anger or hope for their return?',
+    ],
+    quiz: [
+      { q: '“Trot, I am ruined.” What does Aunt Betsey mean by ‘ruined’?', c: ['She has hurt her leg.', 'She has become very famous.', 'She has broken a promise.', 'She has lost all her money.'], a: 3 },
+      { q: 'Why did David learn shorthand at night?', c: ['He wanted to write letters to Dora faster.', 'He wanted to report speeches in Parliament.', 'Doctor Strong ordered him to learn it.', 'He wanted to copy papers with Mr. Dick.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, David fell for Dora, and Steerforth often visited Yarmouth.'],
@@ -293,6 +321,10 @@ export default {
       'How does Uriah’s talk of being humble sound different in this part?',
       'In what ways do people gain power by holding on to others’ weaknesses today?',
     ],
+    quiz: [
+      { q: '“Mr. Spenlow forbade the marriage.” What does ‘forbade’ mean?', c: ['paid for it', 'planned it carefully', 'did not allow it', 'forgot about it'], a: 2 },
+      { q: 'How did Mr. Spenlow find out about David and Dora?', c: ['Miss Murdstone found David’s letters and gave them to him.', 'Agnes told him about their engagement.', 'Uriah Heep read their letters aloud.', 'Jip carried a letter to him.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Em’ly left home with Steerforth, and Mr. Peggotty set out to find her.'],
       ['해설', 'In Canterbury, Uriah Heep had become Mr. Wickfield’s business partner.'],
@@ -333,6 +365,10 @@ export default {
       'Why do you think Dora asked to see Agnes at the end?',
       'Between looking away from wrongdoing and bravely exposing it, which would you choose?',
     ],
+    quiz: [
+      { q: '“Aunt Betsey paid their passage.” What does ‘passage’ mean here?', c: ['a narrow hallway in a house', 'a short piece of writing', 'the cost of a journey by ship', 'a payment for a new house'], a: 2 },
+      { q: 'Where did Mr. Peggotty decide to take Em’ly?', c: ['to Australia', 'to Switzerland', 'back to Yarmouth', 'to Canterbury'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, David married Dora, and Uriah took control of Mr. Wickfield.'],
       ['해설', 'Around then, to everyone’s surprise, Mr. Micawber was working as Uriah’s clerk.'],
@@ -372,6 +408,10 @@ export default {
       'After losing so much, what did David find in the end?',
       'What does Ham’s choice to plunge into the stormy sea mean in this novel?',
       'What does a person need most to rise again after hard times?',
+    ],
+    quiz: [
+      { q: '“A man clung to its mast.” What does ‘clung’ mean?', c: ['climbed down quickly', 'shouted loudly', 'held on tightly', 'fell off suddenly'], a: 2 },
+      { q: 'What had Dora asked Agnes to do, as Agnes later told David?', c: ['take care of her dog Jip', 'find Em’ly in London', 'publish David’s stories', 'fill the empty place beside David'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Mr. Micawber exposed Uriah’s crimes, and Dora died of her illness.'],

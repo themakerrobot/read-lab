@@ -9,6 +9,10 @@ export default {
       'If an atom is almost empty, why doesn’t your hand pass through the desk when you press on it?',
       'Like the scientists who guessed at things they could not see, when have you used evidence to work something out?',
     ],
+    quiz: [
+      { q: 'What is the ‘nucleus’ of an atom?', c: ['its small, heavy center', 'its outer layer of electrons', 'the empty space inside it', 'the light part Thomson found'], a: 0 },
+      { q: 'What makes a gold atom different from an oxygen atom?', c: ['the weight of its electrons', 'the speed of its electrons', 'the shape of its empty space', 'the number of protons in its nucleus'], a: 3 },
+    ],
     lines: [
       ['해설', 'Today’s science talk is about atoms, the tiny pieces that make up everything around us.'],
       ['해설', 'Let us step into a small world that our eyes cannot see.'],
@@ -48,6 +52,10 @@ export default {
       'Why are earthquakes and volcanoes gathered along plate boundaries instead of spread evenly over the Earth?',
       'Why was Wegener’s idea rejected at first, and what brought it back to life?',
       'If an earthquake hits your school or home, do you know where to take cover and how to get out?',
+    ],
+    quiz: [
+      { q: 'What is a ‘boundary’?', c: ['the center of a large area', 'a line where two areas meet', 'a deep hole in the ground', 'a tall mountain chain'], a: 1 },
+      { q: 'How did the Himalayas form, according to the lecturer?', c: ['India crashed into the Eurasian continent.', 'New sea floor spread out at a ridge.', 'Two plates slid past each other.', 'Magma rose from a big volcano.'], a: 0 },
     ],
     lines: [
       ['해설', 'Today’s science talk is about how the ground under our feet is moving.'],
@@ -90,6 +98,10 @@ export default {
       'If cells share the same DNA, why do they do different jobs, like muscle, nerve, and skin cells?',
       'Now that you know your body is made of tens of trillions of cells, how does it look different to you?',
     ],
+    quiz: [
+      { q: 'What is a ‘blueprint’?', c: ['a photo taken with X-rays', 'a tiny room inside a cell', 'a plan that shows how to build something', 'a book of cooking recipes'], a: 2 },
+      { q: 'Why can a cell copy its DNA so well?', c: ['Its DNA is about two meters long.', 'Each base always pairs with the same partner.', 'Proteins hold every base still.', 'Each cell reads different pages.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Today’s science talk is about cells, the basic units of life, and the DNA inside them.'],
       ['해설', 'Let us open the blueprint of the great city we call the human body.'],
@@ -129,6 +141,10 @@ export default {
       'What conditions must a group of living things have for natural selection to happen?',
       'What does it mean to say evolution favors the better fit for the environment, not simply the stronger?',
       'How is taking all of your prescribed antibiotics, the right way, connected to natural selection?',
+    ],
+    quiz: [
+      { q: '“a shared ancestor long ago” What does ‘ancestor’ mean?', c: ['a brother or sister of the same age', 'a child born much later', 'a wild animal that people tamed', 'a relative who lived long before'], a: 3 },
+      { q: 'According to the lecturer, what is evolution more like?', c: ['climbing a ladder step by step', 'a tree with spreading branches', 'a race toward a set goal', 'a circle that never changes'], a: 1 },
     ],
     lines: [
       ['해설', 'Today’s science talk is about evolution, how living things change over long periods of time.'],
@@ -170,6 +186,10 @@ export default {
       'Can you explain why the sky turns red at sunset, comparing it with the blue sky at noon?',
       'How could you check whether the colors you see are really the same as the colors your friend sees?',
     ],
+    quiz: [
+      { q: 'What does ‘absorbs’ mean?', c: ['sends back', 'gives off', 'spreads out', 'takes in'], a: 3 },
+      { q: 'What color do you see if you mix red light and green light?', c: ['white', 'blue', 'yellow', 'violet'], a: 2 },
+    ],
     lines: [
       ['해설', 'Today’s science talk is about light and color.'],
       ['해설', 'Let us follow what really happens when we see a color.'],
@@ -209,6 +229,10 @@ export default {
       'Which properties of a wave decide how high or low a sound is, and how loud it is?',
       'Why can’t we hear the sound of a huge explosion in outer space from the Earth?',
       'Have you thought about what could happen to your ears if you listen to loud music for a long time?',
+    ],
+    quiz: [
+      { q: 'What is ‘amplitude’?', c: ['the number of vibrations per second', 'the size of a vibration', 'the shape of a sound wave', 'the speed of sound in air'], a: 1 },
+      { q: 'Why can sound not travel in space?', c: ['It is too cold for sound waves.', 'Light moves too fast there.', 'There is almost no air to carry it.', 'Sound turns into ultrasound there.'], a: 2 },
     ],
     lines: [
       ['해설', 'Today’s science talk is about the world we hear, sound and waves.'],
@@ -250,6 +274,10 @@ export default {
       'If energy never disappears, why do we still say we must save energy?',
       'Where did the energy in this morning’s breakfast come from, and where is it going now?',
     ],
+    quiz: [
+      { q: '“No one has ever found an exception.” What does ‘exception’ mean?', c: ['a case that does not follow the rule', 'a new way to measure heat', 'a machine that works forever', 'a unit named after a scientist'], a: 0 },
+      { q: 'What did James Joule’s experiment show?', c: ['Water gets colder when a weight falls.', 'Energy disappears when things rub.', 'Motion turns into a fixed amount of heat.', 'Spread-out heat is easy to gather again.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Today’s science talk is about one of nature’s firmest laws, the conservation of energy.'],
       ['해설', 'Let us follow energy as it changes form and travels around.'],
@@ -289,6 +317,10 @@ export default {
       'How is the energy that lets a star shine for so long made in its center?',
       'You might think heavier stars live longer, so why do they actually live shorter lives?',
       'How does it feel to know the elements in your body were made inside stars long ago?',
+    ],
+    quiz: [
+      { q: '“a very dense neutron star” What does ‘dense’ mean?', c: ['very bright and blue', 'light and full of space', 'tightly packed together', 'slowly cooling down'], a: 2 },
+      { q: 'Where did the iron in our blood come from, according to the lecturer?', c: ['It was made inside stars long ago.', 'It came from sunlight caught by plants.', 'It was made by fire and oxygen.', 'It came from clouds of water vapor.'], a: 0 },
     ],
     lines: [
       ['해설', 'Today’s science talk is about how the stars in the night sky are born and how they die.'],
@@ -330,6 +362,10 @@ export default {
       'If one winter is unusually cold, can we say the Earth is not getting warmer?',
       'What marks has your local climate left on your clothes, your food, and the shape of your home?',
     ],
+    quiz: [
+      { q: '“hot and humid winds” What does ‘humid’ mean?', c: ['cold and dry', 'calm and still', 'bright and sunny', 'damp and wet'], a: 3 },
+      { q: 'Why is a weather forecast for many days ahead hard to get right?', c: ['Weather records only cover thirty years.', 'Monsoon winds change direction every day.', 'Small differences in the air grow bigger over time.', 'Greenhouse gases hide the clouds.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Today’s science talk is about two words people often mix up, weather and climate.'],
       ['해설', 'They seem alike, but they look at very different lengths of time.'],
@@ -369,6 +405,10 @@ export default {
       'After a vaccine, what stays in the immune system to protect us the next time an infection comes?',
       'How does herd immunity work to protect even people who cannot get vaccines?',
       'Can you explain why it is not right to ask for antibiotics when you have a cold?',
+    ],
+    quiz: [
+      { q: '“When many people are immune” What does ‘immune’ mean?', c: ['sick with a disease', 'protected from a disease', 'afraid of a disease', 'spreading a disease'], a: 1 },
+      { q: 'How does a vaccine help the body, according to the lecturer?', c: ['It kills every virus in the body.', 'It turns harmful bacteria into yeast.', 'It makes white blood cells smaller.', 'It gives the memory without the illness.'], a: 3 },
     ],
     lines: [
       ['해설', 'Today’s science talk is about our invisible neighbors, microbes, and about vaccines.'],

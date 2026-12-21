@@ -9,6 +9,10 @@ export default {
       'How does Caliban’s claim that the island was his change the way we see the story?',
       'How should we view newcomers ruling over the land of people who lived there first?',
     ],
+    quiz: [
+      { q: 'Prospero and Miranda were set ‘adrift’ on the sea. What does ‘adrift’ mean?', c: ['floating without control on the water', 'tied tightly to a rock', 'sailing quickly toward home', 'sinking to the bottom'], a: 0 },
+      { q: 'Why did Prospero act strict and make Ferdinand carry logs?', c: ['He wanted Ferdinand to build him a boat.', 'Ferdinand had tried to harm Miranda.', 'What is won too easily is valued lightly.', 'Ariel had told him Ferdinand was a thief.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In the middle of the sea, a ship was caught in a violent storm. The sails tore, and people screamed.'],
       ['해설', 'On board were Alonso, King of Naples, his son Ferdinand, and Antonio, Duke of Milan.'],
@@ -49,6 +53,10 @@ export default {
       'Prospero had every power to take revenge. Why did he choose to forgive in the end?',
       'How are the situations of Ariel, who wins freedom, and Caliban, who stays on the island, different?',
       'Is forgiving someone who hurt me for their sake, or for mine?',
+    ],
+    quiz: [
+      { q: 'Alonso ‘grieved’ for his lost son. What does ‘grieved’ mean?', c: ['searched with great hope', 'felt deep sadness over a loss', 'laughed with great relief', 'shouted with great anger'], a: 1 },
+      { q: 'What did Caliban tell Stephano to take from Prospero first?', c: ['His magic staff', 'His duke’s robes', 'His chess set', 'His books'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Prospero’s magic storm brought his old enemies to the island, and Miranda fell for Ferdinand.'],
@@ -91,6 +99,10 @@ export default {
       'What feeling is in Viola’s words that time must untangle this knot?',
       'Have you ever judged or liked someone only because of how they looked?',
     ],
+    quiz: [
+      { q: 'The duke sent Cesario on a love ‘errand’. What is an ‘errand’?', c: ['a long song about love', 'a short trip to do a task for someone', 'a gift of rings and jewels', 'a secret fight with swords'], a: 1 },
+      { q: 'When Malvolio brought her the ring, what did Viola realize?', c: ['Orsino had sent her a secret gift.', 'She had dropped it at Olivia’s house.', 'Olivia had fallen for her as Cesario.', 'Olivia wanted to marry the duke after all.'], a: 2 },
+    ],
     lines: [
       ['해설', 'After a shipwreck in a storm, a young woman washed up on the shore of a land called Illyria. Her name was Viola.'],
       ['바이올라', 'What has happened to my twin brother Sebastian? Surely he has not drowned?'],
@@ -131,6 +143,10 @@ export default {
       'The moment the twins appear together, how do the tangled loves find their right places?',
       'In an ending where everyone laughs, how should we see Malvolio, who alone cries for revenge?',
       'Where do you think the line is between a joke and bullying?',
+    ],
+    quiz: [
+      { q: 'Sir Andrew was a ‘cowardly’ knight. What does ‘cowardly’ mean?', c: ['very rich and generous', 'clever and good with words', 'loyal and hard-working', 'easily frightened and not brave'], a: 3 },
+      { q: 'What did Sir Andrew want to give Cesario to avoid the duel?', c: ['A bag of gold', 'His best sword', 'His grey horse', 'A ring from Olivia'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Viola, dressed as a man, loved the duke, while Olivia fell for Viola.'],
@@ -173,6 +189,10 @@ export default {
       'What words did Cassius use to move Brutus’s heart?',
       'Can a goal we believe is right ever justify violence?',
     ],
+    quiz: [
+      { q: 'An old ‘soothsayer’ called out to Caesar. What is a ‘soothsayer’?', c: ['a person who tells what will happen', 'a soldier who guards the Senate', 'a priest who leads the prayers', 'a servant who carries messages'], a: 0 },
+      { q: 'Why did Caesar change his mind and leave his house?', c: ['Calpurnia told him to go out.', 'Brutus came to his house to beg him.', 'He heard the Senate would offer him a crown.', 'The soothsayer said the day had passed.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Ancient Rome. When Caesar returned after winning a civil war, citizens poured into the streets and cheered.'],
       ['해설', 'In the festival parade, an old soothsayer pushed through the crowd and called out to Caesar.'],
@@ -214,6 +234,10 @@ export default {
       'Did the men who killed Caesar protect Rome’s freedom, or bring even greater chaos?',
       'While pretending to praise Brutus, how did Antony turn the crowd’s hearts around?',
       'What should we check so that we are not carried away by a skilled speaker?',
+    ],
+    quiz: [
+      { q: 'Brutus says Caesar was ‘ambitious’. What does ‘ambitious’ mean?', c: ['kind and generous to the poor', 'afraid of fighting in wars', 'honest in every word', 'wanting power and success very much'], a: 3 },
+      { q: 'According to Antony, what did Caesar’s will give the people?', c: ['All his gold to the Senate', 'Money for every citizen and his gardens as a park', 'His house and army to Brutus', 'His crown to Octavius'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Brutus, Cassius, and the others killed Caesar in the Senate in the name of Rome’s freedom.'],

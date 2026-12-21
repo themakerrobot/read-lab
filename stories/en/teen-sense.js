@@ -9,6 +9,10 @@ export default {
       'Elinor and Marianne faced the same sorrow in different ways. What does this reveal about each sister?',
       'How has the old custom of leaving everything to one heir changed today, and what still remains?',
     ],
+    quiz: [
+      { q: '“Mrs. Dashwood stiffened at the insult.” What does ‘insult’ mean?', c: ['a kind and gentle compliment', 'a letter from a relative', 'a gift of money', 'words that are rude and hurt your pride'], a: 3 },
+      { q: 'What did Fanny hint to Mrs. Dashwood about Edward?', c: ['He wants to move to Devonshire with them.', 'He plans to become a famous poet.', 'His mother wants him to marry a rich, high-ranking lady.', 'He does not like Elinor at all.'], a: 2 },
+    ],
     lines: [
       ['해설', 'More than two hundred years ago, the Dashwood family lived at Norland Park in Sussex, England.'],
       ['해설', 'Mr. Henry Dashwood had a son, John, from his first marriage, and three daughters with his second wife.'],
@@ -50,6 +54,10 @@ export default {
       'Only Colonel Brandon listened quietly while everyone else chattered. What does that show about him?',
       'Have you ever judged someone by age or looks, and later changed your mind?',
     ],
+    quiz: [
+      { q: '“She laughed a lot and loved matchmaking.” What does ‘matchmaking’ mean?', c: ['lighting fires in the house', 'playing games with cards', 'arranging flowers for a party', 'bringing people together so they marry'], a: 3 },
+      { q: 'What did Colonel Brandon do while Marianne played the piano?', c: ['He fell asleep in his chair.', 'He listened quietly while others chattered.', 'He laughed and talked loudly.', 'He left the room early.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, the Dashwoods lived lonely lives at Norland under John and Fanny.'],
       ['해설', 'Mrs. Dashwood accepted Sir John’s offer. In autumn, the family left their beloved Norland.'],
@@ -90,6 +98,10 @@ export default {
       'How is not hiding your feelings different from showing every one of them?',
       'A rescue in the rain, the same poems, the same music. Why did Willoughby win Marianne’s heart so quickly?',
       'How much do you think it is right to show your feelings for someone in front of others?',
+    ],
+    quiz: [
+      { q: '“Willoughby was the heir of an elderly relative, Mrs. Smith.” What does ‘heir’ mean?', c: ['a servant who works in a house', 'a doctor who cares for the old', 'a neighbor who lives nearby', 'a person who will receive someone’s property'], a: 3 },
+      { q: 'Why did Willoughby carry Marianne home?', c: ['She had fainted at a party.', 'She had twisted her ankle on the hill.', 'Her horse had run away.', 'Margaret asked him to help.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, the Dashwoods settled at Barton, and Marianne laughed at Colonel Brandon for being old.'],
@@ -133,6 +145,10 @@ export default {
       'Willoughby begged them to change nothing, then left days later without a promise. What does this show?',
       'Is it kinder to trust someone without asking, or to ask and be sure?',
     ],
+    quiz: [
+      { q: '“Prying like that would be cruel.” What does ‘prying’ mean?', c: ['trying too hard to find out private things', 'helping someone carry a heavy load', 'singing softly to calm someone', 'writing a long letter'], a: 0 },
+      { q: 'Why did Colonel Brandon leave on the morning of the trip to Whitwell?', c: ['He was angry with Sir John.', 'A letter called him to London at once.', 'His shoulders ached too much to ride.', 'He wanted to avoid Willoughby.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Marianne quickly grew close to Willoughby, who had rescued her in the rain.'],
       ['메리앤', 'Elinor, Willoughby wants to give me a horse! A horse of my very own!'],
@@ -173,6 +189,10 @@ export default {
       'Why do you think Lucy chose Elinor, of all people, to share her secret with?',
       'Elinor kept her face calm even when she could hardly breathe. Where did that strength come from?',
       'If keeping someone else’s secret makes your own life hard, how far should you keep it?',
+    ],
+    quiz: [
+      { q: '“Now she understood why Edward had seemed so gloomy.” What does ‘gloomy’ mean?', c: ['sad and without hope', 'excited and cheerful', 'angry and loud', 'sleepy and lazy'], a: 0 },
+      { q: 'According to Lucy, whose hair was in Edward’s ring?', c: ['his sister Fanny’s hair', 'Elinor’s hair', 'Lucy’s own hair', 'his mother’s hair'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Willoughby left for London without a promise, and Marianne sank into deep sorrow.'],
@@ -216,6 +236,10 @@ export default {
       'Elinor stopped her sister in front of everyone. Was that cold, or was it a way of protecting her?',
       'If someone close to you suddenly pretended not to know you, how would you respond?',
     ],
+    quiz: [
+      { q: '“Elinor hesitated, but Marianne was thrilled.” What does ‘thrilled’ mean?', c: ['very tired and weak', 'very worried and afraid', 'very bored and sleepy', 'very excited and happy'], a: 3 },
+      { q: 'Who was at the door when Marianne thought Willoughby had come?', c: ['Edward Ferrars', 'Sir John Middleton', 'Colonel Brandon', 'John Dashwood'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Lucy told Elinor that she had been secretly engaged to Edward for four years.'],
       ['해설', 'Elinor did not avoid Lucy. She even asked to talk again and listened as if nothing were wrong.'],
@@ -258,6 +282,10 @@ export default {
       'Willoughby’s letter was polite but without a single warm word. What does it tell us about him?',
       'When someone shares a painful memory with you, how should you handle that story?',
     ],
+    quiz: [
+      { q: '“I am sorry if my behavior misled you.” What does ‘misled’ mean?', c: ['made someone laugh very hard', 'helped someone find the way', 'taught someone a new song', 'caused someone to believe something wrong'], a: 3 },
+      { q: 'Whom was Willoughby going to marry?', c: ['Lucy Steele, Edward’s secret fiancée', 'Lady Middleton’s younger sister', 'Miss Grey, who had fifty thousand pounds', 'Mrs. Jennings’s daughter'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Marianne met Willoughby at a party in London, but he coldly turned his back on her.'],
       ['해설', 'Marianne read a few lines of the letter, then fell onto her bed, weeping silently.'],
@@ -298,6 +326,10 @@ export default {
       'Edward kept his promise even though it cost him his fortune. How do you judge his choice?',
       'Elinor did not want her sorrow to hurt others. What did those words make Marianne realize?',
       'When parents use money to control their children’s marriage or career, how far is that power fair?',
+    ],
+    quiz: [
+      { q: '“Lucy quietly boasted to Elinor that she had won the favor of Fanny.” What does ‘boasted’ mean?', c: ['talked proudly about herself', 'cried quietly alone', 'asked politely for help', 'argued angrily with someone'], a: 0 },
+      { q: 'What did Colonel Brandon offer to Edward?', c: ['a large estate in Sussex', 'a post in the army', 'a house in London', 'the church living at Delaford'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Willoughby abandoned Marianne, and Colonel Brandon revealed the wrong Willoughby had done before.'],
@@ -340,6 +372,10 @@ export default {
       'Colonel Brandon rode off in the middle of the night. What does that show about his kind of love?',
       'Have you seen, in life or in books, a choice made for money and comfort that later brought regret?',
     ],
+    quiz: [
+      { q: '“At first I came near her only for amusement.” What does ‘amusement’ mean?', c: ['a promise of marriage', 'something done just for fun', 'a serious duty', 'a way to earn money'], a: 1 },
+      { q: 'Why did Willoughby choose a rich marriage?', c: ['He lost his inheritance and was deep in debt.', 'Marianne refused to marry him.', 'Colonel Brandon forced him to.', 'He truly loved Miss Grey.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Edward lost his fortune by keeping his word, and Colonel Brandon offered him a place as clergyman.'],
       ['해설', 'On the way to Barton, the sisters stayed at Cleveland in Somerset, the home of Mrs. Jennings’s daughter.'],
@@ -380,6 +416,10 @@ export default {
       'By the end of the story, what had Elinor and Marianne each learned from the other?',
       'Elinor, who held back her feelings for so long, finally wept for joy. Why does that moment feel special?',
       'Are you closer to sense or to sensibility, and what would help you grow the other side?',
+    ],
+    quiz: [
+      { q: '“Back at Barton, Marianne slowly regained her strength.” What does ‘regained’ mean?', c: ['gave away to someone else', 'lost little by little', 'hid from other people', 'got back something she had lost'], a: 3 },
+      { q: 'Whom did Lucy Steele actually marry?', c: ['Robert Ferrars', 'Edward Ferrars', 'Mr. Willoughby', 'Colonel Brandon'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Marianne survived her fever, and Elinor heard Willoughby’s confession.'],

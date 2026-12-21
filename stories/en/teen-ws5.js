@@ -9,6 +9,10 @@ export default {
       'The writer puts young Runtu under a golden moon beside old Runtu’s cracked hands. What effect does this create?',
       'Hope is like a road made by many walkers. What changes in our world need many people walking together?',
     ],
+    quiz: [
+      { q: 'Mrs. Yang said the rich are always stingy. What does ‘stingy’ mean?', c: ['very kind and gentle', 'not willing to give or spend', 'very proud of yourself', 'too busy to visit'], a: 1 },
+      { q: 'What did Runtu choose from the things Xun’s family offered?', c: ['an incense burner and candlesticks', 'a pair of Mother’s gloves', 'some bowls from the ashes', 'a silver necklace'], a: 0 },
+    ],
     lines: [
       ['해설', 'In the bitter cold of winter, Xun traveled a long way home after more than twenty years.'],
       ['해설', 'Under a yellow sky, the villages lay flat and lifeless.'],
@@ -50,6 +54,10 @@ export default {
       'Kong Yiji never took off his long gown. What did Lu Xun want to show through him?',
       'The story is told by a shop boy who does not care much. How does this make the tragedy more painful?',
       'Do we still see people who laugh at others’ misfortune today?',
+    ],
+    quiz: [
+      { q: 'Kong Yiji mumbled words no one could follow. What does ‘mumbled’ mean?', c: ['shouted very loudly', 'spoke quietly and unclearly', 'sang a sweet song', 'laughed out loud'], a: 1 },
+      { q: 'How did Kong Yiji come to the tavern the last time?', c: ['He rode there in a cart.', 'He walked with a long stick.', 'The children carried him.', 'He crawled there on his hands.'], a: 3 },
     ],
     lines: [
       ['해설', 'At the Xianheng Tavern in Luzhen, workers in short coats drank standing, and men in long gowns sat down.'],
@@ -93,6 +101,10 @@ export default {
       'Ah Q bows to the strong and takes out his anger on the weak. In what tone does Lu Xun describe him?',
       'Have you ever covered up an unpleasant fact by winning only in your own mind?',
     ],
+    quiz: [
+      { q: 'Ah Q even pawned his cotton quilt. What does ‘pawned’ mean?', c: ['left it at a shop for money', 'washed it in the river', 'gave it away as a gift', 'burned it to keep warm'], a: 0 },
+      { q: 'What happened after Ah Q knelt in front of Amah Wu?', c: ['Amah Wu agreed to live with him.', 'Mr. Zhao gave him a new job.', 'Mr. Zhao’s son beat him with a stick.', 'The young nun came to help him.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In the village of Weizhuang lived a man called Ah Q. Nobody knew his real name or where he came from.'],
       ['해설', 'He had no home, so he slept in the village temple and lived by doing odd jobs.'],
@@ -133,6 +145,10 @@ export default {
       'A revolution came, so why did nothing change for Weizhuang or for Ah Q?',
       'In the last scene, Ah Q is ashamed that his circle is not round. What kind of person does this show?',
       'Watching an innocent person’s death as a show still happens in some form today. Where do we see it?',
+    ],
+    quiz: [
+      { q: 'Ah Q tried his best, but the circle came out crooked. What does ‘crooked’ mean?', c: ['very large', 'not straight or even', 'perfectly round', 'very dark'], a: 1 },
+      { q: 'What did the Fake Foreign Devil say when Ah Q asked to join the revolution?', c: ['He welcomed Ah Q warmly.', 'He asked Ah Q to keep watch.', 'He gave Ah Q a silk skirt.', 'He told Ah Q to get out.'], a: 3 },
     ],
     lines: [
       ['해설', 'In the last part, Ah Q left Weizhuang as if he had been chased away.'],
@@ -175,6 +191,10 @@ export default {
       'The rainy gate, the dead bodies, and the torch are all dark. How do they reflect the characters’ hearts?',
       'Some say anything is fine if you do it to survive. How can we answer that idea?',
     ],
+    quiz: [
+      { q: 'The servant had been dismissed by his master. What does ‘dismissed’ mean?', c: ['given a big reward', 'made a palace guard', 'sent away from his job', 'taught to use a sword'], a: 2 },
+      { q: 'According to the old woman, what had the dead woman done?', c: ['She sold snakes as dried fish.', 'She pulled hair to make wigs.', 'She set fire to the great gate.', 'She robbed the palace guards.'], a: 0 },
+    ],
     lines: [
       ['해설', 'One evening, a servant waited for the rain to stop under Rashomon, the great gate of Kyoto.'],
       ['해설', 'For years, earthquakes, whirlwinds, fires, and famine had struck the capital. The city was in ruins.'],
@@ -216,6 +236,10 @@ export default {
       'The writer shows the quiet lotus pond of paradise next to the boiling pit of hell. How does that feel?',
       'Have you ever felt the wish to save only yourself clash with the wish to live together?',
     ],
+    quiz: [
+      { q: 'Countless sinners were climbing the thread. What does ‘countless’ mean?', c: ['too many to count', 'very few', 'very small', 'very quiet'], a: 0 },
+      { q: 'What happened right after Kandata shouted that the thread was his?', c: ['The other sinners climbed down.', 'The Buddha pulled him up.', 'The thread snapped above his hands.', 'He reached the lotus pond.'], a: 2 },
+    ],
     lines: [
       ['해설', 'One morning, the Buddha was walking alone beside the lotus pond in paradise.'],
       ['해설', 'The lotus flowers were white as pearls, and a sweet smell spread from them without end.'],
@@ -255,6 +279,10 @@ export default {
       'Naigu’s nose became short, but he suffered even more. Why?',
       'People feel a little sorry when someone escapes misfortune. In what tone does the writer criticize these watchers?',
       'Have you ever changed yourself to fit others’ eyes, only to feel more uncomfortable?',
+    ],
+    quiz: [
+      { q: 'Day by day, Naigu grew more irritable. What does ‘irritable’ mean?', c: ['very calm', 'easily annoyed', 'very sleepy', 'very generous'], a: 1 },
+      { q: 'How did Naigu feel when his nose became long again?', c: ['angry at his disciple', 'afraid of the doctor', 'sad and ashamed', 'light-hearted and relieved'], a: 3 },
     ],
     lines: [
       ['해설', 'Zenchi Naigu, a high priest of Ikenoo, had a nose about six inches long.'],
@@ -296,6 +324,10 @@ export default {
       'Du Zichun called out to his mother instead of becoming an immortal. What does his choice tell us?',
       'He becomes rich three times and poor three times. What role does this repeating pattern play?',
       'Have you ever felt that living like a decent person matters more than money or success?',
+    ],
+    quiz: [
+      { q: 'Du Zichun lived in luxury and became poor again. What does ‘luxury’ mean?', c: ['hard and honest work', 'great comfort that costs a lot', 'a small and simple life', 'fear and loneliness'], a: 1 },
+      { q: 'What did the old man give Du Zichun at the end?', c: ['a cartload of gold', 'a green bamboo stick', 'a place among the immortals', 'a house and a field'], a: 3 },
     ],
     lines: [
       ['해설', 'At sunset on a spring day, a young man named Du Zichun stood blankly by the west gate of Luoyang.'],
@@ -339,6 +371,10 @@ export default {
       'The father took money from the wedding and gave it to Rahmat. What feelings are in that act?',
       'Have you ever doubted someone from another country just because of how they looked?',
     ],
+    quiz: [
+      { q: 'Mini knew what it meant, and she blushed. What does ‘blushed’ mean?', c: ['turned red in the face', 'cried out loud', 'ran out of the room', 'shook her head'], a: 0 },
+      { q: 'What did Mini’s father do so that Rahmat could see his daughter?', c: ['He wrote a letter to Rahmat’s family.', 'He sent Mini to Kabul.', 'He gave Rahmat money to go home.', 'He gave Rahmat a job.'], a: 2 },
+    ],
     lines: [
       ['해설', 'A writer in Kolkata, India, had a five-year-old daughter named Mini. Mini never stopped talking.'],
       ['미니', 'Father, they say elephants in the sky spray water with their trunks, and that’s rain. Is it true?'],
@@ -379,6 +415,10 @@ export default {
       'For the postmaster it was a passing meeting. What was it for Ratan?',
       'Compare the postmaster’s thoughts on the boat with Ratan’s waiting. How are they different?',
       'A child with no one to lean on may cling to one word from an adult. How should we see this reality?',
+    ],
+    quiz: [
+      { q: 'The postmaster asked for a transfer, but it was refused. What does ‘transfer’ mean?', c: ['a long holiday', 'a move to work in another place', 'a raise in pay', 'a letter of thanks'], a: 1 },
+      { q: 'How did Ratan care for the postmaster when he had a fever?', c: ['She brought a doctor from Kolkata.', 'She wrote to his mother.', 'She took him home by boat.', 'She sat by his bed all night.'], a: 3 },
     ],
     lines: [
       ['해설', 'A young postmaster who grew up in Kolkata was sent to Ulapur, a small village in Bengal.'],

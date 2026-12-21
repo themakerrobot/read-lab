@@ -9,6 +9,10 @@ export default {
       'Emil did not shout. He only showed cold contempt. Why was that a heavier punishment for the boy?',
       'When we make a mistake that cannot be undone, how should we live with it afterward?',
     ],
+    quiz: [
+      { q: 'The boy stammered out the truth. What does ‘stammered’ mean?', c: ['shouted in a loud voice', 'spoke with stops and repeated sounds', 'whispered in a calm voice', 'wrote it down in a letter'], a: 1 },
+      { q: 'What did the boy do with his own butterflies at the end?', c: ['He crushed them one by one.', 'He gave them all to Emil.', 'He sold them to a collector.', 'He set them free in the field.'], a: 0 },
+    ],
     lines: [
       ['해설', 'One summer evening, I showed an old friend the butterfly box I had started collecting again.'],
       ['해설', 'He looked at a yellow moth for a long time. Then he quietly closed the lid.'],
@@ -49,6 +53,10 @@ export default {
       'Why do you think Reinhard lost Elisabeth?',
       'The story begins in an old man’s room and goes back to his childhood. What mood does this create?',
       'Have you ever put off saying something important and missed your chance? What made you hesitate?',
+    ],
+    quiz: [
+      { q: 'A wandering girl played the zither. What does ‘wandering’ mean?', c: ['very rich and famous', 'very tired and sleepy', 'working at the university', 'moving from place to place'], a: 3 },
+      { q: 'What news did the letter from Reinhard’s mother bring?', c: ['Elisabeth was coming to the university.', 'Erich had sold his farm.', 'Elisabeth had agreed to marry Erich.', 'Elisabeth had moved to India.'], a: 2 },
     ],
     lines: [
       ['해설', 'One late autumn afternoon, a well-dressed old man slowly walked up a hill with his cane.'],
@@ -91,6 +99,10 @@ export default {
       'How do the quiet conversations and the descriptions of nature show the feelings of the two people?',
       'In those days, parents often chose whom their children married. How is that different today?',
     ],
+    quiz: [
+      { q: 'He felt her hand tremble slightly. What does ‘tremble’ mean?', c: ['grow warm', 'shake a little', 'hold on tightly', 'point at something'], a: 1 },
+      { q: 'What happened when Reinhard swam toward the white water lily?', c: ['He picked it and gave it to Elisabeth.', 'Erich picked it for him.', 'It sank under the water.', 'He could not reach it and turned back.'], a: 3 },
+    ],
     lines: [
       ['해설', 'In the last part, Reinhard heard that Elisabeth would marry Erich.'],
       ['해설', 'Years went by. A young man with a backpack walked down to the farm by Immensee lake.'],
@@ -131,6 +143,10 @@ export default {
       'For sixteen-year-old Vladimir, was first love a joy or a pain?',
       'Zinaida used to play with her admirers. What does her sudden change suggest?',
       'Have you ever done something risky to win someone’s approval? How did you feel then?',
+    ],
+    quiz: [
+      { q: 'His heart burned with jealousy. What does ‘jealousy’ mean?', c: ['great joy and pride', 'fear and anger about losing someone’s love', 'deep tiredness', 'pity for poor people'], a: 1 },
+      { q: 'Zinaida said, “If you really love me.” What did she ask the boy to do?', c: ['kiss her hand', 'guard the garden at night', 'help her wind yarn', 'jump down from the wall'], a: 3 },
     ],
     lines: [
       ['해설', 'After the guests had gone, three friends stayed and agreed to tell about their first loves.'],
@@ -173,6 +189,10 @@ export default {
       'Zinaida kisses the mark left by the whip. What does it show about her, and why is it shocking?',
       'How can we recognize and stop a relationship that hurts someone in the name of love?',
     ],
+    quiz: [
+      { q: 'Vladimir said, “I just lived in a daze.” What does ‘in a daze’ mean?', c: ['very excited and happy', 'confused and unable to think clearly', 'busy with too much work', 'angry at everyone'], a: 1 },
+      { q: 'What did Vladimir’s father write in his note to his son?', c: ['Take care of your mother.', 'Finish your studies first.', 'Beware of a woman’s love.', 'Go and find Zinaida.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In the last part, Vladimir found out that the man Zinaida loved was his own father.'],
       ['블라디미르', 'I could not hate her, and I could not blame my father. I just lived in a daze.'],
@@ -213,6 +233,10 @@ export default {
       'Through the strange case of a missing nose, what kind of society did Gogol want to laugh at?',
       'Kovalyov trembles before his own nose because it has a higher rank. Why is this funny and bitter at once?',
       'Do we still judge people by their looks or job titles today? Where can you see it?',
+    ],
+    quiz: [
+      { q: 'Kovalyov was horrified when he saw the gentleman. What does ‘horrified’ mean?', c: ['very pleased', 'a little bored', 'calm and relaxed', 'filled with shock and fear'], a: 3 },
+      { q: 'According to the policeman, where was the nose caught?', c: ['getting on a coach to Riga', 'selling snuff on the street', 'walking on Saint Isaac’s Bridge', 'hiding inside a loaf of bread'], a: 0 },
     ],
     lines: [
       ['해설', 'On the twenty-fifth of March, a very strange thing happened in Saint Petersburg.'],
@@ -256,6 +280,10 @@ export default {
       'In the hungry boy’s mind, the oyster keeps changing shape. What effect does this create?',
       'How can a poor person’s situation become a show for others today?',
     ],
+    quiz: [
+      { q: 'The boy swallowed something salty and slimy. What does ‘slimy’ mean?', c: ['hard and dry', 'hot and spicy', 'sweet and crunchy', 'wet, smooth and sticky'], a: 3 },
+      { q: 'Why did the two gentlemen take the boy into the restaurant?', c: ['They wanted to watch him eat oysters.', 'They wanted to give his father a job.', 'They were his father’s old friends.', 'They wanted him to sing for them.'], a: 0 },
+    ],
     lines: [
       ['해설', 'On a rainy autumn evening, an eight-year-old boy stood with his father on a big street in Moscow.'],
       ['해설', 'His father had looked for work for five months. Today he had come out to beg for the first time.'],
@@ -296,6 +324,10 @@ export default {
       'What finally made Madame Lefèvre give up on Pierrot?',
       'At the end, she eats the leftover bread on her way home. What does this tell us about her?',
       'Do people today still measure the value of a life only by money and usefulness?',
+    ],
+    quiz: [
+      { q: 'As she walked, Madame nibbled on the bread. What does ‘nibbled’ mean?', c: ['threw it far away', 'ate it in small bites', 'gave it to Rose', 'hid it in her apron'], a: 1 },
+      { q: 'Why did the bread they threw into the pit not help Pierrot?', c: ['A big dog ate it all.', 'Pierrot did not like bread.', 'The bread fell outside the pit.', 'Rose kept the bread for herself.'], a: 0 },
     ],
     lines: [
       ['해설', 'Madame Lefèvre was a widow in the Normandy countryside. She was one of the stingiest people in the village.'],
@@ -338,6 +370,10 @@ export default {
       'At the end, his shout to get sent back to prison is ignored. Why does that feel even lonelier?',
       'What should a society do so that the words of powerless people are not ignored?',
     ],
+    quiz: [
+      { q: 'He shouted in a hoarse voice. What does ‘hoarse’ mean?', c: ['sweet and high', 'soft and gentle', 'loud and cheerful', 'rough and low, like a sore throat'], a: 3 },
+      { q: 'What did the policeman do when Crainquebille shouted at him on the rainy night?', c: ['He arrested him at once.', 'He took him to the judge.', 'He told him to go home.', 'He bought him some food.'], a: 2 },
+    ],
     lines: [
       ['해설', 'For half a century, Crainquebille had pushed his vegetable cart through the streets of Montmartre in Paris.'],
       ['해설', 'He could not read, but he was honest. He called out cabbages, carrots, and leeks, and lived quietly.'],
@@ -379,6 +415,10 @@ export default {
       'Why did Abbot Hans try to bring back the miracle flower for the sake of a robber?',
       'The miracle disappears at one doubting shout from the lay brother. What does this scene say?',
       'What would it take to give a second chance to someone the world has thrown away?',
+    ],
+    quiz: [
+      { q: 'The robber father was an outlaw. What does ‘outlaw’ mean?', c: ['a monk who keeps a garden', 'a leader of the church', 'someone driven out for breaking the law', 'a child who shows the way'], a: 2 },
+      { q: 'What did the archbishop ask for before he would pardon the robber?', c: ['a bag of gold', 'the robber’s cave', 'a letter from the robber', 'a flower from that forest'], a: 3 },
     ],
     lines: [
       ['해설', 'A robber’s family lived in a cave in Göinge Forest in southern Sweden. The father was an outlaw.'],

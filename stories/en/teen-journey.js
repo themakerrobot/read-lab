@@ -9,6 +9,10 @@ export default {
       'A careless fan stroke broke the code. What does this say about discovery and chance?',
       'When someone wants to try something risky, do you usually stop them or cheer them on?',
     ],
+    quiz: [
+      { q: 'Axel was a careful, rather ‘timid’ young man. What does ‘timid’ mean?', c: ['bold and fearless', 'shy and easily frightened', 'quick to get angry', 'very wise and learned'], a: 1 },
+      { q: 'Why did Axel finally tell his uncle how to read the message?', c: ['Grauben asked him to tell his uncle.', 'He wanted to become a famous scholar.', 'Martha had already found the answer.', 'Nobody in the house could eat until it was solved.'], a: 3 },
+    ],
     lines: [
       ['해설', 'In May 1863, Professor Lidenbrock lived in an old house in Hamburg, Germany.'],
       ['해설', 'He was a famous mineralogist. He knew a great deal, but he was even better known for his temper.'],
@@ -49,6 +53,10 @@ export default {
       'Saknussemm’s books were burned. What does his story suggest about knowledge and power?',
       'Why is quiet Hans shown as the most trustworthy person on this adventure?',
       'Have you ever hoped for an excuse to avoid something frightening? What did you do?',
+    ],
+    quiz: [
+      { q: 'The professor paced the crater, burning with ‘impatience.’ What does ‘impatience’ mean?', c: ['deep and quiet sadness', 'being unable to wait calmly', 'great fear of heights', 'careful, slow thinking'], a: 1 },
+      { q: 'How did they know which of the three openings to go down?', c: ['The shadow of Scartaris stopped at the middle one.', 'Hans heard water in the left one.', 'The professor tossed a coin.', 'Fridriksson drew them a map.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Axel broke the code, and his uncle decided to travel into the earth.'],
@@ -91,6 +99,10 @@ export default {
       'Hans found water by listening instead of talking. What can we learn from him?',
       'When you cannot decide whether to give up or hold on, what helps you choose?',
     ],
+    quiz: [
+      { q: 'With ‘parched’ mouths, they walked back the way they came. What does ‘parched’ mean?', c: ['wet and cold', 'full of food', 'sore from shouting', 'very dry from thirst'], a: 3 },
+      { q: 'Why did the eastern tunnel fail the travelers?', c: ['It was flooded with hot water.', 'It was blocked by Saknussemm’s dagger.', 'It ran sideways instead of down and ended at rock.', 'It led back up to the crater.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, the three travelers climbed down the chimney of the Sneffels volcano.'],
       ['해설', 'The tunnel was pitch dark, but the professor’s electric lamps lit the walls softly.'],
@@ -132,6 +144,10 @@ export default {
       'How do the underground sea and giant mushrooms mix the science of that time with Verne’s imagination?',
       'Has someone’s voice ever given you strength when you felt completely lost?',
     ],
+    quiz: [
+      { q: 'Ancient plants there survive above ground only as ‘fossils.’ What are ‘fossils’?', c: ['fresh young plants', 'remains of ancient life kept in rock', 'shiny gemstones', 'tools made of bone'], a: 1 },
+      { q: 'What did Hans use to build the raft?', c: ['Old fossil wood from the shore.', 'Stems of the giant mushrooms.', 'Animal bones tied with rope.', 'Planks carried from Iceland.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, the thirsty travelers were saved by the stream that Hans had found.'],
       ['해설', 'After many days following the stream, Axel, walking ahead, suddenly stopped.'],
@@ -172,6 +188,10 @@ export default {
       'They never reached the center. Can this journey be called a failure?',
       'Lidenbrock, Axel, and Hans have very different characters. What part did each one play in the adventure?',
       'If there is a place nobody truly understands yet, where would you like to explore?',
+    ],
+    quiz: [
+      { q: 'Axel learned the fireball had ‘reversed’ their compass needle. What does ‘reversed’ mean?', c: ['broken into pieces', 'made much brighter', 'turned the opposite way', 'stopped completely'], a: 2 },
+      { q: 'Why did the travelers blast the rock with gunpowder?', c: ['They wanted to scare the sea monsters.', 'A huge boulder blocked the passage.', 'They needed to signal for help.', 'They were trying to light a fire.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, the three travelers were reunited and set out on the underground sea by raft.'],

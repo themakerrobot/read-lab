@@ -9,6 +9,10 @@ export default {
       'No one made room for the old man, but the pilgrim gave him his seat. What does this scene show?',
       'If you chose a path your family opposed, what would help you stand by that choice?',
     ],
+    quiz: [
+      { q: '“Jews were scorned everywhere.” What does ‘scorned’ mean?', c: ['greatly admired', 'carefully protected', 'warmly welcomed', 'looked down on'], a: 3 },
+      { q: 'According to Brian, why did he lose to Ivanhoe at Acre?', c: ['His horse was tired.', 'His lance was broken.', 'He was wounded in the side.', 'The judges were unfair.'], a: 0 },
+    ],
     lines: [
       ['해설', 'England, at the end of the twelfth century. More than a hundred years had passed since the Normans conquered it.'],
       ['해설', 'Norman lords ruled in French, while the Saxons, who had lost their lands, kept their old English ways.'],
@@ -49,6 +53,10 @@ export default {
       'The pilgrim risked danger to help Isaac. What side of knighthood does this show?',
       'Prince John mocked both Isaac and the Saxons at once. What does this reveal about how he used power?',
       'When many people look down on one group, how can you stand against that mood?',
+    ],
+    quiz: [
+      { q: '“Prince John presided.” What does ‘presided’ mean?', c: ['fought in the first match', 'refused to attend', 'was in charge of the event', 'watched in secret'], a: 2 },
+      { q: 'Why did the pilgrim wake Isaac at dawn?', c: ['Cedric wanted Isaac to leave his hall.', 'The Templar planned to seize Isaac on the road.', 'The tournament at Ashby was starting.', 'Rebecca had sent for her father.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, at Cedric’s hall, the pilgrim told the Templar Brian the name of Ivanhoe.'],
@@ -91,6 +99,10 @@ export default {
       'How were the forest outlaws who let Gurth go different from ordinary robbers?',
       'If you could be judged only by your skill, with your identity hidden, what would you want to show?',
     ],
+    quiz: [
+      { q: '“I can face death with a clearer conscience than you.” What does ‘conscience’ mean?', c: ['your skill with weapons', 'your family name and rank', 'your fear of losing', 'your inner sense of right and wrong'], a: 3 },
+      { q: 'Why did Rebecca secretly give the money back to Gurth?', c: ['She felt they owed the knight for protecting her father.', 'She thought the payment was too small.', 'She wanted the knight to buy a new horse.', 'Her father told her to return it.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, an unknown knight entered the lists at Ashby and challenged Brian to mortal combat.'],
       ['브리앙', 'You chose the sharp lance. Have you made your confession? You throw your life away so easily.'],
@@ -129,6 +141,10 @@ export default {
       'Cedric recognized his son but sat back down. What was struggling inside him?',
       'Locksley refused to become the prince’s guard. What values do his words reveal?',
       'Like Rebecca, who helped a near stranger at some risk, how far would you go to help?',
+    ],
+    quiz: [
+      { q: '“Cedric recognized the son he had banished.” What does ‘banished’ mean?', c: ['trained to become a knight', 'searched for everywhere', 'forgiven for a mistake', 'sent away and forbidden to return'], a: 3 },
+      { q: 'Why did Locksley refuse to become Prince John’s guard?', c: ['He did not want to take any prize.', 'He had already promised to serve Cedric.', 'He was King Richard’s man and wanted to live freely.', 'He was afraid of the Norman knights.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, the unknown knight beat every challenger and chose Rowena as queen.'],
@@ -169,6 +185,10 @@ export default {
       'Ivanhoe’s tone grew stiff when he learned Rebecca was Jewish. What does this show about prejudice?',
       'Gurth wanted to rescue the master who had tied him up. What kind of character does this show?',
       'Rowena was the first to say they should help people in trouble. What does it take to act like her?',
+    ],
+    quiz: [
+      { q: '“We disguise ourselves as outlaws.” What does ‘disguise’ mean?', c: ['change your looks to hide who you are', 'make a promise to fight together', 'hide treasure in a safe place', 'send a warning to an enemy'], a: 0 },
+      { q: 'Who were the men in green who attacked Cedric’s party?', c: ['Locksley and his forest companions', 'Prince John’s royal guards', 'De Bracy’s and Brian’s men dressed as outlaws', 'the guards Isaac had hired'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, the unknown knight was revealed as Ivanhoe, and the wounded man was cared for by Rebecca.'],
@@ -211,6 +231,10 @@ export default {
       'Rowena and Rebecca were held in the same castle. How did each of them stand up to threats?',
       'Where does the idea that the strong may take from the weak still survive today?',
     ],
+    quiz: [
+      { q: '“Isaac was thrown into a dark dungeon.” What is a ‘dungeon’?', c: ['a high room in a tower', 'a large dining hall', 'a stable for horses', 'a dark prison under a castle'], a: 3 },
+      { q: 'Why did Brian swear he would not touch Rebecca that day?', c: ['Front-de-Boeuf ordered him to leave her alone.', 'She stood on the high ledge and would not yield.', 'Rowena begged him to let her go.', 'Isaac paid him a thousand pounds.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Cedric’s party and Isaac and his daughter were taken to Torquilstone Castle.'],
       ['해설', 'The prisoners were locked up separately in different parts of the castle.'],
@@ -250,6 +274,10 @@ export default {
       'Ivanhoe values honor like life itself, while Rebecca values human life more. Whose view do you share?',
       'Wamba chose to stay imprisoned in place of his master. What role does the jester play in this novel?',
       'How does seeing a battle through someone else’s words change what we notice?',
+    ],
+    quiz: [
+      { q: '“In the corridor, an old Saxon woman stopped him.” What is a ‘corridor’?', c: ['a deep ditch around a castle', 'a long hallway inside a building', 'a narrow forest path', 'a small room for prayer'], a: 1 },
+      { q: 'What did Rebecca say was the courage she knew?', c: ['fighting for honor', 'leading soldiers into battle', 'healing wounds', 'keeping silent in danger'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, the people outside sent a warning, and Wamba entered the castle disguised as a friar.'],
@@ -291,6 +319,10 @@ export default {
       'Between Locksley the outlaw and the Prior, who is shown as more just?',
       'Why do the weak so often take the blame for wrongs done by the powerful?',
     ],
+    quiz: [
+      { q: '“Both had to pay a ransom to be freed.” What is a ‘ransom’?', c: ['a reward for winning a contest', 'a tax paid to the king', 'a gift given at a wedding', 'money paid to free a prisoner'], a: 3 },
+      { q: 'Why did the Templar knights put all the blame on Rebecca?', c: ['Isaac refused to pay them a ransom.', 'They wanted to cover up Brian’s wrongdoing.', 'Rebecca had insulted the Grand Master.', 'Prince John ordered them to do it.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Torquilstone Castle burned down, and Brian fled with Rebecca.'],
       ['해설', 'The next morning, the forest men gathered under a great oak tree.'],
@@ -331,6 +363,10 @@ export default {
       'Brian sent Rebecca a note to save her, yet stood on the side accusing her. What kind of person is he?',
       'If prejudice decides a verdict instead of evidence, how can a society correct itself?',
     ],
+    quiz: [
+      { q: '“Rebecca had healed his legs with an ointment.” What is an ‘ointment’?', c: ['a magic spell spoken aloud', 'a sharp tool for cutting', 'a cream put on skin to heal it', 'a prayer said at night'], a: 2 },
+      { q: 'What did Brian’s secret note tell Rebecca to do?', c: ['Confess and ask for mercy.', 'Run away with him that night.', 'Write a letter to Ivanhoe.', 'Demand a champion.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Grand Master Beaumanoir decided to try Rebecca as a witch.'],
       ['해설', 'Knights sat in rows in the great hall of Templestowe. Rebecca stood before them in a veil.'],
@@ -370,6 +406,10 @@ export default {
       'Rebecca finally chose to leave England. What reality of that time does this ending show?',
       'Why did the author have Brian die from his own violent passions rather than his enemy’s lance?',
       'What does our society need so that neighbors of different cultures and faiths can live together?',
+    ],
+    quiz: [
+      { q: '“A knight on an exhausted horse rode into the lists.” What does ‘exhausted’ mean?', c: ['very fast', 'badly frightened', 'brightly decorated', 'extremely tired'], a: 3 },
+      { q: 'How had Athelstane survived when everyone thought he was dead?', c: ['Friar Tuck healed his wound in the forest.', 'Rebecca hid him from Brian in the castle.', 'The flat of a sword had only knocked him out.', 'He had never been hit by the sword.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Rebecca demanded trial by combat, and the Black Knight revealed that he was King Richard.'],

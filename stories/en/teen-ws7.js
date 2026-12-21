@@ -10,6 +10,10 @@ export default {
       'At the end, we learn the truth about the Old Gentleman. How does this twist change the earlier scenes?',
       'Have you ever made things hard for yourself because of pride or a promise? How do you see that choice now?',
     ],
+    quiz: [
+      { q: 'Pete went out, and at the corner he collapsed. What does ‘collapsed’ mean?', c: ['fell down suddenly', 'ran away quickly', 'sang out loud', 'waved goodbye'], a: 0 },
+      { q: 'Why could Pete hardly walk to the bench this year?', c: ['He had hurt his leg on the way.', 'It was raining very hard.', 'He had walked all night long.', 'Two old ladies had fed him a huge dinner.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Thanksgiving was a holiday Americans made for themselves. And New York had one tradition all its own.'],
       ['해설', 'Every Thanksgiving at noon, Stuffy Pete sat on the same bench in Union Square.'],
@@ -49,6 +53,10 @@ export default {
       'If a town stays honest only by never meeting temptation, is that real honesty?',
       'Richards makes up a memory that never happened. What does this show about the human mind?',
       'What do we need to stay honest even when nobody is watching?',
+    ],
+    quiz: [
+      { q: 'For a long time, the stranger planned his revenge. What does ‘revenge’ mean?', c: ['a gift to say thank you', 'paying someone back for a wrong', 'a long trip abroad', 'a quiet apology'], a: 1 },
+      { q: 'What did Richards remember instead of helping Goodson?', c: ['He stayed silent when Burgess was wrongly driven out.', 'He gave a stranger twenty dollars.', 'He told Goodson to quit gambling.', 'He saved Goodson from a fire.'], a: 0 },
     ],
     lines: [
       ['해설', 'Hadleyburg was famous for its honesty. Its children learned honesty from the cradle.'],
@@ -92,6 +100,10 @@ export default {
       'The motto changed from Lead us not into temptation to Lead us into temptation. What does that mean?',
       'For an honest society, which matters more, keeping temptation away or building the strength to resist it?',
     ],
+    quiz: [
+      { q: 'The town changed one word in its old motto. What does ‘motto’ mean?', c: ['a short saying a group lives by', 'a large sign on the road', 'a list of family names', 'a song for weddings'], a: 0 },
+      { q: 'What was really inside the sack when they opened it?', c: ['forty thousand dollars in gold', 'nineteen sealed letters', 'lead painted to look like gold', 'a check for the Richardses'], a: 2 },
+    ],
     lines: [
       ['해설', 'In the last part, all nineteen leading families sent letters saying they were the owner of the gold.'],
       ['해설', 'At last came the day to open the sack in the town hall. Even reporters came, and every seat was full.'],
@@ -134,6 +146,10 @@ export default {
       'What do you think the seven colored rooms and the ebony clock that strikes every hour stand for?',
       'When disaster comes, some people try to keep only themselves safe. How do we see this today?',
     ],
+    quiz: [
+      { q: 'Prince Prospero took a thousand nobles to a lonely castle. What does ‘nobles’ mean?', c: ['people of high rank', 'poor farmers', 'hired soldiers', 'traveling musicians'], a: 0 },
+      { q: 'What did the crowd find inside the strange guest’s burial cloth and mask?', c: ['Prince Prospero', 'nothing at all', 'a sick noble', 'an old clown'], a: 1 },
+    ],
     lines: [
       ['해설', 'The Red Death had swept the country for a long time. No plague had ever been so terrible.'],
       ['해설', 'First came dizziness, then blood seeped from every pore. In half an hour, it was all over.'],
@@ -174,6 +190,10 @@ export default {
       'Giovanni is drawn to Beatrice and afraid of her at the same time. What does that show?',
       'The beautiful purple flower is really poison. What mood does this contrast give the story?',
       'Have you ever judged someone only by rumors? What might you have missed?',
+    ],
+    quiz: [
+      { q: 'The bouquet seemed to wither in her hands. What does ‘wither’ mean?', c: ['grow bigger', 'dry up and droop', 'smell sweeter', 'open wide'], a: 1 },
+      { q: 'What did Professor Baglioni say about Rappaccini?', c: ['He cares more about science than about people.', 'He is a poor and gentle old doctor.', 'He gave up science long ago.', 'He has never had any children.'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, a young man named Giovanni came from southern Italy to Padua to study.'],
@@ -216,6 +236,10 @@ export default {
       'What kind of scientist does Rappaccini show, and what kind does Baglioni show?',
       'When scientific progress clashes with human happiness, what should guide our choices?',
     ],
+    quiz: [
+      { q: 'Baglioni gave Giovanni a silver vial. What is a ‘vial’?', c: ['a silver ring', 'a small bottle for liquid', 'a folded letter', 'a sharp knife'], a: 1 },
+      { q: 'What did Rappaccini tell his daughter as she drank the medicine?', c: ['She had to leave the garden.', 'She would become an ordinary girl.', 'She must never see Giovanni again.', 'She was no longer alone.'], a: 3 },
+    ],
     lines: [
       ['해설', 'In the last part, Giovanni secretly met Beatrice in the poison garden and fell deeply for her.'],
       ['해설', 'One day, Professor Baglioni came to Giovanni’s room and told him an old tale.'],
@@ -257,6 +281,10 @@ export default {
       'The cry from the first scene is heard again at the end. What kind of chill does this repetition create?',
       'How well do we understand people who work alone with heavy responsibility?',
     ],
+    quiz: [
+      { q: 'The signalman shook with distress. What does ‘distress’ mean?', c: ['great joy', 'great worry and pain', 'deep sleep', 'mild boredom'], a: 1 },
+      { q: 'What did the engine driver do because he could not bear to look?', c: ['He jumped off the train.', 'He rang the signal bell.', 'He covered his face and waved his other arm.', 'He stopped the train in the tunnel.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Halloa! Below there! I called down to a man standing at the bottom of a deep railway cutting.'],
       ['해설', 'Strangely, he did not look up at me. He turned and looked down the line toward the tunnel.'],
@@ -297,6 +325,10 @@ export default {
       'The man threw away his gold and crawled to the very end. What did being alive mean to him?',
       'The man and the sick wolf watch each other and wait. What kind of tension does this scene create?',
       'How can our society help people who carry wounds from extreme experiences?',
+    ],
+    quiz: [
+      { q: 'The sick wolf staggered and coughed. What does ‘staggered’ mean?', c: ['ran very fast', 'jumped up high', 'walked unsteadily, almost falling', 'lay very still'], a: 2 },
+      { q: 'What did the man do with Bill’s bag of gold?', c: ['He carried it to the sea.', 'He hid it under a rock.', 'He gave it to the scientists.', 'He did not touch it.'], a: 3 },
     ],
     lines: [
       ['해설', 'Two men with heavy packs were crossing an icy stream.'],
@@ -340,6 +372,10 @@ export default {
       'The story shows the father’s failure through his young son’s eyes. How does it mix laughter and sadness?',
       'How does society’s pressure to succeed show up in people’s lives today?',
     ],
+    quiz: [
+      { q: 'Father growled and threw an egg at Joe Kane. What does ‘growled’ mean?', c: ['laughed softly', 'sang a happy song', 'whispered kindly', 'made a low, angry sound'], a: 3 },
+      { q: 'What happened when Father pushed the soft egg harder into the bottle?', c: ['It slid into the bottle.', 'It broke all over his hands and clothes.', 'It stood up on its end.', 'It turned hard again.'], a: 1 },
+    ],
     lines: [
       ['해설', 'My father was a cheerful man by nature. He worked as a farmhand and sang at a bar on Saturday nights.'],
       ['해설', 'Then he married my mother, a country schoolteacher. When I was born, they began to dream of getting ahead.'],
@@ -381,6 +417,10 @@ export default {
       'How do his sharpened senses and the strangely quiet road prepare us for the final twist?',
       'How does war shake a person’s beliefs and fate? Can you think of examples from today?',
     ],
+    quiz: [
+      { q: 'Any civilian who touches the bridge will be hanged. What does ‘civilian’ mean?', c: ['a person who is not a soldier', 'an army officer', 'a bridge builder', 'a spy in uniform'], a: 0 },
+      { q: 'Who was the soldier in the gray uniform really?', c: ['Farquhar’s younger brother', 'a Southern officer', 'a Union scout in disguise', 'a runaway prisoner'], a: 2 },
+    ],
     lines: [
       ['해설', 'A man stood on a railroad bridge in northern Alabama. His hands were tied behind him, and a rope was around his neck.'],
       ['해설', 'The rope was tied to a beam above his head. He looked down at the water flowing under the bridge.'],
@@ -420,6 +460,10 @@ export default {
       'Two men tried to become kings in someone else’s land. Why was their dream bound to collapse?',
       'The story is told by a reporter who hears it from someone else. What effect does that have?',
       'How should we read today a work written from the point of view of colonial rulers?',
+    ],
+    quiz: [
+      { q: 'The two men wrote a contract. What does ‘contract’ mean?', c: ['a map of the mountains', 'a written agreement', 'a box of rifles', 'a letter to the Queen'], a: 1 },
+      { q: 'What did the two men promise in their contract?', c: ['to stay away from drink and women', 'to never join village fights', 'to share their gold with the reporter', 'to return to India in a year'], a: 0 },
     ],
     lines: [
       ['해설', 'I was a reporter for a newspaper in British-ruled India. One day on a train, I met a wandering man.'],

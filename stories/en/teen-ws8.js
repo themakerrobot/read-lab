@@ -9,6 +9,10 @@ export default {
       'The narrator answered her questions with I am not sure. What does this show about him?',
       'People first pitied her, then grew tired of her. Do we see this today too?',
     ],
+    quiz: [
+      { q: '“A young widow came to work there.” What is a ‘widow’?', c: ['a woman whose husband has died', 'a woman who has never married', 'a woman who works as a cook', 'a woman who sells goods'], a: 0 },
+      { q: 'Why did the aunt tell Xianglin’s Wife to leave the sacrifice dishes alone?', c: ['She had broken a dish before.', 'She was too sick to work.', 'She had come back too late.', 'She had married twice.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Near the end of the lunar year, I came back to my hometown, Luzhen, and stayed with my uncle.'],
       ['해설', 'Every family was killing chickens and geese for the Blessing, the great New Year sacrifice.'],
@@ -49,6 +53,10 @@ export default {
       'The madman read the words eat people between the lines of virtue and morality. What is he accusing?',
       'How does the form of a madman’s diary make the message sharper?',
       'The last cry is Save the children. What question does it ask our society today?',
+    ],
+    quiz: [
+      { q: 'It is called China’s first modern ‘vernacular’ story. What does ‘vernacular’ mean?', c: ['using old words only scholars read', 'written in a foreign language', 'using the everyday language people speak', 'written as a long poem'], a: 2 },
+      { q: 'What did the madman see between the lines of the history book?', c: ['the dates of old wars', 'the words eat people', 'his brother’s name', 'a map of Wolf Cub Village'], a: 1 },
     ],
     lines: [
       ['해설', 'I heard that one of two brothers, my old school friends, had been very ill. So I went to visit.'],
@@ -91,6 +99,10 @@ export default {
       'These dream scenes never explain themselves. How do they make you feel?',
       'Have you ever waited a long time for something, or been unable to forget something?',
     ],
+    quiz: [
+      { q: '“My face in her eyes grew blurry.” What does ‘blurry’ mean?', c: ['very bright', 'not clear', 'very large', 'very red'], a: 1 },
+      { q: 'What grew up from under the stone on the woman’s grave?', c: ['a red rose', 'a cedar tree', 'a bamboo shoot', 'a white lily'], a: 3 },
+    ],
     lines: [
       ['해설', 'I had this dream. I sat by a pillow with my arms folded, and the woman lying there spoke quietly.'],
       ['여자', 'I am going to die soon.'],
@@ -132,6 +144,10 @@ export default {
       'Kisuke is happy with two hundred mon. How does this shake Shobei’s heart?',
       'Do we also leave hard questions to people above us instead of judging for ourselves?',
     ],
+    quiz: [
+      { q: 'His brother tried to die so he would not be a ‘burden’. What is a ‘burden’?', c: ['a gift given to a guest', 'a person who helps a doctor', 'a coin used in Kyoto', 'someone or something that is hard to care for'], a: 3 },
+      { q: 'What did Shobei decide to do about the question in his heart?', c: ['Let Kisuke go free in Osaka.', 'Leave it to the judgment of his superiors.', 'Ask the old woman next door.', 'Give Kisuke more money.'], a: 1 },
+    ],
     lines: [
       ['해설', 'The Takasebune was a small boat that went up and down the Takase River in Kyoto.'],
       ['해설', 'When it carried criminals to Osaka on their way to a far island, a low-ranking officer rode along.'],
@@ -171,6 +187,10 @@ export default {
       'Two gentlemen wanted to shoot animals for fun, but they almost became a meal. What is the story mocking?',
       'They keep reading every order in a way that suits them. Why is that funny?',
       'Do we see people today who value nature and life only in money?',
+    ],
+    quiz: [
+      { q: '“Their faces crumpled like paper.” What does ‘crumpled’ mean?', c: ['turned very white', 'grew very thin', 'shone brightly', 'pressed into many folds'], a: 3 },
+      { q: 'Why did the first gentleman think metal things were dangerous there?', c: ['He thought they cooked with electricity.', 'He thought the wildcat would steal them.', 'He thought the dogs would bite them.', 'He thought they would rust in the cold.'], a: 0 },
     ],
     lines: [
       ['해설', 'Two young gentlemen, dressed like British soldiers with shiny guns, were walking deep in the mountains.'],
@@ -214,6 +234,10 @@ export default {
       'Campanella knew the answer but hesitated. What feeling can we read in that?',
       'If a friend is teased because of family problems, how can we stand by them?',
     ],
+    quiz: [
+      { q: '“Campanella just stood there and hesitated too.” What does ‘hesitated’ mean?', c: ['laughed out loud', 'answered right away', 'ran out of the room', 'paused because he was unsure'], a: 3 },
+      { q: 'What did Giovanni take out of his pocket when the conductor checked tickets?', c: ['a silver coin', 'a red ticket', 'a folded green paper', 'a goose leg'], a: 2 },
+    ],
     lines: [
       ['해설', 'In the afternoon class, the teacher pointed to a pale white band on a big star chart.'],
       ['선생님', 'Some call this white band a river, and some call it spilled milk. What is it really?'],
@@ -254,6 +278,10 @@ export default {
       'Giovanni says he would burn for the true happiness of everyone. What does he mean?',
       'How does the story of the scorpion’s fire overlap with Campanella’s choice?',
       'After losing someone dear, what gives us strength to keep going?',
+    ],
+    quiz: [
+      { q: 'The story was found as a ‘manuscript’. What is a ‘manuscript’?', c: ['a writer’s copy before it is printed', 'a story told only out loud', 'a letter from a father', 'a ticket for a long trip'], a: 0 },
+      { q: 'What had Campanella done at the river?', c: ['He pushed Zanelli into the water.', 'He went home early to his mother.', 'He met Giovanni’s father there.', 'He saved Zanelli, who fell from a boat.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, on the night of the star festival, Giovanni boarded the Milky Way train with Campanella.'],
@@ -297,6 +325,10 @@ export default {
       'The story stops at the most exciting moment. What effect does that have?',
       'The women locked behind palace walls make us see history again. How?',
     ],
+    quiz: [
+      { q: '“Unfulfilled desires still remain.” What does ‘unfulfilled’ mean?', c: ['very old and broken', 'hidden under the stones', 'not satisfied or not come true', 'shared by many people'], a: 2 },
+      { q: 'Why did the stranger go to Barich when he was young?', c: ['To study the marble palace.', 'To look for Meher Ali.', 'To catch a train to Calcutta.', 'To collect cotton taxes.'], a: 3 },
+    ],
     lines: [
       ['해설', 'My cousin and I were going back to Calcutta after our Puja holiday trip.'],
       ['해설', 'At a small station where we changed trains, a stranger in North Indian Muslim dress joined our talk.'],
@@ -337,6 +369,10 @@ export default {
       'What role does the bright tangerine color play against the cloudy scenery?',
       'Have you ever judged someone by their looks and later changed your mind?',
     ],
+    quiz: [
+      { q: '“It must be a silly whim.” What is a ‘whim’?', c: ['a careful plan made long ago', 'a loud cry of joy', 'a sudden wish without a good reason', 'a kind of train ticket'], a: 2 },
+      { q: 'Why did the narrator first call the girl a country girl?', c: ['She threw tangerines out of the window.', 'She sat in second class with a third-class ticket.', 'She cried loudly when the train left.', 'She took his newspaper.'], a: 1 },
+    ],
     lines: [
       ['해설', 'On a cloudy winter evening, I sat in the corner of a second-class car on a train leaving Yokosuka.'],
       ['해설', 'No one else was in the car. On the platform, only a caged puppy cried now and then.'],
@@ -376,6 +412,10 @@ export default {
       'Each of the three says, I killed him. Why do you think they say so?',
       'The story shows one event only through different testimonies. What effect does that have?',
       'If everyone remembers things in their own favor, how can we get closer to the truth?',
+    ],
+    quiz: [
+      { q: '“The officials heard testimonies one by one.” What are ‘testimonies’?', c: ['prayers said at a temple', 'rewards for catching a bandit', 'statements about what people saw or did', 'old swords dug from a grave'], a: 2 },
+      { q: 'According to Tajomaru, why did he decide to take the woman?', c: ['The wind lifted her veil and he saw her face.', 'She offered him swords and mirrors.', 'Her husband laughed at him.', 'She asked him to take her away.'], a: 0 },
     ],
     lines: [
       ['해설', 'A man’s body was found in a bamboo grove in the mountains. The officials heard testimonies one by one.'],

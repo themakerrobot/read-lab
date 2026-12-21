@@ -9,6 +9,10 @@ export default {
       'Father Brown solved the crime by listening to footsteps. How did his thinking move, step by step?',
       'Have you ever treated someone differently because of their clothes or their job?',
     ],
+    quiz: [
+      { q: '“His coat bulged oddly at the chest.” What does ‘bulged’ mean?', c: ['was torn in a long line', 'stuck out in a round lump', 'was wet with rain', 'was covered in gold buttons'], a: 1 },
+      { q: 'According to Father Brown, what simple fact made Flambeau’s trick possible?', c: ['The hotel had only twelve waiters.', 'The club members all wore green coats.', 'The owner, Lever, never looked at faces.', 'A gentleman’s evening dress looks like a waiter’s.'], a: 3 },
+    ],
     lines: [
       ['해설', 'The Vernon Hotel in London was so grand that almost nobody could get in.'],
       ['해설', 'Every year, a club of rich gentlemen called the Twelve True Fishermen held a dinner there.'],
@@ -50,6 +54,10 @@ export default {
       'With a theft hidden in a Christmas pantomime, what does Chesterton say about sin and repentance?',
       'Flambeau turned a real policeman into a stage policeman. How was this trick bold, and how was it mean?',
       'Have you ever suspected someone first just because they spoke roughly? What might you have missed?',
+    ],
+    quiz: [
+      { q: 'Sir Leopold ‘glared’ at the young man in the red tie. What does ‘glared’ mean?', c: ['smiled at someone warmly', 'waved at someone politely', 'looked at someone angrily', 'whispered to someone quietly'], a: 2 },
+      { q: 'Who was the policeman lying still on the stage?', c: ['Florian, the French comic actor', 'A real policeman who had been drugged', 'Crook, dressed up as a clown', 'Flambeau in another disguise'], a: 1 },
     ],
     lines: [
       ['해설', 'In his old age, Flambeau liked to say that his most beautiful crime was also his last.'],
@@ -95,6 +103,10 @@ export default {
       'Father Brown invented many clever theories and then threw them away. What can we learn from that?',
       'How is keeping a rule word for word different from keeping its true meaning?',
     ],
+    quiz: [
+      { q: 'When Gow buried the earl alone, people grew ‘suspicious’. What does ‘suspicious’ mean?', c: ['feeling very sad and lonely', 'feeling afraid of the storm', 'feeling glad and grateful', 'feeling that something wrong has happened'], a: 3 },
+      { q: 'Why did the earl leave all the gold of Glengyle to Gow?', c: ['Gow found precious jewels in the caves.', 'Gow saved the earl from a great storm.', 'Gow returned the exact change from a gold coin.', 'Gow was the earl’s long-lost son.'], a: 2 },
+    ],
     lines: [
       ['해설', 'On a stormy evening, Father Brown reached Glengyle Castle at the end of a Scottish valley.'],
       ['해설', 'Flambeau, now a detective, was there with Inspector Craven from Scotland Yard.'],
@@ -135,6 +147,10 @@ export default {
       'The general tried to hide one crime and committed a far greater one. What does this say about evil?',
       'Father Brown decides to stay silent unless an innocent person is blamed. What do you think of his choice?',
       'How far can we trust the stories of our heroes? What do we need when we read history?',
+    ],
+    quiz: [
+      { q: 'Olivier was known as a ‘merciful’ enemy. What does ‘merciful’ mean?', c: ['kind and ready to forgive', 'cruel and violent', 'rich and proud', 'careless and lazy'], a: 0 },
+      { q: 'Why did the English soldiers swear never to tell the truth about the general?', c: ['Because Olivier ordered them to keep quiet', 'Because they had no proof at all', 'Because the general paid them in gold', 'For their country and for his daughter'], a: 3 },
     ],
     lines: [
       ['해설', 'On a frozen winter night, two men in black climbed to a churchyard on a wooded hill.'],
@@ -177,6 +193,10 @@ export default {
       'Leblanc made a thief his hero. What fun and what questions does that give readers?',
       'Nelly understood everything and dropped the camera into the sea. What feelings were behind her choice?',
       'If you learned that someone you liked had done wrong, what would you do?',
+    ],
+    quiz: [
+      { q: 'Ganimard waited at the bottom of the ‘gangway’. What is a ‘gangway’?', c: ['a narrow walkway between a ship and the shore', 'a large dining room on a ship', 'a small boat used for rescue', 'a strong box for carrying jewels'], a: 0 },
+      { q: 'Where were the stolen jewels and money hidden?', c: ['In Rozaine’s locked cabin', 'In Ganimard’s umbrella', 'Inside d’Andrezy’s camera', 'In Lady Jerland’s trunk'], a: 2 },
     ],
     lines: [
       ['해설', 'The steamship La Provence was on a pleasant voyage from France to New York.'],
@@ -221,6 +241,10 @@ export default {
       'Lupin and Ganimard are enemies who respect each other. How is their relationship shown?',
       'Have you ever trusted a famous name and followed it without checking?',
     ],
+    quiz: [
+      { q: '“I admire your Rubens and your Watteau, Baron.” What does ‘admire’ mean?', c: ['to hate something deeply', 'to sell something quickly', 'to like and respect something greatly', 'to hide something carefully'], a: 2 },
+      { q: 'How were the treasures taken out of the castle?', c: ['They were lowered from a window into a boat.', 'They were carried across the bridge by cart.', 'They were sent by train to Batignolles station.', 'They were hidden in fishing baskets.'], a: 0 },
+    ],
     lines: [
       ['해설', 'The Castle of Malaquis stood on a rock in the middle of the River Seine.'],
       ['해설', 'Its owner, Baron Cahorn, had grown rich on the stock market. He hid paintings and treasures there.'],
@@ -263,6 +287,10 @@ export default {
       'How did Leblanc show that what everyone believes can hide the truth?',
       'Ganimard’s confident evidence in court actually helped Lupin. How does that scene make you feel?',
       'Can you find problems around us that come from people seeing only what they already believe?',
+    ],
+    quiz: [
+      { q: 'The man in the dock had ‘hollow’ cheeks. What does ‘hollow’ mean here?', c: ['red and swollen', 'sunken inward', 'covered with hair', 'painted white'], a: 1 },
+      { q: 'What did Lupin make everyone believe, so that nobody suspected the man in the dock?', c: ['That Lupin was very ill in prison', 'That Lupin had confessed everything', 'That Lupin had gone back to New York', 'That Lupin would surely escape'], a: 3 },
     ],
     lines: [
       ['해설', 'Lupin was examining a cigar with a gold band in his cell when the door burst open.'],
@@ -308,6 +336,10 @@ export default {
       'Now that you know Daspry was Lupin, which scenes look different when you read them again?',
       'How far can we accept justice that happens outside the law?',
     ],
+    quiz: [
+      { q: 'One evening, a ‘veiled’ lady came to see the narrator. What does ‘veiled’ mean?', c: ['carrying a heavy bag', 'dressed all in red', 'wearing a thin cloth over her face', 'riding in a carriage'], a: 2 },
+      { q: 'Why did Madame Andermatt come to the narrator’s house?', c: ['She wanted to buy the submarine plans.', 'She was looking for the engineer Lacombe.', 'She wanted him to write about her husband.', 'Her letters, used to threaten her husband, were hidden there.'], a: 3 },
+    ],
     lines: [
       ['해설', 'People often ask how I met Arsene Lupin. It all began on the night of June the twenty-second.'],
       ['해설', 'I had spent the evening hearing crime stories. My friend Jean Daspry walked me home.'],
@@ -351,6 +383,10 @@ export default {
       'Carmilla hides her family story, and Laura decides to trust her. How are their feelings shown?',
       'When we make a new friend, how can we balance trust and caution?',
     ],
+    quiz: [
+      { q: 'The carriage hit a tree root and ‘overturned’. What does ‘overturned’ mean?', c: ['turned over onto its side or top', 'stopped slowly and gently', 'went faster and faster', 'broke into many small pieces'], a: 0 },
+      { q: 'What did the countess ask Laura’s father not to do?', c: ['Tell the general about them', 'Let her daughter go outside', 'Ask about their family', 'Lock her daughter’s door'], a: 2 },
+    ],
     lines: [
       ['해설', 'Deep in the forests of Styria, in Austria, stood an old castle.'],
       ['해설', 'Laura lived there with her English father. Her mother had died when she was very small.'],
@@ -389,6 +425,10 @@ export default {
       'How do the portrait, the funeral hymn, and the locked room slowly build fear?',
       'Laura grew weaker but did not tell her father. What was she feeling?',
       'Why is it important to tell a trusted adult when we feel sick in body or mind?',
+    ],
+    quiz: [
+      { q: 'Laura joined in the ‘hymn’ at the funeral. What is a ‘hymn’?', c: ['a loud cry of pain', 'a short letter of sorrow', 'a song sung to praise God', 'a dance at a village party'], a: 2 },
+      { q: 'What did the doctor tell Laura’s father to do?', c: ['Send her far away to the sea', 'Never leave her alone, especially at night', 'Lock Carmilla’s door every night', 'Give her medicine every morning'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Carmilla came to stay at Laura’s castle after a carriage accident. The two became close friends.'],
@@ -429,6 +469,10 @@ export default {
       'Even after it is all over, Laura still remembers Carmilla. What feeling does her last line leave?',
       'Why do frightening stories and monster stories stay popular across the ages?',
     ],
+    quiz: [
+      { q: 'Carmilla ‘dodged’ with impossible speed. What does ‘dodged’ mean?', c: ['fell down to the ground', 'cried out very loudly', 'moved quickly out of the way', 'stood perfectly still'], a: 2 },
+      { q: 'Who said that old papers told where Mircalla’s tomb lay?', c: ['General Spielsdorf', 'Madame Perrodon', 'The village doctor', 'Baron Vordenburg'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Laura grew weaker as if her strength were being drained. The doctor said never to leave her alone.'],
       ['해설', 'Soon her father drove Laura to the ruined village of Karnstein.'],
@@ -466,6 +510,10 @@ export default {
       'The more the narrator hides his crime, the clearer it becomes. What does Poe say about conscience and guilt?',
       'The narrator keeps excusing himself. How does his voice make you feel? Can we believe him?',
       'What help and habits do we need so that alcohol or anger never carries us away?',
+    ],
+    quiz: [
+      { q: 'He saw the cat in a ‘shabby’ tavern. What does ‘shabby’ mean?', c: ['grand and very expensive', 'old, worn, and in poor condition', 'new and brightly painted', 'hidden deep underground'], a: 1 },
+      { q: 'What made the police tear down the cellar wall?', c: ['The wife’s voice called from upstairs.', 'They found a crack in the plaster.', 'A neighbour told them where to look.', 'A cry came from inside the wall.'], a: 3 },
     ],
     lines: [
       ['해설', 'Tomorrow I die. So today I will unburden my soul and tell this story.'],

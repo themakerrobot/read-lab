@@ -10,6 +10,10 @@ export default {
       'He said the Way lies where river and bank meet. What way of thinking does this show?',
       'When I go somewhere unfamiliar, what do I notice first?',
     ],
+    quiz: [
+      { q: 'Park wrote that envy rose in him. What does ‘envy’ mean?', c: ['fear of the unknown', 'deep sadness', 'pride in your own home', 'wanting what someone else has'], a: 3 },
+      { q: 'Why did the embassy wait in Uiju for days?', c: ['The emperor had not invited them yet.', 'Their boats had been stolen.', 'Summer rains had swollen the Amnok River.', 'Park Ji-won had fallen sick.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In 1780, a Joseon embassy left Hanyang to celebrate the seventieth birthday of the Qing emperor Qianlong.'],
       ['해설', 'Its leader was Park Myeong-won, and his younger cousin Park Ji-won traveled with him.'],
@@ -48,6 +52,10 @@ export default {
       'Why did Park Ji-won see a great sight in broken roof tiles and piles of manure rather than palaces?',
       'He argued there were no roads because there were no carts. How does this reversal persuade readers?',
       'Can we still find people today who refuse to learn from others because of prejudice?',
+    ],
+    quiz: [
+      { q: 'Park stressed making life abundant for the people. What does ‘abundant’ mean?', c: ['short and hard', 'quiet and lonely', 'strict and serious', 'having more than enough'], a: 3 },
+      { q: 'What did Park say was the real reason Joseon’s roads were poor?', c: ['The mountains were too steep for roads.', 'The king banned building new roads.', 'No one used carts, so roads were not improved.', 'Bricks were too costly to use.'], a: 2 },
     ],
     lines: [
       ['해설', 'Traveling deeper into Qing territory, Park Ji-won turned his eyes to how ordinary people lived.'],
@@ -88,6 +96,10 @@ export default {
       'What life did written conversations with brush and paper add to Yeolha Ilgi?',
       'If I were asked to follow another culture’s rituals, how far would I respect them, and where would I stop?',
     ],
+    quiz: [
+      { q: 'Park spent years polishing his notes. What does ‘polishing’ mean here?', c: ['burning and destroying', 'improving and refining', 'hiding and keeping secret', 'selling for money'], a: 1 },
+      { q: 'Why did King Jeongjo criticize writing like Yeolha Ilgi?', c: ['He thought it praised the Ming too much.', 'He found it too short to read.', 'He felt its free style disturbed literature.', 'He believed its dates were false.'], a: 2 },
+    ],
     lines: [
       ['해설', 'About a month after crossing the Amnok River, the embassy reached Yanjing, today’s Beijing.'],
       ['해설', 'But the emperor was not in Beijing. He was at his summer palace in Rehe, beyond the Great Wall.'],
@@ -127,6 +139,10 @@ export default {
       'Ryu Seong-ryong recorded even his own faction’s mistake. How does that add value to his record?',
       'When pleasant words clash with warnings to prepare, what should a society base its judgment on?',
     ],
+    quiz: [
+      { q: '“Underestimating the enemy seems like the most dangerous thing.” What does ‘underestimating’ mean?', c: ['thinking someone is weaker than they are', 'praising someone too much', 'running away from someone', 'making a deal with someone'], a: 0 },
+      { q: 'Whom did Ryu recommend as naval commander of Jeolla?', c: ['Sin Rip', 'Yi Sun-sin', 'Kim Seong-il', 'Hwang Yun-gil'], a: 1 },
+    ],
     lines: [
       ['해설', 'Ryu Seong-ryong was a chief minister of Joseon who managed the army and supplies during the Imjin War.'],
       ['해설', 'After the war he retired to his hometown, Andong, and wrote Jingbirok while looking back on it.'],
@@ -165,6 +181,10 @@ export default {
       'What feelings does the scene of leaving the capital at dawn in the rain stir in readers?',
       'When a crisis strikes, what responsibility must a leader keep to the very end?',
     ],
+    quiz: [
+      { q: 'The royal procession left Hanyang in pouring rain. What is a ‘procession’?', c: ['a large battle on a plain', 'a secret meeting at night', 'a letter sent to another country', 'a group moving forward in a line'], a: 3 },
+      { q: 'Why did Ryu write about such shameful events in detail?', c: ['The king ordered him to blame the generals.', 'He wanted to record only success.', 'Hiding them would let the same things happen again.', 'He hoped the Ming would send more troops.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In April 1592, Japanese troops swarmed into Busan, and the Imjin War began.'],
       ['해설', 'Commander Jeong Bal of Busan and Magistrate Song Sang-hyeon of Dongnae fought back, but the forts fell one by one.'],
@@ -200,6 +220,10 @@ export default {
       'Why did Ryu Seong-ryong write so much about Yi Sun-sin near the end of Jingbirok?',
       'What effect comes from placing criticism of mistakes and praise of merit in the same book?',
       'To learn from past failures, what should individuals and societies record and remember?',
+    ],
+    quiz: [
+      { q: 'Slander and the court’s doubts put Yi in prison. What is ‘slander’?', c: ['a heavy iron chain', 'false words that harm someone’s name', 'a prize for bravery', 'a secret battle plan'], a: 1 },
+      { q: 'What happened at Myeongnyang?', c: ['Won Gyun’s navy suffered a terrible defeat.', 'The Ming army retook Pyeongyang.', 'Gwon Yul won a great battle.', 'Yi drove back a far larger fleet with a few ships.'], a: 3 },
     ],
     lines: [
       ['해설', 'In the summer of 1592, Yi Sun-sin’s navy defeated the Japanese fleet again and again, at Okpo, Hansando, and elsewhere.'],
@@ -238,6 +262,10 @@ export default {
       'How are the excitement and fear of a ten-year-old crown princess shown in her memoir?',
       'If I had to leave my family young and live under strict rules, what would be hardest?',
     ],
+    quiz: [
+      { q: 'Yeongjo was always stern with the prince. What does ‘stern’ mean?', c: ['warm and gentle', 'strict and serious', 'silly and playful', 'sick and weak'], a: 1 },
+      { q: 'How did Lady Hyegyeong feel about leaving home to become crown princess?', c: ['She was filled with sadness.', 'She was proud and eager.', 'She was angry at her father.', 'She felt nothing at all.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Lady Hyegyeong of the Hong family was born in 1735, the daughter of Hong Bong-han.'],
       ['해설', 'In 1744, at ten, she entered the palace as crown princess. The crown prince was born the same year as her.'],
@@ -274,6 +302,10 @@ export default {
       'What did Lady Hyegyeong see as the main cause of her husband’s tragedy, and why?',
       'What strengths and limits does a record by the closest witness have?',
       'How can families and society help people who suffer from mental illness?',
+    ],
+    quiz: [
+      { q: 'Even changing clothes became a torment for him. What is a ‘torment’?', c: ['great suffering', 'a small reward', 'a happy surprise', 'a quiet rest'], a: 0 },
+      { q: 'Why should Hanjungnok be compared with other records like the Annals?', c: ['It was written in a foreign language.', 'It is one writer’s memory, shaped by her situation.', 'Most of its pages were lost.', 'King Yeongjo wrote parts of it.'], a: 1 },
     ],
     lines: [
       ['해설', 'As the prince grew, his father King Yeongjo scolded him often.'],
@@ -313,6 +345,10 @@ export default {
       'What longing can we feel in her effort to tell her grandson the hidden story?',
       'When one person’s memory differs from official records, how should we respect and examine it?',
     ],
+    quiz: [
+      { q: 'She faced another great sorrow in old age. What does ‘sorrow’ mean?', c: ['great wealth', 'a long journey', 'strong anger', 'deep sadness'], a: 3 },
+      { q: 'What did Jeongjo do for his father, Crown Prince Sado?', c: ['He hid that he was Sado’s son.', 'He moved his father’s tomb to Hwasan in Suwon.', 'He wrote a memoir about his father.', 'He held a feast for him in Hanyang.'], a: 1 },
+    ],
     lines: [
       ['해설', 'In 1776, King Yeongjo died, and Lady Hyegyeong’s son took the throne as King Jeongjo.'],
       ['해설', 'On becoming king, Jeongjo made it clear that he was the son of Crown Prince Sado.'],
@@ -347,6 +383,10 @@ export default {
       'Why does the Gyechuk Diary place the parting of the young prince and his mother at the center?',
       'What feelings does writing from inside the palace pass on to readers?',
       'When the powerless become victims of power struggles, how can a society prevent it?',
+    ],
+    quiz: [
+      { q: 'The young prince was always watched with suspicion. What does ‘suspicion’ mean?', c: ['a feeling that someone may do wrong', 'deep love and trust', 'great pity', 'loud praise'], a: 0 },
+      { q: 'Why does the teacher say we must remember who wrote the Gyechuk Diary?', c: ['The writer was Gwanghaegun himself.', 'The writer was on the queen’s side.', 'It was written by a Ming envoy.', 'It was written centuries later.'], a: 1 },
     ],
     lines: [
       ['해설', 'In 1608, Gwanghaegun succeeded King Seonjo on the throne.'],
@@ -385,6 +425,10 @@ export default {
       'How does a record that vividly shows one side’s suffering affect readers’ judgment?',
       'When judging a leader of the past, how should we weigh different records and achievements together?',
     ],
+    quiz: [
+      { q: 'Voices kept calling for her to be deposed. What does ‘deposed’ mean?', c: ['given a higher rank', 'removed from power', 'sent on a journey', 'praised in public'], a: 1 },
+      { q: 'What other view of Gwanghaegun does the narrator mention?', c: ['He freed the queen from the West Palace.', 'He wrote the Gyechuk Diary himself.', 'He kept a neutral policy between Ming and Later Jin.', 'He moved the capital to Ganghwa Island.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Even after Prince Yeongchang’s death, the attacks on Queen Dowager Inmok did not stop.'],
       ['해설', 'At court, voices kept calling for her to be deposed.'],
@@ -421,6 +465,10 @@ export default {
       'What feelings lie behind lonely Yang betting with the Buddha just to find a partner?',
       'How does the chill in the neighbors’ poems hint at what will be revealed later?',
       'What kind of companion can we be for people who are lonely?',
+    ],
+    quiz: [
+      { q: 'Yang recited poems about his loneliness. What does ‘recited’ mean?', c: ['said aloud from memory', 'wrote down quickly', 'tore up angrily', 'drew in pictures'], a: 0 },
+      { q: 'What did the young woman give Yang on the third day?', c: ['Wooden dice', 'A pear blossom', 'A silver bowl', 'A poem on paper'], a: 2 },
     ],
     lines: [
       ['해설', 'In Namwon, Jeolla Province, lived a young man named Yang. He had lost his parents early and was still unmarried.'],
@@ -463,6 +511,10 @@ export default {
       'How does the meal where only the sound of a spoon is heard show the distance between life and death?',
       'How can those left behind remember and comfort the people lost to war or disaster?',
     ],
+    quiz: [
+      { q: '“Thanks to your devotion, I have been reborn.” What does ‘devotion’ mean?', c: ['a large sum of money', 'loving, faithful care', 'a clever trick', 'a long journey'], a: 1 },
+      { q: 'Why did the servant notice the bowl Yang was holding?', c: ['It had been stolen from the temple.', 'It belonged to the Buddha statue.', 'It had been buried with the young lady.', 'It was a gift from Japanese pirates.'], a: 2 },
+    ],
     lines: [
       ['해설', 'The next day, Yang stood by the road to Boryeonsa holding the silver bowl.'],
       ['해설', 'Sure enough, a noble family’s procession approached. They were going to the temple to honor their late daughter.'],
@@ -500,6 +552,10 @@ export default {
       'Why did ordinary people add imagination to history and turn Im Gyeong-eop into a hero?',
       'What inner conflict do we sense when Im lowers his sword at the news of surrender?',
       'After a nation suffers a great humiliation, what kinds of stories comfort people?',
+    ],
+    quiz: [
+      { q: 'Im’s vow would later lead him down a harder road. What is a ‘vow’?', c: ['a loud cry', 'a serious promise', 'a sharp sword', 'a secret map'], a: 1 },
+      { q: 'Why did the land of Ho take another road to attack Hanyang?', c: ['The Amnok River was frozen.', 'The Ming emperor told it to.', 'Its king wanted to see the sea.', 'It feared Im at Uiju.'], a: 3 },
     ],
     lines: [
       ['해설', 'The Tale of Im Gyeong-eop is a Korean novel by an unknown author about a real general.'],
@@ -540,6 +596,10 @@ export default {
       'What effect does the story create by blaming the villain Kim Ja-jeom for the tragedy?',
       'What kind of person do Im’s words and attitude reveal when he refuses to bow before the Ho king?',
       'Why do people keep telling the stories of those who were wronged and lost their lives?',
+    ],
+    quiz: [
+      { q: 'Im disguised himself as a monk. What does ‘disguised’ mean?', c: ['hurt himself badly', 'trained very hard', 'wrote a secret letter', 'changed his looks to hide who he was'], a: 3 },
+      { q: 'Why did Im only pretend to fight the Ming?', c: ['His soldiers were too few to fight.', 'The Ho king told him to go easy.', 'The Ming had helped Joseon during the Japanese invasion.', 'He was already a prisoner of Ho.'], a: 2 },
     ],
     lines: [
       ['해설', 'After the Byeongja War, the land of Ho demanded that Joseon send troops to attack the Ming.'],

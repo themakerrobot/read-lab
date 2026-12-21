@@ -9,6 +9,10 @@ export default {
       'The more he explains, the longer his story gets and the more people laugh. How does this deepen his tragedy?',
       'Where today can we see rumors and labels destroy a person?',
     ],
+    quiz: [
+      { q: '“His story grew longer and his oaths grew bigger.” What are ‘oaths’?', c: ['angry shouts at people', 'small gifts for friends', 'long walks around town', 'solemn promises that something is true'], a: 3 },
+      { q: 'Why did Hauchecorne quickly slip the string into his pocket?', c: ['He wanted to hide the lost wallet.', 'He needed it to tie his shoes.', 'He was ashamed to be seen picking up trash.', 'The mayor told him to keep it.'], a: 2 },
+    ],
     lines: [
       ['해설', 'It was market day. Old Hauchecorne of Bréauté was also heading to the market in Goderville.'],
       ['해설', 'At the edge of the market, he saw a short piece of string lying on the ground.'],
@@ -49,6 +53,10 @@ export default {
       'By placing the friends’ fishing beside their death, what side of war did Maupassant want to show?',
       'How do the friends’ short goodbyes and the officer’s last words make you feel?',
       'How does violence that takes away ordinary people’s small joys still appear today?',
+    ],
+    quiz: [
+      { q: '“You are spies sent to watch us.” What are ‘spies’?', c: ['people who secretly gather information', 'soldiers who guard a fort', 'people who sell fish', 'officers who give out passes'], a: 0 },
+      { q: 'How were Morissot and Sauvage able to go out past the French lines?', c: ['They swam across the river.', 'They waited until night fell.', 'They got a pass from Colonel Dumoulin.', 'They wore Prussian uniforms.'], a: 2 },
     ],
     lines: [
       ['해설', 'Paris was surrounded by the enemy and starving. That winter, even sparrows on the roofs were rare.'],
@@ -91,6 +99,10 @@ export default {
       'How does the opening, where grown-up Joseph gives coins to beggars, change how we see the whole story?',
       'Do people still turn away from those close to them because of money or pride?',
     ],
+    quiz: [
+      { q: '“He wasted money and even ate into my father’s inheritance.” What is an ‘inheritance’?', c: ['monthly pay for work', 'a ship ticket to America', 'money or property handed down in a family', 'a debt owed to a captain'], a: 2 },
+      { q: 'Why did the family take a different boat on the way back?', c: ['because the first boat broke down', 'to buy more oysters', 'because it was cheaper', 'to avoid Uncle Jules'], a: 3 },
+    ],
     lines: [
       ['해설', 'I, Joseph Davranche, always give a silver coin to an old beggar. There is a reason for this.'],
       ['해설', 'We lived in Le Havre. My father was a poorly paid clerk, and we always tried to hide our poverty.'],
@@ -131,6 +143,10 @@ export default {
       'Why was the shepherd able to keep that night so pure and calm?',
       'How do the shepherd’s star names and the final image of a star on his shoulder make you feel?',
       'What does it mean in our lives to treasure feelings we cannot say out loud?',
+    ],
+    quiz: [
+      { q: '“I only blushed and could not say a word.” What does ‘blushed’ mean?', c: ['I laughed loudly', 'my face turned red', 'I ran away', 'I fell asleep'], a: 1 },
+      { q: 'What do shepherds use the Three Kings stars for?', c: ['as a map to Spain', 'to find lost sheep', 'to tell the weather', 'as a clock'], a: 3 },
     ],
     lines: [
       ['해설', 'When I kept sheep on the Luberon mountain, I saw no one but my dog and sheep for weeks.'],
@@ -174,6 +190,10 @@ export default {
       'How do the white earth pouring out and the old man crying over the wheat show his heart?',
       'How can our society protect the pride of people pushed aside by new technology?',
     ],
+    quiz: [
+      { q: '“The villagers protected his pride with sacks of wheat, not mockery.” What is ‘mockery’?', c: ['giving kind help', 'doing hard work', 'making fun of someone', 'playing loud music'], a: 2 },
+      { q: 'Why did people stop taking their wheat to the windmills?', c: ['The mistral wind stopped blowing.', 'Master Cornille raised his prices.', 'The wheat harvest failed that year.', 'A steam mill was built on the Tarascon road.'], a: 3 },
+    ],
     lines: [
       ['해설', 'One evening, old Francet Mamaï, the fife player, drank wine and told an old village story.'],
       ['프랑세', 'This land used to be full of mills. On every hill, windmill sails turned in the mistral wind.'],
@@ -214,6 +234,10 @@ export default {
       'Was Blanquette foolish or brave to risk her life for the mountain?',
       'Why do you think Daudet wrote this story as a letter to Gringoire, a poor poet?',
       'If you had to choose between safety and freedom, which would you choose, and could you pay the price?',
+    ],
+    quiz: [
+      { q: '“Blanquette hesitated, but she thought of the rope and fence.” What does ‘hesitated’ mean?', c: ['ran very fast', 'cried out loudly', 'paused because she was unsure', 'fell fast asleep'], a: 2 },
+      { q: 'How did Blanquette get out of the goat shed?', c: ['She broke down the door.', 'Mr. Seguin let her go.', 'She chewed through the wall.', 'She jumped out the window.'], a: 3 },
     ],
     lines: [
       ['해설', 'This story is a letter from Daudet to his friend Gringoire, a poor poet.'],
@@ -257,6 +281,10 @@ export default {
       'How do the old monks, who called it a sin, contrast with the prior’s last words?',
       'Have you ever shared your heart with someone through a small talent of yours?',
     ],
+    quiz: [
+      { q: '“Brother Maurice painted beautiful pictures on parchment.” What is ‘parchment’?', c: ['a kind of stone for statues', 'a long blue cloak', 'an old carpet', 'thin animal skin used for writing'], a: 3 },
+      { q: 'What did the Virgin do when she came down from the altar?', c: ['She wiped the juggler’s sweat with her cloak.', 'She took the knives away from him.', 'She told the monks to send him away.', 'She gave him a book of songs.'], a: 0 },
+    ],
     lines: [
       ['해설', 'In the days of King Louis of France, Barnaby, a poor juggler from Compiègne, wandered from town to town.'],
       ['바르나베', 'Come, everyone! Here are the tricks of Barnaby of Compiègne!'],
@@ -297,6 +325,10 @@ export default {
       'The man waited his whole life at an open door. Was it the doorkeeper who stopped him, or the man himself?',
       'The doorkeeper says the door was meant only for him. How do these last words strike you?',
       'Have you ever missed a chance by only waiting for permission? What could you have done then?',
+    ],
+    quiz: [
+      { q: '“When he grew old, he only muttered to himself.” What does ‘muttered’ mean?', c: ['shouted angrily', 'spoke quietly and unclearly', 'sang happily', 'laughed out loud'], a: 1 },
+      { q: 'What did the man see coming from the door when his eyes grew dim?', c: ['a light streaming endlessly', 'a third doorkeeper', 'a crowd of people', 'a cloud of dark smoke'], a: 0 },
     ],
     lines: [
       ['해설', 'Before the Law stands a doorkeeper. One day, a man from the country comes and asks to enter the Law.'],
@@ -339,6 +371,10 @@ export default {
       'In the end, did the hunger artist want people’s admiration, or something else?',
       'How does the artist taken out of the straw contrast with the young panther put in his cage?',
       'How should we see people who keep doing their own work after the world has lost interest?',
+    ],
+    quiz: [
+      { q: '“Interest in hunger artists has greatly declined.” What does ‘declined’ mean?', c: ['grown much stronger', 'stayed the same', 'become smaller or less', 'become more expensive'], a: 2 },
+      { q: 'Why did the manager always end the fast at forty days?', c: ['The artist always got sick after that.', 'Any longer, and the city would lose interest.', 'The law did not allow a longer fast.', 'The guards refused to watch any longer.'], a: 1 },
     ],
     lines: [
       ['해설', 'In recent decades, interest in hunger artists has greatly declined. It was not always so.'],

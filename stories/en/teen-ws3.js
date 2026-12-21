@@ -9,6 +9,10 @@ export default {
       'How is the student, who trusts only his books and cannot understand the bird, shown in the story?',
       'Do we still see expensive gifts valued more than true feelings around us today?',
     ],
+    quiz: [
+      { q: '“The rose turned crimson.” What color is ‘crimson’?', c: ['pale white', 'bright yellow', 'dark green', 'deep red'], a: 3 },
+      { q: 'What did the Rose-tree say the Nightingale must do to make a red rose?', c: ['sing all night with her breast against a thorn', 'bring water from the old sundial', 'find a rose-tree in another garden', 'wait until the winter was over'], a: 0 },
+    ],
     lines: [
       ['해설', 'Beyond the garden, at a small window, a young student was crying.'],
       ['학생', 'She said she would dance with me if I brought her a red rose. But there is no red rose in my garden.'],
@@ -50,6 +54,10 @@ export default {
       'In a story where a scary ghost becomes a joke, what is really being laughed at?',
       'What effect does the Otis family create by solving everything with products and cleaners?',
       'When old traditions meet new ideas, what happens in our society?',
+    ],
+    quiz: [
+      { q: '“Mrs. Umney fainted on the spot.” What does ‘fainted’ mean?', c: ['laughed out loud', 'suddenly became unconscious', 'ran out of the room', 'began to pray'], a: 1 },
+      { q: 'What was the horrible ghost that the ghost met around the corner?', c: ['the ghost of Lady Eleanore', 'Mr. Otis wearing a sheet', 'a dummy made by the twins', 'Virginia in a costume'], a: 2 },
     ],
     lines: [
       ['해설', 'Hiram B. Otis, the American Minister, bought Canterville Chase, an old house in England.'],
@@ -93,6 +101,10 @@ export default {
       'Virginia names the ghost’s crimes yet still prays for him. What does this show about her character?',
       'How is forgiving someone different from forgetting what they did?',
     ],
+    quiz: [
+      { q: '“Virginia was missing, and the house was in an uproar.” What is an ‘uproar’?', c: ['a state of loud confusion and worry', 'a deep, peaceful silence', 'a happy party', 'a long sleep'], a: 0 },
+      { q: 'What did Lord Canterville say about the box of jewels?', c: ['They should go to a museum.', 'They must be sold at once.', 'They belonged to the twins.', 'They belonged to the brave girl.'], a: 3 },
+    ],
     lines: [
       ['해설', 'In the last part, the Otis family were not afraid of the Canterville ghost at all.'],
       ['해설', 'After that, the ghost lost again and again. The twins buttered the floors and hung jugs of water over doors.'],
@@ -133,6 +145,10 @@ export default {
       'What did Wilde want to show through poor Hughie giving his last gold coin to a beggar?',
       'What fun comes from the title and the wordplay between a millionaire model and a model millionaire?',
       'Have you ever judged someone by their looks and been wrong? How did you feel?',
+    ],
+    quiz: [
+      { q: '“The model wore rags and leaned on a stick.” What are ‘rags’?', c: ['fine silk robes', 'gold glasses', 'heavy boots', 'old torn clothes'], a: 3 },
+      { q: 'What was inside the envelope from the Baron?', c: ['a check for ten thousand pounds', 'a gold coin and a few coppers', 'a portrait of a beggar', 'a bill for the painting'], a: 0 },
     ],
     lines: [
       ['해설', 'Hughie Erskine was handsome and kind, but he had no talent at all for making money.'],
@@ -176,6 +192,10 @@ export default {
       'When his wish came true through his uncle’s death, what do Keawe’s feelings show about him?',
       'How does the temptation to make a risky deal for something big appear today?',
     ],
+    quiz: [
+      { q: '“An imp lives in this bottle.” What is an ‘imp’?', c: ['a gold coin', 'a tiny ship', 'a kind of pigeon', 'a small devil'], a: 3 },
+      { q: 'How did Keawe get the money to build the Bright House?', c: ['He sold the bottle for a high price.', 'Lopaka paid him for a ship.', 'His rich uncle left him land and money.', 'He found treasure on the Kona coast.'], a: 2 },
+    ],
     lines: [
       ['해설', 'On the island of Hawaii lived a young sailor named Keawe. He went to San Francisco to see the world.'],
       ['해설', 'Walking up a hill, he saw an old man with a worried face at the window of a palace-like house.'],
@@ -215,6 +235,10 @@ export default {
       'Keawe and Kokua are each ready to go to hell for the other. What does this say about love?',
       'How did the boatswain’s refusal to give up the bottle change the ending?',
       'Compared with times when sick people were sent far away, how do we treat patients today?',
+    ],
+    quiz: [
+      { q: '“Keawe, knowing nothing, was overjoyed.” What does ‘overjoyed’ mean?', c: ['very worried', 'deeply ashamed', 'extremely happy', 'quite bored'], a: 2 },
+      { q: 'Why would the boatswain not give up the bottle?', c: ['He wanted to sell it for more.', 'It never ran out of brandy.', 'Kokua had asked him to keep it.', 'It made him young again.'], a: 1 },
     ],
     lines: [
       ['해설', 'In the last part, Keawe got the Bright House through the bottle imp, then sold the bottle to his friend.'],
@@ -258,6 +282,10 @@ export default {
       'How is the first stranger, who calmly sang with the hangman, different from the third, who ran in fear?',
       'When a punishment set by law feels too harsh, how do you think people should act?',
     ],
+    quiz: [
+      { q: '“The village constable and the men rushed up the hill.” What is a ‘constable’?', c: ['a shepherd', 'a hangman', 'a church singer', 'a village police officer'], a: 3 },
+      { q: 'Who was the first stranger, smoking by the fire?', c: ['the hangman', 'the prisoner’s brother', 'the escaped prisoner', 'the village constable'], a: 2 },
+    ],
     lines: [
       ['해설', 'It was a stormy night in March. On a lonely hill in Wessex stood the cottage of Shepherd Fennel.'],
       ['해설', 'That night there was a party to celebrate the christening of his second child. Neighbors danced and sang.'],
@@ -300,6 +328,10 @@ export default {
       'How does the name Araby go from feeling magical to ending in disappointment for the boy?',
       'Have you ever been let down by something you waited for a long time? What did you learn?',
     ],
+    quiz: [
+      { q: '“I want to go to the bazaar on Saturday night.” What is a ‘bazaar’?', c: ['a market or fair with many stalls', 'a church service', 'a train station', 'a school class'], a: 0 },
+      { q: 'What did the boy buy at the stall?', c: ['a vase', 'a teacup', 'nothing at all', 'some flowers'], a: 2 },
+    ],
     lines: [
       ['해설', 'North Richmond Street in Dublin was a dead end. I lived there with my uncle and aunt.'],
       ['해설', 'On winter evenings, we played in the street until dark. Then Mangan’s sister would call her brother in.'],
@@ -340,6 +372,10 @@ export default {
       'What did Mansfield want to show by placing a grand party next to a poor neighbor’s death?',
       'What feelings are inside Laura’s words, sorry about her hat, in front of the dead man?',
       'Do we still see people in the same neighborhood living as if in different worlds?',
+    ],
+    quiz: [
+      { q: '“Mother let Laura look after the marquee.” What is a ‘marquee’?', c: ['a large tent for a party', 'a garden gate', 'a music band', 'a flower bed'], a: 0 },
+      { q: 'What did Laura carry down the hill after the party?', c: ['her sister’s piano music', 'a basket of leftover sandwiches and cakes', 'pots of lilies', 'a sprig of lavender'], a: 1 },
     ],
     lines: [
       ['해설', 'It was the perfect day for a garden party. There was no wind, and the sky had not a single cloud.'],
@@ -383,6 +419,10 @@ export default {
       'Even after being chased away, Else smiles and says she saw the little lamp. How does that ending stay with you?',
       'What would it take to stop someone being left out because of family background or rumors?',
     ],
+    quiz: [
+      { q: '“Lil only smiled awkwardly.” What does ‘awkwardly’ mean?', c: ['with great joy', 'very proudly', 'in an angry way', 'in an uncomfortable, unsure way'], a: 3 },
+      { q: 'What did Else say after the sisters sat down by the road?', c: ['that she wanted to go home', 'that she had seen the little lamp', 'that Kezia was mean', 'that she would be a servant'], a: 1 },
+    ],
     lines: [
       ['해설', 'A big doll’s house arrived for the Burnell children. It was a gift from old Mrs. Hay.'],
       ['해설', 'It had dark spinach-green walls and yellow windows. When the front opened, you could see every room.'],
@@ -424,6 +464,10 @@ export default {
       'With an adult fooled by a girl’s made-up story, what was Saki poking fun at?',
       'How did you feel when you learned who Vera, the girl telling a sad tale to the guest, really was?',
       'Where today do we see trouble caused by believing a good story without checking the facts?',
+    ],
+    quiz: [
+      { q: '“In the twilight, three men were walking toward the house.” What is ‘twilight’?', c: ['bright noon sunlight', 'the middle of the night', 'a heavy rainstorm', 'the dim light just after sunset'], a: 3 },
+      { q: 'What reason did Vera give for Framton running away?', c: ['He felt ill again.', 'He forgot an important meeting.', 'He was terribly afraid of dogs.', 'He did not like tea.'], a: 2 },
     ],
     lines: [
       ['해설', 'Framton Nuttel came to a quiet country village to cure his nerves.'],

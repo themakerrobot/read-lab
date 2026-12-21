@@ -9,6 +9,10 @@ export default {
       'Which small observations did Holmes link together to guess Watson’s past?',
       'Do you agree with Holmes that useless knowledge should be kept out of your head?',
     ],
+    quiz: [
+      { q: '“The mind is a small attic.” What is an ‘attic’?', c: ['a room under the ground', 'a large public library', 'a laboratory in a hospital', 'a room just under the roof'], a: 3 },
+      { q: 'Why was Watson looking for a cheap room?', c: ['He had been thrown out of his hotel.', 'His small pension barely paid his way.', 'He wanted to live near the lab.', 'Holmes had asked him to move in.'], a: 1 },
+    ],
     lines: [
       ['해설', 'In 1880, the army doctor John Watson was shot in the shoulder in the war in Afghanistan.'],
       ['해설', 'After a fever, he came back to London alive. But his small pension barely paid his way.'],
@@ -50,6 +54,10 @@ export default {
       'How did the word RACHE on the wall make the case an even deeper mystery?',
       'Why did Lestrade and Holmes reach different answers after looking at the same room?',
       'Have you ever judged something too quickly because of one clue that stood out?',
+    ],
+    quiz: [
+      { q: '“The murderer is a man in his prime.” What does ‘in his prime’ mean?', c: ['very old and weak', 'still a young child', 'sick and pale', 'at the strongest time of his life'], a: 3 },
+      { q: 'Why did Holmes think the killer would answer the ad about the ring?', c: ['He wanted the reward money.', 'He knew Holmes and wanted to meet him.', 'He had already risked coming back for it once.', 'He thought the police had left London.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Holmes and Watson got a letter about a death in an empty house in Brixton.'],
@@ -93,6 +101,10 @@ export default {
       'How do Gregson and Lestrade, always fighting for credit, stand in contrast to Holmes?',
       'How do we treat the people who are always around us but whom we rarely notice?',
     ],
+    quiz: [
+      { q: '“Holmes dissolved the pills in water.” What does ‘dissolved’ mean?', c: ['broke them into two halves', 'mixed them in until they disappeared', 'hid them in a small box', 'burned them in the fire'], a: 1 },
+      { q: 'Why did Holmes think the killer was a cab driver?', c: ['Wiggins had seen him at the hotel.', 'The telegram gave his name.', 'He could move around London without drawing eyes.', 'He smoked the same cigar as Drebber.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, the old woman who took the ring turned out to be a young man in disguise. He slipped away from Holmes.'],
       ['해설', 'A few days later, Inspector Gregson came proudly to Baker Street.'],
@@ -134,6 +146,10 @@ export default {
       'How does Doyle seem to view Hope, a man who gave his whole life to revenge?',
       'What effect does the second part create by jumping from London to the American desert?',
       'When the law fails to protect someone, can personal revenge ever be right?',
+    ],
+    quiz: [
+      { q: '“The pursuers killed Ferrier and took Lucy back.” Who are ‘pursuers’?', c: ['people who build towns', 'people who look for silver', 'people who chase someone', 'people who drive cabs'], a: 2 },
+      { q: 'What did Hope say he would do with the pill Drebber did not choose?', c: ['give it to Stangerson', 'throw it into the river', 'send it to the police', 'swallow it himself'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Holmes put handcuffs on Jefferson Hope, the cab driver.'],
@@ -178,6 +194,10 @@ export default {
       'How did the reasoning of Holmes and Watson differ over a single walking stick?',
       'Why do people so easily believe frightening rumors and legends?',
     ],
+    quiz: [
+      { q: '“They were the footprints of an enormous hound.” What does ‘enormous’ mean?', c: ['very old', 'very, very large', 'very quiet', 'very fast'], a: 1 },
+      { q: 'Why did Holmes think Sir Charles had been running?', c: ['His cigar ash had dropped twice.', 'His face was badly twisted.', 'The gate to the moor was open.', 'His footprints showed only his toes.'], a: 3 },
+    ],
     lines: [
       ['해설', 'One autumn morning in 1889, a visitor’s walking stick lay forgotten in the rooms at Baker Street.'],
       ['해설', 'On its silver band were the words, To James Mortimer, from his friends of the C.C.H., 1884.'],
@@ -219,6 +239,10 @@ export default {
       'How do the pasted warning letter and the missing boots build tension in the story?',
       'What does the moment when the stranger uses Holmes’s name show about Holmes?',
       'When we trust someone else with an important task, what matters most?',
+    ],
+    quiz: [
+      { q: '“A single boot. It may seem trivial.” What does ‘trivial’ mean?', c: ['very dangerous', 'hard to understand', 'very expensive', 'small and not important'], a: 3 },
+      { q: 'Why were soldiers with rifles standing at the station?', c: ['They had come to guard Sir Henry.', 'A murderer had escaped from the nearby prison.', 'They were hunting the black hound.', 'They were waiting to meet Holmes.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Dr. Mortimer said he saw the footprints of a giant hound where Sir Charles died.'],
@@ -262,6 +286,10 @@ export default {
       'What can we guess from the way Beryl changed her words when her brother came back?',
       'When someone warns us without giving a reason, how should we take it?',
     ],
+    quiz: [
+      { q: 'Stapleton was a ‘naturalist’ living nearby. What is a ‘naturalist’?', c: ['a person who looks after a big house', 'a person who guards a prison', 'a person who studies plants and animals', 'a person who drives a cab'], a: 2 },
+      { q: 'Why did Stapleton say he had been so angry at Sir Henry?', c: ['Sir Henry had walked into the mire.', 'Sir Henry had laughed at his butterflies.', 'Sir Henry had called the hound a bird.', 'He lived alone with his sister and feared losing her.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Watson went to Dartmoor to guard Sir Henry in Holmes’s place.'],
       ['해설', 'Baskerville Hall stood in a dark wood. Its tall towers and ivy-covered walls looked gloomy.'],
@@ -303,6 +331,10 @@ export default {
       'How does Selden’s death reveal who the killer was really aiming at?',
       'What do you think of Holmes hiding on the moor without even telling Watson?',
       'Were the Barrymores right to secretly protect a family member who had committed a crime?',
+    ],
+    quiz: [
+      { q: '“A familiar voice spoke.” What does ‘familiar’ mean?', c: ['very loud and angry', 'strange and new', 'soft and sad', 'well known to him'], a: 3 },
+      { q: 'Why had Holmes stayed hidden on the moor?', c: ['He was afraid of the hound.', 'If the killer knew he was there, he would hide.', 'He was trying to catch Selden.', 'Sir Henry had asked him to hide.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Watson saw Barrymore passing down the corridor at midnight with a candle.'],
@@ -346,6 +378,10 @@ export default {
       'What was Doyle trying to show by turning a supernatural legend into a human crime in the end?',
       'Which details made the scene of the hound bursting from the fog so frightening?',
       'In what forms does using fear or superstition to deceive people appear today?',
+    ],
+    quiz: [
+      { q: 'Around the dog’s mouth was glowing ‘phosphorus’ paint. What is ‘phosphorus’?', c: ['a chemical that glows in the dark', 'a kind of dog food', 'a poison from the mire', 'a black hair dye'], a: 0 },
+      { q: 'How was Stapleton related to the Baskervilles?', c: ['He was Sir Henry’s older brother.', 'He was the son of Sir Charles’s youngest brother.', 'He was Hugo Baskerville’s servant.', 'He was Dr. Mortimer’s cousin.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Selden died on the moor, and Holmes named Stapleton as the killer.'],

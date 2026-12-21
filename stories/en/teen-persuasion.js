@@ -9,6 +9,10 @@ export default {
       'Nobody in the family listened to Anne. What place did she have in her own home?',
       'What does it take to hear the ideas of quiet people in a family or a group?',
     ],
+    quiz: [
+      { q: 'Mr. Shepherd found a ‘tenant’ for Kellynch Hall. What does ‘tenant’ mean?', c: ['a person who builds houses', 'a person who rents a house', 'a person who sells land', 'a person who guards a house'], a: 1 },
+      { q: 'What did Lady Russell say would happen if the family spent less for seven years?', c: ['They could buy a house in London.', 'Elizabeth could marry a lord.', 'Kellynch Hall would grow larger.', 'Every debt would be paid.'], a: 3 },
+    ],
     lines: [
       ['해설', 'In the summer of 1814, Sir Walter Elliot lived at Kellynch Hall in Somerset, England.'],
       ['해설', 'Sir Walter was a baronet. His favorite book was a thick list of titled families.'],
@@ -49,6 +53,10 @@ export default {
       'Why did Anne break her engagement to the man she loved?',
       'Lady Russell spoke out of love for Anne. What was right and what was wrong in her advice?',
       'When advice from a caring adult clashes with your own heart, how should you decide?',
+    ],
+    quiz: [
+      { q: 'Lady Russell said the engagement would be a ‘burden’ to them both. What does ‘burden’ mean?', c: ['a heavy load that causes worry', 'a happy surprise', 'a long sea voyage', 'a promise of money'], a: 0 },
+      { q: 'How did Wentworth earn a fortune after he went to sea?', c: ['From his brother’s church in Monkford.', 'From Sir Walter’s family money.', 'From selling books about the sea.', 'From capturing enemy ships.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, the Elliots decided to rent Kellynch Hall to Admiral Croft because of their debts.'],
@@ -91,6 +99,10 @@ export default {
       'Why did the careless words Mary passed on from Wentworth hurt Anne so much?',
       'If you met someone you had fallen out with long ago, how would you want to act?',
     ],
+    quiz: [
+      { q: 'Charles said Mary ‘spoils’ the children far too much. What does ‘spoils’ mean here?', c: ['punishes them too harshly', 'teaches them too many lessons', 'lets them have their way too often', 'leaves them alone too long'], a: 2 },
+      { q: 'Why did Anne stay home on the night the Musgroves invited Wentworth to dinner?', c: ['She had a bad sore throat.', 'She was packing to go to Bath.', 'Mary asked her to stay away from Wentworth.', 'She looked after Mary’s injured son.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, we learned that Anne broke her engagement eight years ago, persuaded by Lady Russell.'],
       ['해설', 'In her small house in Uppercross, Mary began listing her aches the moment she saw Anne.'],
@@ -131,6 +143,10 @@ export default {
       'Wentworth helped Anne twice without a word. What feelings can you read in those moments?',
       'When Wentworth praised a firm mind in front of Louisa, who were his words really aimed at?',
       'Quiet kindness or spoken feelings: which do you think stays longer in a relationship?',
+    ],
+    quiz: [
+      { q: 'Wentworth said you cannot trust someone easily ‘swayed’ by others. What does ‘swayed’ mean?', c: ['praised and admired', 'hurt or injured', 'influenced to change opinion', 'ignored and forgotten'], a: 2 },
+      { q: 'What did Louisa reveal about Charles Musgrove during the walk to Winthrop?', c: ['He had once served in the navy.', 'He wanted to move to Bath.', 'He had first proposed to Henrietta.', 'He had first proposed to Anne.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Wentworth returned, and Anne heard that he had hardly recognized her.'],
@@ -173,6 +189,10 @@ export default {
       'When a stranger admired Anne, Wentworth looked at her again. What does that moment tell us?',
       'Why is it easy to give others advice that we cannot follow ourselves?',
     ],
+    quiz: [
+      { q: 'Benwick was silent with ‘grief.’ What does ‘grief’ mean?', c: ['great anger at someone', 'quiet joy and peace', 'sudden fear of danger', 'deep sadness after a loss'], a: 3 },
+      { q: 'Why would William Elliot inherit Sir Walter’s title and Kellynch?', c: ['He had married Elizabeth.', 'He had bought the house.', 'Sir Walter had no son.', 'He had saved Sir Walter’s life.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Wentworth quietly helped Anne and said he would visit Lyme.'],
       ['해설', 'Louisa was thrilled by the idea and begged everyone to go together.'],
@@ -213,6 +233,10 @@ export default {
       'Where did Anne find the strength to stay calm when everyone else froze?',
       'Wentworth had praised Louisa’s stubbornness. What did he learn after the accident?',
       'How is a firm will different from stubbornness? Give an example from your own life.',
+    ],
+    quiz: [
+      { q: 'Wentworth learned that a firm mind and ‘stubbornness’ were not the same. What does ‘stubbornness’ mean?', c: ['staying calm in danger', 'refusing to change your mind, even when unwise', 'being kind to strangers', 'giving up too easily'], a: 1 },
+      { q: 'Why did Wentworth want Anne to stay in Lyme and help?', c: ['She was Louisa’s sister-in-law.', 'She knew the town very well.', 'She was an excellent nurse like Mrs. Harville.', 'No one was as calm as she was.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, the group met the Harvilles in Lyme, and Anne crossed paths with Mr. Elliot.'],
@@ -255,6 +279,10 @@ export default {
       'What do Sir Walter’s scornful words about poor Mrs. Smith reveal about his values?',
       'Can we trust someone because of good looks and smooth words? What else should we look at?',
     ],
+    quiz: [
+      { q: 'Mr. Elliot had once ‘scorned’ the family. What does ‘scorned’ mean?', c: ['helped with money', 'looked down on with disrespect', 'visited very often', 'praised in public'], a: 1 },
+      { q: 'According to Admiral Croft, whom was Louisa going to marry?', c: ['Captain Wentworth', 'Captain Harville', 'Mr. Elliot', 'Captain Benwick'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Louisa was hurt in a fall from the sea wall, and Anne calmly took charge.'],
       ['해설', 'Louisa was slowly recovering in Lyme. When winter came, Anne went to Bath with Lady Russell.'],
@@ -294,6 +322,10 @@ export default {
       'How did Anne figure out why Wentworth suddenly left the concert?',
       'Mr. Elliot’s smooth praise or Wentworth’s awkward words: which held more true feeling?',
       'Have you ever held back your words because of jealousy or misunderstanding? What would have helped?',
+    ],
+    quiz: [
+      { q: 'Mr. Elliot asked Anne to ‘translate’ the Italian song. What does ‘translate’ mean?', c: ['put words into another language', 'sing in a loud voice', 'write down from memory', 'play on the piano'], a: 0 },
+      { q: 'When Anne saw Wentworth from the carriage, what did Lady Russell do?', c: ['She stopped the carriage to greet him.', 'She talked about the curtains in a window.', 'She warned Anne to stay away from him.', 'She praised his new fortune.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Anne heard that Louisa would marry Benwick, and that Wentworth was coming to Bath.'],
@@ -335,6 +367,10 @@ export default {
       'The man who seemed dangerous was honest, and the safe one was not. What is the story pointing out?',
       'When we judge other people, what makes us easy to mislead?',
     ],
+    quiz: [
+      { q: 'Mrs. Smith said Mr. Elliot was the man who ‘ruined’ them. What does ‘ruined’ mean?', c: ['destroyed someone’s fortune or life', 'saved from danger', 'made very famous', 'taught good manners'], a: 0 },
+      { q: 'What did Mrs. Smith show Anne about Mr. Elliot?', c: ['A portrait he had painted of Anne.', 'A list of his rich friends in London.', 'An old letter full of jokes about Sir Walter.', 'A letter he wrote to Lady Russell.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, at the concert, Anne realized that Wentworth was jealous of Mr. Elliot.'],
       ['해설', 'The next morning Anne visited Mrs. Smith, who greeted her warmly and said something unexpected.'],
@@ -375,6 +411,10 @@ export default {
       'How did Anne and Harville’s talk about who loves longer give Wentworth courage?',
       'Anne said obeying Lady Russell was right then, but she would never give such advice. What did she mean?',
       'How can we balance following others’ advice with trusting our own judgment?',
+    ],
+    quiz: [
+      { q: 'Anne said men have plenty to ‘distract’ them. What does ‘distract’ mean?', c: ['make someone very tired', 'take attention away from something', 'bring someone back home', 'make someone feel guilty'], a: 1 },
+      { q: 'Why did Sir Walter not object to the marriage this time?', c: ['Lady Russell ordered him to agree.', 'Wentworth had bought Kellynch Hall.', 'Wentworth was rich and handsome.', 'Mr. Elliot begged him to agree.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Mrs. Smith revealed Mr. Elliot’s hidden face to Anne.'],
