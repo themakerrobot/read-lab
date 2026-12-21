@@ -12,6 +12,10 @@ export default {
     title: 'Record of an Escape, Part 1',
     names: { 해설: 'Narrator' },
     outro: OUTRO_MID,
+    quiz: [
+      { q: '“Kim scolded Park for leaving his family behind.” What does ‘scolded’ mean?', c: ['praised someone warmly', 'spoke angrily about someone’s fault', 'lent money to someone', 'wrote a poem for someone'], a: 1 },
+      { q: 'What did Park dream of before going to Gando?', c: ['rich land and an ideal village', 'a job at a big company', 'a house in a busy city', 'studying at a university'], a: 0 },
+    ],
     lines: [
       ['해설', 'Record of an Escape is a short story by Choe Seo-hae, published in 1925.'],
       ['해설', 'It is written as a letter from a young man named Park to his friend Kim.'],
@@ -47,6 +51,10 @@ export default {
     title: 'Record of an Escape, Part 2',
     names: { 해설: 'Narrator' },
     outro: OUTRO_MID,
+    quiz: [
+      { q: '“She was startled and quickly threw it into the fire hole.” What does ‘startled’ mean?', c: ['very sleepy', 'suddenly surprised', 'deeply angry', 'quietly pleased'], a: 1 },
+      { q: 'What did the family start making and selling with the beans?', c: ['tofu', 'rice cakes', 'dried fish', 'firewood'], a: 0 },
+    ],
     lines: [
       ['해설', 'Park tells his mother he is not hungry at all, though it is not true.'],
       ['해설', 'His wife never complains. She quietly does whatever she is told.'],
@@ -89,6 +97,10 @@ export default {
       'What effect does the story get from being written as a letter to a friend?',
       'Have you ever felt that one person’s poverty is not only that person’s problem?',
     ],
+    quiz: [
+      { q: '“He is a man with a conscience and with love.” What is a ‘conscience’?', c: ['a lot of money', 'a strong body', 'a sense of right and wrong', 'a good memory'], a: 2 },
+      { q: 'What happened when Park was caught taking firewood?', c: ['He had to pay a big fine.', 'He was sent back to Korea.', 'He had to work for the owner.', 'He was taken to the police and beaten.'], a: 3 },
+    ],
     lines: [
       ['해설', 'The firewood Park and his wife gathered was stolen from other people’s mountains.'],
       ['해설', 'They went at dusk and came back deep in the night, so no owner would catch them.'],
@@ -125,6 +137,10 @@ export default {
     title: 'Gold in the Bean Field, Part 1',
     names: { 해설: 'Narrator' },
     outro: OUTRO_MID,
+    quiz: [
+      { q: '“The landowner is furious.” What does ‘furious’ mean?', c: ['very pleased', 'extremely angry', 'very tired', 'a little worried'], a: 1 },
+      { q: 'What did Su-jae bring on his third visit to Yeong-sik?', c: ['a bag of gold dust', 'a new pickaxe', 'a map of the mine', 'a bottle of makgeolli'], a: 3 },
+    ],
     lines: [
       ['해설', 'Gold in the Bean Field is a short story by Kim Yu-jeong, published in 1935.'],
       ['해설', 'It begins deep under the ground, in a dark and cold hole.'],
@@ -159,6 +175,10 @@ export default {
     title: 'Gold in the Bean Field, Part 2',
     names: { 해설: 'Narrator' },
     outro: OUTRO_MID,
+    quiz: [
+      { q: '“The wife envied their life and sighed.” What does ‘envied’ mean?', c: ['wished she had what they had', 'felt sorry for them', 'laughed at them', 'was afraid of them'], a: 0 },
+      { q: 'What did the old man from the village shout at them?', c: ['The gold was under his house.', 'He wanted to join the digging.', 'The landowner was coming soon.', 'They would be struck by lightning.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Yeong-sik was already deep in debt for fertilizer and wages from the spring.'],
       ['해설', 'If he could find gold, one day might earn more than a whole year of farming.'],
@@ -200,6 +220,10 @@ export default {
       'What does Su-jae’s final lie show about him and about the whole situation?',
       'Why do people want to get rich all at once, and what dangers does that bring?',
     ],
+    quiz: [
+      { q: '“She mocked him for looking for gold in a bean field.” What does ‘mocked’ mean?', c: ['thanked someone kindly', 'laughed at someone in an unkind way', 'helped someone stand up', 'told someone a secret'], a: 1 },
+      { q: 'Why did Su-jae slip back into the hole during the fight?', c: ['He wanted to look for gold alone.', 'He was hiding the rice cakes.', 'He feared the anger would turn on him next.', 'He heard the manager coming.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Late that night, the couple made rice cakes for the ritual.'],
       ['해설', 'The wife had to run around the village just to borrow a sieve.'],
@@ -237,6 +261,10 @@ export default {
     title: 'Manmubang, Part 1',
     names: { 해설: 'Narrator' },
     outro: OUTRO_MID,
+    quiz: [
+      { q: '“Why would a busy farmer go all the way to that remote paddy?” What does ‘remote’ mean?', c: ['very large and rich', 'newly planted', 'close to the village', 'far away from other places'], a: 3 },
+      { q: 'Whose paddy did the rice go missing from?', c: ['Eung-chil’s younger brother, Eung-o', 'Seong-pal the blacksmith', 'the friend who was threshing', 'the old woman at the tavern'], a: 0 },
+    ],
     lines: [
       ['해설', 'Manmubang is a short story by Kim Yu-jeong, published in 1935.'],
       ['해설', 'The title means a shameless person who does not care about rules or manners.'],
@@ -270,6 +298,10 @@ export default {
     title: 'Manmubang, Part 2',
     names: { 해설: 'Narrator' },
     outro: OUTRO_MID,
+    quiz: [
+      { q: '“If he harvests, the creditors will take it all.” Who are ‘creditors’?', c: ['people who grow rice', 'people who are owed money', 'people who sell medicine', 'people who guard the village'], a: 1 },
+      { q: 'What did Eung-chil write on the wall before his family ran away?', c: ['a poem about his hometown', 'a letter to his younger brother', 'a list of their things and his debts', 'a map to their new home'], a: 2 },
+    ],
     lines: [
       ['해설', 'Eung-chil is angry. He may be a thief, but he would never sell out a friend.'],
       ['해설', 'He came to this village over a month ago to see his younger brother.'],
@@ -303,6 +335,10 @@ export default {
     title: 'Manmubang, Part 3',
     names: { 해설: 'Narrator' },
     outro: OUTRO_MID,
+    quiz: [
+      { q: '“Seong-pal offers him a cigarette, which is very unusual for such a stingy man.” What does ‘stingy’ mean?', c: ['not willing to give or spend', 'very kind and generous', 'very brave', 'very lazy'], a: 0 },
+      { q: 'What was the medicine for Eung-o’s sick wife?', c: ['herbs from a town doctor', 'pine mushrooms from the hill', 'a snake caught behind the house', 'soup made from a hen'], a: 2 },
+    ],
     lines: [
       ['해설', 'Eung-chil glares at Seong-pal and asks again why he went to Eung-gogae.'],
       ['해설', 'Seong-pal grows pale and says he only went there for fun.'],
@@ -334,6 +370,10 @@ export default {
     title: 'Manmubang, Part 4',
     names: { 해설: 'Narrator' },
     outro: OUTRO_MID,
+    quiz: [
+      { q: '“Eung-o turned away in silence, and Eung-chil regretted his words.” What does ‘regretted’ mean?', c: ['forgot something completely', 'felt proud of something', 'felt sorry about something he did', 'repeated something loudly'], a: 2 },
+      { q: 'Why did Eung-o ask his brother for fifteen won?', c: ['to buy rice for the winter', 'to pay a shaman for a healing ritual', 'to pay back the landlord', 'to buy a ticket to Gangneung'], a: 1 },
+    ],
     lines: [
       ['해설', 'Eung-o does not answer his brother. He hardly even looks at him.'],
       ['해설', 'His wife tries to say something, but her voice is too weak to hear.'],
@@ -366,6 +406,10 @@ export default {
     title: 'Manmubang, Part 5',
     names: { 해설: 'Narrator' },
     outro: OUTRO_MID,
+    quiz: [
+      { q: '“Yong-gu accuses Eung-chil of cheating.” What does ‘accuses’ mean?', c: ['says someone did something wrong', 'thanks someone warmly', 'asks someone for help', 'teaches someone a game'], a: 0 },
+      { q: 'What was the money the farmhand lost in the game?', c: ['money from selling his wife', 'rice money from Eung-o', 'his whole year’s wages', 'a loan from the landlord'], a: 2 },
+    ],
     lines: [
       ['해설', 'The friend simply wishes him a safe trip, as always.'],
       ['해설', 'Villagers treat Eung-chil with a strange kind of respect.'],
@@ -400,6 +444,10 @@ export default {
       'Compare the wanderer Eung-chil and the honest farmer Eung-o. What do you see?',
       'What does it mean that the rice thief turns out to be the owner himself?',
       'Does a reality where hard work cannot lift people out of poverty still exist today?',
+    ],
+    quiz: [
+      { q: '“Eung-o glared and asked why even his brother was tormenting him.” What does ‘glared’ mean?', c: ['looked at someone angrily', 'smiled at someone shyly', 'looked away quietly', 'closed his eyes tightly'], a: 0 },
+      { q: 'What did Eung-chil suddenly remember after the thief walked away?', c: ['a bag of money in the cave', 'a field of radishes by the stream', 'a fat ox tied up in a yard nearby', 'a debt the tavern owed him'], a: 2 },
     ],
     lines: [
       ['해설', 'Eung-chil won a little over nine won, and he gave five won to Gi-ho.'],

@@ -10,6 +10,10 @@ export default {
       'The plant promises to repay kindness with tears. What does this promise suggest about the story to come?',
       'What do you think of judging a child’s whole future by what they grab on their first birthday?',
     ],
+    quiz: [
+      { q: '“It grieved day and night.” What does ‘grieved’ mean?', c: ['felt deep sadness', 'grew bigger', 'slept soundly', 'shouted angrily'], a: 0 },
+      { q: 'How did the Jiangzhu Plant plan to repay the heavenly attendant?', c: ['with sweet dew from the river', 'with the tears of a lifetime', 'with a small clear jade', 'with gold and pearls'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, the goddess Nüwa shaped 36,501 great stones to mend the broken sky.'],
       ['해설', 'She used 36,500 of them. Only one was left over and thrown away below Qinggeng Peak.'],
@@ -48,6 +52,10 @@ export default {
       'Baoyu says he has seen Daiyu before, though they have never met. How does this link back to Part 1?',
       'Xifeng’s laughter is heard before she even enters the room. What does this tell us about her?',
       'When you must go and live alone in a strange place, how do you feel, and what do you need most?',
+    ],
+    quiz: [
+      { q: '“She was frail but very clever.” What does ‘frail’ mean?', c: ['rich and proud', 'quiet and shy', 'weak and easily ill', 'tall and strong'], a: 2 },
+      { q: 'Why did Baoyu give Daiyu the nickname Pinpin?', c: ['She often knit her brows.', 'She cried every night.', 'She came from Yangzhou.', 'She laughed very loudly.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, the stone that could not mend the sky became a jade. It came into the world with a boy named Baoyu.'],
@@ -89,6 +97,10 @@ export default {
       'Daiyu jokes that she came at the wrong time. What feelings might be hidden in her joke?',
       'When a close friend seems closer to someone else, how can we handle the hurt we feel?',
     ],
+    quiz: [
+      { q: '“There was a thorn in it.” What does ‘thorn’ mean here?', c: ['a sweet compliment', 'a loud laugh', 'a hidden, hurtful meaning', 'a secret gift'], a: 2 },
+      { q: 'What did Baochai draw out from inside her collar?', c: ['a small golden lock', 'a clear jade', 'a silk handkerchief', 'a bottle of pills'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Daiyu arrived at the Rongguo Mansion and met Baoyu for the first time.'],
       ['해설', 'Soon after, Lady Wang’s sister, Aunt Xue, came to the capital with her son Xue Pan and daughter Baochai.'],
@@ -128,6 +140,10 @@ export default {
       'The visit home was a joy for the whole family. Why was it a tearful event for Yuanchun?',
       'Compare how Baochai and Daiyu helped with Baoyu’s poems. What does each way show about them?',
       'What hidden costs can lie behind success and splendor that others see from the outside?',
+    ],
+    quiz: [
+      { q: 'Yuanchun became an imperial ‘consort’. What does ‘consort’ mean?', c: ['a wife of the emperor', 'a palace guard', 'a garden servant', 'a court poet'], a: 0 },
+      { q: 'What did Yuanchun order after she returned to the palace?', c: ['The garden should be locked and guarded.', 'The young ones should live in the garden.', 'Baoyu should study hard for the exams.', 'The family should visit her every month.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Baochai showed her golden lock, and talk of a match between gold and jade began to spread.'],
@@ -170,6 +186,10 @@ export default {
       'Today I bury flowers, but who will bury me one day? What feelings are in this line?',
       'How should we speak to each other so that a small misunderstanding does not become a deep wound?',
     ],
+    quiz: [
+      { q: '“Peach blossoms showered down.” What does ‘showered down’ mean?', c: ['grew back quickly', 'fell down in great numbers', 'turned bright red', 'were washed by the rain'], a: 1 },
+      { q: 'Why did Daiyu weep alone in the shadow of the flowers?', c: ['She was shut out and heard Baoyu and Baochai inside.', 'She had lost her hoe and silk bag.', 'Baoyu had laughed at her flower song.', 'Her grandmother forbade her to read.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, by the consort’s order, Baoyu and the girls moved into the Grand View Garden.'],
       ['해설', 'One late spring day, Baoyu sat under a peach tree by a bridge, secretly reading a book.'],
@@ -210,6 +230,10 @@ export default {
       'Compare what Baochai and Daiyu said when they visited Baoyu. What kind of person is each one?',
       'When the path your parents want differs from the path you want, what helps both sides understand each other?',
     ],
+    quiz: [
+      { q: '“Jia Huan ran up to tell tales.” What does ‘tell tales’ mean?', c: ['report someone’s faults to get them in trouble', 'tell old stories to children', 'sing songs at a feast', 'make up poems quickly'], a: 0 },
+      { q: 'What did Grandmother Jia threaten to do after the beating?', c: ['send Jia Zheng away to the palace', 'take Baoyu back home to Nanjing', 'return the actor to the prince', 'move Baoyu into Xiaoxiang Lodge'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Daiyu sang as she buried the fallen flowers, and Baoyu wept when he heard her song.'],
       ['해설', 'Baoyu loved poetry and friends more than studying for the exams. He hated talk of official careers.'],
@@ -249,6 +273,10 @@ export default {
       'What did the poetry club mean to the young people of the garden? Think about the joy of creating together.',
       'Li Wan called Daiyu’s poem unique and Baochai’s poem deep and weighty. How do these match their characters?',
       'How can quietly pointing out a friend’s mistake, instead of doing it in public, strengthen a friendship?',
+    ],
+    quiz: [
+      { q: 'Li Wan praised the poem for its ‘originality’. What does ‘originality’ mean?', c: ['being very long', 'being sad and lonely', 'being new and unlike others', 'being old and famous'], a: 2 },
+      { q: 'Why was Daiyu grateful to Baochai after the feast?', c: ['Baochai praised her poem above all others.', 'Baochai gave her a copy of the book.', 'Baochai took the blame for her.', 'Baochai warned her privately, not in front of others.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, after Baoyu’s beating, Daiyu showed her heart with tears, and Baoyu with handkerchiefs.'],
@@ -291,6 +319,10 @@ export default {
       'Qingwen empties her trunk upside down. What do this act and her last words show about her?',
       'What happens to a community when people judge others only by rumor and suspicion, without proof?',
     ],
+    quiz: [
+      { q: 'Baoyu read a long ‘elegy’ for Qingwen. What is an ‘elegy’?', c: ['a letter asking for forgiveness', 'a song sung at a wedding', 'a sad poem for someone who died', 'a list of household rules'], a: 2 },
+      { q: 'What did Qingwen do when her trunk was searched?', c: ['She slapped Mrs. Wang Shanbao.', 'She hid her trunk under the bed.', 'She ran to tell Grandmother Jia.', 'She dumped everything onto the floor.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Baochai and Daiyu cleared up their misunderstanding and opened their hearts to each other.'],
       ['해설', 'On the outside, the Jia family still looked splendid. But its storerooms were slowly emptying.'],
@@ -330,6 +362,10 @@ export default {
       'Who was the elders’ plan really for? Who was hurt by their decision?',
       'What does it mean when Daiyu burns her poems and the handkerchiefs?',
       'When adults decide something that goes against your heart, how can young people today express their own wishes?',
+    ],
+    quiz: [
+      { q: '“Daiyu staggered as if walking on cotton.” What does ‘staggered’ mean?', c: ['ran very quickly', 'stood perfectly still', 'walked unsteadily, almost falling', 'danced with joy'], a: 2 },
+      { q: 'Why did Baoyu not know his bride was Baochai?', c: ['He was told it was Daiyu, and a veil hid her face.', 'The wedding hall was too dark to see.', 'Baochai spoke in Daiyu’s voice.', 'He slept through the whole ceremony.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, the Spirit Jade vanished, and Baoyu became dazed and lost.'],
@@ -371,6 +407,10 @@ export default {
       'The novel ends by saying wealth, glory, and even love are all a dream. How did you feel about this ending?',
       'Baoyu bows four times in the snow and leaves without a word. What feeling does this scene give you?',
       'Baoyu chose his own path over his family’s hopes. Looking with today’s eyes, how would you judge his choice?',
+    ],
+    quiz: [
+      { q: '“He moored his boat at a snowy ferry.” What does ‘moored’ mean?', c: ['sank a boat in the river', 'tied up a boat at the shore', 'sold a boat to a stranger', 'painted a boat red'], a: 1 },
+      { q: 'Who brought back the lost Spirit Jade?', c: ['a monk in rags', 'Jia Huan', 'an imperial officer', 'the maid Zijuan'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, at the very hour Baoyu married Baochai, Daiyu died alone.'],

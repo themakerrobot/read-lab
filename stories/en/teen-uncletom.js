@@ -9,6 +9,10 @@ export default {
       'Tom refused to run away with Eliza. What does this choice show about his character?',
       'Slavery treated people as property, and the law allowed it. How should we think about that today?',
     ],
+    quiz: [
+      { q: '“Mr. Shelby was deep in debt.” What is ‘debt’?', c: ['land that you own', 'money that you owe someone', 'a crop grown for sale', 'a promise to free someone'], a: 1 },
+      { q: 'What did Eliza overhear while hiding in the closet?', c: ['that Tom and Harry had been sold', 'that George Harris had been caught', 'that the farm would be burned down', 'that she would be sent to Canada'], a: 0 },
+    ],
     lines: [
       ['해설', 'Around 1850, on the Shelby farm in Kentucky, many enslaved people lived and worked.'],
       ['해설', 'In the American South, the law allowed Black people to be bought and sold as property.'],
@@ -49,6 +53,10 @@ export default {
       'Where did Eliza find the strength to jump onto the ice?',
       'Sam and Andy acted foolish in front of Haley. What was really behind their act?',
       'If a law forced free states to return people who escaped, could that law be just?',
+    ],
+    quiz: [
+      { q: '“Eliza did not hesitate.” What does ‘hesitate’ mean?', c: ['to shout for help', 'to look back sadly', 'to run very fast', 'to pause because you are unsure'], a: 3 },
+      { q: 'How did Eliza cross the Ohio River?', c: ['She took the night ferry from the inn.', 'Mr. Symmes rowed her across in a boat.', 'She jumped from one block of ice to another.', 'She swam across holding Harry.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Eliza left the farm at midnight, carrying her son Harry, who had been sold.'],
@@ -91,6 +99,10 @@ export default {
       'What do you think George felt, sitting at the Quaker family’s table for the first time?',
       'When the law and your conscience disagree, what should guide your choice?',
     ],
+    quiz: [
+      { q: '“Eliza, don’t be startled.” What does ‘startled’ mean?', c: ['very tired and sleepy', 'suddenly surprised or frightened', 'deeply ashamed', 'slightly bored'], a: 1 },
+      { q: 'Why did Mrs. Bird refuse to obey the new law?', c: ['It would raise taxes for her family.', 'It would send her husband to Kentucky.', 'It made feeding a hungry, freezing person a crime.', 'It forced her to sell her house.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Eliza crossed the icy Ohio River and reached a free state.'],
       ['해설', 'That evening, Senator Bird of Ohio came home from the state legislature.'],
@@ -131,6 +143,10 @@ export default {
       'Tom was being sold himself. How could he still comfort other people?',
       'What feelings were in the coin with a hole that George Shelby hung around Tom’s neck?',
       'Families were often sold apart. What do you think about a society where that was normal?',
+    ],
+    quiz: [
+      { q: 'Haley put iron ‘shackles’ on Tom’s ankles. What are shackles?', c: ['heavy boots for farm work', 'bandages for an injury', 'bells that ring when you walk', 'metal rings and chains that hold someone'], a: 3 },
+      { q: 'What did George Shelby give Tom to remember him by?', c: ['a small Bible', 'a letter he had written', 'a silver dollar on a string', 'a lock of his hair'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Eliza met her husband George again in a Quaker settlement.'],
@@ -173,6 +189,10 @@ export default {
       'St. Clare called himself a man who knows what is right but does not do it. What does that reveal?',
       'If you know something is wrong but do nothing, what responsibility do you carry?',
     ],
+    quiz: [
+      { q: 'Ophelia still held ‘prejudice’. What is prejudice?', c: ['an unfair opinion about people formed without reason', 'a deep love for one’s family', 'a habit of working very hard', 'a strong belief in education'], a: 0 },
+      { q: 'Why did St. Clare say he always looked so sad?', c: ['His wife is seriously ill.', 'He has lost all his money.', 'He knows what is right but does not do it.', 'Eva is going away to school.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Tom saved Eva from the river, and her father bought him.'],
       ['해설', 'The St. Clare home was in New Orleans, a large house full of fountains and flowers.'],
@@ -212,6 +232,10 @@ export default {
       'The Quakers saved Loker, the man who hunted them. What did that choice change?',
       'What does it mean that George stood on the rock and called himself a free man?',
       'No person can own another person. How is this idea protected in our world today?',
+    ],
+    quiz: [
+      { q: '“Disguise your wife before she boards.” What does ‘disguise’ mean?', c: ['to change how someone looks so no one knows them', 'to hide someone in a wooden box', 'to send someone ahead alone', 'to give someone a new name on paper'], a: 0 },
+      { q: 'Why did Phineas lead the group up to the rocks?', c: ['A boat was waiting for them on top.', 'The narrow path let only one man climb at a time.', 'A Quaker family lived up there.', 'The hunters were afraid of high places.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Tom lived in the St. Clare home in New Orleans with Eva and Topsy.'],
@@ -254,6 +278,10 @@ export default {
       'Ophelia said she would love Topsy too. What change does this show in her?',
       'What power does truly accepting another person have in our lives?',
     ],
+    quiz: [
+      { q: 'Eva gave each person ‘a lock of her hair’. What is a ‘lock’ here?', c: ['a metal key for a door', 'a ribbon for tying hair', 'a small bunch of hair', 'a box for keeping treasures'], a: 2 },
+      { q: 'How did Ophelia change after Eva died?', c: ['She held Topsy close and promised to love her.', 'She sent Topsy away to the North alone.', 'She moved out to live with Marie’s family.', 'She stopped teaching Topsy altogether.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, George and Eliza escaped their hunters and reached Canada.'],
       ['해설', 'Two years had passed since Tom came to New Orleans.'],
@@ -294,6 +322,10 @@ export default {
       'Tom preferred a poor cabin of his own to fine clothes. What did you feel at his words?',
       'People’s lives depended on one signature or one person’s whim. How should we judge such a society?',
     ],
+    quiz: [
+      { q: 'Tom was sent to wait for the auction. What is an ‘auction’?', c: ['a trial held in a courtroom', 'a church service for the dead', 'a long trip on a steamboat', 'a public sale where buyers bid against each other'], a: 3 },
+      { q: 'When Legree sold Tom’s belongings, what did Tom secretly keep?', c: ['his warm winter coat', 'his small Bible', 'the papers for his freedom', 'a letter from Ophelia'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Eva passed away after asking her father to set Tom free.'],
       ['해설', 'To keep his promise, St. Clare began preparing the papers to free Tom.'],
@@ -333,6 +365,10 @@ export default {
       'Why was Legree so set on breaking Tom’s spirit rather than just his body?',
       'Tom said his body could be bought but not his soul. What kind of courage does this show?',
       'Is refusing an unjust order always necessary, whatever the cost?',
+    ],
+    quiz: [
+      { q: '“Even Tom’s heart began to waver.” What does ‘waver’ mean?', c: ['to become unsure and less steady', 'to grow stronger and braver', 'to beat very fast with joy', 'to stop feeling anything at all'], a: 0 },
+      { q: 'Why did Cassy and Emmeline hide in the attic?', c: ['It had a secret door leading to the swamp.', 'Tom had built a hidden room there.', 'The dogs could not climb the stairs.', 'Legree believed a ghost lived there and never went near it.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Tom was sold at auction to Simon Legree.'],
@@ -375,6 +411,10 @@ export default {
       'What did Tom hold on to until the end, and what did it leave for others?',
       'George Shelby asked the people to remember the cabin. What promise was in his words?',
       'Can one novel change how a society thinks? What are the limits of that power?',
+    ],
+    quiz: [
+      { q: 'The novel was criticized for showing characters as ‘stereotypes’. What are stereotypes?', c: ['true stories about famous people', 'pictures printed in a book', 'characters who change a lot', 'fixed, oversimplified ideas about a group of people'], a: 3 },
+      { q: 'What did Cassy discover on the boat heading north?', c: ['Emmeline was her lost daughter.', 'Madame de Thoux was her sister.', 'Eliza was her lost daughter.', 'George Harris was her son.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Cassy and Emmeline pretended to escape and hid in the attic of Legree’s house.'],

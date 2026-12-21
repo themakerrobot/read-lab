@@ -9,6 +9,10 @@ export default {
       'D’Artagnan set up three duels in a single day. What does that show about his character?',
       'How do you balance protecting your pride with avoiding a fight?',
     ],
+    quiz: [
+      { q: '“His precious letter of introduction had vanished too.” What does ‘vanished’ mean?', c: ['been torn', 'been burned', 'disappeared', 'been read'], a: 2 },
+      { q: 'Why did Porthos challenge d’Artagnan to a duel?', c: ['D’Artagnan crashed into his wounded shoulder.', 'D’Artagnan picked up a lady’s handkerchief.', 'D’Artagnan laughed at his horse.', 'D’Artagnan ran into his cloak and exposed his belt.'], a: 3 },
+    ],
     lines: [
       ['해설', 'In April 1625, an eighteen-year-old from Gascony in southwestern France set off for Paris.'],
       ['해설', 'His name was d’Artagnan. He owned an old yellow horse, a few coins, and one letter.'],
@@ -48,6 +52,10 @@ export default {
       'Why did the three musketeers accept the young man they were supposed to fight?',
       'Have you ever stood by someone despite the risk? What moved you to do it?',
     ],
+    quiz: [
+      { q: '“The three were inseparable friends.” What does ‘inseparable’ mean?', c: ['often fighting', 'newly met', 'secretly enemies', 'always together'], a: 3 },
+      { q: 'What did d’Artagnan do with the money from the king?', c: ['He hired a servant named Planchet.', 'He bought a musketeer’s uniform.', 'He sent it home to his father.', 'He gave it all to Athos.'], a: 0 },
+    ],
     lines: [
       ['해설', 'At noon, Athos was already waiting behind the convent, his shoulder in a bandage.'],
       ['아토스', 'My two seconds will be here soon. Ah, here they come.'],
@@ -84,6 +92,10 @@ export default {
       'How could one gift from the queen turn into a political problem for a whole country?',
       'How are Bonacieux and his wife Constance shown to be different people?',
       'If someone trusted you with a big secret, how would you want to honor that trust?',
+    ],
+    quiz: [
+      { q: '“My wife Constance has been kidnapped.” What does ‘kidnapped’ mean?', c: ['sent on a long trip', 'hidden by her friends', 'taken away by force', 'made very ill'], a: 2 },
+      { q: 'What did the queen give Buckingham to remember her by?', c: ['a sapphire ring from her family', 'a letter sealed by the king', 'a handkerchief with her name', 'a ribbon with twelve diamond studs'], a: 3 },
     ],
     lines: [
       ['해설', 'D’Artagnan’s landlord was a shopkeeper named Bonacieux. One day he came to him, looking worried.'],
@@ -122,6 +134,10 @@ export default {
       'What was the cardinal really after when he tested the queen with the diamond studs?',
       'The friends dropped out one by one but kept sending d’Artagnan ahead. What did you feel?',
       'Have you ever had to give something up to finish a task you were trusted with?',
+    ],
+    quiz: [
+      { q: '“He sent an urgent letter to a woman in London.” What does ‘urgent’ mean?', c: ['very long and boring', 'written in secret code', 'needing quick action', 'full of kind words'], a: 2 },
+      { q: 'What happened to Aramis on the road to the coast?', c: ['He was shot in the shoulder.', 'He was accused of paying with fake coins.', 'He fought a stranger at an inn.', 'He lost the cardinal’s pass.'], a: 0 },
     ],
     lines: [
       ['해설', 'Now that he knew the queen’s secret, Cardinal Richelieu quietly made a plan.'],
@@ -162,6 +178,10 @@ export default {
       'The queen gave a ring with only her hand showing through a curtain. What mood does that create?',
       'How can we notice the people who do important work where no one can see?',
     ],
+    quiz: [
+      { q: '“He had a skilled jeweler make two identical studs.” What does ‘identical’ mean?', c: ['exactly the same', 'much bigger', 'very old', 'easy to break'], a: 0 },
+      { q: 'Why did Buckingham order every port in England closed?', c: ['So d’Artagnan could not go home.', 'So the queen’s letter could not be sent.', 'So the cardinal’s ships could not land.', 'So the stolen studs could not reach France.'], a: 3 },
+    ],
     lines: [
       ['해설', 'In London, d’Artagnan rushed straight to the Duke of Buckingham’s house.'],
       ['버킹엄', 'The queen is in danger? The studs are right here. I look at them every day.'],
@@ -200,6 +220,10 @@ export default {
       'Athos told his secret as if it were a friend’s story. What wound does it reveal?',
       'How do the different ways the three friends were living show their personalities?',
       'When someone shares a story that is hard to tell, how should we listen?',
+    ],
+    quiz: [
+      { q: '“She fell from her horse and fainted.” What does ‘fainted’ mean?', c: ['suddenly lost consciousness', 'laughed out loud', 'rode away fast', 'shouted for help'], a: 0 },
+      { q: 'Why was the innkeeper in Amiens almost in tears?', c: ['Porthos could not pay his bill.', 'Aramis had taken his best horse.', 'The cardinal’s men had burned his inn.', 'Athos had locked himself in the wine cellar.'], a: 3 },
     ],
     lines: [
       ['해설', 'Having lost Constance, d’Artagnan followed Tréville’s advice and went to find his friends first.'],
@@ -240,6 +264,10 @@ export default {
       'How does a single ring create tension as it reveals Milady’s past?',
       'If your goal is right, do you think lies or tricks are acceptable?',
     ],
+    quiz: [
+      { q: '“D’Artagnan knocked Lord de Winter’s sword away and spared his life.” What does ‘spared’ mean?', c: ['badly hurt', 'chose not to take', 'quickly ended', 'laughed at'], a: 1 },
+      { q: 'How did d’Artagnan get away from Milady’s house?', c: ['He climbed out through a window.', 'He hid inside a carriage.', 'He wore Kitty’s skirt and hood.', 'He fought his way past the doorman.'], a: 2 },
+    ],
     lines: [
       ['해설', 'One day d’Artagnan saw a blonde lady in a carriage. She was the woman from Meung.'],
       ['해설', 'She was Milady, sister-in-law of the English Lord de Winter. They were arguing in the street.'],
@@ -279,6 +307,10 @@ export default {
       'Why was the paper the cardinal wrote for Milady so dangerous?',
       'What do you feel watching four friends eat breakfast and make a bet right in front of the enemy?',
       'Can an order from a powerful person make any action right?',
+    ],
+    quiz: [
+      { q: '“He ordered them to escort him to a lonely inn.” What does ‘escort’ mean?', c: ['arrest and punish someone', 'follow someone in secret', 'leave someone behind', 'go with someone to guard them'], a: 3 },
+      { q: 'Why did the cardinal put d’Artagnan in the musketeers?', c: ['He was impressed by how the four held the bastion.', 'D’Artagnan had brought back the queen’s studs.', 'Athos handed him Milady’s signed paper.', 'Lord de Winter asked him to.'], a: 0 },
     ],
     lines: [
       ['해설', 'In 1627, the king’s army surrounded La Rochelle, a port city on the Atlantic coast.'],
@@ -321,6 +353,10 @@ export default {
       'Even as a prisoner, Milady turned things around. What kind of character does that make her?',
       'How can we avoid making a one-sided judgment after hearing only one person’s story?',
     ],
+    quiz: [
+      { q: '“In tears, she invented a false story.” What does ‘invented’ mean here?', c: ['wrote down', 'forgot', 'proved', 'made up'], a: 3 },
+      { q: 'What did Felton ask Buckingham to sign?', c: ['a pass to sail to France', 'an order to free Lady de Winter', 'a letter to the queen', 'a plan to end the war'], a: 1 },
+    ],
     lines: [
       ['해설', 'When Milady landed in Portsmouth, her brother-in-law Lord de Winter was waiting.'],
       ['해설', 'The musketeers’ letter had warned him about her plans.'],
@@ -359,6 +395,10 @@ export default {
       'When the four friends judged Milady themselves, was it justice or revenge?',
       'The cardinal tore up the paper and gave d’Artagnan a commission. What does this show about both men?',
       'When friends go separate ways, how can a friendship continue?',
+    ],
+    quiz: [
+      { q: '“You have brought misery to many others since.” What does ‘misery’ mean?', c: ['great unhappiness', 'great wealth', 'good luck', 'strong friendship'], a: 0 },
+      { q: 'Why did Athos refuse the lieutenant’s commission?', c: ['He was about to get married.', 'He planned to put down his sword and live quietly.', 'He wanted to become a priest.', 'He did not trust the cardinal’s writing.'], a: 1 },
     ],
     lines: [
       ['해설', 'At the convent in Béthune, Milady met a young woman. It was Constance.'],

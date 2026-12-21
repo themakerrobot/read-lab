@@ -11,6 +11,10 @@ export default {
     title: 'The Scorching Sun, Part 1',
     names: { 해설: 'Narrator' },
     outro: MID,
+    quiz: [
+      { q: '“Her stomach is strangely swollen.” What does ‘swollen’ mean?', c: ['larger than normal', 'flat and thin', 'cold and stiff', 'dark and bruised'], a: 0 },
+      { q: 'Why did Deok-sun not buy a melon?', c: ['The melons were not fresh.', 'His wife did not like melons.', 'The boy refused to sell one.', 'He was saving his coins for tobacco.'], a: 3 },
+    ],
     lines: [
       ['해설', 'It is the hottest part of summer in Seoul, in the 1930s.'],
       ['해설', 'A big, strong man named Deok-sun stops at a busy crossroads, wiping sweat from his nose.'],
@@ -48,6 +52,10 @@ export default {
       'How does the title, The Scorching Sun, show the characters’ situation?',
       'How should society help people who cannot afford medical treatment?',
     ],
+    quiz: [
+      { q: '“The nurse snaps back.” What does ‘snaps’ mean here?', c: ['answers in a quick, sharp way', 'answers softly and kindly', 'refuses to answer', 'laughs instead of answering'], a: 0 },
+      { q: 'What did the wife ask Deok-sun to pay back?', c: ['money for the hospital visit', 'the price of the ice water', 'fifteen won to the old neighbor', 'two measures of rice from her cousin'], a: 3 },
+    ],
     lines: [
       ['해설', 'The doctor, wearing gold glasses, examines the wife while a young nurse translates his words.'],
       ['해설', 'Deok-sun explains that her stomach has been growing since last winter, and nobody knows why.'],
@@ -80,6 +88,10 @@ export default {
     title: 'Baettaragi (The Boat Song), Part 1',
     names: { 해설: 'Narrator' },
     outro: MID,
+    quiz: [
+      { q: '“He searched for a medicine of eternal life.” What does ‘eternal’ mean?', c: ['very short', 'very bitter', 'very cheap', 'lasting forever'], a: 3 },
+      { q: 'What warning comes at the end of the Baettaragi song?', c: ['Never leave your hometown in spring.', 'Never become a sailor, even if you must beg.', 'Never trust a stranger on the road.', 'Never sing on a boat at night.'], a: 1 },
+    ],
     lines: [
       ['해설', 'The narrator lies on the new spring grass of Moranbong Hill in Pyongyang.'],
       ['해설', 'Below him, the Daedong River flows toward the Yellow Sea.'],
@@ -111,6 +123,10 @@ export default {
     title: 'Baettaragi (The Boat Song), Part 2',
     names: { 해설: 'Narrator' },
     outro: MID,
+    quiz: [
+      { q: '“Because he loved her, he was also very jealous.” What does ‘jealous’ mean?', c: ['calm and trusting', 'afraid and angry that his love may go to another', 'proud of being rich', 'bored with village life'], a: 1 },
+      { q: 'What did he go to the market to buy for his wife?', c: ['a silk dress', 'a hair comb', 'a mirror', 'a pair of shoes'], a: 2 },
+    ],
     lines: [
       ['해설', 'His parents died when he was a teenager, so only he and his younger brother were left.'],
       ['해설', 'The two brothers were the richest men and the best fishermen in the village.'],
@@ -149,6 +165,10 @@ export default {
       'What can we learn from the way misunderstanding and jealousy lead to tragedy?',
       'Have you ever regretted something because you misunderstood a situation too quickly?',
     ],
+    quiz: [
+      { q: '“Later he glimpsed his brother at a market in Haeju.” What does ‘glimpsed’ mean?', c: ['talked with someone for hours', 'ran after someone quickly', 'saw someone for a very short moment', 'wrote a letter to someone'], a: 2 },
+      { q: 'What did the brother say while caring for him by the fire?', c: ['Brother, I will never forgive you.', 'Brother, let us go home together.', 'Brother, I have found a new home.', 'Brother, it was all fate.'], a: 3 },
+    ],
     lines: [
       ['해설', 'He beat his wife while she cried that there really was a rat.'],
       ['해설', 'Then he pushed her out and shouted after her to go drown in the sea.'],
@@ -182,6 +202,10 @@ export default {
     title: 'The Sorrows of a Boy, Part 1',
     names: { 해설: 'Narrator' },
     outro: MID,
+    quiz: [
+      { q: '“After dinner, the two young men debate about great people.” What does ‘debate’ mean?', c: ['sing songs together', 'play a game of cards', 'discuss a topic with different opinions', 'write letters to each other'], a: 2 },
+      { q: 'What did Mun-hae do with Mun-ho’s novel?', c: ['He threw it into the fire.', 'He proudly copied it out by hand.', 'He sold it at the market.', 'He read it aloud at school.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Mun-ho is an eighteen-year-old student at a country school, but he still calls himself a boy.'],
       ['해설', 'He is emotional, warm-hearted, and talented, and he always ranks near the top of his class.'],
@@ -216,6 +240,10 @@ export default {
     title: 'The Sorrows of a Boy, Part 2',
     names: { 해설: 'Narrator' },
     outro: MID,
+    quiz: [
+      { q: '“Nan-su is engaged to a fifteen-year-old boy.” What does ‘engaged’ mean?', c: ['sent away to school', 'hired to work in a house', 'chosen to sing at a party', 'promised to marry someone'], a: 3 },
+      { q: 'What did Nan-su answer when Mun-ho told her to refuse the marriage?', c: ['She would run away with him to Seoul.', 'She could not say it, so he should.', 'She would write to the groom’s family.', 'She would ask her mother to decide.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Mun-ho’s father warned that writing novels could ruin a person.'],
       ['해설', 'But secretly he was proud of his fifteen-year-old son’s talent.'],
@@ -246,6 +274,10 @@ export default {
     title: 'The Sorrows of a Boy, Part 3',
     names: { 해설: 'Narrator' },
     outro: MID,
+    quiz: [
+      { q: '“Soon a rumor comes. The groom is said to be an idiot.” What is a ‘rumor’?', c: ['a letter from another family', 'a gift for a wedding', 'a story passed around that may not be true', 'a song sung at a party'], a: 2 },
+      { q: 'What did Mun-ho’s father say about the groom after visiting him?', c: ['He seemed a little slow, but slow people are lucky.', 'He was clever and handsome.', 'He was too young to marry.', 'He was rich and very kind.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Mun-ho calls Nan-su a silly thing and almost cries.'],
       ['해설', 'He is sad that a gifted poet will be wasted, and angry that he is losing his favorite cousin.'],
@@ -282,6 +314,10 @@ export default {
       'Why was Mun-ho so deeply sad about his cousin Nan-su’s marriage?',
       'What realization of the boy does the word sorrows in the title express?',
       'Think of an example where adults’ decisions greatly affected a young person’s life.',
+    ],
+    quiz: [
+      { q: '“Mun-ho feels a sorrow and disgust he cannot put into words.” What is ‘disgust’?', c: ['a feeling of great joy', 'a feeling of being sleepy', 'a feeling of pride', 'a strong feeling of dislike'], a: 3 },
+      { q: 'What did Mun-ho’s mother bring to him when he came home from Tokyo?', c: ['a letter from Nan-su', 'two crying toddlers', 'a new black suit', 'a bowl of ice water'], a: 1 },
     ],
     lines: [
       ['해설', 'Nan-su thinks bitterly that Hye-su can talk, because her own husband is handsome and kind.'],

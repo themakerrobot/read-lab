@@ -10,6 +10,10 @@ export default {
       'When Chen Sheng spoke of swallows and swans, what did he compare himself to, and what did he mean?',
       'When others think my dream is too small, how can I hold on to it?',
     ],
+    quiz: [
+      { q: '“He made one writing system and one kind of money. But his laws were harsh.” What does ‘harsh’ mean?', c: ['fair and gentle', 'easy to forget', 'very strict and cruel', 'written in red'], a: 2 },
+      { q: 'Why were the nine hundred farmers in danger under Qin law?', c: ['They had stolen fish from the market.', 'They had refused to build the wall.', 'They had lost their weapons in a river.', 'They were late because of the heavy rain.'], a: 3 },
+    ],
     lines: [
       ['해설', 'In 221 BC, King Zheng of Qin defeated six kingdoms, one by one, and united China for the first time.'],
       ['해설', 'The title of king was not enough for him. He called himself the First Emperor.'],
@@ -52,6 +56,10 @@ export default {
       'Xiang Liang listened to Fan Zeng, a seventy-year-old adviser. What does a leader gain from an experienced adviser?',
       'Xiang Yu said he would take the emperor’s place, while Liu Bang said a real man should be like that. What do these words show?',
       'Am I closer to someone who leads with strength, or someone who brings people together?',
+    ],
+    quiz: [
+      { q: '“Secretly he admired the boy’s boldness.” What does ‘boldness’ mean?', c: ['careful politeness', 'courage to say or do daring things', 'great strength in the arms', 'skill in writing'], a: 1 },
+      { q: 'Why did Liu Bang set the remaining workers free one night?', c: ['Lord Lü asked him to free them.', 'The emperor ordered the work to stop.', 'He would be punished anyway because so many ran away.', 'Xiang Liang needed them for his army.'], a: 2 },
     ],
     lines: [
       ['해설', 'News of Chen Sheng’s revolt spread fast. In the lands of the six fallen kingdoms, rebels rose against Qin.'],
@@ -96,6 +104,10 @@ export default {
       'Sinking the boats and watching from the walls both come from one battle. How are these two attitudes different?',
       'Have I ever given everything with no way back? What pushed me forward then?',
     ],
+    quiz: [
+      { q: '“This left deep hatred and later became a heavy burden for him.” What does ‘burden’ mean?', c: ['a great reward', 'something hard to carry or deal with', 'a secret plan', 'a strong wall'], a: 1 },
+      { q: 'What did Song Yi do at Anyang that made Xiang Yu angry?', c: ['He sank all the boats.', 'He surrendered to Zhang Han.', 'He sent Ying Bu across the river.', 'He did not move his army for forty-six days.'], a: 3 },
+    ],
     lines: [
       ['해설', 'After many victories over Qin, Xiang Liang began to look down on his enemy.'],
       ['해설', 'Then the Qin general Zhang Han attacked him by surprise. Xiang Liang was badly defeated and killed.'],
@@ -138,6 +150,10 @@ export default {
       'Honest advice is hard to hear. What happened because Liu Bang accepted it?',
       'If my class or club could keep only three rules, which three would I choose?',
     ],
+    quiz: [
+      { q: '“King Huai sent me because I am merciful.” What does ‘merciful’ mean?', c: ['strong and fierce', 'rich and proud', 'quick and clever', 'kind and ready to forgive'], a: 3 },
+      { q: 'What did Liu Bang promise the elders of Guanzhong?', c: ['Cattle and sheep for every town.', 'Only three laws, with all other Qin laws gone.', 'Harsher laws to stop bandits.', 'Gold from the palace treasure rooms.'], a: 1 },
+    ],
     lines: [
       ['해설', 'While Xiang Yu fought the main Qin army, Liu Bang took the western road toward Guanzhong, the heart of Qin.'],
       ['해설', 'Before they left, King Huai made a promise. Whoever entered Guanzhong first would become its king.'],
@@ -178,6 +194,10 @@ export default {
       'Xiang Yu hesitated at the key moment, while Liu Bang humbled himself and survived. What was the difference between these two leaders?',
       'A sword dance with a hidden aim means a show that hides a real purpose. Where could we use this saying today?',
       'When I am misunderstood, do I fight back with emotion, or do I calmly explain?',
+    ],
+    quiz: [
+      { q: 'Fan Kuai said, “My lord did great things, yet he gets suspicion, not reward.” What does ‘suspicion’ mean?', c: ['a feeling that someone cannot be trusted', 'a cup of fine wine', 'a high title of honor', 'a gift of jade'], a: 0 },
+      { q: 'How did Liu Bang get out of the feast at Hongmen?', c: ['Xiang Yu let him leave with a gift.', 'He rode away in his carriage with Zhang Liang.', 'He slipped out, saying he needed the toilet.', 'He left with Xiang Bo, dressed as a guard.'], a: 2 },
     ],
     lines: [
       ['해설', 'When Xiang Yu reached the pass, Liu Bang’s soldiers were guarding it. In fury, Xiang Yu broke through.'],
@@ -221,6 +241,10 @@ export default {
       'Han Xin crawled between a bully’s legs. Was he a coward, or did he have a greater kind of courage?',
       'Have I ever swallowed my pride for a bigger goal?',
     ],
+    quiz: [
+      { q: '“Homesick officers ran away one after another.” What does ‘homesick’ mean?', c: ['sick from bad food', 'missing home very much', 'tired of training', 'afraid of the enemy'], a: 1 },
+      { q: 'Why did Zhang Liang tell Liu Bang to burn the wooden roads along the cliffs?', c: ['To stop Han Xin from running away.', 'To keep his soldiers warm in the mountains.', 'To punish the officers who ran away.', 'To show Xiang Yu he never planned to return.'], a: 3 },
+    ],
     lines: [
       ['해설', 'After the feast, Xiang Yu entered the capital, executed Ziying, and set the palace on fire. It burned for three months.'],
       ['해설', 'Xiang Yu became the Hegemon-King of Western Chu. Breaking the promise, he gave Liu Bang the far, rough land of Hanzhong.'],
@@ -261,6 +285,10 @@ export default {
       'Han Xin freed the captured adviser Li Zuoche and treated him as a teacher. What does that show about a leader?',
       'Is fighting with your back to the river always a good plan? What was the real reason Han Xin’s plan worked?',
       'Have I ever left myself no way out before a test or contest? How did it turn out?',
+    ],
+    quiz: [
+      { q: 'Chen Yu said, “A righteous army does not use tricks.” What does ‘righteous’ mean?', c: ['morally right and fair', 'very large and strong', 'tired and hungry', 'hidden and secret'], a: 0 },
+      { q: 'Why did Han Xin camp with the river behind his army?', c: ['The river gave his soldiers water to drink.', 'Li Zuoche told him to do so.', 'The Zhao army was afraid of water.', 'With no way out, his untrained men would fight hard.'], a: 3 },
     ],
     lines: [
       ['해설', 'While Liu Bang faced Xiang Yu, Han Xin conquered the northern states one by one.'],
@@ -304,6 +332,10 @@ export default {
       'Zhang Liang said not to raise a tiger and urged Liu Bang to break the treaty. Was that smart strategy or a shameful choice?',
       'When a misunderstanding grows between friends or teammates, how can we choose trust instead of doubt?',
     ],
+    quiz: [
+      { q: '“Growing impatient, Xiang Yu put Liu Bang’s father on a high chopping block.” What does ‘impatient’ mean?', c: ['unable to wait calmly', 'very hungry', 'deeply sad', 'full of joy'], a: 0 },
+      { q: 'Why did Han Xin refuse to split the empire three ways?', c: ['He was afraid of Xiang Yu’s army.', 'The King of Han had been very kind to him.', 'Zhang Liang warned him not to.', 'Peng Yue had already taken Qi.'], a: 1 },
+    ],
     lines: [
       ['해설', 'The war between Chu and Han went on for years. At one point, Xiang Yu trapped Liu Bang in the city of Xingyang.'],
       ['해설', 'Then Chen Ping, a Han adviser, made a plan to drive Xiang Yu and Fan Zeng apart.'],
@@ -344,6 +376,10 @@ export default {
       'Why can a plan that shakes people’s hearts, like the songs of Chu, sometimes be stronger than a sword?',
       'When I feel that no one is on my side, what can I lean on to keep going?',
     ],
+    quiz: [
+      { q: 'Xiang Yu said, “If Heaven has not abandoned me, there will be a way.” What does ‘abandoned’ mean?', c: ['punished for a crime', 'praised in a song', 'left behind and stopped caring for', 'tricked with a lie'], a: 2 },
+      { q: 'According to the novel, why did Chu soldiers slip away into the dark?', c: ['Xiang Yu told them to go home.', 'Their camp caught fire.', 'Han Xin offered them land.', 'They heard songs from their home.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Breaking the treaty, Liu Bang chased Xiang Yu east. But Han Xin and Peng Yue did not come, and Liu Bang lost badly.'],
       ['유방', 'The lords did not come when they promised. What should I do?'],
@@ -383,6 +419,10 @@ export default {
       'Liu Bang admitted he was not as good as his three helpers. Why did this attitude become his greatest strength?',
       'Xiang Yu blamed Heaven for his defeat. Was he right, or what did he miss as a leader?',
       'When I achieve something, how can I remember and share the credit with those who helped me?',
+    ],
+    quiz: [
+      { q: '“Han Xin was suspected, arrested, and demoted.” What does ‘demoted’ mean?', c: ['given a higher title', 'moved to a lower rank', 'sent across the river', 'set free from prison'], a: 1 },
+      { q: 'Why did Liu Bang say he won the empire?', c: ['He knew how to use three talented men.', 'He was stronger than Xiang Yu.', 'He never lost a single battle.', 'Fan Zeng secretly helped him.'], a: 0 },
     ],
     lines: [
       ['해설', 'When Xiang Yu crossed the Huai River after escaping Gaixia, only about a hundred riders were still with him.'],

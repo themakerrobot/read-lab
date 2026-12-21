@@ -9,6 +9,10 @@ export default {
       'If you were the fox, how would you share?',
       'How do you share things with your friends?',
     ],
+    quiz: [
+      { q: '“They found a big pile of food.” What is a ‘pile’?', c: ['a deep hole', 'a heap of things', 'a long road', 'a loud roar'], a: 1 },
+      { q: 'How did the fox know how to share the food?', c: ['He saw what happened to the donkey.', 'The lion taught him before.', 'His mom taught him.', 'He read it in a book.'], a: 0 },
+    ],
     lines: [
       ['해설', 'A lion, a donkey, and a fox lived in a big field.'],
       ['사자', 'Roar! Let’s look for food together.'],
@@ -42,6 +46,10 @@ export default {
       'How was the story?',
       'If you were the shepherd, what would you do?',
       'Did you ever judge a friend by looks?',
+    ],
+    quiz: [
+      { q: '“The wolf put on the fluffy coat.” What does ‘fluffy’ mean?', c: ['soft and full of fur', 'hard and sharp', 'wet and cold', 'small and thin'], a: 0 },
+      { q: 'Why did Mother Sheep let the wolf stay?', c: ['He was her baby.', 'She thought he had a cold.', 'The shepherd told her to.', 'He gave her food.'], a: 1 },
     ],
     lines: [
       ['해설', 'A shepherd and his sheep lived near a hill.'],
@@ -77,6 +85,10 @@ export default {
       'If you were the donkey, how would you get love?',
       'What are you good at?',
     ],
+    quiz: [
+      { q: '“The puppy jumped on the master’s lap.” What is a ‘lap’?', c: ['the top of your legs when sitting', 'a soft dog bed', 'a big plate', 'a barn for animals'], a: 0 },
+      { q: 'What did the puppy say the donkey is good at?', c: ['jumping on laps', 'carrying heavy bags', 'wagging his tail', 'singing songs'], a: 1 },
+    ],
     lines: [
       ['해설', 'A donkey and a little puppy lived in a house.'],
       ['해설', 'The donkey worked hard every day. He carried heavy bags.'],
@@ -110,6 +122,10 @@ export default {
       'How was the story?',
       'If you were the mother lark, when would you move?',
       'What did you do all by yourself?',
+    ],
+    quiz: [
+      { q: '“Let’s ask our cousins for help.” Who are ‘cousins’?', c: ['people who live next door', 'baby birds', 'farm workers', 'children of your aunt or uncle'], a: 3 },
+      { q: 'Who cut the wheat in the end?', c: ['the farmer and his son', 'the neighbors', 'the cousins', 'the larks'], a: 0 },
     ],
     lines: [
       ['해설', 'A lark family lived in a wheat field.'],
@@ -145,6 +161,10 @@ export default {
       'If you were the crane, what would you say?',
       'What is your friend good at?',
     ],
+    quiz: [
+      { q: '“Your feathers are so dull.” What does ‘dull’ mean?', c: ['very colorful', 'not bright or shiny', 'very long', 'very soft'], a: 1 },
+      { q: 'What could the crane see from high in the sky?', c: ['the peacock’s house', 'the sea and a ship', 'a big city', 'the mountains and the river'], a: 3 },
+    ],
     lines: [
       ['해설', 'A peacock lived by a pond in the forest.'],
       ['해설', 'He loved to open his tail like a fan.'],
@@ -177,6 +197,10 @@ export default {
       'How was the story?',
       'If you were the jackdaw, how would you feel?',
       'Did you ever copy someone and get in trouble?',
+    ],
+    quiz: [
+      { q: '“That ram has soft wool.” What is a ‘ram’?', c: ['a big eagle', 'a small bird', 'a male sheep', 'a soft nest'], a: 2 },
+      { q: 'What happened to the jackdaw’s feet?', c: ['They got hurt on a rock.', 'They got wet in the river.', 'They got cold in the snow.', 'They got stuck in the wool.'], a: 3 },
     ],
     lines: [
       ['해설', 'A big eagle lived on a high rock.'],
@@ -212,6 +236,10 @@ export default {
       'If you were Euldol, what would you say?',
       'What good thing did you share with a friend?',
     ],
+    quiz: [
+      { q: '“We are in trouble!” What does ‘in trouble’ mean?', c: ['having a bad problem', 'having a shiny new axe', 'going on a long trip', 'walking on a forest road'], a: 0 },
+      { q: 'Why did Gapdol say the axe was his?', c: ['He bought it.', 'The woodcutter gave it to him.', 'He saw it first.', 'Euldol did not want it.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Gapdol and Euldol went on a long trip together.'],
       ['해설', 'They walked on a forest road. Step, step.'],
@@ -245,6 +273,10 @@ export default {
       'If you were the fox, would you say thank you?',
       'Who do you trust? Why?',
     ],
+    quiz: [
+      { q: '“Go and hide in my hut.” What is a ‘hut’?', c: ['a tall tree', 'a big axe', 'a deep cave', 'a small, simple house'], a: 3 },
+      { q: 'Why did the hunters not find the fox?', c: ['The fox ran far away.', 'They only heard his words.', 'The fox hid in a tree.', 'It was too dark.'], a: 1 },
+    ],
     lines: [
       ['해설', 'A fox ran fast through the forest.'],
       ['해설', 'Hunters were running after him.'],
@@ -277,6 +309,10 @@ export default {
       'Did you like the story?',
       'If you were the baby frog, what would you say?',
       'Did your joke ever make a friend sad?',
+    ],
+    quiz: [
+      { q: '“Let’s skip stones!” What does ‘skip stones’ mean?', c: ['make stones bounce on water', 'throw stones at frogs', 'pick up stones', 'hide stones in mud'], a: 0 },
+      { q: 'What did the boys do after the old frog talked?', c: ['They threw more stones.', 'They ran home.', 'They caught the frogs.', 'They put down their stones.'], a: 3 },
     ],
     lines: [
       ['해설', 'A frog family lived in a pond.'],
@@ -312,6 +348,10 @@ export default {
       'How was the story?',
       'If you were the deer, how would you say thanks?',
       'Who helped you? Did you say thank you?',
+    ],
+    quiz: [
+      { q: '“There is a deer! Follow it!” What does ‘follow’ mean?', c: ['run away from', 'hide from', 'go after', 'talk to'], a: 2 },
+      { q: 'What did the deer eat while hiding?', c: ['the grapevine’s leaves', 'the grapes', 'some grass', 'some apples'], a: 0 },
     ],
     lines: [
       ['해설', 'A fast deer lived in the forest.'],

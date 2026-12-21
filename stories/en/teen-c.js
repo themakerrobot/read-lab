@@ -9,6 +9,10 @@ export default {
       'How do the coat and the title, The Chameleon, add to the satire?',
       'Do people today still judge others differently because of their status or background?',
     ],
+    quiz: [
+      { q: '“Look at this ugly little mutt.” What does ‘mutt’ mean?', c: ['a dog of no special breed', 'a fine hunting dog', 'a small wild cat', 'a young farm horse'], a: 0 },
+      { q: 'Why did Ochumelov keep changing his opinion about the dog?', c: ['Khryukin kept changing his story.', 'The weather kept getting hotter and colder.', 'The crowd voted on what to do.', 'It depended on who seemed to own it.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Police Inspector Ochumelov crossed the market square in a new overcoat.'],
       ['해설', 'A policeman followed him, carrying a basket of berries they had taken from someone.'],
@@ -49,6 +53,10 @@ export default {
       'What kind of society was Chekhov showing through a clerk destroyed by a single sneeze?',
       'How does the exaggerated story make us laugh and feel bitter at the same time?',
       'Have you ever worried too much about what someone above you thought? How do you see it now?',
+    ],
+    quiz: [
+      { q: '“Sneezing is not forbidden to anyone.” What does ‘forbidden’ mean?', c: ['very common', 'quite painful', 'easy to hide', 'not allowed'], a: 3 },
+      { q: 'Why did Chervyakov’s wife relax a little after hearing the story?', c: ['The general had already forgiven him.', 'Her husband had bought a new uniform.', 'The general worked in another department.', 'The opera had ended early that night.'], a: 2 },
     ],
     lines: [
       ['해설', 'One fine evening, a minor clerk named Ivan Dmitritch Chervyakov sat in the second row of the theater.'],
@@ -95,6 +103,10 @@ export default {
       'What does the banker’s turning away in tears reveal about him?',
       'Among money, freedom, and knowledge, which would be hardest for you to give up, and why?',
     ],
+    quiz: [
+      { q: 'The guests argued about which was more ‘humane’. What does ‘humane’ mean?', c: ['cheap and quick to carry out', 'strict and fair by law', 'kind and caring toward people', 'popular with rich people'], a: 2 },
+      { q: 'What did the lawyer decide to do in his letter?', c: ['Stay one more year to win more money.', 'Leave five hours early and give up the money.', 'Ask the banker for half of the money.', 'Burn all the books he had read.'], a: 1 },
+    ],
     lines: [
       ['해설', 'On a dark autumn night, an old banker paced his study. He was remembering a party from fifteen years ago.'],
       ['해설', 'That night, the guests argued about which was more humane, the death penalty or life in prison.'],
@@ -134,6 +146,10 @@ export default {
       'What did Maupassant want to say about vanity and pride through Mathilde’s ten years?',
       'How does the final twist, that the necklace was fake, change how we see Mathilde’s sacrifice?',
       'Have you ever pushed yourself too hard to look good to others? What did you really want?',
+    ],
+    quiz: [
+      { q: '“Her shabby home and worn chairs made her miserable.” What does ‘shabby’ mean?', c: ['old and worn out', 'large and bright', 'warm and cozy', 'new and costly'], a: 0 },
+      { q: 'What did Madame Forestier reveal at the end?', c: ['She had found the lost necklace.', 'Her necklace had been a cheap fake.', 'She had known about the swap all along.', 'The Minister had given her the necklace.'], a: 1 },
     ],
     lines: [
       ['해설', 'Mathilde was a beautiful woman. But she was born poor and married a minor clerk at the Ministry of Education.'],
@@ -177,6 +193,10 @@ export default {
       'How does the twist, that the first policeman was Jimmy, change the earlier conversation?',
       'If a friend did something wrong, how could you stay loyal and still do what is right?',
     ],
+    quiz: [
+      { q: 'Bob said Jimmy was the most ‘loyal’ friend in the world. What does ‘loyal’ mean?', c: ['quick to get angry', 'faithful and true', 'good at making money', 'easy to forget'], a: 1 },
+      { q: 'How did Bob know the tall man was not Jimmy Wells?', c: ['The man had no scar near his eyebrow.', 'The man was wearing a police uniform.', 'The man did not know the restaurant’s name.', 'The man’s nose had a different shape.'], a: 3 },
+    ],
     lines: [
       ['해설', 'It was just before ten at night. A policeman walked his beat along the street with an impressive step.'],
       ['해설', 'A cold wind and rain had emptied the streets. Twirling his club, he checked the doors of the shops.'],
@@ -214,6 +234,10 @@ export default {
       'What was O. Henry saying through a man who gets arrested only after he gives up trying?',
       'What irony is created when Soapy is caught right after deciding to start a new life?',
       'What should our society do so that no one wishes for prison just to survive the winter?',
+    ],
+    quiz: [
+      { q: '“Soapy threw the umbrella down and grumbled.” What does ‘grumbled’ mean?', c: ['laughed loudly with joy', 'complained in an unhappy voice', 'ran away very fast', 'sang a church song'], a: 1 },
+      { q: 'When was Soapy finally arrested?', c: ['Right after he decided to change his life', 'Right after he broke the shop window', 'Right after he took the silk umbrella', 'Right after he ate at the cheap restaurant'], a: 0 },
     ],
     lines: [
       ['해설', 'On his bench in Madison Square, Soapy felt a dead leaf fall into his lap. Winter was coming.'],
@@ -254,6 +278,10 @@ export default {
       'What does O. Henry turn upside down in a story where the kidnappers end up paying?',
       'How do the boy’s nickname, Red Chief, and the reversed ending make us laugh?',
       'Have you seen a plan to make easy money go wrong, around you or in the news?',
+    ],
+    quiz: [
+      { q: '“The boy clung to Bill’s leg like a leech.” What does ‘clung’ mean?', c: ['kicked hard', 'pushed away', 'climbed over', 'held on tightly'], a: 3 },
+      { q: 'Why did Bill want to ask for only fifteen hundred dollars?', c: ['He felt sorry for the boy’s rich father.', 'He thought no parents would pay more for that boy.', 'Sam had already spent the rest of the money.', 'The boy said his family was very poor.'], a: 1 },
     ],
     lines: [
       ['해설', 'Sam and Bill came up with a plan in a small Alabama town called Summit. They would kidnap a child for ransom.'],
@@ -296,6 +324,10 @@ export default {
       'What effect comes from setting the Prefect’s careful search against Dupin’s reasoning?',
       'Have you ever tried to read someone’s mind to find an answer? How did it help?',
     ],
+    quiz: [
+      { q: 'Dupin said, “Search the house again, very thoroughly.” What does ‘thoroughly’ mean?', c: ['quickly and quietly', 'secretly at night', 'only in a few places', 'carefully and completely'], a: 3 },
+      { q: 'Where had the Minister kept the stolen letter?', c: ['Inside the leg of a chair', 'Between the pages of a book', 'In a cheap card rack over the fireplace', 'In his pocket at all times'], a: 2 },
+    ],
     lines: [
       ['해설', 'One autumn evening in Paris, I sat silently smoking with my friend Dupin in his small library.'],
       ['해설', 'Then the door opened, and Monsieur G, the Prefect of the Paris police, came in. He had a simple but very strange case.'],
@@ -334,6 +366,10 @@ export default {
       'What was Poe trying to show through a narrator who confesses even though he would never be caught?',
       'What tension and distrust does a first-person narrator who keeps saying he is not mad create?',
       'Have you ever seen guilt or anxiety show on the outside, in yourself or in a story?',
+    ],
+    quiz: [
+      { q: '“The idea haunted him day and night.” What does ‘haunted’ mean?', c: ['made him laugh often', 'kept troubling his mind', 'helped him sleep well', 'made him feel proud'], a: 1 },
+      { q: 'Why did the storyteller not act during the first seven nights?', c: ['The old man’s eye was always closed.', 'The old man was away in the country.', 'The police were watching the house.', 'His lantern would not open.'], a: 0 },
     ],
     lines: [
       ['해설', 'This is the story of a man who insists that he is not mad.'],
@@ -375,6 +411,10 @@ export default {
       'What might the Devil overhearing Pahom and the race until sunset each symbolize?',
       'Have you ever felt that just a little more would make you happy? How much is enough?',
     ],
+    quiz: [
+      { q: 'The older sister ‘bragged’ about city life. What does ‘bragged’ mean?', c: ['talked proudly to show off', 'complained sadly', 'asked many questions', 'told a scary story'], a: 0 },
+      { q: 'In the end, how much land did Pahom need?', c: ['All the land he walked around', 'Just enough for his grave', 'All the land beyond the Volga', 'One thousand rubles’ worth of land'], a: 1 },
+    ],
     lines: [
       ['해설', 'An older sister from the city visited her younger sister in the country. She bragged about how wonderful city life was.'],
       ['아내', 'Our life may be simple, but we have no worries. In the city, you can get rich fast, but you can lose everything fast too.'],
@@ -414,6 +454,10 @@ export default {
       'What does it tell us that Gregor worries about work and debt before his own body?',
       'How does Kafka’s refusal to explain the change make the story stranger and more powerful?',
       'Have you ever felt people judged your worth by usefulness or grades? How did it feel?',
+    ],
+    quiz: [
+      { q: 'The chief clerk said Gregor would ‘neglect’ his work. What does ‘neglect’ mean?', c: ['do very carefully', 'talk loudly about', 'fail to take care of', 'pay money for'], a: 2 },
+      { q: 'How did Gregor open his locked door?', c: ['His father broke the door open.', 'Grete passed him a spare key.', 'The chief clerk pushed the door in.', 'He turned the key with his jaws.'], a: 3 },
     ],
     lines: [
       ['해설', 'One morning, Gregor Samsa woke from troubled dreams and found himself changed into a huge insect in his bed.'],
@@ -456,6 +500,10 @@ export default {
       'What is Kafka asking through the ending, where the family feels relieved after Gregor is gone?',
       'What does Grete’s change, from kind sister to the one who wants him gone, symbolize?',
       'How do you think families and society should treat people who are sick or seen as useless?',
+    ],
+    quiz: [
+      { q: 'The family rented a room to three ‘lodgers’. What does ‘lodgers’ mean?', c: ['people who pay to live in a home', 'doctors who visit sick people', 'workers at a bank', 'musicians in a band'], a: 0 },
+      { q: 'Why did the lodgers say they were leaving at once?', c: ['Grete played the violin badly.', 'The rent was much too high.', 'The cleaning woman was rude to them.', 'They saw Gregor in the house.'], a: 3 },
     ],
     lines: [
       ['해설', 'From that day, caring for Gregor became his sister Grete’s job. Every day she brought food into his room.'],

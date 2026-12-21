@@ -9,6 +9,10 @@ export default {
       'If you were the Squirrel, what would you say first?',
       'When did a kind word make you happy?',
     ],
+    quiz: [
+      { q: '“His words were often rude.” What does ‘rude’ mean?', c: ['very kind', 'not polite', 'very quiet', 'very funny'], a: 1 },
+      { q: 'What did Grandpa Hedgehog tell the squirrel?', c: ['Buy bread before carrots.', 'Rabbits have big ears.', 'Send kind words, and kind words come back.', 'Go home and sleep.'], a: 2 },
+    ],
     lines: [
       ['해설', 'A little squirrel lived in a forest village.'],
       ['해설', 'He was nice, but his words were often rude.'],
@@ -44,6 +48,10 @@ export default {
       'If you were Jungwoo, could you say no to candy?',
       'What would you like to save up for?',
     ],
+    quiz: [
+      { q: '“Small coins add up.” What does ‘add up’ mean?', c: ['get lost', 'break apart', 'grow into more', 'fly away'], a: 2 },
+      { q: 'What did Little Brother buy again?', c: ['a kite', 'strawberry candy', 'a coin bank', 'a ball'], a: 1 },
+    ],
     lines: [
       ['해설', 'Jungwoo saw a big, colorful kite in a shop window.'],
       ['정우', 'Mom, I want that kite. I want to fly it high!'],
@@ -77,6 +85,10 @@ export default {
       'Did you enjoy the story?',
       'If you were the Raccoon, how would you say sorry?',
       'How can we talk kindly about a friend who is not there?',
+    ],
+    quiz: [
+      { q: '“Raccoon talked again in Badger’s den.” What is a ‘den’?', c: ['a high tree branch', 'an animal’s home in the ground', 'a bird’s nest', 'a grassy field'], a: 1 },
+      { q: 'Where was Mouse when he heard Raccoon?', c: ['in a hole in the corner', 'on a branch', 'in the grass', 'under a rock'], a: 0 },
     ],
     lines: [
       ['해설', 'A chatty raccoon lived in the forest.'],
@@ -113,6 +125,10 @@ export default {
       'If you were Jungwoo, what game would you play with Dad?',
       'What habit do you want to change or start?',
     ],
+    quiz: [
+      { q: '“Old habits are hard to change.” What are ‘habits’?', c: ['new toys', 'things you do again and again', 'bad dreams', 'big contests'], a: 1 },
+      { q: 'Where were Dad’s keys?', c: ['on the shoe rack', 'by the plant', 'under the sofa', 'in his pocket'], a: 0 },
+    ],
     lines: [
       ['해설', 'Jungwoo always threw his shoes when he came home.'],
       ['해설', 'His socks went here. His bag went there.'],
@@ -147,6 +163,10 @@ export default {
       'How was the story?',
       'If you were Mr. Bear, when would you fix the hole?',
       'Did you ever wait too long to do something?',
+    ],
+    quiz: [
+      { q: '“It is only a tiny hole.” What does ‘tiny’ mean?', c: ['very big', 'very small', 'very old', 'very dark'], a: 1 },
+      { q: 'After the calf was gone, what did the magpie say to do first?', c: ['find the calf', 'fix the hole', 'take a nap', 'get honey'], a: 0 },
     ],
     lines: [
       ['해설', 'Mr. Bear had a little calf in a barn.'],
@@ -183,6 +203,10 @@ export default {
       'If you were Jungwoo, what would you say to Seojun?',
       'What did you finish with a friend’s help?',
     ],
+    quiz: [
+      { q: '“My arms are shaking!” What does ‘shaking’ mean?', c: ['very strong', 'very still', 'moving quickly back and forth', 'very warm'], a: 2 },
+      { q: 'What did the teacher use to show that two is better than one?', c: ['a heavy box', 'a bookshelf', 'a library book', 'a sheet of white paper'], a: 3 },
+    ],
     lines: [
       ['해설', 'Jungwoo’s class was cleaning the bookshelves.'],
       ['선생님', 'Who can take this box of books to the library?'],
@@ -217,6 +241,10 @@ export default {
       'Did you enjoy the story?',
       'If you were Monkey, how would you feel in the mud?',
       'Did you ever make a mistake at something you do well?',
+    ],
+    quiz: [
+      { q: '“I am so embarrassed.” What does ‘embarrassed’ mean?', c: ['very hungry', 'very sleepy', 'feeling silly in front of others', 'very proud'], a: 2 },
+      { q: 'How did Elephant wash Monkey?', c: ['He threw him in a river.', 'He sprayed water with his trunk.', 'He used a big leaf.', 'He waited for rain.'], a: 1 },
     ],
     lines: [
       ['해설', 'A monkey in the forest was great at climbing trees.'],
@@ -253,6 +281,10 @@ export default {
       'If you were Jungwoo, where would you look for the glasses?',
       'Did you ever look for something that was very close?',
     ],
+    quiz: [
+      { q: 'What is an ‘eraser’?', c: ['a pair of glasses', 'a storybook', 'a thing that rubs out pencil marks', 'a small lamp'], a: 2 },
+      { q: 'Where was Jungwoo’s eraser?', c: ['on his head', 'in his hand', 'under the sofa', 'in the bathroom'], a: 1 },
+    ],
     lines: [
       ['해설', 'Jungwoo went to visit Grandpa.'],
       ['할아버지', 'Jungwoo, shall I read you a storybook?'],
@@ -288,6 +320,10 @@ export default {
       'If you were Baby Deer, could you wait like Mom?',
       'When did you check one more time before doing something?',
     ],
+    quiz: [
+      { q: '“Good thing the water is shallow.” What does ‘shallow’ mean?', c: ['very cold', 'very fast', 'not deep', 'very dirty'], a: 2 },
+      { q: 'What happened when Baby Deer stepped on the middle stone?', c: ['It wobbled, and he fell in.', 'It broke into two.', 'A frog jumped on him.', 'He found some grass.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Baby Deer and Mother Deer lived by a stream.'],
       ['아기사슴', 'Mom, let’s go to the grass over there! Hurry!'],
@@ -322,6 +358,10 @@ export default {
       'Did you like the story?',
       'If you were Jungwoo, how would you feel about the small sprouts?',
       'When did hard work bring you something good?',
+    ],
+    quiz: [
+      { q: '“My sprouts are big and green!” What are ‘sprouts’?', c: ['old trees', 'ripe fruits', 'baby plants', 'dry seeds'], a: 2 },
+      { q: 'What did Jungwoo hope would grow from his beans?', c: ['a watermelon', 'red beans', 'a pumpkin', 'an apple tree'], a: 0 },
     ],
     lines: [
       ['해설', 'One spring day, Jungwoo and his sister went to Uncle’s farm.'],

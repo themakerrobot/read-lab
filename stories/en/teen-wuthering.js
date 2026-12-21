@@ -9,6 +9,10 @@ export default {
       'Heathcliff calls for Catherine through the stormy window. How does this scene change your first impression of him?',
       'Is it fair to judge the people of a strange place by your first impression alone?',
     ],
+    quiz: [
+      { q: '“I am Lockwood, your new tenant.” What is a ‘tenant’?', c: ['a person who owns many houses', 'a servant who cooks', 'a guest who stays one night', 'a person who rents a home'], a: 3 },
+      { q: 'What did Heathcliff do after sending Lockwood out of the room?', c: ['He locked the window and burned the book.', 'He scratched names on the window ledge.', 'He opened the window and called to Cathy.', 'He ordered Lockwood to leave the house.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In 1801, a gentleman from London named Lockwood came to a moorland village in Yorkshire, in northern England.'],
       ['해설', 'He had rented Thrushcross Grange, and he walked up the hill to greet his landlord.'],
@@ -51,6 +55,10 @@ export default {
       'When Heathcliff demands to swap the colts, what kind of child does he seem to be?',
       'What marks can favoritism and unfair treatment at home or school leave on a child’s heart?',
     ],
+    quiz: [
+      { q: '“He pulled a ragged little boy out from under his coat.” What does ‘ragged’ mean?', c: ['wearing old, torn clothes', 'very tall and strong', 'neatly dressed', 'loud and cheerful'], a: 0 },
+      { q: 'How did Hindley treat Heathcliff after becoming master of the house?', c: ['He sent him away to college.', 'He gave him a young horse.', 'He sent him back to Liverpool.', 'He made him a farmhand and stopped his lessons.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Lockwood spent a strange night at Wuthering Heights and asked the housekeeper Nelly for the old story.'],
       ['해설', 'In the summer of 1771, Mr. Earnshaw, master of Wuthering Heights, set off on foot for Liverpool.'],
@@ -91,6 +99,10 @@ export default {
       'How did Catherine’s five weeks at Thrushcross Grange change her friendship with Heathcliff?',
       'Heathcliff says he likes being dirty. What feelings might be hiding behind those words?',
       'Do looks and clothes still build walls between people today?',
+    ],
+    quiz: [
+      { q: '“The Lintons recognized Catherine as the Earnshaw girl.” What does ‘recognized’ mean?', c: ['knew who she was', 'laughed at her', 'forgot her name', 'sent her away'], a: 0 },
+      { q: 'Why did Catherine stay at Thrushcross Grange for five weeks?', c: ['Hindley had locked her out.', 'Edgar begged her to stay.', 'The snow blocked the road home.', 'Her ankle was healing from the dog bite.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, after Mr. Earnshaw died, Hindley turned Heathcliff into a farmhand.'],
@@ -134,6 +146,10 @@ export default {
       'Catherine says she is Heathcliff. What does this tell us about their bond?',
       'Today, how do people struggle between love, social status, and money?',
     ],
+    quiz: [
+      { q: '“The humiliated Heathcliff swore revenge.” What does ‘humiliated’ mean?', c: ['made to feel ashamed', 'made very rich', 'made to feel proud', 'made very sleepy'], a: 0 },
+      { q: 'What reasons did Catherine give Nelly for loving Edgar?', c: ['He was brave, strong, and wild.', 'He was handsome, kind, and rich.', 'He was clever and loved the moors.', 'He had saved her from the bulldog.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Catherine came home a lady, and the humiliated Heathcliff swore revenge.'],
       ['해설', 'In the summer of 1778, Hindley’s wife Frances gave birth to a son, Hareton, and soon died of illness.'],
@@ -174,6 +190,10 @@ export default {
       'Heathcliff came back with a fortune. What did he really want?',
       'Catherine compares Heathcliff to an untamed moor. What does this image say about him?',
       'Have you ever trusted someone because of how they looked and then been let down? What did you learn?',
+    ],
+    quiz: [
+      { q: '“He is like an untamed moor.” What does ‘untamed’ mean?', c: ['gentle and quiet', 'wild and not controlled', 'small and weak', 'rich and proud'], a: 1 },
+      { q: 'What did Catherine do after Edgar told her to choose between him and Heathcliff?', c: ['She ran away with Heathcliff that night.', 'She went back to Wuthering Heights.', 'She locked her door and ate nothing for three days.', 'She wrote a secret letter to Isabella.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Heathcliff overheard Catherine and disappeared, and Catherine married Edgar.'],
@@ -216,6 +236,10 @@ export default {
       'Hareton grows up like a servant. How does this mirror Heathcliff’s own childhood?',
       'When we pay back our hurts by hurting others, how does the chain continue?',
     ],
+    quiz: [
+      { q: '“Catherine, now expecting a baby, seemed to recover.” What does ‘expecting a baby’ mean?', c: ['taking care of a neighbor’s baby', 'looking for a lost baby', 'going to give birth', 'afraid of babies'], a: 2 },
+      { q: 'Where did Isabella go after she fled Wuthering Heights?', c: ['to Thrushcross Grange', 'south, near London', 'to Liverpool', 'to Penistone Crags'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Catherine fell ill, and Isabella ran away with Heathcliff.'],
       ['해설', 'Six weeks later, the couple returned to Wuthering Heights. Isabella secretly wrote to Nelly.'],
@@ -256,6 +280,10 @@ export default {
       'Why did Heathcliff insist on taking his weak, sickly son to live with him?',
       'Cathy mistook Hareton for a servant and laughed at him. What side of her does this show?',
       'How should our society treat people who were denied the chance to learn?',
+    ],
+    quiz: [
+      { q: '“Heathcliff was deliberately raising him as an uneducated laborer.” What does ‘deliberately’ mean?', c: ['by accident', 'very slowly', 'with great kindness', 'on purpose'], a: 3 },
+      { q: 'What did Cathy first take Hareton for?', c: ['a servant', 'a lawyer', 'a priest', 'her uncle'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Catherine died after giving birth to Cathy, and Heathcliff took over Wuthering Heights.'],
@@ -299,6 +327,10 @@ export default {
       'Nelly says this is loneliness, not love. Do you agree? Why or why not?',
       'Where do we see people using others’ feelings to get what they want today?',
     ],
+    quiz: [
+      { q: '“Hareton could no longer stand Linton’s mockery.” What does ‘mockery’ mean?', c: ['making fun of someone', 'helping someone', 'praising someone', 'following someone'], a: 0 },
+      { q: 'How did Hareton try to impress Cathy?', c: ['He fetched her pony from the field.', 'He sang her an old song.', 'He read the name carved over the door.', 'He rode with her to Penistone Crags.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Cathy met her cousins Hareton and Linton, and Linton was taken away by his father.'],
       ['해설', 'Three years later, on her sixteenth birthday, Cathy went walking on the moors with Nelly.'],
@@ -340,6 +372,10 @@ export default {
       'Cathy tells Heathcliff that nobody loves him. What truth about him does she see?',
       'When laws and rules fail to protect the weak, what is needed to prevent harm?',
     ],
+    quiz: [
+      { q: '“The lawyer, bribed by Heathcliff, never came.” What does ‘bribed’ mean?', c: ['paid to do something wrong', 'forced to leave town', 'thanked with a gift', 'chosen as a judge'], a: 0 },
+      { q: 'What did Heathcliff ask the sexton to do?', c: ['lock the church door every night', 'call a doctor for Linton', 'bury Edgar far from Catherine', 'keep the ground beside Catherine for him'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Heathcliff’s lie led Cathy to visit Linton in secret.'],
       ['해설', 'The next summer, Edgar grew very ill. Cathy and Nelly met Linton out on the moors.'],
@@ -380,6 +416,10 @@ export default {
       'Why did Heathcliff give up his revenge just when it was within reach?',
       'Cathy and Hareton read together and plant flowers. How is their story different from the older generation’s?',
       'What do people and society need in order to break the chain of inherited hatred?',
+    ],
+    quiz: [
+      { q: '“Nelly, isn’t it absurd?” What does ‘absurd’ mean?', c: ['sad and painful', 'wise and true', 'silly and hard to believe', 'quiet and peaceful'], a: 2 },
+      { q: 'What was Cathy doing when Lockwood came back to Wuthering Heights?', c: ['nursing Linton in bed', 'teaching Hareton to read', 'packing to leave for London', 'waiting at Heathcliff’s grave'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Cathy lost her father and her husband, and was left alone at Wuthering Heights.'],

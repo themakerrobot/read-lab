@@ -9,6 +9,10 @@ export default {
       'If you were the Woman, what would you say to the Baker?',
       'What can you do when you hear talk about a friend?',
     ],
+    quiz: [
+      { q: 'What does ‘whisper’ mean?', c: ['shout very loudly', 'sing a song', 'talk very quietly', 'cry very hard'], a: 2 },
+      { q: 'Why did nobody go to the bakery?', c: ['The woman said untrue things.', 'The bread was too big.', 'The baker went away.', 'The shop had no bread.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a woman loved to talk.'],
       ['해설', 'She told stories to everyone. Whisper, whisper.'],
@@ -40,6 +44,10 @@ export default {
       'Was the story fun?',
       'How would you answer the first question?',
       'Do you look at yourself before you look at others?',
+    ],
+    quiz: [
+      { q: 'What is a ‘riddle’?', c: ['a long road', 'a dirty face', 'a puzzle question', 'a funny song'], a: 2 },
+      { q: 'In the first riddle, why did the clean kid wash?', c: ['He saw a clean face.', 'He saw a dirty face.', 'His teacher told him.', 'His hands were dirty.'], a: 1 },
     ],
     lines: [
       ['해설', 'Once upon a time, a teacher loved riddles.'],
@@ -74,6 +82,10 @@ export default {
       'If you were the Teacher, would you give the jewel back?',
       'What do you do when you find something that is not yours?',
     ],
+    quiz: [
+      { q: 'What does ‘shining’ mean?', c: ['making a loud sound', 'giving off bright light', 'smelling very bad', 'feeling very cold'], a: 1 },
+      { q: 'Why did the teacher give the jewel back?', c: ['It was not his.', 'It was too heavy.', 'He did not like jewels.', 'The donkey was sick.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there was a good teacher.'],
       ['해설', 'Every day, he carried heavy wood. Huff, puff.'],
@@ -104,6 +116,10 @@ export default {
       'Was the story fun?',
       'If you were on the rope, how would you keep your balance?',
       'How do you share your day between play and study?',
+    ],
+    quiz: [
+      { q: 'What does ‘lean’ mean?', c: ['jump up high', 'run very fast', 'sit down', 'bend to one side'], a: 3 },
+      { q: 'What did Grandpa say to do if you only play?', c: ['Play even more.', 'Go to sleep early.', 'Lean to study a little.', 'Walk on a rope.'], a: 2 },
     ],
     lines: [
       ['해설', 'There was a big party in the town. Boom, boom!'],
@@ -137,6 +153,10 @@ export default {
       'Did the house really get bigger? Why did it feel big?',
       'What are you thankful for in your home?',
     ],
+    quiz: [
+      { q: 'What does ‘tiny’ mean?', c: ['very big', 'very old', 'very clean', 'very small'], a: 3 },
+      { q: 'What did the teacher say had changed?', c: ['the size of the house', 'the number of rooms', 'the farmer’s heart', 'the farmer’s family'], a: 2 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a farmer had a tiny house.'],
       ['해설', 'His big family lived there.'],
@@ -167,6 +187,10 @@ export default {
       'Did you enjoy the story?',
       'If you were Akiva, would you start to learn at forty?',
       'What did you get good at, little by little?',
+    ],
+    quiz: [
+      { q: 'What does ‘dripping’ mean?', c: ['falling drop by drop', 'flowing very fast', 'getting very hot', 'turning into ice'], a: 0 },
+      { q: 'How old was Akiva when he wanted to learn to read?', c: ['ten', 'twenty', 'forty', 'sixty'], a: 2 },
     ],
     lines: [
       ['해설', 'Once upon a time, Akiva took care of sheep.'],
@@ -200,6 +224,10 @@ export default {
       'If you were the Teacher, which road would you take?',
       'When did you hurry and end up late?',
     ],
+    quiz: [
+      { q: '“The road split into two roads.” What does ‘split’ mean?', c: ['went up a hill', 'got very wet', 'came to an end', 'broke into two parts'], a: 3 },
+      { q: 'What did the kid mean by ‘short and long’?', c: ['It is short in the morning.', 'It looks short, but it is long.', 'It is long only for kids.', 'It has a short gate.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a wise teacher was walking.'],
       ['해설', 'The road split into two roads.'],
@@ -232,6 +260,10 @@ export default {
       'If you were the Little Fish, would you believe the Fox?',
       'What do you do when you hear very sweet words?',
     ],
+    quiz: [
+      { q: '“A fox was watching from the river bank.” What is a ‘bank’ here?', c: ['the land beside a river', 'a tall tree', 'the middle of a river', 'a big fishing net'], a: 0 },
+      { q: 'What did the fox tell the fish to do?', c: ['Swim to the sea.', 'Come out of the water.', 'Hide under a rock.', 'Jump into the net.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Fish were swimming in a clear river.'],
       ['해설', 'Then fishermen threw nets into the water. Splash!'],
@@ -262,6 +294,10 @@ export default {
       'Did you enjoy the story?',
       'If you were the Traveler, what would you say to the tree?',
       'What nice words can you say to someone kind?',
+    ],
+    quiz: [
+      { q: 'What does ‘shade’ mean?', c: ['a hot place in the sun', 'a deep well of water', 'a cool place out of the sun', 'a sweet piece of fruit'], a: 2 },
+      { q: 'What did the traveler and the camel do after eating and drinking?', c: ['They took a nap.', 'They ran away.', 'They planted seeds.', 'They cut the tree.'], a: 0 },
     ],
     lines: [
       ['해설', 'A traveler and a camel walked in the desert.'],
@@ -295,6 +331,10 @@ export default {
       'If you were the Princess, what would you say to the Teacher?',
       'Did you ever judge a friend by looks?',
     ],
+    quiz: [
+      { q: 'What does ‘plain’ mean?', c: ['very shiny', 'very angry', 'very tall', 'simple, not fancy'], a: 3 },
+      { q: 'What happened to the wine in the gold jars?', c: ['It became sour.', 'It became sweet.', 'It became water.', 'It became red.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a wise teacher visited a palace.'],
       ['해설', 'His clothes were plain. He looked plain, too.'],
@@ -326,6 +366,10 @@ export default {
       'If you were the Tail, would you want to go first?',
       'What are you good at when you play with friends?',
     ],
+    quiz: [
+      { q: 'What does ‘thorny’ mean?', c: ['full of sharp points', 'full of soft mud', 'full of cold water', 'full of sweet fruit'], a: 0 },
+      { q: 'Where did the snake get stuck at the end?', c: ['in a mud puddle', 'in a thorny bush', 'in a deep river', 'between two rocks'], a: 3 },
+    ],
     lines: [
       ['해설', 'A long snake lived in the forest.'],
       ['해설', 'The head always went first. The tail followed.'],
@@ -356,6 +400,10 @@ export default {
       'Did you enjoy the story?',
       'If you lived in the town, what would you pour in?',
       'What is your small part at home or at school?',
+    ],
+    quiz: [
+      { q: 'What is a ‘barrel’?', c: ['a small glass cup', 'a big round container', 'a loud drum', 'a party hat'], a: 1 },
+      { q: 'What did everyone do at the end?', c: ['They drank the water.', 'They went home sad.', 'They bought a new barrel.', 'They brought real wine.'], a: 3 },
     ],
     lines: [
       ['해설', 'A town was getting ready for a big party.'],

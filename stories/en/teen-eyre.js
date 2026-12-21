@@ -9,6 +9,10 @@ export default {
       'What do Jane’s words to her cousin tell us about the kind of girl she is?',
       'What should adults do for a child who is always blamed at home?',
     ],
+    quiz: [
+      { q: 'To the Reeds, Jane was ‘an unwanted burden.’ What is a ‘burden’?', c: ['a welcome guest at a party', 'something heavy or troublesome to carry', 'a treasure kept by a family', 'a close friend you trust'], a: 1 },
+      { q: 'What did Mr. Lloyd suggest might help Jane?', c: ['Going to school with other children.', 'Staying in the red-room longer.', 'Saying sorry to John Reed.', 'Living with Bessie’s family.'], a: 0 },
+    ],
     lines: [
       ['해설', 'One winter afternoon, cold rain kept falling outside Gateshead Hall.'],
       ['해설', 'Ten-year-old Jane Eyre hid behind a window curtain and opened a picture book of birds.'],
@@ -50,6 +54,10 @@ export default {
       'How is the scene where Jane first stands up to her aunt a turning point in the story?',
       'If a school only tells children to put up with hunger and cold, what is wrong?',
     ],
+    quiz: [
+      { q: 'Brocklehurst says Lowood teaches girls ‘to endure.’ What does ‘endure’ mean?', c: ['to run away from trouble', 'to fight back angrily', 'to complain very loudly', 'to bear hardship patiently'], a: 3 },
+      { q: 'Why did Miss Temple give everyone bread and cheese?', c: ['It was a special holiday morning.', 'Mr. Brocklehurst had ordered it.', 'The porridge was burnt and no one could eat it.', 'Helen had asked her to do it.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jane fainted after being locked in the red-room, and a way to school opened up.'],
       ['해설', 'Jane was called to the sitting room. A tall man in black stood before her.'],
@@ -90,6 +98,10 @@ export default {
       'Helen’s death is told simply and briefly. What feeling does that leave with the reader?',
       'Have I ever been given great strength by a friend’s small smile?',
     ],
+    quiz: [
+      { q: 'Jane was so startled that she ‘dropped her slate.’ What is a ‘slate’?', c: ['a small board to write on', 'a cup for drinking water', 'a book of prayers', 'a bell to call the class'], a: 0 },
+      { q: 'How did Jane look for new work after Miss Temple left?', c: ['Miss Temple found a job for her.', 'She put an advertisement in the newspaper.', 'Mrs. Reed sent her to Thornfield.', 'Mr. Brocklehurst gave her a post.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Jane entered Lowood School and became friends with Helen Burns.'],
       ['해설', 'When Mr. Brocklehurst came into the classroom, Jane was so startled that she dropped her slate.'],
@@ -129,6 +141,10 @@ export default {
       'What mystery does the laughter on the third floor plant in the story?',
       'What does Jane’s way of helping Rochester after his fall show about her character?',
       'Have you ever grown close to someone who seemed rude at first? What changed things?',
+    ],
+    quiz: [
+      { q: 'Rochester says, ‘I have only sprained my ankle.’ What does ‘sprained’ mean?', c: ['broken into pieces', 'cut with a knife', 'hurt by twisting', 'frozen by the cold'], a: 2 },
+      { q: 'How did Jane help the rider who fell on the ice?', c: ['She helped him get back onto his horse.', 'She ran to the village for a doctor.', 'She carried his dog home for him.', 'She gave him her warm coat.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Jane said goodbye to Helen and left Lowood to become a governess.'],
@@ -171,6 +187,10 @@ export default {
       'Jane answered honestly when asked if he was handsome. How does that change their relationship?',
       'Have you ever held back your feelings because of money or social rank? How did it feel?',
     ],
+    quiz: [
+      { q: 'Jane saw a lonely man in her ‘moody, gruff master.’ What does ‘moody’ mean?', c: ['always calm and steady', 'very rich and proud', 'often changing in feeling', 'very shy and quiet'], a: 2 },
+      { q: 'How did Jane put out the fire in Rochester’s room?', c: ['She called Grace Poole to help.', 'She threw water from the basin and jug.', 'She pulled him out of the bed.', 'She smothered it with a blanket.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Jane came to Thornfield and met its master, Rochester, on an icy road.'],
       ['해설', 'Every evening, Mr. Rochester called Jane in to talk.'],
@@ -210,6 +230,10 @@ export default {
       'Was it fair for Rochester to dress up as a fortune-teller to test people’s hearts?',
       'If we put Blanche’s words next to Jane’s silence, how do the two characters differ?',
       'How does looking down on people for their job or rank still appear today?',
+    ],
+    quiz: [
+      { q: 'She called herself ‘a wandering fortune-teller.’ What does ‘wandering’ mean?', c: ['living in one big house', 'working for a rich family', 'traveling from place to place', 'sitting quietly in a corner'], a: 2 },
+      { q: 'What did Rochester ask Jane to do in the third-floor room?', c: ['Take Mason to Gateshead by coach.', 'Clean Mason’s wounds without talking to him.', 'Read a book aloud to Mason.', 'Bring Grace Poole up from downstairs.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Jane put out a fire in Rochester’s room, and he went away.'],
@@ -251,6 +275,10 @@ export default {
       'On the night of the proposal, lightning split the chestnut tree. What does that suggest?',
       'What does it really look like to treat each other as equals, even with different means?',
     ],
+    quiz: [
+      { q: 'Rochester called Jane under a tree ‘in the orchard.’ What is an ‘orchard’?', c: ['a room full of books', 'a pond full of fish', 'a field for horses', 'a garden of fruit trees'], a: 3 },
+      { q: 'What happened to the chestnut tree on the night Jane said yes?', c: ['Servants cut it down.', 'It burned in a house fire.', 'Lightning split it in two.', 'The wind pulled it out of the ground.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Mason came to Thornfield and left at night, wounded.'],
       ['해설', 'Robert, the coachman from Gateshead, came to see Jane. He was Bessie’s husband.'],
@@ -290,6 +318,10 @@ export default {
       'Jane left the man she loved. What value mattered most in her choice?',
       'The novel never gives Bertha a single word to say. What problem does that leave?',
       'How does our society treat people with mental illness and their families today?',
+    ],
+    quiz: [
+      { q: 'Jane says, ‘I must keep my own self-respect.’ What is ‘self-respect’?', c: ['a strong love of money', 'a deep fear of other people', 'a proper sense of your own worth', 'a wish to be famous'], a: 2 },
+      { q: 'How did Mason learn about Jane’s wedding?', c: ['Grace Poole wrote to him.', 'Mrs. Fairfax sent him a letter.', 'Blanche Ingram told him.', 'Jane’s uncle in Madeira told him.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Mrs. Reed gave Jane the hidden letter, and Rochester asked Jane to marry him.'],
@@ -331,6 +363,10 @@ export default {
       'How do the scene of being turned away at the door and the scene of finding cousins match?',
       'Is there someone who feels like family to me, even without being related by blood?',
     ],
+    quiz: [
+      { q: 'Hannah said, ‘We have nothing for beggars.’ Who are ‘beggars’?', c: ['people who ask others for money or food', 'people who sell goods from door to door', 'people who travel to preach in churches', 'people who steal from houses at night'], a: 0 },
+      { q: 'Who let Jane into Moor House after Hannah shut the door?', c: ['Mr. Rochester', 'Mr. Brocklehurst', 'St. John Rivers', 'Robert the coachman'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jane learned the truth at her wedding and left Thornfield alone.'],
       ['해설', 'Two days later, the coach let Jane off at Whitcross, a crossroads on the moors.'],
@@ -371,6 +407,10 @@ export default {
       'How is Jane’s choice to refuse St. John and go back connected to the Jane of Part 1?',
       'What does the voice heard from far away show about the bond between the two?',
       'When the path others choose for me differs from my own, what will guide my choice?',
+    ],
+    quiz: [
+      { q: 'At Thornfield, ‘only blackened walls were left.’ What does ‘blackened’ mean?', c: ['painted a bright new color', 'covered with green ivy', 'washed clean by the rain', 'made dark by fire or smoke'], a: 3 },
+      { q: 'What did Rochester do when the fire broke out at Thornfield?', c: ['He sent the servants out and tried to save the lady.', 'He ran away to Ferndean at once.', 'He rode to the village for help.', 'He locked himself in his own room.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Jane learned the Rivers were her cousins and shared her fortune with them.'],

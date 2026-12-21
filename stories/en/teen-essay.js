@@ -10,6 +10,10 @@ export default {
       'How did the example of biting your ten fingers shake the guest’s thinking?',
       'Do we value lives differently because of their size or usefulness?',
     ],
+    quiz: [
+      { q: '“A rough man was beating a stray dog.” What is a ‘stray’ dog?', c: ['a dog with no home or owner', 'a trained hunting dog', 'a very small puppy', 'a dog that guards a house'], a: 0 },
+      { q: 'What did Yi Gyu-bo swear after seeing a man burn lice?', c: ['never to eat pork again', 'never to kill a louse again', 'never to keep a dog', 'never to sit by a fire'], a: 1 },
+    ],
     lines: [
       ['해설', 'Yi Gyu-bo was a writer of the middle Goryeo period. He loved wine, music, and poetry.'],
       ['해설', 'He liked to write short essays that found lessons in small, everyday things.'],
@@ -51,6 +55,10 @@ export default {
       'The essay moves from fixing a house to personal faults, and then to politics. What effect does that have?',
       'Is there something in my life that I put off until it became a bigger problem?',
     ],
+    quiz: [
+      { q: 'What are ‘rafters’?', c: ['sloping beams that hold up a roof', 'tiles on top of a roof', 'stones under a floor', 'doors of a storeroom'], a: 0 },
+      { q: 'What does Yi Gyu-bo compare a person who does not fix faults to?', c: ['a roof tile replaced right away', 'a bucket that catches rain', 'a strong new pillar', 'rotten wood that cannot be used again'], a: 3 },
+    ],
     lines: [
       ['해설', 'Yi Gyu-bo, a writer of Goryeo, left many poems and essays during his life.'],
       ['해설', 'He often took ordinary things around his house and turned them into deep thoughts.'],
@@ -90,6 +98,10 @@ export default {
       'A dusty mirror is compared to moonlight behind clouds. What does that say about the mirror’s clear nature?',
       'Showing others’ faults plainly, or waiting for the right time: which would I choose today?',
     ],
+    quiz: [
+      { q: '“The mirror was covered in dust and looked dim.” What does ‘dim’ mean?', c: ['not bright or clear', 'very shiny', 'broken into pieces', 'very heavy'], a: 0 },
+      { q: 'When will the geosa polish his mirror?', c: ['when the guest visits again', 'when the dust blows away', 'when the new year begins', 'when he meets a good-looking person'], a: 3 },
+    ],
     lines: [
       ['해설', 'Yi Gyu-bo lived during Goryeo’s military rule. He left free-spirited poems and sharp essays.'],
       ['해설', 'A seol is a kind of classical essay that explains the nature of things to share the writer’s ideas.'],
@@ -127,6 +139,10 @@ export default {
       'Why did Yi Gyu-bo order the warm, handy earth room torn down?',
       'The essay places the sons’ explanation and the father’s scolding in turn. How does that make the writer’s view stand out?',
       'Strawberries in winter, heating and cooling all year: how far should we accept comforts that go against nature?',
+    ],
+    quiz: [
+      { q: '“Flowers bloom in spring and wither in winter.” What does ‘wither’ mean?', c: ['grow taller', 'bloom brightly', 'dry up and fade', 'spread seeds'], a: 2 },
+      { q: 'Why did the son say the earth room was good in winter?', c: ['It was cool and dark.', 'It was as warm as spring inside.', 'It hid the family from thieves.', 'It was close to the river.'], a: 1 },
     ],
     lines: [
       ['해설', 'Yi Gyu-bo was a famous writer of the Goryeo period who boldly shared his ideas in writing.'],
@@ -167,6 +183,10 @@ export default {
       'The essay grows from a small experience of riding a borrowed horse to a big lesson about owning things. Why is that persuasive?',
       'Of the things I enjoy now, which ones are really borrowed from others?',
     ],
+    quiz: [
+      { q: '“I grow proud and let go of the reins.” What are ‘reins’?', c: ['the hooves of a horse', 'a whip for a horse', 'straps used to control a horse', 'a saddle on a horse'], a: 2 },
+      { q: 'How does Yi Gok ride a slow, thin horse?', c: ['carefully, getting off at streams and ditches', 'fast, whipping it hard', 'proudly, letting go of the reins', 'only on flat roads at night'], a: 0 },
+    ],
     lines: [
       ['해설', 'Yi Gok was a scholar-official of late Goryeo. He was so learned that he even passed the state exam of Yuan China.'],
       ['해설', 'He was also the father of Yi Saek, who later became a famous scholar.'],
@@ -205,6 +225,10 @@ export default {
       'Crossing the river nine times, what did Park Ji-won learn about the ears, the eyes, and the mind?',
       'The same stream sounds different depending on the mind. How does that example prepare the essay’s conclusion?',
       'Do fear or fixed ideas ever make me see or hear something as bigger than it really is?',
+    ],
+    quiz: [
+      { q: '“After heavy summer rain, the stream suddenly swells.” What does ‘swells’ mean?', c: ['dries up', 'freezes over', 'turns quiet', 'grows bigger and higher'], a: 3 },
+      { q: 'What happened to Park Ji-won’s groom that day?', c: ['He fell into the river.', 'A horse stepped on his foot.', 'He ran away in fear.', 'He got lost in the dark.'], a: 1 },
     ],
     lines: [
       ['해설', 'Park Ji-won was a great writer and a silhak scholar of late Joseon, who valued practical learning. His pen name was Yeonam.'],
@@ -248,6 +272,10 @@ export default {
       'How does the example of a newborn baby’s cry turn our usual idea of crying upside down?',
       'When I first left a small place and faced a wide world, what did I feel?',
     ],
+    quiz: [
+      { q: '“The group entered the endless Liaodong plain.” What is a ‘plain’ here?', c: ['a large area of flat land', 'a tall mountain peak', 'a narrow river', 'a sandy beach'], a: 0 },
+      { q: 'Of the seven feelings, which do people usually think makes us cry?', c: ['only anger', 'only sadness', 'only joy', 'only fear'], a: 1 },
+    ],
     lines: [
       ['해설', 'In the summer of 1780, Park Ji-won crossed the Amnok River with a Joseon mission, heading for Qing China.'],
       ['해설', 'Not long after crossing the river, the group entered the endless Liaodong plain.'],
@@ -287,6 +315,10 @@ export default {
       'Why did Dasan think that, of all things in the world, only the self must be guarded?',
       'He lists fields, houses, trees, and books, then gathers his thoughts on the self. What effect does that order have?',
       'If I ever lost myself to profit or trends, how could I find myself again?',
+    ],
+    quiz: [
+      { q: '“When I first heard that name, I was puzzled.” What does ‘puzzled’ mean?', c: ['very pleased', 'deeply angry', 'confused and unable to understand', 'completely sure'], a: 2 },
+      { q: 'According to Jeong Yak-yong, who never lost himself?', c: ['his second brother', 'his father', 'the king', 'his eldest brother'], a: 3 },
     ],
     lines: [
       ['해설', 'Jeong Yak-yong was a silhak scholar of late Joseon. His pen name was Dasan.'],
@@ -331,6 +363,10 @@ export default {
       'He divides the people into three groups. How does that support his argument?',
       'Today, how can citizens’ voices become a warning to people in power?',
     ],
+    quiz: [
+      { q: '“They sigh and resent those above.” What does ‘resent’ mean?', c: ['feel thankful', 'feel sleepy', 'feel proud', 'feel angry about unfair treatment'], a: 3 },
+      { q: 'According to the narrator, what is the aim of this essay?', c: ['to stir up a revolt', 'to warn those who rule', 'to praise the king', 'to tell a funny story'], a: 1 },
+    ],
     lines: [
       ['해설', 'Heo Gyun was an official and writer of mid-Joseon. He is known as the author of The Tale of Hong Gil-dong.'],
       ['해설', 'He wrote many pieces that sharply criticized the unfairness of class and the system.'],
@@ -370,6 +406,10 @@ export default {
       'Why did the father teach his son in such a dangerous way, by locking him in a storehouse?',
       'Gang Hui-maeng used a thief’s story to talk about learning. What effect does that have?',
       'Have I ever learned something by facing it myself, not from an answer someone gave me?',
+    ],
+    quiz: [
+      { q: '“The son was trapped with no way out.” What does ‘trapped’ mean?', c: ['fast asleep', 'badly hurt', 'very rich', 'stuck with no way to escape'], a: 3 },
+      { q: 'Why did the son throw a big stone into the pond?', c: ['to make people think he fell in', 'to catch fish for dinner', 'to wake up his father', 'to break the ice'], a: 0 },
     ],
     lines: [
       ['해설', 'Gang Hui-maeng was a scholar-official of early Joseon. He passed the state exam under King Sejong and held many posts.'],
@@ -411,6 +451,10 @@ export default {
       'Yi Deok-mu called himself a fool who only reads books. What feelings are hidden in that name?',
       'It begins like someone else’s story and never gives a name. What flavor does that add?',
       'What do I get lost in, forgetting the time, no matter what others say?',
+    ],
+    quiz: [
+      { q: '“He got up in delight and paced around the room.” What does ‘paced’ mean?', c: ['walked back and forth', 'sat very still', 'danced happily', 'lay down to rest'], a: 0 },
+      { q: 'Why did he move his seat around his small room?', c: ['to stay away from visitors', 'to keep warm by the stove', 'to play baduk with friends', 'to read by the moving sunlight'], a: 3 },
     ],
     lines: [
       ['해설', 'Yi Deok-mu was a scholar of late Joseon. He was a seoeol, a son of a concubine, so his path to office was blocked.'],

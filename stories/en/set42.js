@@ -9,6 +9,10 @@ export default {
       'If you were Bari, would you go on the long trip?',
       'Did you ever do something hard for someone you love?',
     ],
+    quiz: [
+      { q: '“She walked through thorns.” What are ‘thorns’?', c: ['deep rivers', 'tall trees', 'sharp points on plants', 'soft flowers'], a: 2 },
+      { q: 'Who found baby Bari in the little box?', c: ['her six sisters', 'the guard', 'the king', 'a kind old man and woman'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, a king and a queen had six daughters.'],
       ['대왕', 'I want a son this time.'],
@@ -45,6 +49,10 @@ export default {
       'If you were the king, would you help Silla?',
       'Did you ever help a friend in trouble?',
     ],
+    quiz: [
+      { q: '“A messenger came from Silla.” What is a ‘messenger’?', c: ['a person who brings news', 'a person who sells horses', 'a person who cuts stones', 'a person who farms'], a: 0 },
+      { q: 'Who put up a big stone for King Gwanggaeto?', c: ['a messenger from Silla', 'the farmers', 'his son, King Jangsu', 'a general'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, in Goguryeo, there was a brave prince named Damdeok.'],
       ['해설', 'The people of Goguryeo were good at riding and shooting arrows.'],
@@ -80,6 +88,10 @@ export default {
       'If you were Gang Gam-chan, what plan would you make?',
       'Did you ever solve a hard problem with a smart idea?',
     ],
+    quiz: [
+      { q: '“Sew cow skins together.” What does ‘sew’ mean?', c: ['cut into small pieces', 'burn in a fire', 'wash in water', 'join with a needle and thread'], a: 3 },
+      { q: 'What helped Goryeo at the battle of Gwiju?', c: ['a strong wind from the south', 'a heavy snow', 'a falling star', 'a big fire'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, in Goryeo, there lived a man named Gang Gam-chan.'],
       ['해설', 'People say a star fell on his house at his birth.'],
@@ -113,6 +125,10 @@ export default {
       'Did you like the story of the cotton seeds?',
       'If you were Mun Ik-jeom, how would you feel about one plant?',
       'Did you ever plant a seed and watch it grow?',
+    ],
+    quiz: [
+      { q: '“This wheel makes thread.” What is ‘thread’?', c: ['a long, thin string for cloth', 'a kind of seed', 'a big warm coat', 'a small brush'], a: 0 },
+      { q: 'Who showed them how to make tools for cotton?', c: ['the king', 'a monk', 'a grandma', 'a child'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago, in Goryeo, winters were very cold.'],
@@ -149,6 +165,10 @@ export default {
       'If you were Heo Jun, would you keep writing far from home?',
       'Who took care of you when you were sick?',
     ],
+    quiz: [
+      { q: '“The fever is gone!” What is a ‘fever’?', c: ['a bad cut on the hand', 'a big medicine book', 'a kind of plant', 'being too hot because you are sick'], a: 3 },
+      { q: 'Why could the child’s mom read the plant names?', c: ['They had pictures.', 'They were written in Hangeul.', 'The doctor read them aloud.', 'They were in big letters.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, in Joseon, there lived a doctor named Heo Jun.'],
       ['어머니', 'Doctor, my child is very hot. Please help!'],
@@ -183,6 +203,10 @@ export default {
       'If you were Kim Jeong-ho, what would you put on your map?',
       'What would you draw on a map of your town?',
     ],
+    quiz: [
+      { q: '“The map was carved on wood.” What does ‘carved’ mean?', c: ['painted with colors', 'folded in half', 'cut into something hard', 'washed in water'], a: 2 },
+      { q: 'What did the dots on the roads show?', c: ['where the rivers are', 'how far to walk', 'how tall mountains are', 'the names of towns'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, in Joseon, there lived a man named Kim Jeong-ho.'],
       ['해설', 'He loved maps very much.'],
@@ -216,6 +240,10 @@ export default {
       'Did you like the story of the two Ongs?',
       'If you were Ong, how would you feel outside your home?',
       'Were you ever too stubborn and sorry later?',
+    ],
+    quiz: [
+      { q: '“Ong was stubborn.” What does ‘stubborn’ mean?', c: ['very good at singing', 'always happy to share', 'not willing to change your mind', 'very sleepy'], a: 2 },
+      { q: 'What happened when Ong threw the paper charm?', c: ['The fake Ong became straw.', 'The monk ran away.', 'His house fell down.', 'His mother got sick.'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, there lived a rich man named Ong.'],
@@ -253,6 +281,10 @@ export default {
       'If you were Papa Pheasant, would you listen to Mama?',
       'Did someone’s warning ever keep you safe?',
     ],
+    quiz: [
+      { q: '“Be patient.” What does ‘patient’ mean?', c: ['very hungry', 'able to wait calmly', 'very fast', 'very loud'], a: 1 },
+      { q: 'How did the family free Papa from the trap?', c: ['They dug a big hole.', 'They called a person.', 'They pecked at the string.', 'They pulled his tail.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In a snowy winter forest, there lived a pheasant family.'],
       ['해설', 'Papa had a long, pretty tail. Mama was very wise.'],
@@ -287,6 +319,10 @@ export default {
       'Did you like the story of the mouse’s trial?',
       'If you were Old Mouse, would you forgive Squirrel?',
       'Did you ever give back something you borrowed?',
+    ],
+    quiz: [
+      { q: '“His storeroom was always full.” What is a ‘storeroom’?', c: ['a room for sleeping', 'a room for keeping food and things', 'a place to play', 'a little garden'], a: 1 },
+      { q: 'Who asked the Tiger King to forgive Squirrel?', c: ['Old Mouse', 'Squirrel’s Wife', 'the other animals', 'a little bird'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, an old mouse lived deep in the mountains.'],
@@ -323,6 +359,10 @@ export default {
       'Did you like the story of the golden bell?',
       'If you were Haeryong, what would you do for the bell?',
       'Who helped you when you had a hard time?',
+    ],
+    quiz: [
+      { q: '“Too bright! I am dizzy!” What does ‘dizzy’ mean?', c: ['feeling very hungry', 'feeling very cold', 'feeling like everything is spinning', 'feeling very happy'], a: 2 },
+      { q: 'What did the golden bell turn into that night?', c: ['a big monster', 'a small bird', 'a golden crown', 'a lovely young lady'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, a lady named Mak lived alone by the sea.'],

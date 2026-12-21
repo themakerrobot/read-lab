@@ -10,6 +10,10 @@ export default {
       'Socrates showed the weak points of others only by asking questions. How do you think those people felt?',
       'Is there something you believed you knew well, but actually did not?',
     ],
+    quiz: [
+      { q: 'Socrates was charged because he ‘corrupted’ the young. What does ‘corrupted’ mean here?', c: ['taught them to read', 'made them morally worse', 'trained them for war', 'made them rich'], a: 1 },
+      { q: 'According to Socrates, why did he make many enemies?', c: ['His questions embarrassed people.', 'He mocked the oracle at Delphi.', 'He wrote a comedy about the city.', 'He took money for his teaching.'], a: 0 },
+    ],
     lines: [
       ['해설', 'In 399 BC, the philosopher Socrates, over seventy years old, stood on trial in a court in Athens.'],
       ['해설', 'His accuser was Meletus, and Anytus and Lycon joined him.'],
@@ -52,6 +56,10 @@ export default {
       'Why did Socrates put a life of questioning before his own life?',
       'Socrates compared himself to a gadfly on the city. What role was he choosing for himself?',
       'When does a community truly need someone who asks uncomfortable questions?',
+    ],
+    quiz: [
+      { q: 'Socrates compared himself to a ‘gadfly’ stuck to Athens. What is a ‘gadfly’?', c: ['a big, slow horse', 'a judge in a court', 'a bird that sings at dawn', 'an insect that bites cows and horses'], a: 3 },
+      { q: 'After the sentence, what did Socrates say death must be?', c: ['a punishment sent by the angry gods', 'the end of all goodness and wisdom', 'a dreamless sleep or a move to where the dead are', 'a reward given only to the wise'], a: 2 },
     ],
     lines: [
       ['해설', 'As his defense went on, Socrates asked himself whether he feared death, and then answered.'],
@@ -96,6 +104,10 @@ export default {
       'Learning without thinking, or thinking without learning. Which one am I closer to?',
       'When three people walk together, one of them can be my teacher. What have I learned from a friend lately?',
     ],
+    quiz: [
+      { q: 'The Analects records the sayings of Confucius and his ‘disciples’. What are ‘disciples’?', c: ['students who follow a teacher', 'kings who rule a state', 'books of old sayings', 'friends from far away'], a: 0 },
+      { q: 'When three people walk together, what should you do with the others’ bad points?', c: ['Report them to their teacher.', 'Use them to fix your own faults.', 'Ignore them and walk away.', 'Copy them to fit in.'], a: 1 },
+    ],
     lines: [
       ['해설', 'The Analects is a book of the sayings and deeds of Confucius and his disciples.'],
       ['해설', 'His disciples and their students put it together after Confucius died.'],
@@ -136,6 +148,10 @@ export default {
       'Do not do to others what you do not want. How is this different from telling people what to do?',
       'Today, many people decorate their words and faces. How can we recognize a sincere heart?',
     ],
+    quiz: [
+      { q: 'Ren means ‘humaneness’ or goodness. What is ‘humaneness’?', c: ['great wealth and power', 'skill in fighting', 'kindness and care for others', 'knowledge of old books'], a: 2 },
+      { q: 'What did Zengzi say was the one thread running through Confucius’ teaching?', c: ['zhong and shu', 'food and soldiers', 'laws and punishments', 'music and poetry'], a: 0 },
+    ],
     lines: [
       ['해설', 'One of the most important ideas in the Analects is ren, which means humaneness or goodness.'],
       ['해설', 'But Confucius never defined ren in one sentence. He answered differently, depending on who asked.'],
@@ -174,6 +190,10 @@ export default {
       'Why did Confucius value leading by virtue and manners more than leading by laws and punishments?',
       'The leader’s virtue is the wind, and the people’s virtue is the grass. What responsibility does this place on leaders?',
       'Trust comes before food. Does this idea still fit our politics and society today?',
+    ],
+    quiz: [
+      { q: 'Confucius said governing means being ‘upright’. What does ‘upright’ mean here?', c: ['tall and strong', 'rich and powerful', 'honest and doing what is right', 'quiet and shy'], a: 2 },
+      { q: 'What happens, Confucius said, if you lead only with laws and punishments?', c: ['People avoid punishment but feel no shame.', 'People feel shame and correct themselves.', 'People come to trust their leader.', 'People leave for other states.'], a: 0 },
     ],
     lines: [
       ['해설', 'Confucius lived in the Spring and Autumn period, a troubled time when many states fought one another.'],
@@ -216,6 +236,10 @@ export default {
       'Words can be an axe that hurts people. Where do you see this in today’s world?',
       'Among old teachings, how can we tell what to keep today and what to think about again?',
     ],
+    quiz: [
+      { q: 'Jungwoo said the book sounds like a collection of ‘nagging’. What is ‘nagging’?', c: ['warm and kind praise', 'funny old stories', 'sad and slow songs', 'repeated scolding and complaining'], a: 3 },
+      { q: 'What did the chapter on speech warn that words can become?', c: ['an axe that hurts people', 'a mirror for the heart', 'a room full of flowers', 'a bridge between friends'], a: 0 },
+    ],
     lines: [
       ['해설', 'Myeongsim Bogam means a precious mirror that makes the heart bright.'],
       ['해설', 'It collects good sayings from Confucius, Mencius, other sages, and many books, sorted by topic.'],
@@ -257,6 +281,10 @@ export default {
       'What does the story of the farmer who pulled up his sprouts warn us not to do?',
       'What can I do every day to grow the small sprouts of goodness in my heart?',
     ],
+    quiz: [
+      { q: 'Mencius said he ‘nourished’ his flood-like energy well. What does ‘nourished’ mean?', c: ['hid and kept secret', 'broke and threw away', 'fed and helped to grow', 'counted and measured'], a: 2 },
+      { q: 'According to Mencius, the feeling of pity is the sprout of what?', c: ['rightness', 'humaneness', 'manners', 'wisdom'], a: 1 },
+    ],
     lines: [
       ['해설', 'Mencius was a thinker of China’s Warring States period who carried on and developed the teachings of Confucius.'],
       ['해설', 'The book Mencius records his talks with kings of many states and with his disciples.'],
@@ -297,6 +325,10 @@ export default {
       'At a ceremony for the dead, why did Lincoln stress the work left for the living?',
       'What effect did the words we can not dedicate this ground have on the listeners?',
       'How fully is the ideal of government of the people, by the people, for the people realized in our society today?',
+    ],
+    quiz: [
+      { q: 'The war was testing whether such a nation could long ‘endure’. What does ‘endure’ mean?', c: ['last for a long time', 'grow very rich', 'start all over again', 'fall apart quickly'], a: 0 },
+      { q: 'Which words are never used in the Gettysburg Address?', c: ['liberty and equal', 'North, South, or slavery', 'freedom and nation', 'people and government'], a: 1 },
     ],
     lines: [
       ['해설', 'In 1861, the United States split into North and South over slavery and secession, and civil war began.'],
@@ -340,6 +372,10 @@ export default {
       'The age of force is passing, and the age of moral justice is coming. What hope is in these words?',
       'What do the principles of order and fairness in the Three Pledges mean for citizens’ actions today?',
     ],
+    quiz: [
+      { q: 'Koreans had suffered because of old-fashioned ‘aggression’. What is ‘aggression’?', c: ['making peace with neighbors', 'attacking or taking over others by force', 'trading goods with other nations', 'teaching others new ideas'], a: 1 },
+      { q: 'Where was the Provisional Government of the Republic of Korea founded?', c: ['in Shanghai, China', 'at Tapgol Park in Seoul', 'at Taehwagwan in Seoul', 'in Tokyo, Japan'], a: 0 },
+    ],
     lines: [
       ['해설', 'On March 1, 1919, national representatives gathered at Taehwagwan in Seoul and declared Korea’s independence.'],
       ['해설', 'On the same day at Tapgol Park, students and citizens read the Declaration aloud and shouted manse, long live Korea.'],
@@ -380,6 +416,10 @@ export default {
       'Why did An Jung-geun try to explain his act as part of the larger cause of peace in East Asia?',
       'He criticized a nation that talked about peace but broke the peace. What contradiction was he pointing out?',
       'What efforts are needed today for neighboring countries to keep the peace together?',
+    ],
+    quiz: [
+      { q: 'An suggested making Lushun a ‘neutral’ zone. What does ‘neutral’ mean?', c: ['ruled by one strong nation', 'full of soldiers', 'not taking any side', 'far from the sea'], a: 2 },
+      { q: 'In An’s view, why had Koreans and Chinese helped Japan in the Russo-Japanese War?', c: ['Japan promised them land and money.', 'The Western powers ordered them to.', 'They wanted a shared currency.', 'Japan claimed to fight for peace and Korea’s independence.'], a: 3 },
     ],
     lines: [
       ['해설', 'On October 26, 1909, An Jung-geun shot Ito Hirobumi at Harbin Station in China.'],
@@ -422,6 +462,10 @@ export default {
       'How do the strict commander and the son who missed his mother appear together in the diary?',
       'If I recorded my days, what could that record mean to me and to others later?',
     ],
+    quiz: [
+      { q: 'The Battle of Hansando is famous for the crane-wing ‘formation’. What is a ‘formation’ here?', c: ['a kind of large sea bird', 'an arrangement of ships or soldiers', 'a type of heavy cannon', 'a written record of a battle'], a: 1 },
+      { q: 'Above all, what appears again and again in Yi’s diary?', c: ['his plans to become a high minister', 'stories about his own childhood', 'his worry for his mother and longing for her', 'letters he wrote to Won Gyun'], a: 2 },
+    ],
     lines: [
       ['해설', 'In 1592, Japan invaded Joseon, and the Imjin War began.'],
       ['해설', 'Yi Sun-sin, then naval commander of the eastern half of Jeolla Province, kept a diary throughout the war.'],
@@ -460,6 +504,10 @@ export default {
       'When it seemed he had lost everything, what gave Yi Sun-sin the strength to rise again?',
       'Those who seek death will live. What kind of resolve did this demand from the commanders before Myeongnyang?',
       'If I had to do my duty in the middle of great sadness, what would help me hold on?',
+    ],
+    quiz: [
+      { q: 'Before Myeongnyang, Yi strengthened his officers’ ‘resolve’. What does ‘resolve’ mean?', c: ['fear of the enemy', 'skill at sailing ships', 'love for their families', 'a firm decision to do something'], a: 3 },
+      { q: 'Who led the Joseon navy when it was badly defeated at Chilcheollyang?', c: ['Won Gyun', 'Yi Sun-sin', 'his son Myeon', 'a Ming admiral'], a: 0 },
     ],
     lines: [
       ['해설', 'In 1597, under suspicion from the royal court, Yi Sun-sin lost his command and was taken to Hanyang and jailed.'],
@@ -501,6 +549,10 @@ export default {
       'Why did Jeong Yak-yong put integrity at the center of a magistrate’s attitude?',
       'The title means a book written only in the heart, because he could not put it into practice. What feelings are in that?',
       'Which teaching of Mokmin Simseo do public officials today need most?',
+    ],
+    quiz: [
+      { q: 'Jeong Yak-yong was sent into ‘exile’ in 1801. What is ‘exile’?', c: ['being forced to live away from home as punishment', 'a high post in the government', 'a long trip to visit friends', 'a year of bad harvest'], a: 0 },
+      { q: 'In his essay, what did Dasan say about magistrates?', c: ['The people exist to serve them.', 'They should rule with strict punishments.', 'They exist for the people, not the people for them.', 'They should stay in office for life.'], a: 2 },
     ],
     lines: [
       ['해설', 'Jeong Yak-yong was sent into exile in 1801, and he lived mostly in Gangjin, Jeolla Province, until 1818.'],

@@ -9,6 +9,10 @@ export default {
       'What question does the writer raise by placing one loaf of bread next to nineteen years?',
       'How many second chances does our society give to people who once did wrong?',
     ],
+    quiz: [
+      { q: '“I am a convict.” What is a ‘convict’?', c: ['a person found guilty and sent to prison', 'a priest who leads a church', 'a soldier who guards a town', 'a worker who cuts trees'], a: 0 },
+      { q: 'Why had Jean Valjean first been sent to prison?', c: ['He took silver from a bishop.', 'He stole a loaf of bread for hungry children.', 'He hurt a man in a fight.', 'He stepped on a boy’s coin.'], a: 1 },
+    ],
     lines: [
       ['해설', 'In October 1815, at sunset, a man with an old bag walked into the town of Digne.'],
       ['해설', 'His name was Jean Valjean. He had just been set free from the prison at Toulon.'],
@@ -51,6 +55,10 @@ export default {
       'Which detail about Javert best shows that he believes only in law and order?',
       'If helping someone meant your secret might come out, what would you do?',
     ],
+    quiz: [
+      { q: 'Javert watched Madeleine with ‘suspicion’. What does ‘suspicion’ mean?', c: ['a deep feeling of love', 'a feeling that someone may be guilty', 'a strong fear of fire', 'a wish to become rich'], a: 1 },
+      { q: 'What did Madeleine build for the town with the money from his factory?', c: ['a prison and a church', 'a new town hall', 'a school and a hospital', 'a road to Paris'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Bishop Myriel gave Valjean the silver candlesticks, and Valjean decided to change.'],
       ['해설', 'At the end of 1815, a fire broke out in the town hall of Montreuil-sur-Mer.'],
@@ -91,6 +99,10 @@ export default {
       'Was Fantine ruined by one person’s cruelty, or by many people not caring?',
       'Why do you think the story tells about selling her hair and teeth so briefly?',
       'How can a single rumor still destroy someone’s job and life today?',
+    ],
+    quiz: [
+      { q: 'Bamatabois is called a rich ‘idler’. What is an ‘idler’?', c: ['a police officer on duty', 'a person who avoids work and wastes time', 'a worker in a factory', 'a doctor in a hospital'], a: 1 },
+      { q: 'After he felt insulted, what did Javert tell the Paris police?', c: ['that Fantine had escaped from prison', 'that the Thénardiers were thieves', 'that Bamatabois had attacked a woman', 'that Madeleine was Jean Valjean'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Valjean became Mayor Madeleine, but Javert began to suspect him.'],
@@ -133,6 +145,10 @@ export default {
       'Why do you think Hugo compared Valjean’s long night of struggle to a storm?',
       'If someone else were paying for your mistake, could you stay silent to the end?',
     ],
+    quiz: [
+      { q: '“The courtroom was in an uproar.” What does ‘uproar’ mean?', c: ['a long, deep silence', 'a quiet prayer', 'loud, confused shouting and noise', 'a sudden fire'], a: 2 },
+      { q: 'In Fantine’s room, what did Valjean ask Javert for?', c: ['three days to bring Fantine her child', 'money to pay the doctor', 'a carriage to go to Arras', 'a pardon from the judge'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Mayor Madeleine saved Fantine and heard that the real Jean Valjean had been caught.'],
       ['해설', 'The captured man was an old worker named Champmathieu. He was on trial in Arras for stealing apples.'],
@@ -173,6 +189,10 @@ export default {
       'What does the scene where Valjean carries Cosette’s bucket tell us about their future?',
       'How does Thénardier’s way of talking show his character when he raises the price?',
       'What should society do to stop adults from using children to make money?',
+    ],
+    quiz: [
+      { q: 'They hid in a ‘shabby’ house. What does ‘shabby’ mean?', c: ['large and beautiful', 'old and in poor condition', 'new and clean', 'hidden behind tall trees'], a: 1 },
+      { q: 'What did Valjean give Cosette at the inn?', c: ['a new pair of wooden shoes', 'a warm winter coat', 'the biggest doll in the shop', 'a book for learning to read'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Valjean revealed who he was to save another man, and Fantine died.'],
@@ -216,6 +236,10 @@ export default {
       'How does the chase from the dark streets to the high wall build tension?',
       'Would you rather grow up in a safe place away from the world, or in the free world outside?',
     ],
+    quiz: [
+      { q: '“That street is a dead end.” What is a ‘dead end’?', c: ['a street full of shops', 'a very wide street', 'a street with no way out', 'a street beside a river'], a: 2 },
+      { q: 'How did Valjean get Cosette over the high wall?', c: ['He lifted her onto a cart.', 'He pulled her up with a rope from a street lamp.', 'He found a hidden door in the wall.', 'Fauchelevent lowered a ladder for them.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Valjean took Cosette out of the Thénardiers’ inn and went to Paris.'],
       ['해설', 'In the Gorbeau house at the edge of Paris, the two spent their first peaceful days.'],
@@ -257,6 +281,10 @@ export default {
       'When Éponine leads Marius to Cosette, what do you think she is feeling?',
       'If your family’s beliefs clashed with your own, what choice could you make?',
     ],
+    quiz: [
+      { q: 'Marius learned who Thénardier was, and he ‘hesitated’. What does ‘hesitated’ mean?', c: ['paused because he was unsure', 'ran away quickly', 'shouted with joy', 'fell asleep'], a: 0 },
+      { q: 'Who found where Cosette lived and led Marius there?', c: ['Gavroche', 'Javert', 'Gillenormand', 'Éponine'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Valjean hid from Javert in a convent, and Cosette grew up there.'],
       ['해설', 'In Paris lived a young man named Marius. His royalist grandfather, Gillenormand, raised him.'],
@@ -296,6 +324,10 @@ export default {
       'How is Valjean’s choice to free Javert connected to the bishop in Part 1?',
       'What weight does a young boy like Gavroche add by standing in the middle of the fight?',
       'What do you think about wanting to change the world and the sacrifices it can cost?',
+    ],
+    quiz: [
+      { q: 'Students built ‘barricades’ with carts and furniture. What are ‘barricades’?', c: ['large tents for sleeping', 'carts for selling food', 'walls built across a street to block it', 'towers for watching the river'], a: 2 },
+      { q: 'How did Éponine save Marius at the barricade?', c: ['She hid him in her father’s house.', 'She covered a soldier’s gun with her hand.', 'She carried him into the sewer.', 'She warned him with a letter.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Marius and Cosette shared their love, but Valjean prepared to leave.'],
@@ -338,6 +370,10 @@ export default {
       'How might the dark, wet sewer stand for Valjean’s whole life?',
       'When following the rules and saving a person clash, how would you decide?',
     ],
+    quiz: [
+      { q: 'Valjean carried Marius, who was shot and ‘unconscious’. What does ‘unconscious’ mean?', c: ['angry and shouting', 'not awake and not aware', 'hungry and thirsty', 'brave and strong'], a: 1 },
+      { q: 'When Javert arrested him, what did Valjean ask to do first?', c: ['take Marius to his grandfather’s house', 'go back to the barricade', 'find a doctor for Thénardier', 'buy a ticket to England'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Valjean set Javert free at the barricade, and Gavroche was killed.'],
       ['해설', 'The army’s final attack began. Cannonballs broke the barricade apart.'],
@@ -378,6 +414,10 @@ export default {
       'How is the humble Valjean at the end the same as, and different from, the hungry convict in Part 1?',
       'What does it mean that the candlesticks from the beginning appear again in the last scene?',
       'Thinking of our society today, why do you think Hugo named his novel The Miserable Ones?',
+    ],
+    quiz: [
+      { q: '“There is almost nothing more precious in this world.” What does ‘precious’ mean?', c: ['cheap and easy to find', 'dangerous and frightening', 'old and broken', 'of great value and dearly loved'], a: 3 },
+      { q: 'Why did Valjean tell Marius that he was a convict?', c: ['He wanted money from Marius.', 'Hiding it would be another kind of stealing.', 'Javert had ordered him to.', 'Cosette had already found out.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Valjean saved Marius through the sewer, and Javert threw himself into the Seine.'],

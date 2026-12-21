@@ -471,6 +471,10 @@ export default {
       'If you were the dog, what would you do with the meat?',
       'What did you share with a friend?',
     ],
+    quiz: [
+      { q: '“Can I have a little bite?” What is a ‘bite’ here?', c: ['a big jump', 'a loud bark', 'a short walk', 'a small piece to eat'], a: 3 },
+      { q: 'How did the dog lose his meat?', c: ['The cat took it.', 'He ate it too fast.', 'He barked, and it fell in the water.', 'He left it on the bridge.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there was a dog. He did not like to share.'],
       ['해설', 'One day, a man gave the dog a big piece of meat.'],
@@ -504,6 +508,10 @@ export default {
       'Did you like the two mice?',
       'If you were Country Mouse, where would you live?',
       'Where do you feel happy and safe?',
+    ],
+    quiz: [
+      { q: 'What does ‘tiptoe’ mean?', c: ['run very fast', 'jump very high', 'walk very quietly', 'shout very loudly'], a: 2 },
+      { q: 'What food did Country Mouse give Town Mouse?', c: ['beans and corn', 'cheese and cake', 'sweet fruit', 'bread and milk'], a: 0 },
     ],
     lines: [
       ['해설', 'Country Mouse lived in a little hole in a field.'],
@@ -541,6 +549,10 @@ export default {
       'If you were the woodcutter, what would you say?',
       'When did you tell the truth?',
     ],
+    quiz: [
+      { q: 'What does ‘honest’ mean?', c: ['always telling the truth', 'very greedy', 'very strong', 'very rich'], a: 0 },
+      { q: 'What happened to the greedy man?', c: ['He got a gold ax.', 'He got three axes.', 'He fell into the pond.', 'He lost his own ax.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there was a kind woodcutter.'],
       ['해설', 'Every day, he cut wood on the mountain. Chop, chop!'],
@@ -575,6 +587,10 @@ export default {
       'Did you like the fox?',
       'If you were the fox, how would you get the grapes?',
       'What hard thing did you try again?',
+    ],
+    quiz: [
+      { q: 'What does ‘sour’ mean?', c: ['tasting sweet, like candy', 'tasting sharp, like a lemon', 'very soft', 'very big'], a: 1 },
+      { q: 'Why did the fox first say the grapes were sour?', c: ['He could not get them.', 'He tasted one.', 'The squirrel told him.', 'They were green.'], a: 0 },
     ],
     lines: [
       ['해설', 'It was a hot summer day. A fox walked in the woods.'],

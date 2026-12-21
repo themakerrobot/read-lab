@@ -253,6 +253,10 @@ export default {
       'If you were the old man, how would you feel about the horse?',
       'Did something bad ever turn into something good for you?',
     ],
+    quiz: [
+      { q: '“Do not be too proud.” What does ‘proud’ mean here?', c: ['very sleepy', 'very hungry', 'a little scared', 'too pleased with yourself'], a: 3 },
+      { q: 'What did the horse bring when it came back?', c: ['a big bag of gold', 'a new, strong horse', 'the old man’s son', 'a little dog'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, an old man lived in a village far away.'],
       ['해설', 'He had a horse. He loved his horse very much.'],
@@ -287,6 +291,10 @@ export default {
       'Hello, little helper! Did you like it?',
       'If you were the grandson, would you help Grandpa Yu?',
       'What do you practice a little every day?',
+    ],
+    quiz: [
+      { q: '“I am glad we did not give up.” What does ‘give up’ mean?', c: ['stop trying', 'keep going', 'laugh loudly', 'walk all day'], a: 0 },
+      { q: 'Why did the neighbor laugh at Grandpa Yu?', c: ['Grandpa Yu fell down.', 'The mountains were very small.', 'Grandpa Yu told a joke.', 'He thought Grandpa Yu was too old.'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, there was a very old man. His name was Grandpa Yu.'],
@@ -323,6 +331,10 @@ export default {
       'If you were the farmer, what would you do the next day?',
       'What do you work hard on every day?',
     ],
+    quiz: [
+      { q: '“The weeds are growing!” What are ‘weeds’?', c: ['baby rabbits', 'unwanted wild plants', 'old tree stumps', 'sweet fruits'], a: 1 },
+      { q: 'What did the farmer do after the first rabbit came?', c: ['He built a fence.', 'He went to the market.', 'He sat by the stump and waited.', 'He planted more seeds.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago in China, there was a farmer.'],
       ['해설', 'Every day, he worked hard in his field.'],
@@ -358,6 +370,10 @@ export default {
       'If you were Suni, what would you say to Dongi?',
       'What do you want to finish all the way?',
     ],
+    quiz: [
+      { q: '“I am sorry I laughed at you.” What does ‘laughed at’ mean?', c: ['helped', 'made fun of', 'thanked', 'ran with'], a: 1 },
+      { q: 'How far did Suni run before she sat down?', c: ['fifty steps', 'one hundred steps', 'to the big tree', 'ten steps'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, there was a running race in a village.'],
       ['해설', 'The children had to run to the big tree.'],
@@ -392,6 +408,10 @@ export default {
       'Hello again! Was the story fun?',
       'If you were the Clam, what would you do?',
       'How do you stop a fight with a friend?',
+    ],
+    quiz: [
+      { q: 'What is a ‘beak’?', c: ['a clam’s shell', 'a bird’s hard mouth', 'a fisherman’s net', 'a bird’s wing'], a: 1 },
+      { q: 'Why did the fisherman catch them so easily?', c: ['They were busy fighting.', 'They were asleep.', 'They were too small.', 'They wanted to go with him.'], a: 0 },
     ],
     lines: [
       ['해설', 'On a warm spring day, a clam was on the sand. Its shell was open.'],
@@ -429,6 +449,10 @@ export default {
       'If you were the monkeys, would you want three or four in the morning?',
       'What do you like to count?',
     ],
+    quiz: [
+      { q: '“We made a fuss for nothing.” What is a ‘fuss’?', c: ['a big meal', 'a lot of angry noise', 'a quiet nap', 'a happy song'], a: 1 },
+      { q: 'What did Grandpa Ju say he would give at first?', c: ['four in the morning and three at night', 'seven in the morning', 'seven at night', 'three in the morning and four at night'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago in China, Grandpa Ju loved monkeys very much.'],
       ['해설', 'Many monkeys lived in his yard. They loved to eat nuts.'],
@@ -464,6 +488,10 @@ export default {
       'If you were the Frog, what would you want to see first?',
       'What new place do you want to visit?',
     ],
+    quiz: [
+      { q: '“But he got stuck.” What does ‘stuck’ mean?', c: ['very wet', 'very happy', 'not able to move', 'falling down'], a: 2 },
+      { q: 'What did the frog think was everything?', c: ['the big sea', 'the old rocks', 'the turtle’s home', 'his little sky'], a: 3 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a frog lived in an old well.'],
       ['해설', 'The frog never went out of the well.'],
@@ -498,6 +526,10 @@ export default {
       'Hello, artist! Did you like the story?',
       'If you were Dolsoe, would you draw feet on the snake?',
       'What do you like to draw?',
+    ],
+    quiz: [
+      { q: '“We get only one sip.” What is a ‘sip’?', c: ['a big bowl', 'a long stick', 'a fast run', 'a very small drink'], a: 3 },
+      { q: 'Why did Boknam say he was first?', c: ['A snake with feet is not a snake.', 'Dolsoe drew a bird.', 'Dolsoe drew too slowly.', 'Boknam drew two snakes.'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago in China, some workers helped at a big house.'],
@@ -535,6 +567,10 @@ export default {
       'If you were the scholar, how would you find the sword?',
       'What do you do when your plan does not work?',
     ],
+    quiz: [
+      { q: '“He leaned over.” What does ‘leaned over’ mean?', c: ['jumped up high', 'sat down', 'ran away', 'bent his body forward'], a: 3 },
+      { q: 'What did the child say to look at next time?', c: ['a tree by the river', 'the mark on the boat', 'the bottom of the boat', 'the boatman’s face'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago in China, a man was crossing a river by boat.'],
       ['해설', 'He had a sword. He loved his sword very much.'],
@@ -571,6 +607,10 @@ export default {
       'If you were the Tiger, would you believe the Fox?',
       'What can you do well all by yourself?',
     ],
+    quiz: [
+      { q: '“Do not show off.” What does ‘show off’ mean?', c: ['hide quietly', 'say sorry', 'act proud to look great', 'help others'], a: 2 },
+      { q: 'What did the fox say the Sky King did?', c: ['made him king of all animals', 'sent him to catch the tiger', 'gave him a big tail', 'told him to run away'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, a big tiger lived deep in the mountains.'],
       ['해설', 'One day, the tiger caught a fox.'],
@@ -605,6 +645,10 @@ export default {
       'Hello, good friend! Did you like the story?',
       'If you were Mengzi’s mother, where would you live?',
       'What good things do you learn from your friends?',
+    ],
+    quiz: [
+      { q: '“Mengzi copied everything he saw.” What does ‘copied’ mean?', c: ['threw away', 'did the same as others', 'forgot', 'sold'], a: 1 },
+      { q: 'What did Mengzi play near the market?', c: ['selling things', 'reading books', 'crying and bowing', 'catching fish'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago in China, a boy named Mengzi lived with his mother.'],

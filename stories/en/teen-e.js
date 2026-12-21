@@ -9,6 +9,10 @@ export default {
       'Juliet says a rose would smell as sweet by any other name. What does she mean?',
       'If your group thinks one way and your heart feels another, which would you follow?',
     ],
+    quiz: [
+      { q: 'Servants from both houses started a ‘quarrel’ in the street. What is a ‘quarrel’?', c: ['a friendly game', 'an angry argument', 'a long journey', 'a big feast'], a: 1 },
+      { q: 'Why did Tybalt call for his sword at the feast?', c: ['He recognized Romeo, a Montague, by his voice.', 'Romeo had insulted Juliet in front of everyone.', 'Old Capulet ordered him to start a fight.', 'Romeo had stolen a mask from the Capulets.'], a: 0 },
+    ],
     lines: [
       ['해설', 'In the Italian city of Verona, two noble families had been enemies for generations: the Montagues and the Capulets.'],
       ['해설', 'One morning, servants from both houses started a quarrel in the street. Soon swords were out everywhere.'],
@@ -50,6 +54,10 @@ export default {
       'When Mercutio cries, a plague on both your houses, who is he really blaming?',
       'What can we do so that a moment of anger does not lead to something we cannot undo?',
     ],
+    quiz: [
+      { q: 'Mercutio cried, “What a shameful surrender!” What does ‘surrender’ mean?', c: ['giving up without a fight', 'a sudden attack', 'a clever joke', 'a wedding promise'], a: 0 },
+      { q: 'What did Friar Laurence hope the secret marriage would do?', c: ['Make Romeo the Prince’s heir', 'Help Juliet escape to Mantua', 'Bring Romeo great wealth', 'Turn the families’ hate into love'], a: 3 },
+    ],
     lines: [
       ['해설', 'Romeo and Juliet met at a masked ball, swore their love at the balcony, and decided to marry in secret.'],
       ['해설', 'Early in the morning, Romeo visited Friar Laurence, who was gathering herbs. The friar was shocked by his story.'],
@@ -90,6 +98,10 @@ export default {
       'Why did the deaths of the two lovers finally bring peace between their families?',
       'Like the letter that never arrived, can you find other small mistakes that made the tragedy worse?',
       'What can stop old conflicts between adults from becoming a burden for the next generation?',
+    ],
+    quiz: [
+      { q: 'Romeo bought poison from a poor ‘apothecary’. What is an ‘apothecary’?', c: ['a person who makes and sells medicines', 'a guard who watches over tombs', 'a priest who marries people', 'a messenger who carries letters'], a: 0 },
+      { q: 'What did the two fathers promise at the end?', c: ['To send Friar Laurence out of Verona', 'To leave Verona and never return', 'To build golden statues of each other’s children', 'To fight one last duel in the square'], a: 2 },
     ],
     lines: [
       ['해설', 'Romeo was banished from Verona for killing Tybalt, and Juliet had to marry Paris in three days.'],
@@ -133,6 +145,10 @@ export default {
       'Where does Shylock say his hatred for Antonio comes from?',
       'When you take a big risk for a friend, where does friendship end and foolishness begin?',
     ],
+    quiz: [
+      { q: '“Antonio was rich and generous.” What does ‘generous’ mean?', c: ['unwilling to share', 'quick to get angry', 'afraid of the sea', 'happy to give to others'], a: 3 },
+      { q: 'Why did Antonio have no cash to lend Bassanio?', c: ['Pirates had stolen all of his money.', 'Shylock had taken his money as interest.', 'All his wealth was at sea in his ships.', 'He had already given it to Portia.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In Venice, the city on the water, lived a merchant named Antonio. His ships carried silk and spices across the seas.'],
       ['해설', 'Antonio was rich and generous, but lately he felt sad, and he did not know why.'],
@@ -172,6 +188,10 @@ export default {
       'Why was Portia’s picture in the lead box and not in the gold or silver one?',
       'How does the line, all that glitters is not gold, reflect the choices of the suitors?',
       'Have you ever chosen something because of how it looked and then regretted it?',
+    ],
+    quiz: [
+      { q: '“All that glitters is not gold.” What does ‘glitters’ mean?', c: ['shines brightly', 'breaks easily', 'costs very little', 'feels very cold'], a: 0 },
+      { q: 'What did Shylock’s daughter Jessica do?', c: ['She married the Prince of Morocco.', 'She ran away with her lover and took his money.', 'She went to Belmont to serve Portia.', 'She paid Antonio’s debt for him.'], a: 1 },
     ],
     lines: [
       ['해설', 'With Antonio’s guarantee, Bassanio borrowed three thousand ducats from Shylock and set off for Portia’s home in Belmont.'],
@@ -213,6 +233,10 @@ export default {
       'By reading every word of the law closely, what did Portia show?',
       'How might we read Shylock’s punishment after the trial with today’s eyes?',
       'When justice and mercy clash, which one should our society give more weight to?',
+    ],
+    quiz: [
+      { q: '“The Duke spared Shylock’s life.” What does ‘spared’ mean?', c: ['took away at once', 'praised very highly', 'forgot all about', 'chose not to take'], a: 3 },
+      { q: 'What did the young doctor of law ask Bassanio for as thanks?', c: ['Six thousand ducats', 'One of Antonio’s ships', 'The ring on his finger', 'A house in Belmont'], a: 2 },
     ],
     lines: [
       ['해설', 'When he heard Antonio’s ships were lost, Bassanio left Portia right after their engagement and hurried back to Venice.'],
@@ -256,6 +280,10 @@ export default {
       'Something is rotten in the state of Denmark. What does this line say about the country?',
       'When you try to find a truth you cannot see, what do you base your judgment on?',
     ],
+    quiz: [
+      { q: 'Polonius said, “Brevity is the soul of wit.” What does ‘brevity’ mean?', c: ['using few words', 'being very brave', 'always telling the truth', 'speaking very loudly'], a: 0 },
+      { q: 'Why was Hamlet so bitter about his mother?', c: ['She sent him away to England.', 'She married his uncle less than two months after his father died.', 'She refused to believe in the ghost.', 'She told him to stop loving Ophelia.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Elsinore Castle, Denmark. At midnight in the cold wind, a ghost in armor appeared before the guards on the walls.'],
       ['해설', 'It looked exactly like old King Hamlet, who had died suddenly two months before. The guards called the scholar Horatio.'],
@@ -296,6 +324,10 @@ export default {
       'What does the speech, to be or not to be, reveal about Hamlet’s mind?',
       'Hamlet used a play to expose the king’s crime. What are the strengths and dangers of this plan?',
       'When you are not sure and put off a decision, is that being careful or just hesitating?',
+    ],
+    quiz: [
+      { q: 'Hamlet wanted to catch the king’s ‘conscience’. What is a ‘conscience’?', c: ['a large royal crown', 'the inner sense of right and wrong', 'a secret plan to escape', 'a very loud voice'], a: 1 },
+      { q: 'Why did Hamlet not kill the king while he was praying?', c: ['Horatio stopped him in time.', 'He did not have his sword with him.', 'He thought the king would go to heaven.', 'The queen was watching from the door.'], a: 2 },
     ],
     lines: [
       ['해설', 'The Ghost told Hamlet that his father had been poisoned. Hamlet pretended to be mad and waited for his chance.'],
@@ -341,6 +373,10 @@ export default {
       'How did holding the jester Yorick’s skull change Hamlet’s attitude toward death?',
       'Why did Hamlet, in his last moment, ask Horatio to tell his story?',
     ],
+    quiz: [
+      { q: '“The violets all withered when my father died.” What does ‘withered’ mean?', c: ['grew very tall', 'dried up and died', 'smelled sweeter', 'turned bright blue'], a: 1 },
+      { q: 'What did Hamlet ask Horatio to do before he died?', c: ['Live and tell his story truly', 'Drink from the cup with him', 'Become the next king of Denmark', 'Take revenge on Laertes'], a: 0 },
+    ],
     lines: [
       ['해설', 'Hamlet stabbed Polonius behind the curtain, thinking he was the king. The king then sent Hamlet away to England.'],
       ['해설', 'Ophelia lost her father and could not bear the grief. She lost her mind and sang as she gave out flowers.'],
@@ -383,6 +419,10 @@ export default {
       'What role does Puck, the mischievous fairy, play in this story?',
       'What problems can happen when we try to force someone’s heart to change?',
     ],
+    quiz: [
+      { q: 'Puck said, “What fools these mortals be!” What are ‘mortals’?', c: ['fairies who live in the woods', 'wild animals that hunt at night', 'kings and queens of Athens', 'humans who cannot live forever'], a: 3 },
+      { q: 'Who did Titania fall in love with when she woke up?', c: ['Oberon, the fairy king', 'Lysander, the young Athenian', 'Bottom, who had a donkey’s head', 'Puck, the playful fairy'], a: 2 },
+    ],
     lines: [
       ['해설', 'Four days before Duke Theseus of Athens was to marry, a father dragged his daughter Hermia before him.'],
       ['해설', 'The father wanted her to marry Demetrius, but Hermia loved Lysander. The Duke ordered her to obey her father.'],
@@ -423,6 +463,10 @@ export default {
       'After one night in the woods, how did the four lovers find their way back to the right partners?',
       'Why did Puck ask the audience to think of everything as just a dream?',
       'Have you ever been moved by a performance or work that was clumsy but full of heart?',
+    ],
+    quiz: [
+      { q: '“The Duke overruled Hermia’s father.” What does ‘overruled’ mean?', c: ['agreed happily with', 'set aside his decision', 'punished very harshly', 'paid money to'], a: 1 },
+      { q: 'Why did Helena think Lysander and Demetrius were mocking her?', c: ['Just the day before, they had fought over Hermia.', 'They were laughing at her old clothes.', 'Puck had told her they were joking.', 'They had both promised to marry Hermia.'], a: 0 },
     ],
     lines: [
       ['해설', 'Because of Puck’s mistake, Lysander loved Helena, and Queen Titania fell for Bottom, who now had a donkey’s head.'],
@@ -465,6 +509,10 @@ export default {
       'Blood that will not wash off his hands. How does this image show Macbeth’s state of mind?',
       'What lines do you think we should never cross, even to reach our goals?',
     ],
+    quiz: [
+      { q: '“One prophecy has already come true.” What is a ‘prophecy’?', c: ['a law made by a king', 'a song sung at a feast', 'a letter sent to a wife', 'a saying about what will happen'], a: 3 },
+      { q: 'What did Lady Macbeth plan to do to the king’s servants?', c: ['Send them away to England that night', 'Make them drunk and put daggers in their hands', 'Pay them gold to keep quiet', 'Lock them in the castle tower'], a: 1 },
+    ],
     lines: [
       ['해설', 'A Scottish heath in thunder and lightning. Three witches met in the fog and chanted like a spell.'],
       ['마녀들', 'Fair is foul, and foul is fair. Hover through the fog and filthy air.'],
@@ -506,6 +554,10 @@ export default {
       'After winning the crown, why did the lives of Macbeth and his wife slowly fall apart?',
       'In the speech that calls life a walking shadow, what did Macbeth come to realize?',
       'How can we stop ourselves from hiding one wrong by doing another?',
+    ],
+    quiz: [
+      { q: 'The witches said, “Beware Macduff.” What does ‘beware’ mean?', c: ['go and find', 'make friends with', 'pray for', 'be careful of'], a: 3 },
+      { q: 'How did Birnam Wood seem to move toward the castle?', c: ['The witches put a spell on the trees.', 'A great storm blew the trees forward.', 'Soldiers carried branches to hide themselves.', 'Macbeth ordered the trees to be cut down.'], a: 2 },
     ],
     lines: [
       ['해설', 'Led by the witches’ prophecy, Macbeth killed King Duncan and finally wore the crown of Scotland.'],

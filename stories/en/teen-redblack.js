@@ -9,6 +9,10 @@ export default {
       'Julien would rather die than eat with the servants. What does this show about him?',
       'If the family you are born into decides your future, what kind of society is that?',
     ],
+    quiz: [
+      { q: '“After much bargaining, the pay rose to four hundred francs.” What does ‘bargaining’ mean?', c: ['praying quietly in a church', 'cutting wood at a sawmill', 'arguing over a price to get a better deal', 'reading a book in secret'], a: 2 },
+      { q: 'Why did Monsieur de Rênal decide to hire a tutor?', c: ['to show off to his rival Valenod', 'because his sons failed their Latin exams', 'because Father Chélan asked him to', 'to pay back a debt to Old Sorel'], a: 0 },
+    ],
     lines: [
       ['해설', 'In the 1820s, there was a small town called Verrières in Franche-Comté, in eastern France.'],
       ['해설', 'At a sawmill by the river, the carpenter Old Sorel and his two big sons cut timber.'],
@@ -49,6 +53,10 @@ export default {
       'When Julien decided to take Madame de Rênal’s hand, was it love or pride?',
       'What does the scene of secretly burning Napoleon’s portrait show about Julien’s situation?',
       'How would it feel to live somewhere you had to hide the things you love?',
+    ],
+    quiz: [
+      { q: '“Julien recited the whole page in Latin.” What does ‘recited’ mean?', c: ['said aloud from memory', 'wrote down slowly', 'translated into French', 'tore out of the book'], a: 0 },
+      { q: 'What did Julien secretly burn after getting the box from his mattress?', c: ['a picture of a woman he loved', 'a letter from Father Chélan', 'a portrait of Napoleon', 'his Latin New Testament'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Julien became the tutor in the house of Monsieur de Rênal, the mayor of Verrières.'],
@@ -91,6 +99,10 @@ export default {
       'What did the guard of honor uniform and the young bishop each mean to Julien?',
       'Like the unsigned letter, can hidden words still hurt people today?',
     ],
+    quiz: [
+      { q: '“Luckily the boy got better. But her guilt did not fade easily.” What does ‘guilt’ mean?', c: ['a bad feeling that you did something wrong', 'a feeling of great pride', 'a fear of the dark', 'a feeling of being bored'], a: 0 },
+      { q: 'Why did Julien turn down Fouqué’s offer to be his partner?', c: ['He thought the timber business was too dangerous.', 'Madame de Rênal begged him to stay.', 'Father Chélan forbade him to leave.', 'He wanted more than money; he wanted to rise above the world.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Julien took Madame de Rênal’s hand under the linden tree.'],
       ['해설', 'Madame de Rênal realized her feelings for Julien and could not sleep at night.'],
@@ -131,6 +143,10 @@ export default {
       'How do you see Julien when he looks down on Monsieur de Rênal for caring only about appearances?',
       'Why do rumors spread so fast, and what should we do when we hear one?',
     ],
+    quiz: [
+      { q: '“What troubled him most was not his wife’s heart, but gossip.” What does ‘gossip’ mean?', c: ['a letter from the king', 'a large sum of money', 'a quiet prayer at night', 'talk about other people’s private lives'], a: 3 },
+      { q: 'How did Madame de Rênal and Julien make the fake letter?', c: ['They copied Valenod’s handwriting.', 'They asked Father Chélan to write it.', 'They cut words out of a book and pasted them.', 'They paid a servant to write it.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, jealous Valenod sent an unsigned letter to Monsieur de Rênal.'],
       ['해설', 'The letter hinted at something between the mayor’s wife and the young tutor.'],
@@ -170,6 +186,10 @@ export default {
       'Why did being clever make people suspicious of Julien at the seminary?',
       'What do you think of Julien’s decision that he must wear a mask too?',
       'If you saw someone left out of a group for being different, what would you do?',
+    ],
+    quiz: [
+      { q: '“Father Pirard was a thin, strict man who hated flattery most of all.” What does ‘flattery’ mean?', c: ['loud laughter during prayers', 'being late for class', 'praise that is not sincere, to please someone', 'eating too much food'], a: 2 },
+      { q: 'Why did Father Pirard have to leave the seminary?', c: ['He became too old and sick to work.', 'He lost a power struggle in the Church.', 'The students complained about Julien.', 'He was invited to work for the king.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Julien escaped the rumors and walked through the iron gate of the Besançon seminary.'],
@@ -212,6 +232,10 @@ export default {
       'How do the black clothes of the day and the blue suit of the evening show Julien’s position?',
       'Do people still judge others by their clothes or the way they speak today?',
     ],
+    quiz: [
+      { q: '“Mathilde appeared in black mourning clothes.” What does ‘mourning’ mean?', c: ['getting ready for a wedding', 'going out to ride a horse', 'showing sadness for someone who has died', 'celebrating a birthday'], a: 2 },
+      { q: 'Why did the marquis give Julien a blue suit?', c: ['to treat him as a friend’s son in the evenings', 'to make him look like a soldier', 'to hide him from Monsieur de Rênal', 'to wear at Mathilde’s wedding'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Father Pirard recommended Julien for a post in Paris.'],
       ['해설', 'Before leaving, he secretly stopped in Verrières to say a last goodbye to Madame de Rênal.'],
@@ -253,6 +277,10 @@ export default {
       'Julien suspected Mathilde’s letter might be a trap. What does that show about his feelings?',
       'How do you think love is different from a battle of pride?',
     ],
+    quiz: [
+      { q: '“At first Julien thought it was just a noble girl’s whim.” What does ‘whim’ mean?', c: ['a serious promise for life', 'a careful plan for the future', 'a sudden wish that may not last', 'a deep and lasting sadness'], a: 2 },
+      { q: 'Why did Julien copy Mathilde’s letters and leave them with Fouqué?', c: ['He wanted to show off to his friend.', 'He planned to give them to the marquis.', 'Fouqué asked to read them.', 'He feared a trap and wanted to keep proof.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Julien became the marquis’s secretary and met his daughter, Mathilde.'],
       ['해설', 'Mathilde had a suitor, the Marquis de Croisenois, who was rich and well mannered.'],
@@ -293,6 +321,10 @@ export default {
       'Did the marquis make Julien a noble because he respected him, or to save face?',
       'In a society where name and background matter more than effort, what should we change?',
     ],
+    quiz: [
+      { q: '“Indifference is the strongest weapon.” What does ‘indifference’ mean?', c: ['showing very strong anger', 'giving many expensive gifts', 'not showing any interest or care', 'telling the whole truth'], a: 2 },
+      { q: 'How did the marquis try to save face when Mathilde would not change her mind?', c: ['He made Julien a nobleman.', 'He sent Mathilde far away.', 'He threw Julien out at once.', 'He married Mathilde to Croisenois.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Mathilde opened her heart to Julien and then coldly turned away again.'],
       ['해설', 'On a secret errand for the marquis, the unhappy Julien met the Russian prince Korasoff again.'],
@@ -331,6 +363,10 @@ export default {
       'Why was a single letter able to destroy Julien’s life?',
       'What change in Julien does the phrase his heart grew calm in prison show?',
       'When anger rises up, what can we do to stop ourselves from a terrible mistake?',
+    ],
+    quiz: [
+      { q: '“The letter called Julien a poor, ambitious hypocrite.” What does ‘ambitious’ mean?', c: ['having a strong wish to succeed and rise', 'being shy and afraid of people', 'being too lazy to work', 'having no interest in money'], a: 0 },
+      { q: 'Why did the marquis call off the marriage?', c: ['Valenod told him Julien was a thief.', 'Madame de Rênal’s letter spoke badly of Julien.', 'Father Pirard advised against it.', 'Julien failed as an army officer.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Julien gained a noble name and an officer’s rank. His dream was close.'],
@@ -371,6 +407,10 @@ export default {
       'How was the happiness Julien found at the end different from the success he chased?',
       'Was Julien’s speech in court a defense of himself, or an accusation against society?',
       'How should a society treat young people who dream of rising above their place?',
+    ],
+    quiz: [
+      { q: '“Madame de Rênal wrote to the jurors, begging them to be merciful.” What does ‘merciful’ mean?', c: ['quick to make a decision', 'kind and not punishing too harshly', 'strict about every rule', 'careful to tell the truth'], a: 1 },
+      { q: 'Where did Julien say his happiest days had been?', c: ['under the linden tree at Vergy', 'in the marquis’s mansion in Paris', 'at the seminary in Besançon', 'with the hussars in Strasbourg'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Julien was locked in the Besançon prison for shooting at Madame de Rênal.'],

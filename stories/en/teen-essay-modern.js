@@ -10,6 +10,10 @@ export default {
       'The writer compares a sleeping child’s face to a butterfly’s wing and a flower petal. What effect does this have?',
       'What should respecting children look like today?',
     ],
+    quiz: [
+      { q: '“Even a grumpy adult cannot keep an angry face.” What does ‘grumpy’ mean?', c: ['cheerful and friendly', 'sleepy and quiet', 'clever and quick', 'bad-tempered and easily annoyed'], a: 3 },
+      { q: 'According to the writer, what three worlds do children make beautiful?', c: ['stories, songs, and pictures', 'games, toys, and sports', 'schools, homes, and parks', 'dreams, prayers, and lessons'], a: 0 },
+    ],
     lines: [
       ['해설', 'Bang Jeong-hwan was a writer who worked all his life for the children of Korea.'],
       ['해설', 'He helped to start Children’s Day and spread the Korean word eorini, meaning a child.'],
@@ -50,6 +54,10 @@ export default {
       'Why does the writer miss the month of May in his mountain hometown?',
       'Which description of the villagers or of nature feels the most alive to you?',
       'Is there a place that comes to my mind whenever a certain season arrives?',
+    ],
+    quiz: [
+      { q: 'What is ‘fertilizer’?', c: ['a tool for cutting leaves', 'something added to soil to help plants grow', 'a kind of rice wine', 'a song for guiding oxen'], a: 1 },
+      { q: 'What does the mailman sometimes do with the letters?', c: ['He gives them to a villager on the road.', 'He throws them into the stream.', 'He keeps them for a whole month.', 'He reads them aloud in the village.'], a: 0 },
     ],
     lines: [
       ['해설', 'Kim Yu-jeong was a fiction writer of the 1930s. He died young, at the age of twenty-nine.'],
@@ -92,6 +100,10 @@ export default {
       'How do sensory expressions, like the smell of freshly roasted coffee, change the feeling of the essay?',
       'When the seasons change, what do I do to make a fresh start?',
     ],
+    quiz: [
+      { q: '“He finds creative meaning in these small chores.” What are ‘chores’?', c: ['long trips abroad', 'important business meetings', 'difficult school exams', 'small regular jobs around the house'], a: 3 },
+      { q: 'Where does the writer say heaven on earth is?', c: ['the department store', 'a snowy ski slope', 'his own bathroom', 'under the cherry tree'], a: 2 },
+    ],
     lines: [
       ['해설', 'Lee Hyo-seok was a Korean writer of the 1930s, famous for his beautiful, sensory style.'],
       ['해설', 'In this essay, he describes an autumn afternoon in his own garden.'],
@@ -132,6 +144,10 @@ export default {
       'In this part, where does the writer’s mind shake the most, and why do you think so?',
       'Choose one expression from this part that stays with you, and explain its meaning and effect.',
       'Based on clues in this part, what do you think will happen in the next part?',
+    ],
+    quiz: [
+      { q: 'What does ‘ennui’ mean?', c: ['great excitement', 'a deep feeling of boredom', 'sharp anger', 'quiet hope'], a: 1 },
+      { q: 'How soon did the fresh green fields start to bore the writer?', c: ['after a whole year', 'after the autumn harvest', 'within five days', 'within one hour'], a: 2 },
     ],
     lines: [
       ['해설', 'Yi Sang was a bold modernist poet and writer of the 1930s.'],
@@ -174,6 +190,10 @@ export default {
       'Choose one expression from this part that stays with you, and explain its meaning and effect.',
       'Based on clues in this part, what do you think will happen in the next part?',
     ],
+    quiz: [
+      { q: '“The dogs have lost the instinct to bark.” What is an ‘instinct’?', c: ['a lesson learned at school', 'a rule made by villagers', 'a natural behavior an animal is born with', 'a trick taught by a trainer'], a: 2 },
+      { q: 'What did the writer see moving in the rotting pool?', c: ['a school of small fish', 'a group of frogs', 'floating leaves', 'a sleeping snake'], a: 0 },
+    ],
     lines: [
       ['해설', 'Yi Sang continues to describe his long, empty days in the village.'],
       ['해설', 'He thinks the dogs have stopped barking for so long that they have lost the instinct.'],
@@ -211,6 +231,10 @@ export default {
       'What kind of boredom did the writer feel in the countryside, and why was it so hard to bear?',
       'What did the writer think as he watched the children play games made from nothing?',
       'When I am bored with nothing to do, how do I spend that time?',
+    ],
+    quiz: [
+      { q: '“Tomorrow is waiting like a cruel jailer.” What is a ‘jailer’?', c: ['a person who guards a prison', 'a person who grows rice', 'a person who sells toys', 'a person who delivers letters'], a: 0 },
+      { q: 'Why does the writer say a moth at least has passion?', c: ['It sings loudly all night long.', 'It searches for fire and throws itself in.', 'It flies far away from the village.', 'It hides quietly in the dark.'], a: 1 },
     ],
     lines: [
       ['해설', 'Yi Sang imagines the cow wondering why this pale man looks so sick.'],
@@ -252,6 +276,10 @@ export default {
       'Choose one expression from this part that stays with you, and explain its meaning and effect.',
       'Based on clues in this part, what do you think will happen in the next part?',
     ],
+    quiz: [
+      { q: '“Two young women carrying water jars hesitate.” What does ‘hesitate’ mean?', c: ['run away very fast', 'pause because you are unsure', 'laugh out loud', 'fall asleep'], a: 1 },
+      { q: 'What has the writer not tasted for over twenty days?', c: ['his favorite coffee', 'fresh fish', 'chewing gum', 'city bread'], a: 0 },
+    ],
     lines: [
       ['해설', 'Yi Sang wrote this essay as a letter to a friend while staying in a mountain village.'],
       ['해설', 'He has not tasted his favorite coffee for over twenty days.'],
@@ -292,6 +320,10 @@ export default {
       'In this essay written as a letter, what did the writer see in a new way in the mountain village?',
       'What effect do the comparisons between country scenes and city things have?',
       'Have I ever stayed in an unfamiliar place and seen familiar things in a new way?',
+    ],
+    quiz: [
+      { q: '“The millet is dying from the drought.” What is a ‘drought’?', c: ['a long time without rain', 'a heavy summer storm', 'a big harvest', 'a cold north wind'], a: 0 },
+      { q: 'Why did the farmers’ bank show a film in the schoolyard?', c: ['to celebrate a wedding', 'to teach the children math', 'to raise money for a church', 'to advertise itself'], a: 3 },
     ],
     lines: [
       ['해설', 'Yi Sang compares the village women with the fashionable women of the city.'],

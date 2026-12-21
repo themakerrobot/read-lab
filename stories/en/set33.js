@@ -9,6 +9,10 @@ export default {
       'If you were the Tadpole, how would you feel with new legs?',
       'How are you different from when you were a baby?',
     ],
+    quiz: [
+      { q: '“The black dots began to wiggle.” What does ‘wiggle’ mean?', c: ['sleep for a long time', 'grow very big', 'move a little bit', 'sing a song'], a: 2 },
+      { q: 'What did the frog eat after it grew up?', c: ['water plants', 'little flying bugs', 'cookie crumbs', 'flower nectar'], a: 1 },
+    ],
     lines: [
       ['해설', 'It was spring. Frog eggs floated in a little pond.'],
       ['엄마개구리', 'Grow well in the warm sun, my babies.'],
@@ -42,6 +46,10 @@ export default {
       'Was the story fun?',
       'If you were in the chrysalis, what would you think about?',
       'When did you wait a long time for something good?',
+    ],
+    quiz: [
+      { q: '“My old skin was too tight.” What does ‘tight’ mean?', c: ['too wet and cold', 'too soft and fluffy', 'too long and loose', 'too small for the body'], a: 3 },
+      { q: 'What color were the butterfly’s wings?', c: ['white', 'green', 'yellow', 'red'], a: 0 },
     ],
     lines: [
       ['해설', 'A tiny egg was on a cabbage leaf.'],
@@ -77,6 +85,10 @@ export default {
       'If you were a bee, how would you dance?',
       'Did you ever tell something without words?',
     ],
+    quiz: [
+      { q: '“A worker bee flew into the hive.” What is a ‘hive’?', c: ['a big flower', 'a sweet drink', 'a home for bees', 'a tall tree'], a: 2 },
+      { q: 'What does a long wiggle mean?', c: ['The flowers are close.', 'The sun is going down.', 'The hive is full.', 'The flowers are far.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Inside a beehive, the bees were very busy. Buzz, buzz!'],
       ['막내벌', 'Sister, how do we find the flowers?'],
@@ -111,6 +123,10 @@ export default {
       'If you were Little Ant, how would you feel on the smell road?',
       'What did you do together with your friends?',
     ],
+    quiz: [
+      { q: '“Ants smell with their feelers.” What are ‘feelers’?', c: ['small legs at the back', 'tiny wings on the back', 'long thin parts on the head', 'big teeth in the mouth'], a: 2 },
+      { q: 'How did the scout ant make the smell road?', c: ['It dropped cookie crumbs.', 'It dug a long hole.', 'It walked with the child.', 'It touched the ground with its tail end.'], a: 3 },
+    ],
     lines: [
       ['해설', 'An ant walked under a bench at the playground.'],
       ['해설', 'It was a scout ant. It looked for food.'],
@@ -143,6 +159,10 @@ export default {
       'Did you like the story?',
       'If you were the Spider, where would you make your web?',
       'Did you ever see water drops on a spider web?',
+    ],
+    quiz: [
+      { q: '“This line has tiny drops of glue.” What is ‘glue’?', c: ['something sweet', 'something sticky', 'something cold', 'something loud'], a: 1 },
+      { q: 'Why does the spider not get stuck?', c: ['It flies over the web.', 'It sleeps all day.', 'It has no legs.', 'It walks on the lines that are not sticky.'], a: 3 },
     ],
     lines: [
       ['해설', 'In the morning, a round web shone in the grass.'],
@@ -178,6 +198,10 @@ export default {
       'If you were the Seed, where would you fly?',
       'Did you ever blow on a dandelion puff?',
     ],
+    quiz: [
+      { q: '“I am a little scared.” What does ‘scared’ mean?', c: ['very happy', 'very hungry', 'afraid', 'sleepy'], a: 2 },
+      { q: 'What did the white umbrellas help the seeds do?', c: ['drink the rain', 'hide from the sun', 'grow roots', 'fly in the wind'], a: 3 },
+    ],
     lines: [
       ['해설', 'In spring, a yellow dandelion bloomed by the road.'],
       ['민들레', 'I look like one flower, but I am not.'],
@@ -211,6 +235,10 @@ export default {
       'Did you like the story?',
       'If you were the Salmon, what would you say at the waterfall?',
       'Where is the coziest place for you?',
+    ],
+    quiz: [
+      { q: '“Yuck! The water is salty!” What does ‘salty’ mean?', c: ['very sweet', 'tasting like salt', 'very cold', 'very clean'], a: 1 },
+      { q: 'Where did the salmon lay its eggs?', c: ['in the big sea', 'on top of a waterfall', 'in the stones of its home stream', 'in a bird’s nest'], a: 2 },
     ],
     lines: [
       ['해설', 'A baby salmon was born in a clear mountain stream.'],
@@ -247,6 +275,10 @@ export default {
       'If you were in front, what would you say to a tired friend?',
       'When did you take turns with a friend?',
     ],
+    quiz: [
+      { q: '“We take turns!” What does ‘take turns’ mean?', c: ['do it all alone', 'stop and go home', 'do it one after another', 'turn around fast'], a: 2 },
+      { q: 'How do the geese find the way at night?', c: ['They look at the sun.', 'They ask the sparrow.', 'They follow a river.', 'They look at the stars.'], a: 3 },
+    ],
     lines: [
       ['해설', 'In fall, the land in the north gets very cold.'],
       ['아빠기러기', 'Children, it is time to fly south.'],
@@ -280,6 +312,10 @@ export default {
       'Did you like the story?',
       'If you were the Bear, what would you eat before winter?',
       'How do you feel after a good long sleep?',
+    ],
+    quiz: [
+      { q: '“The bear went into a cave.” What is a ‘cave’?', c: ['a tall tree', 'a cold river', 'a warm house', 'a big hole in a hill or rock'], a: 3 },
+      { q: 'What happened in the cave in the middle of winter?', c: ['The chipmunk moved in.', 'The mother bear had a baby.', 'The snow melted.', 'The bear ate acorns.'], a: 1 },
     ],
     lines: [
       ['해설', 'It was fall. The leaves were red and yellow.'],
@@ -315,6 +351,10 @@ export default {
       'If you were the Bat, where would you fly at night?',
       'Can you guess things with your eyes closed?',
     ],
+    quiz: [
+      { q: '“A bat hung upside down.” What does ‘upside down’ mean?', c: ['with the head at the bottom', 'with the head at the top', 'lying on its side', 'standing on its feet'], a: 0 },
+      { q: 'What does the bat say about its babies?', c: ['They come from eggs.', 'They drink milk.', 'They can fly at birth.', 'They eat moths.'], a: 1 },
+    ],
     lines: [
       ['해설', 'The sun went down. The sky was dark.'],
       ['해설', 'A bat hung upside down in a cave.'],
@@ -349,6 +389,10 @@ export default {
       'If you were the young Sunflower, what would you say to the sun?',
       'What did you like when you were little?',
     ],
+    quiz: [
+      { q: '“It had a green bud, but no flower yet.” What is a ‘bud’?', c: ['a black seed', 'a dry leaf', 'a long root', 'a flower that has not opened'], a: 3 },
+      { q: 'Which way do most grown-up sunflowers face?', c: ['west', 'down', 'east', 'up'], a: 2 },
+    ],
     lines: [
       ['해설', 'In summer, a young sunflower was growing in a field.'],
       ['해설', 'It had a green bud, but no flower yet.'],
@@ -381,6 +425,10 @@ export default {
       'Was the story fun?',
       'If you were the Baby Turtle, how would you feel in the sea?',
       'What can you do to help sea turtles at the beach?',
+    ],
+    quiz: [
+      { q: '“Bright lights can make baby turtles lost.” What does ‘lost’ mean?', c: ['not knowing the way', 'very hungry', 'very strong', 'fast asleep'], a: 0 },
+      { q: 'How many eggs did the mother turtle lay?', c: ['about ten', 'about one hundred', 'only one', 'about two'], a: 1 },
     ],
     lines: [
       ['해설', 'On a summer night, a mother turtle came out of the sea.'],

@@ -9,6 +9,10 @@ export default {
       'If you were Marie, could you work in a cold shed for years?',
       'What do you want to find out about?',
     ],
+    quiz: [
+      { q: '“The roof leaked.” What does ‘leaked’ mean?', c: ['fell down', 'was painted', 'was very high', 'let water come in through holes'], a: 3 },
+      { q: 'What did the radium do one night?', c: ['It made a loud sound.', 'It melted away.', 'It glowed softly in the dark.', 'It turned into a rock.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In 1867, a girl named Marie was born in Poland.'],
       ['해설', 'Marie loved books. She read and read.'],
@@ -44,6 +48,10 @@ export default {
       'If you were Edison, what would you say after a mistake?',
       'Did you ever try again and again until it worked?',
     ],
+    quiz: [
+      { q: '“He made a little lab in the basement.” What is a ‘basement’?', c: ['a room under the house', 'a room on the roof', 'a room on a train', 'a room at school'], a: 0 },
+      { q: 'What did Edison say when a bulb did not work?', c: ['Let us stop now.', 'Let us buy candles.', 'Let us try the next one.', 'Let us go to sleep.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In 1847, Thomas Edison was born in America.'],
       ['해설', 'He always wanted to know why.'],
@@ -76,6 +84,10 @@ export default {
       'Did you enjoy the story of the Wright brothers?',
       'If you were Orville, how would you feel up in the sky?',
       'What would you like to build with a friend?',
+    ],
+    quiz: [
+      { q: '“Birds twist their wings to turn.” What does ‘twist’ mean?', c: ['fold up flat', 'pull off', 'wash clean', 'turn or bend a little'], a: 3 },
+      { q: 'What kind of shop did the brothers open?', c: ['a toy shop', 'a book shop', 'a bicycle shop', 'a candy shop'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, two brothers lived in America. They were Wilbur and Orville.'],
@@ -112,6 +124,10 @@ export default {
       'If you were Anne, how would you help Helen?',
       'Who waited for you and helped you?',
     ],
+    quiz: [
+      { q: '“Helen copied the letters.” What does ‘copied’ mean?', c: ['did the same as someone else', 'threw away', 'ate up', 'forgot'], a: 0 },
+      { q: 'Where did Anne take Helen one spring day?', c: ['to a big school', 'to a water pump', 'to a toy store', 'to the sea'], a: 1 },
+    ],
     lines: [
       ['해설', 'In 1880, a girl named Helen Keller was born in America.'],
       ['해설', 'When she was a baby, she got very sick.'],
@@ -147,6 +163,10 @@ export default {
       'If you were Florence, what would you clean first?',
       'Did you ever take care of a sick friend?',
     ],
+    quiz: [
+      { q: '“I will wrap your leg.” What does ‘wrap’ mean?', c: ['cover by winding cloth around', 'wash with water', 'cut off', 'pull hard'], a: 0 },
+      { q: 'What did Florence learn from her numbers?', c: ['Soldiers needed more lamps.', 'The nurses were too tired.', 'Dirty hospitals made more soldiers sick.', 'The food was too hot.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In 1820, a girl was born in Florence, Italy.'],
       ['해설', 'Her name was Florence Nightingale.'],
@@ -180,6 +200,10 @@ export default {
       'Did you like the story of Leonardo da Vinci?',
       'If you were Leonardo, what would you draw in your notebook?',
       'What do you like to look at for a long time?',
+    ],
+    quiz: [
+      { q: '“His writing was backward, like in a mirror.” What does ‘backward’ mean?', c: ['very small', 'turned the other way around', 'very messy', 'written in red'], a: 1 },
+      { q: 'What did Leonardo think people could fly with?', c: ['wings like a bat', 'a big balloon', 'a long kite', 'wings like a bee'], a: 0 },
     ],
     lines: [
       ['해설', 'In 1452, Leonardo was born in a small town called Vinci.'],
@@ -215,6 +239,10 @@ export default {
       'If you were Beethoven, how would you feel when you could not hear?',
       'What song do you like to sing when you are happy?',
     ],
+    quiz: [
+      { q: '“My ears are ringing.” What does ‘ringing’ mean?', c: ['making a sound like a bell', 'feeling very cold', 'turning very red', 'feeling very itchy'], a: 0 },
+      { q: 'Why did a singer turn Beethoven around?', c: ['He was going the wrong way.', 'He could not hear the clapping.', 'He dropped his notebook.', 'He wanted to sing, too.'], a: 1 },
+    ],
     lines: [
       ['해설', 'In 1770, Ludwig van Beethoven was born in Germany.'],
       ['아버지', 'Ludwig, practice the piano. More, more!'],
@@ -248,6 +276,10 @@ export default {
       'Did you like the story of Louis Braille?',
       'If you were Louis, how would you feel about the heavy books?',
       'How can you help someone who has a hard time?',
+    ],
+    quiz: [
+      { q: '“The books had big bumpy letters.” What does ‘bumpy’ mean?', c: ['very shiny', 'very flat', 'with raised parts you can feel', 'very wet'], a: 2 },
+      { q: 'What did Barbier bring to the school?', c: ['a big heavy book', 'writing with dots', 'a music box', 'a new teacher'], a: 1 },
     ],
     lines: [
       ['해설', 'In 1809, Louis Braille was born in France.'],
@@ -284,6 +316,10 @@ export default {
       'If you were George, what would you do when a school said no?',
       'What plant would you like to grow?',
     ],
+    quiz: [
+      { q: '“He put tools and seeds on a wagon.” What is a ‘wagon’?', c: ['a big boat', 'a bag for seeds', 'a cart with wheels', 'a small house'], a: 2 },
+      { q: 'What did people call George Carver?', c: ['the Cotton King', 'the Bean Farmer', 'the Seed Man', 'the Peanut Doctor'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, a boy named George was born on a farm.'],
       ['해설', 'George was born a slave. That was a very unfair time.'],
@@ -317,6 +353,10 @@ export default {
       'Did you like the story of Ibn Sina?',
       'If you were Ibn Sina, what would you do with a very hard book?',
       'What did you try again and again?',
+    ],
+    quiz: [
+      { q: '“A bookseller showed him a thin book.” What is a ‘bookseller’?', c: ['a person who writes books', 'a person who sells books', 'a person who reads aloud', 'a person who fixes books'], a: 1 },
+      { q: 'What did Ibn Sina ask the king for?', c: ['a lot of gold', 'a big house', 'a fast horse', 'to read books in his library'], a: 3 },
     ],
     lines: [
       ['해설', 'Over a thousand years ago, Ibn Sina was born near Bukhara.'],

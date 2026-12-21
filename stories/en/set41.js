@@ -9,6 +9,10 @@ export default {
       'Why did the first train in Korea run from Incheon?',
       'If you could fly anywhere, where would you go?',
     ],
+    quiz: [
+      { q: '“Incheon is a port city.” What is a ‘port’?', c: ['a place where ships stop', 'a place on a high mountain', 'a place where planes land', 'a long bridge'], a: 0 },
+      { q: 'What appears when the tide goes far out?', c: ['a long bridge', 'a big airport', 'wide mudflats', 'many islands'], a: 2 },
+    ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Incheon by subway.'],
       ['정우', 'Look! A big plane is flying over the sea!'],
@@ -43,6 +47,10 @@ export default {
       'What do mudflat animals do when the water goes out?',
       'Which mudflat animal would you like to find?',
     ],
+    quiz: [
+      { q: '“Look at the big claws!” What are ‘claws’?', c: ['the parts a crab pinches with', 'a crab’s hard back', 'small fish', 'long noodles'], a: 0 },
+      { q: 'Where do spotted seals live?', c: ['in Chinatown', 'in Jayu Park', 'near Baengnyeong Island', 'in Songdo'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Incheon.'],
       ['해설', 'Today, he walked in Chinatown with Seoyeon.'],
@@ -74,6 +82,10 @@ export default {
       'Did you enjoy our first day in Suwon?',
       'Why did King Jeongjo build a strong fortress here?',
       'What tool would you make to lift heavy things?',
+    ],
+    quiz: [
+      { q: 'What is a ‘fortress’?', c: ['a strong place with high walls', 'a small pond', 'a market street', 'a big party'], a: 0 },
+      { q: 'What does hyo mean?', c: ['building strong walls', 'lifting heavy stones', 'loving your parents', 'walking by a pond'], a: 2 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Suwon by train.'],
@@ -109,6 +121,10 @@ export default {
       'How did good records help people rebuild the fortress?',
       'What would you like to do for your family?',
     ],
+    quiz: [
+      { q: 'What is a ‘parade’?', c: ['a big pot of food', 'a kind of bow', 'a long line of people marching', 'a small train'], a: 2 },
+      { q: 'What do the soldiers at the old palace swing?', c: ['long spears and swords', 'flags and fans', 'ropes and sticks', 'big pots'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo saw the fortress of King Jeongjo.'],
       ['해설', 'Today, he went to a market with Junho.'],
@@ -140,6 +156,10 @@ export default {
       'Did you enjoy our first day in Jeonju?',
       'Why did people work so hard to save the old records?',
       'What family record would you like to keep forever?',
+    ],
+    quiz: [
+      { q: 'What is a ‘portrait’?', c: ['a picture of a person', 'a big gate', 'an old book', 'a tiled roof'], a: 0 },
+      { q: 'What did brave scholars do in the war?', c: ['They built a red brick church.', 'They made Jeonju a capital.', 'They carried the records into the mountains.', 'They planted old trees.'], a: 2 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Jeonju by train.'],
@@ -175,6 +195,10 @@ export default {
       'Why is Jeonju called a city of food?',
       'What would you put in your own bibimbap?',
     ],
+    quiz: [
+      { q: 'What are ‘side dishes’?', c: ['big bowls of soup', 'sweet drinks', 'small foods served with rice', 'paper fans'], a: 2 },
+      { q: 'What do hanok roofs do?', c: ['keep out all the sun', 'catch rain for drinking', 'keep snow on top', 'block summer sun and let in winter sun'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Jeonju.'],
       ['해설', 'Today, Yerin’s grandma cooked for him.'],
@@ -206,6 +230,10 @@ export default {
       'Did you enjoy our first day in Andong?',
       'Why did scholars study together at seowon schools?',
       'What would you like to learn at an old school?',
+    ],
+    quiz: [
+      { q: '“The river curves around it.” What does ‘curves’ mean?', c: ['bends around', 'stops still', 'dries up', 'goes straight'], a: 0 },
+      { q: 'What is Woryeonggyo?', c: ['an old school', 'a long wooden bridge', 'a high cliff', 'a big river'], a: 1 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Andong by bus.'],
@@ -241,6 +269,10 @@ export default {
       'Why did people in Andong put salt on mackerel?',
       'What face would you carve on your own mask?',
     ],
+    quiz: [
+      { q: '“Some masks have a moving jaw.” What is a ‘jaw’?', c: ['the top of the head', 'the back of the neck', 'the lower part of the face', 'the tip of the nose'], a: 2 },
+      { q: 'What did the villagers make for the queen?', c: ['a birthday table', 'a wooden mask', 'a long bridge', 'a bowl of noodles'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Andong.'],
       ['해설', 'Today, Siu’s grandma made Andong food.'],
@@ -272,6 +304,10 @@ export default {
       'Did you enjoy our first day in Gangneung?',
       'How did Jeongdongjin get its name?',
       'If you watched the sunrise, what would you wish for?',
+    ],
+    quiz: [
+      { q: 'What is a ‘sunrise’?', c: ['when the sun goes down', 'when the sun comes up', 'when the moon is full', 'when it snows'], a: 1 },
+      { q: 'What does a legend say you can see at Gyeongpodae?', c: ['black bamboo', 'a big ship', 'a red bridge', 'five moons'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Gangneung by train.'],
@@ -306,6 +342,10 @@ export default {
       'Was our second day in Gangneung tasty?',
       'Why did people wash their hair in iris water on Dano?',
       'What story would you tell with your body and no words?',
+    ],
+    quiz: [
+      { q: '“It melts in my mouth!” What does ‘melts’ mean?', c: ['turns soft and goes away', 'gets very cold', 'becomes hard', 'jumps up'], a: 0 },
+      { q: 'What is special about the mask play?', c: ['It has many songs.', 'It is only for kids.', 'It is played in the sea.', 'It has no words at all.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Gangneung.'],

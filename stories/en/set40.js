@@ -9,6 +9,10 @@ export default {
       'Why did people rebuild Chicago stronger after the fire?',
       'If you built a tall building, what shape would it be?',
     ],
+    quiz: [
+      { q: 'What does ‘giant’ mean?', c: ['very old', 'very big', 'very fast', 'very shiny'], a: 1 },
+      { q: 'What does the shiny sculpture in Millennium Park look like?', c: ['a bean', 'a lion', 'a wheel', 'an onion'], a: 0 },
+    ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Chicago.'],
       ['정우', 'It is windy! Is that the sea?'],
@@ -44,6 +48,10 @@ export default {
       'Why did people change the way the river flows?',
       'What game would you play at a river festival?',
     ],
+    quiz: [
+      { q: '“They dye the river green.” What does ‘dye’ mean?', c: ['clean the water', 'make it warm', 'fill it up', 'change the color'], a: 3 },
+      { q: 'How do people in Chicago eat an Italian beef sandwich?', c: ['They eat it cold.', 'They put popcorn on it.', 'They lean forward.', 'They eat it on a train.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Chicago.'],
       ['해설', 'Today, he looked for tasty food with Noah.'],
@@ -76,6 +84,10 @@ export default {
       'Did you enjoy our first day in Boston?',
       'Why did people throw tea into the sea?',
       'If you made a red line in your town, where would it go?',
+    ],
+    quiz: [
+      { q: 'What is a ‘warship’?', c: ['a ship for fishing', 'a ship that carries tea', 'a boat shaped like a swan', 'a ship used for fighting'], a: 3 },
+      { q: 'How do you walk the Freedom Trail?', c: ['Ride a swan boat.', 'Follow the red line.', 'Take an old ship.', 'Follow the river.'], a: 1 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Boston.'],
@@ -112,6 +124,10 @@ export default {
       'Why do students from all over come to Boston?',
       'What would you shout to cheer for a runner?',
     ],
+    quiz: [
+      { q: '“We cheer for the runners.” What does ‘cheer’ mean?', c: ['shout to help someone', 'run very fast', 'sit very still', 'cry very hard'], a: 0 },
+      { q: 'What is Boston cream pie really?', c: ['a soup', 'a cake', 'a sandwich', 'a roll'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo walked the red line in Boston.'],
       ['해설', 'Today, he went to a market with Emma.'],
@@ -143,6 +159,10 @@ export default {
       'Did you enjoy our first day in Toronto?',
       'What is good about many people living together?',
       'How would you feel on a glass floor up high?',
+    ],
+    quiz: [
+      { q: '“It has secret passages.” What are ‘passages’?', c: ['big windows', 'ways to walk through', 'tall towers', 'glass floors'], a: 1 },
+      { q: 'What does Casa Loma mean?', c: ['trees in water', 'the tall tower', 'the island park', 'house on the hill'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Toronto.'],
@@ -178,6 +198,10 @@ export default {
       'Why did people build long paths under the ground?',
       'What animal do you often see in your town?',
     ],
+    quiz: [
+      { q: '“It is crispy outside.” What does ‘crispy’ mean?', c: ['hard and crunchy', 'soft and wet', 'sweet and sticky', 'cold and icy'], a: 0 },
+      { q: 'What do raccoons do at night in Toronto?', c: ['They ride the streetcars.', 'They skate at City Hall.', 'They dance to steel drums.', 'They open the trash bins.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Toronto.'],
       ['해설', 'Today, he went to an old market with Olivia.'],
@@ -210,6 +234,10 @@ export default {
       'Did you enjoy our first day in Havana?',
       'Why did people build forts by the harbor?',
       'Who would you sit with by the sea?',
+    ],
+    quiz: [
+      { q: 'What is a ‘harbor’?', c: ['a safe place for ships', 'a high stone tower', 'a narrow street', 'a big square'], a: 0 },
+      { q: 'What happens every night at nine in Havana?', c: ['A ship comes in.', 'A cannon goes boom.', 'The fort opens.', 'The lighthouse turns off.'], a: 1 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Havana, Cuba.'],
@@ -246,6 +274,10 @@ export default {
       'Why do people meet outside in the evening?',
       'Which instrument would you like to learn?',
     ],
+    quiz: [
+      { q: 'What is a ‘plantain’?', c: ['a kind of bean', 'a fruit like a banana', 'a small drum', 'a yellow taxi'], a: 1 },
+      { q: 'What do coco taxis look like?', c: ['coconuts', 'bananas', 'old cars', 'yellow ducks'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Havana.'],
       ['해설', 'Today, Camila invited him for lunch.'],
@@ -278,6 +310,10 @@ export default {
       'Did you enjoy our first day in Lima?',
       'Why did the mud brick buildings last so long in Lima?',
       'If you could fly like a bird, what would you see?',
+    ],
+    quiz: [
+      { q: 'What is a ‘mist’?', c: ['a heavy snow', 'a strong wind', 'a loud storm', 'tiny drops of water in the air'], a: 3 },
+      { q: 'What was Lima’s first name?', c: ['the Windy City', 'the City of Cats', 'the City of Kings', 'the City of Fountains'], a: 2 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Lima, Peru.'],
@@ -313,6 +349,10 @@ export default {
       'Why are there many Chinese Peruvian restaurants in Lima?',
       'Do you like sour food or sweet food more?',
     ],
+    quiz: [
+      { q: '“It is sour and fresh!” What does ‘sour’ mean?', c: ['tasting like sugar', 'very salty', 'tasting like lemon', 'very spicy'], a: 2 },
+      { q: 'Who takes care of the cats in the Miraflores park?', c: ['the neighbors', 'the cooks', 'the surfers', 'the bus drivers'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Lima.'],
       ['해설', 'Today, he went to a seaside restaurant with Lucía.'],
@@ -345,6 +385,10 @@ export default {
       'Did you enjoy our first day in Santiago?',
       'How should people build houses where earthquakes happen?',
       'At the top of a hill, what would you look for first?',
+    ],
+    quiz: [
+      { q: 'What is a ‘valley’?', c: ['low land between mountains', 'a high snowy peak', 'a big lake', 'a long beach'], a: 0 },
+      { q: 'What does the little train on San Cristóbal Hill do?', c: ['It goes under the river.', 'It goes to the palace.', 'It goes up the hill.', 'It goes to the sea.'], a: 2 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Santiago, Chile.'],
@@ -379,6 +423,10 @@ export default {
       'Did our second day in Santiago warm you up?',
       'Why do people in Chile practice earthquake drills?',
       'What food do you want to eat on a rainy day?',
+    ],
+    quiz: [
+      { q: '“I can drink it and chew it!” What does ‘chew’ mean?', c: ['drink very fast', 'pour on top', 'bite again and again', 'blow on it'], a: 2 },
+      { q: 'What do people wave when they dance the cueca?', c: ['white handkerchiefs', 'red flags', 'kites', 'feathers'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Santiago.'],

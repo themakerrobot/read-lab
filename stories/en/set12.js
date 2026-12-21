@@ -9,6 +9,10 @@ export default {
       'If you were the Bear, could you wait in the dark cave?',
       'What did you work hard for and never give up?',
     ],
+    quiz: [
+      { q: '“Yuck! It is bitter and hot!” What does ‘bitter’ mean?', c: ['having a strong, sharp taste', 'very sweet', 'very soft', 'very cold'], a: 0 },
+      { q: 'Who started the first Korean kingdom?', c: ['Hwanung', 'the tiger', 'Dangun', 'the king in the sky'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long, long ago, a king lived in the sky.'],
       ['해설', 'His son Hwanung looked down at the land every day.'],
@@ -43,6 +47,10 @@ export default {
       'Did you like the story of Jumong?',
       'If you were Jumong, how would you feel at the deep river?',
       'What do you want to be good at? How can you practice?',
+    ],
+    quiz: [
+      { q: '“Jumong means good archer.” What is an ‘archer’?', c: ['a person who rides horses', 'a person who catches fish', 'a person who builds bridges', 'a person who shoots arrows'], a: 3 },
+      { q: 'Why did Jumong go far away?', c: ['It was not safe for him there.', 'He wanted to find gold.', 'The king sent him to war.', 'He was looking for his egg.'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, King Geumwa met a sad woman by a river.'],
@@ -79,6 +87,10 @@ export default {
       'If you were a chief, what would you think of the shining egg?',
       'Who is a good leader in your home or class?',
     ],
+    quiz: [
+      { q: '“Each village had a chief.” What is a ‘chief’?', c: ['the leader of a group', 'a small baby', 'a white horse', 'a village cook'], a: 0 },
+      { q: 'What happened when they washed the baby girl in a stream?', c: ['She began to sing.', 'The beak fell off.', 'She flew into the sky.', 'She turned into a horse.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, there were six villages in Korea.'],
       ['해설', 'Each village had a chief, but there was no king.'],
@@ -113,6 +125,10 @@ export default {
       'If you were Seo, what gift would you send home?',
       'What gift do you want to give someone far away?',
     ],
+    quiz: [
+      { q: '“Yeono picked seaweed.” What is ‘seaweed’?', c: ['a small fish', 'a kind of shell', 'a plant that grows in the sea', 'a sea bird'], a: 2 },
+      { q: 'How did Yeono get across the sea to Japan?', c: ['on a big ship', 'on a floating rock', 'on a white horse', 'by swimming'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, Yeono and Seo lived by the sea in Silla.'],
       ['해설', 'Yeono picked seaweed. Seo made beautiful silk.'],
@@ -146,6 +162,10 @@ export default {
       'Did you enjoy the story of Ondal and the princess?',
       'If you were the princess, would you leave the palace?',
       'Who believes in you and cheers for you?',
+    ],
+    quiz: [
+      { q: '“Let’s sell my jewels.” What are ‘jewels’?', c: ['pretty stones that cost a lot', 'old clothes', 'bags of rice', 'wooden toys'], a: 0 },
+      { q: 'Where did the king see how great Ondal was?', c: ['at a market', 'in the palace', 'at a boat race', 'at a hunting contest'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, a little princess lived in Goguryeo.'],
@@ -183,6 +203,10 @@ export default {
       'If you were Jieun, what would you say to your mother?',
       'What can you do to help your family?',
     ],
+    quiz: [
+      { q: '“Yes, I am full.” What does ‘full’ mean here?', c: ['very sleepy', 'very cold', 'very sad', 'not hungry anymore'], a: 3 },
+      { q: 'Who heard Jieun’s story and sent rice and clothes?', c: ['Hyojong', 'a rich farmer', 'a monk', 'her uncle'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago in Silla, a girl named Jieun lived with her mother.'],
       ['해설', 'Her mother could not see. They were very poor.'],
@@ -216,6 +240,10 @@ export default {
       'If you were King Sejong, what would you say to the officer?',
       'What word do you want to write in Hangul first?',
     ],
+    quiz: [
+      { q: '“Many scholars helped him.” Who are ‘scholars’?', c: ['people who fight wars', 'people who grow rice', 'people who study a lot', 'people who sing songs'], a: 2 },
+      { q: 'Why were Chinese letters hard to learn?', c: ['There were too many letters.', 'They were too small.', 'Nobody could teach them.', 'They had no sounds.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, King Sejong loved his people very much.'],
       ['해설', 'At that time, people wrote with Chinese letters.'],
@@ -248,6 +276,10 @@ export default {
       'Did you like the story of Admiral Yi?',
       'If you were Admiral Yi, what would you say to the villagers?',
       'How do you get ready for something important?',
+    ],
+    quiz: [
+      { q: '“Let’s put sharp spikes on the roof!” What are ‘spikes’?', c: ['soft pillows', 'big windows', 'long ropes', 'sharp, pointed pieces'], a: 3 },
+      { q: 'What did Admiral Yi write, even in busy times?', c: ['a diary', 'a song', 'a storybook', 'a map'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago in Korea, there was a leader named Yi Sun-sin.'],
@@ -284,6 +316,10 @@ export default {
       'If you were Jang Yeong-sil, what would you make for people?',
       'What thing at home do you want to make better?',
     ],
+    quiz: [
+      { q: '“Water drips at night, too.” What does ‘drips’ mean?', c: ['falls in small drops', 'turns into ice', 'flies up high', 'makes a big wave'], a: 0 },
+      { q: 'In the water clock, what rang the bells and hit the drums?', c: ['the king', 'farmers', 'birds', 'little dolls'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, a man named Jang Yeong-sil lived in Korea.'],
       ['해설', 'He was not from a rich family. But he was very clever.'],
@@ -319,6 +355,10 @@ export default {
       'If you were Saimdang, what would you paint in the garden?',
       'What small thing did you look at for a long time?',
     ],
+    quiz: [
+      { q: '“Her handwriting was beautiful.” What is ‘handwriting’?', c: ['the way a person sings', 'a kind of paint', 'the way a person writes letters', 'a toy made by hand'], a: 2 },
+      { q: 'How did Saimdang tell Yi I to paint?', c: ['Paint very fast.', 'Use many colors.', 'Copy other pictures.', 'Look for a long time.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, a girl named Shin Saimdang lived in Korea.'],
       ['해설', 'She loved to paint and read books.'],
@@ -352,6 +392,10 @@ export default {
       'Did you enjoy the story of Kim Man-deok?',
       'If you were Man-deok, would you give away all your money?',
       'What did you share with a friend or neighbor?',
+    ],
+    quiz: [
+      { q: '“Man-deok was always honest.” What does ‘honest’ mean?', c: ['very rich', 'very fast', 'very shy', 'always telling the truth'], a: 3 },
+      { q: 'What did Man-deok do with her money?', c: ['She bought rice for hungry people.', 'She built a palace.', 'She bought new clothes.', 'She hid it in a box.'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, a woman named Kim Man-deok lived on Jeju Island.'],

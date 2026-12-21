@@ -9,6 +9,10 @@ export default {
       'If you were the Little Woodpecker, would you stop after three tries?',
       'What did you finally do after many tries?',
     ],
+    quiz: [
+      { q: '“Make a hole in the hard oak tree.” What is an ‘oak’?', c: ['a small bird', 'a big, strong kind of tree', 'a soft old stump', 'a deep hole'], a: 1 },
+      { q: 'How many times did Little Woodpecker try before he talked to Mom?', c: ['three times', 'ten times', 'one time', 'twenty times'], a: 0 },
+    ],
     lines: [
       ['해설', 'A little woodpecker lived in a deep forest.'],
       ['해설', 'It was time to make his own home.'],
@@ -42,6 +46,10 @@ export default {
       'How was the story?',
       'If you were Jungwoo, what small goal would you choose?',
       'What big job did you do little by little?',
+    ],
+    quiz: [
+      { q: '“Then the path got steep.” What does ‘steep’ mean?', c: ['going up very sharply', 'very flat', 'very wet', 'very wide'], a: 0 },
+      { q: 'What did Grandpa tell Jungwoo to look at?', c: ['the top', 'the clouds', 'his feet', 'the town'], a: 2 },
     ],
     lines: [
       ['해설', 'Jungwoo stood at the bottom of a tall mountain.'],
@@ -78,6 +86,10 @@ export default {
       'If you were the Goat, what would you say to the Rabbit?',
       'Did you ever say, I don’t know?',
     ],
+    quiz: [
+      { q: '“The front cart is empty.” What does ‘empty’ mean?', c: ['with nothing inside', 'very heavy', 'very full', 'very new'], a: 0 },
+      { q: 'Where was the market?', c: ['over the bridge, on the left', 'over the bridge, on the right', 'past the grass field', 'next to the pond'], a: 1 },
+    ],
     lines: [
       ['해설', 'It was market day in the animal village.'],
       ['토끼', 'Where is the market? I don’t know the way.'],
@@ -111,6 +123,10 @@ export default {
       'Did you enjoy the story?',
       'If you were Boksil, what would you do when you saw the tiger?',
       'What should you do first in a new place?',
+    ],
+    quiz: [
+      { q: '“A big striped animal was lying by a rock.” What does ‘striped’ mean?', c: ['with long lines of color', 'with round spots', 'with no hair', 'with big wings'], a: 0 },
+      { q: 'What did Mom say about not knowing?', c: ['It is the best way to be brave.', 'It is fine to go out at night.', 'It is not the same as being brave.', 'It makes tigers run away.'], a: 2 },
     ],
     lines: [
       ['해설', 'A new little puppy named Boksil lived in a village.'],
@@ -146,6 +162,10 @@ export default {
       'How was the story?',
       'If you were the Little Fox, what would you say to Mr. Bear?',
       'Did you ever feel better after telling the truth?',
+    ],
+    quiz: [
+      { q: '“He took a big handful.” What is a ‘handful’?', c: ['one tiny piece', 'as much as a hand can hold', 'a whole basket', 'a big box'], a: 1 },
+      { q: 'What did Mr. Bear say to do next time?', c: ['Just ask, and he will share.', 'Pick them at night.', 'Take only one.', 'Never come back.'], a: 0 },
     ],
     lines: [
       ['해설', 'A little fox walked by Mr. Bear’s strawberry field every day.'],
@@ -183,6 +203,10 @@ export default {
       'If you were the Little Shrimp, what would you say to the whales?',
       'Did you ever feel stuck when your friends fought?',
     ],
+    quiz: [
+      { q: '“The seaweed forest was a mess.” What is a ‘mess’?', c: ['something very clean', 'something very quiet', 'something full of light', 'something not neat, all broken up'], a: 3 },
+      { q: 'What did the shrimp tell the whales to do?', c: ['Sing together.', 'Swim far away.', 'Fight again tomorrow.', 'Eat the seaweed.'], a: 0 },
+    ],
     lines: [
       ['해설', 'A little shrimp lived in a seaweed forest.'],
       ['해설', 'One day, two big whales swam by.'],
@@ -218,6 +242,10 @@ export default {
       'If you were Nureongi, what would you like to learn?',
       'What song do you know from hearing it many times?',
     ],
+    quiz: [
+      { q: '“The children read out loud.” What does ‘out loud’ mean?', c: ['only in your head', 'in a tiny whisper', 'with a pen', 'so others can hear'], a: 3 },
+      { q: 'Where did Nureongi live?', c: ['in the teacher’s room', 'in the yard', 'under the floor', 'by the river'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, children learned to read at a village school.'],
       ['해설', 'A dog named Nureongi lived under the floor.'],
@@ -252,6 +280,10 @@ export default {
       'If you were Jungwoo, what would you do when friends teased you?',
       'What small but strong skill do you have?',
     ],
+    quiz: [
+      { q: 'What is an ‘obstacle’ in a race?', c: ['something in your way', 'a prize for the winner', 'the finish line', 'a cheering friend'], a: 0 },
+      { q: 'What happened when Minjun ate the little pepper?', c: ['It was very sweet.', 'It was very sour.', 'It was very hot.', 'It had no taste.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Today was sports day at school.'],
       ['해설', 'Jungwoo was the smallest in his class.'],
@@ -285,6 +317,10 @@ export default {
       'How was the story?',
       'If you were Jungwoo, what would you say to the sprouts?',
       'What good thing do you do every day?',
+    ],
+    quiz: [
+      { q: '“Some sprouts look weak.” What does ‘weak’ mean?', c: ['very tall', 'very shiny', 'not strong', 'very old'], a: 2 },
+      { q: 'Why did Jungwoo talk to the sprouts?', c: ['He thought they would grow better.', 'Grandpa told him to.', 'The sprouts talked to him.', 'Hyeonu asked him to.'], a: 0 },
     ],
     lines: [
       ['해설', 'Jungwoo and his cousin Hyeonu visited Grandpa.'],
@@ -321,6 +357,10 @@ export default {
       'Did you like the story?',
       'If you were the Frog, what would you say to the tadpoles?',
       'What could you not do before, but can do now?',
+    ],
+    quiz: [
+      { q: '“Frog, do you remember last spring?” What does ‘remember’ mean?', c: ['forget all about', 'jump very high', 'think of something from before', 'swim very fast'], a: 2 },
+      { q: 'Why would the frog not play with the tadpoles at first?', c: ['They were too loud.', 'They had no legs.', 'They ate his food.', 'They were too big.'], a: 1 },
     ],
     lines: [
       ['해설', 'A young frog lived in a clear pond.'],

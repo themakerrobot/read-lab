@@ -10,6 +10,10 @@ export default {
       'If you were Bao Shu, how would you feel?',
       'Who is a friend that believes in you?',
     ],
+    quiz: [
+      { q: '“Your friend is greedy!” What does ‘greedy’ mean?', c: ['very brave', 'wanting too much', 'very poor', 'very wise'], a: 1 },
+      { q: 'Why did Guan Zhong take more money?', c: ['He wanted a horse.', 'He worked the hardest.', 'The king told him to.', 'His family was poor.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago in China, two friends lived in the land of Qi.'],
       ['해설', 'Their names were Guan Zhong and Bao Shu.'],
@@ -43,6 +47,10 @@ export default {
       'Was the story fun?',
       'If you were Goujian, could you taste the bitter thing every day?',
       'What do you want to try again?',
+    ],
+    quiz: [
+      { q: '“Yuck, so bitter!” What does ‘bitter’ mean?', c: ['tasting like sugar', 'very cold', 'tasting strong and not sweet', 'very soft'], a: 2 },
+      { q: 'What did Goujian do before every meal?', c: ['He slept on sticks.', 'He tasted something bitter.', 'He sang a song.', 'He counted his soldiers.'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago in China, there were two lands, Wu and Yue.'],
@@ -79,6 +87,10 @@ export default {
       'If you were Che Yin, what book would you read?',
       'What do you keep doing, even when it is hard?',
     ],
+    quiz: [
+      { q: '“The bag glowed like a little lamp.” What does ‘glowed’ mean?', c: ['made a loud noise', 'got very cold', 'fell down', 'gave a soft light'], a: 3 },
+      { q: 'Why could Che Yin not read at night?', c: ['He had no oil for his lamp.', 'He had no books.', 'His eyes were sick.', 'His house was too noisy.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago in China, a young man named Che Yin lived.'],
       ['해설', 'He loved to read books.'],
@@ -112,6 +124,10 @@ export default {
       'Did you like the story?',
       'If you were Wei Ke, what would you do?',
       'How can you say thank you to someone who helped you?',
+    ],
+    quiz: [
+      { q: '“Pay them back with kindness.” What does ‘pay back’ mean?', c: ['forget about', 'take away', 'run away from', 'give back to someone'], a: 3 },
+      { q: 'How did Du Hui fall down?', c: ['His horse ran into the grass knots.', 'Wei Ke hit him with a stick.', 'He slipped in the mud.', 'A big wind blew him over.'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago in China, a man named Wei Ke lived.'],
@@ -148,6 +164,10 @@ export default {
       'If you were Mao Sui, how would you feel when people laughed?',
       'What are you good at?',
     ],
+    quiz: [
+      { q: '“The other guests giggled at Mao Sui.” What does ‘giggled’ mean?', c: ['cried softly', 'shouted loudly', 'clapped', 'laughed in a silly way'], a: 3 },
+      { q: 'How long had Mao Sui been at Lord Pingyuan’s house?', c: ['three days', 'three years', 'twenty years', 'nineteen years'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago in China, Lord Pingyuan had thousands of guests.'],
       ['해설', 'One day, his land was in big trouble.'],
@@ -183,6 +203,10 @@ export default {
       'If you were Cui Lin, how would you feel?',
       'What did you get better at, little by little?',
     ],
+    quiz: [
+      { q: '“He had a cousin named Cui Lin.” Who is a ‘cousin’?', c: ['your father’s father', 'your best friend', 'your teacher', 'a child of your aunt or uncle'], a: 3 },
+      { q: 'What did Cui Lin do every day?', c: ['He made a big bell.', 'He learned a little.', 'He ran very fast.', 'He slept all day.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago in China, a great man named Cui Yan lived.'],
       ['해설', 'He had a cousin named Cui Lin.'],
@@ -217,6 +241,10 @@ export default {
       'Did you like the story?',
       'If you were Xiang Yu, how would you feel?',
       'Who helps you when things are hard?',
+    ],
+    quiz: [
+      { q: '“Xiang Yu’s army was surrounded.” What does ‘surrounded’ mean?', c: ['very full of food', 'fast asleep', 'with enemies on all sides', 'standing in a line'], a: 2 },
+      { q: 'Why did Xiang Yu’s men go home?', c: ['Xiang Yu told them to.', 'They heard songs and missed home.', 'They won the fight.', 'They had too much food.'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago in China, there was a very strong leader.'],
@@ -254,6 +282,10 @@ export default {
       'If you were Liu Bei, would you go a third time?',
       'What did you try many times to get?',
     ],
+    quiz: [
+      { q: '“I need a wise person to help me.” What does ‘wise’ mean?', c: ['very strong', 'very old', 'smart and good at choosing', 'very rich'], a: 2 },
+      { q: 'What did Zhang Fei want to do when the teacher was napping?', c: ['wait quietly', 'wake him up', 'go home', 'bring him food'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago in China, there was a leader named Liu Bei.'],
       ['유비', 'I need a wise person to help me.'],
@@ -290,6 +322,10 @@ export default {
       'If you were the teacher, could you ask your student for help?',
       'What did you learn from a younger friend?',
     ],
+    quiz: [
+      { q: '“I do not understand this part.” What does ‘understand’ mean?', c: ['know what it means', 'read it out loud', 'write it again', 'throw it away'], a: 0 },
+      { q: 'What did Teacher Kong ask Li Mi to do?', c: ['go home early', 'buy blue paint', 'help him with a hard part', 'read more slowly'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago in China, a young man named Li Mi lived.'],
       ['해설', 'He learned from Teacher Kong.'],
@@ -324,6 +360,10 @@ export default {
       'If you were Han Xin, what would you say to Liu Bang?',
       'How can you thank someone who helped you?',
     ],
+    quiz: [
+      { q: '“Han Xin felt very lonely.” What does ‘lonely’ mean?', c: ['very busy', 'very rich', 'sad and alone', 'happy and proud'], a: 2 },
+      { q: 'What did Han Xin say happens to the hunting dog?', c: ['It becomes a king.', 'It is thrown away after the hunt.', 'It catches more rabbits.', 'It gets a big reward.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago in China, there was a great general, Han Xin.'],
       ['해설', 'He helped Liu Bang win many fights.'],
@@ -356,6 +396,10 @@ export default {
       'Was the story fun?',
       'If you were Han Xin, what would you say to the emperor?',
       'What are you good at? What is your friend good at?',
+    ],
+    quiz: [
+      { q: '“How many soldiers can that general lead?” What does ‘lead’ mean?', c: ['run away from', 'cook for', 'guide and be in charge of', 'count'], a: 2 },
+      { q: 'How many soldiers did Han Xin say he could lead?', c: ['about one thousand', 'about five thousand', 'about one hundred thousand', 'the more, the better'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago in China, there was an emperor named Liu Bang.'],
@@ -392,6 +436,10 @@ export default {
       'If you were General Zhao, would you go and look?',
       'When did seeing something change your mind?',
     ],
+    quiz: [
+      { q: '“The land is peaceful now.” What does ‘peaceful’ mean?', c: ['noisy and busy', 'dark and cold', 'full of fights', 'calm and safe'], a: 3 },
+      { q: 'What did General Zhao want to do before making a plan?', c: ['ask many people', 'read old books', 'go and see the land himself', 'send young soldiers'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago in China, there was an old general.'],
       ['해설', 'His name was Zhao. He was over seventy years old.'],
@@ -426,6 +474,10 @@ export default {
       'If you were Yin Hao, how would you feel?',
       'Who is your oldest friend? What do you play together?',
     ],
+    quiz: [
+      { q: '“I am tired of this.” What does ‘tired of’ mean?', c: ['excited about', 'bored with', 'afraid of', 'good at'], a: 1 },
+      { q: 'What did the two boys do when they grew up?', c: ['They tried to beat each other.', 'They rode real horses.', 'They moved far away.', 'They never met again.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago in China, two boys lived in the same town.'],
       ['해설', 'Their names were Huan Wen and Yin Hao.'],
@@ -459,6 +511,10 @@ export default {
       'Did you enjoy the story?',
       'If you were Bian Zhuangzi, would you wait?',
       'When did one thing bring you two good things?',
+    ],
+    quiz: [
+      { q: '“They hid behind the bushes.” What are ‘bushes’?', c: ['tall towers', 'big rocks', 'low, thick plants', 'deep holes'], a: 2 },
+      { q: 'How did Bian Zhuangzi catch both tigers?', c: ['He waited until they were tired.', 'He gave them a cow.', 'He set a big trap.', 'He chased them all day.'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago in China, there was a brave man.'],
@@ -495,6 +551,10 @@ export default {
       'If you were Little Carp, would you jump again?',
       'What big waterfall do you want to climb?',
     ],
+    quiz: [
+      { q: 'What is a ‘waterfall’?', c: ['a big quiet lake', 'a deep well', 'a fast boat', 'water falling from a high place'], a: 3 },
+      { q: 'Why did the student feel like he climbed Dragon Gate?', c: ['He met Li Ying.', 'He became a dragon.', 'He jumped up a waterfall.', 'He caught a carp.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago in China, a big river had a Dragon Gate.'],
       ['해설', 'There was a very tall waterfall. Splash, splash!'],
@@ -529,6 +589,10 @@ export default {
       'Was the story fun?',
       'If you were the friend, what would you say to the Worrier?',
       'What did you worry about that turned out okay?',
+    ],
+    quiz: [
+      { q: '“He worried about everything.” What does ‘worried’ mean?', c: ['felt very happy', 'felt sleepy', 'felt full', 'felt scared something bad would happen'], a: 3 },
+      { q: 'What did the friend say about the sun, the moon, and the stars?', c: ['They are made of air.', 'They are very far away.', 'They are full of dirt.', 'They will fall soon.'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago in China, a man lived in the land of Qi.'],
@@ -566,6 +630,10 @@ export default {
       'If you were the seller, what would you say to the kid?',
       'Did you ever hear words that did not make sense?',
     ],
+    quiz: [
+      { q: 'What is a ‘shield’?', c: ['a long sharp stick', 'a shiny coin', 'a market table', 'something you hold to stop attacks'], a: 3 },
+      { q: 'Why could the seller not answer the kid?', c: ['He was too tired.', 'His words did not match.', 'He did not hear the kid.', 'He was busy selling.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago in China, a man sold things at a market.'],
       ['해설', 'He sold spears and shields.'],
@@ -601,6 +669,10 @@ export default {
       'If you were Jia Dao, would you pick push or knock?',
       'When did you fix your writing or drawing to make it better?',
     ],
+    quiz: [
+      { q: 'What is a ‘donkey’?', c: ['a kind of bird', 'an animal like a small horse', 'a big cart', 'a short poem'], a: 1 },
+      { q: 'What could Jia Dao not choose between?', c: ['push or knock', 'moon or sun', 'donkey or horse', 'bird or monk'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago in China, there was a poet named Jia Dao.'],
       ['해설', 'He chose every word very carefully.'],
@@ -635,6 +707,10 @@ export default {
       'Did you like the story?',
       'If you were the king, would you believe the talk?',
       'Did you ever believe something that was not true?',
+    ],
+    quiz: [
+      { q: '“People started to whisper.” What does ‘whisper’ mean?', c: ['sing loudly', 'run away', 'talk very quietly', 'cry hard'], a: 2 },
+      { q: 'What did the king say if three men told him about a tiger?', c: ['He would laugh.', 'He may believe it.', 'He would go and fight it.', 'He would ask the prince.'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago in China, Pang Cong worked for a king.'],

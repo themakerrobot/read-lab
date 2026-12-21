@@ -9,6 +9,10 @@ export default {
       'If you were Slow, what would you say to Quick?',
       'When did you help a friend?',
     ],
+    quiz: [
+      { q: '“I will lie down and be still.” What does ‘still’ mean?', c: ['very loud', 'not moving at all', 'very fast', 'very angry'], a: 1 },
+      { q: 'What did Quick do when the bear came?', c: ['He climbed a tree alone.', 'He helped Slow climb.', 'He lay down on the ground.', 'He gave the bear honey.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Once upon a time, two friends went for a walk.'],
       ['해설', 'One was Quick. One was Slow.'],
@@ -43,6 +47,10 @@ export default {
       'If you were the Donkey, what would you do with the heavy bag?',
       'What hard job did you finish all the way?',
     ],
+    quiz: [
+      { q: '“He is doing it on purpose.” What does ‘on purpose’ mean?', c: ['because he wants to', 'by mistake', 'very slowly', 'with a friend'], a: 0 },
+      { q: 'Why did the bag get light the first time?', c: ['The man took some salt.', 'The bag had a hole.', 'The salt melted in the water.', 'The donkey ate the salt.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a man had a donkey.'],
       ['해설', 'Every day, the donkey carried a big bag of salt.'],
@@ -76,6 +84,10 @@ export default {
       'If you were the Donkey, how would you say sorry?',
       'What is great about you?',
     ],
+    quiz: [
+      { q: '“Then a clever fox came by.” What does ‘clever’ mean?', c: ['smart and quick to understand', 'very slow', 'very scary', 'very silly'], a: 0 },
+      { q: 'What did the donkey find in the grass?', c: ['a fox coat', 'a lion skin', 'a big bone', 'a lost rabbit'], a: 1 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there was a silly donkey.'],
       ['해설', 'One day, he found a lion skin in the grass.'],
@@ -107,6 +119,10 @@ export default {
       'Did you like the story?',
       'If you were the Ant, how would you help the Dove?',
       'When did a friend help you?',
+    ],
+    quiz: [
+      { q: '“The leaf floated to the land.” What does ‘floated’ mean?', c: ['sank to the bottom', 'stayed on top of the water', 'flew up high', 'broke into pieces'], a: 1 },
+      { q: 'How did the dove help the ant?', c: ['She pulled the ant out.', 'She bit the hunter.', 'She dropped a leaf into the water.', 'She gave the ant water.'], a: 2 },
     ],
     lines: [
       ['해설', 'Once upon a time, a little ant lived by a river.'],
@@ -141,6 +157,10 @@ export default {
       'If you were the Son, what would you do?',
       'What do you do when friends think differently from you?',
     ],
+    quiz: [
+      { q: '“They carried the donkey on a long pole.” What is a ‘pole’?', c: ['a long stick', 'a big rope', 'a little bridge', 'a heavy bag'], a: 0 },
+      { q: 'Where did the donkey fall into the river?', c: ['at the market', 'near their home', 'on a bridge', 'on a hill'], a: 2 },
+    ],
     lines: [
       ['해설', 'A father and his son went to the market.'],
       ['해설', 'They took their donkey to sell.'],
@@ -174,6 +194,10 @@ export default {
       'If you were the Goat, what would you ask first?',
       'Did you ever make a mistake because you were in a hurry?',
     ],
+    quiz: [
+      { q: '“The goat jumped in without thinking.” What does ‘without thinking’ mean?', c: ['after thinking for a long time', 'not stopping to think first', 'very slowly', 'with a friend'], a: 1 },
+      { q: 'Who helped the goat get out of the well?', c: ['the fox', 'a dog', 'a bird', 'a farmer'], a: 3 },
+    ],
     lines: [
       ['해설', 'One hot day, a fox was very thirsty.'],
       ['해설', 'He fell into a well. Splash!'],
@@ -206,6 +230,10 @@ export default {
       'Was the story fun?',
       'If you were the Little Goat, what trick would you use?',
       'What should you do when you are lost?',
+    ],
+    quiz: [
+      { q: 'What is a ‘flute’?', c: ['a kind of drum', 'a pipe you blow to make music', 'a big rock', 'a long rope'], a: 1 },
+      { q: 'What did the little goat ask the wolf to do?', c: ['Play music for her.', 'Take her home.', 'Dance with her.', 'Find her mom.'], a: 0 },
     ],
     lines: [
       ['해설', 'Once upon a time, there was a little goat.'],
@@ -241,6 +269,10 @@ export default {
       'If you were the Crow, what would you say to your friends?',
       'What do you like about yourself?',
     ],
+    quiz: [
+      { q: 'What are ‘peacocks’?', c: ['small black birds', 'birds with very pretty tails', 'big fish', 'little bugs'], a: 1 },
+      { q: 'What did the crow’s friends say about his black feathers?', c: ['They are too dark.', 'They are too short.', 'They look like a peacock’s.', 'They shine in the sun.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there was a black crow.'],
       ['까마귀', 'My feathers are all black. I do not like them.'],
@@ -271,6 +303,10 @@ export default {
       'Was the story fun?',
       'If you were a Frog, what would you ask for?',
       'What are you thankful for today?',
+    ],
+    quiz: [
+      { q: 'What is a ‘log’?', c: ['a big rock', 'a big piece of a tree', 'a tall bird', 'a deep pond'], a: 1 },
+      { q: 'Why did the frogs ask for a new king?', c: ['The first king did not talk.', 'The first king chased them.', 'The first king ate their food.', 'The first king sang too loudly.'], a: 0 },
     ],
     lines: [
       ['해설', 'Once upon a time, many frogs lived in a pond.'],
@@ -304,6 +340,10 @@ export default {
       'If you were the Mosquito, what would you do after you won?',
       'How do you feel when you do something well?',
     ],
+    quiz: [
+      { q: 'What does ‘itchy’ mean?', c: ['wanting to scratch your skin', 'very sleepy', 'very cold', 'very hungry'], a: 0 },
+      { q: 'Why did the mosquito fly into the web?', c: ['The spider called him.', 'The lion pushed him.', 'He wanted to sleep.', 'He did not look where he was going.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there was a big lion.'],
       ['사자', 'Roar! I am the king! Everyone is scared of me!'],
@@ -336,6 +376,10 @@ export default {
       'If you were the Crane, what would you say to the Wolf?',
       'How do you say thank you to someone who helps you?',
     ],
+    quiz: [
+      { q: 'What is your ‘throat’?', c: ['the inside of your neck', 'the top of your head', 'the end of your tail', 'the bottom of your foot'], a: 0 },
+      { q: 'Why did the squirrel send the wolf to the crane?', c: ['The squirrel was scared of bones.', 'The crane was a doctor.', 'The squirrel’s hands were too short.', 'The squirrel was too busy.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there was a hungry wolf.'],
       ['해설', 'The wolf ate very fast. Gulp, gulp!'],
@@ -366,6 +410,10 @@ export default {
       'Did you like the story?',
       'If you were the Bat, which side would you choose?',
       'What do you do when your friends fight?',
+    ],
+    quiz: [
+      { q: '“We cannot trust you, Bat.” What does ‘trust’ mean?', c: ['run away from someone', 'believe someone is honest', 'fight with someone', 'hide from someone'], a: 1 },
+      { q: 'Why did the bat keep changing sides?', c: ['He liked to fly.', 'The eagle told him to.', 'He was looking for his cave.', 'He wanted to be on the winning side.'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, the birds and the animals had a fight.'],
@@ -401,6 +449,10 @@ export default {
       'If you were the Rooster, what would you do with the jewel?',
       'What is more special to you than a jewel?',
     ],
+    quiz: [
+      { q: '“He pecked it.” What does ‘pecked’ mean?', c: ['kicked it with his foot', 'washed it in water', 'hit it with his beak', 'hid it under dirt'], a: 2 },
+      { q: 'Who had lost the jewel?', c: ['a girl', 'the hen', 'the chicks', 'a farmer'], a: 0 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a rooster lived on a farm.'],
       ['수탉', 'Cock-a-doodle-doo! Good morning!'],
@@ -431,6 +483,10 @@ export default {
       'Did you enjoy the story?',
       'If you were the Tortoise, would you listen to the Eagle?',
       'What are you good at?',
+    ],
+    quiz: [
+      { q: '“That is your special skill.” What is a ‘skill’?', c: ['something you are scared of', 'something you eat', 'something you wear', 'something you are good at'], a: 3 },
+      { q: 'What can the tortoise do very well?', c: ['swim', 'fly', 'run', 'climb'], a: 0 },
     ],
     lines: [
       ['해설', 'Once upon a time, a tortoise lived by a pond.'],
@@ -463,6 +519,10 @@ export default {
       'Was the story funny?',
       'If you were the Boy, how many nuts would you take?',
       'When did wanting too much get you in trouble?',
+    ],
+    quiz: [
+      { q: '“He took a big handful.” What is a ‘handful’?', c: ['one tiny nut', 'a big jar', 'a kitchen shelf', 'as much as a hand can hold'], a: 3 },
+      { q: 'What did Mom say would happen if he held them all?', c: ['He would get more.', 'He would get none.', 'The jar would break.', 'He would get sick.'], a: 1 },
     ],
     lines: [
       ['해설', 'Once upon a time, a boy lived with his mom.'],
@@ -497,6 +557,10 @@ export default {
       'If you were the Oak, what would you do in the wind?',
       'When did you let a friend go first?',
     ],
+    quiz: [
+      { q: 'What does ‘bend’ mean?', c: ['stand up tall', 'break into pieces', 'curve down low', 'grow very big'], a: 2 },
+      { q: 'What happened to the oak in the big wind?', c: ['It bent low.', 'It fell into the river.', 'It danced with the reeds.', 'Its big branches broke.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a big oak tree stood by a river.'],
       ['해설', 'Little reeds grew near the oak.'],
@@ -528,6 +592,10 @@ export default {
       'Was the story fun?',
       'If you were the Wolf, where would you live?',
       'How do you feel when you can play freely?',
+    ],
+    quiz: [
+      { q: '“I will stay free in the forest.” What does ‘free’ mean?', c: ['tied to a rope', 'very hungry', 'able to go where you want', 'very fat'], a: 2 },
+      { q: 'What did the wolf see on the dog’s neck?', c: ['a shiny bell', 'a mark from a rope', 'a cut from a fight', 'a bit of food'], a: 1 },
     ],
     lines: [
       ['해설', 'Once upon a time, there was a thin wolf.'],
@@ -562,6 +630,10 @@ export default {
       'If you were Baby Crab, what would you say to Mom?',
       'How can you show a friend the right way?',
     ],
+    quiz: [
+      { q: '“Walk straight!” What does ‘straight’ mean here?', c: ['to the side', 'around in a circle', 'up and down', 'forward, not to the side'], a: 3 },
+      { q: 'Where did Mom Crab and Baby Crab race to?', c: ['to the sea', 'to a tree', 'to the rock', 'to their house'], a: 2 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there were two crabs.'],
       ['해설', 'Mom Crab and Baby Crab lived on a beach.'],
@@ -593,6 +665,10 @@ export default {
       'Was the story funny?',
       'If you were the Fox, what would you do with the food?',
       'Did you ever eat too much?',
+    ],
+    quiz: [
+      { q: '“He was stuck!” What does ‘stuck’ mean?', c: ['very fast', 'not able to get out', 'fast asleep', 'very happy'], a: 1 },
+      { q: 'How did the fox get out at last?', c: ['He waited until he was thin.', 'The squirrel pulled him.', 'He broke the tree.', 'A woodcutter helped him.'], a: 0 },
     ],
     lines: [
       ['해설', 'Once upon a time, there was a hungry fox.'],
@@ -627,6 +703,10 @@ export default {
       'If you were the Girl, what would you buy with the money?',
       'Did you ever make a mistake because you were daydreaming?',
     ],
+    quiz: [
+      { q: '“She put the milk pail on her head.” What is a ‘pail’?', c: ['a bucket', 'a dress', 'an egg', 'a hat'], a: 0 },
+      { q: 'In her dream, what would the eggs become?', c: ['fresh milk', 'a new dress', 'a cow', 'baby chicks'], a: 3 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there was a girl on a farm.'],
       ['엄마', 'Please take this milk to the market.'],
@@ -658,6 +738,10 @@ export default {
       'Was the story fun?',
       'If you were the Lion, what would you say to the Boar?',
       'Did you ever fight with a friend about going first?',
+    ],
+    quiz: [
+      { q: 'What is a ‘boar’?', c: ['a big bird', 'a wild pig', 'a small cat', 'a young lion'], a: 1 },
+      { q: 'Why did the lion say he should drink first?', c: ['He was here first.', 'He was the thirstiest.', 'He was the smallest.', 'He was the king.'], a: 3 },
     ],
     lines: [
       ['해설', 'One hot summer day, everyone was very thirsty.'],
@@ -692,6 +776,10 @@ export default {
       'If you were the White Goat, what would you do on the bridge?',
       'When did you feel good after taking turns?',
     ],
+    quiz: [
+      { q: '“There was a very narrow bridge.” What does ‘narrow’ mean?', c: ['very long', 'very high', 'very old', 'not wide'], a: 3 },
+      { q: 'What happened when the goats pushed with their horns?', c: ['They both fell into the river.', 'The white goat went first.', 'The bridge broke in two.', 'The black goat went home.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there was a very narrow bridge.'],
       ['해설', 'Under the bridge, a river went splash, splash.'],
@@ -723,6 +811,10 @@ export default {
       'Was the story interesting?',
       'If you were the Old Man, how would you use the gold?',
       'Do you have something you keep but never use?',
+    ],
+    quiz: [
+      { q: '“I have a lump of gold!” What is a ‘lump’?', c: ['a small coin', 'a long chain', 'a thin ring', 'a solid piece'], a: 3 },
+      { q: 'What did the old man do with his gold every day?', c: ['He spent some of it.', 'He dug it up and looked at it.', 'He gave it to his neighbor.', 'He washed it in the river.'], a: 1 },
     ],
     lines: [
       ['해설', 'Once upon a time, there was a greedy old man.'],
@@ -756,6 +848,10 @@ export default {
       'If you were the Horse, would you help the Donkey?',
       'When did you share hard work with a friend?',
     ],
+    quiz: [
+      { q: '“A man went on a long trip.” What is a ‘trip’?', c: ['a heavy bag', 'a journey to a place', 'a steep hill', 'a short rest'], a: 1 },
+      { q: 'What did the horse say when the donkey first asked for help?', c: ['No! They are your bags.', 'Yes, I will help you.', 'Let us rest first.', 'Ask the man.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a man went on a long trip.'],
       ['해설', 'He took a horse and a donkey.'],
@@ -787,6 +883,10 @@ export default {
       'Was the story fun?',
       'If you were the Deer, would you like your horns or your legs?',
       'What part of your body are you thankful for?',
+    ],
+    quiz: [
+      { q: 'What are ‘horns’?', c: ['long thin legs', 'hard things that grow on a head', 'a short tail', 'soft fur'], a: 1 },
+      { q: 'What saved the deer from the dogs?', c: ['his pretty horns', 'the rabbit', 'his fast legs', 'a big tree'], a: 2 },
     ],
     lines: [
       ['해설', 'Once upon a time, a deer lived in the forest.'],

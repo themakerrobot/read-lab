@@ -9,6 +9,10 @@ export default {
       'Quasimodo, still in his paper crown, kneels before Frollo. What does this show about the two of them?',
       'How are people still laughed at today for looking different from others?',
     ],
+    quiz: [
+      { q: '“The strangest grimace wins!” What does ‘grimace’ mean?', c: ['a loud and happy song', 'a paper crown for a king', 'a twisted, ugly expression on the face', 'a short speech on a stage'], a: 2 },
+      { q: 'Why did the crowd stop watching Gringoire’s play?', c: ['The actors forgot all their lines.', 'They began choosing a Pope of Fools.', 'Frollo ordered the play to stop.', 'The guests from Flanders left the hall.'], a: 1 },
+    ],
     lines: [
       ['해설', 'On January 6, 1482, Paris was busy from early morning.'],
       ['해설', 'It was Epiphany and the Feast of Fools, the one day a year when anyone could act silly.'],
@@ -49,6 +53,10 @@ export default {
       'Why did people look at the same girl with wonder, suspicion, and hatred?',
       'Phoebus’s name stays in Esmeralda’s heart. What does this scene show about her?',
       'If someone saves you from danger, can you be sure that person is good?',
+    ],
+    quiz: [
+      { q: '“From a small barred window, a hoarse voice rang out.” What does ‘hoarse’ mean?', c: ['rough and harsh-sounding', 'soft and sweet', 'very quiet and calm', 'high and musical'], a: 0 },
+      { q: 'Who stopped the men who grabbed Esmeralda in the alley?', c: ['Gringoire and his actors', 'Clopin and the beggars', 'Captain Phoebus and the king’s archers', 'Gudule from the Rat Hole'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Quasimodo became Pope of Fools, and Gringoire saw a girl in the square.'],
@@ -91,6 +99,10 @@ export default {
       'Esmeralda saved Gringoire though she did not love him. What does that choice show about her?',
       'How should we view people pushed out of society who make their own rules?',
     ],
+    quiz: [
+      { q: '“But he wobbled, and all the bells rang at once.” What does ‘wobbled’ mean?', c: ['jumped high into the air', 'stood perfectly still', 'ran away very fast', 'moved unsteadily from side to side'], a: 3 },
+      { q: 'How was Gringoire saved from the gallows?', c: ['Esmeralda agreed to take him as her husband.', 'He passed the test with the bells.', 'Clopin enjoyed his play very much.', 'Phoebus and his archers rescued him.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Captain Phoebus saved Esmeralda from danger.'],
       ['해설', 'Lost, Gringoire followed a group of limping and blind beggars.'],
@@ -132,6 +144,10 @@ export default {
       'Why did the writer make the trial of a deaf judge and a deaf prisoner so comic?',
       'How can an unfair trial change a person’s whole life?',
     ],
+    quiz: [
+      { q: '“Frollo had lost his parents to the plague.” What does ‘plague’ mean?', c: ['a terrible war between two kings', 'a deadly disease that spreads quickly', 'a great fire in the city', 'a long cold winter'], a: 1 },
+      { q: 'Where did young Frollo find the child Quasimodo?', c: ['in the Court of Miracles', 'beside a bonfire in the Place de Grève', 'at the top of the bell tower', 'on the foundling bed outside Notre-Dame'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Gringoire married Esmeralda in the Court of Miracles with a broken jug.'],
       ['해설', 'Now the story goes back fifteen years.'],
@@ -171,6 +187,10 @@ export default {
       'Why did one sip of water mean so much to Quasimodo?',
       'The writer puts Frollo, who turned away, beside Esmeralda, who gave water. What does this say?',
       'When a group mocks one person, what does it take to act differently?',
+    ],
+    quiz: [
+      { q: '“He thought the girl had come for revenge.” What does ‘revenge’ mean?', c: ['thanking someone for their help', 'asking someone for money', 'saying sorry for a mistake', 'hurting someone because they hurt you'], a: 3 },
+      { q: 'What did Frollo do when his eyes met Quasimodo’s on the pillory?', c: ['He told the executioner to untie him.', 'He climbed up and gave him water.', 'He lowered his head and hurried away.', 'He shouted at the crowd to stop.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, the judge who could not hear sentenced Quasimodo to the pillory and the whip.'],
@@ -212,6 +232,10 @@ export default {
       'Esmeralda, Phoebus, and Frollo each felt something about the same name. How were their feelings different?',
       'How did you read the scene where a few letters spelled by a goat shook several lives?',
       'Why do weak people get blamed instead of the real culprit, and how can we stop it?',
+    ],
+    quiz: [
+      { q: '“Fleur-de-Lys fainted on the spot.” What does ‘fainted’ mean?', c: ['laughed very loudly', 'suddenly lost consciousness and fell', 'ran out of the room', 'began to cry quietly'], a: 1 },
+      { q: 'Why did Fleur-de-Lys faint when Djali did a trick?', c: ['The goat spelled out the name Phoebus.', 'The goat knocked over a lamp.', 'The goat tapped the drum seven times.', 'The goat ran out the window.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Esmeralda gave water to Quasimodo on the pillory.'],
@@ -255,6 +279,10 @@ export default {
       'Frollo calls it love but wants to trap her. What seems most dangerous in his words?',
       'Like Phoebus, who knew the truth but kept quiet, can silence also be a wrong?',
     ],
+    quiz: [
+      { q: '“Holding his lamp, Frollo staggered out of the prison.” What does ‘staggered’ mean?', c: ['marched out proudly', 'walked unsteadily, almost falling', 'ran out laughing', 'crawled out on his knees'], a: 1 },
+      { q: 'Why did Phoebus never say a word in court?', c: ['He feared the rumor would hurt his career.', 'His wound was too serious to travel.', 'Frollo had locked him away.', 'He truly believed Esmeralda was a witch.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Frollo stabbed Phoebus and escaped, and Esmeralda was arrested instead.'],
       ['해설', 'About a month later, a trial was held in a dim hall of the Palace of Justice.'],
@@ -295,6 +323,10 @@ export default {
       'Whom do the glass vase and the clay pot stand for, and what was Hugo trying to say?',
       'Quasimodo said he could not find Phoebus. What feeling was behind that lie?',
       'Do I judge people more by their looks or by their hearts?',
+    ],
+    quiz: [
+      { q: '“The water had leaked out, and the flowers had wilted.” What does ‘wilted’ mean?', c: ['became weak and drooping', 'grew taller and brighter', 'smelled very sweet', 'turned into seeds'], a: 0 },
+      { q: 'What did Quasimodo tell Esmeralda after Phoebus sneered at him?', c: ['He said Phoebus would come soon.', 'He said Phoebus had died.', 'He said Frollo had stopped him.', 'He said he could not find the man.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Esmeralda was sentenced to death and refused Frollo when he came to her cell.'],
@@ -338,6 +370,10 @@ export default {
       'Gringoire left carrying only the goat. What kind of person does this show him to be?',
       'What do people need between them to avoid fighting because of misunderstanding?',
     ],
+    quiz: [
+      { q: '“Quasimodo grabbed the intruder and dragged him out.” What does ‘intruder’ mean?', c: ['someone who enters a place without permission', 'someone who guards a door', 'someone who rings church bells', 'someone who brings food'], a: 0 },
+      { q: 'Why did Quasimodo fight against the beggars?', c: ['Frollo ordered him to stop them.', 'He wanted a reward from the king.', 'Clopin had once hurt him.', 'He thought they had come to drag her out.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Quasimodo hid Esmeralda in the cathedral and quietly took care of her.'],
       ['해설', 'Frollo knew she was there, and he could not sleep again.'],
@@ -379,6 +415,10 @@ export default {
       'A mother who cursed and a daughter who was cursed finally recognized each other. What does this scene teach?',
       'How does the final scene of the two skeletons make us remember Quasimodo’s love?',
       'Why did Hugo write about an old cathedral and outcasts together? Think about it in today’s society.',
+    ],
+    quiz: [
+      { q: '“Frollo made Gudule, the recluse, hold her arm.” What does ‘recluse’ mean?', c: ['a person who lives alone, away from others', 'a soldier who guards the gate', 'a woman who sells flowers', 'a judge in a high court'], a: 0 },
+      { q: 'How did Gudule learn that Esmeralda was her daughter?', c: ['She recognized Esmeralda’s baby face.', 'Gringoire told her the truth.', 'Djali spelled the name Agnès.', 'The shoe in Esmeralda’s pouch matched hers.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Gringoire left with only the goat, and Esmeralda was left with the hooded man.'],

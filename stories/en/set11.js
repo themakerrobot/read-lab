@@ -9,6 +9,10 @@ export default {
       'If you were the beetle, how would you feel when the ball rolled away?',
       'What is the most amazing bug you have seen?',
     ],
+    quiz: [
+      { q: 'He lay down with a magnifying glass. What is a ‘magnifying glass’?', c: ['a cup for water', 'a window', 'a mirror', 'a glass that makes things look bigger'], a: 3 },
+      { q: 'What do mother beetles put in a pear-shaped ball?', c: ['a seed', 'an egg', 'a leaf', 'a stone'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, Mr. Fabre lived in a small town in France.'],
       ['해설', 'Mr. Fabre loved bugs very much.'],
@@ -42,6 +46,10 @@ export default {
       'Were you surprised by the true story?',
       'If you were the Cicada, would you share the sweet water?',
       'Have you heard a cicada in summer? What did it sound like?',
+    ],
+    quiz: [
+      { q: '“Then thirsty ants came.” What does ‘thirsty’ mean?', c: ['wanting to sleep', 'very angry', 'wanting to drink', 'very tiny'], a: 2 },
+      { q: 'Where do baby cicadas live for years?', c: ['in the tree leaves', 'in the water', 'in ant homes', 'under the ground'], a: 3 },
     ],
     lines: [
       ['해설', 'It was a hot summer day. The cicadas were singing.'],
@@ -77,6 +85,10 @@ export default {
       'If you were the wasp, what room would you make for your baby?',
       'What can you do that nobody taught you?',
     ],
+    quiz: [
+      { q: '“That bee has a very thin waist!” What is a ‘waist’?', c: ['the middle part of the body', 'the top of the head', 'the end of a leg', 'the wings'], a: 0 },
+      { q: 'What did the wasp bring back for her baby?', c: ['a small stone', 'sweet water', 'a fat caterpillar', 'a little ant'], a: 2 },
+    ],
     lines: [
       ['해설', 'One sunny day, Mr. Fabre and his son Paul went to the sand.'],
       ['폴', 'Dad, look! That bee has a very thin waist!'],
@@ -110,6 +122,10 @@ export default {
       'Did you like the glowworm story?',
       'If you were a glowworm, who would you send your light to?',
       'Have you seen something shining at night?',
+    ],
+    quiz: [
+      { q: '“The eggs glow a little too!” What does ‘glow’ mean?', c: ['make a loud noise', 'move very fast', 'get very cold', 'give off soft light'], a: 3 },
+      { q: 'What does the glowworm’s light tell others?', c: ['I am here!', 'Go away!', 'I am hungry!', 'It is morning!'], a: 0 },
     ],
     lines: [
       ['해설', 'On a summer night, little green lights shone in the grass.'],
@@ -145,6 +161,10 @@ export default {
       'If you were Rag, where would you hide from the fox?',
       'What useful thing did your mom or dad teach you?',
     ],
+    quiz: [
+      { q: '“When I stamp my foot, it means danger.” What does ‘stamp’ mean?', c: ['lick your foot', 'hit the ground hard with your foot', 'hide your foot', 'wash your foot'], a: 1 },
+      { q: 'Where did Rag jump when the fox came?', c: ['into the river', 'into a hole', 'up a tree', 'into the bramble bush'], a: 3 },
+    ],
     lines: [
       ['해설', 'A rabbit family lived in the grass by a swamp.'],
       ['해설', 'Mother Molly and little Raggylug lived there.'],
@@ -179,6 +199,10 @@ export default {
       'How did you like the story of Wahb?',
       'If you were Wahb, how would you feel all alone?',
       'Where do you like to rest when you feel sad?',
+    ],
+    quiz: [
+      { q: '“Wahb was always alone. He was lonely.” What does ‘lonely’ mean?', c: ['sad because you are alone', 'very hungry', 'very strong', 'very sleepy'], a: 0 },
+      { q: 'How did the young bear make marks higher than Wahb’s?', c: ['He climbed the tree.', 'He jumped very high.', 'He used a long stick.', 'He stood on a rock.'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, a baby grizzly bear named Wahb lived on a mountain.'],
@@ -216,6 +240,10 @@ export default {
       'If you were Simcheong, what would you do for your father?',
       'What would you like to do for your family?',
     ],
+    quiz: [
+      { q: '“Her father fell into a stream.” What is a ‘stream’?', c: ['a small river', 'a deep hole', 'a big rock', 'a busy road'], a: 0 },
+      { q: 'What did Simcheong ask for when she was the queen?', c: ['a big new ship', 'a party for all the blind people', 'three bags of gold', 'a trip to the sea'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, a blind man lived with his daughter, Simcheong.'],
       ['해설', 'Simcheong was kind. She loved her father very much.'],
@@ -251,6 +279,10 @@ export default {
       'Did you like the story of Hong Gildong?',
       'If you were Gildong, how would you feel?',
       'If a friend is treated unfairly, how can you help?',
+    ],
+    quiz: [
+      { q: '“A greedy officer took all our rice!” What does ‘greedy’ mean?', c: ['wanting too much for yourself', 'very kind and giving', 'very tired', 'very scared'], a: 0 },
+      { q: 'Where did Gildong make a new country?', c: ['in the mountains', 'in the palace', 'on an island', 'in a big city'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, a boy named Hong Gildong lived in Korea.'],
@@ -288,6 +320,10 @@ export default {
       'If you were Woochi, how would you feel when you lost?',
       'Have you used something you are good at to help a friend?',
     ],
+    quiz: [
+      { q: '“Do not show off your magic.” What does ‘show off’ mean?', c: ['hide what you can do', 'forget what you learned', 'brag about what you can do', 'share with your friends'], a: 2 },
+      { q: 'How did Woochi get away from the King?', c: ['He rode a painted donkey into a picture.', 'He flew away on a hawk.', 'He hid in a bag of rice.', 'He ran into the sea.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, a young man named Jeon Woochi lived in Korea.'],
       ['해설', 'Woochi found a magic bead and learned magic.'],
@@ -323,6 +359,10 @@ export default {
       'Did you like the story of Lady Park?',
       'If you were Lady Park, what would you do?',
       'Have you found something good in a friend, not just their looks?',
+    ],
+    quiz: [
+      { q: '“Do not judge people by their looks.” What does ‘judge’ mean here?', c: ['help someone', 'decide what someone is like', 'pay someone', 'draw someone'], a: 1 },
+      { q: 'What did Lady Park give Sibaek for his big test?', c: ['a new brush', 'a lucky stone', 'a bag of rice', 'a jar of water for his ink'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, a young man named Sibaek married Lady Park.'],

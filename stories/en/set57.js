@@ -9,6 +9,10 @@ export default {
       'If you were Darwin, what would you ask about the giant tortoises?',
       'What do you like to collect or watch closely?',
     ],
+    quiz: [
+      { q: '“The beetle squirted a hot, bitter liquid.” What does ‘squirted’ mean?', c: ['shot out liquid fast', 'bit very hard', 'flew away', 'sang loudly'], a: 0 },
+      { q: 'What did Darwin do when both hands were full?', c: ['He dropped all the beetles.', 'He called a friend.', 'He put a beetle in his mouth.', 'He used his hat.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In 1809, Charles Darwin was born in England.'],
       ['해설', 'As a boy, he loved to collect shells and stones.'],
@@ -44,6 +48,10 @@ export default {
       'Did you enjoy the story of little Mozart?',
       'If you were Wolfgang, what song would you think of in the coach?',
       'What song or sound makes you happy?',
+    ],
+    quiz: [
+      { q: '“The coach bumped along the rough roads.” What does ‘rough’ mean?', c: ['very wide', 'very wet', 'not smooth, with many bumps', 'very short'], a: 2 },
+      { q: 'What could Wolfgang do even with the keys covered?', c: ['read a book', 'play music', 'write a letter', 'paint a picture'], a: 1 },
     ],
     lines: [
       ['해설', 'In 1756, Wolfgang Mozart was born in Salzburg.'],
@@ -81,6 +89,10 @@ export default {
       'If you were Galileo, how would you feel about the moons of Jupiter?',
       'What do you wonder about the night sky?',
     ],
+    quiz: [
+      { q: '“A lamp on the ceiling swung back and forth.” What does ‘swung’ mean?', c: ['moved from side to side', 'fell down', 'turned off', 'got very hot'], a: 0 },
+      { q: 'What did Galileo see near Jupiter in 1610?', c: ['a big ring', 'two suns', 'mountains and valleys', 'four little stars'], a: 3 },
+    ],
     lines: [
       ['해설', 'In 1564, Galileo Galilei was born in Pisa, Italy.'],
       ['해설', 'A story says young Galileo once sat in a big church.'],
@@ -116,6 +128,10 @@ export default {
       'What did you think of the story of Albert Schweitzer?',
       'If you were Albert, how would you feel in the henhouse clinic?',
       'Have you ever cared for a small living thing?',
+    ],
+    quiz: [
+      { q: '“He fixed up an old henhouse.” What is a ‘henhouse’?', c: ['a big church', 'a river boat', 'a school room', 'a little house for chickens'], a: 3 },
+      { q: 'Why did Schweitzer give organ concerts?', c: ['to become famous', 'to teach children music', 'to raise money for the hospital', 'to win a prize'], a: 2 },
     ],
     lines: [
       ['해설', 'In 1875, Albert Schweitzer was born in Alsace, now part of France.'],
@@ -153,6 +169,10 @@ export default {
       'If you were Fabre, which insect would you watch first?',
       'Which insect near your home do you wonder about?',
     ],
+    quiz: [
+      { q: '“The yard was rocky and full of weeds.” What are ‘weeds’?', c: ['big rocks', 'small bugs', 'tall trees', 'wild plants growing where not wanted'], a: 3 },
+      { q: 'What did little Fabre learn when he closed his eyes?', c: ['He sees with his mouth.', 'The sun went away.', 'He sees with his eyes.', 'He was very sleepy.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In 1823, Jean-Henri Fabre was born in a village in southern France.'],
       ['해설', 'His family was poor. He lived with his grandparents for a while.'],
@@ -188,6 +208,10 @@ export default {
       'What did you think of the story of Ahn Jung-geun?',
       'If you were Ahn, what would you teach your students?',
       'What can you do to get along with your neighbors?',
+    ],
+    quiz: [
+      { q: '“Could you write some calligraphy for me?” What is ‘calligraphy’?', c: ['a long letter', 'a short song', 'beautiful writing done with a brush', 'a map of a city'], a: 2 },
+      { q: 'What did Ahn build with his own money?', c: ['a school', 'a ship', 'a prison', 'a train station'], a: 0 },
     ],
     lines: [
       ['해설', 'In 1879, Ahn Jung-geun was born in Haeju, Korea.'],
@@ -225,6 +249,10 @@ export default {
       'If you were Gwan-sun, what would you say to the villagers?',
       'Have you ever been brave for something right?',
     ],
+    quiz: [
+      { q: '“She secretly made Korean flags.” What does ‘secretly’ mean?', c: ['very loudly', 'very quickly', 'without others knowing', 'with many friends'], a: 2 },
+      { q: 'What does Manse mean?', c: ['long live Korea', 'good morning', 'thank you', 'goodbye'], a: 0 },
+    ],
     lines: [
       ['해설', 'In 1902, Yu Gwan-sun was born in a village in Cheonan, Korea.'],
       ['해설', 'In 1910, Japan took over Korea.'],
@@ -260,6 +288,10 @@ export default {
       'Did you enjoy the story of Jeong Yak-yong?',
       'If you were Jeong, what would you write to your sons?',
       'How can you make a heavy job easier?',
+    ],
+    quiz: [
+      { q: '“With many pulleys together, we can lift big stones.” What are ‘pulleys’?', c: ['big stones for walls', 'books about machines', 'strong workers', 'wheels with ropes that help lift things'], a: 3 },
+      { q: 'What did Jeong tell his sons in his letters?', c: ['to come and live in Gangjin', 'to build a new fortress', 'to read even harder in hard times', 'to stop studying for a while'], a: 2 },
     ],
     lines: [
       ['해설', 'In 1762, Jeong Yak-yong was born in today’s Namyangju, Korea.'],
@@ -297,6 +329,10 @@ export default {
       'If you were Bang, what story would you tell children?',
       'What do you most enjoy doing on Children’s Day?',
     ],
+    quiz: [
+      { q: '“Bang was a wonderful storyteller.” What is a ‘storyteller’?', c: ['a person who sells books', 'a person who sings songs', 'a person who tells stories', 'a person who paints pictures'], a: 2 },
+      { q: 'On what day is Children’s Day now?', c: ['May 1', 'March 1', 'April 1', 'May 5'], a: 3 },
+    ],
     lines: [
       ['해설', 'In 1899, Bang Jeong-hwan was born in Seoul.'],
       ['해설', 'Back then, many adults did not treat children kindly.'],
@@ -332,6 +368,10 @@ export default {
       'What did you think of the story of Ju Si-gyeong?',
       'If you were Ju, what books would you carry in your bundle?',
       'What is your favorite Korean word?',
+    ],
+    quiz: [
+      { q: '“Bottari means bundle.” What is a ‘bundle’?', c: ['a big wooden box', 'things wrapped together in cloth', 'a heavy bag of rice', 'a long letter'], a: 1 },
+      { q: 'What did Ju’s students work on after he passed away?', c: ['a big map of Korea', 'a newspaper for kids', 'a new school song', 'spelling rules and a dictionary'], a: 3 },
     ],
     lines: [
       ['해설', 'In 1876, Ju Si-gyeong was born in a village in Hwanghae Province.'],

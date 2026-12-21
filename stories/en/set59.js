@@ -9,6 +9,10 @@ export default {
       'If you were Jungwoo, who would you show your rainbow to?',
       'Have you ever seen a rainbow? Where was it?',
     ],
+    quiz: [
+      { q: '“Light bends in water drops.” What does ‘bends’ mean?', c: ['turns a little', 'stops moving', 'gets hot', 'goes dark'], a: 0 },
+      { q: 'What two things does a rainbow need?', c: ['wind and clouds', 'snow and ice', 'sunlight and water drops', 'the moon and stars'], a: 2 },
+    ],
     lines: [
       ['해설', 'The rain stopped. Jungwoo looked out the window.'],
       ['정우', 'Mom, look! There is a big rainbow!'],
@@ -43,6 +47,10 @@ export default {
       'If you were Jungwoo, what would you ask about the cold cup?',
       'What do you like to do on rainy days?',
     ],
+    quiz: [
+      { q: '“After the rain, the puddle was gone.” What is a ‘puddle’?', c: ['a big white cloud', 'a cup of ice water', 'a wet shirt', 'a small pool of water on the ground'], a: 3 },
+      { q: 'When do the drops in a cloud fall down as rain?', c: ['when the sun goes down', 'when they get big and heavy', 'when the wind stops', 'when the cloud gets warm'], a: 1 },
+    ],
     lines: [
       ['해설', 'After the rain, the puddle was gone.'],
       ['정우', 'Grandma, where did the puddle go?'],
@@ -76,6 +84,10 @@ export default {
       'How was the story about lightning and thunder?',
       'If you were Jungwoo, how would you feel counting numbers?',
       'Where should you be when there is lightning?',
+    ],
+    quiz: [
+      { q: '“Lightning is like a giant spark.” What is a ‘spark’?', c: ['a big drop of rain', 'a tiny flash of light', 'a soft cloud', 'a loud drum'], a: 1 },
+      { q: 'What does a big number mean when you count after the flash?', c: ['The lightning is close.', 'The rain will stop.', 'The lightning is far.', 'The cloud is small.'], a: 2 },
     ],
     lines: [
       ['해설', 'One summer night, the window flashed bright.'],
@@ -113,6 +125,10 @@ export default {
       'If you were Jungwoo, what would you find out with a ribbon?',
       'What did you see on a very windy day?',
     ],
+    quiz: [
+      { q: '“The wind is playful today.” What does ‘playful’ mean?', c: ['very sleepy', 'very sad', 'liking to play and joke', 'very quiet'], a: 2 },
+      { q: 'What happens to cold air?', c: ['It goes up.', 'It goes down.', 'It turns into sand.', 'It turns warm right away.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Jungwoo was at the beach. Whoosh! His hat flew away.'],
       ['정우', 'Uncle, the wind took my hat!'],
@@ -146,6 +162,10 @@ export default {
       'Was the magnet story fun?',
       'If you were Jungwoo, what would you test with a magnet?',
       'Where do we use magnets at home?',
+    ],
+    quiz: [
+      { q: '“N and N push away. They are so stubborn!” What does ‘stubborn’ mean?', c: ['very kind', 'not willing to change', 'very tiny', 'very fast'], a: 1 },
+      { q: 'What happened when Jungwoo tried the shiny can?', c: ['It did not stick.', 'It stuck right away.', 'It pushed the magnet away.', 'It made a loud click.'], a: 0 },
     ],
     lines: [
       ['해설', 'In science class, the teacher held up a magnet.'],
@@ -181,6 +201,10 @@ export default {
       'If you were Jungwoo, what animal would you make?',
       'When was your shadow the longest?',
     ],
+    quiz: [
+      { q: '“It was a rainy evening. Jungwoo was bored.” What does ‘bored’ mean?', c: ['very scared', 'very hungry', 'having nothing fun to do', 'very tired'], a: 2 },
+      { q: 'When is a shadow short?', c: ['in the morning', 'at noon', 'in the evening', 'on a rainy night'], a: 1 },
+    ],
     lines: [
       ['해설', 'It was a rainy evening. Jungwoo was bored.'],
       ['아빠', 'Let’s turn off the light and play with shadows!'],
@@ -214,6 +238,10 @@ export default {
       'How was the story about sound?',
       'If you were Jungwoo, who would you talk to on a cup phone?',
       'What sound do you like best?',
+    ],
+    quiz: [
+      { q: '“The lid is shaking! It tickles!” What does ‘tickles’ mean?', c: ['makes a loud noise', 'feels funny and light on the skin', 'feels very hot', 'hurts a lot'], a: 1 },
+      { q: 'Why is there no sound in space?', c: ['It is too cold.', 'It is too dark.', 'There are no people.', 'There is no air.'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo hit a pot lid with a spoon. Ding, ding!'],
@@ -249,6 +277,10 @@ export default {
       'If you were Jungwoo, how would you draw your snowflake?',
       'What do you want to do on a snowy day?',
     ],
+    quiz: [
+      { q: '“On a warm cloth, snowflakes melt fast.” What does ‘melt’ mean?', c: ['grow bigger', 'turn into water', 'turn black', 'fly away'], a: 1 },
+      { q: 'How many arms do most snowflakes have?', c: ['three', 'four', 'five', 'six'], a: 3 },
+    ],
     lines: [
       ['해설', 'One winter morning, snow fell and fell.'],
       ['정우', 'Grandpa, I want to look at snowflakes up close!'],
@@ -283,6 +315,10 @@ export default {
       'If you were Jungwoo, what would you say to your lungs?',
       'When did you breathe the hardest?',
     ],
+    quiz: [
+      { q: '“The mirror is foggy!” What does ‘foggy’ mean?', c: ['bright and shiny', 'cloudy and hard to see through', 'broken into pieces', 'very hot'], a: 1 },
+      { q: 'What do your lungs give to your blood?', c: ['oxygen', 'dust', 'water vapor', 'food'], a: 0 },
+    ],
     lines: [
       ['해설', 'Jungwoo jumped rope. Then he huffed and puffed.'],
       ['정우', 'I can’t catch my breath! Huff, huff!'],
@@ -315,6 +351,10 @@ export default {
       'How was the story about scabs?',
       'If you were Jungwoo, how would you stop picking the scab?',
       'Who do you tell first when you get hurt?',
+    ],
+    quiz: [
+      { q: '“Dirt can let germs in.” What are ‘germs’?', c: ['little pieces of skin', 'small drops of water', 'tiny living things that can make you sick', 'soft bandages'], a: 2 },
+      { q: 'What happened to the scab in the end?', c: ['It fell off by itself.', 'Jungwoo picked it off.', 'Mom pulled it off.', 'The doctor took it off.'], a: 0 },
     ],
     lines: [
       ['해설', 'Jungwoo fell off his bike. He scraped his knee.'],

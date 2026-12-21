@@ -9,6 +9,10 @@ export default {
       'What does the scene of Danglars writing with his left hand show about what kind of man he is?',
       'What do we need so that jealousy of someone’s success does not turn into action?',
     ],
+    quiz: [
+      { q: 'Danglars bitterly ‘envied’ young Dantès. What does ‘envied’ mean?', c: ['felt sorry for someone', 'trusted someone completely', 'wanted what someone else had', 'was afraid of someone'], a: 2 },
+      { q: 'Who secretly picked up the letter Danglars pretended to throw away?', c: ['Fernand', 'Caderousse', 'Mercédès', 'Monsieur Morrel'], a: 0 },
+    ],
     lines: [
       ['해설', 'In February 1815, the trading ship Pharaon sailed into Marseille, a port in the south of France.'],
       ['해설', 'The man leading the ship was its nineteen-year-old first mate, Edmond Dantès.'],
@@ -49,6 +53,10 @@ export default {
       'Did Villefort lock Dantès away for the sake of justice or for his own career?',
       'How does Villefort’s kind voice as he burns the letter reveal his character?',
       'What do we need so that people in power cannot bend their judgment for their own gain?',
+    ],
+    quiz: [
+      { q: '“Now there is no evidence.” What does ‘evidence’ mean?', c: ['a secret plan to escape', 'facts or things that prove something', 'a kind promise to someone', 'an order from the king'], a: 1 },
+      { q: 'Why did Morrel’s request end up keeping Dantès in prison?', c: ['It was lost before it reached Paris.', 'It said Dantès had stolen the ship.', 'It made him look like a supporter of Napoleon.', 'It asked for a longer punishment.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Dantès was arrested at his engagement party because of a report by jealous men.'],
@@ -91,6 +99,10 @@ export default {
       'What does the phrase the cell became a school show about the two men?',
       'What can we do to keep someone who has been treated unfairly from falling into despair?',
     ],
+    quiz: [
+      { q: '“In despair, he secretly threw away his food.” What does ‘despair’ mean?', c: ['great excitement', 'deep shame', 'the loss of all hope', 'quiet pride'], a: 2 },
+      { q: 'According to Faria, why did Villefort bury Dantès in prison?', c: ['To protect his own family', 'To marry Mercédès himself', 'To take over Dantès’s ship', 'To punish him for stealing'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Villefort locked the innocent Dantès in the Château d’If to protect his own father.'],
       ['해설', 'For the first few years, Dantès asked himself again and again what he had done wrong.'],
@@ -131,6 +143,10 @@ export default {
       'In a prison only the dead could leave, what does his decision to become a dead man mean?',
       'How does the scene where he does not recognize his face in the mirror show fourteen lost years?',
       'If someone cannot go back to who they were after a long ordeal, is that a loss?',
+    ],
+    quiz: [
+      { q: 'Dantès did not ‘recognize’ his own face. What does ‘recognize’ mean?', c: ['to know who someone is by seeing them', 'to be afraid of someone', 'to forget someone’s name', 'to wash something carefully'], a: 0 },
+      { q: 'Why did Dantès pretend to be hurt near Monte Cristo?', c: ['So the crew would pay him more', 'So he could rest after the storm', 'So the jailers would not find him', 'So he could stay and look for the treasure'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Dantès learned from Abbé Faria and found out who had betrayed him.'],
@@ -174,6 +190,10 @@ export default {
       'What feeling does the scene of Morrel’s old purse returning to him create?',
       'How is repaying kindness different from paying back a wound?',
     ],
+    quiz: [
+      { q: 'The Morrel company’s ‘debts’ were piling up. What are ‘debts’?', c: ['gifts from old friends', 'money that must be paid back', 'letters from a bank', 'ships lost at sea'], a: 1 },
+      { q: 'What was inside the red silk purse Julie found?', c: ['gold coins and a treasure map', 'a letter from Abbé Faria', 'paid-off debt papers and a diamond', 'the old letter of accusation'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Dantès escaped from the Château d’If and stayed alone on the island of Monte Cristo.'],
       ['해설', 'Searching between the rocks, Dantès found a heavy chest deep inside a cave.'],
@@ -214,6 +234,10 @@ export default {
       'When the Count saved Albert, his enemy’s son, was it kindness or part of a plan?',
       'Without words, what feeling does the scene of refusing the grapes show?',
       'When we read about a time when people were bought and sold, what should we think about today?',
+    ],
+    quiz: [
+      { q: '“I am only a man who has seen much and endured much.” What does ‘endured’ mean?', c: ['traveled to many places for fun', 'went through hard things without giving up', 'learned many foreign languages', 'earned a great deal of money'], a: 1 },
+      { q: 'Why did Luigi Vampa let Albert go?', c: ['Albert paid the full ransom.', 'The police surrounded the tombs.', 'He had once owed the Count his life.', 'Fernand sent soldiers to save him.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Dantès found the treasure, secretly saved the Morrel family, and vanished.'],
@@ -256,6 +280,10 @@ export default {
       'What role does Noirtier, who speaks only with his eyes, play in the story?',
       'Today, in what forms can a single false rumor move huge amounts of money?',
     ],
+    quiz: [
+      { q: 'Bertuccio was the Count’s ‘steward’. What is a ‘steward’?', c: ['a soldier who guards a gate', 'a servant who manages a household', 'a priest who runs a church', 'a sailor who steers a ship'], a: 1 },
+      { q: 'Why did Madame de Villefort use poison?', c: ['She wanted revenge on the Count.', 'She hated Maximilien Morrel.', 'Noirtier ordered her to do it.', 'She wanted all the money to go to her son.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, the Count appeared in Paris society, and Mercédès recognized him.'],
       ['해설', 'The Count went to Danglars’s bank and asked for unlimited credit.'],
@@ -296,6 +324,10 @@ export default {
       'Was Haydée’s testimony personal revenge, or justice that brought a hidden truth to light?',
       'What power does the scene have where Mercédès calls the name Edmond after more than twenty years?',
       'How should children face the wrongs of their parents once they learn about them?',
+    ],
+    quiz: [
+      { q: 'Haydée walked in wearing a ‘veil’. What is a ‘veil’?', c: ['a long black coat', 'a small silver crown', 'a thin cloth that covers the face', 'a heavy pair of gloves'], a: 2 },
+      { q: 'How did Haydée prove Fernand’s guilt to the Chamber of Peers?', c: ['She showed the bill of sale.', 'She read the newspaper article.', 'She brought Ali Pasha’s sword.', 'She called Albert as a witness.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, the Count caused Danglars a great loss and uncovered the secrets of Villefort’s family.'],
@@ -339,6 +371,10 @@ export default {
       'What irony is created when a prosecutor who judged others is judged in his own court?',
       'How can we notice when we are crossing a line in the name of justice?',
     ],
+    quiz: [
+      { q: '“For the first time, the Count’s heart wavered.” What does ‘wavered’ mean?', c: ['became unsure', 'grew colder', 'became stronger', 'filled with joy'], a: 0 },
+      { q: 'Why did the Count give Valentine a pill?', c: ['So she would forget Maximilien', 'So she could sleep through the trial', 'So she could sail to Italy', 'So she would seem dead for a while'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Fernand’s old betrayal came to light. He lost his family and took his own life.'],
       ['해설', 'Around then, in Villefort’s house, even Valentine drank poisoned water and fell ill.'],
@@ -379,6 +415,10 @@ export default {
       'After finishing his revenge, why did the Count leave a message of waiting and hope instead of hatred?',
       'If you place the letter of accusation in Part 1 next to the farewell letter in Part 10, what difference do you see?',
       'How can our society support people going through times when they cannot see what lies ahead?',
+    ],
+    quiz: [
+      { q: 'The ‘bankrupt’ Danglars fled to Rome. What does ‘bankrupt’ mean?', c: ['very powerful', 'badly hurt', 'unable to pay what you owe', 'newly married'], a: 2 },
+      { q: 'What did Maximilien find in the room inside the cave?', c: ['the Spada treasure', 'the Count’s will', 'Faria’s old paper', 'Valentine, alive'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Villefort’s hidden crime came out and he lost everything, and the Count wavered for the first time.'],

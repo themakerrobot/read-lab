@@ -9,6 +9,10 @@ export default {
       'What did Zhuge Liang’s three silk pouches foresee, and what tension do they add to the story?',
       'Can you think of a plan to fool someone that ended up hurting the planner?',
     ],
+    quiz: [
+      { q: '“When the marriage offer came, Liu Bei hesitated.” What does ‘hesitated’ mean?', c: ['paused because he was unsure', 'agreed at once', 'laughed out loud', 'became very angry'], a: 0 },
+      { q: 'Why did Zhou Yu want Liu Bei to marry Sun Quan’s sister?', c: ['To make the two families friends forever.', 'To hold him and trade him for Jingzhou.', 'To make Lady Wu happy.', 'To send him west to Yizhou.'], a: 1 },
+    ],
     lines: [
       ['해설', 'The fire at Red Cliffs drove Cao Cao’s army away. But clouds of a new conflict soon rose south of the river.'],
       ['해설', 'While Zhou Yu fought Cao Cao’s generals, Liu Bei followed Zhuge Liang’s plan. He quickly took the towns of southern Jingzhou.'],
@@ -53,6 +57,10 @@ export default {
       'What did Zhang Fei gain by freeing Yan Yan, and what does winning by heart mean?',
       'When keeping your principles clashes with reaching a goal, how do you decide?',
     ],
+    quiz: [
+      { q: '“Liu Zhang, the lord of Yizhou, was soft-hearted.” What does ‘soft-hearted’ mean?', c: ['cruel and greedy', 'kind and gentle', 'brave and fierce', 'clever and tricky'], a: 1 },
+      { q: 'Why did Liu Bei give Pang Tong his own white horse?', c: ['Pang Tong asked for a faster horse.', 'Liu Bei wanted to fool the archers.', 'Pang Tong’s horse was hurt in battle.', 'Pang Tong’s horse reared up in fright.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Liu Bei had borrowed Jingzhou and could breathe again. Now both the Sleeping Dragon and the Young Phoenix were at his side.'],
       ['해설', 'Around then, Zhang Song came from Yizhou in the west. He carried a map of its mountain roads, castles, and storehouses.'],
@@ -94,6 +102,10 @@ export default {
       'What was Cao Cao really feeling when he said chicken ribs? Try to explain it.',
       'Is there something in your life like chicken ribs, something you cannot use but cannot let go?',
     ],
+    quiz: [
+      { q: '“Retreat might make him a laughingstock.” What is a ‘laughingstock’?', c: ['a person people respect', 'a person people laugh at', 'a person who gives orders', 'a person who keeps records'], a: 1 },
+      { q: 'Why did Yang Xiu start packing when he heard the password?', c: ['Cao Cao had ordered the army to retreat.', 'He was afraid of Huang Zhong.', 'Xiahou Dun told him to pack.', 'He thought it meant Cao Cao would go home.'], a: 3 },
+    ],
     lines: [
       ['해설', 'While Liu Bei settled in Yizhou, Cao Cao defeated Zhang Lu and took Hanzhong first. Now he pressed on Yizhou’s northern gate.'],
       ['해설', 'Hanzhong was like the throat of Yizhou. Neither Liu Bei nor Cao Cao could give it up.'],
@@ -133,6 +145,10 @@ export default {
       'Was Guan Yu’s great pride his strength or his weakness? Think about the attitude a leader needs.',
       'What did Lu Meng and Lu Xun use before their swords? Why did the plan with merchants in white succeed?',
       'Have you ever relaxed because of praise or humble words, and then regretted it? How should we take such words?',
+    ],
+    quiz: [
+      { q: 'Lu Meng’s boats passed Guan Yu’s ‘beacon towers’ silently. What are ‘beacon towers’?', c: ['towers for ringing prayer bells', 'towers for lighting warning fires', 'towers where kings live', 'towers for storing grain'], a: 1 },
+      { q: 'Why did Guan Yu’s soldiers lose the will to fight?', c: ['They were trapped by the flood.', 'Lu Xun sent them a humble letter.', 'Cao Cao offered them gold.', 'They heard their families were safe.'], a: 3 },
     ],
     lines: [
       ['해설', 'In the year Liu Bei became King of Hanzhong, Guan Yu, who guarded Jingzhou, led an army north to Fancheng.'],
@@ -174,6 +190,10 @@ export default {
       'What does Cao Zhi’s seven-step poem say through beans and stalks, and what power does such a comparison have?',
       'When people who are close become rivals, what feelings should we not lose?',
     ],
+    quiz: [
+      { q: '“Cao Pi’s officials pressed Emperor Xian to give up the throne.” What does ‘throne’ mean here?', c: ['a large army', 'the seat and power of a ruler', 'a royal tomb', 'a famous poem'], a: 1 },
+      { q: 'Why did Cao Cao throw Hua Tuo in prison?', c: ['Hua Tuo refused to treat him.', 'Hua Tuo stole his medical book.', 'Hua Tuo helped Guan Yu escape.', 'He thought Hua Tuo wanted to kill him.'], a: 3 },
+    ],
     lines: [
       ['해설', 'After Guan Yu died, Sun Quan sent his remains to Cao Cao in Luoyang. He hoped to push the blame onto Cao Cao.'],
       ['조조', 'Yunchang, you never became my man. But I never forgot you.'],
@@ -213,6 +233,10 @@ export default {
       'Liu Bei rejected Zhao Yun’s advice. How would you judge his balance of feelings and judgment?',
       'Lu Xun waited for over half a year without fighting. Why was this a brilliant plan?',
       'Have you ever regretted a decision made in anger? What could help in such moments?',
+    ],
+    quiz: [
+      { q: '“The old generals of the east grumbled about taking orders from a scholar.” What does ‘grumbled’ mean?', c: ['cheered loudly', 'complained in an unhappy way', 'bowed deeply', 'ran away quickly'], a: 1 },
+      { q: 'What did Zhao Yun say Liu Bei should do first?', c: ['Strike the east first.', 'Make peace with Wei.', 'Strike Wei first.', 'Wait for Zhang Fei’s army.'], a: 2 },
     ],
     lines: [
       ['해설', 'The first thing Emperor Liu Bei said was that he would attack the east. Grief for Guan Yu clouded his judgment.'],
@@ -254,6 +278,10 @@ export default {
       'Do not do evil because it is small, and do not skip good because it is small. Why is this pattern so memorable?',
       'If someone trusted you deeply with a big task, how would you want to answer that trust?',
     ],
+    quiz: [
+      { q: '“He took Zhuge Liang’s hand with a trembling hand.” What does ‘trembling’ mean?', c: ['very strong', 'warm and soft', 'clean and white', 'shaking slightly'], a: 3 },
+      { q: 'What did Deng Zhi tell Sun Quan would happen if Shu and Wu stayed apart?', c: ['They would be swallowed one by one.', 'They would both grow rich.', 'Wei would ask them for peace.', 'Meng Huo would take Chengdu.'], a: 0 },
+    ],
     lines: [
       ['해설', 'After his great defeat at Yiling, Liu Bei fell ill at Baidi Castle. In spring 223, he urgently called Zhuge Liang from Chengdu.'],
       ['해설', 'When Zhuge Liang arrived, Liu Bei was so thin that even sitting up was hard for him.'],
@@ -293,6 +321,10 @@ export default {
       'Why did Zhuge Liang free Meng Huo seven times even after winning? How would you judge his leadership?',
       'How does Ma Su’s advice to attack hearts connect to the seven captures?',
       'Winning by force or persuading by heart: which has lasted longer in your own life?',
+    ],
+    quiz: [
+      { q: '“The quieter Meng Huo’s boasting became.” What does ‘boasting’ mean?', c: ['loud crying', 'polite thanks', 'secret planning', 'proud talk about yourself'], a: 3 },
+      { q: 'What did Zhuge Liang do after he caught Meng Huo the first time?', c: ['He fed him, showed him the camp, and sent him home.', 'He locked him in a cage.', 'He sent him to Chengdu as a prisoner.', 'He made him a Shu general.'], a: 0 },
     ],
     lines: [
       ['해설', 'After joining hands with the east again, Zhuge Liang led his army south himself in the spring of 225.'],
@@ -334,6 +366,10 @@ export default {
       'How does Zhuge Liang show his true heart in the memorial, and why has it been read for so long?',
       'Have you ever given your all to repay someone’s trust and kindness?',
     ],
+    quiz: [
+      { q: '“Do not belittle yourself and close the mouths of your officials.” What does ‘belittle’ mean?', c: ['to praise very highly', 'to treat as small or unimportant', 'to forgive easily', 'to hurry too much'], a: 1 },
+      { q: 'What made Jiang Wei finally come over to Zhuge Liang’s side?', c: ['Zhuge Liang captured him in battle.', 'Zhao Yun saved his life.', 'Zhuge Liang’s trick made Wei suspect him.', 'Wei Yan was his old friend.'], a: 2 },
+    ],
     lines: [
       ['해설', 'After calming the south, Zhuge Liang trained soldiers and gathered grain. In 227, he was finally ready to march north.'],
       ['해설', 'Before leaving, Zhuge Liang sent a letter to Emperor Liu Shan. It was the Chu Shi Biao, the Memorial on Sending Out the Army.'],
@@ -373,6 +409,10 @@ export default {
       'Zhuge Liang did not forgive Ma Su, whom he loved. Was it right for a leader? Was there another way?',
       'How did Ma Su and Wang Ping judge differently? How is knowing the books different from reading the situation?',
       'If a close friend broke a rule, how would you act between fairness and friendship?',
+    ],
+    quiz: [
+      { q: 'Ma Su said, “I will write a pledge.” What is a ‘pledge’?', c: ['a battle map', 'a letter of surrender', 'a serious promise', 'a book on war'], a: 2 },
+      { q: 'What did Zhuge Liang ask for after the defeat at Jieting?', c: ['To be sent back to Chengdu.', 'To be lowered three ranks.', 'To have Wang Ping punished.', 'To march north again at once.'], a: 1 },
     ],
     lines: [
       ['해설', 'Zhuge Liang’s first march north went well. But when Sima Yi of Wei came with a great army, the tide began to turn.'],
@@ -415,6 +455,10 @@ export default {
       'The empty fort plan used what the enemy believed about Zhuge Liang. Can you explain the key to this trick?',
       'Do you know a time when someone stayed calm in a crisis and overcame it?',
     ],
+    quiz: [
+      { q: '“His generals were scattered.” What does ‘scattered’ mean?', c: ['spread out in different places', 'gathered in one place', 'badly hurt', 'fast asleep'], a: 0 },
+      { q: 'How did Zhuge Liang deal with the problem of moving food on mountain roads?', c: ['He built boats to carry food by river.', 'He bought food from the people of Wu.', 'He took food from Hao Zhao’s castle.', 'He made carts called the wooden ox and gliding horse.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Let us go back to the day Jieting fell. Zhuge Liang was in a small town called Xicheng, moving army food.'],
       ['해설', 'His generals were scattered, and only about two thousand old and weak soldiers remained in the town.'],
@@ -454,6 +498,10 @@ export default {
       'Zhuge Liang never stopped marching north. Was it loyalty, or stubbornness?',
       'Dead Zhuge scared away living Zhongda. What irony is hidden in this saying?',
       'Which leader from the Three Kingdoms do you think our society needs most today?',
+    ],
+    quiz: [
+      { q: '“He casually asked the Shu messenger a question.” What does ‘casually’ mean?', c: ['in an angry way', 'in a very loud voice', 'with tears in his eyes', 'in a relaxed, natural way'], a: 3 },
+      { q: 'What did Zhuge Liang tell Jiang Wei to do if Sima Yi chased the army?', c: ['Burn all the tents and run.', 'Put a wooden statue of him in a carriage.', 'Send Sima Yi a woman’s dress.', 'Light seven lamps in the tent.'], a: 1 },
     ],
     lines: [
       ['해설', 'At the Wuzhang Plains, Zhuge Liang faced Sima Yi for over a hundred days. But Sima Yi never came out to fight.'],
