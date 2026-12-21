@@ -9,6 +9,10 @@ export default {
       'If you had a magic apple, who would you give it to?',
       'What do you like to share with your family?',
     ],
+    quiz: [
+      { q: 'What does ‘sick’ mean?', c: ['not well', 'very tall', 'very fast', 'not hungry'], a: 0 },
+      { q: 'What did the third brother give the princess?', c: ['a magic glass', 'a magic carpet', 'a crown', 'a magic apple'], a: 3 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there were three brothers.'],
       ['해설', 'Each brother had one magic thing.'],
@@ -44,6 +48,10 @@ export default {
       'If you were the fox, what would you do at the hole?',
       'What do you want very, very much?',
     ],
+    quiz: [
+      { q: 'What does ‘thin’ mean?', c: ['very loud', 'not fat', 'very old', 'very wet'], a: 1 },
+      { q: 'How did the fox feel when he came out?', c: ['full', 'sleepy', 'cold', 'hungry'], a: 3 },
+    ],
     lines: [
       ['해설', 'A hungry fox walked by a grape garden.'],
       ['해설', 'There were many big grapes inside.'],
@@ -78,6 +86,10 @@ export default {
       'If you planted a tree, who would you plant it for?',
       'What good thing did someone do for you?',
     ],
+    quiz: [
+      { q: 'What does ‘plant a tree’ mean?', c: ['cut the tree down', 'climb the tree', 'put the tree in the ground to grow', 'paint the tree'], a: 2 },
+      { q: 'When will the tree have fruit?', c: ['tomorrow', 'next week', 'in seven days', 'in seventy years'], a: 3 },
+    ],
     lines: [
       ['해설', 'One sunny day, a man walked down a road.'],
       ['해설', 'He saw an old man in a field. Dig, dig.'],
@@ -111,6 +123,10 @@ export default {
       'Hello again! Did you like the story?',
       'If you were the king, what kind words would you say?',
       'What nice words did you say today?',
+    ],
+    quiz: [
+      { q: 'What does ‘wise’ mean?', c: ['very strong', 'smart and thoughtful', 'very angry', 'very fast'], a: 1 },
+      { q: 'What was on the plate both days?', c: ['a fish', 'a cake', 'an apple', 'a tongue'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, there was a king. He had a wise cook.'],
@@ -147,6 +163,10 @@ export default {
       'If your light went out, what would you say?',
       'Did a sad thing ever turn into a good thing for you?',
     ],
+    quiz: [
+      { q: '“The wind blew out his lamp.” What does ‘blew out’ mean?', c: ['made the light go off', 'made the lamp bigger', 'made the lamp fly', 'made the lamp warm'], a: 0 },
+      { q: 'Why did the bad men not find the teacher?', c: ['He was up in a tree.', 'His field was dark and quiet.', 'The town hid him.', 'The donkey kicked them.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, a kind teacher went on a trip.'],
       ['해설', 'He had a donkey, a rooster and a lamp.'],
@@ -180,6 +200,10 @@ export default {
       'Did you like the boat story?',
       'If you were on the boat, what would you say to the man?',
       'What can you do to help your class?',
+    ],
+    quiz: [
+      { q: 'What does ‘sharp’ mean?', c: ['able to cut or poke', 'very soft', 'very cold', 'very heavy'], a: 0 },
+      { q: 'What did the people put in the hole?', c: ['a stone', 'a fish', 'a cloth', 'a hat'], a: 2 },
     ],
     lines: [
       ['해설', 'A boat went across a big river.'],
@@ -215,6 +239,10 @@ export default {
       'If you were the young man, what would you learn next?',
       'What do you not like? How can you be kind to friends?',
     ],
+    quiz: [
+      { q: 'What does ‘in a hurry’ mean?', c: ['wanting to do things fast', 'very tired', 'very hungry', 'very quiet'], a: 0 },
+      { q: 'What did Hillel say is the most important thing?', c: ['Learn fast.', 'Stand on one foot.', 'Do not do to others what you do not like.', 'Go home.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, there was a young man. He was always in a hurry.'],
       ['청년', 'Learning takes too long. I want to learn it all fast!'],
@@ -248,6 +276,10 @@ export default {
       'Was the story fun?',
       'If you were Hillel, how would you feel?',
       'What do you do when you feel angry?',
+    ],
+    quiz: [
+      { q: 'What does ‘angry’ mean?', c: ['sleepy', 'mad', 'hungry', 'happy'], a: 1 },
+      { q: 'Why do ducks have flat feet, said Hillel?', c: ['to run fast', 'to dig holes', 'to swim well', 'to keep warm'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, there was a teacher named Hillel.'],
@@ -284,6 +316,10 @@ export default {
       'If you saw stones on the road, what would you do?',
       'What place do you share with other people?',
     ],
+    quiz: [
+      { q: '“He threw the stones.” What does ‘threw’ mean?', c: ['ate them', 'painted them', 'counted them', 'tossed them with his hand'], a: 3 },
+      { q: 'What did the farmer do at the end?', c: ['He threw more stones.', 'He picked up the stones.', 'He bought a new field.', 'He ran away.'], a: 1 },
+    ],
     lines: [
       ['해설', 'A farmer had a big field. It had many stones.'],
       ['아저씨', 'Too many stones! I cannot plant seeds.'],
@@ -317,6 +353,10 @@ export default {
       'Did you like the story of the wise king?',
       'If you were King Solomon, what would you do?',
       'Who loves you very much? How do you know?',
+    ],
+    quiz: [
+      { q: 'What does ‘clever’ mean?', c: ['sleepy', 'scary', 'smart', 'slow'], a: 2 },
+      { q: 'Who was the real mother?', c: ['the woman who wanted to split the baby', 'the woman who wanted the baby safe', 'the helper', 'nobody'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago, there was a wise king. His name was Solomon.'],
@@ -353,6 +393,10 @@ export default {
       'If you were Neugeusi, what would you do next time?',
       'What do you get ready before school?',
     ],
+    quiz: [
+      { q: 'What does ‘dirty’ mean?', c: ['not clean', 'very new', 'very big', 'not wet'], a: 0 },
+      { q: 'What did Seulgi do at home?', c: ['She went to sleep.', 'She washed and put on her best clothes.', 'She worked in the field.', 'She ate dinner.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, there was a kind king.'],
       ['임금님', 'You all work hard. Soon, I will have a big party for you.'],
@@ -387,6 +431,10 @@ export default {
       'Did you like the spider story?',
       'If you were David, what would you say to the spider?',
       'What small thing helps you every day?',
+    ],
+    quiz: [
+      { q: '“He hid in a small cave.” What does ‘hid’ mean?', c: ['sang a song', 'went where no one could see him', 'fell asleep', 'ate food'], a: 1 },
+      { q: 'What was over the cave door?', c: ['a big rock', 'a tree', 'a soldier', 'a spider web'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, there was a boy named David.'],

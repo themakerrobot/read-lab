@@ -93,7 +93,7 @@ const UI = {
     up: '위로', down: '아래로', remove: '빼기', addOnce: '재생목록에 담기', addAgain: '재생목록에 한 번 더 담기',
     clearAsk: '재생목록을 비울까요?', slow: '목소리를 만드는 중이에요…', again: '처음부터 다시 들려줄게요.',
     nextStory: '다음 이야기로 넘어갈게요.', end: '끝! 다시 들으려면 재생을 눌러 주세요.', pic: '그림', voiceOf: '목소리', ageOf: '나이',
-    hear: '들어보기', think: '생각해 볼까요?', cover: '표지', page: (a, b) => `${a} / ${b} 쪽`, prog: (a, b) => `${a}/${b} 문장`, progTitle: '읽는 문장 / 전체 문장(제목 포함)',
+    hear: '들어보기', think: '생각해 볼까요?', quiz: '문제를 풀어 볼까요?', cover: '표지', page: (a, b) => `${a} / ${b} 쪽`, prog: (a, b) => `${a}/${b} 문장`, progTitle: '읽는 문장 / 전체 문장(제목 포함)',
     tapHint: '재생을 누르거나, 듣고 싶은 문장을 눌러 주세요.', readFirst: '목소리를 준비하는 동안 먼저 읽어 보세요.',
     coverTotal: (all, k, tn) => `모두 ${all.toLocaleString('ko-KR')}편 · 어린이 ${k.toLocaleString('ko-KR')} · 청소년 ${tn.toLocaleString('ko-KR')}`,
     coverSub: (n) => `목소리로 듣는 ${age === 'teen' ? '청소년' : '어린이'} 이야기 ${n}편`, resume: (t) => `▶ 이어 읽기 · ${t}`,
@@ -121,7 +121,7 @@ const UI = {
     count: (n) => `${n}`, up: 'up', down: 'down', remove: 'remove', addOnce: 'add to playlist', addAgain: 'add again',
     clearAsk: 'Clear the playlist?', slow: 'Making the voice…', again: 'Let’s hear it again!',
     nextStory: 'Next story!', end: 'The end! Press play to hear it again.', pic: 'picture', voiceOf: 'voice', ageOf: 'age',
-    hear: 'Listen', think: 'Let’s think!', cover: 'Cover', page: (a, b) => `Page ${a} / ${b}`, prog: (a, b) => `Line ${a}/${b}`, progTitle: 'Line being read / all lines (title included)',
+    hear: 'Listen', think: 'Let’s think!', quiz: 'Quiz time!', cover: 'Cover', page: (a, b) => `Page ${a} / ${b}`, prog: (a, b) => `Line ${a}/${b}`, progTitle: 'Line being read / all lines (title included)',
     tapHint: 'Press play, or tap a sentence to hear it.', readFirst: 'Read first while the voice gets ready.',
     coverTotal: (all, k, tn) => `${all.toLocaleString('en-US')} stories in all · Kids ${k.toLocaleString('en-US')} · Teens ${tn.toLocaleString('en-US')}`,
     coverSub: (n) => `${n} stories in English`, resume: (t) => `▶ Keep reading · ${t}`,
@@ -286,7 +286,8 @@ async function loadStory(id) {
   if (!ko) throw new Error(`이야기를 찾지 못함: ${id}`);
   if (meta.lang !== 'en') return ko;
   const en = (await loadFile(meta.en.f))[id];
-  return { ...ko, ...en, cast: ko.cast, lang: 'en', koTitle: ko.title };
+  // 문제(quiz)는 영어 원고에 있을 때만(한글 문제가 영어 모드에 섞이지 않게)
+  return { ...ko, ...en, cast: ko.cast, quiz: en.quiz, lang: 'en', koTitle: ko.title };
 }
 // 재생목록·이어 읽기는 모드(언어·독자)마다 따로 저장
 const keyOf = (k) => (lang === 'en' ? (age === 'teen' && HAS_TEEN_EN ? `${k}:en:teen` : `${k}:en`) : age === 'teen' ? `${k}:teen` : k);
@@ -365,7 +366,17 @@ function buildSeq() {
   }
   const outro = (story.outro?.length ? story.outro : isEn() ? DEFAULT_OUTRO_EN : DEFAULT_OUTRO)
     .map((text, k) => ({ who: NARRATOR, text, ask: true, q: k > 0 }));
-  return [title, ...body, ...outro];
+  if (!story.quiz?.length) return [title, ...body, ...outro];
+  // 4지선다 문제: 인사 한 줄 → 문제마다 [문제, 보기 넷(마지막 보기 뒤 생각할 틈), 정답]
+  const en = story.lang === 'en';
+  const quiz = [outro[0]];
+  story.quiz.forEach(({ q, c, a }, k) => {
+    quiz.push({ who: NARRATOR, text: en ? `Question ${k + 1}. ${q}` : `${['첫', '두', '세'][k] || k + 1} 번째 문제예요. ${q}`, ask: true, q: false, kind: 'quiz' });
+    c.forEach((x, j) => quiz.push({ who: NARRATOR, text: en ? `Number ${j + 1}, ${x.replace(/[.!?]$/, '')}.` : `${j + 1}번, ${x}.`, ask: true, q: j === c.length - 1, kind: 'opt' }));
+    const ans = c[a].replace(/[.!?]$/, '');
+    quiz.push({ who: NARRATOR, text: en ? `The answer is number ${a + 1}: ${ans}!` : `정답은 ${a + 1}번, ${ans}!`, ask: true, q: false, kind: 'ans' });
+  });
+  return [title, ...body, ...quiz];
 }
 function keyFor(i) {
   const { who, text } = seq[i];
@@ -1421,7 +1432,7 @@ function renderBook() {
   let para = null;
   let count = 0;
   let askBox = null;
-  seq.forEach(({ who, text, ask, q, title, stanza }, i) => {
+  seq.forEach(({ who, text, ask, q, title, stanza, kind }, i) => {
     castOf(who);
     if (title) {
       el.storyTitle.classList.add('sent');
@@ -1430,16 +1441,21 @@ function renderBook() {
       return;
     }
     const s = document.createElement(ask ? 'p' : 'span');
-    s.className = ask ? `sent${q ? ' q' : ''}` : 'sent';
+    s.className = ask ? `sent${kind ? ` ${kind}` : q ? ' q' : ''}` : 'sent';
     s.onclick = () => { if (!ready) return; ensureCtx(); run(i); };
     sents.push(s);
     if (ask) {
+      // 4지선다: 두 번째 문제부터는 새 상자(새 쪽)에서 시작해 문제·보기·정답이 한 쪽에 모이게
+      if (kind === 'quiz' && askBox?.querySelector('.quiz')) askBox = null;
       if (!askBox) {
         askBox = document.createElement('section');
-        askBox.className = 'ask';
-        const h = document.createElement('h3');
-        h.textContent = t('think');
-        askBox.append(h);
+        const second = kind === 'quiz' && sents.slice(0, -1).some((n) => n.classList.contains('quiz'));
+        askBox.className = story.quiz?.length ? `ask quizbox${second ? ' cont' : ''}` : 'ask';
+        if (!second) {
+          const h = document.createElement('h3');
+          h.textContent = t(story.quiz?.length ? 'quiz' : 'think');
+          askBox.append(h);
+        }
         units.push({ node: askBox, first: i, ask: true });
       }
       s.textContent = shown(text);
@@ -1572,7 +1588,9 @@ function paginate(keepIdx = 0) {
     }
     // 긴 문단: 쪽 끝에서 문장 단위로 잘라 다음 쪽에 이어 씀(빈칸 없이 채움)
     let node = u.node;
-    while (splittable(node) && pg.offsetHeight > cap) {
+    // 문제 상자는 cap의 여유(40px) 안이면 넘치더라도 한 쪽에 둠(정답 한 줄만 다음 쪽으로 밀리지 않게)
+    const over = () => pg.offsetHeight > cap + (node.classList.contains('quizbox') ? 36 : 0);
+    while (splittable(node) && over()) {
       const cont = node.cloneNode(false);
       cont.classList.add('cont');
       while (pg.offsetHeight > cap && node.childNodes.length) cont.prepend(node.lastChild);
@@ -1763,6 +1781,7 @@ el.backdrop.onclick = closeShelf;
 function highlight(i) {
   sents.forEach((s, k) => {
     s.classList.toggle('now', k === i);
+    if (k <= i) s.classList.add('seen'); // 정답은 읽을 차례가 되어야 보임
     s._parts?.forEach((p) => p.classList.toggle('now', k === i));
   });
   el.progress.textContent = t('prog', i >= 0 ? i + 1 : 0, seq.length);
