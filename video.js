@@ -1,7 +1,8 @@
 // 영상(MP4) 만들기: 지금 연 이야기를 3D 장면 그대로(걷기·말할 때 들썩임·카메라 다가감) 자막·이름 말풍선·날씨와 함께
 // 그리고, AI 목소리와 효과음을 섞어 이 기기 안에서 MP4로 만듦(서버로 보내지 않음).
 // - 그림: scene3d 를 1/24초씩 넘기며 1280×720 으로 그림 → 자막 등을 덧그림 → WebCodecs VideoEncoder(H.264, 안 되면 VP9·AV1)
-// - 소리: 문장 소리를 OfflineAudioContext 에 차례로 놓고(나이 음높이는 재생 속도로) 효과음을 그 낱말 자리에 더함
+// - 소리: 문장 소리를 OfflineAudioContext 에 차례로 놓고(나이 음높이는 재생 속도로) 효과음을 그 낱말 자리에 더함,
+//         배경음악(bgm.js)을 처음부터 끝까지 한꺼번에 예약하고 목소리 나올 때 줄임(앱과 같게)
 //         → AudioEncoder(AAC, 안 되면 Opus)
 // - 묶기: mp4-muxer 5.2.1(MIT, vendor/mp4-muxer)
 // 만든 뒤에는 MP4만 보면 되므로 다시 볼 때 목소리 합성·3D 그리기가 없음.
@@ -202,7 +203,18 @@ export async function makeVideo(o) {
       plan.forEach((p, i) => { const s = L[i].sfx; if (s) fx.play(s.name, p.t0 + (p.s0 + s.frac * (p.s1 - p.s0)) / L[i].rate); });
     } catch (e) { console.warn('[video] 효과음을 넣지 못했습니다', e); }
   }
+  if (o.makeBgm) {
+    try {
+      const music = o.makeBgm(() => oc, total + 2);
+      music.enabled = true;
+      music.sync(true, o.mood);
+      for (const p of plan) music.duck(p.t0, p.t0 + p.dur);
+    } catch (e) { console.warn('[video] 배경음악을 넣지 못했습니다', e); }
+  }
   const track = (await oc.startRendering()).getChannelData(0);
+  // 끝: 배경음악이 뚝 끊기지 않게 마지막 1.2초 동안 줄임
+  const fo = Math.min(track.length, Math.round(1.2 * RATE));
+  for (let k = 0; k < fo; k++) track[track.length - fo + k] *= 1 - k / fo;
   for (let k = 0; k < track.length; k++) { const a = Math.abs(track[k]); if (a > 0.9) track[k] = Math.sign(track[k]) * (0.9 + 0.1 * Math.tanh((a - 0.9) / 0.1)); }
   stop();
 

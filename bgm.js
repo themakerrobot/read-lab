@@ -121,6 +121,7 @@ export const MOOD_INFO = Object.fromEntries(Object.entries(MOODS).map(([k, md]) 
   md.songs.map((sg) => (sg.mel.length * md.beats * 60) / (sg.bpm || md.bpm))]));
 
 // opts.ahead: 미리 예약할 길이(초), opts.song: 곡 번호 고정(녹음 확인용으로만 씀)
+// opts.offline: 영상 만들기(OfflineAudioContext) — 타이머 없이 처음에 ahead 길이만큼 한꺼번에 예약
 export function createBGM(getCtx, opts = {}) {
   const ahead = opts.ahead || AHEAD;
   let ctx = null;
@@ -315,7 +316,7 @@ export function createBGM(getCtx, opts = {}) {
     pickSong();
     nextBar = ctx.currentTime + 0.15;
     clearInterval(timer);
-    timer = setInterval(tick, 250);
+    timer = opts.offline ? -1 : setInterval(tick, 250);
     tick();
   }
   function stop() {
