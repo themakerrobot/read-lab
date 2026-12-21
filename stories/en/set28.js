@@ -9,6 +9,10 @@ export default {
       'If you were the Lamb, what would you say to the Wolf?',
       'What can you do when someone is unfair?',
     ],
+    quiz: [
+      { q: '“Do not argue with a bully.” What is a ‘bully’?', c: ['someone who helps others', 'a baby sheep', 'a kind of stick', 'someone who is mean to others'], a: 3 },
+      { q: 'Who chased the wolf away?', c: ['the lamb’s mother', 'the lamb’s brother', 'the shepherd and his dog', 'a big bear'], a: 2 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a little lamb drank from a stream.'],
       ['해설', 'Lap, lap. The water was cool and good.'],
@@ -42,6 +46,10 @@ export default {
       'Was the story fun?',
       'If you were the sons, how would you feel with no treasure?',
       'When did hard work give you something good?',
+    ],
+    quiz: [
+      { q: 'What is a ‘treasure’?', c: ['a deep hole', 'a sweet grape', 'something very valuable', 'a long nap'], a: 2 },
+      { q: 'What helped the vines grow so well?', c: ['the soft soil', 'a lot of rain', 'a treasure box', 'the hot sun'], a: 0 },
     ],
     lines: [
       ['해설', 'Once upon a time, a farmer had a grape field.'],
@@ -77,6 +85,10 @@ export default {
       'If you were the Fox, how would you say hello?',
       'What was scary at first but okay later?',
     ],
+    quiz: [
+      { q: '“What a big mane!” What is a ‘mane’?', c: ['a lion’s sharp teeth', 'a fox’s home', 'a big rock', 'long hair around a lion’s neck'], a: 3 },
+      { q: 'What did the fox do the first time she saw the lion?', c: ['She ran into her hole.', 'She said hello.', 'She hid behind a rock.', 'She drank some water.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a little fox lived in the forest.'],
       ['해설', 'She had never seen a lion.'],
@@ -109,6 +121,10 @@ export default {
       'Was the story fun?',
       'If you were the Clay Pot, what would you say?',
       'How do you take care of a friend who is different?',
+    ],
+    quiz: [
+      { q: '“One was made of iron.” What is ‘iron’?', c: ['soft wet dirt', 'thin paper', 'a hard, strong metal', 'clear glass'], a: 2 },
+      { q: 'How was the clay pot at the end?', c: ['It broke into pieces.', 'It did not have a single crack.', 'It sank in the river.', 'It bumped the iron pot.'], a: 1 },
     ],
     lines: [
       ['해설', 'Once upon a time, two pots sat in a kitchen.'],
@@ -143,6 +159,10 @@ export default {
       'If you were the Fox, would you take the help?',
       'When did you think hard before changing something?',
     ],
+    quiz: [
+      { q: '“Shall I chase the bugs away?” What does ‘chase’ mean here?', c: ['make them run away', 'give them food', 'catch and keep them', 'count them'], a: 0 },
+      { q: 'How did the hedgehog help the fox?', c: ['by chasing away the bugs', 'by swimming across the river', 'by bringing some food', 'by pulling away the twigs'], a: 3 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a fox swam across a river.'],
       ['해설', 'The water was too fast. Splash, splash!'],
@@ -175,6 +195,10 @@ export default {
       'Was the story fun?',
       'If you were the Sun, what would you do for the frogs?',
       'When you are happy, do you think of others, too?',
+    ],
+    quiz: [
+      { q: '“I am getting married this summer!” What does ‘getting married’ mean?', c: ['moving far away', 'falling asleep', 'going on a trip', 'having a wedding'], a: 3 },
+      { q: 'What did the Sun say he would ask the clouds for?', c: ['snow', 'rain', 'wind', 'shade'], a: 1 },
     ],
     lines: [
       ['해설', 'Once upon a time, the Sun had big news.'],
@@ -210,6 +234,10 @@ export default {
       'If you were the Mosquito, how would you feel?',
       'What are you good at?',
     ],
+    quiz: [
+      { q: '“He ate grass all day. Munch, munch.” What does ‘munch’ mean?', c: ['chew with a loud sound', 'drink very fast', 'sleep deeply', 'run around'], a: 0 },
+      { q: 'Where did the mosquito sit?', c: ['on the bull’s tail', 'on the bull’s horn', 'on a flower', 'on the bull’s nose'], a: 1 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a big bull lived in a field.'],
       ['해설', 'He ate grass all day. Munch, munch.'],
@@ -242,6 +270,10 @@ export default {
       'Was the story fun?',
       'If you were the Boy, would you hold the nettle again?',
       'What did you do bravely?',
+    ],
+    quiz: [
+      { q: '“He touched a leaf very gently.” What does ‘gently’ mean?', c: ['very hard', 'very fast', 'with a stick', 'softly and lightly'], a: 3 },
+      { q: 'What did the boy put on before he held the nettle again?', c: ['gloves', 'a hat', 'boots', 'a coat'], a: 0 },
     ],
     lines: [
       ['해설', 'Once upon a time, a boy saw a green plant.'],
@@ -277,6 +309,10 @@ export default {
       'If you were the Fox, what would you do at the cave?',
       'When did you look carefully and find something?',
     ],
+    quiz: [
+      { q: 'What are ‘footprints’?', c: ['marks made by feet', 'loud sick sounds', 'big rocks', 'dark caves'], a: 0 },
+      { q: 'Who opened the back of the cave?', c: ['the old lion', 'a strong elephant', 'the goat', 'a big bear'], a: 1 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there was a very old lion.'],
       ['해설', 'He was too slow to hunt.'],
@@ -311,6 +347,10 @@ export default {
       'What did you think would come out of the mountain?',
       'What did you finish without talking big?',
     ],
+    quiz: [
+      { q: '“The mountain made a noise. Rumble, rumble!” What is a ‘rumble’?', c: ['a tiny squeak', 'a soft song', 'a deep, low sound', 'a quiet whisper'], a: 2 },
+      { q: 'What came out of the little hole?', c: ['a giant', 'a dragon', 'a big rock', 'a little mouse'], a: 3 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a village sat under a big mountain.'],
       ['해설', 'One morning, the mountain made a noise. Rumble, rumble!'],
@@ -343,6 +383,10 @@ export default {
       'Did you enjoy the story?',
       'If you were the Crow, would you want to be a swan?',
       'What is special about you?',
+    ],
+    quiz: [
+      { q: '“Splash, splash! Scrub, scrub!” What does ‘scrub’ mean?', c: ['rub hard to clean', 'fly very high', 'sing a song', 'eat berries'], a: 0 },
+      { q: 'Why did the crow get hungry at the lake?', c: ['The swan ate all the food.', 'There was no good food for a crow.', 'He forgot to eat.', 'The berries were sour.'], a: 1 },
     ],
     lines: [
       ['해설', 'Once upon a time, a crow lived in a tree.'],
@@ -378,6 +422,10 @@ export default {
       'If you were the little Mouse, what would you do?',
       'When did you make a mistake by only looking?',
     ],
+    quiz: [
+      { q: '“The cat rolled in the flour.” What is ‘flour’?', c: ['white powder for making bread', 'white snow', 'sweet milk', 'soft cheese'], a: 0 },
+      { q: 'What did the cat do to trick the mice?', c: ['He hid in their hole.', 'He wore a bell.', 'He sang a song.', 'He rolled in the flour.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Once upon a time, mice lived in a kitchen.'],
       ['해설', 'A fast cat lived there, too.'],
@@ -412,6 +460,10 @@ export default {
       'If you were the Tree, what would you say?',
       'Who do you want to say thank you to?',
     ],
+    quiz: [
+      { q: '“It is a useless tree.” What does ‘useless’ mean?', c: ['very tall', 'very kind', 'not good for anything', 'full of fruit'], a: 2 },
+      { q: 'What did the travelers do under the tree?', c: ['They picked fruit.', 'They drank water and took a nap.', 'They cut the tree down.', 'They built a house.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Once upon a time, two travelers walked on a hot day.'],
       ['해설', 'The sun was very hot. They were sweaty.'],
@@ -444,6 +496,10 @@ export default {
       'Was the story fun?',
       'If you were the Driver, what would you do first?',
       'What did you try by yourself before asking for help?',
+    ],
+    quiz: [
+      { q: '“The road was muddy.” What does ‘muddy’ mean?', c: ['dry and dusty', 'full of wet, soft dirt', 'covered in snow', 'very smooth'], a: 1 },
+      { q: 'Who does Hercules say he helps?', c: ['people who pray the most', 'people with strong horses', 'people who help themselves', 'people who sit and wait'], a: 2 },
     ],
     lines: [
       ['해설', 'Once upon a time, a man drove a wagon.'],
@@ -478,6 +534,10 @@ export default {
       'If you were the Cow, what would you say to the Dog?',
       'What did you share with a friend?',
     ],
+    quiz: [
+      { q: '“Her food box was full of sweet hay.” What is ‘hay’?', c: ['fresh milk', 'dried grass for animals', 'a big barn', 'a farm tool'], a: 1 },
+      { q: 'Where did the cow tell the dog to sleep?', c: ['in the food box', 'in the farmer’s house', 'on the soft straw', 'under a tree'], a: 2 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a cow lived on a farm.'],
       ['해설', 'Her food box was full of sweet hay.'],
@@ -511,6 +571,10 @@ export default {
       'Was the story fun?',
       'If you were the Baby Frog, what would you say?',
       'When did you feel sad comparing yourself to others?',
+    ],
+    quiz: [
+      { q: '“It was huge!” What does ‘huge’ mean?', c: ['very small', 'very fast', 'very, very big', 'very green'], a: 2 },
+      { q: 'What happened when Mother Frog puffed too much?', c: ['She became as big as an ox.', 'The air came out.', 'She flew into the sky.', 'She fell asleep.'], a: 1 },
     ],
     lines: [
       ['해설', 'Once upon a time, frogs lived in a pond.'],
@@ -547,6 +611,10 @@ export default {
       'If you were the Hare, what would you think?',
       'How do you feel brave when you are scared?',
     ],
+    quiz: [
+      { q: '“One frog peeked out of the water.” What does ‘peeked’ mean?', c: ['jumped very high', 'shouted loudly', 'looked out quickly and quietly', 'swam far away'], a: 2 },
+      { q: 'Why were the hares surprised at the pond?', c: ['Some animals were scared of them.', 'They found lots of grass.', 'The frogs gave them food.', 'They saw a wolf.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Once upon a time, some hares lived in a field.'],
       ['해설', 'They were scared of everything.'],
@@ -580,6 +648,10 @@ export default {
       'Was the story fun?',
       'If you were the Camel, how would you feel?',
       'What can you do better than others?',
+    ],
+    quiz: [
+      { q: '“The camel was jealous.” What does ‘jealous’ mean?', c: ['very tired', 'very hungry', 'wanting what someone else has', 'very brave'], a: 2 },
+      { q: 'What happened when the camel tried to dance?', c: ['He knocked over the food table.', 'Everyone loved his dance.', 'He danced better than the monkey.', 'He jumped into a tree.'], a: 0 },
     ],
     lines: [
       ['해설', 'Once upon a time, the animals had a big party.'],
@@ -615,6 +687,10 @@ export default {
       'If you were the Rooster, what trick would you use?',
       'When did a friend make you feel safe?',
     ],
+    quiz: [
+      { q: 'What is a ‘doorkeeper’?', c: ['someone who guards a door', 'someone who sings in the morning', 'someone who cuts trees', 'someone who cooks food'], a: 0 },
+      { q: 'Where did the rooster sleep?', c: ['in a hole in the tree', 'under a rock', 'up on a branch', 'in the fox’s home'], a: 2 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a dog and a rooster were best friends.'],
       ['개', 'Rooster, let us go on a trip!'],
@@ -649,6 +725,10 @@ export default {
       'Was the story fun?',
       'If you were Hasty, what would you do at the well?',
       'When were you glad you stopped to think?',
+    ],
+    quiz: [
+      { q: 'One frog’s name was Hasty. What does ‘hasty’ mean?', c: ['doing things very carefully', 'very sleepy', 'very kind', 'doing things too quickly'], a: 3 },
+      { q: 'Where did the two frogs make their new home?', c: ['in the deep well', 'by a stream', 'in the old pond', 'in a village house'], a: 1 },
     ],
     lines: [
       ['해설', 'Once upon a time, two frogs lived in a small pond.'],

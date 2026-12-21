@@ -9,6 +9,10 @@ export default {
       'Talhae secretly buried tools to win a house. Was his plan wisdom or a trick?',
       'What does a society need so that people can get chances no matter where they come from?',
     ],
+    quiz: [
+      { q: '“Talhae secretly buried a whetstone and charcoal beside the house.” What is a ‘whetstone’?', c: ['a stone used to grind grain', 'a stone used to sharpen blades', 'a stone placed on a grave', 'a stone used to build walls'], a: 1 },
+      { q: 'Why was Talhae given the family name Seok?', c: ['Thanks to the magpies that gathered', 'Because he came out of an egg', 'Because he lived on a crescent hill', 'Because his family were blacksmiths'], a: 0 },
+    ],
     lines: [
       ['해설', 'According to legend, in King Namhae’s time, a flock of magpies gathered noisily by Silla’s eastern sea.'],
       ['해설', 'An old woman who lived by fishing looked out and saw a boat floating near the shore.'],
@@ -44,6 +48,10 @@ export default {
       'What image of the Kim royal family do the golden chest and the white rooster create?',
       'Alji gave up the throne, but his descendants later became kings. How can we read this?',
       'Where can we find families or nations telling special stories about their beginnings today?',
+    ],
+    quiz: [
+      { q: '“His descendant Michu became the first king from the Kim family.” What is a ‘descendant’?', c: ['a person born later in the same family line', 'a teacher who trains young warriors', 'an enemy from another kingdom', 'a servant in the royal palace'], a: 0 },
+      { q: 'Why did King Talhae rename the forest Gyerim?', c: ['A purple cloud had touched the ground.', 'A white rooster had crowed there.', 'Birds and animals had followed him.', 'Hogong had found gold there.'], a: 1 },
     ],
     lines: [
       ['해설', 'According to legend, one autumn night in the reign of King Talhae, Hogong was passing a village west of Wolseong.'],
@@ -81,6 +89,10 @@ export default {
       'A king from heaven met a queen from across the sea. What does this show about the kingdom of Gaya?',
       'King Suro refused the brides his ministers chose and waited for heaven. What was the purpose of this scene?',
       'To build a community with people from far away, what should we respect in each other?',
+    ],
+    quiz: [
+      { q: 'King Suro said he had a ‘sacred’ fate. What does ‘sacred’ mean?', c: ['holy and blessed by heaven', 'sad and lonely', 'dangerous and frightening', 'ordinary and plain'], a: 0 },
+      { q: 'What was inside the golden box that came down from the sky?', c: ['a baby boy', 'a letter from heaven', 'six golden eggs', 'a pair of silk trousers'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, before there was a kingdom, nine chiefs, including Adogan, ruled the land near the lower Nakdong River.'],
@@ -121,6 +133,10 @@ export default {
       'One flute could stop enemies, sickness, drought, and floods. What wishes does this idea reveal?',
       'If something like this flute could bring divided hearts together today, what would it be?',
     ],
+    quiz: [
+      { q: '“When the flute was played, enemies retreated.” What does ‘retreated’ mean?', c: ['attacked even harder', 'made peace and stayed', 'moved back and went away', 'hid inside the palace'], a: 2 },
+      { q: 'What happened when they put a piece of the jade belt into a stream?', c: ['It turned into a dragon and flew up.', 'It sank and was lost forever.', 'It became a bamboo flute.', 'It made the stream run dry.'], a: 0 },
+    ],
     lines: [
       ['해설', 'After King Munmu, who unified the Three Kingdoms, passed away, his son King Sinmun took the throne.'],
       ['해설', 'King Sinmun built Gameunsa, a temple near the East Sea, to honor his father.'],
@@ -157,6 +173,10 @@ export default {
       'One song changed a princess’s fate. What does Seodongyo show about the power of rumors?',
       'From a boy digging yams to a king, which side of Seodong does the story stress?',
       'How do false rumors hurt people today, and what can we do about it?',
+    ],
+    quiz: [
+      { q: '“This rumor has spread through the whole kingdom.” What is a ‘rumor’?', c: ['a royal order written by the king', 'a song played at a palace feast', 'a story people pass around that may not be true', 'a gift sent to another kingdom'], a: 2 },
+      { q: 'How did the gold reach the Silla palace?', c: ['Seodong carried it there on his back.', 'Monk Jimyeong moved it in one night.', 'The queen sent soldiers to fetch it.', 'The children brought it while singing.'], a: 1 },
     ],
     lines: [
       ['해설', 'According to legend, a woman lived alone with her son beside a pond south of the Baekje capital.'],
@@ -197,6 +217,10 @@ export default {
       'People hung Cheoyong’s face on their gates to keep evil away. How did this custom change the story?',
       'When you feel angry or treated unfairly, what is your own way to calm your feelings?',
     ],
+    quiz: [
+      { q: '“A plague spirit spread sickness among people.” What does ‘plague’ mean?', c: ['a heavy storm at sea', 'a great war between kingdoms', 'a long dry season without rain', 'a disease that spreads to many people'], a: 3 },
+      { q: 'How did Gaeunpo get its name?', c: ['The clouds and fog cleared when the king spoke.', 'The dragon’s seven sons danced there.', 'Cheoyong was married there.', 'Manghaesa Temple was built there.'], a: 0 },
+    ],
     lines: [
       ['해설', 'In King Heongang’s time, houses stretched from the Silla capital to the sea, and songs filled the streets.'],
       ['해설', 'According to legend, the king went on a trip to Gaeunpo by the East Sea and rested by the water.'],
@@ -236,6 +260,10 @@ export default {
       'The story sets forty years in a dream against one short nap. What effect does this have on readers?',
       'Have you ever felt disappointed after getting something you wanted very much?',
     ],
+    quiz: [
+      { q: '“We are only a burden to each other.” What does ‘burden’ mean?', c: ['a source of comfort and joy', 'a promise made before heaven', 'a gift saved for hard times', 'something heavy that causes worry or trouble'], a: 3 },
+      { q: 'What did Josin find when he dug at the mountain pass?', c: ['a pair of old shoes', 'a box of gold', 'a stone Buddha', 'an oil lamp'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, a Silla temple sent a monk named Josin to manage its farmland in the Myeongju region.'],
       ['해설', 'There Josin saw the daughter of Kim Heun, the local governor, and fell in love with her.'],
@@ -274,6 +302,10 @@ export default {
       'This story says secrets always come out. What message does it give to people with power?',
       'Cutting the bamboo only changed the sound. It did not stop it. How can we read this ending?',
       'When we carry a secret we cannot tell, how can we take care of our hearts?',
+    ],
+    quiz: [
+      { q: '“One came from a high family but was humble.” What does ‘humble’ mean?', c: ['very rich and fond of luxury', 'strong and fond of fighting', 'clever and fond of tricks', 'not proud of oneself'], a: 3 },
+      { q: 'Why did the hat maker shout in the empty bamboo forest?', c: ['The king ordered him to tell the truth.', 'Keeping the secret made it hard to breathe.', 'He wanted the queen to hear the secret.', 'He was lost and calling for help.'], a: 1 },
     ],
     lines: [
       ['해설', 'In the time of King Heonan of Silla, an eighteen-year-old hwarang named Eungnyeom was invited to a royal feast.'],
@@ -315,6 +347,10 @@ export default {
       'What role does the scene play when the ministers ask how she knew?',
       'Reading big changes from small clues is a useful skill. What kind of work needs it today?',
     ],
+    quiz: [
+      { q: '“She foresaw three things during her sixteen years on the throne.” What does ‘foresaw’ mean?', c: ['forgot soon after', 'wrote down in a book', 'knew before they happened', 'heard from a soldier'], a: 2 },
+      { q: 'What finally helped people understand what the queen meant by Doricheon?', c: ['Frogs croaked near her tomb in winter.', 'Sacheonwangsa was built below her tomb.', 'Peonies bloomed beside her tomb.', 'General Alcheon explained it to them.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Queen Seondeok, the daughter of King Jinpyeong, was the first woman to rule Silla.'],
       ['해설', 'According to the Samguk Yusa, she foresaw three things during her sixteen years on the throne.'],
@@ -355,6 +391,10 @@ export default {
       'He chose the sea instead of a grand tomb. What does this choice show about him?',
       'If there is something you want to leave behind after you are gone, what is it?',
     ],
+    quiz: [
+      { q: '“I will be content if I can protect the kingdom.” What does ‘content’ mean here?', c: ['angry and restless', 'satisfied and at peace', 'afraid and nervous', 'tired and sleepy'], a: 1 },
+      { q: 'Why was a hole facing east made under the main hall of Gameunsa?', c: ['So rainwater could flow into the sea', 'So monks could watch the sunrise', 'So the dragon king could come and go from the sea', 'So guards could see enemy ships'], a: 2 },
+    ],
     lines: [
       ['해설', 'As crown prince, King Munmu helped his father, King Muyeol, defeat Baekje. As king, he defeated Goguryeo.'],
       ['해설', 'Then he drove out the Tang army that wanted the peninsula, and the long war finally ended.'],
@@ -392,6 +432,10 @@ export default {
       'The two left on the same road but spread Buddhism in different ways. What do their lives show?',
       'Wonhyo did not recognize the Bodhisattva of Mercy. How can we read that scene?',
       'Even when a friend takes a different path, what attitude do we need to respect each other?',
+    ],
+    quiz: [
+      { q: '“The king sent him to Princess Yoseok, a widow.” What is a ‘widow’?', c: ['a woman who serves in a temple', 'a woman who teaches children', 'a woman who sells rice at market', 'a woman whose husband has died'], a: 3 },
+      { q: 'What happened when Wonhyo tried to enter the cave to meet the Bodhisattva?', c: ['Rough waves stopped him.', 'Uisang blocked his way.', 'A bluebird led him inside.', 'He met her at once.'], a: 0 },
     ],
     lines: [
       ['해설', 'Wonhyo and Uisang, two monks of Silla, set out together for Tang China to study Buddhism more deeply.'],
@@ -432,6 +476,10 @@ export default {
       'The maiden offered to take the punishment for her brothers. What value does her choice show?',
       'This story crosses the line between humans and tigers. What did the monk Iryeon want to stress?',
       'What does giving something up for others look like in our lives today?',
+    ],
+    quiz: [
+      { q: '“No one dared to stop it.” What does ‘dared’ mean?', c: ['had the time', 'had the money', 'had the order', 'had the courage'], a: 3 },
+      { q: 'Why did the maiden offer to take Heaven’s punishment?', c: ['To win a reward from the king.', 'To punish the people in the market.', 'To spare her three brothers.', 'To stop Kim Hyeon from following her.'], a: 2 },
     ],
     lines: [
       ['해설', 'Every early spring, Silla people walked around the pagoda of Heungnyunsa Temple to pray for blessings.'],

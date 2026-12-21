@@ -9,6 +9,10 @@ export default {
       'If you were Jungwoo, what would you ask Grandpa tonight?',
       'What moon shape do you remember best?',
     ],
+    quiz: [
+      { q: '“The moon reflects the light.” What does ‘reflects’ mean?', c: ['makes its own light', 'sends light back', 'hides the light', 'eats the light'], a: 1 },
+      { q: 'How long does the moon take to go around the Earth?', c: ['about a month', 'about a day', 'about a week', 'about a year'], a: 0 },
+    ],
     lines: [
       ['해설', 'One evening, Jungwoo looked up at the sky.'],
       ['정우', 'Grandpa, look! The moon is thin like a fingernail!'],
@@ -42,6 +46,10 @@ export default {
       'Did you like learning about day, night, and seasons?',
       'If you were Jungwoo, what else would you ask?',
       'Which season do you like best?',
+    ],
+    quiz: [
+      { q: '“The globe is tilted.” What does ‘tilted’ mean?', c: ['leaning to one side', 'standing very straight', 'lying flat', 'turned upside down'], a: 0 },
+      { q: 'Why don’t we feel dizzy when the Earth spins?', c: ['The Earth does not spin.', 'We spin with the Earth.', 'We are asleep at night.', 'The sun holds us still.'], a: 1 },
     ],
     lines: [
       ['해설', 'There was a big globe on the teacher’s desk.'],
@@ -77,6 +85,10 @@ export default {
       'If you were Jungwoo, which planet would you visit first?',
       'If you made a planet, what would you name it?',
     ],
+    quiz: [
+      { q: '“Its ground is red like rust.” What is ‘rust’?', c: ['white snow', 'red stuff on old metal', 'blue water', 'green grass'], a: 1 },
+      { q: 'Which planet is the biggest?', c: ['Jupiter', 'Mercury', 'Earth', 'Mars'], a: 0 },
+    ],
     lines: [
       ['해설', 'Jungwoo met a star scientist at the observatory.'],
       ['정우', 'How many planets go around the sun?'],
@@ -111,6 +123,10 @@ export default {
       'If you were Jungwoo, what picture would you make with stars?',
       'Have you ever looked at the stars at night?',
     ],
+    quiz: [
+      { q: 'What are ‘constellations’?', c: ['bright planets', 'dark clouds', 'star pictures', 'big moons'], a: 2 },
+      { q: 'Why can’t we see stars in the day?', c: ['The sunlight is too bright.', 'The stars go to sleep.', 'The stars move far away.', 'Clouds always hide them.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Jungwoo and Grandma lay on a mat at night.'],
       ['정우', 'Wow, so many stars! I can’t see them in the city.'],
@@ -143,6 +159,10 @@ export default {
       'Was a day in space fun to learn about?',
       'If you floated in space, what would you do first?',
       'What do you want to ask an astronaut?',
+    ],
+    quiz: [
+      { q: '“My body and my hair float.” What does ‘float’ mean?', c: ['fall down fast', 'grow very long', 'turn white', 'stay up in the air'], a: 3 },
+      { q: 'Where does the astronaut sleep?', c: ['in a big soft bed', 'on the floor', 'in a sleeping bag on the wall', 'in a chair by the window'], a: 2 },
     ],
     lines: [
       ['해설', 'Jungwoo’s class had a video call with a space station.'],
@@ -177,6 +197,10 @@ export default {
       'Did you like the story about the heart?',
       'If you were Jungwoo, how would you feel hearing your heart?',
       'When did your heart beat very fast?',
+    ],
+    quiz: [
+      { q: '“It is about as big as your fist.” What is a ‘fist’?', c: ['a big toe', 'a small ear', 'a hand closed tight', 'an open mouth'], a: 2 },
+      { q: 'What is blood like, says Mom?', c: ['a busy delivery truck', 'a loud drum', 'a cold river', 'a sleepy cat'], a: 0 },
     ],
     lines: [
       ['해설', 'Jungwoo came home after playing at the playground.'],
@@ -213,6 +237,10 @@ export default {
       'If you were Jungwoo, what would you feel when you bend your arm?',
       'What do you do to make your body strong?',
     ],
+    quiz: [
+      { q: '“He scraped his knee.” What does ‘scraped’ mean?', c: ['hurt the skin by rubbing', 'washed it clean', 'bent it fast', 'kicked a ball'], a: 0 },
+      { q: 'What moves our bones?', c: ['skulls', 'bandages', 'muscles', 'ribs'], a: 2 },
+    ],
     lines: [
       ['해설', 'Jungwoo fell down in a soccer game and scraped his knee.'],
       ['해설', 'A doctor put a bandage on it.'],
@@ -246,6 +274,10 @@ export default {
       'Did you like the story about wiggly teeth?',
       'If you were Jungwoo, what would you do with your tooth?',
       'How did you feel when your tooth first wiggled?',
+    ],
+    quiz: [
+      { q: '“The baby tooth gets loose.” What does ‘loose’ mean?', c: ['not held tight', 'very white', 'very big', 'very sharp'], a: 0 },
+      { q: 'What did Jungwoo do with his tooth?', c: ['threw it on the roof', 'gave it to the dentist', 'kept it in a little box', 'put it under his pillow'], a: 2 },
     ],
     lines: [
       ['해설', 'At breakfast, Jungwoo put down his spoon.'],
@@ -281,6 +313,10 @@ export default {
       'If you were a rice ball, which part would you like best?',
       'Do you chew your food well?',
     ],
+    quiz: [
+      { q: '“When you swallow, food goes down a long tube.” What does ‘swallow’ mean?', c: ['spit food out', 'smell food', 'cook food', 'send food down your throat'], a: 3 },
+      { q: 'What does the large intestine take from the food?', c: ['the spit', 'the teeth', 'the water', 'the blood'], a: 2 },
+    ],
     lines: [
       ['해설', 'Jungwoo put a big rice ball in his mouth. Gulp!'],
       ['아빠', 'Jungwoo, chew slowly.'],
@@ -314,6 +350,10 @@ export default {
       'How was the story about sleep and dreams?',
       'If you were Jungwoo, what dream would you want tonight?',
       'What helps you feel calm before bed?',
+    ],
+    quiz: [
+      { q: '“What if I have a scary dream?” What does ‘scary’ mean?', c: ['making you laugh', 'very short', 'making you afraid', 'very sweet'], a: 2 },
+      { q: 'Who needs more sleep, says Dad?', c: ['growing children', 'grown-ups', 'scientists', 'phones'], a: 0 },
     ],
     lines: [
       ['해설', 'At nine o’clock, Jungwoo was still playing with blocks.'],

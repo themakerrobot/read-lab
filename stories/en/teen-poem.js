@@ -9,6 +9,10 @@ export default {
       'Does the final promise not to cry really mean no tears, or the opposite?',
       'Have you ever hidden your feelings when parting from someone you cared about?',
     ],
+    quiz: [
+      { q: 'What does ‘scatter’ mean?', c: ['pile up in one place', 'hide away carefully', 'sell at a market', 'throw about in many directions'], a: 3 },
+      { q: 'What does the speaker promise to do when the loved one leaves?', c: ['beg them loudly to stay', 'let them go gently, without a word', 'follow them down the road', 'burn all the azaleas'], a: 1 },
+    ],
     lines: [
       ['해설', 'Kim So-wol published this poem in 1925 in his only poetry book, also called Azaleas.'],
       ['해설', 'The speaker imagines the day a loved one leaves, tired of the sight of the speaker.'],
@@ -42,6 +46,10 @@ export default {
       'How do images you can see and hear, like golden sand and singing leaves, shape the mood?',
       'If you could live anywhere with your family, where would your dream place be?',
     ],
+    quiz: [
+      { q: 'What does ‘glitters’ mean?', c: ['grows tall and green', 'shines with small flashes of light', 'turns dark and muddy', 'makes a loud noise'], a: 1 },
+      { q: 'Who does the child want to live by the river with?', c: ['his father and brother', 'his grandmother alone', 'his mother and older sister', 'his teacher and friends'], a: 2 },
+    ],
     lines: [
       ['해설', 'Kim So-wol first published this short poem in 1922.'],
       ['해설', 'He later placed it in his poetry book Azaleas in 1925.'],
@@ -64,6 +72,10 @@ export default {
       'What might the poet be saying through flowers that bloom and fall on the mountain?',
       'What kind of distance do you feel in the words blooming all alone, over there?',
       'Have you ever felt alone even when you were among many people?',
+    ],
+    quiz: [
+      { q: '“Blooming and falling mirror each other.” What does ‘mirror’ mean here?', c: ['match or reflect', 'break apart', 'hide from', 'fight against'], a: 0 },
+      { q: 'On the mountain, when do the flowers bloom and fall?', c: ['only in early spring', 'all year long, in autumn, spring, and summer', 'only on rainy nights', 'only in the cold winter'], a: 1 },
     ],
     lines: [
       ['해설', 'Kim So-wol published this poem in Azaleas in 1925.'],
@@ -101,6 +113,10 @@ export default {
       'Why does the speaker keep calling a name that never answers?',
       'How does repeating the same cry make the sorrow feel even larger?',
       'Is there something you never managed to say that still stays in your heart?',
+    ],
+    quiz: [
+      { q: 'What is a ‘rite’?', c: ['a kind of mountain song', 'a stone statue', 'a formal custom or ceremony', 'a written letter'], a: 2 },
+      { q: 'Where does the speaker call out the loved one’s name?', c: ['on a lonely mountain set apart', 'beside a quiet river', 'inside a dark house', 'at a busy market'], a: 0 },
     ],
     lines: [
       ['해설', 'Chohon is an old Korean rite in which people call out the name of someone who has just died.'],
@@ -144,6 +160,10 @@ export default {
       'How is the question in the last stanza different from the first two stanzas?',
       'Do you think we truly forget the people we miss as time passes?',
     ],
+    quiz: [
+      { q: 'What does ‘fade’ mean?', c: ['grow stronger every day', 'break suddenly', 'come back again', 'slowly become weaker or less clear'], a: 3 },
+      { q: 'How does the last stanza answer the gentle advice?', c: ['with a question', 'with a promise', 'with a joke', 'with a song'], a: 0 },
+    ],
     lines: [
       ['해설', 'Kim So-wol published this poem in Azaleas in 1925.'],
       ['해설', 'It reads like a quiet conversation between two people about forgetting.'],
@@ -171,6 +191,10 @@ export default {
       'What does the speaker really feel behind the words I have forgotten?',
       'How does the last stanza turn around the words repeated in every stanza?',
       'Have you ever said the opposite of what you felt? Why?',
+    ],
+    quiz: [
+      { q: 'What does ‘blame’ mean?', c: ['thank someone warmly', 'forget someone completely', 'say someone did something wrong', 'look for someone'], a: 2 },
+      { q: 'What will the speaker say if the loved one comes looking long after?', c: ['I still love you.', 'I have forgotten.', 'Please go away.', 'Where have you been?'], a: 1 },
     ],
     lines: [
       ['해설', 'Kim So-wol published this poem in Azaleas in 1925.'],
@@ -200,6 +224,10 @@ export default {
       'What feeling lies behind the strange words that the beloved left, yet was not let go?',
       'Have you ever turned a parting or a failure into new hope?',
     ],
+    quiz: [
+      { q: '“My startled heart bursts with new sorrow.” What does ‘startled’ mean?', c: ['calm and sleepy', 'proud and happy', 'suddenly surprised', 'bored and tired'], a: 2 },
+      { q: 'What did the speaker do with the force of endless sorrow?', c: ['poured it onto the crown of new hope', 'threw it into the river', 'locked it in a box', 'gave it back to the beloved'], a: 0 },
+    ],
     lines: [
       ['해설', 'Han Yong-un was a Buddhist monk, a poet, and an independence activist.'],
       ['해설', 'This is the title poem of his 1926 collection, The Silence of My Beloved.'],
@@ -227,6 +255,10 @@ export default {
       'What effect does it create when every line ends with a question about whose it is?',
       'Have you ever felt something in nature that words could not fully express?',
     ],
+    quiz: [
+      { q: 'What does ‘boundless’ mean?', c: ['very small and narrow', 'dark and dangerous', 'without any limit or end', 'calm and shallow'], a: 2 },
+      { q: 'In the poem, what is called someone’s footprint?', c: ['the falling paulownia leaf', 'the blue sky between clouds', 'the little winding stream', 'the evening glow'], a: 0 },
+    ],
     lines: [
       ['해설', 'Han Yong-un published this poem in The Silence of My Beloved in 1926.'],
       ['해설', 'Each line looks at something in nature and asks whose trace it might be.'],
@@ -249,6 +281,10 @@ export default {
       'What kind of love does the ferryboat show by waiting for the traveler even when trampled?',
       'How does comparing I and you to a ferryboat and a traveler show their relationship?',
       'Have you ever worked hard for someone without expecting anything in return?',
+    ],
+    quiz: [
+      { q: 'What does ‘trample’ mean?', c: ['step heavily on something', 'carry gently in your arms', 'wash clean with water', 'paint with bright colors'], a: 0 },
+      { q: 'What happens to the ferryboat while it waits?', c: ['It sinks into the river.', 'It wears away day after day.', 'It sails off to the sea.', 'It grows stronger each day.'], a: 1 },
     ],
     lines: [
       ['해설', 'Han Yong-un published this poem in The Silence of My Beloved in 1926.'],
@@ -282,6 +318,10 @@ export default {
       'How does the second stanza, refusing to obey anyone else, change the meaning of the poem?',
       'Have you ever felt free because of a promise or duty you chose yourself?',
     ],
+    quiz: [
+      { q: '“Obeying is sweeter than beautiful freedom.” What does ‘sweeter’ mean here?', c: ['more bitter and painful', 'more difficult and tiring', 'more pleasant and delightful', 'more dangerous and scary'], a: 2 },
+      { q: 'Why can the speaker not obey someone else?', c: ['The speaker loves freedom too much.', 'Then the speaker could not obey you.', 'The other person is unkind.', 'The speaker is too tired.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Han Yong-un published this poem in 1926, when Korea was under Japanese rule.'],
       ['해설', 'At first it seems to praise obedience, but the second stanza changes everything.'],
@@ -305,6 +345,10 @@ export default {
       'What feelings lie behind the question of whether spring comes even to stolen fields?',
       'How does talking to the sky, the wind, the skylark, and the barley make the poem feel?',
       'Is there something whose value you understood only after losing it?',
+    ],
+    quiz: [
+      { q: '“I feel so stifled.” What does ‘stifled’ mean?', c: ['full of joy and energy', 'very sleepy and calm', 'proud and strong', 'unable to breathe or speak freely'], a: 3 },
+      { q: 'What does the speaker fear at the end of the poem?', c: ['that even spring will be stolen', 'that the barley will not grow', 'that the rain will never stop', 'that he will get lost'], a: 0 },
     ],
     lines: [
       ['해설', 'Yi Sang-hwa published this poem in the magazine Gaebyeok in June 1926.'],
@@ -361,6 +405,10 @@ export default {
       'What effect do the contrasting colors, the blue waves and the red heart, create?',
       'How should we remember people who gave their lives for their country and neighbors?',
     ],
+    quiz: [
+      { q: 'What does ‘passion’ mean?', c: ['a quiet sleep', 'a small mistake', 'a long journey', 'a very strong feeling'], a: 3 },
+      { q: 'According to the narrator, where was Nongae from?', c: ['Seoul', 'Busan', 'Jinju', 'Pyongyang'], a: 2 },
+    ],
     lines: [
       ['해설', 'Byeon Yeong-ro published this poem in 1923.'],
       ['해설', 'It honors Nongae, a hero from the time of the Japanese invasions of Korea in the 1590s.'],
@@ -404,6 +452,10 @@ export default {
       'What people and scenes make up the hometown the poet longs for?',
       'What rhythm and feeling does the line repeated after every stanza give the poem?',
       'Is there a place you could never forget, even in your dreams?',
+    ],
+    quiz: [
+      { q: 'What is a ‘brazier’?', c: ['a straw pillow', 'a container for burning coals', 'a small stream', 'a bow and arrow'], a: 1 },
+      { q: 'What does the speaker’s old father do in the poem?', c: ['He props up his straw pillow.', 'He shoots arrows in the grass.', 'He gleans grain in the sun.', 'He leads the spotted ox.'], a: 0 },
     ],
     lines: [
       ['해설', 'Jeong Ji-yong published this poem in 1927.'],
@@ -457,6 +509,10 @@ export default {
       'Why might the poet put unmatched words together, like lonely and rapturous?',
       'Have you ever endured sadness without showing it to anyone?',
     ],
+    quiz: [
+      { q: 'What does ‘absent-mindedly’ mean?', c: ['without paying attention', 'with great care', 'very angrily', 'in a big hurry'], a: 0 },
+      { q: 'At the end, what does the speaker say ‘you’ flew away like?', c: ['a falling star', 'a white cloud', 'a mountain bird', 'a paper kite'], a: 2 },
+    ],
     lines: [
       ['해설', 'Jeong Ji-yong published this poem in 1930.'],
       ['해설', 'Many readers connect it with the loss of his young child.'],
@@ -484,6 +540,10 @@ export default {
       'What kind of day is the day the poet waited for so desperately?',
       'What feeling do the exaggerated images, like making a drum from his own body, reveal?',
       'Is there a day that you are longing for? What is it?',
+    ],
+    quiz: [
+      { q: 'What are ‘censors’?', c: ['people who print books', 'officials who block writing they dislike', 'teachers of poetry', 'fans who collect poems'], a: 1 },
+      { q: 'What did Sim Hun dream of in this poem?', c: ['the day Korea would be free', 'becoming a famous musician', 'a peaceful life by the river', 'traveling to faraway lands'], a: 0 },
     ],
     lines: [
       ['해설', 'Sim Hun wrote this poem in 1930, dreaming of the day Korea would be free.'],
@@ -520,6 +580,10 @@ export default {
       'What kind of song did the poet hope to plant in the wilderness?',
       'How does the flow of time, from the distant past to the far future, give the poem its size?',
       'Is there something you are preparing now for the future, even if it is hard?',
+    ],
+    quiz: [
+      { q: '“The scent of plum blossoms is faint.” What does ‘faint’ mean?', c: ['weak and hard to notice', 'strong and sharp', 'sweet and heavy', 'loud and clear'], a: 0 },
+      { q: 'Who will come riding a white horse thousands of years from now?', c: ['a crowing rooster', 'a mountain king', 'a great hero', 'a wandering monk'], a: 2 },
     ],
     lines: [
       ['해설', 'Yi Yuk-sa was a poet who fought for Korean independence.'],
@@ -558,6 +622,10 @@ export default {
       'What mood do the colors create, like green grapes, the blue sea, and white ramie?',
       'Have you ever prepared something with great care while waiting for someone?',
     ],
+    quiz: [
+      { q: '“July is the season when green grapes ripen.” What does ‘ripen’ mean?', c: ['become ready to eat', 'dry up and fall', 'turn into wine', 'get picked too early'], a: 0 },
+      { q: 'What will the awaited guest be dressed in?', c: ['a white ramie coat', 'a silver crown', 'a blue robe', 'a sailor’s uniform'], a: 2 },
+    ],
     lines: [
       ['해설', 'Yi Yuk-sa published this poem in 1939 in the magazine Munjang.'],
       ['해설', 'It imagines a summer homecoming full of color and hope.'],
@@ -592,6 +660,10 @@ export default {
       'What meaning might be hidden in the image of a rainbow made of steel?',
       'Have you ever found hope in a very difficult situation?',
     ],
+    quiz: [
+      { q: '“Whipped by the lash of a bitter season.” What is a ‘lash’?', c: ['a soft blanket', 'a blow from a whip', 'a warm fire', 'a gentle rain'], a: 1 },
+      { q: 'Where is the speaker swept at last?', c: ['to the far north', 'to the southern sea', 'to his hometown', 'to a big city'], a: 0 },
+    ],
     lines: [
       ['해설', 'Yi Yuk-sa published this poem in 1940 in the magazine Munjang.'],
       ['해설', 'The speaker is driven to the very edge, with nowhere left to stand.'],
@@ -620,6 +692,10 @@ export default {
       'What might the sky, the wind, and the stars each stand for in this poem?',
       'What do you think is the road that has been given to you?',
     ],
+    quiz: [
+      { q: '“Hoping for not one speck of shame.” What is a ‘speck’?', c: ['a huge mountain', 'a very tiny bit', 'a long road', 'a bright star'], a: 1 },
+      { q: 'What does the speaker say he must walk?', c: ['the road to the big city', 'a path around the mountain', 'the road back to his school', 'the road that has been given to him'], a: 3 },
+    ],
     lines: [
       ['해설', 'Yun Dong-ju wrote this poem in November 1941 to open a poetry book he hoped to publish.'],
       ['해설', 'He died in a Japanese prison in 1945, and the book came out in 1948.'],
@@ -647,6 +723,10 @@ export default {
       'What longing lies in the words and names the speaker gives to each star?',
       'What rhythm and feeling does repeating one star for create?',
       'If you called a name for each star, whose names would you call?',
+    ],
+    quiz: [
+      { q: '“The stars carved one by one in my heart.” What does ‘carved’ mean here?', c: ['washed away', 'cut deeply into, so they stay', 'hidden behind clouds', 'counted quickly'], a: 1 },
+      { q: 'What did the speaker do with his name on the hill?', c: ['He shouted it to the stars.', 'He carved it into a tree.', 'He wrote it and covered it with earth.', 'He wrote it in a letter to Mother.'], a: 2 },
     ],
     lines: [
       ['해설', 'Yun Dong-ju wrote this poem in November 1941, while studying in Seoul.'],
@@ -704,6 +784,10 @@ export default {
       'How does the image of a face in a well show the act of looking into oneself?',
       'Have you ever disliked yourself, and then felt sorry for yourself again?',
     ],
+    quiz: [
+      { q: '“I find a lonely well and quietly peer in.” What does ‘peer’ mean?', c: ['jump over quickly', 'shout loudly', 'walk away', 'look closely and carefully'], a: 3 },
+      { q: 'What does the speaker find by the rice paddy?', c: ['a small temple', 'an old bridge', 'a lonely well', 'a stone wall'], a: 2 },
+    ],
     lines: [
       ['해설', 'Yun Dong-ju wrote this poem in 1939.'],
       ['해설', 'The speaker looks into a lonely well and sees his own face.'],
@@ -733,6 +817,10 @@ export default {
       'Why is the speaker ashamed that a poem comes to him so easily?',
       'What change in the speaker do the last me and the first handshake show?',
       'Have you ever comforted yourself during a hard time?',
+    ],
+    quiz: [
+      { q: 'What is ‘tuition’?', c: ['a kind of night rain', 'a letter from a friend', 'money paid for school', 'a book of poems'], a: 2 },
+      { q: 'Where was Yun Dong-ju studying when he wrote this poem?', c: ['in Seoul', 'in Beijing', 'in Bukgando', 'in Tokyo'], a: 3 },
     ],
     lines: [
       ['해설', 'Yun Dong-ju wrote this poem in June 1942, while studying in Tokyo.'],
@@ -782,6 +870,10 @@ export default {
       'What will does the image of polishing a mirror with palms and soles show?',
       'How can looking back on past mistakes help you grow?',
     ],
+    quiz: [
+      { q: '“Night after night, let me polish my mirror.” What does ‘polish’ mean?', c: ['break into pieces', 'rub until clean and shiny', 'cover with a cloth', 'paint a picture on'], a: 1 },
+      { q: 'What appears in the mirror at the end of the poem?', c: ['a smiling child', 'an old king’s crown', 'a field of green grass', 'the back of a sad person'], a: 3 },
+    ],
     lines: [
       ['해설', 'Yun Dong-ju wrote this poem in 1942, before leaving to study in Japan.'],
       ['해설', 'Around then, he had to register a Japanese-style name in order to study there.'],
@@ -818,6 +910,10 @@ export default {
       'Why does the speaker want to leave for another home, even after coming home?',
       'What inner conflict do the speaker, the white bones, and the beautiful soul show?',
       'Have you ever wanted to leave a familiar place to find a new self?',
+    ],
+    quiz: [
+      { q: '“White bones quietly weathering away in the dark.” What does ‘weathering away’ mean?', c: ['slowly wearing down over time', 'growing bigger and stronger', 'flying up into the sky', 'shining brightly'], a: 0 },
+      { q: 'What does the faithful dog do all night long?', c: ['It sleeps by the door.', 'It runs to the mountains.', 'It barks at the darkness.', 'It digs in the yard.'], a: 2 },
     ],
     lines: [
       ['해설', 'Yun Dong-ju wrote this poem in September 1941.'],
@@ -856,6 +952,10 @@ export default {
       'What do you think the speaker has lost?',
       'What could it mean that the speaker remains on the other side of the wall?',
       'What is something you truly want to find as you go through life?',
+    ],
+    quiz: [
+      { q: '“The wall casts a long shadow over the road.” What does ‘casts’ mean here?', c: ['washes away', 'paints over', 'breaks apart', 'throws or makes appear'], a: 3 },
+      { q: 'Why does the speaker walk this road where no grass grows?', c: ['He is still there, beyond the wall.', 'He is going to his school.', 'He wants to meet a friend.', 'He likes the blue sky.'], a: 0 },
     ],
     lines: [
       ['해설', 'Yun Dong-ju wrote this poem in 1941.'],

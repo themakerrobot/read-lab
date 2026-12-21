@@ -9,6 +9,10 @@ export default {
       'What mood does the story create by opening with a time of hope and despair?',
       'How would people live in a society where anyone could disappear without a reason?',
     ],
+    quiz: [
+      { q: 'The world was full of ‘hope and despair.’ What does ‘despair’ mean?', c: ['great joy and laughter', 'deep pride in oneself', 'a feeling of calm', 'the loss of all hope'], a: 3 },
+      { q: 'What news did Lorry give Lucie about her father?', c: ['He was alive after eighteen years in prison.', 'He had died in a French prison long ago.', 'He had become a rich banker in Paris.', 'He had married again in England.'], a: 0 },
+    ],
     lines: [
       ['해설', 'In 1775, the world was full of hope and despair at the same time.'],
       ['해설', 'Some people spoke of a bright future. Others spoke of the end of the world.'],
@@ -48,6 +52,10 @@ export default {
       'What does it tell us when Doctor Manette gives a prison number instead of his name?',
       'How do the word written in wine and the endless knitting hint at what is coming?',
       'If we want to stay beside someone with an old wound, what should we be careful about?',
+    ],
+    quiz: [
+      { q: 'A man ‘scrawled the word BLOOD on a wall.’ What does ‘scrawled’ mean?', c: ['wrote quickly and messily', 'painted slowly and carefully', 'read out loud', 'rubbed away'], a: 0 },
+      { q: 'When asked his name, what did Doctor Manette answer?', c: ['the name of his daughter', 'the name of his old servant', 'the name of his wife', 'his prison number in the North Tower'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Lorry told Lucie that her father, a prisoner for years, was still alive.'],
@@ -90,6 +98,10 @@ export default {
       'What does the scene of Carton talking to his face in the mirror show about his heart?',
       'In a trial where one witness can decide life or death, what rules must a society protect?',
     ],
+    quiz: [
+      { q: '‘The jury found Darnay not guilty.’ What is a ‘jury’?', c: ['a group of soldiers who guard a prison', 'a group of lawyers who defend a prisoner', 'a group of people who decide a verdict in court', 'a group of bankers who lend money'], a: 2 },
+      { q: 'Why did Carton say he hated Darnay?', c: ['Darnay had insulted him in court.', 'Darnay was what Carton might have been.', 'Darnay owed him a lot of money.', 'Darnay had taken his job as a lawyer.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Lucie found her father in a Paris attic and brought him to England.'],
       ['해설', 'In 1780, the Old Bailey court in London was packed with people watching.'],
@@ -130,6 +142,10 @@ export default {
       'How do you feel about Madame Defarge silently knitting and watching?',
       'If what I would inherit was built on the pain of others, should I accept it?',
     ],
+    quiz: [
+      { q: '‘People screamed and scattered.’ What does ‘scattered’ mean?', c: ['gathered close together', 'ran off in different directions', 'stood completely still', 'fell down on the ground'], a: 1 },
+      { q: 'What happened to the gold coin the Marquis threw into the street?', c: ['Gaspard kept it in his pocket.', 'Madame Defarge knitted it into a scarf.', 'Defarge gave it to the poor.', 'Someone threw it back into his carriage.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Darnay was set free from a treason trial because he looked like Carton.'],
       ['해설', 'At a grand house in Paris, great nobles gathered for a splendid party.'],
@@ -169,6 +185,10 @@ export default {
       'Carton confessed his love but asked for nothing. What kind of love is that?',
       'How does the sound of the hammer on the wedding day show the doctor’s wound?',
       'Does getting rid of things that bring back painful memories help us heal, or not?',
+    ],
+    quiz: [
+      { q: 'The doctor could be heard ‘pacing in his room.’ What does ‘pacing’ mean?', c: ['sleeping very deeply', 'walking back and forth', 'singing very softly', 'writing many letters'], a: 1 },
+      { q: 'What did Carton promise Lucie?', c: ['He would never drink again.', 'He would leave London forever.', 'He would become Darnay’s lawyer.', 'He would gladly give his life to protect someone dear to her.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Darnay refused his family’s wealth, and his uncle was killed in his castle.'],
@@ -211,6 +231,10 @@ export default {
       'Why is the idea of knitting the names for revenge into a pattern so chilling?',
       'To change long-standing inequality, what should a society do before an explosion comes?',
     ],
+    quiz: [
+      { q: 'Defarge said, ‘Today that fortress stops frightening us.’ What is a ‘fortress’?', c: ['a small church in the country', 'a strong building made for defense', 'a busy market in the city', 'a quiet house by the sea'], a: 1 },
+      { q: 'What was carved on the wall of the cell in the North Tower?', c: ['the word BLOOD', 'the name Evrémonde', 'the letters A and M', 'the name Lucie'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Lucie married Darnay, and the doctor briefly fell back into his old wound.'],
       ['해설', 'In London, Lucie raised a daughter. A son born later died young.'],
@@ -250,6 +274,10 @@ export default {
       'Darnay went to save Gabelle, knowing the danger. Was it responsibility or recklessness?',
       'What feelings does Lucie standing under the prison window every day stir in you?',
       'Why is it dangerous to punish people only because of the family they were born into?',
+    ],
+    quiz: [
+      { q: '‘In France, there were checkpoints everywhere.’ What are ‘checkpoints’?', c: ['places where travelers buy food', 'places where travelers are stopped and checked', 'places where horses are changed', 'places where letters are sent'], a: 1 },
+      { q: 'What did Lucie do every day while Darnay was in prison?', c: ['She stood two hours on a corner facing a prison window.', 'She visited him in his cell.', 'She wrote letters to the Tribunal.', 'She worked in the prison hospital.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, the Bastille fell, and Defarge found something in the North Tower.'],
@@ -291,6 +319,10 @@ export default {
       'How is Carton in this part different from the man who lived on drink?',
       'When a crowd’s cheers turn to anger in one day, how should a person judge what is right?',
     ],
+    quiz: [
+      { q: 'Darnay ‘was accused by the Defarges.’ What does ‘accused’ mean?', c: ['praised for bravery', 'set free from prison', 'paid for his work', 'blamed for a crime'], a: 3 },
+      { q: 'How did Darnay get home after he was found not guilty?', c: ['Lorry drove him home in a coach.', 'He walked home alone at night.', 'The crowd carried him home in a chair.', 'Defarge led him home on horseback.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Darnay was arrested in Paris, and the doctor tried hard to save him.'],
       ['해설', 'After a year and three months in prison, Darnay stood before the Revolutionary Tribunal.'],
@@ -330,6 +362,10 @@ export default {
       'Is it justice to punish children for crimes their parents committed, or is it another wrong?',
       'What tragedy does it add that a letter written long ago now points at the doctor’s son-in-law?',
       'What should a society do so that a victim’s deep wound does not lead only to revenge?',
+    ],
+    quiz: [
+      { q: 'The doctor wrote, ‘I denounce them and their family.’ What does ‘denounce’ mean?', c: ['secretly protect', 'publicly accuse', 'quietly forgive', 'warmly welcome'], a: 1 },
+      { q: 'What did Madame Defarge plan to do besides accusing Darnay?', c: ['Free Doctor Manette from his sickness.', 'Leave Paris with her husband.', 'Accuse his wife and child, too.', 'Help Carton get into the prison.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Darnay was arrested again, and Carton made a secret deal with Barsad.'],
@@ -371,6 +407,10 @@ export default {
       'Carton thought he had wasted his life. What did he win back with his last choice?',
       'In Part 1, the words Recalled to life appeared. What new meaning do they gain at the end?',
       'In an age of anger and revenge, what power can one person’s quiet choice have?',
+    ],
+    quiz: [
+      { q: 'Beside Carton was ‘a young seamstress.’ What is a ‘seamstress’?', c: ['a woman who sells wine', 'a woman who sews for a living', 'a woman who guards a prison', 'a woman who teaches children'], a: 1 },
+      { q: 'Under what name was Darnay carried out of Paris?', c: ['Charles Darnay', 'John Barsad', 'Jarvis Lorry', 'Sydney Carton'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Darnay was sentenced to death because of the doctor’s old letter.'],

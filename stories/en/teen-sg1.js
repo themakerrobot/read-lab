@@ -9,6 +9,10 @@ export default {
       'What feeling does the peach garden in full bloom add to the three men’s oath?',
       'When you choose friends who share your dreams, what matters most to you?',
     ],
+    quiz: [
+      { q: '“They scattered a large Yellow Turban army in their first battle.” What does ‘scattered’ mean?', c: ['joined together as one group', 'trained carefully for a long time', 'paid with gold and silk', 'broke up and sent in many directions'], a: 3 },
+      { q: 'Why did Dong Zhuo look down on the three brothers?', c: ['They had lost their first battle.', 'They had no official rank.', 'They wore yellow scarves.', 'They had no weapons of their own.'], a: 1 },
+    ],
     lines: [
       ['해설', 'The story of the Three Kingdoms begins as the Han dynasty, nearly four hundred years old, was fading away.'],
       ['해설', 'In the palace, eunuchs used the emperor’s power to sell government posts. The people suffered from hunger and heavy taxes.'],
@@ -50,6 +54,10 @@ export default {
       'What do Cao Cao’s words after killing Lu Boshe’s family reveal about his character?',
       'Why does the scene of the still-warm wine feel stronger than a long description of the battle?',
       'Have you ever misunderstood someone because of suspicion? What should you have checked first?',
+    ],
+    quiz: [
+      { q: '“Filled with suspicion, Cao Cao attacked the family.” What does ‘suspicion’ mean?', c: ['a feeling that someone may mean harm', 'a feeling of deep thanks', 'a feeling of great hunger', 'a feeling of calm and peace'], a: 0 },
+      { q: 'What showed how quickly Guan Yu defeated Hua Xiong?', c: ['The drums had not yet started.', 'The wine Cao Cao poured was still warm.', 'Yuan Shu was still laughing.', 'The sun had not yet risen.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Liu Bei, Guan Yu, and Zhang Fei became sworn brothers and fought the Yellow Turbans.'],
@@ -95,6 +103,10 @@ export default {
       'How could the chain plan split two men apart without a single sword?',
       'When rumors try to come between two people, how can we find the truth?',
     ],
+    quiz: [
+      { q: '“Beside him always stood his adopted son Lu Bu.” What does ‘adopted’ mean?', c: ['born first in a family', 'taken into a family as one’s own child', 'trained to fight as a soldier', 'sent away from home'], a: 1 },
+      { q: 'What caused the deep crack between Lu Bu and Dong Zhuo?', c: ['The emperor sent Lu Bu a secret letter.', 'Wang Yun paid Lu Bu with gold.', 'Dong Zhuo threw a halberd at him.', 'Diaochan asked Lu Bu to leave the city.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Cao Cao failed to kill Dong Zhuo and fled. Dong Zhuo burned Luoyang and moved to Chang’an.'],
       ['해설', 'In Chang’an, nothing could stop Dong Zhuo. Beside him always stood his adopted son Lu Bu, the greatest warrior in the land.'],
@@ -137,6 +149,10 @@ export default {
       'Cao Cao tried to save Chen Gong but executed Lu Bu. What does this tell us about his leadership?',
       'Liu Bei blamed the thunder for dropping his chopsticks. What skill with words and actions do you see?',
       'Have you seen that even a very talented person is hard to work with once trust is lost?',
+    ],
+    quiz: [
+      { q: '“A hero holds a great ambition in his heart.” What does ‘ambition’ mean?', c: ['a deep fear of failing', 'a strong wish to achieve something great', 'a large amount of money', 'a promise between friends'], a: 1 },
+      { q: 'How did Liu Bei explain dropping his chopsticks?', c: ['He said his hands were cold.', 'He said the wine was too strong.', 'He said he felt sick.', 'He said the thunder startled him.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Wang Yun and Diaochan’s chain plan led to Dong Zhuo’s death at Lu Bu’s hands.'],
@@ -182,6 +198,10 @@ export default {
       'When Cao Cao said not to chase Guan Yu, what calculation and what feeling were behind it?',
       'If you had to choose between someone who is kind to you and your first promise, what would guide you?',
     ],
+    quiz: [
+      { q: '“Cao Cao hesitated, but he felt no promise was too much.” What does ‘hesitated’ mean?', c: ['laughed out loud', 'paused because he was unsure', 'agreed at once', 'shouted in anger'], a: 1 },
+      { q: 'Why did Zhang Fei point his spear at Guan Yu at Gucheng?', c: ['He did not recognize Guan Yu’s face.', 'Guan Yu had taken his horse.', 'He heard Guan Yu had surrendered to Cao Cao.', 'Liu Bei had ordered him to.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Cao Cao’s talk of heroes shocked Liu Bei, and he finally escaped from Xuchang to Xuzhou.'],
       ['해설', 'Furious, Cao Cao attacked Xuzhou with a huge army. Liu Bei fled to Yuan Shao, and Zhang Fei went missing.'],
@@ -225,6 +245,10 @@ export default {
       'Why was attacking the food stores better than a head-on fight for Cao Cao’s smaller army?',
       'Between a friend who tells hard truths and one who only says nice things, whom do you listen to more?',
     ],
+    quiz: [
+      { q: '“His nervous officers bowed their heads at his generosity.” What does ‘generosity’ mean?', c: ['willingness to forgive and give freely', 'great skill in battle', 'fear of being punished', 'love of fine food'], a: 0 },
+      { q: 'Why did Tian Feng believe Yuan Shao would not spare him?', c: ['Because Tian Feng had joined Cao Cao', 'Because Tian Feng had burned the food', 'Because Yuan Shao had lost the battle', 'Because Yuan Shao had won the battle'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Guan Yu passed five gates and met Liu Bei and Zhang Fei again at Gucheng.'],
       ['해설', 'In the north, Yuan Shao ruled four provinces and raised a huge army. Cao Cao’s army was only a fraction of its size.'],
@@ -266,6 +290,10 @@ export default {
       'Liu Bei humbled himself and visited three times. What attitude does this show a leader needs?',
       'In what ways did Zhuge Liang’s plan to divide the land into three read the situation correctly?',
       'If there is someone you really want to learn from, what could you do to win their heart?',
+    ],
+    quiz: [
+      { q: '“I want to show my sincerity.” What does ‘sincerity’ mean?', c: ['great strength in battle', 'skill with clever words', 'honest and true feelings', 'wealth and power'], a: 2 },
+      { q: 'What did Liu Bei do while Zhuge Liang was napping on the third visit?', c: ['He had Zhang Fei wake him up.', 'He waited below the steps until evening.', 'He left a letter and went home.', 'He came back the next morning.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Cao Cao defeated Yuan Shao at Guandu and took the north.'],
@@ -310,6 +338,10 @@ export default {
       'At Bowang and Xinye, Zhuge Liang used land, wind, and water. What do his methods have in common?',
       'Have you ever earned the respect of people who did not believe in you at first?',
     ],
+    quiz: [
+      { q: '“An officer behind him grew uneasy.” What does ‘uneasy’ mean?', c: ['worried and nervous', 'calm and happy', 'tired and sleepy', 'angry and loud'], a: 0 },
+      { q: 'What happened when Guan Yu broke the sandbags on the White River?', c: ['Fire spread across every roof.', 'The bridge fell into the river.', 'The water came roaring down.', 'Dust rose thick in the woods.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, after three visits to the cottage, Liu Bei welcomed Zhuge Liang as his military adviser.'],
       ['해설', 'Cao Cao gave his general Xiahou Dun a hundred thousand soldiers to attack Liu Bei at Xinye.'],
@@ -353,6 +385,10 @@ export default {
       'Zhang Fei stopped a great army with dust and a loud shout. What feeling in the enemy did he use?',
       'Have you seen someone keep their responsibility to the end to protect another person?',
     ],
+    quiz: [
+      { q: '“How can I abandon those who trusted and followed me?” What does ‘abandon’ mean?', c: ['leave behind without help', 'lead to safety', 'pay back in gold', 'teach to fight'], a: 0 },
+      { q: 'Why did Liu Bei set A Dou on the ground?', c: ['The child was crying too loudly.', 'He wanted Zhang Fei to hold him.', 'He had almost lost a great general for him.', 'He had to cut the bridge quickly.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Zhuge Liang beat Cao Cao’s army with fire and water at Bowang and Xinye.'],
       ['해설', 'But more than a hundred thousand refugees followed Liu Bei. Pulling carts and bundles, they walked only about ten li a day.'],
@@ -395,6 +431,10 @@ export default {
       'Sun Quan cut the desk to show his decision. What kind of courage does this show a leader needs?',
       'Zhuge Liang hurt Sun Quan’s pride on purpose. What effect was he aiming for?',
       'For a big goal, how much hardship would you be willing to take on?',
+    ],
+    quiz: [
+      { q: 'Cao Cao suggested a hunt with his huge army. “It was a threat.” What does ‘threat’ mean?', c: ['a warning that harm will come', 'a friendly invitation to a feast', 'a gift to make peace', 'a request for help'], a: 0 },
+      { q: 'Why did Sun Quan strike the corner off his desk with his sword?', c: ['To test how sharp his new sword was', 'To punish Huang Gai for arguing', 'To warn that no one should speak of surrender', 'To frighten Zhuge Liang into leaving'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, thanks to Zhao Zilong and Zhang Fei, Liu Bei barely escaped at Changban and fled to Jiangxia.'],
@@ -440,6 +480,10 @@ export default {
       'What was the most important foundation of Zhuge Liang’s plans with the fog and the wind?',
       'When you face something others call impossible, how could you prepare to gain confidence?',
     ],
+    quiz: [
+      { q: '“He suddenly collapsed and took to his bed.” What does ‘collapsed’ mean?', c: ['jumped up with joy', 'ran away in fear', 'fell down suddenly from weakness', 'shouted loudly in anger'], a: 2 },
+      { q: 'What did Pang Tong advise Cao Cao to do with his ships?', c: ['Burn the old ships before winter.', 'Link the big ships with iron rings.', 'Send the ships back north.', 'Fill the ships with straw.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Huang Gai let himself be beaten to prepare a false surrender that would fool Cao Cao.'],
       ['해설', 'A few days before that, Zhou Yu called Zhuge Liang before the generals and asked him a question.'],
@@ -483,6 +527,10 @@ export default {
       'Was Guan Yu letting Cao Cao go an act of loyalty, or did he fail in his duty?',
       'Cao Cao chose the smoky road on purpose. What weakness of clever people does this show?',
       'When rules clash with a personal debt of kindness, what would guide your decision?',
+    ],
+    quiz: [
+      { q: '“Liu Bei asked anxiously.” What does ‘anxiously’ mean?', c: ['in a cheerful way', 'in a worried way', 'in an angry way', 'in a sleepy way'], a: 1 },
+      { q: 'Why did Cao Cao choose the narrow Huarong road?', c: ['He thought the smoke there was a trick.', 'It was the widest and driest road.', 'Guan Yu had invited him there.', 'His scouts said Liu Bei was there.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Zhuge Liang got arrows with straw boats in the fog and called up the southeast wind.'],

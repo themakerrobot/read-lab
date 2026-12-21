@@ -9,6 +9,10 @@ export default {
       'What do Joe’s words to the convict show us about the kind of man Joe is?',
       'How much do you agree that even a criminal is just a human being when he is starving?',
     ],
+    quiz: [
+      { q: '“The man gulped down the food like a hungry dog.” What does ‘gulped’ mean?', c: ['smelled carefully', 'shared with others', 'swallowed quickly in big amounts', 'threw away'], a: 2 },
+      { q: 'What did the convict tell the soldiers about the stolen food?', c: ['Pip had brought it to him.', 'The other convict had stolen it.', 'He had found it on the marsh.', 'He took it from the blacksmith’s house himself.'], a: 3 },
+    ],
     lines: [
       ['해설', 'On the afternoon of Christmas Eve, a boy stood alone in a churchyard beside the gray marshes.'],
       ['해설', 'His name was Philip Pirrip. As a small child he could not say it, so he called himself Pip.'],
@@ -50,6 +54,10 @@ export default {
       'Why did a few words from Estella make Pip ashamed of his hands and boots?',
       'What do the stopped clocks and the faded wedding dress tell us about Miss Havisham?',
       'Have you ever felt small because of how you looked in someone else’s eyes?',
+    ],
+    quiz: [
+      { q: 'Miss Havisham’s house was large and ‘gloomy’. What does ‘gloomy’ mean?', c: ['bright and cheerful', 'small and crowded', 'new and shiny', 'dark and sad-looking'], a: 3 },
+      { q: 'What did Joe tell Pip after Pip admitted his lies?', c: ['He should go back and apologize.', 'Lies will not make him uncommon.', 'He should tell his sister at once.', 'Estella would surely forgive him.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Pip secretly brought food to an escaped convict on the marshes.'],
@@ -93,6 +101,10 @@ export default {
       'How does Biddy’s question reveal feelings that Pip himself had not seen?',
       'If I choose my dream only to win someone’s approval, is that dream truly mine?',
     ],
+    quiz: [
+      { q: 'Orlick and Mrs. Joe had a big ‘quarrel’. What is a ‘quarrel’?', c: ['a friendly game', 'a long journey', 'a quiet talk', 'an angry argument'], a: 3 },
+      { q: 'What did Biddy ask when Pip said he wanted to be a gentleman?', c: ['Whether it was for himself or to show the girl', 'Whether Joe would let him leave the forge', 'Whether he had enough money to begin', 'Whether Miss Havisham had promised it'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Pip met Estella and felt ashamed of his own life for the first time.'],
       ['해설', 'His visits to the house went on for years. Estella grew more beautiful, but stayed cold.'],
@@ -133,6 +145,10 @@ export default {
       'Why did the news of great expectations feel so different to Pip, Joe and Biddy?',
       'What satire is hidden in how the tailor and Pumblechook suddenly change toward Pip?',
       'Does the world still treat people differently when they suddenly become rich?',
+    ],
+    quiz: [
+      { q: 'Pumblechook ‘boasted’ that he had seen Pip’s future. What does ‘boasted’ mean?', c: ['whispered a secret', 'cried quietly', 'apologized politely', 'talked too proudly about himself'], a: 3 },
+      { q: 'What did Joe say when Jaggers offered him payment?', c: ['He wanted no money if it was for Pip’s good.', 'He asked for twenty-five guineas.', 'He asked to go to London too.', 'He said Pip owed him money.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Pip became Joe’s apprentice, and his sister was attacked and lost her speech.'],
@@ -176,6 +192,10 @@ export default {
       'What fun and meaning does Wemmick add by being a different person at the office and at home?',
       'In a society that measures gentlemen by looks and spending, where does true dignity come from?',
     ],
+    quiz: [
+      { q: 'Miss Havisham was a rich ‘heiress’. What is an ‘heiress’?', c: ['a woman who receives a family’s wealth', 'a woman who works as a servant', 'a woman who teaches children', 'a woman who sells fine clothes'], a: 0 },
+      { q: 'Why did Herbert want to call Pip “Handel”?', c: ['Handel was Pip’s real middle name.', 'Mr. Jaggers told him to.', 'Pip had asked for a new name.', 'The name Pip sounded a bit stiff to him.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Pip was promised a fortune by an unknown giver and left his village.'],
       ['해설', 'London was dirtier and noisier than Pip had imagined. Jaggers’s office was near the courts.'],
@@ -216,6 +236,10 @@ export default {
       'What lay deep in Pip’s heart when he could not welcome Joe’s visit?',
       'What does Estella’s warning that she has no heart reveal about her?',
       'Like Pip secretly helping his friend, what is the value of doing good without being seen?',
+    ],
+    quiz: [
+      { q: 'Joe stood ‘awkwardly’ in his best clothes. What does ‘awkwardly’ mean?', c: ['in a proud way', 'in an angry way', 'in an uncomfortable, clumsy way', 'in a cheerful way'], a: 2 },
+      { q: 'What did Estella warn Pip about herself?', c: ['She had no heart.', 'She was going abroad again.', 'She was already married.', 'She was afraid of Miss Havisham.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Pip began a gentleman’s life in London with Herbert.'],
@@ -258,6 +282,10 @@ export default {
       'How does Pip’s mistaken belief in Miss Havisham make us see the earlier story differently?',
       'Do you think the value of help changes depending on who gives it?',
     ],
+    quiz: [
+      { q: 'Pip’s ‘benefactor’ was not Miss Havisham. What is a ‘benefactor’?', c: ['a person who tells lies', 'a person who guards prisoners', 'a person who builds ships', 'a person who gives help or money'], a: 3 },
+      { q: 'Why was it dangerous for Magwitch to be in England?', c: ['He owed Jaggers a lot of money.', 'He could be put to death for returning.', 'Joe would report him to the police.', 'He had lost all his money.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Pip’s love for Estella grew, and he secretly helped Herbert’s future.'],
       ['해설', 'On a stormy night while Herbert was away on business, Pip sat alone reading.'],
@@ -298,6 +326,10 @@ export default {
       'Is Miss Havisham’s regret too late, or does it still have meaning?',
       'What effect does it have when the stories of Magwitch and Miss Havisham both lead to Compeyson?',
       'Do people still treat others differently because of their clothes and the way they speak?',
+    ],
+    quiz: [
+      { q: 'Compeyson was a ‘swindler’. What is a ‘swindler’?', c: ['a person who cheats people out of money', 'a person who rows boats', 'a person who keeps a house', 'a person who sells corn'], a: 0 },
+      { q: 'What did Herbert’s note to Pip reveal?', c: ['Estella wanted to marry Pip after all.', 'The man who left Miss Havisham was Compeyson.', 'Orlick had attacked Pip’s sister.', 'Jaggers knew Magwitch was in England.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Pip learned that his benefactor was Magwitch, not Miss Havisham.'],
@@ -340,6 +372,10 @@ export default {
       'What does the secret of Estella’s birth show about this novel’s view of class and family?',
       'How should we respond to deep love shown by someone who once committed a crime?',
     ],
+    quiz: [
+      { q: '“Magwitch, a returned convict! Surrender!” What does ‘surrender’ mean?', c: ['swim away fast', 'hide your face', 'row harder', 'stop fighting and give up'], a: 3 },
+      { q: 'Who confessed to attacking Pip’s sister?', c: ['Compeyson', 'Orlick', 'Drummle', 'Magwitch'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Pip saved Miss Havisham from the fire, and Estella married Drummle.'],
       ['허버트', 'Provis had a wife and a little daughter. His wife was tried for murder.'],
@@ -380,6 +416,10 @@ export default {
       'Pip lost his whole fortune. What did he gain in the end?',
       'Both the beginning and the end feature the marsh village and Joe. What feeling does this create?',
       'What makes a true gentleman, or simply a good person, money or the heart?',
+    ],
+    quiz: [
+      { q: 'Pip walked out of the ‘ruins’ with Estella. What are ‘ruins’?', c: ['a large flower garden', 'a busy market', 'a newly built house', 'what is left of a destroyed building'], a: 3 },
+      { q: 'What did Joe do while Pip was ill?', c: ['He nursed Pip and paid his debts.', 'He sent Biddy to look after Pip.', 'He asked Herbert for money.', 'He wrote to Estella for help.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Magwitch was caught while trying to escape, and Compeyson drowned in the river.'],

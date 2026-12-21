@@ -12,6 +12,10 @@ export default {
     title: 'Potatoes, Part 1',
     names: { 해설: 'Narrator' },
     outro: MID,
+    quiz: [
+      { q: '“She had a vague fear of doing anything immoral.” What does ‘vague’ mean?', c: ['very sharp and strong', 'sudden and loud', 'not clear or exact', 'shared by everyone'], a: 2 },
+      { q: 'Why could Bongnyeo not get food by begging in the slum?', c: ['The city had banned begging in Pyongyang.', 'People would not give food to a healthy young woman.', 'Other beggars chased her away every day.', 'Her husband took all the food she got.'], a: 1 },
+    ],
     lines: [
       ['해설', 'This is Potatoes, a short story by Kim Dong-in, published in 1925.'],
       ['해설', 'You will hear a short summary of the story in English, not a translation of the original text.'],
@@ -51,6 +55,10 @@ export default {
       'At the end, money changes hands over her body. Why do you think the writer ends the story so calmly?',
       'The story suggests that poverty can change a person’s morals. How far do you agree?',
     ],
+    quiz: [
+      { q: '“Bongnyeo only snorted.” What does ‘snorted’ mean?', c: ['cried quietly with her face hidden', 'laughed loudly with real joy', 'sang a short happy song', 'made a rough sound through the nose in scorn'], a: 3 },
+      { q: 'What did Bongnyeo’s neighbor get from the other Chinese farmer?', c: ['three heads of cabbage', 'three won', 'a basket of sweet potatoes', 'one hundred won'], a: 0 },
+    ],
     lines: [
       ['해설', 'Autumn came. At night, the slum women went to steal from the vegetable fields of Chinese farmers.'],
       ['해설', 'In the local dialect, the potatoes in the title are sweet potatoes.'],
@@ -86,6 +94,10 @@ export default {
     title: 'The Water Mill, Part 1',
     names: { 해설: 'Narrator' },
     outro: MID,
+    quiz: [
+      { q: '“He has no son to inherit his wealth.” What does ‘inherit’ mean?', c: ['to spend money very quickly', 'to steal from a rich family', 'to hide something in a safe place', 'to receive something after the owner dies'], a: 3 },
+      { q: 'How do Bang-won and his wife make a living?', c: ['He lives in Sin’s house and farms Sin’s land.', 'He runs the water mill by the stream.', 'He sells rice at the town market.', 'He teaches children in the village.'], a: 0 },
+    ],
     lines: [
       ['해설', 'This is The Water Mill, a short story by Na Do-hyang, published in 1925.'],
       ['해설', 'You will hear a short summary of the story in English, not a translation of the original text.'],
@@ -113,6 +125,10 @@ export default {
     title: 'The Water Mill, Part 2',
     names: { 해설: 'Narrator' },
     outro: MID,
+    quiz: [
+      { q: 'Bang-won asks his wife to plead with Sin’s wife. What does ‘plead’ mean?', c: ['to shout at someone in anger', 'to ask in a serious, begging way', 'to tell a clever lie', 'to pay money for a favor'], a: 1 },
+      { q: 'How do the villagers react when they hear the couple fighting?', c: ['They run to call the police.', 'They help the wife run away.', 'They go and tell Sin Chi-gyu.', 'They laugh and call it another lovers’ quarrel.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Three days later, Sin Chi-gyu calls Bang-won to the front of his house.'],
       ['해설', 'Sin thanks him for his hard work, and then adds the word but.'],
@@ -141,6 +157,10 @@ export default {
     title: 'The Water Mill, Part 3',
     names: { 해설: 'Narrator' },
     outro: MID,
+    quiz: [
+      { q: 'Bang-won even wants to apologize to his wife. What does ‘apologize’ mean?', c: ['to say you are sorry', 'to leave without a word', 'to shout and complain', 'to pay back money'], a: 0 },
+      { q: 'On the way home, what does Bang-won say about money?', c: ['It is the most important thing in life.', 'He will soon have plenty of it.', 'Sin should share some of it with him.', 'It kills people, and people came first.'], a: 3 },
+    ],
     lines: [
       ['해설', 'That evening, Bang-won comes home a little drunk.'],
       ['해설', 'His anger has melted, and he even wants to apologize to his wife.'],
@@ -177,6 +197,10 @@ export default {
       'The water mill appears at both the beginning and the end. What effect does this structure create?',
       'Do people with money and power still control other people’s lives today? How can we stop it?',
     ],
+    quiz: [
+      { q: 'She refuses to return to a poor and lowly life. What does ‘lowly’ mean?', c: ['humble and low in rank', 'noble and grand', 'quiet and peaceful', 'busy and noisy'], a: 0 },
+      { q: 'What does Sin Chi-gyu think after he recovers?', c: ['He should say sorry to Bang-won.', 'He was lucky, since prison got rid of Bang-won.', 'He must leave the village soon.', 'He wants Bang-won to come back and work.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Three months pass. Bang-won finishes his prison term for assault and is released.'],
       ['해설', 'Sin Chi-gyu has recovered at home, and now Bang-won’s wife lives with him.'],
@@ -210,6 +234,10 @@ export default {
     title: 'Red Flames, Part 1',
     names: { 해설: 'Narrator' },
     outro: MID,
+    quiz: [
+      { q: '“Chinese sled drivers mock him.” What does ‘mock’ mean?', c: ['to help someone kindly', 'to follow someone quietly', 'to laugh at someone unkindly', 'to pay someone money'], a: 2 },
+      { q: 'Who is In, the Chinese man who owns the land at Dalliso?', c: ['Mun’s old neighbor', 'a sled driver', 'Mun’s younger brother', 'Mun’s son-in-law'], a: 3 },
+    ],
     lines: [
       ['해설', 'This is Red Flames, a short story by Choe Seo-hae, published in 1927.'],
       ['해설', 'You will hear a short summary of the story in English, not a translation of the original text.'],
@@ -243,6 +271,10 @@ export default {
     title: 'Red Flames, Part 2',
     names: { 해설: 'Narrator' },
     outro: MID,
+    quiz: [
+      { q: 'In Gyeonggi, Mun ate little more than bran. What is ‘bran’?', c: ['sweet white rice', 'fresh meat', 'the rough outer covering of grain', 'salted fish'], a: 2 },
+      { q: 'Why does Mun now live and farm in Ppaeheo?', c: ['In gave him a field there and forced him to move.', 'He ran away from In one night.', 'His wife was born in that village.', 'He bought land there with his harvest.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Now the story goes back to the autumn of the year before.'],
       ['해설', 'Mun and his wife are working in their yard when the landlord In arrives.'],
@@ -276,6 +308,10 @@ export default {
     title: 'Red Flames, Part 3',
     names: { 해설: 'Narrator' },
     outro: MID,
+    quiz: [
+      { q: '“Mun feels a surge of anger.” What does ‘surge’ mean?', c: ['a sudden strong rush', 'a slow fading away', 'a quiet sadness', 'a polite smile'], a: 0 },
+      { q: 'Why does Mun drop the stone instead of throwing it at the dogs?', c: ['The dogs had already run away.', 'In told him to put it down.', 'The stone was frozen to the ground.', 'He remembered a Korean was shot for killing a Chinese man’s dog.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Back in the present, Mun stands at In’s gate, painted with fierce generals from old Chinese tales.'],
       ['해설', 'A pack of dogs rushes at him, barking, and one bites his trouser leg.'],
@@ -308,6 +344,10 @@ export default {
     title: 'Red Flames, Part 4',
     names: { 해설: 'Narrator' },
     outro: MID,
+    quiz: [
+      { q: '“His wife lies wrapped in a ragged quilt.” What does ‘ragged’ mean?', c: ['thick and new', 'bright red', 'old and torn', 'wet and heavy'], a: 2 },
+      { q: 'What does Old Han do to try to help Mun’s wife?', c: ['He runs to call a doctor from town.', 'He goes to In’s house to bring Yong-rye.', 'He gives her medicine from China.', 'He chants a spell and pricks her lip with a needle.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Evening falls, and darkness creeps into the poor little huts of Ppaeheo.'],
       ['해설', 'In Mun’s hut, the walls are covered with soot and stains from crushed bedbugs.'],
@@ -341,6 +381,10 @@ export default {
       'What did the fire mean to Mun, and what might the red flames in the last sentence symbolize?',
       'How do the descriptions of snowstorms in Gando reveal the characters’ situation?',
       'When wronged people cannot get help from the law, what should society do for them?',
+    ],
+    quiz: [
+      { q: '“Whirlwinds tear at the roofs and haystacks.” What are ‘whirlwinds’?', c: ['heavy falls of snow', 'winds that spin around in circles', 'sudden floods of water', 'loud claps of thunder'], a: 1 },
+      { q: 'What does Mun set on fire first behind In’s fence?', c: ['the tenants’ huts', 'the front gate', 'a huge stack of barley straw', 'the workers’ room'], a: 2 },
     ],
     lines: [
       ['해설', 'It is the night after Mun’s wife died. Once again, a fierce wind is blowing.'],

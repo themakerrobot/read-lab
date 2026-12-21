@@ -9,6 +9,10 @@ export default {
       'What do the hub of a wheel and an empty bowl show about being useful?',
       'In a society where people rush to have more, what would it look like to live like water?',
     ],
+    quiz: [
+      { q: 'A clay bowl is useful because it is ‘hollow’. What does ‘hollow’ mean?', c: ['very heavy', 'brightly painted', 'empty inside', 'cracked and broken'], a: 2 },
+      { q: 'According to Chapter 78, what is water better at than anything else?', c: ['climbing up to high places', 'wearing down the hard and strong', 'fighting with other things', 'staying still forever'], a: 1 },
+    ],
     lines: [
       ['해설', 'The Tao Te Ching is a short book said to be written by Laozi. It is also called the Laozi.'],
       ['해설', 'The first part is about Tao, the Way. The second part is about Te, or virtue.'],
@@ -50,6 +54,10 @@ export default {
       'Who do the cicada and the little bird that laughed at the giant bird remind you of?',
       'Can something called useless become useful when seen with different eyes?',
     ],
+    quiz: [
+      { q: 'Huizi spoke of a big tree so ‘twisted’ that no carpenter would look at it. What does ‘twisted’ mean?', c: ['tall and straight', 'bent and crooked', 'young and small', 'dry and dead'], a: 1 },
+      { q: 'Why did the cicada and the little dove laugh at Peng?', c: ['They could not see why it flew so high.', 'Its wings were too small to fly.', 'It changed back into a fish.', 'It flew to the wrong sea.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Zhuangzi was a thinker of China’s Warring States period. With Laozi, he stands for the Daoist school.'],
       ['해설', 'Instead of dry arguments, the book Zhuangzi shares its ideas through strange and clever fables.'],
@@ -90,6 +98,10 @@ export default {
       'The two kings wanted to help Hundun but killed him. What was their mistake?',
       'How can we tell if something we did with good intentions actually hurt someone?',
     ],
+    quiz: [
+      { q: 'Cook Ding slides the knife into the ‘gaps’. What are ‘gaps’?', c: ['sharp edges of a blade', 'heavy bones of an ox', 'empty spaces between things', 'loud sounds of music'], a: 2 },
+      { q: 'On the bridge, how did Zhuangzi answer Huizi’s question about the fish?', c: ['You are not me, so how do you know I don’t know?', 'I was once a fish in a dream.', 'The fish told me they were happy.', 'You are right, I cannot know.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, we met the giant bird, the big gourd, and the butterfly dream.'],
       ['해설', 'This time we begin with Cook Ding, from the third chapter on caring for life.'],
@@ -129,6 +141,10 @@ export default {
       'Is it the prisoners’ fault that they believed the shadows were real?',
       'What does it mean that the man who returned to the cave was laughed at?',
       'How different is the world we see on our screens from the shadows on the cave wall?',
+    ],
+    quiz: [
+      { q: 'At first the freed man would be too ‘dazzled’ to see anything. What does ‘dazzled’ mean?', c: ['afraid of the dark', 'unable to see because of bright light', 'tired from climbing', 'happy to be free'], a: 1 },
+      { q: 'After getting used to the light, what did the freed man see last of all?', c: ['reflections in water', 'the stars and moon', 'the sun itself', 'shadows on the wall'], a: 2 },
     ],
     lines: [
       ['해설', 'Plato’s Republic is written as a dialogue in which Socrates asks, what is justice?'],
@@ -171,6 +187,10 @@ export default {
       'How does the example of Milo the wrestler’s meals show that the middle is different for each person?',
       'What kind of person are my daily habits turning me into?',
     ],
+    quiz: [
+      { q: 'Courage lies between ‘rashness’ and cowardice. What is ‘rashness’?', c: ['being afraid of everything', 'spending too much money', 'refusing to share with others', 'acting boldly without thinking of danger'], a: 3 },
+      { q: 'What did the example of Milo the wrestler show?', c: ['Wrestlers should eat ten pounds of food.', 'Happiness comes from one good day.', 'The right amount is not the same for everyone.', 'Stealing is wrong in itself.'], a: 2 },
+    ],
     lines: [
       ['해설', 'The Nicomachean Ethics is Aristotle’s book about how people can live well.'],
       ['해설', 'Today we look at his ideas on happiness, habit, and the mean, in our own words.'],
@@ -210,6 +230,10 @@ export default {
       'What does it mean that an emperor left writings he never meant to show anyone?',
       'Every morning he prepared himself to meet difficult people. What kind of attitude is that?',
       'When I don’t want to get up in the morning, what can I say I am getting up for?',
+    ],
+    quiz: [
+      { q: 'He expected to meet people who are nosy and ‘ungrateful’. What does ‘ungrateful’ mean?', c: ['very curious', 'very proud', 'full of envy', 'not thankful'], a: 3 },
+      { q: 'What did he tell himself when he did not want to get up?', c: ['The war would end very soon.', 'Sleep was good for his health.', 'He was rising to do a human being’s work.', 'Ants and bees sleep late too.'], a: 2 },
     ],
     lines: [
       ['해설', 'Meditations is a book of notes that the Roman emperor Marcus Aurelius wrote to himself.'],
@@ -251,6 +275,10 @@ export default {
       'What kind of person does the rock standing against the waves describe?',
       'Stop talking about what a good person is and be one. What does that ask of me today?',
     ],
+    quiz: [
+      { q: 'You can ‘retreat’ into yourself at any time. What does ‘retreat’ mean here?', c: ['attack with great force', 'travel to a far country', 'go back to a quiet, safe place', 'argue loudly with others'], a: 2 },
+      { q: 'In what language was Meditations written?', c: ['Latin', 'Greek', 'French', 'Chinese'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, we looked at the thank-you list in Meditations and the morning promise.'],
       ['해설', 'This time, we read passages on peace of mind, in our own words.'],
@@ -290,6 +318,10 @@ export default {
       'If we separate what we can control from what we cannot, how do our worries change?',
       'What attitude lies in saying I gave it back instead of I lost it?',
       'A former slave saw freedom as a matter of the mind. What does that mean for us today?',
+    ],
+    quiz: [
+      { q: 'When the ship stops, you may go ‘ashore’ for water or shells. What does ‘ashore’ mean?', c: ['into the deep water', 'up to the captain’s room', 'under the sea', 'onto the land from the ship'], a: 3 },
+      { q: 'What did the example of the sheep teach?', c: ['Eat slowly and carefully every day.', 'Share your food with other people.', 'Show your learning by how you act, not by boasting.', 'Learn from animals in the field.'], a: 2 },
     ],
     lines: [
       ['해설', 'Epictetus was a Stoic philosopher in the Roman Empire. When he was young, he was a slave.'],
@@ -331,6 +363,10 @@ export default {
       'Why is the line about never being in danger often mistaken for winning every battle?',
       'How could you use Sunzi’s ideas, not in war, but in study, sports, or conflicts?',
     ],
+    quiz: [
+      { q: 'All warfare is based on ‘deception’. What is ‘deception’?', c: ['telling the truth', 'building walls', 'tricking others', 'training soldiers'], a: 2 },
+      { q: 'According to Sunzi, what happens if you know yourself but not the enemy?', c: ['You win every battle.', 'You win one and lose one.', 'Every battle is dangerous.', 'You never need to fight.'], a: 1 },
+    ],
     lines: [
       ['해설', 'The Art of War is a book on strategy. It is said to be the work of Sun Wu, from the Spring and Autumn period.'],
       ['해설', 'Sima Qian’s Records of the Grand Historian says he was a general who served King Helu of Wu.'],
@@ -371,6 +407,10 @@ export default {
       'How does the scene of playing with his cat show the way Montaigne sees human beings?',
       'Before calling a different custom savage, what should we look at first?',
     ],
+    quiz: [
+      { q: 'What do I know? is used like Montaigne’s ‘motto’. What is a ‘motto’?', c: ['a short saying that sums up a belief', 'a long book of essays', 'a carved ceiling beam', 'a game played with a cat'], a: 0 },
+      { q: 'What does the French word essai mean?', c: ['a finished conclusion', 'a test or a try', 'a diary of daily life', 'a letter to a friend'], a: 1 },
+    ],
     lines: [
       ['해설', 'Michel de Montaigne lived in sixteenth-century France. He worked as a judge and retired at thirty-eight.'],
       ['해설', 'He set up a library in the tower of his castle and began writing down whatever came to mind.'],
@@ -410,6 +450,10 @@ export default {
       'What does it mean that bringing peace to the world starts with improving yourself?',
       'What was in the heart of the king who carved be new every day on his washbasin?',
       'Others do it once, and I do it a hundred times. Where could I use that promise?',
+    ],
+    quiz: [
+      { q: 'One of the Eight Items is making your will ‘sincere’. What does ‘sincere’ mean?', c: ['honest and true', 'strong and fast', 'proud and loud', 'quiet and sad'], a: 0 },
+      { q: 'According to the Mean, if others can do something once, what should I do?', c: ['do it only once', 'do it a hundred times', 'give up and rest', 'ask them to do it for me'], a: 1 },
     ],
     lines: [
       ['해설', 'The Great Learning and the Doctrine of the Mean were once chapters in a book called the Book of Rites.'],
@@ -452,6 +496,10 @@ export default {
       'Why did Yi Hwang teach the young king with pictures instead of only words?',
       'Why did Yi I put setting goals and dropping old habits as the first steps of learning?',
       'If I chose one old habit I should drop now, what would it be?',
+    ],
+    quiz: [
+      { q: 'The teachings could be seen at a ‘glance’. What is a ‘glance’?', c: ['a long talk', 'a quick look', 'a deep sleep', 'a careful drawing'], a: 1 },
+      { q: 'Why did Yi I say aiming to become a sage is not too high a goal?', c: ['Sages and ordinary people share the same nature.', 'The king ordered everyone to become a sage.', 'Becoming a sage takes only a few days.', 'Yi Hwang told him so in a dream.'], a: 0 },
     ],
     lines: [
       ['해설', 'Toegye Yi Hwang and Yulgok Yi I are counted among the greatest Neo-Confucian scholars of Joseon.'],

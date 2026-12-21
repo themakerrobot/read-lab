@@ -9,6 +9,10 @@ export default {
       'Heo Saeng closed his books after seven years and left home. How might his wife judge that choice?',
       'If people still buy up goods today to raise prices, who gets hurt, and how?',
     ],
+    quiz: [
+      { q: '“He asked for a fortune without any shame.” What does ‘shame’ mean?', c: ['a feeling of embarrassment', 'a feeling of great joy', 'a large amount of money', 'a promise to pay back'], a: 0 },
+      { q: 'Why did Heo Saeng buy up all the horsehair on Jeju Island?', c: ['He wanted to make ropes for his ships.', 'He planned to give it to Rich Byeon.', 'He needed it to build a house.', 'He knew people would need it for manggeon.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Below Namsan Mountain in Seoul, in a leaky straw-roofed house, lived a scholar named Heo Saeng.'],
       ['해설', 'He did nothing but read books every day. His wife barely kept the family alive by sewing for others.'],
@@ -52,6 +56,10 @@ export default {
       'When Heo Saeng reached for his sword after Yi Wan’s answers, what anger and disappointment did it show?',
       'Can we find people today who delay needed changes because of pride or appearances?',
     ],
+    quiz: [
+      { q: '“Nagasaki in Japan had a famine.” What does ‘famine’ mean?', c: ['a big summer festival', 'a serious lack of food', 'a long war at sea', 'a heavy rainstorm'], a: 1 },
+      { q: 'Why did Heo Saeng get angry at Yi Wan?', c: ['Yi Wan refused to pay back the money.', 'Yi Wan arrested the bandits on the island.', 'Yi Wan called all three plans difficult.', 'Yi Wan laughed at his torn clothes.'], a: 2 },
+    ],
     lines: [
       ['해설', 'At that time, thousands of bandits roamed the Byeonsan area, and even the local officials could do nothing.'],
       ['해설', 'Heo Saeng went alone to the bandits’ hideout and met their leader.'],
@@ -93,6 +101,10 @@ export default {
       'Why did Dasan believe that a fallen family needed to study even harder?',
       'He left his sons diligence and thrift instead of wealth. What kind of father’s heart does this show?',
       'If hard times came to you, what would you fill that time with, like Dasan did?',
+    ],
+    quiz: [
+      { q: 'Dasan left his sons two words, diligence and thrift. What does ‘thrift’ mean?', c: ['hard and steady work', 'deep respect for parents', 'a love of reading', 'careful use of money'], a: 3 },
+      { q: 'What did Dasan tell Hakyu to do when he was raising chickens?', c: ['Read old books, try new methods, and write it down.', 'Sell the chickens and buy more books.', 'Stop raising chickens and study for the exam.', 'Give the chickens to poor neighbors.'], a: 0 },
     ],
     lines: [
       ['해설', 'In 1801, the scholar Jeong Yak-yong, called Dasan, was caught up in a crackdown on Catholics. He was exiled to Gangjin in the far south.'],

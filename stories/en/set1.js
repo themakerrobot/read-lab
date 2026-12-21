@@ -9,6 +9,10 @@ export default {
       'If you were the Stork, what would you do?',
       'What food do you like to share with friends?',
     ],
+    quiz: [
+      { q: 'What is a ‘beak’?', c: ['a bird’s hard mouth', 'a fox’s long tail', 'a deep soup bowl', 'a tall glass jar'], a: 0 },
+      { q: 'Why could the fox not eat at the stork’s house?', c: ['The food was too hot.', 'He could not put his nose in the jar.', 'He was not hungry.', 'The stork ate it all.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there was a fox.'],
       ['해설', 'The fox liked to play tricks on friends.'],
@@ -43,6 +47,10 @@ export default {
       'Was the story fun?',
       'If you were the man, how would you feel in the wind?',
       'What makes you feel warm and happy?',
+    ],
+    quiz: [
+      { q: '“The man held his coat tight.” What does ‘tight’ mean?', c: ['loosely and gently', 'with one finger', 'far away from him', 'firmly, not letting go'], a: 3 },
+      { q: 'Why did the man take off his coat?', c: ['The wind blew it off.', 'He got hot.', 'It got wet.', 'The Wind asked him to.'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago, the Sun and the Wind lived in the sky.'],
@@ -79,6 +87,10 @@ export default {
       'If you were the Tortoise, how would you feel at the end?',
       'What do you keep trying every day?',
     ],
+    quiz: [
+      { q: 'What is a ‘race’?', c: ['a long nap under a tree', 'a big party with friends', 'a slow walk up a hill', 'a contest to see who is fastest'], a: 3 },
+      { q: 'Where did the race end?', c: ['at the river', 'at the big tree on the hill', 'at the hare’s house', 'at the bottom of the hill'], a: 1 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there was a fast hare. There was a slow tortoise, too.'],
       ['토끼', 'Tortoise, you are so slow! Ha ha!'],
@@ -113,6 +125,10 @@ export default {
       'Did you like the story?',
       'If you were the Mouse, would you help the Lion?',
       'When did a friend help you?',
+    ],
+    quiz: [
+      { q: 'What is a ‘paw’?', c: ['an animal’s foot', 'an animal’s tail', 'a big net', 'a sharp tooth'], a: 0 },
+      { q: 'Why did the lion catch the mouse?', c: ['The mouse took his food.', 'The mouse ran over his nose.', 'The mouse bit his tail.', 'The mouse sang too loudly.'], a: 1 },
     ],
     lines: [
       ['해설', 'Once upon a time, there was a big lion.'],
@@ -149,6 +165,10 @@ export default {
       'If you were the Ant, would you share your food?',
       'What do you get ready for before school?',
     ],
+    quiz: [
+      { q: '“They carried food.” What does ‘carried’ mean?', c: ['threw away', 'sang about', 'ate up', 'held and took along'], a: 3 },
+      { q: 'What did the grasshopper say when the ant asked him to get food?', c: ['Yes, right now!', 'Not now. Maybe tomorrow.', 'I have lots of food.', 'Winter is warm.'], a: 1 },
+    ],
     lines: [
       ['해설', 'It was a hot summer day.'],
       ['해설', 'The ants worked hard. They carried food. Work, work, work!'],
@@ -183,6 +203,10 @@ export default {
       'Did you like the story?',
       'If you were the boy, what would you say to the people?',
       'Why is it good to tell the truth?',
+    ],
+    quiz: [
+      { q: 'What does ‘bored’ mean?', c: ['very scared', 'very hungry', 'tired of having nothing to do', 'very happy'], a: 2 },
+      { q: 'What did the boy do all night?', c: ['He slept in the village.', 'He ran after the wolf.', 'He told more lies.', 'He looked for his sheep.'], a: 3 },
     ],
     lines: [
       ['해설', 'Once upon a time, a boy took care of sheep. Baa, baa.'],

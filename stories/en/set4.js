@@ -9,6 +9,10 @@ export default {
       'If you were the Crow, what would you do?',
       'When something is hard for you, what do you do?',
     ],
+    quiz: [
+      { q: 'What is a ‘pitcher’?', c: ['a small bird', 'a dry pond', 'a big stone', 'a jug for holding water'], a: 3 },
+      { q: 'Why did the crow not push the pitcher over?', c: ['The pitcher was too heavy.', 'The water would go into the ground.', 'The sparrow said no.', 'He was too tired.'], a: 1 },
+    ],
     lines: [
       ['해설', 'It was a hot summer. There was no rain.'],
       ['해설', 'The rivers were dry. The ponds were dry, too.'],
@@ -43,6 +47,10 @@ export default {
       'Was the story fun?',
       'If you were the farmer, what would you do?',
       'What do you have that is special to you?',
+    ],
+    quiz: [
+      { q: '“One egg a day was enough.” What does ‘enough’ mean?', c: ['too little to use', 'as much as you need', 'far too much', 'nothing at all'], a: 1 },
+      { q: 'What did the farmer buy with the first golden egg?', c: ['rice and warm clothes', 'a new goose', 'a big house', 'gold and silver'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, a poor farmer and his wife lived in a village.'],
@@ -86,6 +94,10 @@ export default {
       'If you were a mouse, what would you say?',
       'Is there something easy to say but hard to do?',
     ],
+    quiz: [
+      { q: 'What does ‘quietly’ mean?', c: ['very loudly', 'very fast', 'with a bell', 'without making noise'], a: 3 },
+      { q: 'Why did Chubby Mouse say he could not put on the bell?', c: ['He was too small.', 'He was too scared.', 'He was too slow.', 'He was too sleepy.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Many mice lived in a big house.'],
       ['해설', 'There was a lot of food. The mice were happy.'],
@@ -121,6 +133,10 @@ export default {
       'If you were the Crow, what would you do?',
       'What do you do when someone says very nice words to you?',
     ],
+    quiz: [
+      { q: '“The crow felt very proud.” What does ‘proud’ mean?', c: ['pleased with yourself', 'very sad', 'very hungry', 'very sleepy'], a: 0 },
+      { q: 'What did the fox ask the crow to do?', c: ['fly away', 'share the cheese', 'come down', 'sing a song'], a: 3 },
+    ],
     lines: [
       ['해설', 'One sunny day, a crow found a piece of cheese.'],
       ['까마귀', 'Cheese! I will sit on a high branch and eat it.'],
@@ -154,6 +170,10 @@ export default {
       'Was the story fun?',
       'If you were one of the brothers, what would you do?',
       'What do you like to do together with your family?',
+    ],
+    quiz: [
+      { q: 'What is a ‘bundle’?', c: ['many things tied together', 'one small stick', 'a red apple', 'a long rope'], a: 0 },
+      { q: 'Why did the brothers fight?', c: ['They lost a stick.', 'Their father was angry.', 'They each wanted the apple.', 'They could not sleep.'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, a father lived with his three sons.'],

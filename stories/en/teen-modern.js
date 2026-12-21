@@ -9,6 +9,10 @@ export default {
       'What feelings might be behind Jeomsun’s rooster fights and her angry words?',
       'Have you ever had trouble because you could not read someone’s feelings?',
     ],
+    quiz: [
+      { q: '“She did not even flinch.” What does ‘flinch’ mean?', c: ['move back suddenly in fear or surprise', 'laugh out loud', 'speak in a low voice', 'stand up and leave'], a: 0 },
+      { q: 'Why did the boy push Jeomsun’s potatoes back?', c: ['The potatoes were cold and old.', 'He felt hurt by her words.', 'He had already eaten lunch.', 'Her mother was watching them.'], a: 1 },
+    ],
     lines: [
       ['해설', 'This story was written by Kim Yu-jeong and published in 1936.'],
       ['해설', 'It is set in a mountain village in Gangwon Province, told by a seventeen-year-old farm boy.'],
@@ -44,6 +48,10 @@ export default {
       'What was Jeomsun’s true feeling when she offered potatoes and started the rooster fights?',
       'Why does the narrator never notice Jeomsun’s feelings, and how does that make the story funny?',
       'Have you ever shown your liking for someone in a strange way, or seen a friend do it?',
+    ],
+    quiz: [
+      { q: '“Jeomsun glares at him.” What does ‘glares’ mean?', c: ['smiles at someone sweetly', 'looks away shyly', 'winks at someone', 'looks at someone angrily'], a: 3 },
+      { q: 'What does Jeomsun promise after the boy kills her rooster?', c: ['She will bring him more potatoes.', 'She won’t tell anyone about it.', 'She will buy him a new rooster.', 'She will tell his father.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Jeomsun offered the boy potatoes, and he refused. Since then, she has been making his life hard.'],
@@ -84,6 +92,10 @@ export default {
       'What makes the father-in-law’s excuse about Jeomsun’s height so funny?',
       'When a promise keeps getting put off, how do you usually speak up?',
     ],
+    quiz: [
+      { q: '“He suddenly feels it is all pointless.” What does ‘pointless’ mean?', c: ['very exciting', 'too difficult to understand', 'having no use or meaning', 'very funny'], a: 2 },
+      { q: 'Why does the father-in-law say the wedding cannot happen yet?', c: ['Jeomsun has not grown up yet.', 'The narrator has not paid him.', 'The harvest has been too poor.', 'Jeomsun wants to marry someone else.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Spring, Spring is a short story by Kim Yu-jeong, published in 1935.'],
       ['해설', 'The narrator is a young man who works for a farmer as a future son-in-law.'],
@@ -120,6 +132,10 @@ export default {
       'What does Mungtae’s story about the earlier sons-in-law show about the father-in-law?',
       'Have you ever changed what you did after listening to someone else? How did it turn out?',
     ],
+    quiz: [
+      { q: '“As she picked up the dishes, she muttered to herself.” What does ‘muttered’ mean?', c: ['shouted very loudly', 'spoke quietly and not clearly', 'sang a cheerful song', 'laughed happily'], a: 1 },
+      { q: 'According to Mungtae, why does the farmer take in future sons-in-law?', c: ['He wants many grandchildren.', 'The village head ordered him to.', 'His daughters asked him to.', 'He uses them as free workers.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, the narrator pretended to be sick and took his father-in-law to the village head.'],
       ['해설', 'The day before, he had been upset after seeing Jeomsun bring him lunch.'],
@@ -154,6 +170,10 @@ export default {
       'Why did the father-in-law keep using Jeomsun’s height as an excuse to delay the wedding?',
       'What makes the fight between the narrator and his father-in-law so funny?',
       'If you worked with someone who kept putting off a promise, what would you do?',
+    ],
+    quiz: [
+      { q: 'Mungtae has his own grudge against the farmer. What is a ‘grudge’?', c: ['a bad feeling kept because of an old wrong', 'a kind of farming tool', 'a happy memory of the past', 'money that someone owes'], a: 0 },
+      { q: 'Why does the narrator grab his father-in-law’s beard?', c: ['The father-in-law asked him to.', 'He knows Jeomsun is watching through the fence.', 'He wants to get his wages back.', 'The village head told him to.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Mungtae told the narrator that his father-in-law was just using him.'],
@@ -192,6 +212,10 @@ export default {
       'How does the scene where his wife begs him not to go out hint at what will happen?',
       'Have you ever kept yourself extra busy to forget a worry?',
     ],
+    quiz: [
+      { q: '“Kim hesitates.” What does ‘hesitates’ mean?', c: ['runs off very fast', 'laughs out loud', 'falls asleep', 'stops for a moment because he is unsure'], a: 3 },
+      { q: 'What did Kim’s wife beg him to do that morning?', c: ['buy her some medicine', 'take the baby out', 'stay home today', 'find a doctor'], a: 2 },
+    ],
     lines: [
       ['해설', 'A Lucky Day is a short story by Hyun Jin-geon, published in 1924.'],
       ['해설', 'It takes place in Seoul during Japanese colonial rule, on a cold, rainy winter day.'],
@@ -225,6 +249,10 @@ export default {
       'What fear can you sense when Kim gets drunk and angry?',
       'When you feel joy and worry at the same time, how do you usually act?',
     ],
+    quiz: [
+      { q: '“He boasts that he earned thirty won today.” What does ‘boasts’ mean?', c: ['whispers a secret', 'asks for help', 'talks too proudly about himself', 'says he is sorry'], a: 2 },
+      { q: 'Why did the man with the huge bag need a rickshaw?', c: ['He had missed his train.', 'He could not fit on the crowded streetcar.', 'He was too sick to walk.', 'He was a friend of Kim’s.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Kim Cheomji took a student to the station for a big fare.'],
       ['해설', 'Holding the money, he feels as happy as if he were suddenly rich.'],
@@ -255,6 +283,10 @@ export default {
       'How does the title, A Lucky Day, clash with the ending? What do we call this kind of technique?',
       'Why did Kim Cheomji keep putting off going home?',
       'How is the life of poor city people in the 1920s similar to or different from life today?',
+    ],
+    quiz: [
+      { q: '“The title’s cruel irony shows how hard life was.” What does ‘irony’ mean here?', c: ['a happy ending to a story', 'a result that is the opposite of what is expected', 'a true event from history', 'a funny joke between friends'], a: 1 },
+      { q: 'What did Kim bring home for his wife?', c: ['medicine', 'rice cakes', 'seolleongtang', 'a warm blanket'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Kim Cheomji got drunk with his friend Chisam at a bar.'],
@@ -289,6 +321,10 @@ export default {
       'Why did Heo scold Dong-i at the Chungju House tavern?',
       'How is Heo’s donkey described, and what does it mean to him?',
       'Is there a day in your life that you think you will never forget?',
+    ],
+    quiz: [
+      { q: '“An old cloth seller with a pockmarked face.” What does ‘pockmarked’ mean?', c: ['covered with small scars or holes', 'very red and round', 'thin and pale', 'covered with a thick beard'], a: 0 },
+      { q: 'What did Heo refuse to do after losing all his savings?', c: ['walk to Daehwa', 'visit Bongpyeong again', 'sell his donkey', 'stop selling cloth'], a: 2 },
     ],
     lines: [
       ['해설', 'When the Buckwheat Blooms is a short story by Lee Hyo-seok, published in 1936.'],
@@ -325,6 +361,10 @@ export default {
       'What does the fact that Dong-i is left-handed lead us to guess at the end?',
       'Is there a scene or memory that you have kept in your heart for a long time?',
     ],
+    quiz: [
+      { q: '“The flowers look like salt scattered under the moonlight.” What does ‘scattered’ mean?', c: ['melted by heat', 'piled up high', 'hidden under the ground', 'spread over a wide area'], a: 3 },
+      { q: 'What does Heo notice about Dong-i at the end?', c: ['He has a pockmarked face.', 'He walks with a limp.', 'He holds the whip in his left hand.', 'He wears his mother’s ring.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Heo, Jo, and Dong-i left Bongpyeong to walk all night to Daehwa.'],
       ['해설', 'The road is eighty li long, about thirty kilometers, over two hills and across a stream.'],
@@ -359,6 +399,10 @@ export default {
       'What does the writer value most about youth?',
       'What feelings do images like boiling blood and the engine of a great ship give you?',
       'What is your biggest dream or ideal right now?',
+    ],
+    quiz: [
+      { q: '“Without ideals, only decay would be left.” What does ‘decay’ mean?', c: ['growing very quickly', 'slowly rotting and falling apart', 'shining brightly', 'a kind of spring flower'], a: 1 },
+      { q: 'What does the writer compare ideals to?', c: ['salt that keeps life from rotting', 'ice that is clear but cold', 'a sword kept in its case', 'a desert with no oasis'], a: 0 },
     ],
     lines: [
       ['해설', 'In Praise of Youth is an essay by Min Tae-won, first published in 1929.'],

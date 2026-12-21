@@ -9,6 +9,10 @@ export default {
       'If you were the octopus, where would you hide?',
       'Where do you like to hide in hide-and-seek?',
     ],
+    quiz: [
+      { q: '“I can squeeze into this small crack.” What does ‘squeeze’ mean?', c: ['jump very high', 'swim far away', 'push into a tight place', 'break into pieces'], a: 2 },
+      { q: 'How did the octopus hide from the crab?', c: ['It swam into the dark cloud.', 'It changed color to look like the rock.', 'It hid behind the eel.', 'It dug a hole in the sand.'], a: 1 },
+    ],
     lines: [
       ['해설', 'An octopus lived between the rocks in a warm sea.'],
       ['문어', 'Hello! I am an octopus. I have eight arms.'],
@@ -43,6 +47,10 @@ export default {
       'Did you like the whale song story?',
       'If you were the baby whale, how would the song make you feel?',
       'What song makes you happy?',
+    ],
+    quiz: [
+      { q: '“They sing the same tune again and again.” What is a ‘tune’?', c: ['a kind of fish', 'a song’s music', 'a big wave', 'a deep hole'], a: 1 },
+      { q: 'Why did Mom Whale want to go to the cold sea?', c: ['The water is warmer there.', 'The big whale lives there.', 'There is lots of food there.', 'The baby wanted to sing there.'], a: 2 },
     ],
     lines: [
       ['해설', 'A baby humpback whale was born in a warm sea.'],
@@ -79,6 +87,10 @@ export default {
       'If you were the snail, how would your house feel?',
       'What small animals have you seen after the rain?',
     ],
+    quiz: [
+      { q: '“A snail can’t take off its shell.” What is a ‘shell’?', c: ['the long feelers on its head', 'the shiny path it makes', 'the soft leaf it eats', 'the hard house on its back'], a: 3 },
+      { q: 'Where are the snail’s eyes?', c: ['under its shell', 'at the end of its long feelers', 'on its tail', 'inside its mouth'], a: 1 },
+    ],
     lines: [
       ['해설', 'The rain stopped. Jungwoo and Dad went to the garden.'],
       ['정우', 'Dad, there is a snail on the lettuce!'],
@@ -114,6 +126,10 @@ export default {
       'If you were the baby worm, what would you say to the sprout?',
       'Who helps us, even when we don’t see them?',
     ],
+    quiz: [
+      { q: '“The worms ate soil and dug long tunnels.” What are ‘tunnels’?', c: ['tall green plants', 'big drops of rain', 'little round rings', 'long holes under the ground'], a: 3 },
+      { q: 'How do worm tunnels help the sprout?', c: ['They keep the sun away.', 'They hold the worm poop.', 'Air and rain come in through them.', 'They make the soil hard.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Earthworms lived under the ground in a garden.'],
       ['아기지렁이', 'Grandpa, why don’t we have eyes?'],
@@ -148,6 +164,10 @@ export default {
       'Did you like the elephant family story?',
       'If you were the baby elephant, what would you learn from Grandma?',
       'What have you learned from a grown-up in your family?',
+    ],
+    quiz: [
+      { q: '“I am thirsty.” What does ‘thirsty’ mean?', c: ['wanting to drink water', 'wanting to sleep', 'wanting to play', 'wanting to eat grass'], a: 0 },
+      { q: 'How did the family find water?', c: ['The baby smelled it.', 'The lion showed them.', 'It started to rain.', 'Grandma remembered where it was.'], a: 3 },
     ],
     lines: [
       ['해설', 'An elephant family lived in Africa.'],
@@ -185,6 +205,10 @@ export default {
       'If you were the chameleon, what color would you be now?',
       'How does your face change when you are happy or angry?',
     ],
+    quiz: [
+      { q: '“Mostly when my mood changes.” What does ‘mood’ mean?', c: ['where you live', 'what you eat', 'how you feel', 'how old you are'], a: 2 },
+      { q: 'What happened to the big chameleon at the end?', c: ['It turned blue and stayed.', 'It turned dark and left.', 'It ate the butterfly.', 'It became a friend.'], a: 1 },
+    ],
     lines: [
       ['해설', 'A chameleon lived in a forest in Madagascar.'],
       ['해설', 'It held the branch tight and walked very slowly.'],
@@ -219,6 +243,10 @@ export default {
       'Did you like the beaver story?',
       'If you were the baby beaver, how would you help?',
       'What have you made together with your friends?',
+    ],
+    quiz: [
+      { q: '“Dad, my teeth feel itchy!” What does ‘itchy’ mean?', c: ['wanting to scratch or rub', 'very cold', 'very sleepy', 'very clean'], a: 0 },
+      { q: 'What do beavers do when there is danger?', c: ['They climb a tall tree.', 'They call the ducks.', 'They slap the water with their tails.', 'They break the dam.'], a: 2 },
     ],
     lines: [
       ['해설', 'A beaver family lived by a stream in the forest.'],
@@ -255,6 +283,10 @@ export default {
       'If you were the sloth, what would you say to the monkey?',
       'What do you do better when you go slowly?',
     ],
+    quiz: [
+      { q: '“Leaves don’t give much energy.” What does ‘energy’ mean?', c: ['a kind of tree', 'a loud sound', 'power to move and do things', 'a green color'], a: 2 },
+      { q: 'Why did the eagle not find the sloth?', c: ['The sloth did not move at all.', 'The sloth hid in a hole.', 'The sloth ran very fast.', 'The monkey helped the sloth.'], a: 0 },
+    ],
     lines: [
       ['해설', 'A sloth lived in a hot, rainy forest in South America.'],
       ['해설', 'It hung upside down with its long, curved claws.'],
@@ -290,6 +322,10 @@ export default {
       'If you were the little snake, how would cloudy eyes feel?',
       'How have you grown since last year?',
     ],
+    quiz: [
+      { q: '“It rubbed its mouth on a rough rock.” What does ‘rough’ mean?', c: ['very soft', 'very wet', 'not smooth', 'very small'], a: 2 },
+      { q: 'How does the lizard’s old skin come off?', c: ['all in one long piece', 'like a sock', 'it never comes off', 'in little pieces'], a: 3 },
+    ],
     lines: [
       ['해설', 'A little snake lived in the grass by a stone wall.'],
       ['도마뱀', 'Little Snake, why do you flick your tongue?'],
@@ -324,6 +360,10 @@ export default {
       'Did you like the camel story?',
       'If you were the baby camel, what would you do in a sandstorm?',
       'What did you once get wrong and later learn right?',
+    ],
+    quiz: [
+      { q: '“The sand is soft, but we don’t sink.” What does ‘sink’ mean?', c: ['jump up high', 'run very fast', 'go down into something', 'fall asleep'], a: 2 },
+      { q: 'What keeps sand out of a camel’s eyes?', c: ['its big hump', 'its wide feet', 'palm trees', 'long eyelashes'], a: 3 },
     ],
     lines: [
       ['해설', 'A camel family lived in a hot, sandy desert.'],

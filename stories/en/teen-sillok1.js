@@ -10,6 +10,10 @@ export default {
       'How might records written by a new dynasty describe the end of the old one, and what should we question?',
       'When an order from above feels wrong, how can people disagree with it in today’s organizations?',
     ],
+    quiz: [
+      { q: 'Choe Yeong was sent into ‘exile’. What does ‘exile’ mean?', c: ['being made a high general', 'being forced to live far from home', 'being freed from prison', 'being sent to fight a war'], a: 1 },
+      { q: 'Why could the army not go forward at Wihwado?', c: ['Heavy rain had flooded the river.', 'The Ming army blocked the island.', 'Japanese pirates attacked the camp.', 'The soldiers ran out of arrows.'], a: 0 },
+    ],
     lines: [
       ['해설', 'This story retells events from the Annals of the Joseon Dynasty and other records of late Goryeo.'],
       ['해설', 'The characters’ words are made up to match the records. They are not quotes from the records.'],
@@ -49,6 +53,10 @@ export default {
       'Jeong Do-jeon dreamed of a country led by ministers. What strengths and dangers did it have compared to a king-centered one?',
       'The Annals’ picture of Jeong Do-jeon was written in the era of those who killed him. How should we read it?',
       'What values and hopes are found in the names of today’s cities and public buildings?',
+    ],
+    quiz: [
+      { q: '“This idea clashed with Prince Yi Bang-won.” What does ‘clashed’ mean?', c: ['strongly conflicted', 'fully agreed', 'was hidden from', 'was taught to'], a: 0 },
+      { q: 'What did Jeong Do-jeon put into the names of the palace halls?', c: ['the names of the royal ancestors', 'praise for his own family', 'the names of the Goryeo kings', 'warnings for the king to rule with care'], a: 3 },
     ],
     lines: [
       ['해설', 'This story is based on the building of a new capital, as told in the Annals of King Taejo. The dialogue is added.'],
@@ -90,6 +98,10 @@ export default {
       'Even the king’s order to hide it from the historian ended up in the Annals. What does that say about records?',
       'Can a good goal justify any means? How would I judge that idea in today’s politics and society?',
     ],
+    quiz: [
+      { q: 'The Hamheung messenger tale was greatly ‘exaggerated’. What does ‘exaggerated’ mean?', c: ['kept completely secret', 'proved to be true', 'written very briefly', 'made to seem bigger than it was'], a: 3 },
+      { q: 'What did the historian do when the king fell from his horse?', c: ['He kept the fall a secret as ordered.', 'He wrote down even the king’s order to hide it.', 'He helped the king back onto the horse.', 'He told the queen before anyone else.'], a: 1 },
+    ],
     lines: [
       ['해설', 'This story is based on the two Strifes of the Princes recorded in the Annals. The dialogue is added.'],
       ['해설', 'King Taejo made his youngest son, Yi Bang-seok, the crown prince. He was the son of Taejo’s second queen.'],
@@ -128,6 +140,10 @@ export default {
       'Sejong pushed ahead with new letters despite strong opposition. What did that choice leave for later Korean history?',
       'If we read Choe Man-ri’s objection through the eyes of his time, what logic was behind his worries?',
       'Today, what tools or systems are needed so that everyone can easily read and write information?',
+    ],
+    quiz: [
+      { q: 'Choe Man-ri feared people would ‘neglect’ learning. What does ‘neglect’ mean?', c: ['love very much', 'teach to others', 'fail to give enough care to', 'write down carefully'], a: 2 },
+      { q: 'According to Jeong In-ji, how long would a slow person need to learn the letters?', c: ['one morning', 'one whole year', 'three months', 'ten days'], a: 3 },
     ],
     lines: [
       ['해설', 'This story is based on events in the Annals of King Sejong. The dialogue is made up from the meaning of the records.'],
@@ -168,6 +184,10 @@ export default {
       'Many think Jang Yeong-sil made the rain gauge, but the Annals say otherwise. What does that teach about reading sources?',
       'How has knowing the exact time and weather changed our lives today?',
     ],
+    quiz: [
+      { q: '“This talk is dramatized.” What does ‘dramatized’ mean?', c: ['copied word for word', 'kept secret from the king', 'turned into a made-up scene', 'translated from Chinese'], a: 2 },
+      { q: 'Why was Jang Yeong-sil punished in 1442?', c: ['His water clock stopped working.', 'Officials found out he was born a slave.', 'He lost the plans for the rain gauge.', 'A royal carriage made under his watch broke.'], a: 3 },
+    ],
     lines: [
       ['해설', 'This story is based on records in the Annals of King Sejong. The dialogue is added.'],
       ['해설', 'The Annals say Jang Yeong-sil was born a government slave who belonged to an office in Dongnae.'],
@@ -207,6 +227,10 @@ export default {
       'Thinking about how Joseon’s records described the Jurchen, how should we imagine their side of the story?',
       'If we know when and how today’s borders were made, how might we see our neighbors differently?',
     ],
+    quiz: [
+      { q: '“Sometimes they raided border villages.” What does ‘raided’ mean?', c: ['visited politely', 'built forts in', 'attacked suddenly', 'traded goods with'], a: 2 },
+      { q: 'What happened to the Four Counties after Sejong died?', c: ['They became the center of northern defense.', 'They were closed because they were hard to defend.', 'They were given to the Jurchen in a treaty.', 'They were joined into one big city.'], a: 1 },
+    ],
     lines: [
       ['해설', 'This story is based on the northern campaigns told in the Annals of King Sejong. The dialogue is added.'],
       ['해설', 'In early Joseon, many Jurchen tribes lived along the Amnok and Duman Rivers.'],
@@ -244,6 +268,10 @@ export default {
       'Did Prince Suyang’s coup bring stability to the nation, or did he steal the throne?',
       'In records made by Sejo’s followers, how were Danjong and Kim Jong-seo described, and what should we doubt?',
       'Does the side with power still write the records today? If so, how can we prevent it?',
+    ],
+    quiz: [
+      { q: 'Suyang claimed Kim Jong-seo had plotted ‘treason’. What does ‘treason’ mean?', c: ['betraying your own ruler or country', 'helping a friend in trouble', 'studying old laws', 'paying taxes late'], a: 0 },
+      { q: 'Why is this event called the Gyeyu Coup?', c: ['It is named after the street where it happened.', 'It is named after that year in the old calendar.', 'Kim Jong-seo gave it that name.', 'Gyeyu means iron hammer in old Korean.'], a: 1 },
     ],
     lines: [
       ['해설', 'This story is based on records in the Annals. The characters’ words are made up.'],
@@ -284,6 +312,10 @@ export default {
       'People the Annals called traitors were later honored as loyal. What makes historical judgments change?',
       'When my own interest and my principles clash, what standard will I use to choose?',
     ],
+    quiz: [
+      { q: 'These six are called the Six ‘Martyrs’. What are ‘martyrs’?', c: ['people who betray their friends', 'people who write history books', 'people who rule from behind a screen', 'people who die for their beliefs'], a: 3 },
+      { q: 'What did Kim Si-seup do instead of serving Sejo’s court?', c: ['He burned his books, became a monk, and wandered.', 'He wrote the Biographies of the Six.', 'He joined the plot at the banquet.', 'He moved to Ming China.'], a: 0 },
+    ],
     lines: [
       ['해설', 'This story is based on the Annals and later records. The characters’ words are made up.'],
       ['해설', 'When Sejo took the throne, some scholars from the Hall of Worthies could not accept it.'],
@@ -323,6 +355,10 @@ export default {
       'Reading the articles of the code, what can we learn about class and gender discrimination in that age?',
       'How is the way laws change today similar to, or different from, the making of the Great Code?',
     ],
+    quiz: [
+      { q: 'The code also carried the ‘discrimination’ of its time. What does ‘discrimination’ mean?', c: ['careful study of old books', 'unfair treatment of certain groups', 'equal sharing of property', 'a ceremony for the king'], a: 1 },
+      { q: 'Why did Seongjong say the laws must be settled this time?', c: ['His grandmother ordered him to finish it.', 'Ming China demanded a written code.', 'If laws change too often, people do not know what to follow.', 'The sarim refused to serve without it.'], a: 2 },
+    ],
     lines: [
       ['해설', 'This story is based on the Annals of King Seongjong and other records. The dialogue is dramatized.'],
       ['해설', 'In 1469, King Yejong died young, and the boy Seongjong took the throne.'],
@@ -360,6 +396,10 @@ export default {
       'Was removing the king in 1506 a just end to tyranny, or just another struggle for power?',
       'The Diary of Yeonsangun was compiled by those who removed him. What parts should we read carefully?',
       'When people in power try to block criticism and records, what can check them in today’s society?',
+    ],
+    quiz: [
+      { q: 'Even if his ‘tyranny’ was real, some parts may be exaggerated. What does ‘tyranny’ mean?', c: ['a long peaceful time', 'a grand royal feast', 'a newly written law', 'cruel and unfair rule'], a: 3 },
+      { q: 'Why are Yeonsangun’s records called a diary, not annals?', c: ['He wrote them himself.', 'He was driven from the throne.', 'They were written in Hangeul.', 'They were lost and rewritten.'], a: 1 },
     ],
     lines: [
       ['해설', 'This story is based on the Diary of Yeonsangun and the Annals of King Jungjong. The dialogue is dramatized.'],

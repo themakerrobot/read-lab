@@ -9,6 +9,10 @@ export default {
       'Queequeg made room for the startled Ishmael first. What does this show about his character?',
       'When you meet someone from an unfamiliar culture, what helps you look past a first impression?',
     ],
+    quiz: [
+      { q: 'Ishmael had sailed on ‘merchant ships’. What are merchant ships?', c: ['ships that carry goods for trade', 'ships that hunt whales', 'ships used in war', 'ships that carry only passengers'], a: 0 },
+      { q: 'What did Queequeg do with his thirty silver dollars?', c: ['He paid for their room at the inn.', 'He gave half of them to Ishmael.', 'He gave them all to the chapel.', 'He hid them under the bed.'], a: 1 },
+    ],
     lines: [
       ['해설', 'One December in the mid-nineteenth century, a young man arrived in the port town of New Bedford.'],
       ['해설', 'His name was Ishmael. He had sailed on merchant ships, but never on a whaler.'],
@@ -49,6 +53,10 @@ export default {
       'Queequeg saved the young man who had mocked him. What does this mean in the story?',
       'What kind of mood does Elijah’s strange warning cast over the voyage?',
       'Have you ever seen someone judged by looks or background instead of skill and actions?',
+    ],
+    quiz: [
+      { q: 'Queequeg saved the man who ‘mocked’ him. What does ‘mocked’ mean?', c: ['helped him kindly', 'laughed at him unkindly', 'paid him money', 'followed him quietly'], a: 1 },
+      { q: 'Why was Ishmael the one who chose their ship?', c: ['Queequeg said Yojo wanted Ishmael to choose.', 'Queequeg could not read the ships’ names.', 'Captain Peleg asked Ishmael to choose.', 'Ishmael had sailed on whalers before.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Ishmael shared a room with the harpooner Queequeg, and they became the closest of friends.'],
@@ -92,6 +100,10 @@ export default {
       'How did the three mates, Starbuck, Stubb, and Flask, differ in their attitude toward whales and the sea?',
       'How can a leader’s moods and character affect the people in a community?',
     ],
+    quiz: [
+      { q: 'Stubb was an ‘easygoing’ man. What does ‘easygoing’ mean?', c: ['relaxed and not easily worried', 'strict and quick to anger', 'shy and very quiet', 'lazy and always sleeping'], a: 0 },
+      { q: 'Why did Stubb ask Ahab to soften his steps?', c: ['Ahab’s steps were scaring the whales away.', 'The deck was cracking under his leg.', 'Starbuck had ordered everyone to be silent.', 'The tapping of his bone leg kept the men awake.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Ishmael and Queequeg boarded the Pequod and set out to sea on Christmas Day.'],
       ['해설', 'Days passed, but Captain Ahab never left his cabin.'],
@@ -131,6 +143,10 @@ export default {
       'How did one man’s grudge become the goal of the whole ship?',
       'Starbuck alone spoke against Ahab while everyone cheered. What courage and what limits do you see in him?',
       'Why do people sometimes get swept up by a crowd and act against their own thoughts?',
+    ],
+    quiz: [
+      { q: 'Ahab made everyone swear an oath. What is an ‘oath’?', c: ['a serious promise', 'a loud song', 'a secret map', 'a short prayer for the dead'], a: 0 },
+      { q: 'What did Ahab promise to whoever first spotted the white whale?', c: ['a bigger share of the whale oil', 'his own cabin for the voyage', 'a free trip home to Nantucket', 'the gold coin nailed to the mast'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Captain Ahab appeared on deck for the first time, standing on his whalebone leg.'],
@@ -173,6 +189,10 @@ export default {
       'Ishmael said his heart felt lighter after writing his will. What feeling does this show?',
       'In a lonely, dangerous moment, what strength comes from having someone beside you?',
     ],
+    quiz: [
+      { q: '“A sudden squall hit and the boat nearly flipped.” What is a ‘squall’?', c: ['a huge wave made by a whale', 'a sudden strong wind and storm', 'a rock hidden under the water', 'a thick fog over the sea'], a: 1 },
+      { q: 'Who were the strange faces in Ahab’s boat?', c: ['sailors from the whaler they met near Africa', 'the Quaker owners of the Pequod', 'harpooners who had just joined at Nantucket', 'rowers Ahab had secretly hidden below, led by Fedallah'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Ahab nailed the gold coin to the mast and made the crew swear to hunt Moby Dick.'],
       ['해설', 'One cloudy afternoon, Ishmael and Queequeg were weaving a mat together on deck.'],
@@ -212,6 +232,10 @@ export default {
       'What does the monkey-rope tying Ishmael and Queequeg together say about friendship?',
       'Queequeg saved Tashtego and spoke as if it were nothing. What kind of person does this show?',
       'Can you find examples in our society where people’s safety and lives are invisibly tied together?',
+    ],
+    quiz: [
+      { q: 'The men stripped off the whale’s ‘blubber’. What is blubber?', c: ['the sharp teeth of a whale', 'the thick layer of fat on a whale', 'the bones in a whale’s jaw', 'the water a whale spouts'], a: 1 },
+      { q: 'How did Queequeg save Tashtego?', c: ['He cut open the sinking head and pulled him out.', 'He threw him a rope from the deck.', 'He lowered a boat and rowed to him.', 'He caught the hook before it broke.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Ishmael drifted through a storm and survived thanks to Queequeg’s lantern.'],
@@ -253,6 +277,10 @@ export default {
       'What is the scene of everyone reading something different in the same gold coin trying to say?',
       'How is letting go of a deep wound different from holding on to it until the end?',
     ],
+    quiz: [
+      { q: 'Sharing news when whalers met was an old ‘custom’. What is a custom?', c: ['a rule made by the captain that day', 'a tax paid at the harbor', 'a secret signal between ships', 'something people have done the same way for a long time'], a: 3 },
+      { q: 'How was Captain Boomer’s attitude toward Moby Dick different from Ahab’s?', c: ['He wanted to hunt the whale together with Ahab.', 'He never wanted to go near the whale again.', 'He offered gold to anyone who killed the whale.', 'He believed the whale was an angel from heaven.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Queequeg rescued Tashtego from inside a whale’s head.'],
       ['해설', 'The Pequod sailed across the wide ocean and met many ships.'],
@@ -291,6 +319,10 @@ export default {
       'A coffin made for death became a sea chest. What could that mean in the story?',
       'What side of the harsh, cold Ahab do we see when he takes Pip’s hand?',
       'Are the weakest people still pushed first into the most dangerous jobs today?',
+    ],
+    quiz: [
+      { q: 'After that day, Pip ‘murmured’ strange words. What does ‘murmured’ mean?', c: ['shouted loudly in anger', 'sang happily with others', 'spoke softly and unclearly', 'wrote down carefully'], a: 2 },
+      { q: 'Why was Pip left alone in the sea the second time he jumped?', c: ['The boat chased the whale far away.', 'A storm pushed the boat away from him.', 'Stubb could not see him in the fog.', 'He swam off to catch a fish.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Ahab heard the White Whale had gone east, and turned the ship toward the equator.'],
@@ -333,6 +365,10 @@ export default {
       'When Starbuck put down the gun, was it courage or hesitation?',
       'When a personal goal clashes with a duty to help others, how should we decide?',
     ],
+    quiz: [
+      { q: 'The coffin became a life buoy. What is a ‘buoy’?', c: ['something that floats and keeps a person above water', 'a heavy weight that holds a ship still', 'a light on top of the mast', 'a small boat with oars'], a: 0 },
+      { q: 'What did Starbuck do with the loaded musket at Ahab’s door?', c: ['He fired it into the sea as a warning.', 'He gave it to Stubb to guard the door.', 'He broke it on the deck in anger.', 'He put it back and quietly turned away.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Queequeg beat his fever and used his own coffin as a sea chest.'],
       ['해설', 'Nearing the equator, Ahab threw his quadrant, a tool for measuring the sun, onto the deck and smashed it.'],
@@ -374,6 +410,10 @@ export default {
       'What did Ahab’s revenge leave behind, and what does an ending where only Ishmael survives tell us?',
       'How does the scene where Queequeg’s coffin saves Ishmael complete their friendship?',
       'What is needed so that one person’s obsession does not put a whole community in danger?',
+    ],
+    quiz: [
+      { q: 'A great ‘whirlpool’ swallowed the boats and men. What is a whirlpool?', c: ['a huge wave that crashes on the shore', 'water spinning fast in a circle that pulls things down', 'a deep hole in the bottom of a ship', 'a calm pool between rocks'], a: 1 },
+      { q: 'What finally happened to Captain Ahab?', c: ['The Rachel rescued him from the sea.', 'He climbed onto Moby Dick’s back and rode away.', 'He sailed home to his young wife.', 'The harpoon line wrapped around him and pulled him under.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Ahab refused the Rachel’s plea to help find a lost son, and sailed on.'],

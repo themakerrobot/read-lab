@@ -9,6 +9,10 @@ export default {
       'He wanted to confess but could not stand up. What does that show about him?',
       'Are the words of poor or powerless people still trusted less in court today?',
     ],
+    quiz: [
+      { q: '“He felt he should stand up in the jury box and confess everything.” What does ‘confess’ mean?', c: ['to forget about the past', 'to judge someone else', 'to admit a wrong you did', 'to run away quickly'], a: 2 },
+      { q: 'Why did Nekhlyudov lower his head and hide his face in court?', c: ['He was falling asleep during the trial.', 'The judge ordered him to look down.', 'The spectators were laughing at him.', 'He was afraid Katyusha might recognize him.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Moscow, Russia, in the late nineteenth century. One spring morning, Prince Nekhlyudov woke up late.'],
       ['해설', 'He was a rich nobleman who had inherited wide lands. He never had to work to live.'],
@@ -47,6 +51,10 @@ export default {
       'Why did a young man with an innocent first love become a different person in just three years?',
       'Nekhlyudov said everyone does this as he handed over the envelope. What was that excuse hiding?',
       'Do the mistakes of powerful people still change the whole lives of powerless people today?',
+    ],
+    quiz: [
+      { q: '“He treated her trust lightly and betrayed it.” What does ‘betrayed’ mean?', c: ['kept a promise carefully', 'was not loyal to someone’s trust', 'paid back a debt', 'protected someone from harm'], a: 1 },
+      { q: 'What did Nekhlyudov push into Katyusha’s hand on the day he left?', c: ['a ring from his mother', 'a letter asking her to wait', 'an envelope with one hundred rubles', 'a white dress for Easter'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Nekhlyudov, serving on a jury, recognized the defendant Maslova as Katyusha.'],
@@ -89,6 +97,10 @@ export default {
       'When the grand dinner suddenly felt shameful, what changed inside Nekhlyudov?',
       'When we try to fix a wrong we did, is asking for forgiveness enough?',
     ],
+    quiz: [
+      { q: '“His life was full of lies and vanity.” What does ‘vanity’ mean?', c: ['deep sadness about losing someone', 'too much pride in how you look to others', 'a strong wish to help the poor', 'fear of being punished by the law'], a: 1 },
+      { q: 'Why was Maslova sentenced to four years of hard labor?', c: ['The police found the money in her room.', 'The servants said she planned everything.', 'Nekhlyudov told the jury she was guilty.', 'The jury left out the words ‘without intent to kill.’'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Nekhlyudov remembered how he had abandoned Katyusha when he was young.'],
       ['해설', 'In the jury room, the jurors argued for a long time about Maslova.'],
@@ -128,6 +140,10 @@ export default {
       'Katyusha asked for money from the man who came to beg forgiveness. What does this tell us?',
       'The door of her memory opened a little at the end. What change might this be hinting at?',
       'What do you think a prison needs in order to truly help people change?',
+    ],
+    quiz: [
+      { q: '“Through years of hardship, she had locked her heart.” What does ‘hardship’ mean?', c: ['a life of suffering and difficulty', 'a long and happy holiday', 'a large amount of money', 'a lesson at school'], a: 0 },
+      { q: 'What did Katyusha ask Nekhlyudov for when he visited her in prison?', c: ['a new gray dress to wear', 'a letter to his aunts', 'ten rubles, without the guard seeing', 'his expensive watch'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Katyusha received an unjust sentence, and Nekhlyudov decided to ask her forgiveness.'],
@@ -169,6 +185,10 @@ export default {
       'How was Nekhlyudov’s decision to stay, even after being rejected, different from before?',
       'What should society do for people who are too poor to defend themselves?',
     ],
+    quiz: [
+      { q: '“Their travel passes had expired.” What does ‘expired’ mean?', c: ['had been stolen', 'were no longer valid', 'were burned in a fire', 'had just been given'], a: 1 },
+      { q: 'Why did Katyusha get angry when Nekhlyudov proposed?', c: ['She felt he wanted to save her so he could feel at peace.', 'She was already promised to another man.', 'He refused to find her a lawyer.', 'He had stopped visiting her for months.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Nekhlyudov met Katyusha in prison, but she would not open her heart.'],
       ['해설', 'He went to a famous lawyer named Fanarin and gave him the case.'],
@@ -207,6 +227,10 @@ export default {
       'Nekhlyudov believed the root of the poverty he saw was the land. Do you agree?',
       'Why do you think the peasants were suspicious of his sudden kindness?',
       'If what we enjoy rests on someone else’s labor, what can we do about it?',
+    ],
+    quiz: [
+      { q: '“The peasants looked at him with even more suspicion.” What does ‘suspicion’ mean?', c: ['a feeling that someone cannot be trusted', 'a feeling of thanks and joy', 'a feeling of being very tired', 'a feeling of pity for the poor'], a: 0 },
+      { q: 'What did Nekhlyudov decide to do with the land at Kuzminskoye?', c: ['raise the rent a little', 'rent it cheaply to the peasants', 'sell it to the steward', 'give it back to his aunts'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Katyusha refused his proposal, and Nekhlyudov saw the injustice inside the prison.'],
@@ -248,6 +272,10 @@ export default {
       'He was disappointed by the rumor but kept his promise. How had Nekhlyudov changed?',
       'When systems and rules come before people, what do we lose?',
     ],
+    quiz: [
+      { q: '“Fanarin pointed out every contradiction in the jury’s answer.” What does ‘contradiction’ mean?', c: ['a polite thank you to the judge', 'a short and clear summary', 'a new piece of evidence', 'two parts that do not agree with each other'], a: 3 },
+      { q: 'After the Senate rejected the appeal, what path did Fanarin say was left?', c: ['asking the jury to meet again', 'petitioning the Emperor for a pardon', 'finding the merchant’s lost money', 'hiring a more famous lawyer'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Nekhlyudov decided to give his land back to the peasants who worked it.'],
       ['해설', 'He went to the capital, Saint Petersburg. Before the Senate hearing, he needed to meet powerful people.'],
@@ -286,6 +314,10 @@ export default {
       'No one meant to kill them, yet people died. What does this realization accuse?',
       'Why did Marya’s words about not judging people by their past mean so much to Katyusha?',
       'Do people get hurt around us because others only follow orders and rules?',
+    ],
+    quiz: [
+      { q: '“Several exhausted prisoners collapsed on the road.” What does ‘exhausted’ mean?', c: ['very angry', 'deeply ashamed', 'extremely tired', 'completely lost'], a: 2 },
+      { q: 'Why did the escort officer not stop for the fallen prisoners?', c: ['He wanted to punish the prisoners.', 'He had to reach the station on time.', 'Nekhlyudov told him to keep going.', 'The prisoners refused any help.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, the Senate rejected the appeal, and Nekhlyudov petitioned the Emperor for a pardon.'],
@@ -327,6 +359,10 @@ export default {
       'What feelings were hidden in Katyusha’s silence about her own heart?',
       'What would it look like in your life to choose from your own heart, not from a sense of debt?',
     ],
+    quiz: [
+      { q: '“Simonson was quiet and stubborn.” What does ‘stubborn’ mean?', c: ['not willing to change your mind', 'always laughing and joking', 'easily frightened', 'very weak and sick'], a: 0 },
+      { q: 'According to Simonson, why does Katyusha hesitate to marry him?', c: ['She is afraid of Simonson.', 'She wants to marry Kryltsov.', 'She plans to return to Moscow.', 'Nekhlyudov’s sacrifice weighs heavily on her.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Katyusha joined the political prisoners and was warmly welcomed by Marya.'],
       ['해설', 'Months passed. The column moved east by boat and cart, over muddy roads and snowy roads.'],
@@ -365,6 +401,10 @@ export default {
       'Whose rising again, and what kind, do you think the title Resurrection refers to?',
       'How did you feel about Katyusha letting him go because she loved him?',
       'How far do you agree that forgiveness, more than punishment, can change the world?',
+    ],
+    quiz: [
+      { q: '“They held hands for a long time. It was their last farewell.” What does ‘farewell’ mean?', c: ['a wedding party', 'saying goodbye', 'a long argument', 'a written promise'], a: 1 },
+      { q: 'Why was Katyusha letting Nekhlyudov go?', c: ['because she still hated him', 'because Simonson forced her', 'because she loved him', 'because the Emperor ordered it'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Simonson proposed to Katyusha, and she hesitated to answer.'],

@@ -9,6 +9,10 @@ export default {
       'How does the ship’s cabin thought experiment explain why we cannot feel the Earth moving?',
       'Does the fact that scientists can be wrong mean we cannot trust science, or does it mean something else?',
     ],
+    quiz: [
+      { q: '“Simplicio makes that same objection in my book.” What does ‘objection’ mean?', c: ['a careful drawing of the sky', 'a long trip by ship', 'a prize for a good book', 'a reason given against an idea'], a: 3 },
+      { q: 'Which of Galileo’s claims turned out to be wrong?', c: ['Venus has phases like the Moon.', 'Four small stars circle Jupiter.', 'The Earth’s motion causes the tides.', 'Things inside a steady ship move with it.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In 1632, in Florence, Italy, Galileo Galilei published his Dialogue Concerning the Two Chief World Systems.'],
       ['해설', 'This story imagines Galileo explaining his book to Jungwoo.'],
@@ -49,6 +53,10 @@ export default {
       'How did the thought experiment of tying two stones find a contradiction without any equipment?',
       'What attitude do we need to tell whether a well-known story is fact or legend?',
     ],
+    quiz: [
+      { q: '“He was confined to his house at Arcetri.” What does ‘confined’ mean?', c: ['given a big house as a prize', 'sent far away on a ship', 'kept in one place and not allowed to leave', 'invited to teach at a school'], a: 2 },
+      { q: 'In the ramp experiment, what happened when the time doubled?', c: ['The distance became twice as long.', 'The distance stayed the same.', 'The distance became half as long.', 'The distance became four times as long.'], a: 3 },
+    ],
     lines: [
       ['해설', 'In 1633, Galileo was called before the court of the Inquisition in Rome. His Dialogue had defended a moving Earth.'],
       ['해설', 'In the end, he had to declare he gave up that idea. He was confined to his house at Arcetri, near Florence.'],
@@ -86,6 +94,10 @@ export default {
       'Why did Newton think he needed two prisms, not just one, to reach a conclusion?',
       'White light is a mixture of many colors. How does this change the way we see a rainbow?',
       'Have you ever tested with an experiment an idea you had long taken for granted?',
+    ],
+    quiz: [
+      { q: '“White sunlight is a mixture of colored lights.” What does ‘mixture’ mean?', c: ['different things put together', 'a single pure thing', 'a kind of glass tool', 'a dark shadow on a wall'], a: 0 },
+      { q: 'Why did Newton build a telescope with a mirror instead of a lens?', c: ['Mirrors were cheaper and easier to find.', 'Lenses were too heavy to carry.', 'Lenses blurred images because colors focus at different points.', 'The Royal Society asked him to.'], a: 2 },
     ],
     lines: [
       ['해설', 'Around 1666, while Cambridge University was closed because of the plague, young Isaac Newton studied light and color.'],
@@ -129,6 +141,10 @@ export default {
       'How did the rising land after the Chilean earthquake support Lyell’s ideas?',
       'Can you find a big change in your life or around you that built up little by little over a long time?',
     ],
+    quiz: [
+      { q: '“I packed specimens in boxes.” What does ‘specimens’ mean?', c: ['letters to family', 'tools for sailing', 'maps of the coast', 'samples collected for study'], a: 3 },
+      { q: 'What helped Darwin explain the fossil shells high in the Andes?', c: ['Finding a map left by sailors', 'Reading a letter from Henslow', 'Seeing the coast rise after an earthquake', 'Watching armadillos dig in the sand'], a: 2 },
+    ],
     lines: [
       ['해설', 'In December 1831, the British navy survey ship Beagle left Plymouth. On board was Charles Darwin, age twenty-two.'],
       ['해설', 'This story imagines Darwin sharing memories of the voyage with Jungwoo.'],
@@ -167,6 +183,10 @@ export default {
       'Why did Darwin wait almost twenty years after the Galapagos before announcing natural selection?',
       'How are the slightly different tortoises and birds of each island connected to natural selection?',
       'Has a small clue you once missed later become important? What did you learn then?',
+    ],
+    quiz: [
+      { q: '“Only later did I see its importance, and I deeply regretted it.” What does ‘regretted’ mean?', c: ['felt proud of it', 'felt sorry about it', 'quickly forgot it', 'laughed about it'], a: 1 },
+      { q: 'Why did Darwin hurry to finish his book in 1858?', c: ['John Gould asked him to finish quickly.', 'The Beagle was about to sail again.', 'Wallace had reached the same idea.', 'The Galapagos were closed to visitors.'], a: 2 },
     ],
     lines: [
       ['해설', 'In September 1835, the Beagle reached the Galapagos Islands in the Pacific, west of South America.'],
@@ -210,6 +230,10 @@ export default {
       'Can you explain the three to one ratio of round and wrinkled seeds using dominant, recessive, and segregation?',
       'How could a steady habit of counting and recording help my studies or daily life?',
     ],
+    quiz: [
+      { q: '“De Vries, Correns, and Tschermak each rediscovered it.” What does ‘rediscovered’ mean?', c: ['proved to be completely wrong', 'found again after it was forgotten', 'copied without asking', 'sold to a big company'], a: 1 },
+      { q: 'When the round-seed plants pollinated themselves, what was the ratio of round to wrinkled seeds?', c: ['about one to one', 'about two to one', 'about four to one', 'about three to one'], a: 3 },
+    ],
     lines: [
       ['해설', 'In the mid-1800s, a monk grew peas in a monastery garden in Brno, now in the Czech Republic. He was Gregor Mendel.'],
       ['정우', 'Father, why do your experiments use peas?'],
@@ -251,6 +275,10 @@ export default {
       'The ore’s radioactivity could not be explained by uranium alone. How did this lead to new elements?',
       'What do you think about sharing scientific results with everyone instead of patenting them?',
     ],
+    quiz: [
+      { q: 'The Curies worked in a leaky old shed. What does ‘leaky’ mean?', c: ['very bright and clean', 'letting water in through holes', 'far away in the mountains', 'full of expensive tools'], a: 1 },
+      { q: 'Where did the name polonium come from?', c: ['the Latin word for ray', 'Pierre’s family name', 'the city of Paris', 'Marie’s homeland, Poland'], a: 3 },
+    ],
     lines: [
       ['해설', 'In 1896, Henri Becquerel of France found that uranium compounds gave off rays that darkened photographic plates, even without light.'],
       ['해설', 'The next year, in Paris, the Polish-born Marie Curie was looking for a doctoral topic. She chose these invisible rays.'],
@@ -290,6 +318,10 @@ export default {
       'Why did Pasteur leave the flask open instead of sealing it?',
       'What role did the broken-necked or tilted flasks play as controls in the experiment?',
       'How has understanding invisible microbes changed our hygiene habits today?',
+    ],
+    quiz: [
+      { q: '“Dust falls straight in, and the broth spoils quickly.” What does ‘spoils’ mean?', c: ['goes bad', 'gets colder', 'turns sweeter', 'boils over'], a: 0 },
+      { q: 'What did Pasteur show by opening flasks near a glacier in the Alps?', c: ['Cold air makes microbes appear by themselves.', 'The amount of microbes in the air differs by place.', 'Glacier water kills all microbes.', 'Broth freezes before it can spoil.'], a: 1 },
     ],
     lines: [
       ['해설', 'Until the mid-1800s, many people believed tiny living things in spoiled broth appeared on their own. This was called spontaneous generation.'],
@@ -334,6 +366,10 @@ export default {
       'By today’s research ethics, what problems does the experiment on James Phipps have?',
       'Why does vaccination protect not just me, but the whole community?',
     ],
+    quiz: [
+      { q: '“Today, research on people requires full explanation, consent, and an ethics review.” What does ‘consent’ mean?', c: ['a payment of money', 'a long hospital stay', 'permission given freely', 'a strong medicine'], a: 2 },
+      { q: 'Where does the word vaccine come from?', c: ['the name of the milkmaid Sarah', 'the Latin word for cow', 'the name of Jenner’s village', 'the name of the boy James'], a: 1 },
+    ],
     lines: [
       ['해설', 'In eighteenth-century Europe, smallpox was one of the most feared diseases. Survivors were often left with deep scars.'],
       ['해설', 'Edward Jenner, a doctor in the village of Berkeley in Gloucestershire, England, searched for a way to stop it.'],
@@ -373,6 +409,10 @@ export default {
       'Why did Harvey begin to doubt Galen’s teaching, which had lasted for over a thousand years?',
       'How did his estimate of blood volume and the arm-binding experiment each support circulation?',
       'When should we test even an idea that many people believe, using evidence?',
+    ],
+    quiz: [
+      { q: '“I estimated how much blood the heart pushes out with each beat.” What does ‘estimated’ mean?', c: ['made a rough guess about', 'measured with an exact machine', 'refused to think about', 'copied from an old book'], a: 0 },
+      { q: 'When Harvey tied the arm a little looser, what happened to the veins below the band?', c: ['They became flat and empty.', 'They burst open.', 'They pushed blood away from the heart.', 'They swelled up.'], a: 3 },
     ],
     lines: [
       ['해설', 'In 1628, William Harvey, a doctor to the English king, published a thin book in Latin. It was On the Motion of the Heart and Blood.'],

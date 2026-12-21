@@ -10,6 +10,10 @@ export default {
       'Marshal Hong laughs at the words on the stone and orders it dug up. What does this show about him?',
       'What happens to a society when people rise to high posts through flattery and connections instead of ability?',
     ],
+    quiz: [
+      { q: '“A terrible plague spread across the land.” What is a ‘plague’?', c: ['a great flood', 'a long war', 'a disease that spreads quickly', 'a dry season'], a: 2 },
+      { q: 'Why did Wang Jin slip out of the capital at night with his mother?', c: ['He wanted to find the Heavenly Master.', 'Marshal Gao was his enemy and was after him.', 'His mother was sick with the plague.', 'The emperor sent him to Dragon Tiger Mountain.'], a: 1 },
+    ],
     lines: [
       ['해설', 'In the days of Emperor Renzong of the Song dynasty, a terrible plague spread across the land.'],
       ['해설', 'The emperor sent Marshal Hong to Dragon Tiger Mountain to bring back the Heavenly Master and end the disaster.'],
@@ -49,6 +53,10 @@ export default {
       'Lu Da wanted to help the weak, but what about the way he did it? Where is the line between justice and violence?',
       'Lu Da orders the meat chopped three different ways. What does this scene reveal about his character?',
       'When powerless people are treated unfairly today, where can they turn for help in our society?',
+    ],
+    quiz: [
+      { q: 'Jin Cuilian said, “He torments my father and me every day.” What does ‘torments’ mean?', c: ['visits politely', 'pays money', 'causes great pain and trouble', 'gives lessons'], a: 2 },
+      { q: 'Why did the abbot send Lu Zhishen away from Mount Wutai?', c: ['He wanted to meet Lin Chong in the capital.', 'The thugs asked him to come.', 'He was chosen to guard the temple gold.', 'He drank in secret and smashed the guardian statues.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Marshal Hong opened the hall, and the 108 stars scattered across the world.'],
@@ -91,6 +99,10 @@ export default {
       'Lin Chong told his wife not to wait for him. What feelings lie behind those words?',
       'If powerful people use the law to frame someone, what safeguards should stop them?',
     ],
+    quiz: [
+      { q: '“He was sent into exile in faraway Cangzhou.” What does ‘exile’ mean?', c: ['a reward of gold', 'a march into battle', 'a visit to a temple', 'being forced to live far from home'], a: 3 },
+      { q: 'Why was Lu Zhishen in the Wild Boar Forest?', c: ['He was hunting wild boars there.', 'The guards looked suspicious, so he followed them.', 'Lin Chong’s wife asked him to go.', 'Marshal Gao sent him there.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Lu Zhishen and Lin Chong became sworn brothers under the willow trees.'],
       ['해설', 'Around then, Lin Chong’s wife went to burn incense at a shrine, and a young stranger blocked her way.'],
@@ -132,6 +144,10 @@ export default {
       'A snowy night, a collapsed hut, a lonely shrine. How does this setting show Lin Chong’s situation?',
       'What happens when a group pushes out talented people out of jealousy?',
     ],
+    quiz: [
+      { q: '“His old straw hut collapsed under its weight.” What does ‘collapsed’ mean?', c: ['caught fire', 'fell down suddenly', 'was locked up', 'was repaired'], a: 1 },
+      { q: 'What did Lin Chong learn from the voices outside the shrine door?', c: ['Chai Jin was coming to hide him.', 'The fire at the depot was an accident.', 'His wife had come from the capital.', 'Lu Qian had set the fire to destroy him.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Lin Chong was framed and exiled to Cangzhou, with Lu Zhishen guarding him on the way.'],
       ['해설', 'Near Cangzhou lived Chai Jin, a descendant of an old royal family. He loved helping heroes on the run.'],
@@ -171,6 +187,10 @@ export default {
       'Did the seven men take back unjust wealth, or was it simply robbery?',
       'What role does the wine seller’s song play in this scene? What picture of the world does it paint?',
       'What can happen when a leader cares only about the goal and loses the hearts of the team?',
+    ],
+    quiz: [
+      { q: 'Yang Zhi said, “Let us disguise ourselves as merchants.” What does ‘disguise’ mean?', c: ['to hide treasure underground', 'to travel very fast', 'to buy goods cheaply', 'to change how you look so no one knows you'], a: 3 },
+      { q: 'How did Wu Yong get the sleeping drug into the wine?', c: ['He poured it into both buckets before the climb.', 'Bai Sheng dropped it in while singing.', 'He put it on the ladle and mixed it in.', 'He hid it inside the dates.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Yang Zhi left Liangshan for the capital. But he could not win back his post.'],
@@ -213,6 +233,10 @@ export default {
       'Look at Wang Lun’s words and actions. Why did he lose Liangshan?',
       'What happens to a group when its leader is jealous of people more capable than himself?',
     ],
+    quiz: [
+      { q: '“An officer with an arrest warrant arrived at Yuncheng County.” What is a ‘warrant’?', c: ['a bag of gold', 'a fast horse', 'a letter of thanks', 'an official paper that allows an arrest'], a: 3 },
+      { q: 'Why did people call Song Jiang Timely Rain?', c: ['He was born on a rainy day.', 'He helped people just when they needed it.', 'He could tell when rain would come.', 'He saved the village crops from a drought.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Chao Gai, Wu Yong, and their friends cleverly seized the birthday convoy on Yellow Mud Ridge.'],
       ['해설', 'But when Bai Sheng, the wine seller, was caught, Chao Gai’s name came out.'],
@@ -251,6 +275,10 @@ export default {
       'When the law fails to do its job, how far is it right to act on your own, as Wu Song did?',
       'Wu Song tells his brother to lock the door before dark. What feelings and fears are hidden in that request?',
       'For people who suffer injustice to get real help from the law, what must a society have in place?',
+    ],
+    quiz: [
+      { q: '“The officials had taken bribes from Ximen Qing.” What are ‘bribes’?', c: ['money given secretly to get unfair help', 'taxes paid to the emperor', 'prizes for killing a tiger', 'gifts for a wedding'], a: 0 },
+      { q: 'Why did Wu Song first think the innkeeper’s tiger warning was untrue?', c: ['He had already seen the tiger himself.', 'The flag said there was no tiger.', 'He thought it was a trick to make guests stay.', 'His brother had told him so.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Song Jiang met Wu Song at Chai Jin’s estate, and they became like brothers.'],
@@ -293,6 +321,10 @@ export default {
       'One small mistake by Wu Yong leads to a great crisis. How does this raise the tension of the story?',
       'Song Jiang became a criminal because of one poem written while drunk. What does this make you think about freedom of expression?',
     ],
+    quiz: [
+      { q: 'Wu Yong said, “Let us forge Cai’s reply.” What does ‘forge’ mean here?', c: ['to burn quickly', 'to carry far', 'to read aloud', 'to make a fake copy'], a: 3 },
+      { q: 'Why did Song Jiang refuse to stay at Liangshan on his way to exile?', c: ['He would not betray his father’s teaching or the law.', 'He was afraid of the Liangshan chiefs.', 'He wanted to meet Li Kui in Jiangzhou.', 'Chao Gai did not trust him.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Wu Song brought his brother’s enemies before the law and was sent into exile himself.'],
       ['해설', 'Around then, Song Jiang, who had long been in hiding, gave himself up as his father wished.'],
@@ -333,6 +365,10 @@ export default {
       'Song Jiang renamed the Hall of Gathering the Hall of Loyalty. What meaning lies in that choice?',
       'For people with strong personalities to become one team, what is needed most?',
     ],
+    quiz: [
+      { q: '“Wu Yong took Li Kui along, disguised as a mute servant.” What does ‘mute’ mean?', c: ['unable to see', 'very old', 'unable to speak', 'very rich'], a: 2 },
+      { q: 'After Lu Junyi refused the first seat, how was the chief chosen?', c: ['Whoever took a town first would be chief.', 'Wu Yong read a fortune to choose.', 'The brothers voted in the hall.', 'Song Jiang and Lu Junyi fought a duel.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Song Jiang was rescued from the execution ground and joined Liangshan.'],
       ['해설', 'After that, heroes kept arriving at Liangshan. Each victory over government troops made it more famous.'],
@@ -372,6 +408,10 @@ export default {
       'Was Song Jiang right to accept the amnesty? What did it mean for the brothers of Liangshan?',
       'How do the reactions of Wu Song, Li Kui, and Lu Zhishen to the amnesty reveal their characters?',
       'When people with good intentions enter a corrupt system to change it, what difficulties do they face?',
+    ],
+    quiz: [
+      { q: '“The first offer fell apart because of the envoy’s arrogance.” What does ‘arrogance’ mean?', c: ['great kindness to others', 'acting as if you are better than others', 'deep sadness', 'quick thinking'], a: 1 },
+      { q: 'What did Gao Qiu do after Song Jiang set him free?', c: ['He helped them receive amnesty.', 'He joined the Liangshan brothers.', 'He broke his word.', 'He fought Fang La beside them.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, the 108 heroes gathered in the Hall of Loyalty and swore to be brothers.'],

@@ -208,6 +208,10 @@ export default {
       'If you were Dama, would you wake your father?',
       'What small thing can you do for your family?',
     ],
+    quiz: [
+      { q: 'What is a ‘calf’?', c: ['a baby bird', 'a shiny jewel', 'a soft pillow', 'a baby cow'], a: 3 },
+      { q: 'Where was the key to the jewels?', c: ['in Dama’s pocket', 'in the jewel box', 'under his father’s pillow', 'with the teachers'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, a man named Dama sold jewels.'],
       ['해설', 'He had many shiny jewels.'],
@@ -241,6 +245,10 @@ export default {
       'Did you enjoy the story?',
       'If you were the rich man, what would you think at the mirror?',
       'Are you more like a window or a mirror?',
+    ],
+    quiz: [
+      { q: 'What does ‘share’ mean?', c: ['keep it all for yourself', 'give some to others', 'throw it away', 'count it again'], a: 1 },
+      { q: 'What did the rich man do on the way home?', c: ['He asked the child to eat bread.', 'He bought a new mirror.', 'He broke the window.', 'He gave money to the teacher.'], a: 0 },
     ],
     lines: [
       ['해설', 'Once upon a time, there was a rich man.'],
@@ -276,6 +284,10 @@ export default {
       'If you were Hanina, how would you feel while making the stone pretty?',
       'Did you ever make a gift with all your heart?',
     ],
+    quiz: [
+      { q: '“In a blink, they were in Jerusalem!” What does ‘in a blink’ mean?', c: ['after a very long day', 'with a loud noise', 'in the dark night', 'in a very short moment'], a: 3 },
+      { q: 'How many workers came to help Hanina?', c: ['two', 'three', 'four', 'five'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, a teacher named Hanina lived in a small town.'],
       ['해설', 'He was very poor. But he was very kind.'],
@@ -310,6 +322,10 @@ export default {
       'If you were Hillel, how would you feel at the door?',
       'What do you want to learn most?',
     ],
+    quiz: [
+      { q: '“He climbed up on the roof.” What does ‘climbed’ mean?', c: ['went down', 'ran away', 'fell asleep', 'went up'], a: 3 },
+      { q: 'Why was the room dark that morning?', c: ['Someone was on the roof.', 'The sun had gone down.', 'The fire went out.', 'The door was shut.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, there was a poor young man named Hillel.'],
       ['해설', 'Hillel loved to learn.'],
@@ -343,6 +359,10 @@ export default {
       'Did you enjoy the story?',
       'If you were Honi, what would you say about the heavy rain?',
       'When was too little or too much a problem for you?',
+    ],
+    quiz: [
+      { q: 'What is ‘wheat’?', c: ['a kind of mushroom', 'a deep well', 'a big cloud', 'a plant we make bread from'], a: 3 },
+      { q: 'What did people pick after the sun came out?', c: ['apples', 'flowers', 'mushrooms', 'grapes'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, there was no rain for a long time.'],

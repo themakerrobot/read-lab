@@ -9,6 +9,10 @@ export default {
       'What fun and tension does Holmes add when, disguised as a groom, he becomes a wedding witness?',
       'How do old photos or records cause trouble for people these days?',
     ],
+    quiz: [
+      { q: 'Holmes said Watson had a very ‘clumsy’ servant girl. What does ‘clumsy’ mean?', c: ['kind and gentle', 'awkward and careless', 'quick and clever', 'quiet and shy'], a: 1 },
+      { q: 'Why did Norton need Holmes at the church?', c: ['The King had ordered Holmes to be there.', 'Irene had recognized Holmes and invited him.', 'Without a witness, the marriage would not be legal.', 'Norton needed someone to drive the cab.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In March 1888, Watson, now married and living elsewhere, visited 221B Baker Street for the first time in a while.'],
       ['홈즈', 'Marriage suits you, Watson. You’ve gained seven pounds. And you’re back in practice as a doctor.'],
@@ -51,6 +55,10 @@ export default {
       'What insight into the human mind lies in Holmes’s fire alarm trick?',
       'Have you ever underestimated someone and learned from them instead? What did you realize?',
     ],
+    quiz: [
+      { q: 'Holmes called out that it was a ‘false alarm’. What does ‘false alarm’ mean?', c: ['a warning about danger that is not real', 'a bell that rings every hour', 'a fire that spreads very quickly', 'a secret signal between two friends'], a: 0 },
+      { q: 'What did Holmes ask the King for as his reward?', c: ['The emerald ring', 'The photograph Irene left', 'A bag of gold coins', 'Irene’s letter to him'], a: 1 },
+    ],
     lines: [
       ['해설', 'Holmes had promised the King to get back a photograph. Instead, he had become a witness at Irene Adler’s wedding.'],
       ['해설', 'That evening, Holmes, dressed as a clergyman, waited with Watson outside Irene’s house, Briony Lodge.'],
@@ -92,6 +100,10 @@ export default {
       'How did Doyle use the odd Red-Headed League to catch the reader’s curiosity?',
       'When Holmes read Wilson’s past from his hands and sleeves, what were the clues?',
       'If someone offered you a lot of easy money, what should you be suspicious of first?',
+    ],
+    quiz: [
+      { q: 'The note said the Red-Headed League was ‘dissolved’. What does ‘dissolved’ mean?', c: ['moved to a new office', 'made much larger', 'given a new name', 'closed down for good'], a: 3 },
+      { q: 'What did Wilson have to do for the League every day?', c: ['Develop photographs down in the cellar', 'Copy the encyclopedia in the office from ten to two', 'Find new red-haired members on Fleet Street', 'Guard the League’s office door at night'], a: 1 },
     ],
     lines: [
       ['해설', 'In the autumn of 1890, Watson visited his friend Sherlock Holmes at 221B Baker Street.'],
@@ -136,6 +148,10 @@ export default {
       'What clues did Holmes get by tapping the pavement and looking at the assistant’s trouser knees?',
       'Have you ever missed something important because you were focused on a small gain?',
     ],
+    quiz: [
+      { q: '“Holmes sprang forward and seized the man by the collar.” What does ‘seized’ mean?', c: ['gently patted', 'grabbed firmly', 'quickly let go of', 'pointed at'], a: 1 },
+      { q: 'What clue showed Holmes that the assistant had been digging?', c: ['He smelled of burning oil.', 'He carried a spade in his hand.', 'The knees of his trousers were worn and dirty.', 'His left sleeve was covered in mud.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Thanks to his red hair, the pawnbroker Wilson had copied an encyclopedia every day. Then, suddenly, the job was gone.'],
       ['해설', 'Holmes and Watson went to Saxe-Coburg Square, where Wilson’s shop stood. It was a shabby old square.'],
@@ -176,6 +192,10 @@ export default {
       'What fear and curiosity did Doyle plant with the strange last words, the speckled band?',
       'What kind of contest is shown when Roylott bends the poker and Holmes straightens it?',
       'If a friend were too afraid of someone close to ask for help, how could you reach out?',
+    ],
+    quiz: [
+      { q: 'Dr. Roylott called Holmes a ‘meddler’. What does ‘meddler’ mean?', c: ['someone who repairs old houses', 'someone who trains wild animals', 'someone who drives a dog-cart', 'someone who interferes in others’ business'], a: 3 },
+      { q: 'According to the mother’s will, what would happen if the daughters married?', c: ['The doctor’s income would shrink greatly.', 'The house would go to the villagers.', 'The doctor would get all the money.', 'The doctor would have to leave Stoke Moran.'], a: 0 },
     ],
     lines: [
       ['해설', 'Early one morning in April 1883, Holmes shook Watson awake.'],
@@ -220,6 +240,10 @@ export default {
       'What clues did the fake bell-pull, the bed fixed to the floor, and the saucer of milk give?',
       'To notice hidden dangers, what small signs around us should we pay attention to?',
     ],
+    quiz: [
+      { q: 'Around Roylott’s head was “a yellow band with brownish speckles.” What are ‘speckles’?', c: ['long stripes', 'sharp teeth', 'small spots', 'bright feathers'], a: 2 },
+      { q: 'According to Holmes, what made the metallic clang in the night?', c: ['The bell-pull hitting the wall', 'The safe door closing', 'The shutters being locked', 'The doctor’s cane falling'], a: 1 },
+    ],
     lines: [
       ['해설', 'Helen’s twin sister died after saying the speckled band. Now Helen had heard the same whistle in that room.'],
       ['해설', 'One afternoon while Dr. Roylott was away, Holmes and Watson arrived at the old house at Stoke Moran.'],
@@ -262,6 +286,10 @@ export default {
       'Lestrade saw it as a madman’s work. What clue made Holmes see it differently?',
       'Have you ever realized that strange behavior might have a hidden reason?',
     ],
+    quiz: [
+      { q: 'Lestrade said, “It must be revenge.” What does ‘revenge’ mean?', c: ['asking someone for forgiveness', 'making a lot of money quickly', 'hurting someone to pay them back', 'running away from the police'], a: 2 },
+      { q: 'Why did Holmes let Harker publish a story about a madman?', c: ['He believed a madman had done it.', 'He wanted the criminal to feel safe.', 'Lestrade had asked him to do it.', 'Harker paid him for the story.'], a: 1 },
+    ],
     lines: [
       ['해설', 'One evening, Inspector Lestrade of Scotland Yard dropped by Baker Street.'],
       ['레스트레이드', 'Mr. Holmes, it’s nothing big, but it’s odd. Someone is smashing plaster busts of Napoleon, and only those.'],
@@ -302,6 +330,10 @@ export default {
       'What kind of detective story fun did Doyle show with the twist of a pearl hidden in a bust?',
       'How did the clue of breaking busts under a streetlamp help Holmes’s reasoning?',
       'If a rival sincerely praised you, how do you think you would feel?',
+    ],
+    quiz: [
+      { q: '“Holmes examined the broken pieces.” What does ‘examined’ mean?', c: ['threw away quickly', 'looked at carefully', 'glued back together', 'counted out loud'], a: 1 },
+      { q: 'Where did Holmes finally find the black pearl?', c: ['Inside the bust from Mr. Sandeford of Reading', 'Inside the bust from Mr. Brown’s house', 'In Beppo’s coat pocket', 'In the Prince’s hotel bedroom'], a: 0 },
     ],
     lines: [
       ['해설', 'The man smashing Napoleon busts was an Italian named Beppo. And one man had already lost his life.'],
@@ -346,6 +378,10 @@ export default {
       'What effect comes from everyone feeling disgust at Hyde without being able to explain why?',
       'Have you ever judged someone only by rumors or a first impression?',
     ],
+    quiz: [
+      { q: 'The check was signed by a ‘respectable’ gentleman. What does ‘respectable’ mean?', c: ['thought of as good and proper', 'very poor and lonely', 'cruel and dangerous', 'young and foolish'], a: 0 },
+      { q: 'How did Hyde pay the hundred pounds?', c: ['With gold coins from his own pocket', 'With money he borrowed from Enfield', 'With a check signed by Utterson', 'With a check signed by a well-known gentleman'], a: 3 },
+    ],
     lines: [
       ['해설', 'Mr. Utterson was a London lawyer. He was quiet and stern, but he was forgiving of other people’s faults.'],
       ['해설', 'Every Sunday, he walked with his distant cousin, Mr. Enfield. One day, they passed an old door on a back street.'],
@@ -389,6 +425,10 @@ export default {
       'What does Jekyll’s change, from cheerful after Hyde vanished to shutting his door again, show?',
       'How can trying to hide a part of ourselves make life more painful?',
     ],
+    quiz: [
+      { q: 'Hyde’s letter called Jekyll his ‘benefactor’. What does ‘benefactor’ mean?', c: ['a person who works as a maid', 'a person who gives help or money', 'a person who judges handwriting', 'a person who has been robbed'], a: 1 },
+      { q: 'What did Utterson recognize at the scene of the crime?', c: ['Hyde’s half-burned checkbook', 'A letter signed by Hyde', 'Half of a cane he had given Jekyll', 'The key to Jekyll’s laboratory'], a: 2 },
+    ],
     lines: [
       ['해설', 'Respectable Dr. Jekyll had left his fortune to the strange Mr. Hyde. Utterson could not understand why.'],
       ['해설', 'Nearly a year later, in October, a crime shocked all of London.'],
@@ -431,6 +471,10 @@ export default {
       'How did Stevenson show, through Jekyll’s confession, the idea that good and evil live in one person?',
       'What might it symbolize that Jekyll, once changing only by choice, later changed on his own?',
       'Have you seen a habit or urge you thought you could control slowly start to control you?',
+    ],
+    quiz: [
+      { q: 'Utterson read Jekyll’s final ‘confession’. What is a ‘confession’?', c: ['a statement admitting what you did', 'a promise to pay back money', 'a plan for making a new drug', 'a list of chemist’s shops'], a: 0 },
+      { q: 'According to Jekyll, why was Hyde smaller than Jekyll?', c: ['The drug was made with too little salt.', 'The evil in him had been used less.', 'He had not eaten for many days.', 'Poole had mixed the drug wrongly.'], a: 1 },
     ],
     lines: [
       ['해설', 'Dr. Lanyon had died in terror, and Jekyll had locked himself in the room behind his laboratory.'],

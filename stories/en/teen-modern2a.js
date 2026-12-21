@@ -10,6 +10,10 @@ export default {
       'Choose one expression from this part that stayed with you. What does it mean, and what effect does it have?',
       'Using clues from this part, guess what will happen in the next part.',
     ],
+    quiz: [
+      { q: '“She wants to pawn it to buy food.” What does ‘pawn’ mean?', c: ['to sew something by hand', 'to give something as a gift', 'to leave something to borrow money', 'to wash and dry clothes'], a: 2 },
+      { q: 'What did T bring to K’s house that day?', c: ['a big bag of rice', 'a new parasol for his wife', 'a silk jacket for K’s wife', 'some foreign books for K'], a: 1 },
+    ],
     lines: [
       ['해설', 'This is A Poor Wife, a short story by Hyeon Jin-geon, published in 1921.'],
       ['해설', 'You will hear a short summary of the story in English, not a translation of the original text.'],
@@ -49,6 +53,10 @@ export default {
       'Choose one expression from this part that stayed with you. What does it mean, and what effect does it have?',
       'Using clues from this part, guess what will happen in the next part.',
     ],
+    quiz: [
+      { q: '“He feels so frustrated that he wants to fight with someone.” What does ‘frustrated’ mean?', c: ['calm and relaxed', 'proud of himself', 'sleepy and tired', 'upset because things are not going well'], a: 3 },
+      { q: 'What did K’s wife always tell him about his future?', c: ['His name would shine in the world one day.', 'He should get a job at a bank.', 'He should go back to study in Japan.', 'He should stop writing stories.'], a: 0 },
+    ],
     lines: [
       ['해설', 'K’s wife suddenly remembers something. The silk jacket was already pawned on the day her sister visited.'],
       ['해설', 'She used to care about every small dish in the house. Now she cannot even remember what she pawned.'],
@@ -86,6 +94,10 @@ export default {
       'In this part, where did a character’s feelings shake the most, and why do you think so?',
       'Choose one expression from this part that stayed with you. What does it mean, and what effect does it have?',
       'Using clues from this part, guess what will happen in the next part.',
+    ],
+    quiz: [
+      { q: '“Only his wife looks shabby.” What does ‘shabby’ mean?', c: ['rich and proud', 'bright and cheerful', 'tall and strong', 'old and worn out'], a: 3 },
+      { q: 'Why had K’s wife not eaten when he woke up?', c: ['She was waiting for him to wake up.', 'She had already eaten at the party.', 'There was no food in the house.', 'She felt sick from the wine.'], a: 0 },
     ],
     lines: [
       ['해설', 'K finishes speaking with a long sigh and falls down on the floor.'],
@@ -127,6 +139,10 @@ export default {
       'How does the title A Poor Wife reveal the theme of the story?',
       'When chasing a dream and caring for family clash, what would I value most?',
     ],
+    quiz: [
+      { q: '“She hesitates to open them.” What does ‘hesitates’ mean?', c: ['opens something very quickly', 'stops for a moment because she is unsure', 'throws something away', 'laughs out loud'], a: 1 },
+      { q: 'What did K say to his wife for the first time?', c: ['He would stop writing and find a job.', 'She should visit her sister more often.', 'Her sister was much happier than she was.', 'He wished he could succeed and buy her silk shoes.'], a: 3 },
+    ],
     lines: [
       ['해설', 'The sister’s husband became rich and now spends his nights at restaurants with gisaeng, women entertainers.'],
       ['해설', 'He treats his family badly, and he even threw a dining table at his wife.'],
@@ -164,6 +180,10 @@ export default {
       'In this part, where did a character’s feelings shake the most, and why do you think so?',
       'Choose one expression from this part that stayed with you. What does it mean, and what effect does it have?',
       'Using clues from this part, guess what will happen in the next part.',
+    ],
+    quiz: [
+      { q: '“She cooked him good food, but he had no appetite.” What is ‘appetite’?', c: ['the wish to eat food', 'the wish to sleep', 'money to spend', 'time to rest'], a: 0 },
+      { q: 'What did the wife find when she opened the gate?', c: ['Her husband was lying drunk.', 'The old servant was waiting.', 'A friend had brought a letter.', 'No one was there.'], a: 3 },
     ],
     lines: [
       ['해설', 'This is A Society Urging Drink, a short story by Hyeon Jin-geon, published in 1921.'],
@@ -203,6 +223,10 @@ export default {
       'Choose one expression from this part that stayed with you. What does it mean, and what effect does it have?',
       'Using clues from this part, guess what will happen in the next part.',
     ],
+    quiz: [
+      { q: '“He insists on talking now.” What does ‘insists’ mean?', c: ['says firmly that he must do it', 'agrees quietly', 'forgets completely', 'refuses to speak'], a: 0 },
+      { q: 'Why did the wife not help her husband up at first?', c: ['She was too angry with him.', 'She felt shy in front of the servant.', 'She was still asleep in the room.', 'He told her to go to bed.'], a: 1 },
+    ],
     lines: [
       ['해설', 'The wife quickly shuts the gate, as if a devil might come in.'],
       ['해설', 'She tells herself it was only the wind, but she is still not sure.'],
@@ -237,6 +261,10 @@ export default {
       'What kind of society did the husband mean by a society that drives one to drink?',
       'What effect does the scene have where the wife never understands the word society?',
       'What parts of today’s society wear people out?',
+    ],
+    quiz: [
+      { q: '“Why should he be a drunkard?” What is a ‘drunkard’?', c: ['a person who sells wine', 'a person who works at night', 'a person who is often drunk', 'a person who writes books'], a: 2 },
+      { q: 'What did the wife think ‘society’ was at first?', c: ['a club for writers', 'a school in Tokyo', 'a kind of strong wine', 'the name of a restaurant'], a: 3 },
     ],
     lines: [
       ['해설', 'The husband asks what it is that forces a promising mind to numb itself with alcohol.'],
@@ -276,6 +304,10 @@ export default {
       'Choose one expression from this part that stayed with you. What does it mean, and what effect does it have?',
       'Using clues from this part, guess what will happen in the next part.',
     ],
+    quiz: [
+      { q: '“She threatens to expel the girl.” What does ‘expel’ mean?', c: ['to give someone a prize', 'to teach someone a song', 'to force someone to leave a school', 'to send someone a letter'], a: 2 },
+      { q: 'What did some students think the laughter at night was?', c: ['the wind or wild geese', 'a cat on the roof', 'a teacher reading aloud', 'rain on the window'], a: 0 },
+    ],
     lines: [
       ['해설', 'This is Matron B and the Love Letters, a short story by Hyeon Jin-geon, published in 1925.'],
       ['해설', 'You will hear a short summary in English, not a translation of the original text.'],
@@ -312,6 +344,10 @@ export default {
       'What hidden feelings does Matron B reveal when she reads the love letters at midnight?',
       'What effect does the contrast between the strict Matron B by day and Matron B at night have?',
       'Have you ever learned that someone’s true feelings were different from how they looked?',
+    ],
+    quiz: [
+      { q: '“Six eyes peek inside.” What does ‘peek’ mean?', c: ['to look quickly and secretly', 'to shout loudly', 'to knock gently', 'to close tightly'], a: 0 },
+      { q: 'What did the third girl do at the end?', c: ['She laughed and ran back to her room.', 'She told the principal about Miss B.', 'She shouted at Miss B to stop.', 'She said, Oh, poor thing, and wiped a tear.'], a: 3 },
     ],
     lines: [
       ['해설', 'At last, the mystery is about to be solved.'],
@@ -353,6 +389,10 @@ export default {
       'Choose one expression from this part that stayed with you. What does it mean, and what effect does it have?',
       'Using clues from this part, guess what will happen in the next part.',
     ],
+    quiz: [
+      { q: '“He asks, in a strong Gyeongsang dialect, where he is going.” What is a ‘dialect’?', c: ['a kind of train ticket', 'a loud and angry voice', 'the way people speak in one region', 'a song from old times'], a: 2 },
+      { q: 'Who took the village land after Japan took over Korea?', c: ['the Chinese passenger’s family', 'the village chief', 'a bank in Seoul', 'the Oriental Development Company'], a: 3 },
+    ],
     lines: [
       ['해설', 'This is Hometown, a short story by Hyeon Jin-geon, first published in 1926.'],
       ['해설', 'You will hear a short summary in English, not a translation of the original text.'],
@@ -392,6 +432,10 @@ export default {
       'What reality of rural Korea under Japanese rule does the story of the man on the train show?',
       'Why did the narrator’s feelings change, when he looked down on the man at first?',
       'What would it mean to a person if their hometown disappeared?',
+    ],
+    quiz: [
+      { q: '“A village of a hundred families vanished in less than ten years.” What does ‘vanished’ mean?', c: ['grew much bigger', 'disappeared completely', 'became very noisy', 'became very rich'], a: 1 },
+      { q: 'Where did the man work in Japan?', c: ['on a fishing boat and a farm', 'in a noodle shop and a hotel', 'in a coal mine and an ironworks', 'at a train station and a school'], a: 2 },
     ],
     lines: [
       ['해설', 'The man says his mother could not even have a sip of rice porridge before she died.'],

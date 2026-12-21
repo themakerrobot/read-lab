@@ -9,6 +9,10 @@ export default {
       'The last leaf was really painted on the wall. How does this twist change the meaning of the story?',
       'What could you take on yourself to protect someone else’s hope?',
     ],
+    quiz: [
+      { q: '“His canvas had been blank for twenty-five years.” What does ‘blank’ mean?', c: ['torn into small pieces', 'painted bright green', 'empty, with nothing on it', 'sold for a lot of money'], a: 2 },
+      { q: 'Why did Johnsy count the ivy leaves?', c: ['She wanted to draw them for a magazine.', 'She thought she would die when the last one fell.', 'The doctor told her to count them.', 'She was waiting for Behrman to visit.'], a: 1 },
+    ],
     lines: [
       ['해설', 'In Greenwich Village, New York, two young artists, Sue and Johnsy, lived at the top of an old brick building.'],
       ['해설', 'They had met at a small restaurant, found they liked the same kind of art, and opened a studio together.'],
@@ -52,6 +56,10 @@ export default {
       'Why did O. Henry call these two the wisest, even though their gifts became useless?',
       'Each of them secretly sold a treasure for the other. What effect does this crossing of gifts create?',
       'Have you ever given or received a gift whose heart meant more than its price?',
+    ],
+    quiz: [
+      { q: '“Della threw herself on the shabby little couch.” What does ‘shabby’ mean?', c: ['old and worn out', 'soft and brand-new', 'very expensive', 'brightly colored'], a: 0 },
+      { q: 'What did Jim sell to buy the combs for Della?', c: ['his winter coat', 'a platinum watch chain', 'his gold watch', 'the family couch'], a: 2 },
     ],
     lines: [
       ['해설', 'One dollar and eighty-seven cents. That was all Della had, and sixty cents of it was in pennies.'],
@@ -97,6 +105,10 @@ export default {
       'What feelings do Monsieur Hamel’s last words on the board and his silent wave stand for?',
       'How does this story connect with the efforts of Koreans who tried to protect their own language in our history?',
     ],
+    quiz: [
+      { q: '“Prussian soldiers were drilling in the field.” What does ‘drilling’ mean here?', c: ['practicing marching and fighting', 'digging holes for water', 'hunting birds in the woods', 'sliding on the ice'], a: 0 },
+      { q: 'According to Monsieur Hamel, a people that keeps its language holds what?', c: ['a strong new army', 'the town bulletin board', 'the key to its prison', 'the richest farmland'], a: 2 },
+    ],
     lines: [
       ['해설', 'That morning, Franz was late for school. Worse, he had not learned the rules for participles that Monsieur Hamel had assigned.'],
       ['해설', 'The sky was clear and warm. Birds sang in the woods, and Prussian soldiers were drilling in the field.'],
@@ -141,6 +153,10 @@ export default {
       'How did the salt pillar experiment show what happens inside a candle wick?',
       'Can you find an example of capillary action in your everyday life?',
     ],
+    quiz: [
+      { q: '“The top of the candle is hollow like a little cup.” What does ‘hollow’ mean?', c: ['having an empty space inside', 'very hot and bright', 'hard and smooth', 'tall and pointed'], a: 0 },
+      { q: 'What happened when Faraday held a flame to the smoke of the blown-out candle?', c: ['The smoke turned into blue salt water.', 'The smoke vanished and the room got dark.', 'The fire ran down the smoke and lit the wick.', 'The candle melted into a flat puddle.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In the winter of 1860, a hall at the Royal Institution in London was full of young people. Michael Faraday stood at the front.'],
       ['패러데이', 'From today, we will talk about a single candle. Hardly any law of nature has nothing to do with a candle.'],
@@ -180,6 +196,10 @@ export default {
       'What did Faraday want his audience to learn by studying the flame one part at a time?',
       'Why does a candle shine so brightly, and what role does soot play in that?',
       'Have you ever seen the difference between a smoky fire and a clean-burning one in daily life?',
+    ],
+    quiz: [
+      { q: '“It was scorched only in the shape of a ring.” What does ‘scorched’ mean?', c: ['soaked with cold water', 'torn into small pieces', 'burned a little on the surface', 'folded into a circle'], a: 2 },
+      { q: 'According to Faraday, why does a candle flame shine so brightly?', c: ['The wick is made of shiny metal.', 'The melted wax reflects the light.', 'Pure gas burns brighter than anything.', 'Tiny solid carbon particles glow in it.'], a: 3 },
     ],
     lines: [
       ['해설', 'At the second lecture, Faraday said they would look more closely at the candle flame.'],
@@ -221,6 +241,10 @@ export default {
       'What properties of water do the cracked iron bottle and the crushed tin can show?',
       'Like frozen water pipes bursting in winter, can you find other effects of water’s properties around you?',
     ],
+    quiz: [
+      { q: '“The can crumpled and caved in.” What does ‘crumpled’ mean?', c: ['grew bigger and rounder', 'was crushed out of shape', 'turned bright red', 'rang like a bell'], a: 1 },
+      { q: 'Where did the water from a burning candle come from, according to Faraday?', c: ['Water was hiding inside the candle.', 'It came from the breath of the audience.', 'Part of the candle met something in the air.', 'It leaked out of the thick iron bottle.'], a: 2 },
+    ],
     lines: [
       ['해설', 'At the third lecture, Faraday returned to the mist that had formed inside the glass jar last time.'],
       ['패러데이', 'When a candle burns, something is made. Today we will catch one of those things and find out what it is.'],
@@ -260,6 +284,10 @@ export default {
       'Why did Faraday split water in several ways and then put it back together?',
       'How do the experiment that split water and the one that burned hydrogen work as a pair to support his conclusion?',
       'Today people try to use hydrogen as a fuel. What possibilities and dangers can you think of?',
+    ],
+    quiz: [
+      { q: '“It burned quietly with a faint, pale flame.” What does ‘faint’ mean?', c: ['loud and sudden', 'hot and smoky', 'weak and hard to see', 'bright and colorful'], a: 2 },
+      { q: 'What did hydrogen and oxygen become after Faraday sent an electric spark through them?', c: ['soot', 'salt', 'iron', 'water'], a: 3 },
     ],
     lines: [
       ['해설', 'At the fourth lecture, Faraday said he would split water, just as he had promised.'],
@@ -301,6 +329,10 @@ export default {
       'What does the nitrogen experiment, where the candle went out, show about nitrogen’s nature and uses?',
       'Have you ever felt the power of invisible air in your daily life?',
     ],
+    quiz: [
+      { q: '“That is what makes it so precious.” What does ‘precious’ mean?', c: ['very dangerous', 'very heavy', 'very valuable', 'very common'], a: 2 },
+      { q: 'What happened when Faraday put his palm on the glass jar and pumped out the air?', c: ['His hand stuck tight to the jar.', 'His hand became very hot.', 'The jar filled with milky water.', 'The jar floated up to the ceiling.'], a: 0 },
+    ],
     lines: [
       ['해설', 'At the fifth lecture, Faraday began with the oxygen he had taken out of water last time.'],
       ['패러데이', 'A candle burns very brightly and strongly in oxygen. Then why doesn’t it burn as strongly in air?'],
@@ -340,6 +372,10 @@ export default {
       'Why did Faraday compare a candle with human life in his last lecture?',
       'How are a burning candle and the breathing of our bodies alike, and how are they different?',
       'Can you connect the science of the candle to today’s climate problems involving carbon dioxide?',
+    ],
+    quiz: [
+      { q: '“The invisible gas flowed down.” What does ‘invisible’ mean?', c: ['very heavy', 'very hot', 'having a strong smell', 'not able to be seen'], a: 3 },
+      { q: 'Why does carbon dioxide flow down and collect in low places?', c: ['It sticks to water drops.', 'It is heavier than air.', 'Plants pull it toward the ground.', 'It is colder than ice.'], a: 1 },
     ],
     lines: [
       ['해설', 'On the day of the sixth and last lecture, Faraday began with the gas that had clouded the limewater.'],

@@ -9,6 +9,10 @@ export default {
       'What kind of laughter comes from calling a poor inn a castle and its owner a lord?',
       'Has a story or a screen ever changed the way you see the real world?',
     ],
+    quiz: [
+      { q: 'He reached ‘a shabby roadside inn.’ What does ‘shabby’ mean?', c: ['grand and beautiful', 'old and in poor condition', 'new and spotless', 'tall and strong'], a: 1 },
+      { q: 'Why did Don Quixote strike the muleteer?', c: ['The muleteer moved his armor from the trough.', 'The muleteer refused to pay for dinner.', 'The muleteer laughed at Dulcinea’s name.', 'The muleteer tried to steal Rocinante.'], a: 0 },
+    ],
     lines: [
       ['해설', 'In a village in La Mancha, Spain, there lived a country gentleman of nearly fifty.'],
       ['해설', 'His name was Alonso Quijano. An old lance, a shield, and a thin horse were all he had.'],
@@ -50,6 +54,10 @@ export default {
       'Why did Don Quixote’s help end up making the boy suffer even more?',
       'What does Don Quixote’s belief that a wizard stole his library show about him?',
       'What should we check so that our good intentions do not hurt others?',
+    ],
+    quiz: [
+      { q: 'Don Quixote asks Sancho, ‘Be my squire.’ What is a ‘squire’?', c: ['a helper who serves a knight', 'a farmer who owns a donkey', 'a priest who reads holy books', 'a lord who rules a castle'], a: 0 },
+      { q: 'What did Don Quixote promise Sancho if he became his helper?', c: ['To give him Rocinante to keep.', 'To pay him nine months of wages.', 'To let him marry his niece.', 'To make him governor of an island.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Alonso Quijano became Don Quixote and was made a knight by an innkeeper in a silly ceremony.'],
@@ -93,6 +101,10 @@ export default {
       'What fun does the writer create by suddenly stopping the story in the middle of a sword fight?',
       'When should we trust what we see even if others disagree, and when should we doubt it?',
     ],
+    quiz: [
+      { q: 'The writer stopped, ‘saying the manuscript ended there.’ What is a ‘manuscript’?', c: ['a map of the roads', 'a handwritten copy of a story', 'a letter from a lady', 'a book of prayers'], a: 1 },
+      { q: 'Who did Don Quixote think the two monks in black were?', c: ['giants in disguise', 'merchants from Toledo', 'soldiers of the king', 'wizards kidnapping a princess'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Don Quixote made the farmer Sancho Panza his squire by promising him an island.'],
       ['해설', 'As they crossed a plain, they saw thirty or forty windmills standing there.'],
@@ -134,6 +146,10 @@ export default {
       'Why did the prisoners Don Quixote freed throw stones at him instead of thanking him?',
       'In the scene about the barber’s basin, how do Don Quixote’s and Sancho’s ways of talking contrast?',
       'When our wish to help someone does not match what that person really wants, what should we do?',
+    ],
+    quiz: [
+      { q: 'The prisoners were sent ‘to row in the galleys.’ What are ‘galleys’?', c: ['deep mines under mountains', 'large ships moved by oars', 'stone prisons in towns', 'fields owned by the king'], a: 1 },
+      { q: 'How did the freed prisoners thank Don Quixote?', c: ['They threw stones and took Sancho’s coat.', 'They went to El Toboso to see Dulcinea.', 'They gave him a golden helmet.', 'They joined him as his squires.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Don Quixote charged at windmills and won a sword fight with a Basque squire.'],
@@ -177,6 +193,10 @@ export default {
       'How does the scene of cutting wineskins as giants show both the laughter and sadness of Part One?',
       'What should guide us when choosing between stopping a dreamer and protecting that dreamer?',
     ],
+    quiz: [
+      { q: 'Sancho says his master is ‘doing somersaults on the rocks.’ What are ‘somersaults’?', c: ['loud songs about battles', 'rolls or flips heels over head', 'long prayers said kneeling', 'deep bows to a lady'], a: 1 },
+      { q: 'How did the priest and the barber finally bring Don Quixote home?', c: ['They carried him home on Rocinante.', 'They paid the innkeeper to send him.', 'They put him in a cage on an ox cart.', 'They led him home in a lady’s coach.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Don Quixote charged at sheep, freed prisoners, and then hid in the mountains.'],
       ['해설', 'On his way with the letter, Sancho met the village priest and the barber in front of an inn.'],
@@ -219,6 +239,10 @@ export default {
       'This time Sancho tricks his master. How has their relationship changed since Part One?',
       'If someone wrote or showed a version of you that was different from the real you, how would you feel?',
     ],
+    quiz: [
+      { q: 'The scholar ‘urged him to go instead.’ What does ‘urged’ mean?', c: ['firmly forbade', 'quietly warned', 'sadly begged', 'strongly encouraged'], a: 3 },
+      { q: 'Who brought the news that their adventures were in a book?', c: ['the village priest', 'Sansón Carrasco', 'the barber', 'Don Quixote’s niece'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Don Quixote came home locked in a wooden cage, believing he was under a spell.'],
       ['해설', 'After about a month of rest, his body healed. But his eyes still lit up at any talk of knights.'],
@@ -259,6 +283,10 @@ export default {
       'Was Don Quixote standing firm before the lion’s cage an act of courage or of foolishness?',
       'What might a knight covered in mirrors be trying to reflect back to Don Quixote?',
       'How far can we go in fooling someone in order to set that person right?',
+    ],
+    quiz: [
+      { q: 'The squire’s nose was ‘huge and lumpy.’ What does ‘lumpy’ mean?', c: ['smooth and flat', 'long and thin', 'small and pointed', 'full of bumps'], a: 3 },
+      { q: 'What did the lion do when its cage was opened?', c: ['It jumped out and ran into the woods.', 'It roared loudly and chased Sancho.', 'It yawned, looked around, and lay down again.', 'It fought Don Quixote and broke his sword.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Sancho tricked Don Quixote into believing that Dulcinea was under a spell.'],
@@ -301,6 +329,10 @@ export default {
       'What other side of Don Quixote, called a mad knight, does his advice to Sancho show?',
       'In what forms does making fun of weaker people for amusement appear today?',
     ],
+    quiz: [
+      { q: 'Everything in the castle was ‘a prank.’ What is a ‘prank’?', c: ['a serious promise made in public', 'a reward given by a king', 'a secret letter sent at night', 'a trick played on someone for fun'], a: 3 },
+      { q: 'How did the ride on the wooden horse Clavileño end?', c: ['It exploded and they fell onto the garden floor.', 'They landed safely in a faraway kingdom.', 'It flew them straight to Barataria.', 'Sancho jumped off before it started.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Don Quixote defeated the Knight of the Mirrors and did not step back even before a lion.'],
       ['해설', 'One day, the two met a duchess who was hunting with falcons in a field.'],
@@ -340,6 +372,10 @@ export default {
       'Where did Sancho, who could not even read, find the power to be a wise judge?',
       'How does the scene where he leaves his post and hugs his donkey complete the character of Sancho?',
       'Why can a high position or power fail to make people happy?',
+    ],
+    quiz: [
+      { q: 'The doctor said, ‘That food is hard to digest.’ What does ‘digest’ mean?', c: ['to cook food over a fire', 'to share food with others', 'to break down food inside the body', 'to buy food at the market'], a: 2 },
+      { q: 'Why did Sancho give up his post as governor?', c: ['The Duke ordered him to leave the town.', 'Don Quixote wrote and called him back.', 'The enemy really took over the island.', 'He felt a high position did not fit him.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, the Duke gave Sancho the island of Barataria as a joke.'],
@@ -381,6 +417,10 @@ export default {
       'Is the death of Alonso Quijano, with his mind clear again, a happy ending or a sad one?',
       'What does the last scene, where Sancho now begs his master to go on adventures, tell us?',
       'Between a life of only facing reality and a life of chasing dreams, what balance do I want?',
+    ],
+    quiz: [
+      { q: 'The priest ‘had a notary write a paper.’ What is a ‘notary’?', c: ['a doctor who treats fevers', 'a priest who leads prayers', 'an official who writes and signs legal papers', 'a soldier who guards a town'], a: 2 },
+      { q: 'What did Don Quixote say when he woke from his long sleep?', c: ['He would set out again to find Dulcinea.', 'He was no longer Don Quixote but Alonso Quijano.', 'He had really won the duel on the beach.', 'He would make Sancho a governor again.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Sancho gave up his post as governor of Barataria and returned to his master.'],

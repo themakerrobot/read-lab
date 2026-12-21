@@ -9,6 +9,10 @@ export default {
       'The story is told inside letters. What distance and tension does this frame create for the reader?',
       'How far should we cheer for people who want to go where no one has gone, and when should they stop?',
     ],
+    quiz: [
+      { q: '“A half-frozen man was huddled on the sledge.” What does ‘huddled’ mean?', c: ['standing tall and proud', 'lying stretched out asleep', 'jumping up and down', 'curled up tightly, often from cold'], a: 3 },
+      { q: 'What did the sailors see running across the ice?', c: ['a polar bear and its cub', 'a huge figure on a dog sledge', 'a lost ship in the fog', 'a group of hunters on foot'], a: 1 },
+    ],
     lines: [
       ['해설', 'In the late eighteenth century, a young English explorer named Robert Walton was in Archangel, a port in northern Russia.'],
       ['해설', 'He wrote letters to his sister Margaret in England and prepared to sail into the Arctic sea.'],
@@ -49,6 +53,10 @@ export default {
       'At what point did Victor’s curiosity about nature’s secrets turn into a dangerous desire?',
       'How does the scene of the oak struck by lightning hint at Victor’s future?',
       'When adults forbid something without giving a reason, how do we often react?',
+    ],
+    quiz: [
+      { q: 'Victor dreamed of finding “the elixir of life.” What is an ‘elixir’?', c: ['a tall tree struck by lightning', 'a magic drink said to keep people alive', 'a famous old university', 'a kind of dangerous fever'], a: 1 },
+      { q: 'How did Victor’s mother catch the illness?', c: ['She traveled with Victor to Ingolstadt.', 'She was caught in a violent storm.', 'She cared for Henry Clerval.', 'She nursed Elizabeth through scarlet fever.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Victor was rescued from the Arctic ice and agreed to tell Walton his story.'],
@@ -91,6 +99,10 @@ export default {
       'How do you feel when you compare the newly awake being reaching out with Victor’s reaction?',
       'How much responsibility should a person take for the things they create?',
     ],
+    quiz: [
+      { q: '“On a dreary night in November…” What does ‘dreary’ mean?', c: ['dull, dark, and gloomy', 'bright and cheerful', 'warm and peaceful', 'busy and noisy'], a: 0 },
+      { q: 'What did Victor and Clerval find when they returned to Victor’s rooms?', c: ['The being was waiting by the bed.', 'Elizabeth was waiting for them there.', 'The being was gone, and the rooms were empty.', 'The rooms had been set on fire.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Victor began to pour his whole heart into natural science at the University of Ingolstadt.'],
       ['해설', 'He studied chemistry and anatomy like a madman. After two years, even his professors were amazed.'],
@@ -131,6 +143,10 @@ export default {
       'How is Victor’s silence, though he knew the truth, connected to Justine’s death?',
       'How does the figure revealed by lightning show Victor’s fear and guilt?',
       'Where do we still see people judged guilty only by evidence and rumor today?',
+    ],
+    quiz: [
+      { q: '“Before the verdict, Justine confessed.” What is a ‘verdict’?', c: ['a priest’s prayer', 'a small prison cell', 'a court’s final decision', 'a letter from home'], a: 2 },
+      { q: 'Why did Justine confess even though she was innocent?', c: ['She wanted to protect Victor.', 'She had lost the little picture.', 'Elizabeth asked her to confess.', 'The priest kept pressing her to confess.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Victor created life, but he fled in horror and was sick for a long time.'],
@@ -174,6 +190,10 @@ export default {
       'What might it symbolize when the creature learns warmth and pain together from a fire?',
       'How are people who throw stones because of someone’s looks similar to scenes in our society?',
     ],
+    quiz: [
+      { q: '“Victor hesitated.” What does ‘hesitated’ mean?', c: ['paused because he was unsure', 'ran away quickly', 'shouted in anger', 'laughed out loud'], a: 0 },
+      { q: 'What happened when the creature came to the next village?', c: ['People gave him bread and water.', 'A blind man welcomed him inside.', 'People shouted and threw stones at him.', 'Children asked him to play.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, William was killed, and innocent Justine was executed for the crime.'],
       ['해설', 'Unable to bear his pain, Victor went alone to the valley of Chamonix in the Alps.'],
@@ -213,6 +233,10 @@ export default {
       'Did learning words and letters bring the creature joy, or a deeper loneliness?',
       'How does the scene where he first sees himself in a pool become a turning point?',
       'How much has the idea that money, family and name decide a person’s worth disappeared today?',
+    ],
+    quiz: [
+      { q: 'He saw his own ‘reflection’ in a clear pool. What is a ‘reflection’?', c: ['a short prayer', 'a deep cut', 'a strange dream', 'an image seen in water or a mirror'], a: 3 },
+      { q: 'How did the creature learn to speak and read?', c: ['He listened while Felix taught Safie.', 'Old De Lacey taught him at night.', 'He studied Victor’s journal first.', 'Agatha left books at the door for him.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Victor met the creature on the glacier, and the creature began to tell his story.'],
@@ -255,6 +279,10 @@ export default {
       'What does it mean that only the blind old man welcomed the creature warmly?',
       'What can a person and a society do so that repeated rejection does not turn into rage?',
     ],
+    quiz: [
+      { q: '“Why did you make me so hideous?” What does ‘hideous’ mean?', c: ['very small and weak', 'very ugly and frightening', 'very wise and kind', 'very fast and quiet'], a: 1 },
+      { q: 'What did the creature ask Victor to make for him?', c: ['a house near Geneva', 'a new, handsome face', 'a mate who looks like him', 'a name of his own'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, the creature learned to speak and read while watching the De Lacey family.'],
       ['해설', 'One day in the forest, he found a leather bag. Inside were three books.'],
@@ -295,6 +323,10 @@ export default {
       'Was Victor’s choice to destroy the second body a duty to humanity, or another betrayal?',
       'How does the creature’s grinning face at the window make this scene more frightening?',
       'When we cannot know all the results of new technology, what should tell us to stop?',
+    ],
+    quiz: [
+      { q: 'The villagers took Victor to the ‘magistrate’. What is a ‘magistrate’?', c: ['a local judge', 'a ship’s captain', 'a village priest', 'a fisherman’s helper'], a: 0 },
+      { q: 'Who was the dead man Victor was shown in Ireland?', c: ['his brother Ernest', 'his father Alphonse', 'a local fisherman', 'Henry Clerval'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, the creature told his past and demanded that Victor make him a mate.'],
@@ -337,6 +369,10 @@ export default {
       'How does Victor’s misreading of the threat make the tragedy even deeper?',
       'Does revenge really heal a wound, or does it destroy the avenger as well?',
     ],
+    quiz: [
+      { q: 'The creature pointed ‘mockingly’ at Elizabeth. What does ‘mockingly’ mean?', c: ['in a way that makes fun of someone', 'in a gentle, loving way', 'in a sad, tired way', 'in a frightened way'], a: 0 },
+      { q: 'Why was Victor set free in Ireland?', c: ['His father paid the magistrate.', 'The creature confessed to the crime.', 'He was on the Orkneys when Clerval died.', 'Elizabeth spoke for him in court.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Victor destroyed the second body, and Clerval was found dead in Ireland.'],
       ['해설', 'For two months in prison, Victor suffered from fever and talked wildly.'],
@@ -378,6 +414,10 @@ export default {
       'Who do you think was the real monster in this story, and why?',
       'How do the last words of the nameless creature connect to Victor’s warning in Part 1?',
       'What questions might this novel ask today’s scientists and engineers who create new things?',
+    ],
+    quiz: [
+      { q: '“You came on this ship to do something glorious.” What does ‘glorious’ mean?', c: ['dangerous and foolish', 'quiet and lonely', 'deserving great honor and praise', 'small and ordinary'], a: 2 },
+      { q: 'How did the creature show Victor the way north?', c: ['He left pieces of his coat behind.', 'He carved words into tree bark and stones.', 'He sent letters to Walton’s ship.', 'He lit fires on the hills.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, the creature took Elizabeth’s life, and Victor swore revenge.'],

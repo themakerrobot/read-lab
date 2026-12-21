@@ -9,6 +9,10 @@ export default {
       'If you were Huck, how would you get out of the cabin?',
       'Did you ever feel that rules were too hard?',
     ],
+    quiz: [
+      { q: '“Cover your mouth when you yawn!” What does ‘yawn’ mean?', c: ['laugh very loudly', 'eat very fast', 'open your mouth wide when tired', 'sing a song'], a: 2 },
+      { q: 'Where did Huck go in the little canoe?', c: ['the judge’s house', 'Jackson’s Island', 'Widow Douglas’s house', 'a big city'], a: 1 },
+    ],
     lines: [
       ['해설', 'Do you remember Huck? He found gold with Tom.'],
       ['해설', 'Now Huck lived with kind Widow Douglas.'],
@@ -44,6 +48,10 @@ export default {
       'Did you like Part 2?',
       'If you were Huck, would you keep Jim’s secret?',
       'Did you ever make an important promise to a friend?',
+    ],
+    quiz: [
+      { q: '“They found a log raft on the river.” What is a ‘raft’?', c: ['a small wooden house', 'a flat boat made of logs', 'a big fishing net', 'a kind of river fish'], a: 1 },
+      { q: 'What did Mrs. Loftus tell Huck?', c: ['Jim was at her house.', 'His dad was coming to town.', 'Men were going to look for Jim.', 'The river was too deep.'], a: 2 },
     ],
     lines: [
       ['해설', 'Huck lived on the island. He caught fish and ate berries.'],
@@ -81,6 +89,10 @@ export default {
       'If you were Jim, would you forgive Huck?',
       'Did you ever say a true sorry to a friend?',
     ],
+    quiz: [
+      { q: '“The stars twinkled.” What does ‘twinkled’ mean?', c: ['shone with little flashes', 'fell from the sky', 'made a loud noise', 'turned very dark'], a: 0 },
+      { q: 'How did Huck make the men in the boat go away?', c: ['He hid Jim under the water.', 'He gave them money.', 'He shouted for help.', 'He said his dad was very sick.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Huck and Jim slept in the day and floated at night.'],
       ['해설', 'The water went splish, splash. The stars twinkled.'],
@@ -117,6 +129,10 @@ export default {
       'If you were Huck, would you tell Mary Jane the truth?',
       'Did you ever help someone who was being tricked?',
     ],
+    quiz: [
+      { q: '“They were big liars.” What are ‘liars’?', c: ['people who sing songs', 'people who do not tell the truth', 'people who are very sick', 'people who fix boats'], a: 1 },
+      { q: 'Who did the king and the duke pretend to be?', c: ['Mary Jane’s friends', 'Huck’s uncles', 'Mr. Wilks’s brothers', 'doctors from France'], a: 2 },
+    ],
     lines: [
       ['해설', 'One morning, two men ran to the river.'],
       ['공작', 'Please, take us on your raft! People are chasing us!'],
@@ -152,6 +168,10 @@ export default {
       'Did you like the last part?',
       'If you were Huck, would you stay or go?',
       'Did you ever do the right thing when others did not?',
+    ],
+    quiz: [
+      { q: '“I will teach you manners.” What are ‘manners’?', c: ['ways to cook food', 'ways to swim fast', 'ways to count money', 'polite ways to act'], a: 3 },
+      { q: 'Why was Jim already free?', c: ['Tom paid money for him.', 'Miss Watson wrote a letter freeing him.', 'The judge let him go.', 'Aunt Sally let him go.'], a: 1 },
     ],
     lines: [
       ['해설', 'One day, Jim was gone from the raft.'],

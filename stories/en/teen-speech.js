@@ -10,6 +10,10 @@ export default {
       'What impression does the contrast of loving beauty without luxury and wisdom without weakness give?',
       'Pericles called people who ignore public life useless. How does that idea connect to citizens today?',
     ],
+    quiz: [
+      { q: '“In daily life we are tolerant of each other.” What does ‘tolerant’ mean?', c: ['quick to become angry', 'afraid of strangers', 'proud of being rich', 'willing to accept others’ differences'], a: 3 },
+      { q: 'What did Pericles say Athenians call a man who ignores public life?', c: ['quiet', 'wise', 'useless', 'free'], a: 2 },
+    ],
     lines: [
       ['해설', 'In 431 BC, the Peloponnesian War began between Athens and Sparta.'],
       ['해설', 'That winter, Athens held a public funeral for those who died in the first year, as was the custom.'],
@@ -49,6 +53,10 @@ export default {
       'What was the key message Elizabeth I wanted to give her soldiers?',
       'What effect did the contrast between a weak woman’s body and a king’s heart have on the soldiers?',
       'Today, what words and actions does a leader need to win people’s trust in a crisis?',
+    ],
+    quiz: [
+      { q: 'Some warned the queen to be careful of ‘treachery’. What does ‘treachery’ mean?', c: ['bad weather at sea', 'betrayal of trust', 'a long, tiring march', 'sickness among soldiers'], a: 1 },
+      { q: 'Though she had a weak and feeble body, what did Elizabeth say she had?', c: ['the largest fleet in Europe', 'the support of the Spanish king', 'the heart and stomach of a king', 'the wisdom of an old judge'], a: 2 },
     ],
     lines: [
       ['해설', 'In the summer of 1588, King Philip II of Spain sent a great fleet, the Armada, to invade England.'],
@@ -90,6 +98,10 @@ export default {
       'What pressure did his string of questions about when we would be stronger put on the audience?',
       'Henry demanded liberty while he owned enslaved people. What does that contradiction make us think about today?',
     ],
+    quiz: [
+      { q: '“We have petitioned, we have protested.” What does ‘petitioned’ mean?', c: ['fought a battle against an army', 'made a formal request to those in power', 'ran away to another land', 'made a secret promise to friends'], a: 1 },
+      { q: 'According to Henry, the battle is not to the strong alone. To whom else is it?', c: ['the rich, the old, and the wise', 'the king, his army, and his fleet', 'the patient, the quiet, and the careful', 'the watchful, the active, and the brave'], a: 3 },
+    ],
     lines: [
       ['해설', 'In the 1770s, conflict grew between Britain and its North American colonies over taxes and self-rule.'],
       ['해설', 'On March 23, 1775, leaders from Virginia met at St. John’s Church in Richmond.'],
@@ -130,6 +142,10 @@ export default {
       'What persuasive effect came from borrowing the form and words of the Declaration of Independence?',
       'Are there rights in our society today that are still not equally guaranteed to everyone?',
     ],
+    quiz: [
+      { q: 'The declaration speaks of a woman’s ‘inalienable’ right to vote. What does ‘inalienable’ mean?', c: ['that is given only to the rich', 'that must be bought with money', 'that lasts only a short time', 'that cannot be taken away'], a: 3 },
+      { q: 'According to the declaration, which truth is self-evident?', c: ['Only men should make the laws.', 'All men and women are created equal.', 'Women should depend on their husbands.', 'Married women may keep their wages.'], a: 1 },
+    ],
     lines: [
       ['해설', 'On July 19 and 20, 1848, a meeting on women’s rights was held in Seneca Falls, New York.'],
       ['해설', 'Elizabeth Cady Stanton, Lucretia Mott, and others organized it.'],
@@ -168,6 +184,10 @@ export default {
       'What was Sojourner Truth’s strongest argument for women’s rights?',
       'What effect came from turning her opponents’ Bible stories around and mixing in humor?',
       'Why is it important today to check which version a famous quote comes from?',
+    ],
+    quiz: [
+      { q: '“As for intellect, if woman has a pint…” What does ‘intellect’ mean?', c: ['the strength of the body', 'the money a person earns', 'a unit for measuring liquid', 'the power to think and understand'], a: 3 },
+      { q: 'In her pint and quart comparison, what did Sojourner Truth ask for women?', c: ['Give woman a whole quart too.', 'Let woman have her little pint full.', 'Take the quart away from man.', 'Let man fill both cups.'], a: 1 },
     ],
     lines: [
       ['해설', 'Sojourner Truth was born into slavery in New York. In 1826 she walked to freedom with her baby daughter.'],
@@ -210,6 +230,10 @@ export default {
       'What shock did contrasts like yours and mine, or light and fire, give the audience?',
       'A holiday can be a joy for some and not for others. How could we apply that idea to our society today?',
     ],
+    quiz: [
+      { q: '“You may rejoice, but I must mourn.” What does ‘mourn’ mean?', c: ['shout with great joy', 'feel and show deep sadness', 'make a long speech', 'run away in fear'], a: 1 },
+      { q: 'Douglass said light and a gentle shower were not needed. What did he say was needed?', c: ['patience and silence', 'money and soldiers', 'prayer and rest', 'fire and thunder'], a: 3 },
+    ],
     lines: [
       ['해설', 'Frederick Douglass was born into slavery in Maryland and escaped to the North in 1838.'],
       ['해설', 'He became a great speaker and newspaper publisher who led the fight against slavery.'],
@@ -248,6 +272,10 @@ export default {
       'With victory near, why did Lincoln stress healing and humility more than victory?',
       'What effect came from placing both sides side by side, reading the same Bible and praying to the same God?',
       'What could with malice toward none mean for a society with deep conflicts today?',
+    ],
+    quiz: [
+      { q: 'Lincoln asked the nation to ‘bind up’ its wounds. What does ‘bind up’ mean here?', c: ['cut open again', 'wrap up and help to heal', 'count and record', 'hide from others'], a: 1 },
+      { q: 'What did Lincoln say both sides do, even while fighting each other?', c: ['They obey the same president and the same laws.', 'They want to end slavery at once.', 'They hope the war will last longer.', 'They read the same Bible and pray to the same God.'], a: 3 },
     ],
     lines: [
       ['해설', 'On March 4, 1865, Abraham Lincoln took the oath of office for the second time at the Capitol in Washington.'],
@@ -288,6 +316,10 @@ export default {
       'What effect did the question are women persons and her list of family members have?',
       'How does Anthony’s choice to act against a law she thought unjust compare with citizen movements today?',
     ],
+    quiz: [
+      { q: 'The judge told the jury to deliver a ‘verdict’ of guilty. What is a ‘verdict’?', c: ['a speech before an election', 'a fine paid to the court', 'a jury’s decision in a trial', 'a law that limits voting'], a: 2 },
+      { q: 'What question did Anthony say was the only one left?', c: ['Are women persons?', 'Can women pay taxes?', 'Should women serve on juries?', 'Who wrote the Constitution?'], a: 0 },
+    ],
     lines: [
       ['해설', 'In November 1872, Susan B. Anthony voted in the presidential election in Rochester, New York.'],
       ['해설', 'Women could not vote then, so she was arrested and charged with illegal voting.'],
@@ -326,6 +358,10 @@ export default {
       'In Smith’s version, how is Seattle’s idea of land different from that of the people who wanted to buy it?',
       'What feelings do nature images like people as many as grass and scattered trees bring up?',
       'What problems arise in our society when famous quotes spread without anyone checking who really said them?',
+    ],
+    quiz: [
+      { q: '“The ashes of our ancestors are sacred.” What does ‘sacred’ mean?', c: ['dirty and full of dust', 'holy and deserving deep respect', 'far away and hard to find', 'new and freshly made'], a: 1 },
+      { q: 'In Smith’s version, what did Seattle say about death?', c: ['Death is the end of everything.', 'Death comes only to the weak.', 'There is no death, only a change of worlds.', 'Death is a punishment from God.'], a: 2 },
     ],
     lines: [
       ['해설', 'Seattle was a leader of the Duwamish and Suquamish peoples around Puget Sound, in today’s Washington State.'],
@@ -366,6 +402,10 @@ export default {
       'What persuasive effect came from offering a numbered, concrete list instead of an emotional appeal?',
       'A principle of justice for all peoples was applied to only some. What question does that raise about international relations today?',
     ],
+    quiz: [
+      { q: 'Wilson called for complete freedom of ‘navigation’ on the seas. What does ‘navigation’ mean?', c: ['buying and selling goods', 'sailing and traveling by ship', 'making new laws', 'building strong walls'], a: 1 },
+      { q: 'What did Wilson say must be formed at the end of his list?', c: ['a general association of nations', 'a single world army', 'a new empire in Europe', 'a secret group of strong nations'], a: 0 },
+    ],
     lines: [
       ['해설', 'World War I began in 1914 and took countless lives, mostly in Europe.'],
       ['해설', 'In 1917, the United States declared war on Germany and joined the fighting.'],
@@ -405,6 +445,10 @@ export default {
       'What effect came from paired phrases like non-cooperation with evil being as much a duty as cooperation with good?',
       'When we face a rule we believe is unjust, how can we stand against it today?',
     ],
+    quiz: [
+      { q: '“So I do not ask for mercy.” What does ‘mercy’ mean?', c: ['a heavy fine paid to the court', 'kindness that spares someone from punishment', 'a promise to obey the law', 'anger toward an enemy'], a: 1 },
+      { q: 'According to Gandhi, what is as much a duty as cooperation with good?', c: ['loyalty to the government', 'obedience to every law', 'asking the judge for mercy', 'non-cooperation with evil'], a: 3 },
+    ],
     lines: [
       ['해설', 'On March 18, 1922, Mohandas Gandhi stood trial in a courtroom in Ahmedabad, India.'],
       ['해설', 'He was charged with stirring up hatred against the government in articles in his weekly paper, Young India.'],
@@ -443,6 +487,10 @@ export default {
       'Why did Roosevelt talk about fear first, in the middle of an economic crisis?',
       'What effect came from comparing the crisis to a war and repeating the call for action now?',
       'When anxiety spreads, what attitude should leaders and citizens each have?',
+    ],
+    quiz: [
+      { q: '“This great nation will endure as it has endured.” What does ‘endure’ mean?', c: ['give up quickly', 'grow rich fast', 'last through hard times', 'forget the past'], a: 2 },
+      { q: 'What did Roosevelt call the greatest task?', c: ['to raise taxes on farmers', 'to put people to work', 'to build a stronger army', 'to lower the price of goods'], a: 1 },
     ],
     lines: [
       ['해설', 'After the New York stock market crash of 1929, America fell into a deep economic crisis called the Great Depression.'],

@@ -9,6 +9,10 @@ export default {
       'A cold hand, red eyes, howling wolves. What mood do these small clues create?',
       'Have you ever ignored a warning in a strange place as mere superstition? How should we listen to such words?',
     ],
+    quiz: [
+      { q: '“Cross this threshold freely, of your own will.” What is a ‘threshold’?', c: ['a high castle tower', 'a heavy iron key', 'a dark underground room', 'the entrance of a door'], a: 3 },
+      { q: 'What did Jonathan notice about the Count’s hand?', c: ['It was warm and soft.', 'It felt like the driver’s strong hand.', 'It wore a large gold ring.', 'It was shaking with fear.'], a: 1 },
+    ],
     lines: [
       ['해설', 'One spring in the late nineteenth century, a young solicitor named Jonathan Harker left Exeter, England, on a long journey.'],
       ['해설', 'His job was to help a nobleman from Transylvania buy a house in London.'],
@@ -49,6 +53,10 @@ export default {
       'When did the polite host first begin to seem like something frightening?',
       'What did the empty mirror, the locked doors, and the letters with future dates each hint at?',
       'How can Jonathan’s promise to keep writing his diary give him strength in a terrifying situation?',
+    ],
+    quiz: [
+      { q: '“The Count had warned him never to sleep in other rooms. Jonathan disobeyed.” What does ‘disobeyed’ mean?', c: ['asked for permission', 'obeyed at once', 'did not follow the order', 'told someone else'], a: 2 },
+      { q: 'What did Jonathan see the Count do one moonlit night?', c: ['crawl head first down the castle wall', 'fly over the forest as a bat', 'talk with wolves in the courtyard', 'dig in the ruined chapel'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Jonathan heard wolves howling as he arrived at Count Dracula’s castle in the mountains.'],
@@ -92,6 +100,10 @@ export default {
       'The dark castle scenes and the bright letters of Mina and Lucy take turns. What effect does this create?',
       'When a friend wins something you wanted, could you congratulate them sincerely, as Quincey and Seward did?',
     ],
+    quiz: [
+      { q: '“Lucy had both happy news and awkward news.” What does ‘awkward’ mean here?', c: ['very exciting', 'uncomfortable and tricky', 'completely false', 'very old'], a: 1 },
+      { q: 'Which of the three men did Lucy love?', c: ['John Seward', 'Quincey Morris', 'Arthur Holmwood', 'Jonathan Harker'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jonathan was trapped in the castle and saw the Count crawling down its walls.'],
       ['해설', 'At the end of June, workers carried fifty large wooden boxes into the courtyard.'],
@@ -132,6 +144,10 @@ export default {
       'The ship in the storm, the vanished sailors, Renfield’s words. What did they all warn was coming?',
       'Why do you think the writer showed only a dark shape in the night instead of the horror itself?',
       'If you had to choose between a sick friend and someone you love who needs you, what would you do?',
+    ],
+    quiz: [
+      { q: '“The only cargo was wooden boxes of earth.” What is ‘cargo’?', c: ['sailors on a ship', 'a ship’s sails', 'a ship’s map', 'goods carried by a ship'], a: 3 },
+      { q: 'What did Mina do every night because Lucy walked in her sleep?', c: ['She hung garlic flowers on the window.', 'She sat awake by Lucy’s bed.', 'She locked the door and tied the key to her wrist.', 'She gave Lucy medicine from Dr. Seward.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Jonathan decided to escape the castle, and Mina went to Whitby.'],
@@ -175,6 +191,10 @@ export default {
       'A loving mother’s act invited danger. What makes this scene so painful?',
       'When we meet something science cannot explain, how can we keep both an open mind and healthy doubt?',
     ],
+    quiz: [
+      { q: '“The air in here is so stuffy.” What does ‘stuffy’ mean?', c: ['very cold', 'too bright', 'very noisy', 'lacking fresh air'], a: 3 },
+      { q: 'What did Mina do with Jonathan’s diary in Budapest?', c: ['She sealed it with wax.', 'She read it at once.', 'She burned it in the fire.', 'She sent it to Van Helsing.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, a strange ship reached Whitby, and Lucy grew weaker every day.'],
       ['해설', 'In a hospital in Budapest, Mina found Jonathan thin and worn out from a terrible fever.'],
@@ -215,6 +235,10 @@ export default {
       'After Lucy died, why did Van Helsing say that it was only the beginning?',
       'One sentence, you are not mad, lifted Jonathan up again. What did you feel in that scene?',
       'How should we listen to someone who shares an experience that no one else believes?',
+    ],
+    quiz: [
+      { q: '“Jonathan seemed lost and dazed once again.” What does ‘dazed’ mean?', c: ['angry and very loud', 'confused and unable to think clearly', 'happy and excited', 'brave and calm'], a: 1 },
+      { q: 'What did the children on Hampstead Heath say?', c: ['A beautiful lady in white asked them to play.', 'A tall man in black gave them gold.', 'A grey wolf chased them home.', 'An old sailor told them tales.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, a wolf broke Lucy’s window, and the shock took her mother’s life.'],
@@ -258,6 +282,10 @@ export default {
       'After Lucy was laid to rest forever, peace returned to her face. What does this mean?',
       'Like Mina gathering scattered records, what power can come from collecting and sharing information?',
     ],
+    quiz: [
+      { q: '“Arthur opened his arms as if in a trance.” What is a ‘trance’?', c: ['a sudden anger', 'a deep sadness', 'a dreamlike state', 'a loud scream'], a: 2 },
+      { q: 'Why did Mina type everyone’s records in order of date?', c: ['To see the whole picture from scattered pieces.', 'To send them to a newspaper.', 'To hide them from the Count.', 'To prove that Jonathan was mad.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Jonathan saw the Count grown young in London, and children were vanishing at night.'],
       ['반헬싱', 'Seward, the lady in white who calls the children is none other than Miss Lucy.'],
@@ -298,6 +326,10 @@ export default {
       'Why did leaving Mina out of the plan to protect her end up putting her in more danger?',
       'Renfield called the Count his master, yet at the end he tried to protect Mina. How does that feel to you?',
       'Is it right to leave someone out of important work just to protect them?',
+    ],
+    quiz: [
+      { q: '“The old chapel was full of the musty smell of earth.” What does ‘musty’ mean?', c: ['smelling sweet like flowers', 'smelling old and damp', 'smelling of smoke', 'smelling fresh and clean'], a: 1 },
+      { q: 'How did the Count escape from the Harkers’ room?', c: ['He jumped out of the window.', 'He changed into a grey wolf.', 'He turned into a faint mist.', 'He hid in a box of earth.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, the friends laid Lucy to rest, and Mina joined all the records into one.'],
@@ -340,6 +372,10 @@ export default {
       'How does the Count’s talk of centuries of revenge contrast with Mina’s quiet prayer?',
       'In a crisis, what can a team achieve when each person takes on what they do best?',
     ],
+    quiz: [
+      { q: '“It is dark, and water is lapping.” What does ‘lapping’ mean?', c: ['freezing into ice', 'boiling with heat', 'falling as rain', 'gently hitting against something'], a: 3 },
+      { q: 'How did Van Helsing stop the Count from resting in the boxes in London?', c: ['He burned every box.', 'He put holy wafer in every box.', 'He threw them into the river.', 'He filled them with garlic.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Renfield died, and the Count left the mark of a curse on Mina.'],
       ['해설', 'At daybreak, the friends set out to find the missing boxes of earth.'],
@@ -380,6 +416,10 @@ export default {
       'In this story, was the power that defeated the darkness a weapon, or something else?',
       'What feelings might be in the name Quincey, which Jonathan and Mina gave their son?',
       'What darkness do people fear today, and what kind of solidarity do we need to face it?',
+    ],
+    quiz: [
+      { q: '“Don’t grieve,” said Quincey. What does ‘grieve’ mean?', c: ['feel deep sadness', 'feel great joy', 'get very angry', 'become afraid'], a: 0 },
+      { q: 'How did Van Helsing protect Mina near the castle at night?', c: ['He hid her inside the castle.', 'He tied garlic flowers around her neck.', 'He drew a circle of holy wafer crumbs around her.', 'He sent her away with Quincey.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, the Count fled by ship, and the friends waited for it in Varna.'],

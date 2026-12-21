@@ -9,6 +9,10 @@ export default {
       'If you were the queen, what would you look at first?',
       'Have you looked up at the night sky? What did you see?',
     ],
+    quiz: [
+      { q: '“It is one of the oldest observatories.” What are ‘observatories’?', c: ['places for growing flowers', 'places for watching the sky', 'places for keeping books', 'places for selling food'], a: 1 },
+      { q: 'What does Cheomseongdae look like?', c: ['a tall tree', 'a round ball', 'a big bottle', 'a long boat'], a: 2 },
+    ],
     lines: [
       ['해설', 'In 632, a new ruler came to Silla.'],
       ['해설', 'She was Queen Seondeok, the first queen in Korean history.'],
@@ -42,6 +46,10 @@ export default {
       'Did you enjoy the story of Kim Yusin?',
       'If you were Kim Yusin, what promise would you make with your group?',
       'Who is your best friend? What do you do together?',
+    ],
+    quiz: [
+      { q: '“I will sew it neatly.” What does ‘neatly’ mean?', c: ['very slowly', 'very loudly', 'in a clean, tidy way', 'in a messy way'], a: 2 },
+      { q: 'What did Kim Yusin do when Kim Chunchu became king?', c: ['He became a teacher.', 'He helped him as a general.', 'He went to live in a cave.', 'He became a farmer.'], a: 1 },
     ],
     lines: [
       ['해설', 'In 595, Kim Yusin was born in Silla.'],
@@ -77,6 +85,10 @@ export default {
       'If you were Seo Hui, would you feel scared?',
       'When you disagree with a friend, how do you talk it out?',
     ],
+    quiz: [
+      { q: '“Bow to me first.” What does ‘bow’ mean?', c: ['run away fast', 'shout very loudly', 'sit on the floor', 'bend your body to show respect'], a: 3 },
+      { q: 'How did Seo Hui win land for Goryeo?', c: ['with words, not fighting', 'with a big army', 'with gold and gifts', 'with fire arrows'], a: 0 },
+    ],
     lines: [
       ['해설', 'In 993, the Khitan army came into Goryeo.'],
       ['소손녕', 'We have eight hundred thousand soldiers! Give up now!'],
@@ -109,6 +121,10 @@ export default {
       'Did you enjoy the story of Choe Mu-seon?',
       'If nobody believed you, how would you feel?',
       'What have you kept trying until it worked?',
+    ],
+    quiz: [
+      { q: '“He asked a merchant from China.” What is a ‘merchant’?', c: ['a person who fights at sea', 'a person who makes cannons', 'a person who buys and sells things', 'a person who writes books'], a: 2 },
+      { q: 'Who did Choe Mu-seon leave his gunpowder book for?', c: ['the king', 'the merchant', 'a navy captain', 'his son Haesan'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago in Goryeo, pirates often came by ship.'],
@@ -144,6 +160,10 @@ export default {
       'If you were the king, what would you build in the new town?',
       'What have you made or prepared for your family?',
     ],
+    quiz: [
+      { q: '“People will live well and trade well here.” What does ‘trade’ mean?', c: ['build tall walls', 'sing songs', 'plant rice', 'buy and sell things'], a: 3 },
+      { q: 'How did they cross the Han River?', c: ['by swimming', 'on horses', 'on a bridge of boats', 'on a stone bridge'], a: 2 },
+    ],
     lines: [
       ['해설', 'In 1776, Jeongjo became the king of Joseon.'],
       ['해설', 'He always missed his father, who died young.'],
@@ -177,6 +197,10 @@ export default {
       'Did you enjoy the story of the butterfly doctor?',
       'If you found a new butterfly, what name would you give it?',
       'What would you like to watch closely for a long time?',
+    ],
+    quiz: [
+      { q: '“Let’s measure them one by one.” What does ‘measure’ mean?', c: ['catch with a net', 'give a new name', 'draw a picture', 'find out how big something is'], a: 3 },
+      { q: 'Why did he name one butterfly Window Butterfly?', c: ['It lived near windows.', 'It was very big.', 'It had window-like spots.', 'It flew into a window.'], a: 2 },
     ],
     lines: [
       ['해설', 'In 1908, Seok Ju-myeong was born in Pyongyang.'],

@@ -10,6 +10,10 @@ export default {
       'If you were Li Bai, how would you feel?',
       'What can you do better now because you kept trying?',
     ],
+    quiz: [
+      { q: '“That will take forever!” What does ‘forever’ mean here?', c: ['a short time', 'right now', 'only one day', 'a very, very long time'], a: 3 },
+      { q: 'Why did Li Bai run down the mountain?', c: ['He was very hungry.', 'The book had too many words.', 'His teacher sent him home.', 'He wanted to see Grandma.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago in China, there was a boy named Li Bai.'],
       ['해설', 'He studied with a teacher in the mountains.'],
@@ -44,6 +48,10 @@ export default {
       'Did you enjoy the story?',
       'If you were lost in the snow, would you follow the horse?',
       'What did you learn from an animal or a little child?',
+    ],
+    quiz: [
+      { q: '“I am so thirsty.” What does ‘thirsty’ mean?', c: ['wanting to sleep', 'wanting to drink', 'very cold', 'very lost'], a: 1 },
+      { q: 'Where did they find water?', c: ['under an ant hill', 'behind the old horses', 'in the deep snow', 'at the top of the hill'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago in China, King Huan went on a long trip.'],
@@ -80,6 +88,10 @@ export default {
       'If you were the King of Yu, would you listen?',
       'Who is a friend that helps you like lips and teeth?',
     ],
+    quiz: [
+      { q: 'What is a ‘messenger’?', c: ['a strong soldier', 'a person who brings words from someone', 'a king’s horse', 'a shiny stone'], a: 1 },
+      { q: 'What did the Jin army do on the way back?', c: ['They gave Yu more gifts.', 'They went home quietly.', 'They fixed the road.', 'They took Yu too.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago in China, there were two small lands, Yu and Guo.'],
       ['해설', 'They were neighbors. They helped each other.'],
@@ -115,6 +127,10 @@ export default {
       'If you were in a big fog, what would you do?',
       'When did you not know what to do?',
     ],
+    quiz: [
+      { q: 'What is a ‘fog’?', c: ['a thick cloud near the ground', 'a deep river', 'a heavy rain', 'a bright light'], a: 0 },
+      { q: 'How big was Pei You’s fog?', c: ['five ri', 'three ri', 'one ri', 'ten ri'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago in China, there lived a wise man named Zhang Kai.'],
       ['해설', 'He read many books. He knew so much.'],
@@ -149,6 +165,10 @@ export default {
       'Did you enjoy the story?',
       'If you were Zhou Chu, how would you feel?',
       'When did you fix a mistake? How did you feel?',
+    ],
+    quiz: [
+      { q: '“A fierce tiger on the hill.” What does ‘fierce’ mean?', c: ['wild and scary', 'small and cute', 'old and slow', 'kind and gentle'], a: 0 },
+      { q: 'What did Lu Yun tell Zhou Chu?', c: ['Go fight the tiger again.', 'Leave the village.', 'It is not too late.', 'You can never change.'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago in China, there was a young man named Zhou Chu.'],
@@ -186,6 +206,10 @@ export default {
       'If you were Zhang Sengyao, would you paint the eyes?',
       'When did you finish something and feel proud?',
     ],
+    quiz: [
+      { q: '“Paint dragons on our temple wall.” What is a ‘temple’?', c: ['a building for praying', 'a big boat', 'a market', 'a school for painters'], a: 0 },
+      { q: 'How many dragons were left on the wall?', c: ['four', 'one', 'two', 'three'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago in China, there was a great painter, Zhang Sengyao.'],
       ['해설', 'His pictures looked alive.'],
@@ -220,6 +244,10 @@ export default {
       'If you were Yang Youji, how would you feel?',
       'When is a good time to take a rest?',
     ],
+    quiz: [
+      { q: '“Then a stranger spoke.” Who is a ‘stranger’?', c: ['someone you do not know', 'your best friend', 'your teacher', 'your brother'], a: 0 },
+      { q: 'What did Yang Youji hit from one hundred steps away?', c: ['a red apple', 'a flying bird', 'a small willow leaf', 'a big drum'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago in China, there was a man named Yang Youji.'],
       ['해설', 'He was very good with a bow and arrow.'],
@@ -253,6 +281,10 @@ export default {
       'Did you enjoy the story?',
       'If you were Lü Meng, could you read when you were busy?',
       'What did you get much better at by practicing?',
+    ],
+    quiz: [
+      { q: '“You must rub your eyes and look again.” What does ‘rub’ mean?', c: ['close tightly', 'wash with water', 'cover up', 'press and move back and forth'], a: 3 },
+      { q: 'What did Sun Quan ask Lü Meng to do?', c: ['fight more', 'read books', 'rest more', 'build a ship'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago in China, there was a general named Lü Meng.'],
@@ -289,6 +321,10 @@ export default {
       'If you were Ji Shao, how would you feel?',
       'What is something great about your friend?',
     ],
+    quiz: [
+      { q: '“I saw Ji Shao in a big crowd.” What is a ‘crowd’?', c: ['one quiet person', 'an empty street', 'a tall bird', 'a lot of people together'], a: 3 },
+      { q: 'What did the guest say Ji Shao looked like?', c: ['a crane among hens', 'a hen among cranes', 'a tiger in a crowd', 'a tall tree'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago in China, there was a young man named Ji Shao.'],
       ['해설', 'He was tall and kind. He always stood up straight.'],
@@ -323,6 +359,10 @@ export default {
       'Did you like the story?',
       'If you were Zigong, what would you think?',
       'When was too much not good for you?',
+    ],
+    quiz: [
+      { q: '“Zixia was very careful.” What does ‘careful’ mean?', c: ['paying close attention', 'very fast', 'very loud', 'very lazy'], a: 0 },
+      { q: 'What did Confucius say about too much?', c: ['It is always best.', 'It is better than too little.', 'It makes you strong.', 'It is just like too little.'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago in China, there was a great teacher, Confucius.'],

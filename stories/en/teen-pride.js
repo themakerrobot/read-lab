@@ -9,6 +9,10 @@ export default {
       'Elizabeth laughed at Darcy’s insult instead of getting angry. What does this show about her?',
       'How far do you think you can trust your first impression of someone?',
     ],
+    quiz: [
+      { q: 'In the story, what is an ‘entail’?', c: ['a gift of money for a daughter’s wedding', 'a yearly tax paid to the king', 'a rule that land passes only to a male heir', 'a promise to share land among all children'], a: 2 },
+      { q: 'What did Elizabeth do after hearing Darcy’s rude words about her?', c: ['She went over and argued with Darcy.', 'She told the story to her friends as a joke.', 'She cried and left the ball early.', 'She asked Bingley to make Darcy apologize.'], a: 1 },
+    ],
     lines: [
       ['해설', 'In the early nineteenth century, the Bennet family lived in Longbourn, a village in Hertfordshire, England.'],
       ['해설', 'Mr. and Mrs. Bennet had five daughters: Jane, Elizabeth, Mary, Kitty, and Lydia.'],
@@ -49,6 +53,10 @@ export default {
       'Why did Darcy try to control his feelings even though he was drawn to Elizabeth?',
       'Caroline and Darcy saw different things in the same muddy dress. What does that scene show?',
       'Do you think people are still judged by their family or background today?',
+    ],
+    quiz: [
+      { q: 'Caroline speaks of a truly ‘accomplished’ lady. What does ‘accomplished’ mean?', c: ['having a large fortune', 'having many fine skills', 'having a proud manner', 'having many sisters'], a: 1 },
+      { q: 'What fault did Darcy admit about himself?', c: ['He forgives people far too quickly.', 'He talks too much at dinner parties.', 'He spends too much money on books.', 'Once he thinks badly of someone, it lasts forever.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Bingley danced with Jane at the ball, and Darcy insulted Elizabeth.'],
@@ -91,6 +99,10 @@ export default {
       'Collins always talks about Lady Catherine. How does this habit show what kind of man he is?',
       'Why is it easier to believe bad rumors about someone we already dislike?',
     ],
+    quiz: [
+      { q: 'Collins calls himself ‘a humble man.’ What does ‘humble’ mean?', c: ['rich and powerful', 'modest and not proud', 'brave and strong', 'cruel and cold'], a: 1 },
+      { q: 'Why did Collins switch his choice from Jane to Elizabeth?', c: ['Jane refused to speak to him.', 'Lady Catherine chose Elizabeth for him.', 'Elizabeth asked him for the first dance.', 'He heard Jane might soon be engaged.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Elizabeth stayed at Netherfield to look after Jane, and argued with Darcy.'],
       ['해설', 'The letter was from William Collins, the distant cousin who would inherit Longbourn after Mr. Bennet died.'],
@@ -131,6 +143,10 @@ export default {
       'How did Elizabeth and Charlotte answer the question of marriage differently?',
       'Why did the writer make Collins’s proposal sound like a list of conditions, not a confession of love?',
       'When a society blocks people from earning their own living, how free can their choices be?',
+    ],
+    quiz: [
+      { q: 'Charlotte’s choice was ‘a practical one.’ What does ‘practical’ mean?', c: ['romantic and dreamy', 'foolish and hasty', 'sensible and realistic', 'secret and shameful'], a: 2 },
+      { q: 'How did Mr. Bennet react to Collins’s proposal to Elizabeth?', c: ['He said he would be disappointed if she accepted.', 'He ordered her to accept it at once.', 'He asked Jane to marry Collins instead.', 'He sent Collins away from Longbourn.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Elizabeth heard from Wickham that Darcy had cheated him, and she believed every word.'],
@@ -173,6 +189,10 @@ export default {
       'Elizabeth never told Lady Catherine her age. What side of her does this scene show?',
       'What does it take to speak with confidence in front of someone of higher rank?',
     ],
+    quiz: [
+      { q: 'Lady Catherine asks, ‘And no governess?’ What is a ‘governess’?', c: ['a woman who teaches children at home', 'a woman who cooks for a family', 'a woman who sews fine dresses', 'a woman who runs a village shop'], a: 0 },
+      { q: 'Why did Wickham turn his attention to Miss Mary King?', c: ['She was Lady Catherine’s only daughter.', 'She was Elizabeth’s closest friend.', 'She was a famous singer in London.', 'She had just inherited ten thousand pounds.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Elizabeth refused Collins’s proposal, and Charlotte agreed to marry him.'],
       ['해설', 'The day after the ball, Bingley left for London, saying he would be back soon.'],
@@ -213,6 +233,10 @@ export default {
       'Darcy’s proposal was a confession of love, so why did it make Elizabeth angry?',
       'Darcy listed the faults of her family while proposing. What does this reveal about him?',
       'What does it look like to respect someone when you tell them you like them?',
+    ],
+    quiz: [
+      { q: 'Darcy says, ‘In vain have I struggled.’ What does ‘in vain’ mean?', c: ['with great joy', 'without success', 'in secret', 'with help'], a: 1 },
+      { q: 'Why did Elizabeth stay at the parsonage while the others went to Rosings?', c: ['Darcy had asked to see her.', 'She was writing a letter to Jane.', 'Her head ached.', 'Lady Catherine had not invited her.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Elizabeth visited Charlotte at Hunsford and met Darcy again at Rosings.'],
@@ -255,6 +279,10 @@ export default {
       'How does this part show that both pride and prejudice belong to both main characters?',
       'Have you ever had to admit you were wrong? What was the hardest part?',
     ],
+    quiz: [
+      { q: 'Darcy writes about ‘the two charges you made against me.’ What are ‘charges’ here?', c: ['prices to be paid', 'letters of thanks', 'promises of marriage', 'accusations of wrongdoing'], a: 3 },
+      { q: 'Why did Mr. Bennet let Lydia go to Brighton?', c: ['Elizabeth begged him to send her there.', 'Wickham promised to take care of her.', 'He thought she would be quiet only after embarrassing herself.', 'Mrs. Forster offered to pay him.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Darcy proposed, but Elizabeth refused him, blaming him for Jane and for Wickham.'],
       ['해설', 'Darcy handed her the letter and left without a word. Elizabeth opened it on the path in the woods.'],
@@ -295,6 +323,10 @@ export default {
       'How was the Darcy she met at Pemberley different from the Darcy of last spring?',
       'What effect does it have to show Darcy again through the words of his housekeeper?',
       'People once saw one person’s mistake as the shame of a whole family. How should we see that today?',
+    ],
+    quiz: [
+      { q: 'A woman who ran off was thought to ‘disgrace’ her family. What does ‘disgrace’ mean?', c: ['bring shame on', 'bring money to', 'make famous', 'leave behind'], a: 0 },
+      { q: 'What did Mrs. Reynolds tell the visitors about Darcy?', c: ['He was proud and often angry with servants.', 'He rarely came home to Pemberley.', 'He was planning to sell the house.', 'He had a sweet temper and was a good master.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Darcy’s letter showed Elizabeth the truth about Wickham, and she saw her own prejudice.'],
@@ -337,6 +369,10 @@ export default {
       'What role does the scene where Lydia carelessly lets the secret slip play in the story?',
       'Have you ever helped someone, or been helped, without anyone knowing?',
     ],
+    quiz: [
+      { q: 'Darcy paid Wickham’s ‘debts.’ What are ‘debts’?', c: ['letters a person writes to others', 'ranks a soldier holds in the army', 'secrets a family keeps from others', 'money a person owes to others'], a: 3 },
+      { q: 'According to Mrs. Gardiner, what reason did Darcy give for helping?', c: ['He was making up for not exposing Wickham sooner.', 'Mr. Bennet had paid him to help.', 'Lady Catherine had told him to help.', 'He wanted Wickham as a friend again.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Elizabeth met a changed Darcy at Pemberley, but then Lydia ran off with Wickham.'],
       ['해설', 'Longbourn was full of tears. Mrs. Bennet shut herself in her room, crying about her poor nerves.'],
@@ -377,6 +413,10 @@ export default {
       'What did each of them have to let go of before they could finally understand each other?',
       'What is ironic about Lady Catherine’s visit giving Darcy hope?',
       'What do we need to build relationships based on respect and understanding, not rank and money?',
+    ],
+    quiz: [
+      { q: 'Lady Catherine heard ‘a rumor.’ What is a ‘rumor’?', c: ['a written promise to marry someone', 'a story people pass around that may not be true', 'a rule that a family must follow', 'an angry letter from a relative'], a: 1 },
+      { q: 'How did Lady Catherine’s visit end up helping Darcy?', c: ['Elizabeth’s refusal to promise gave him new hope.', 'She gave him permission to marry Elizabeth.', 'She paid for Jane and Bingley’s wedding.', 'She told him that Jane loved Bingley.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Elizabeth learned that Darcy had secretly helped behind Lydia’s marriage.'],

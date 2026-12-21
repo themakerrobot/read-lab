@@ -9,6 +9,10 @@ export default {
       'His poem sounded like praise. What effect did he want it to have on the enemy general?',
       'When is it wiser to wait for the right moment than to charge at a strong opponent?',
     ],
+    quiz: [
+      { q: '“Behind the praise hid sharp mockery.” What does ‘mockery’ mean?', c: ['a request for peace', 'a secret battle plan', 'words that make fun of someone', 'a warm thank-you'], a: 2 },
+      { q: 'Why did Yuwen Shu decide to turn the army back?', c: ['His men were tired, and Pyongyang seemed impossible to take.', 'The emperor ordered him to come home.', 'Eulji Mundeok had been captured.', 'A storm destroyed his ships.'], a: 0 },
+    ],
     lines: [
       ['해설', 'In 612, Emperor Yang of Sui invaded Goguryeo with an army of more than a million soldiers.'],
       ['해설', 'Liaodong Fortress would not fall. So he sent over three hundred thousand men straight to Pyongyang under Yuwen Shu and Yu Zhongwen.'],
@@ -48,6 +52,10 @@ export default {
       'What does the way King Gogukcheon found Eul Paso tell us about choosing talented people?',
       'Why did Eul Paso really refuse his first post, and what do you think of that choice?',
       'To find hidden talent today and trust it with real work, what does society need?',
+    ],
+    quiz: [
+      { q: '“People without virtue rose high.” What does ‘virtue’ mean?', c: ['good moral character', 'great wealth', 'a high rank', 'a strong army'], a: 0 },
+      { q: 'What law did the king make after meeting the crying man?', c: ['Give free land to every poor farmer.', 'Punish anyone who hunts in bad years.', 'Pay wages to all workers in winter.', 'Lend grain in spring and collect it in winter.'], a: 3 },
     ],
     lines: [
       ['해설', 'In the time of King Gogukcheon of Goguryeo, the queen’s relatives abused their power and finally rebelled.'],
@@ -89,6 +97,10 @@ export default {
       'Gyebaek once let Gwanchang go free. What side of his character can we see in that choice?',
       'When the values we protect clash with the lives of people we love, how should we decide?',
     ],
+    quiz: [
+      { q: '“It was a grim decision.” What does ‘grim’ mean?', c: ['very serious and dark', 'quick and careless', 'cheerful and bright', 'small and unimportant'], a: 0 },
+      { q: 'What example did Gyebaek give his soldiers before the battle?', c: ['Kim Yu-sin, who won seven battles in one day', 'King Goujian, who beat a huge army with five thousand men', 'Su Dingfang, who crossed the sea with a fleet', 'A Baekje king who defended Sabi alone'], a: 1 },
+    ],
     lines: [
       ['해설', 'In 660, the Tang general Su Dingfang crossed the sea with a huge army. Kim Yu-sin of Silla marched on Baekje with fifty thousand men.'],
       ['해설', 'The Baekje court fell into chaos. General Gyebaek chose five thousand men ready to die and set out to stop the enemy.'],
@@ -127,6 +139,10 @@ export default {
       'How can we read Gwanchang’s courage today, and what parts of it can we look at critically?',
       'Gyebaek spared Gwanchang, while Pumil sent his son ahead. How do these two adults contrast?',
       'How far can a community fairly ask a person, especially a young one, to sacrifice for it?',
+    ],
+    quiz: [
+      { q: '“The soldiers found new resolve.” What does ‘resolve’ mean?', c: ['a firm decision to do something', 'a fear of the enemy', 'a wish to go home', 'a reward from the king'], a: 0 },
+      { q: 'What did Gwanchang do before riding back toward the enemy?', c: ['He wrote a letter to his father.', 'He drank well water with his hands.', 'He changed to a fresh horse.', 'He prayed at a temple.'], a: 1 },
     ],
     lines: [
       ['해설', 'Gwanchang was the son of Pumil, a Silla general. He was well-mannered, became a hwarang early, and got along with everyone.'],
@@ -167,6 +183,10 @@ export default {
       'Why were these stories of young Kim Yu-sin passed down? How did people want to remember him?',
       'What role do mysterious scenes, like the old man in the cave or starlight on a sword, play in a hero’s story?',
       'What promise would you like to make to yourself now for a goal you want to reach?',
+    ],
+    quiz: [
+      { q: '“He purified his body and mind.” What does ‘purified’ mean?', c: ['trained hard and grew strong', 'rested and fell asleep', 'cleansed and made pure', 'hid from the wild beasts'], a: 2 },
+      { q: 'Why did Yu-sin say he could not retreat at Nangbi Fortress?', c: ['He had promised to be loyal and honor his parents.', 'His father had ordered him to fight alone.', 'Nanseung had told him he would win.', 'The king had promised him a reward.'], a: 0 },
     ],
     lines: [
       ['해설', 'Kim Yu-sin was born in 595. He was a descendant of King Suro, who founded Geumgwan Gaya.'],
@@ -211,6 +231,10 @@ export default {
       'On the night the star fell, he flew a burning kite. What does this show about how leaders handle people’s feelings?',
       'Kim Yu-sin said ending well matters more than starting. What does that mean for us today?',
     ],
+    quiz: [
+      { q: '“We will not accept this insult.” What does ‘insult’ mean?', c: ['words or acts that hurt someone’s pride', 'a reward for bravery', 'a promise of help', 'an order to retreat'], a: 0 },
+      { q: 'What advice did Yu-sin give the king when he was gravely ill?', c: ['Attack Tang before they grow stronger.', 'Build a new capital far from the sea.', 'Keep away from petty people and stay close to good ones.', 'Make Kim Mun-yeong the next general.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In 642, Baekje captured Silla’s Daeya Fortress. Its lord, Pumseok, and his wife, Gotaso, were killed.'],
       ['해설', 'Gotaso was Kim Chun-chu’s daughter. It is said that he leaned on a pillar all day without even blinking.'],
@@ -254,6 +278,10 @@ export default {
       'What role does the broken mirror play in the story, and what about the horse left behind?',
       'When your family’s wishes clash with your own promise, how would you choose?',
     ],
+    quiz: [
+      { q: '“His clothes were in rags.” What are ‘rags’?', c: ['fine silk robes', 'heavy soldier’s armor', 'clean new clothes', 'old, torn pieces of cloth'], a: 3 },
+      { q: 'How did Lady Seol know the stranger was Gasil?', c: ['She recognized his horse.', 'He told her his name.', 'His half of the mirror fit hers.', 'Her father knew his voice.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In the time of King Jinpyeong of Silla, a daughter of the Seol family lived in a village called Yulli.'],
       ['해설', 'Her family was poor, but she was graceful and well-behaved.'],
@@ -295,6 +323,10 @@ export default {
       'Domi’s wife escaped danger twice. What parts of her character do those scenes show?',
       'How do powerful people unfairly test or control other people’s lives today?',
     ],
+    quiz: [
+      { q: '“He set the boat adrift on the river.” What does ‘adrift’ mean?', c: ['tied tightly to the shore', 'floating freely with no one steering', 'sunk to the bottom', 'pulled by strong horses'], a: 1 },
+      { q: 'Where did Domi’s wife find her husband alive?', c: ['in the king’s prison', 'at the mouth of the river', 'in their old home in Baekje', 'on an island called Cheonseongdo'], a: 3 },
+    ],
     lines: [
       ['해설', 'Domi was a man of Baekje. He was an ordinary commoner, but he knew what loyalty meant.'],
       ['해설', 'His wife was beautiful and famous for her faithful, upright character. People always praised her.'],
@@ -334,6 +366,10 @@ export default {
       'Why did Park Je-sang choose a road from which he could not return?',
       'He used very different methods in Goguryeo and in Japan. What does his judgment show?',
       'What does it mean to find balance between your country, your family, and your own life?',
+    ],
+    quiz: [
+      { q: 'Two sons of King Naemul were sent away as ‘hostages’. What are ‘hostages’?', c: ['soldiers sent to guard a border', 'messengers carrying a king’s letter', 'people held by others as a guarantee', 'guests invited to a royal feast'], a: 2 },
+      { q: 'Why did the Japanese king finally trust Je-sang?', c: ['News came that Silla had jailed Je-sang’s family.', 'Je-sang brought him gifts of gold.', 'Misaheun told him Je-sang was loyal.', 'Je-sang caught many fish for him.'], a: 0 },
     ],
     lines: [
       ['해설', 'In the time of King Silseong of Silla, two sons of King Naemul were sent away as hostages.'],
@@ -379,6 +415,10 @@ export default {
       'What does the idea of playing the sound of grain pounding on a geomungo add to the story?',
       'When you have little, what is your own way to comfort the people around you?',
     ],
+    quiz: [
+      { q: '“His clothes were patched in a hundred places.” What does ‘patched’ mean?', c: ['dyed in bright colors', 'mended with pieces sewn over holes', 'bought brand new', 'made far too big'], a: 1 },
+      { q: 'What did people call the master’s tune?', c: ['Baekgyeol, the hundred patches', 'Rong Qiqi’s song', 'Daeak, the pounding song', 'the New Year song'], a: 2 },
+    ],
     lines: [
       ['해설', 'No one knows where Master Baekgyeol came from. He lived at the foot of Mount Nang in the time of King Jabi of Silla.'],
       ['해설', 'He was very poor. His clothes were patched in a hundred places, as if quails were hanging all over him.'],
@@ -418,6 +458,10 @@ export default {
       'Why do people remember one scene from such a short record for so long?',
       'When we repair or renew something, what should we be careful about to keep its true value?',
     ],
+    quiz: [
+      { q: '“The colors became vivid again.” What does ‘vivid’ mean?', c: ['pale and dull', 'bright and strong', 'cracked and broken', 'dark and gloomy'], a: 1 },
+      { q: 'Why did the birds hit the temple wall?', c: ['A strong wind blew them into it.', 'Children threw stones at them.', 'They tried to land on the painted pine.', 'The monks chased them away.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Solgeo was a man of Silla. His family was humble, so the records do not name his ancestors.'],
       ['해설', 'But he was a born painter.'],
@@ -455,6 +499,10 @@ export default {
       'When his service was not recognized, why did Mulgyeja look at himself instead of blaming others?',
       'How are his refusal to boast and his final choice to go into the mountains connected?',
       'When your effort is not recognized, how can you calm your own heart?',
+    ],
+    quiz: [
+      { q: 'Mulgyeja said ‘boasting’ is not for a person of purpose. What does ‘boasting’ mean?', c: ['asking others for help', 'talking too proudly about yourself', 'hiding your mistakes', 'thanking your friends'], a: 1 },
+      { q: 'Why were Mulgyeja’s deeds left out of the record after the first war?', c: ['He asked them not to record it.', 'He arrived after the battle ended.', 'The king forgot his name.', 'The royal grandson disliked him.'], a: 3 },
     ],
     lines: [
       ['해설', 'Mulgyeja lived in the time of King Naehae of Silla. His family was not grand, but he had big dreams and a generous spirit.'],

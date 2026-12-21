@@ -9,6 +9,10 @@ export default {
       'Chunhyang answered with the wild goose and the butterfly. What effect does this indirect way of speaking have?',
       'If family or other people made it hard to keep a precious promise, what would you do?',
     ],
+    quiz: [
+      { q: 'Wolmae asked if Mong-ryong’s words were a passing ‘whim’. What is a ‘whim’?', c: ['a written promise to marry', 'a song for the spring festival', 'a sudden wish that may not last', 'a gift for the bride’s family'], a: 2 },
+      { q: 'What did Chunhyang mean by the wild goose and the butterfly?', c: ['She never wanted to meet him.', 'He should come to see her himself.', 'She would wait for him at the pavilion.', 'He should send her a letter first.'], a: 1 },
+    ],
     lines: [
       ['해설', 'In the time of King Sukjong of Joseon, Yi Mong-ryong was the sixteen-year-old son of the magistrate of Namwon.'],
       ['해설', 'He was a gifted writer. On Dano, the spring festival of the fifth month, he grew tired of his books and called his servant Bangja.'],
@@ -51,6 +55,10 @@ export default {
       'In the Song of Ten Strokes, each line starts with the number of the blow. What effect does this have as pansori lyrics?',
       'When powerful people use their position to make unfair demands on the weak, how can our society stop them?',
     ],
+    quiz: [
+      { q: 'Byeon said Chunhyang would be punished for ‘defying’ an official. What does ‘defying’ mean?', c: ['refusing to obey', 'trying to please', 'speaking well of', 'hiding away from'], a: 0 },
+      { q: 'Why did Magistrate Byeon have Chunhyang beaten?', c: ['She stole a jade ring from his office.', 'She laughed at his birthday feast.', 'She tried to run away to Seoul.', 'She refused to serve him as his companion.'], a: 3 },
+    ],
     lines: [
       ['해설', 'On the day Mong-ryong left, Chunhyang followed him to Ori Pavilion to say a last goodbye.'],
       ['춘향', 'Please take this jade ring. Think of it as my heart and keep it with you.'],
@@ -92,6 +100,10 @@ export default {
       'What behavior of local officials does the poem Mong-ryong wrote at the feast expose?',
       'Mong-ryong hides who he is by dressing as a beggar. How does this make the story more tense and more satisfying?',
       'Who in our society today plays the role of the secret royal inspector, watching over those in power?',
+    ],
+    quiz: [
+      { q: 'Mong-ryong put on ‘ragged’ clothes. What does ‘ragged’ mean?', c: ['bright and new', 'old and torn', 'wet and muddy', 'long and heavy'], a: 1 },
+      { q: 'How did Chunhyang learn that the royal inspector was Mong-ryong?', c: ['Wolmae ran to the feast and told her.', 'Hyangdan recognized his voice outside the prison.', 'He read her the poem he wrote at the feast.', 'He told her to look up and spoke of her jade ring.'], a: 3 },
     ],
     lines: [
       ['해설', 'In Hanyang, Mong-ryong studied day and night. At last he passed the state exam with the highest score.'],
@@ -137,6 +149,10 @@ export default {
       'What mood do magical events, like peach blossoms turning into pearls, add to the story?',
       'When someone else’s life looks better than yours, how is it best to handle that feeling?',
     ],
+    quiz: [
+      { q: 'Seongjin left the palace with a ‘flushed’ face. What does ‘flushed’ mean?', c: ['pale and cold', 'wet with tears', 'covered in dust', 'red and hot'], a: 3 },
+      { q: 'What happened to the peach blossoms Seongjin threw before the fairies?', c: ['They turned into eight shining pearls.', 'They became a bridge over the water.', 'They turned into eight white birds.', 'They fell into the lake and sank.'], a: 0 },
+    ],
     lines: [
       ['해설', 'On Lotus Peak of Mount Heng in southern China, a great monk named Master Yukgwan taught the Buddha’s way.'],
       ['해설', 'Of all his many disciples, the one he loved most was Seongjin, a young monk of about twenty.'],
@@ -177,6 +193,10 @@ export default {
       'Yang Soyu’s high office, wealth, and many relationships fulfill which of Seongjin’s dreams?',
       'Soyu disguises himself as a female Taoist priest to meet Gyeongpae. How does this scene reveal his character?',
       'Soyu chose to keep faith with the Jeong family over the Empress Dowager’s order. Have you ever struggled between a promise and your own gain?',
+    ],
+    quiz: [
+      { q: 'The Empress Dowager told Soyu to break off his ‘engagement’. What is an ‘engagement’?', c: ['a promise to marry', 'a job at the palace', 'a war against rebels', 'a test for officials'], a: 0 },
+      { q: 'How did the Empress Dowager settle the problem in the end?', c: ['She sent Gyeongpae away to the mountains.', 'She let Soyu marry only Princess Nanyang.', 'She adopted Gyeongpae and married both princesses to Soyu.', 'She made Soyu marry Jin Chaebong instead.'], a: 2 },
     ],
     lines: [
       ['해설', 'From childhood, Yang Soyu was handsome and wrote brilliantly. People called him a child genius.'],
@@ -220,6 +240,10 @@ export default {
       'The story moves from reality into a dream and back again. How does this structure reveal its theme?',
       'Like Seongjin waking from his dream, what would you need to achieve to feel truly satisfied?',
     ],
+    quiz: [
+      { q: 'He was sitting on a cushion in a small ‘hermitage’. What is a ‘hermitage’?', c: ['a grand palace for a king', 'a small, quiet place where a monk lives', 'a busy market in a town', 'a boat on a wide lake'], a: 1 },
+      { q: 'Who was the old monk who came up to the terrace?', c: ['Master Yukgwan', 'the Dragon King', 'King Yeomra', 'Master Yang'], a: 0 },
+    ],
     lines: [
       ['해설', 'Years passed. Yang Soyu retired from office and lived quietly with the eight women in a palace in the mountains.'],
       ['해설', 'One autumn, on his birthday, Soyu climbed a high terrace with the eight women and looked out in all directions.'],
@@ -259,6 +283,10 @@ export default {
       'Through a story about buying and selling the yangban title, what contradiction of the noble class did Park Ji-won reveal?',
       'The deed is read twice. What side of the yangban does each version show, and what laughter does the repetition create?',
       'If people still buy status or qualifications with money today, what problems would that cause in society?',
+    ],
+    quiz: [
+      { q: 'The magistrate said, “We must make a deed.” What is a ‘deed’ here?', c: ['an official written agreement', 'a sack of government grain', 'a punishment for a crime', 'a song sung at a feast'], a: 0 },
+      { q: 'Why did the governor order the yangban to be arrested?', c: ['He insulted the governor on his tour.', 'He sold his rank to a rich man.', 'He refused to study for the state exam.', 'He could not pay back the grain he borrowed.'], a: 3 },
     ],
     lines: [
       ['해설', 'In Jeongseon, Gangwon Province, there lived a kind yangban, a nobleman, who loved to read.'],
@@ -302,6 +330,10 @@ export default {
       'Covered in dung, Master Bukgwak still speaks in fine words. How does this make the satire stronger?',
       'Can we find people in our society today whose words sound right but whose actions are different?',
     ],
+    quiz: [
+      { q: 'The tiger said a doctor’s flesh is full of ‘grudges’. What are ‘grudges’?', c: ['sweet smells from many herbs', 'angry feelings kept for a long time', 'old scars from many fights', 'secret wishes for more money'], a: 1 },
+      { q: 'Why did the five sons burst into the room with clubs?', c: ['They wanted to hear the Master’s poems.', 'They were chasing the hungry tiger.', 'They thought a fox had disguised itself as the Master.', 'Their mother called them for help.'], a: 2 },
+    ],
     lines: [
       ['해설', 'The tiger was wise, swift, and brave. No beast in the world could match it. One evening, the tiger was very hungry.'],
       ['범', 'Night has fallen. What should I eat? You choose for me.'],
@@ -344,6 +376,10 @@ export default {
       'The story moves through questions and answers between a teacher and his student. How does this help deliver the writer’s ideas?',
       'How does our society treat people who quietly do the jobs that others avoid?',
     ],
+    quiz: [
+      { q: 'He ‘mends’ his clothes when they wear out. What does ‘mends’ mean?', c: ['throws away', 'sells', 'washes', 'repairs'], a: 3 },
+      { q: 'What does the name Master Yedeok mean?', c: ['one who hides virtue in dirt', 'one who cleans the royal palace', 'one who grows radishes in Wangsimni', 'one who teaches famous scholars'], a: 0 },
+    ],
     lines: [
       ['해설', 'Seongyulja had a friend he called Master Yedeok. He was Eom Haengsu, who lived east of Jongbon Pagoda.'],
       ['해설', 'Every day Eom Haengsu went around the village, cleaned out the toilets, and carried the waste away as fertilizer. That was how he lived.'],
@@ -383,6 +419,10 @@ export default {
       'A dead wife returns to live with her husband. What does this tell us about love and the wounds left by war?',
       'The two share their feelings by exchanging poems. How does this shape the mood of the story?',
       'How can we remember and comfort people who have lost loved ones to war or disaster?',
+    ],
+    quiz: [
+      { q: 'Lady Choe’s parents sent a ‘matchmaker’ to Yi’s family. What is a ‘matchmaker’?', c: ['a person who writes poems', 'a person who teaches at the academy', 'a person who arranges marriages', 'a person who guards a wall'], a: 2 },
+      { q: 'Why did Yi’s father send him to the farm in Ulju?', c: ['Bandits were coming to attack Songdo.', 'Yi failed the state exam.', 'Lady Choe’s parents asked him to.', 'He found out Yi peeked over a wall instead of studying.'], a: 3 },
     ],
     lines: [
       ['해설', 'Near the end of Goryeo, an eighteen-year-old scholar named Yi lived by Nakta Bridge in Songdo. Every day he went to the national academy.'],
@@ -427,6 +467,10 @@ export default {
       'Yu Yeong listens to the story of the two lovers. What distance and effect does this frame story create?',
       'When rules and personal feelings clash, what would you use as your standard for choosing?',
     ],
+    quiz: [
+      { q: 'Grand Prince Anpyeong loved literature and ‘calligraphy’. What is ‘calligraphy’?', c: ['the art of beautiful handwriting', 'the art of playing music', 'the study of old wars', 'the skill of sewing'], a: 0 },
+      { q: 'How were Unyeong and Kim Jinsa finally able to exchange letters?', c: ['with the help of Yu Yeong', 'through the Grand Prince himself', 'by throwing them over the wall', 'with the help of a shaman'], a: 3 },
+    ],
     lines: [
       ['해설', 'Under King Seonjo of Joseon, a scholar named Yu Yeong visited the ruins of Suseong Palace one spring day. Grand Prince Anpyeong had once lived there.'],
       ['해설', 'After the war, the palace walls had fallen and weeds grew thick. Yu Yeong drank wine in the shade of the flowers and fell asleep.'],
@@ -466,6 +510,10 @@ export default {
       'Beyond love, what hope for a truly human life can we hear in the palace maids’ pleas?',
       'Unlike most classic Korean stories, this one ends in tragedy. What feeling does that leave with readers?',
       'If a rule blocks even people’s most basic wishes, how should that rule change?',
+    ],
+    quiz: [
+      { q: 'Jaran’s words made Unyeong ‘hesitate’. What does ‘hesitate’ mean?', c: ['get angry and shout', 'laugh out loud', 'fall asleep quickly', 'stop and feel unsure about acting'], a: 3 },
+      { q: 'What did Teuk do with Unyeong’s valuables?', c: ['He stole them and said bandits took them.', 'He gave them as offerings at a temple.', 'He returned them to the Grand Prince.', 'He used them to buy a light ladder.'], a: 0 },
     ],
     lines: [
       ['해설', 'Kim Jinsa had a clever servant named Teuk. Teuk told his master how to climb over the wall.'],
@@ -508,6 +556,10 @@ export default {
       'Lady Gyo says one thing to her husband and another behind his back. How does this reveal her character?',
       'When we see someone suffer from false rumors or a frame-up, what can we do?',
     ],
+    quiz: [
+      { q: 'Dong Cheong was a ‘sly’ man. What does ‘sly’ mean?', c: ['honest and kind', 'clever in a sneaky way', 'shy and quiet', 'slow and lazy'], a: 1 },
+      { q: 'What did Lady Gyo and Dong Cheong use to make Lady Sa look guilty?', c: ['a letter from Lady Du', 'a poem Lady Sa wrote', 'a mirror from her husband', 'a ring Lady Sa treasured'], a: 3 },
+    ],
     lines: [
       ['해설', 'In the Ming dynasty, a young scholar named Yu Yeonsu passed the state exam early and became a royal scholar.'],
       ['해설', 'He married Lady Sa, who was kind and learned. She ran the household well and was widely praised.'],
@@ -548,6 +600,10 @@ export default {
       'Lady Sa regains her honor after great hardship. What kind of world order did the writer hope for?',
       'Dreams and mysterious help save Lady Sa. What role do these play in the story’s structure?',
       'Some say this novel hinted at events in the royal court. What stories today criticize society in a similar way?',
+    ],
+    quiz: [
+      { q: 'Later, Yu was ‘pardoned’. What does ‘pardoned’ mean?', c: ['given a higher post at court', 'chased by soldiers', 'freed from punishment for a crime', 'made to leave his home'], a: 2 },
+      { q: 'When Yu was trapped at a riverbank, who came to save him?', c: ['Lady Du and her son', 'Lady Gyo and Dong Cheong', 'the queens of ancient times', 'Myohye and Lady Sa'], a: 3 },
     ],
     lines: [
       ['해설', 'One night, as Lady Sa slept in her hut, her late father-in-law appeared in her dream.'],

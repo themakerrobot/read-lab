@@ -9,6 +9,10 @@ export default {
       'Marmeladov blames himself but cannot stop drinking. What do you feel about him?',
       'How do you think poverty affects the way people think and choose?',
     ],
+    quiz: [
+      { q: 'What is a ‘pawnbroker’?', c: ['someone who repairs old clocks', 'someone who lends money for things left with them', 'someone who rents out rooms', 'someone who sells books at a market'], a: 1 },
+      { q: 'Why did Raskolnikov creep up and down the stairs?', c: ['He owed rent and avoided his landlady.', 'He did not want to wake the children.', 'He was hiding from the police.', 'He was afraid of Marmeladov.'], a: 0 },
+    ],
     lines: [
       ['해설', 'One summer in the 1860s, Saint Petersburg, the capital of Russia, was stiflingly hot.'],
       ['해설', 'In a tiny attic room like a coffin lived a young man of twenty-three, Rodion Raskolnikov.'],
@@ -48,6 +52,10 @@ export default {
       'The student weighed one life against a hundred. Where do you think his math goes wrong?',
       'How is the boy who cried for the beaten horse different from Raskolnikov now?',
       'What do you think of the idea that a good goal can justify bad means?',
+    ],
+    quiz: [
+      { q: 'Dunya worked as a ‘governess’. What is a governess?', c: ['a woman who cooks in a tavern', 'a woman who teaches children in a family’s home', 'a woman who runs a small shop', 'a woman who looks after sick people'], a: 1 },
+      { q: 'Why was Raskolnikov upset by his mother’s letter?', c: ['His mother was seriously ill.', 'Dunya had been sent to prison.', 'Dunya would marry Luzhin partly to help him.', 'His mother would stop sending money.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Raskolnikov visited the pawnbroker and met Marmeladov in a tavern.'],
@@ -90,6 +98,10 @@ export default {
       'He hid the stolen purse without even opening it. What does that tell us about him?',
       'What do you think a person loses first after doing something wrong?',
     ],
+    quiz: [
+      { q: '“In a daze, he stuffed a purse into his pockets.” What does ‘daze’ mean?', c: ['a calm and careful mood', 'a confused state where you cannot think clearly', 'a great hurry to catch a train', 'a feeling of deep joy'], a: 1 },
+      { q: 'What did Raskolnikov do with the stolen things?', c: ['He spent the money on food and rent.', 'He gave them to Marmeladov’s family.', 'He threw them into the river.', 'He hid them under a large stone in a courtyard.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Raskolnikov learned that the old woman would be alone the next evening.'],
       ['해설', 'The next day he slept until late afternoon and woke with a start at the sound of a clock.'],
@@ -128,6 +140,10 @@ export default {
       'What did helping the Marmeladov family mean to Raskolnikov?',
       'In the quarrel between Luzhin and Raskolnikov, how are their ideas alike, and how are they different?',
       'Do you think helping a neighbor in need can change the helper as well?',
+    ],
+    quiz: [
+      { q: 'Luzhin was Dunya’s ‘fiancé’. What is a fiancé?', c: ['her older brother', 'her former employer', 'her family doctor', 'the man she has promised to marry'], a: 3 },
+      { q: 'What did Polenka promise Raskolnikov on the stairs?', c: ['to pray for him every day', 'to keep his secret', 'to visit his mother', 'to give back the money'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Raskolnikov fainted at the police station and lay in a fever for days.'],
@@ -171,6 +187,10 @@ export default {
       'Porfiry pretended to mix up the dates. What kind of person does this show him to be?',
       'When does believing you are more special than others become dangerous?',
     ],
+    quiz: [
+      { q: 'He used his pawned watch ‘as an excuse’. What is an ‘excuse’ here?', c: ['a gift offered to say sorry', 'a reason given to hide the real reason', 'a paper that proves who you are', 'a promise to pay money back'], a: 1 },
+      { q: 'According to Raskolnikov’s article, what may extraordinary people do?', c: ['cross the line by their conscience for a great idea', 'rule over ordinary people forever', 'break laws simply to get rich', 'live without any conscience at all'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Marmeladov died, and Raskolnikov gave money to his family.'],
       ['해설', 'His mother and Dunya hugged him after three years apart, but he stood stiff and cold.'],
@@ -210,6 +230,10 @@ export default {
       'How does Sonya’s faith clash with Raskolnikov’s ideas?',
       'What kind of person does Dunya show herself to be when she sends Luzhin away?',
       'What is wrong with using help you gave as a way to keep someone beneath you?',
+    ],
+    quiz: [
+      { q: '“A showdown with Luzhin took place.” What is a ‘showdown’?', c: ['a happy party for a wedding', 'a quiet walk along the river', 'a final argument that settles a conflict', 'a play performed on a stage'], a: 2 },
+      { q: 'Why did Dunya tell Luzhin to leave and never come back?', c: ['He looked down on her and blamed her brother.', 'He refused to pay for the funeral.', 'He wanted to move away to Moscow.', 'He was caught stealing her money.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Porfiry tested Raskolnikov, and a stranger called him a murderer.'],
@@ -252,6 +276,10 @@ export default {
       'What does the way Luzhin framed Sonya reveal about his character?',
       'When a powerless person is wrongly accused, why does it matter that someone speaks the truth?',
     ],
+    quiz: [
+      { q: '“He paced the room.” What does ‘paced’ mean?', c: ['cleaned carefully', 'measured with a ruler', 'locked up tightly', 'walked back and forth'], a: 3 },
+      { q: 'How was Luzhin’s trick against Sonya exposed?', c: ['Lebezyatnikov saw him slip the note into her pocket.', 'Porfiry found the note in Luzhin’s coat.', 'Sonya proved the note was her own.', 'Katerina caught him hiding it under the table.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Dunya broke off with Luzhin, and Sonya read Raskolnikov the story of Lazarus.'],
       ['해설', 'The next morning, Raskolnikov went to Porfiry again, using his watch as an excuse.'],
@@ -291,6 +319,10 @@ export default {
       'What did Raskolnikov mean when he said he had killed himself?',
       'Sonya hugged him instead of pushing him away. What feelings do you sense in that moment?',
       'Do you think admitting your own wrong can bring a person back to life?',
+    ],
+    quiz: [
+      { q: 'Sonya told him to go to the ‘crossroads’. What is a crossroads?', c: ['a place where two roads meet', 'a church with a tall tower', 'a bridge over a river', 'a prison yard'], a: 0 },
+      { q: 'What did Svidrigailov offer to do after Katerina died?', c: ['take Sonya abroad with him', 'pay for the funeral and help the children', 'tell the police about Raskolnikov', 'give Raskolnikov a job'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Nikolai confessed falsely, and Luzhin was caught trying to frame Sonya.'],
@@ -332,6 +364,10 @@ export default {
       'What do you think of Svidrigailov’s final choice to hand Dunya the key?',
       'Should the law care more about punishing a crime or about bringing the person back?',
     ],
+    quiz: [
+      { q: 'He used her brother’s secret ‘as bait’. What does ‘bait’ mean here?', c: ['something used to lure someone into a trap', 'a gift given out of kindness', 'a warning to stay away', 'a reward for telling the truth'], a: 0 },
+      { q: 'What did Svidrigailov do after Dunya said she could never love him?', c: ['He kept her locked in the room.', 'He told Porfiry her brother’s secret.', 'He gave her the key and told her to go.', 'He took the pistol and ran away.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Raskolnikov told Sonya everything, and Svidrigailov overheard it.'],
       ['해설', 'After Katerina’s funeral, this time Porfiry came to Raskolnikov’s room.'],
@@ -372,6 +408,10 @@ export default {
       'What really changed Raskolnikov: his confession, or Sonya’s love?',
       'The last seven years felt like seven days. What feeling does that ending hold?',
       'What do you think a person needs to return to society after being punished?',
+    ],
+    quiz: [
+      { q: '“He still did not repent.” What does ‘repent’ mean?', c: ['to feel truly sorry for doing wrong', 'to run away from prison', 'to work very hard', 'to forget the past'], a: 0 },
+      { q: 'What happened to Dunya in the end?', c: ['She married Luzhin.', 'She married Razumikhin.', 'She followed her brother to Siberia.', 'She went abroad with Svidrigailov.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Porfiry urged a confession, and Svidrigailov let Dunya go before he died.'],

@@ -9,6 +9,10 @@ export default {
       'If you were Briant, what would you tell your scared brother?',
       'When you are scared, who do you want next to you?',
     ],
+    quiz: [
+      { q: '“The ship drifted out to the wide sea.” What does ‘drifted’ mean?', c: ['sank to the bottom', 'flew up into the sky', 'moved slowly with the water', 'stayed in one place'], a: 2 },
+      { q: 'What pushed the ship onto the sand?', c: ['a big wave', 'a strong wind', 'the boys', 'a big whale'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, a small ship sat in a harbor in New Zealand.'],
       ['해설', 'Its name was the Sloughi. It was ready for a summer trip.'],
@@ -44,6 +48,10 @@ export default {
       'Did you like Part 2?',
       'If you were on the island, what would you name?',
       'What job do you do at home?',
+    ],
+    quiz: [
+      { q: '“Gordon was the calmest boy.” What does ‘calmest’ mean?', c: ['the most quiet and steady', 'the most angry', 'the youngest', 'the fastest'], a: 0 },
+      { q: 'What job did Briant choose?', c: ['cooking dinner', 'setting traps', 'carrying water', 'helping the little ones study'], a: 3 },
     ],
     lines: [
       ['해설', 'The boys were on a strange shore.'],
@@ -81,6 +89,10 @@ export default {
       'If you were Jacques, could you tell the truth?',
       'Did you ever fight with a friend? How did you make up?',
     ],
+    quiz: [
+      { q: '“The lake froze hard.” What does ‘froze’ mean?', c: ['turned to ice', 'dried up', 'got very hot', 'filled with fish'], a: 0 },
+      { q: 'Who got the most votes?', c: ['Briant', 'Doniphan', 'Gordon', 'Jacques'], a: 2 },
+    ],
     lines: [
       ['해설', 'The boys made the cave their new home.'],
       ['해설', 'One evening, Gordon called everyone together.'],
@@ -117,6 +129,10 @@ export default {
       'If you were Briant, what would you say to Doniphan?',
       'If you flew a big kite, what would you draw on it?',
     ],
+    quiz: [
+      { q: '“Something rustled in the bushes.” What does ‘rustled’ mean?', c: ['shone very brightly', 'smelled very bad', 'made a soft, dry sound', 'grew very fast'], a: 2 },
+      { q: 'Who came out of the bushes that night?', c: ['Kate', 'Evans', 'Doniphan', 'Gordon'], a: 0 },
+    ],
     lines: [
       ['해설', 'The boys lived on the island for over a year.'],
       ['해설', 'Now Briant was the new leader.'],
@@ -152,6 +168,10 @@ export default {
       'Did you like the last part?',
       'If you were Doniphan, what would you say to Briant?',
       'Did you ever do something hard with a friend?',
+    ],
+    quiz: [
+      { q: '“I am sorry I was so jealous.” What does ‘jealous’ mean?', c: ['very sleepy', 'very hungry', 'happy for a friend', 'upset that someone else does better'], a: 3 },
+      { q: 'How did the boys catch the bad sailors?', c: ['with hidden nets and ropes', 'by fighting with sticks', 'with a big storm', 'by hiding in the sea'], a: 0 },
     ],
     lines: [
       ['해설', 'The children were hiding in the cave.'],

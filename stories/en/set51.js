@@ -129,6 +129,10 @@ export default {
       'If you were the acorn, what would you think under the ground?',
       'Have you ever planted a seed?',
     ],
+    quiz: [
+      { q: '“I will bury you.” What does ‘bury’ mean?', c: ['throw up high', 'eat right away', 'wash in water', 'put under the ground'], a: 3 },
+      { q: 'What grew out of the acorn first?', c: ['a white root', 'a green leaf', 'a little stem', 'a new acorn'], a: 0 },
+    ],
     lines: [
       ['해설', 'It was fall. Many acorns grew on the oak tree.'],
       ['참나무', 'My little ones, you are ready. Time to go down.'],
@@ -164,6 +168,10 @@ export default {
       'Did you like the penguin dad’s story?',
       'If you were the dad, how would you stay strong?',
       'Who waits for you or helps you at home?',
+    ],
+    quiz: [
+      { q: '“If the egg touches the ice, it will freeze.” What does ‘freeze’ mean?', c: ['become very cold and hard', 'become warm and soft', 'break into pieces', 'roll far away'], a: 0 },
+      { q: 'How do penguins know each other?', c: ['by smell', 'by color', 'by voice', 'by size'], a: 2 },
     ],
     lines: [
       ['해설', 'Emperor penguins live in icy Antarctica.'],

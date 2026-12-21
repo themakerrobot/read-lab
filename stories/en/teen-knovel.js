@@ -14,6 +14,10 @@ export default {
       'Seonhyeong’s bright face and Yeongchae’s tearful face kept coming back to him. What does this show about his heart?',
       'Are there still people today who cannot choose their own lives because of poverty?',
     ],
+    quiz: [
+      { q: '“Hyeongsik was a homeless orphan.” What does ‘orphan’ mean?', c: ['a student who studies alone', 'a teacher at a new school', 'a guest in a rich house', 'a child whose parents have died'], a: 3 },
+      { q: 'Why did Hyeongsik go to Elder Kim’s house?', c: ['to borrow money for his school', 'to teach English to his daughter', 'to look for Yeongchae', 'to ask for a job at a newspaper'], a: 1 },
+    ],
     lines: [
       ['해설', 'This is Gyeongseong in the 1910s, the city we now call Seoul.'],
       ['해설', 'In 1910, Japan forcibly took over Korea. The years until liberation in 1945 are called the Japanese colonial period.'],
@@ -53,6 +57,10 @@ export default {
       'Other men did wrong, so why were Yeongchae and Hyeongsik the ones people pointed at?',
       'What does the question Hyeongsik asked himself on the train to Pyeongyang reveal about him?',
       'How should we change a culture where victims are made to feel ashamed?',
+    ],
+    quiz: [
+      { q: '“Hyeongsik finally resigned from Gyeongseong School.” What does ‘resigned’ mean?', c: ['gave up his job', 'got a better job', 'won a prize', 'took a short rest'], a: 0 },
+      { q: 'What was the job of Hyeongsik’s friend Sin Useon?', c: ['a school dean', 'a rickshaw driver', 'a police chief', 'a newspaper reporter'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Yeongchae, now a gisaeng, found Hyeongsik after many long years.'],
@@ -94,6 +102,10 @@ export default {
       'Yeongchae said the violin sounded like someone crying. What feelings might be inside that remark?',
       'What does it mean to live for yourself, not just as others decide?',
     ],
+    quiz: [
+      { q: '“You look very pale.” What does ‘pale’ mean?', c: ['having little color in the face', 'looking very angry', 'looking very sleepy', 'looking rosy and healthy'], a: 0 },
+      { q: 'Instead of going on to Pyeongyang, where did Yeongchae get off the train?', c: ['Busan', 'Hwangju', 'Tokyo', 'Gyeongseong'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, after great humiliation, Yeongchae decided to die and boarded the train to Pyeongyang.'],
       ['해설', 'She sat by the window with her head down. A young woman in modern clothes sat beside her.'],
@@ -133,6 +145,10 @@ export default {
       'Even as he got engaged, what question could Hyeongsik never shake off?',
       'Seonhyeong questions her own heart. What does this show about marriage in that era?',
       'If your heart and other people’s expectations differ on a big choice, what would you do?',
+    ],
+    quiz: [
+      { q: '“A small engagement ceremony was held at Elder Kim’s house.” What is an ‘engagement’?', c: ['a goodbye party', 'a school graduation', 'a promise to marry', 'a birthday party'], a: 2 },
+      { q: 'Why did Yeongchae decide to go to Tokyo?', c: ['to learn music and sing for people trapped like her', 'to find Hyeongsik and marry him', 'to work for a newspaper there', 'to study math with Seonhyeong'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Yeongchae followed Byeonguk to Hwangju and began to dream of a new life.'],
@@ -174,6 +190,10 @@ export default {
       'Hyeongsik said people were powerless because they lacked learning. What belief of that era’s thinkers does this show?',
       'If you used what you learn to help others, what would you want to do?',
     ],
+    quiz: [
+      { q: '“Why are those people so helpless?” What does ‘helpless’ mean?', c: ['unable to do anything for themselves', 'very rich and proud', 'angry and loud', 'cheerful and busy'], a: 0 },
+      { q: 'How did the group help the flood victims at Samnangjin?', c: ['They gave away their train tickets.', 'They built new houses for them.', 'They held a concert and raised money.', 'They took them to a hospital in Busan.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Hyeongsik and Seonhyeong, and Yeongchae and Byeonguk, all set out to study abroad.'],
       ['해설', 'On the train to Busan, Hyeongsik suddenly saw Yeongchae sitting with Byeonguk.'],
@@ -214,6 +234,10 @@ export default {
       'Donghyeok said we must learn from farmers before teaching them. What attitude does this show?',
       'To share what you have learned with your neighbors, what could you start today?',
     ],
+    quiz: [
+      { q: '“They became comrades on the same road.” What are ‘comrades’?', c: ['rivals who want to win', 'a teacher and a student', 'friends who share the same goal', 'strangers who never meet'], a: 2 },
+      { q: 'What did Yeongsin and Donghyeok agree to do while working apart?', c: ['meet again every summer', 'work together in one village', 'go back to school together', 'write letters to share their work'], a: 3 },
+    ],
     lines: [
       ['해설', 'In the early 1930s, under Japanese colonial rule, Korean farm villages were very poor.'],
       ['해설', 'Most farmers were tenants who rented other people’s land, and many could not read.'],
@@ -252,6 +276,10 @@ export default {
       'Why do you think the police ordered Yeongsin to take fewer children?',
       'What does the image of children studying from walls and tree branches tell us?',
       'Are there still children today who want to learn but cannot?',
+    ],
+    quiz: [
+      { q: 'Yeongsin went around collecting donations. What are ‘donations’?', c: ['taxes paid to the police', 'prizes given to students', 'loans with high interest', 'money or gifts given to help'], a: 3 },
+      { q: 'What did the children who were turned away do?', c: ['They climbed the wall and trees to see the blackboard.', 'They went home and never came back.', 'They went to the police post to complain.', 'They studied at the richest house instead.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Donghyeok and Yeongsin promised to work in the countryside and went to their villages.'],
@@ -292,6 +320,10 @@ export default {
       'They planted evergreens on the hill. What meaning might that scene carry later?',
       'Being forced to obey someone because of debt. What forms does this take today?',
     ],
+    quiz: [
+      { q: 'The members quit drinking and gambling. What does ‘gambling’ mean?', c: ['borrowing rice from neighbors', 'playing games for money', 'singing work songs', 'farming late at night'], a: 1 },
+      { q: 'How did Gicheon try to pull some club members to his side?', c: ['by promising them land', 'by paying for the new hall', 'by teaching them to read', 'by using their debts'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Yeongsin began preparing a school in Cheongseok-gol despite pressure from the Japanese police.'],
       ['해설', 'Meanwhile in Hangok-ri, Donghyeok gathered the village’s young men and formed a farmers’ club.'],
@@ -330,6 +362,10 @@ export default {
       'After losing the vote, why did Donghyeok still speak up in front of everyone?',
       'One brother set a fire, and the other protected him. How do you see their choices?',
       'When you face injustice, how do you think anger should be handled?',
+    ],
+    quiz: [
+      { q: '“This vote was rigged!” What does ‘rigged’ mean?', c: ['counted twice very carefully', 'won by a very large number', 'canceled because of bad weather', 'arranged dishonestly to get a result'], a: 3 },
+      { q: 'What illness made Yeongsin collapse at the opening ceremony?', c: ['beriberi', 'appendicitis', 'a bad cold', 'a broken leg'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Donghyeok and his club built their hall and planted evergreens on the hill.'],
@@ -372,6 +408,10 @@ export default {
       'At the end, Donghyeok climbs the hill of evergreens. How does that connect to the title?',
       'What might it look like in our lives to carry on someone’s unfinished work?',
     ],
+    quiz: [
+      { q: '“At his urging, Yeongsin went to Japan.” What does ‘urging’ mean?', c: ['angry shouting', 'strong advice to do something', 'quiet waiting', 'an order from the police'], a: 1 },
+      { q: 'What did Donghyeok decide while standing before Yeongsin’s grave?', c: ['to leave Korea and study in Japan', 'to give up working in the villages', 'to live with worth and do the work of two', 'to move to Cheongseok-gol forever'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Donghwa set fire to the hall and fled, and Donghyeok was arrested in his place.'],
       ['해설', 'Hearing the news, Yeongsin, still weak, hurried to the police station in town.'],
@@ -411,6 +451,10 @@ export default {
       'Why do you think the novel begins with the old legend of the pond?',
       'The villagers called Deokho a kind elder. What irony do you feel in that scene?',
       'How does the gap between the rich and the poor appear in today’s world?',
+    ],
+    quiz: [
+      { q: 'People called Cheotjjae the village troublemaker. What is a ‘troublemaker’?', c: ['someone who helps everyone', 'someone who owns much land', 'someone who often causes problems', 'someone who tells old stories'], a: 2 },
+      { q: 'In the old story, how did the rich man’s house become a pond?', c: ['A great flood washed it away.', 'The tears of the people pooled there.', 'He dug a pond to store water.', 'The king ordered it filled with water.'], a: 1 },
     ],
     lines: [
       ['해설', 'In the countryside of Hwanghae Province, above the village of Yongyeon, lay a large pond called Wonso.'],
@@ -452,6 +496,10 @@ export default {
       'Okjeom called Seonbi just a servant girl. What attitude does that reveal?',
       'Where in the world today are people forced to leave the places they live?',
     ],
+    quiz: [
+      { q: '“Everyone in the village looks so gloomy.” What does ‘gloomy’ mean?', c: ['rich and proud', 'busy and noisy', 'sad and without hope', 'young and strong'], a: 2 },
+      { q: 'What happened to Old Lee as the hunger went on?', c: ['He moved to Seoul with Gannani.', 'He went out one night and never came back.', 'He took over Cheotjjae’s field.', 'He found work in Deokho’s kitchen.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, the orphaned Seonbi came to live in the landlord Jeong Deokho’s house.'],
       ['해설', 'One summer, Deokho’s daughter Okjeom, who studied in Seoul, came home for vacation.'],
@@ -491,6 +539,10 @@ export default {
       'Deokho did wrong, yet Seonbi was the one beaten and driven out. What did you feel about this?',
       'A university student and a day laborer carry loads side by side. What does that scene show?',
       'How does leaving home to find a way to live continue in today’s world?',
+    ],
+    quiz: [
+      { q: 'Seonbi slipped out with a single bundle. What is a ‘bundle’?', c: ['a small oil lamp', 'a short letter', 'things tied together in a cloth', 'a heavy water jar'], a: 2 },
+      { q: 'Where did Cheotjjae and Sincheol first meet?', c: ['at the docks of Incheon', 'at the textile mill', 'at Deokho’s house', 'at a university in Seoul'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Cheotjjae lost his field, and Seonbi spent hard days in Deokho’s house.'],
@@ -532,6 +584,10 @@ export default {
       'Savings and bonuses were words used to tie the mill girls down. What does that mean?',
       'What do we need today to protect the rights of working people?',
     ],
+    quiz: [
+      { q: 'Gannani smuggled in papers about the mill. What does ‘smuggled’ mean?', c: ['brought in secretly', 'burned to ashes', 'wrote by hand', 'sold for money'], a: 0 },
+      { q: 'Why did Sincheol say the dock workers were paid so little?', c: ['They did not work hard enough.', 'The ships carried too little cargo.', 'Much of their work’s worth went to the owners.', 'The police took their money each day.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Seonbi and Gannani started at a textile mill in Incheon, and Cheotjjae and Sincheol at the docks.'],
       ['해설', 'The mill girls lived in a dormitory. They could not even step outside without permission.'],
@@ -571,6 +627,10 @@ export default {
       'What do you think the human problem that Cheotjjae thought of before Seonbi really is?',
       'Sincheol had a home to return to, but Cheotjjae did not. What does this difference tell us?',
       'What human problems remain unsolved in our society today?',
+    ],
+    quiz: [
+      { q: '“The police scattered them.” What does ‘scattered’ mean?', c: ['made them go off in different directions', 'gave them higher pay', 'locked them in one room', 'joined them in the street'], a: 0 },
+      { q: 'What did Gannani ask Seonbi to do before escaping over the wall?', c: ['leave the mill with her that night', 'find Cheotjjae at the docks', 'go back home to Yongyeon', 'look after their friends at the mill'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Cheotjjae and Sincheol began organizing the dock workers, and Seonbi woke up to the mill’s injustice.'],

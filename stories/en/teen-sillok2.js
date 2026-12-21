@@ -12,6 +12,10 @@ export default {
       'If one king’s reign has two different Sillok, how should we read those records?',
       'In a great crisis, what do you think a leader needs most of all?',
     ],
+    quiz: [
+      { q: 'Many people were taken away as ‘captives’. What are ‘captives’?', c: ['soldiers who won medals', 'people taken and held by force', 'travelers on a holiday', 'farmers who own their land'], a: 1 },
+      { q: 'Whom did Seonjo name as crown prince during his flight?', c: ['Gwanghaegun, his second son', 'Yeongchang, his youngest son', 'Gwak Jae-u, a volunteer leader', 'Sin Rip, his top general'], a: 0 },
+    ],
     lines: [
       ['해설', 'In 1592, Toyotomi Hideyoshi, who had united Japan, sent his army across the sea.'],
       ['해설', 'The Japanese army landed at Busan, and the forts of Busanjin and Dongnae fell one after another.'],
@@ -52,6 +56,10 @@ export default {
       'A dethroned king’s record was called a diary, not a Sillok. What does that tell us?',
       'Thinking of small countries between great powers today, what can we learn from Gwanghaegun’s problem?',
     ],
+    quiz: [
+      { q: 'The Daedong Law was made to ‘ease’ the people’s burden. What does ‘ease’ mean?', c: ['make lighter or less painful', 'make heavier', 'count carefully', 'hide from others'], a: 0 },
+      { q: 'What did the Daedong Law change?', c: ['People paid no tax for three years.', 'Only nobles had to pay taxes.', 'Taxes were paid in silver to Ming.', 'People could pay tax mostly in rice instead of local goods.'], a: 3 },
+    ],
     lines: [
       ['해설', 'In 1608, King Seonjo died, and Gwanghaegun came to the throne.'],
       ['해설', 'The new king had to heal the wounds the war had left behind.'],
@@ -91,6 +99,10 @@ export default {
       'Fight to the end, or make peace? Which was the better choice for Joseon at that time?',
       'Why is it hard to say only one side was right when we read about both groups?',
       'When principles and reality clash, what standard can we use to judge today?',
+    ],
+    quiz: [
+      { q: '“One tried to keep a principle.” What does ‘principle’ mean?', c: ['a large amount of money', 'a strong mountain fortress', 'a secret escape plan', 'a firm belief about what is right'], a: 3 },
+      { q: 'Where were Crown Prince Sohyeon and Grand Prince Bongnim taken as hostages?', c: ['to Ganghwa Island', 'to Shenyang, the Qing capital', 'to Samjeondo by the Han River', 'to the Ming capital'], a: 1 },
     ],
     lines: [
       ['해설', 'After the 1623 coup, Joseon stayed close to Ming and kept away from the Later Jin.'],
@@ -133,6 +145,10 @@ export default {
       'Troops trained to fight the Qing went to war at the Qing’s request. What does that record tell us?',
       'Can a goal that is hard to reach still bring people together?',
     ],
+    quiz: [
+      { q: 'The teacher said, “It is ironic.” What does ‘ironic’ mean?', c: ['exactly as planned', 'very dangerous', 'the opposite of what you would expect', 'easy to forget'], a: 2 },
+      { q: 'According to Song Si-yeol, what should come before soldiers?', c: ['more muskets bought from Russia', 'a peace treaty with the Qing', 'new forts along the Amur River', 'the king’s virtue and the order of the state'], a: 3 },
+    ],
     lines: [
       ['해설', 'After the war, Crown Prince Sohyeon and Grand Prince Bongnim stayed in Shenyang for many years.'],
       ['해설', 'In 1645, Crown Prince Sohyeon came home, but he died soon after.'],
@@ -172,6 +188,10 @@ export default {
       'King Sukjong replaced the ruling group again and again. How did that change Joseon politics?',
       'If the judgment of each side flipped with each change, how should we read the records of that time?',
       'When a person in a drama is different from the person in the records, what should we trust?',
+    ],
+    quiz: [
+      { q: 'Lady Jang was a royal ‘concubine’. What is a ‘concubine’?', c: ['the king’s eldest daughter', 'a female palace guard', 'a woman of the king’s household who is not the queen', 'the queen’s mother'], a: 2 },
+      { q: 'What happened in the Gapsul Hwanguk of 1694?', c: ['The Namin came back, and Lady Jang became queen.', 'Song Si-yeol was made the chief minister.', 'Lady Jang’s son became king at once.', 'The Seoin came back, and Queen Inhyeon returned.'], a: 3 },
     ],
     lines: [
       ['해설', 'In 1674, Sukjong became king while he was still a boy.'],
@@ -213,6 +233,10 @@ export default {
       'Like the story of the tangpyeong dish, how can we tell later tales apart from the records?',
       'To make different sides work together, what does a community need today?',
     ],
+    quiz: [
+      { q: 'A true gentleman does not form ‘cliques’. What are ‘cliques’?', c: ['large public festivals', 'stone monuments', 'small closed groups that shut others out', 'royal schools'], a: 2 },
+      { q: 'Where did Yeongjo set up the stone monument in 1742?', c: ['beside Cheonggyecheon Stream', 'at the gate of Seonggyungwan, the royal academy', 'in front of the throne hall', 'on the border with the Qing'], a: 1 },
+    ],
     lines: [
       ['해설', 'In 1724, King Gyeongjong died, and his younger brother Yeongjo took the throne.'],
       ['해설', 'Even before Yeongjo was king, the fight between the Noron and the Soron was very fierce.'],
@@ -252,6 +276,10 @@ export default {
       'Yeongjo’s decision led to his own son’s death. What did it leave to the royal family and the court?',
       'When the Sillok and the Memoirs of Lady Hyegyeong show the same event differently, how should we read them?',
       'When a family conflict meets public duty, what should we think about?',
+    ],
+    quiz: [
+      { q: '“It was a very rare tragedy.” What does ‘tragedy’ mean?', c: ['a very sad and terrible event', 'a happy royal wedding', 'a funny story', 'a long journey'], a: 0 },
+      { q: 'What did Yeongjo do after the prince died?', c: ['He made him king after his death.', 'He gave back his title and named him Sado.', 'He wrote the Hanjungnok himself.', 'He sent Lady Hyegyeong away from the palace.'], a: 1 },
     ],
     lines: [
       ['해설', 'Yeongjo had a son late in life, and he made the boy crown prince very early.'],
@@ -293,6 +321,10 @@ export default {
       'A detailed record of the building work later helped rebuild Hwaseong. What does that tell us about records?',
       'Are there still people today who cannot use their talents because of their background?',
     ],
+    quiz: [
+      { q: 'Jeongjo paid ‘wages’ to the workers. What are ‘wages’?', c: ['heavy building stones', 'royal orders', 'tools for lifting', 'money paid for work'], a: 3 },
+      { q: 'Why is the uigwe record of Hwaseong so important?', c: ['Hwaseong was rebuilt in the 1970s using it.', 'It shows where Sado’s tomb was hidden.', 'It lists every king of Joseon.', 'It was written by Jeong Yak-yong himself.'], a: 0 },
+    ],
     lines: [
       ['해설', 'In 1776, Yeongjo died, and his grandson came to the throne. He is King Jeongjo.'],
       ['해설', 'On the day he became king, Jeongjo told his officials that he was the son of Crown Prince Sado.'],
@@ -331,6 +363,10 @@ export default {
       'A few families held all the power. What did this mean for the people and the future of the country?',
       'If we read an event the state called a rebellion from the rebels’ side, what might we see?',
       'Can you think of a modern example of how regional discrimination can shake a society?',
+    ],
+    quiz: [
+      { q: 'In 1801, Catholics were harshly ‘persecuted’. What does ‘persecuted’ mean?', c: ['given special rewards', 'treated cruelly for their beliefs', 'allowed to build churches', 'sent abroad to study'], a: 1 },
+      { q: 'How did the government army finally take Jeongju Fortress?', c: ['They starved the rebels until they gave up.', 'A rebel opened the gate for them.', 'They blew up the wall with buried gunpowder.', 'They climbed the walls at night.'], a: 2 },
     ],
     lines: [
       ['해설', 'In 1800, Jeongjo’s son Sunjo became king at a young age.'],
@@ -371,6 +407,10 @@ export default {
       'Even the king could not read the historians’ drafts. How did this rule affect politics in Joseon?',
       'If people wrote the Sillok, how much should we trust it, and how should we read it?',
       'Of the records we make today, what should be kept for hundreds of years?',
+    ],
+    quiz: [
+      { q: '“Those historians were really stubborn.” What does ‘stubborn’ mean?', c: ['easily frightened', 'very forgetful', 'lazy and careless', 'refusing to give up or change'], a: 3 },
+      { q: 'Why were several copies of the Sillok kept in separate archives?', c: ['So each king could read his own copy.', 'So one fire or war could not destroy them all.', 'So every province could teach history.', 'So historians could compare their notes.'], a: 1 },
     ],
     lines: [
       ['해설', 'The Annals of the Joseon Dynasty, or Sillok, record each king’s reign day by day, from Taejo to Cheoljong.'],
