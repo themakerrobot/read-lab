@@ -325,6 +325,10 @@ export default {
       'If you were the man, which friend would you thank?',
       'What good thing did you do today?',
     ],
+    quiz: [
+      { q: 'What does ‘scared’ mean?', c: ['very happy', 'afraid', 'very hungry', 'sleepy'], a: 1 },
+      { q: 'Which friend went all the way in with the man?', c: ['the first friend', 'the second friend', 'the king', 'the third friend'], a: 3 },
+    ],
     lines: [
       ['해설', 'Once there was a man. He had three friends.'],
       ['해설', 'He loved the first friend the most. They were together every day.'],

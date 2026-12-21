@@ -33,6 +33,17 @@ for (const f of files) {
     if (!s.title || s.title.length > R.title) E(`title 없음 또는 ${R.title}자 초과`);
     const on = s.outro?.length || 0;
     if (teen && k.prose ? on < 1 || on > 3 : on !== 3) E(`outro 줄 수 ${on}`);
+    // 4지선다 문제: 한글 이야기에 있으면 영어도 있어야 함(같은 꼴)
+    if (!!k.quiz !== !!s.quiz) E(k.quiz ? 'quiz 없음(한글에는 있음)' : 'quiz 있음(한글에는 없음)');
+    if (s.quiz) {
+      if (!Array.isArray(s.quiz) || s.quiz.length !== 2) E('quiz 2문제');
+      else s.quiz.forEach((x, j) => {
+        if (typeof x?.q !== 'string' || !/\?$/.test(x.q.trim())) E(`quiz ${j + 1} 문제 끝은 물음표: ${x?.q}`);
+        if (!Array.isArray(x?.c) || x.c.length !== 4 || new Set(x.c).size !== 4) E(`quiz ${j + 1} 보기 4개(서로 다름)`);
+        if (!Number.isInteger(x?.a) || x.a < 0 || x.a > 3) E(`quiz ${j + 1} 정답 번호 0~3`);
+        for (const t of [x?.q, ...(x?.c || [])]) if (typeof t === 'string' && (/["<>]/.test(t) || /[가-힣]/.test(t))) E(`quiz 쓸 수 없는 문자: ${t}`);
+      });
+    }
     const n = body.length;
     if (n < R.min || n > R.max) E(`줄 수 ${n} (${R.min}~${R.max})`);
     if (s.lines?.[0]?.[0] !== '해설') E('첫 줄은 해설');

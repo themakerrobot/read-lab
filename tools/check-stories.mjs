@@ -32,6 +32,7 @@ for (const s of list) {
   if (!Array.isArray(s.scene?.items) || s.scene.items.length < 2 || s.scene.items.length > 4) E('scene.items 2~4개');
   for (const e of s.scene?.items || []) if (!existsSync(`art/emoji/${emojiFile(e)}.webp`)) noArt.add(e);
   if (!Array.isArray(s.outro) || (s.outro.length !== 3 && !s.prose)) E('outro 3줄'); // 연재 원문의 중간 화는 1줄
+  checkQuiz(s.quiz, E);
   const cast = s.cast || {};
   if (!cast['해설']) E('해설 없음');
   const vs = Object.values(cast).map((c) => c.voice);
@@ -69,6 +70,17 @@ for (const s of list) {
   });
   if (tags > 3) E(`표현 태그 ${tags}개 (최대 3)`);
   for (const q of s.outro || []) if (!/[.!?]$/.test(q)) E(`outro 끝 문장부호: ${q}`);
+}
+// 4지선다 문제(quiz, 넣은 이야기만): 2문제, 보기 4개(서로 다름), 정답 번호 0~3
+function checkQuiz(quiz, E) {
+  if (quiz === undefined) return;
+  if (!Array.isArray(quiz) || quiz.length !== 2) return E('quiz 2문제');
+  quiz.forEach((x, k) => {
+    if (typeof x?.q !== 'string' || !/[?？]$/.test(x.q.trim())) E(`quiz ${k + 1} 문제 끝은 물음표: ${x?.q}`);
+    if (!Array.isArray(x?.c) || x.c.length !== 4 || x.c.some((c) => typeof c !== 'string' || !c.trim())) E(`quiz ${k + 1} 보기 4개`);
+    else if (new Set(x.c).size !== 4) E(`quiz ${k + 1} 보기 중복`);
+    if (!Number.isInteger(x?.a) || x.a < 0 || x.a > 3) E(`quiz ${k + 1} 정답 번호 0~3`);
+  });
 }
 // 디즈니판·영화판에만 있는 이름(원작에 없음) — 쓰면 안 됨
 const BANNED = ['에리얼', '엘사', '올라프', '지미니', '플린 라이더', '우르술라', '플라운더', '루이 왕', 'Ariel', 'Elsa', 'Olaf', 'Jiminy', 'Ursula', 'Flounder'];
