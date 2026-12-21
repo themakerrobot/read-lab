@@ -9,6 +9,10 @@ export default {
       'How does the story show one small lie slowly turning into a heavy burden?',
       'If someone threatens or bullies you, what would help you ask for help instead of enduring it alone?',
     ],
+    quiz: [
+      { q: '“A bright world of prayers, tidy meals, and kind words.” What does ‘tidy’ mean?', c: ['noisy and wild', 'neat and in order', 'cold and tasteless', 'huge and costly'], a: 1 },
+      { q: 'Why could Sinclair not tell his parents about Kromer?', c: ['Kromer was a close friend of his father.', 'His parents were away on a long trip.', 'He could not bring the dark world into their bright one.', 'He wanted to keep the two marks himself.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In a small German town, ten-year-old Emil Sinclair grew up where two worlds met.'],
       ['해설', 'One was his parents’ home, a bright world of prayers, tidy meals, and kind words.'],
@@ -49,6 +53,10 @@ export default {
       'Demian saw the mark of Cain as a sign of strength. How did that idea shake Sinclair?',
       'How can we understand Sinclair avoiding Demian, the very person who saved him?',
       'How can looking again at a long-held belief, with fresh eyes, help us in life?',
+    ],
+    quiz: [
+      { q: '“Something he had taken for granted was shaken.” What does ‘taken for granted’ mean?', c: ['accepted without ever questioning it', 'lost and never found again', 'given away as a gift', 'hidden from everyone'], a: 0 },
+      { q: 'What did Demian suggest about the mark of Cain?', c: ['Cain had painted the mark himself.', 'The mark was a reward from his brother.', 'Cain may simply have had a bolder, stronger look.', 'The mark was a scar from a battle.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, a single lie let Kromer threaten Sinclair, and he suffered alone.'],
@@ -92,6 +100,10 @@ export default {
       'His painting of Beatrice slowly came to look like Demian and himself. What does that show?',
       'When you were lost, was there a person or an experience that helped you stand up again?',
     ],
+    quiz: [
+      { q: '“His grades fell, and he was nearly expelled.” What does ‘expelled’ mean?', c: ['chosen as the top student', 'moved to a better class', 'forced to leave the school', 'given a long holiday'], a: 2 },
+      { q: 'What did Sinclair paint and mail to Demian?', c: ['a hawk struggling out of an egg', 'the face of the woman in the park', 'the church where Demian lived', 'a map of the boarding school'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Demian gave Cain’s story a new meaning and freed Sinclair from Kromer.'],
       ['해설', 'After confirmation, Demian moved to another city, and Sinclair went off to a distant boarding school.'],
@@ -132,6 +144,10 @@ export default {
       'How does Abraxas, a symbol of a god embracing both good and evil, connect to Sinclair’s two worlds?',
       'What mix of honesty and wrong was in the words that hurt Pistorius?',
       'When you must leave someone who showed you the way, how can you show your thanks?',
+    ],
+    quiz: [
+      { q: '“Abraxas was an ancient symbol of a god.” What is a ‘symbol’?', c: ['a song played on an organ', 'a sign that stands for an idea', 'a school for young pastors', 'a book of old laws'], a: 1 },
+      { q: 'What did Sinclair and Pistorius do after the organ music?', c: ['They walked to the park to find Beatrice.', 'They wrote letters to Demian together.', 'They studied theology until morning.', 'They lay before the fireplace and gazed at the flames.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Sinclair sent a painting of a bird breaking out of an egg and received the name Abraxas.'],
@@ -174,6 +190,10 @@ export default {
       'What role did Demian and Frau Eva each play in Sinclair’s life?',
       'When the path others set for you differs from the one you found, how would you choose?',
     ],
+    quiz: [
+      { q: '“I sense something huge is about to collapse.” What does ‘collapse’ mean?', c: ['grow larger and stronger', 'move to another place', 'fall down or break apart', 'begin to sing'], a: 2 },
+      { q: 'Why did Sinclair hold his breath when he first saw Frau Eva?', c: ['She looked exactly like his own mother.', 'Hers was the very face from his dreams.', 'She was wearing a soldier’s uniform.', 'She was holding his painting.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Sinclair learned from Pistorius, but in the end he chose to stand on his own.'],
       ['해설', 'Now at university, Sinclair spotted a familiar figure on the street one evening.'],
@@ -214,6 +234,10 @@ export default {
       'Why did Hans feel strangely empty even after passing the exam?',
       'Losing his fishing and his rabbits shows something slipping away from Hans. What is it?',
       'When other people’s expectations feel heavy, who could you talk to about it, and how?',
+    ],
+    quiz: [
+      { q: '“Pass the state exam and enter the seminary.” What is a ‘seminary’?', c: ['a factory that makes machines', 'a school that trains pastors', 'a market in a big city', 'a hospital for sick children'], a: 1 },
+      { q: 'What did Hans give up while studying for the exam?', c: ['playing the violin', 'his job at the machine shop', 'writing poems', 'fishing in the river'], a: 3 },
     ],
     lines: [
       ['해설', 'In a small village in the Black Forest of southwestern Germany lived a boy named Hans Giebenrath.'],
@@ -256,6 +280,10 @@ export default {
       'How were model student Hans and free-spirited Heilner different, and why were they drawn to each other?',
       'If the only reason we study or work is other people’s expectations, what needs to change?',
     ],
+    quiz: [
+      { q: '“Heilner openly mocked the school and the teachers.” What does ‘mocked’ mean?', c: ['made fun of', 'praised loudly', 'obeyed quietly', 'ran away from'], a: 0 },
+      { q: 'Why did the Ephorus tell Hans to choose his friends carefully?', c: ['Heilner had stolen money from the school.', 'Hans had been fighting with his roommates.', 'Hans’s father had asked him to say it.', 'He wanted Hans to be the pride of the school.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, with the whole village watching, Hans passed the state exam in second place.'],
       ['해설', 'The long-awaited summer vacation came. Hans took his fishing rod to the river at last.'],
@@ -294,6 +322,10 @@ export default {
       'What does the wheel the Ephorus spoke of stand for in this novel?',
       'Hans ignored Heilner and then apologized. What weakness and what growth do you see in him?',
       'When a friend or you are worn out, why does it matter to ask what is wrong and really listen?',
+    ],
+    quiz: [
+      { q: '“You must not slacken.” What does ‘slacken’ mean?', c: ['speak too loudly', 'get up too early', 'eat too much', 'try less hard'], a: 3 },
+      { q: 'Whom did the teachers blame for the change in Hans?', c: ['Hans’s father', 'Heilner', 'Mr. Flaig', 'the Ephorus'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Hans entered the Maulbronn seminary and met Heilner, a free-spirited friend who wrote poems.'],
@@ -335,6 +367,10 @@ export default {
       'What does the change in how his father and the villagers treated Hans reveal?',
       'How do you think our society should treat people who have experienced failure?',
     ],
+    quiz: [
+      { q: '“Some days he wandered the woods aimlessly.” What does ‘aimlessly’ mean?', c: ['very quickly', 'with a friend', 'in great fear', 'without any purpose'], a: 3 },
+      { q: 'What did Emma do a few days after meeting Hans?', c: ['She asked Hans to marry her.', 'She started working at the machine shop.', 'She went back home without saying goodbye.', 'She moved into Mr. Flaig’s house for good.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Hans’s grades fell, and the Ephorus warned him about falling beneath the wheel.'],
       ['해설', 'In early spring, Heilner disappeared from the school without a word.'],
@@ -374,6 +410,10 @@ export default {
       'Who, or what, do you think pushed Hans beneath the wheel?',
       'What question do Mr. Flaig’s words at the funeral put to the adults?',
       'When study and expectations crush us, what people and places do we need nearby to ask for help?',
+    ],
+    quiz: [
+      { q: '“Soon his palms were covered in blisters.” What are ‘blisters’?', c: ['dark spots of oil and dirt', 'thin cuts made by a knife', 'small bubbles on the skin filled with liquid', 'tiny pieces of wood under the skin'], a: 2 },
+      { q: 'How did Hans feel about making things with his hands?', c: ['It made him forget Heilner completely.', 'It felt exactly like studying Latin.', 'It made him want to return to the seminary.', 'It gave him a pride different from books.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Hans left the seminary, came home, and decided to become a mechanic’s apprentice.'],

@@ -10,6 +10,10 @@ export default {
       'How did the phrase self-evident truths make it hard for readers to argue back?',
       'The men who wrote that all men are created equal owned enslaved people. What does that contradiction make us think about?',
     ],
+    quiz: [
+      { q: 'Governments get their power from the consent of the governed. What does ‘consent’ mean?', c: ['strong anger', 'agreement or permission', 'a written law', 'a royal order'], a: 1 },
+      { q: 'What did abolitionists and women’s rights activists later do with the Declaration’s words?', c: ['They tried to have them removed.', 'They sent them back to Britain.', 'They used them to support the king.', 'They used them to demand equality.'], a: 3 },
+    ],
     lines: [
       ['해설', 'In the summer of 1776, delegates from thirteen North American colonies gathered in Philadelphia.'],
       ['해설', 'The war with Britain had already gone on for more than a year.'],
@@ -49,6 +53,10 @@ export default {
       'Why did the Declaration say that human rights are born with us, not given by the state?',
       'Freedom means doing anything that does not harm others. What are the strengths and limits of this definition?',
       'Women and enslaved people in the colonies were left out. What should human rights documents today look at more carefully?',
+    ],
+    quiz: [
+      { q: '“Everyone is presumed innocent until found guilty.” What does ‘presumed’ mean?', c: ['proven beyond any doubt', 'believed to be true until shown otherwise', 'punished in advance', 'asked to stay silent'], a: 1 },
+      { q: 'According to Article 4, what does liberty mean?', c: ['Being able to own as much as you like.', 'Being able to choose your own king.', 'Being able to do anything that does not harm others.', 'Being able to ignore all laws.'], a: 2 },
     ],
     lines: [
       ['해설', 'On July 14, 1789, the people of Paris stormed the Bastille prison.'],
@@ -91,6 +99,10 @@ export default {
       'Why was the short clause saying no free man could be jailed without lawful judgment remembered for so long?',
       'A promise made for a few slowly grew into rights for all. What can we learn from that process?',
     ],
+    quiz: [
+      { q: 'The charter was humiliating for the king. What does ‘humiliating’ mean?', c: ['making someone feel ashamed', 'making someone very rich', 'making someone feel safe', 'making someone laugh'], a: 0 },
+      { q: 'Who was left out of the free men in the charter?', c: ['The barons', 'The English Church', 'Serfs, the majority of people', 'Free people in towns'], a: 2 },
+    ],
     lines: [
       ['해설', 'In 1215, King John of England had lost the barons’ trust through heavy taxes and failed wars in France.'],
       ['해설', 'The rebel barons took London and demanded that the king negotiate.'],
@@ -130,6 +142,10 @@ export default {
       'Why did Lincoln first explain emancipation as a war measure rather than as justice?',
       'How might the short phrase henceforward shall be free have sounded to people who had been enslaved?',
       'Freedom took time to follow the proclamation. How is that like changes in laws and systems today?',
+    ],
+    quiz: [
+      { q: '“All persons held as slaves… are, and henceforward shall be, free.” What does ‘henceforward’ mean?', c: ['from now on', 'until yesterday', 'only for a short time', 'once in a while'], a: 0 },
+      { q: 'Why did the proclamation leave out slave states that stayed in the Union?', c: ['Their slaves had already been freed.', 'European countries asked him to.', 'Lincoln did not want to push them to the South.', 'The Constitution already banned slavery there.'], a: 2 },
     ],
     lines: [
       ['해설', 'The American Civil War began in 1861. At first, it was a war to save the Union.'],
@@ -171,6 +187,10 @@ export default {
       'What effect do the question are women persons and the scene of the judge cutting her off each have?',
       'How can we judge today Anthony’s refusal to obey a sentence she believed was unjust?',
     ],
+    quiz: [
+      { q: '“I do not ask for leniency.” What does ‘leniency’ mean?', c: ['a heavier punishment', 'gentler, softer treatment', 'a brand new trial', 'a written apology'], a: 1 },
+      { q: 'What did Judge Hunt do after the arguments ended?', c: ['He let the jury discuss the case freely.', 'He set Anthony free.', 'He sent the case to the Supreme Court.', 'He told the jury to find her guilty.'], a: 3 },
+    ],
     lines: [
       ['해설', 'In November 1872, Susan B. Anthony and more than ten other women voted for president in Rochester, New York.'],
       ['해설', 'Anthony was charged with illegal voting. The next spring, she gave speeches in the nearby towns.'],
@@ -210,6 +230,10 @@ export default {
       'Why did Washington tell both Black and white Americans to cast down their bucket where they were?',
       'How might separate as the fingers, yet one as the hand have sounded different to different listeners?',
       'Between compromise for survival now and demands for equality, what balance can we find today?',
+    ],
+    quiz: [
+      { q: '“There is as much dignity in tilling a field as in writing a poem.” What does ‘dignity’ mean?', c: ['hard physical pain', 'great wealth', 'a kind of poem', 'worth that deserves respect'], a: 3 },
+      { q: 'In the speech’s story, what happened when the lost ship cast down its bucket?', c: ['It came up full of salt water.', 'It came up full of fresh water.', 'It came up empty.', 'It sank into the sea.'], a: 1 },
     ],
     lines: [
       ['해설', 'In September 1895, the Cotton States and International Exposition opened in Atlanta, in the American South.'],
@@ -251,6 +275,10 @@ export default {
       'How did the words we are neither Europeans nor Indians describe the identity of South Americans?',
       'He warned against copying another country’s system. What does that mean when we build systems today?',
     ],
+    quiz: [
+      { q: '“We were bound by ignorance and tyranny.” What does ‘tyranny’ mean?', c: ['a peaceful election', 'a kind of trade', 'cruel and unfair rule', 'a long journey'], a: 2 },
+      { q: 'Why did Bolívar say it is dangerous for one citizen to hold power for long?', c: ['He would become too old to lead.', 'Other countries would attack.', 'The congress would run out of money.', 'People grow used to obeying, and he to commanding.'], a: 3 },
+    ],
     lines: [
       ['해설', 'In the early 1800s, wars of independence spread through Spain’s colonies in South America.'],
       ['해설', 'Simón Bolívar, born in Caracas, Venezuela, was a leader of those wars.'],
@@ -290,6 +318,10 @@ export default {
       'Why did Ahn Chang-ho believe each person’s strength and character had to be built first for independence?',
       'What kind of person do the four words musil, yeokhaeng, chungui, and yonggam each describe?',
       'How can we see the idea today that small habits, like not lying, can change a community?',
+    ],
+    quiz: [
+      { q: '“Despair is the death of youth.” What does ‘despair’ mean?', c: ['losing all hope', 'great joy', 'strong anger', 'deep sleep'], a: 0 },
+      { q: 'What did Ahn Chang-ho do in Shanghai after the March First Movement?', c: ['He founded Heungsadan.', 'He served as Home Minister of the Provisional Government.', 'He opened Daeseong School.', 'He gave a speech at Kwaejaejeong Pavilion.'], a: 1 },
     ],
     lines: [
       ['해설', 'Ahn Chang-ho was born in 1878 in Gangseo, South Pyeongan Province. His pen name was Dosan.'],
@@ -331,6 +363,10 @@ export default {
       'What does his nickname, the bundle teacher, show about what kind of person he was?',
       'Whose efforts lie inside the spelling and spacing rules we use today?',
     ],
+    quiz: [
+      { q: 'He always carried a bundle of books. What is a ‘bundle’?', c: ['a tall wooden shelf', 'a heavy metal box', 'things wrapped or tied together', 'a single thin page'], a: 2 },
+      { q: 'What was one of Ju Si-gyeong’s key ideas about spelling?', c: ['Write each word so its original form stays clear.', 'Write every word just as it sounds.', 'Write Korean only in classical Chinese.', 'Let each person spell words their own way.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Ju Si-gyeong was born in 1876 in Bongsan, Hwanghae Province.'],
       ['해설', 'As a boy he studied classical Chinese. He is said to have wondered why it took so long just to understand the meaning.'],
@@ -370,6 +406,10 @@ export default {
       'Why did the single word water become the key that opened the world for Helen Keller?',
       'What does her calm account of breaking the doll and her late regret tell us about the writer?',
       'What more should our society provide to support learning for people with disabilities?',
+    ],
+    quiz: [
+      { q: '“In my world then, there was no tenderness.” What does ‘tenderness’ mean?', c: ['sharp pain', 'great courage', 'gentle, loving feeling', 'quiet sleep'], a: 2 },
+      { q: 'What did Helen do when she came home from the well-house?', c: ['She threw her new doll on the floor.', 'She read a book in braille.', 'She wrote a story about water.', 'She tried to put the broken doll back together.'], a: 3 },
     ],
     lines: [
       ['해설', 'Helen Keller was born in 1880 in Tuscumbia, Alabama.'],

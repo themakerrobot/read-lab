@@ -9,6 +9,10 @@ export default {
       'Christine pretended not to know Raoul instead of greeting him. What might have been behind that?',
       'Where do you see rumors grow bigger and spread as if they were facts today?',
     ],
+    quiz: [
+      { q: '“A strange rumor drifted through the great Opera House.” What is a ‘rumor’?', c: ['a song sung by the whole cast', 'a rule written in the managers’ books', 'a ticket for the best seat', 'a story passed around that may not be true'], a: 3 },
+      { q: 'How had Raoul once helped Christine when they were children?', c: ['He taught her to play the violin.', 'He dived into the sea to fetch her red scarf.', 'He found her lost gold ring.', 'He carried her home through the snow.'], a: 1 },
+    ],
     lines: [
       ['해설', 'In Paris in the 1880s, a strange rumor drifted through the great Opera House.'],
       ['해설', 'People said a ghost lived somewhere inside it. They called him the Opera Ghost.'],
@@ -51,6 +55,10 @@ export default {
       'What happened because the managers laughed at the ghost’s warnings?',
       'Have you ever seen someone use another person’s hopes or beliefs to control them?',
     ],
+    quiz: [
+      { q: '“A letter arrived, written in red ink in a clumsy, childish hand.” What does ‘clumsy’ mean?', c: ['very beautiful and careful', 'very small and hard to see', 'awkward and not neat', 'fast and full of anger'], a: 2 },
+      { q: 'What did the letter in red ink tell the managers to do?', c: ['Pay the ghost forty thousand francs.', 'Put Christine on stage instead of Carlotta.', 'Close the Opera for a month.', 'Give Raoul a seat in Box Five.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Christine won great applause, and Raoul heard a strange voice in her room.'],
       ['해설', 'Christine’s father had been a poor country violinist from Sweden.'],
@@ -90,6 +98,10 @@ export default {
       'Christine feared Erik, yet she also pitied him. Where did that pity come from?',
       'In this story, what does the mask hide, and what does it reveal?',
       'What should our society change so that no one is shut out because of how they look?',
+    ],
+    quiz: [
+      { q: '“I was afraid, but I pitied him too.” What does ‘pitied’ mean?', c: ['laughed at', 'was jealous of', 'felt sorry for', 'argued with'], a: 2 },
+      { q: 'According to Christine, what lies at the very bottom beneath the Opera?', c: ['a great lake', 'a secret garden', 'a deep well of gold', 'a hidden church'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, the managers ignored the ghost’s warning. The chandelier fell, and Christine disappeared.'],
@@ -131,6 +143,10 @@ export default {
       'What kind of position did the scorpion and the grasshopper put Christine in?',
       'Why is trying to hold on to someone in the name of love not truly love?',
     ],
+    quiz: [
+      { q: '“It wears people down with illusions and heat.” What are ‘illusions’?', c: ['loud noises that hurt the ears', 'heavy chains on the walls', 'strong smells of smoke', 'things that seem real but are not'], a: 3 },
+      { q: 'What created the endless forest in the mirror room?', c: ['real trees growing under the Opera', 'a painting on the ceiling', 'a single iron tree reflected again and again', 'plants that Erik brought from Persia'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Christine told Raoul Erik’s secret, and they promised to run away together.'],
       ['해설', 'On the promised night, Christine took the stage as Marguerite in Faust.'],
@@ -171,6 +187,10 @@ export default {
       'Why did Christine’s tears, shed together with Erik, change him?',
       'Through which scenes and words does the author keep us from seeing Erik only as a monster?',
       'How should our society reach out to people who are shut out because of their looks or differences?',
+    ],
+    quiz: [
+      { q: '“Christine reached for the scorpion with a trembling hand.” What does ‘trembling’ mean?', c: ['very strong', 'covered in ink', 'shaking slightly', 'perfectly still'], a: 2 },
+      { q: 'What did Erik ask Christine to do after he died?', c: ['Sing at the Opera every Sunday.', 'Come back and bury the ring with him.', 'Tell the newspaper his real name.', 'Take care of the Persian.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Erik told Christine to choose between the scorpion and the grasshopper.'],

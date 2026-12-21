@@ -9,6 +9,10 @@ export default {
       'Ernest never thought he was the one. What does this show about his character?',
       'Who do people look up to today, and how is that different from the life Ernest lived?',
     ],
+    quiz: [
+      { q: 'Ernest’s mother told him about an old prophecy. What does ‘prophecy’ mean?', c: ['a song about the past', 'a rule made by a king', 'a map of the valley', 'a saying about what will happen'], a: 3 },
+      { q: 'What could Ernest not find in the old general’s face?', c: ['a strong will', 'dry skin and thin lips', 'the wisdom and kindness of the Stone Face', 'a gift for speeches'], a: 2 },
+    ],
     lines: [
       ['해설', 'Thousands of people lived in a wide valley surrounded by mountains. High on a mountainside, rocks formed a huge face.'],
       ['해설', 'From far away, the forehead, nose and lips were clear. People called it the Great Stone Face. It looked kind and noble.'],
@@ -51,6 +55,10 @@ export default {
       'How does King George turning into General Washington on the inn sign cleverly show a great change?',
       'If you woke up twenty years from now, what do you think would be most different in our society?',
     ],
+    quiz: [
+      { q: 'Rip was now old enough to be idle without shame. What does ‘idle’ mean?', c: ['very sick', 'very rich', 'not working', 'very lonely'], a: 2 },
+      { q: 'What happened when Rip said he was a loyal subject of King George?', c: ['People asked him to vote.', 'People called him a spy.', 'His daughter took him home.', 'The innkeeper bowed to him.'], a: 1 },
+    ],
     lines: [
       ['해설', 'At the foot of the Catskill Mountains, west of the Hudson River, there was a small Dutch village. There lived Rip Van Winkle.'],
       ['해설', 'Rip was good-natured and always helped his neighbors. But he would never do the work on his own farm or house.'],
@@ -91,6 +99,10 @@ export default {
       'Who do you think the Headless Horseman really was? What clues does the story give?',
       'In what tone and from what view does the writer show timid, greedy Ichabod?',
       'Rumors and legends made a man disappear from the village. How is that like rumors today?',
+    ],
+    quiz: [
+      { q: 'Ichabod Crane was tall and lanky. What does ‘lanky’ mean?', c: ['tall and thin', 'short and fat', 'quick and clever', 'old and weak'], a: 0 },
+      { q: 'Why did Ichabod sing hymns loudly on dark roads?', c: ['to call his horse', 'to please Katrina', 'to chase away his fear', 'to wake the villagers'], a: 2 },
     ],
     lines: [
       ['해설', 'Near Tarry Town on the Hudson River lay a quiet valley called Sleepy Hollow. A dreamy feeling always hung over it.'],
@@ -133,6 +145,10 @@ export default {
       'What role does Tod, the tailor’s clerk who changed his attitude the moment he saw the note, play as satire?',
       'How does treating people by their money or appearance show up today?',
     ],
+    quiz: [
+      { q: 'Tod looked at Henry’s worn clothes. What does ‘worn’ mean?', c: ['brand-new and costly', 'wet from the sea', 'old and damaged from use', 'much too big'], a: 2 },
+      { q: 'At the end, what position did Henry ask the brothers for?', c: ['Portia’s husband', 'a clerk at their bank', 'a tailor in Tod’s shop', 'a manager of the mine'], a: 0 },
+    ],
     lines: [
       ['해설', 'Henry Adams was a clerk for a mining broker in San Francisco. One day he went out in a small boat and drifted out to sea.'],
       ['해설', 'A ship bound for London picked him up. He worked for his passage and landed in London with just one dollar.'],
@@ -173,6 +189,10 @@ export default {
       'Jim Smiley would bet on anything, yet he was finally tricked. What is the story poking fun at?',
       'How does Wheeler’s endless, serious way of talking make the story funnier?',
       'Have you ever been so focused on winning that you missed something important? How do you see it now?',
+    ],
+    quiz: [
+      { q: 'Dan’l just lifted his shoulders and could not budge. What does ‘budge’ mean?', c: ['make any sound', 'open his mouth', 'move even a little', 'see clearly'], a: 2 },
+      { q: 'What did the narrator finally guess about the Reverend Smiley?', c: ['He was Jim Smiley’s brother.', 'He had left the mining camp.', 'He was Simon Wheeler himself.', 'He never existed, and it was a trick.'], a: 3 },
     ],
     lines: [
       ['해설', 'A friend in the East asked me a favor. So I visited an old tavern in Angel’s Camp, a California mining camp.'],
@@ -215,6 +235,10 @@ export default {
       'What effect comes from placing a nameless man next to a dog that follows its instincts?',
       'Have you ever ignored advice from someone with experience and regretted it? What did you learn?',
     ],
+    quiz: [
+      { q: 'He felt his fingers go numb. What does ‘numb’ mean?', c: ['very hot', 'very dirty', 'very strong', 'without feeling'], a: 3 },
+      { q: 'What had the old-timer at Sulphur Creek told the man?', c: ['Always walk on the frozen creek.', 'Never travel alone when it is this cold.', 'Eat lunch before noon.', 'Let the dog find the way.'], a: 1 },
+    ],
     lines: [
       ['해설', 'On a cold, gray morning, a man turned off the main Yukon trail. He took a narrow path through the spruce forest.'],
       ['해설', 'It was nine in the morning, but the sun had not risen. There was only snow and ice, and it was far below minus fifty degrees Celsius.'],
@@ -256,6 +280,10 @@ export default {
       'The writer never reveals the answer. What role does this open ending give the reader?',
       'Compare the king’s trials of pure luck with fair trials today. What is different?',
     ],
+    quiz: [
+      { q: 'The princess was as fiery and stubborn as the king. What does ‘stubborn’ mean?', c: ['not willing to change your mind', 'easily frightened', 'very gentle and quiet', 'quick to forgive others'], a: 0 },
+      { q: 'How did the princess tell the young man which door to open?', c: ['She whispered the answer to him.', 'She raised her right hand and pointed.', 'She sent him a secret letter.', 'She nodded toward the left door.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long, long ago there lived a semi-barbaric king. He took in ideas from his neighbors, but his own thinking stayed wild and willful.'],
       ['해설', 'The original calls this land semi-barbaric. The phrase shows how Westerners of that time looked down on other cultures.'],
@@ -296,6 +324,10 @@ export default {
       'How does Martha’s belief, from one stain on his fingers, that he was a poor artist set up the twist?',
       'Has help you gave with good intentions, without asking first, ever become a burden to someone?',
     ],
+    quiz: [
+      { q: 'He always bought two loaves of stale bread. What does ‘stale’ mean?', c: ['sweet and soft', 'burned and black', 'old and dry, not fresh', 'warm from the oven'], a: 2 },
+      { q: 'Why was Mr. Blumberger so angry with Martha?', c: ['She charged him too much.', 'She sold his painting.', 'The bread was too fresh to eat.', 'The butter ruined his drawing.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Miss Martha Meacham, forty years old, ran a small bakery on a corner. She had two thousand dollars in the bank and a warm heart.'],
       ['해설', 'One customer came in two or three times a week. The middle-aged man always bought just two loaves of stale bread.'],
@@ -335,6 +367,10 @@ export default {
       'Jimmy opened the safe knowing he would be found out. What does his choice show?',
       'What kind of twist does Ben Price give with his final words, pretending not to know Jimmy?',
       'If someone has truly changed, how do you think society should treat their past?',
+    ],
+    quiz: [
+      { q: 'The governor had signed Jimmy’s pardon. What does ‘pardon’ mean?', c: ['a paper that sends someone to prison', 'an order that frees someone from punishment', 'a key that opens a safe', 'a promise to marry someone'], a: 1 },
+      { q: 'What did Ben Price say to Jimmy at the bank door?', c: ['He said Jimmy was under arrest.', 'He asked for the tool case.', 'He asked to meet Annabel.', 'He said he did not know him.'], a: 3 },
     ],
     lines: [
       ['해설', 'Jimmy Valentine was working in the prison shoe shop when a guard called him out. The governor had signed his pardon.'],

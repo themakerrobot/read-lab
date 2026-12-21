@@ -9,6 +9,10 @@ export default {
       'What does Mr. Bumble naming babies in alphabetical order show us about the workhouse?',
       'If a system meant to help the poor treats people badly, what should be changed first?',
     ],
+    quiz: [
+      { q: '“You are an orphan.” What is an ‘orphan’?', c: ['a child who works in a shop', 'a child whose parents have died', 'a child who runs away from school', 'a child who is very rich'], a: 1 },
+      { q: 'Why did the magistrate refuse to let the chimney sweep take Oliver?', c: ['He saw that the boy was terrified.', 'The sweep offered too little money.', 'Mr. Bumble wanted to keep Oliver.', 'Oliver had already found a new home.'], a: 0 },
+    ],
     lines: [
       ['해설', 'In a small English town in the nineteenth century, a baby was born in the workhouse.'],
       ['해설', 'A workhouse was a place where poor people with nowhere to go were fed and made to work.'],
@@ -49,6 +53,10 @@ export default {
       'Why did Oliver, who always kept quiet, finally stand up to Noah?',
       'How does Dick’s farewell shine like a small light in a cold world?',
       'Why do people look down on others for being poor, and how can we stop it?',
+    ],
+    quiz: [
+      { q: '“That boy has a mournful face.” What does ‘mournful’ mean?', c: ['full of anger', 'full of sadness', 'full of joy', 'full of tricks'], a: 1 },
+      { q: 'What did Mr. Bumble say was the reason Oliver fought back?', c: ['He had been fed meat, not only gruel.', 'Noah had taught him how to fight.', 'He was angry about the coffins.', 'Mrs. Sowerberry had been too kind.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Oliver asked for more gruel and was offered away by the workhouse.'],
@@ -91,6 +99,10 @@ export default {
       'How does calling pickpocketing a game help Fagin fool the children?',
       'When an adult uses children to commit crimes, who carries more of the blame?',
     ],
+    quiz: [
+      { q: '“An old gentleman in London gave free lodging.” What does ‘lodging’ mean?', c: ['a hot meal and drink', 'a place to stay and sleep', 'a job in a shop', 'a ride in a coach'], a: 1 },
+      { q: 'In Fagin’s way of working, who took the risk of being caught?', c: ['Fagin himself', 'the old gentlemen on the street', 'the people who bought the goods', 'the boys who did the stealing'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Oliver left the undertaker’s house and set off for London.'],
       ['해설', 'Oliver walked for seven days. He bowed at doorways, begging for a piece of bread.'],
@@ -131,6 +143,10 @@ export default {
       'What kind of boy is Oliver, who ran away in shock at what his friends did?',
       'What does the scene of a whole crowd shouting stop thief show us about crowds?',
       'What do we need to stop people from judging others by their looks or situation?',
+    ],
+    quiz: [
+      { q: '“Oliver could not stop looking at a portrait.” What is a ‘portrait’?', c: ['a painting of a person', 'a letter from a friend', 'a window with colored glass', 'a book of old stories'], a: 0 },
+      { q: 'Why was Fagin so angry when the Dodger and Charley came back without Oliver?', c: ['They had lost the silk handkerchief.', 'They had been caught by Mr. Fang.', 'He feared Oliver would reveal his secrets.', 'Oliver had taken his gold watches.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Oliver learned the handkerchief game in Fagin’s den.'],
@@ -174,6 +190,10 @@ export default {
       'What kind of person is Nancy, who drags Oliver back yet also protects him?',
       'How do trust and suspicion each affect the person who receives them?',
     ],
+    quiz: [
+      { q: '“As long as you never deceive me, I will never turn you out.” What does ‘deceive’ mean?', c: ['make someone laugh very hard', 'take care of someone who is ill', 'make someone believe something untrue', 'speak politely to someone'], a: 2 },
+      { q: 'How did Nancy make the crowd let her take Oliver away?', c: ['She pretended he was her runaway little brother.', 'She paid the crowd with Brownlow’s money.', 'She said he had stolen her purse.', 'She showed them a letter from Fagin.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Oliver was wrongly accused of theft and taken in by Mr. Brownlow.'],
       ['해설', 'With clean clothes and warm meals, Oliver had peaceful days for the first time.'],
@@ -215,6 +235,10 @@ export default {
       'How did Mr. Bumble’s words about Oliver shake Mr. Brownlow’s trust?',
       'How can we protect children and teenagers who are forced to do wrong?',
     ],
+    quiz: [
+      { q: '“Oliver’s arm was hurt, and he staggered.” What does ‘staggered’ mean?', c: ['shouted loudly for help', 'ran away very quickly', 'hid behind a door', 'walked unsteadily, almost falling'], a: 3 },
+      { q: 'What did Oliver decide as he was pushed through the narrow window?', c: ['to open the front door for Sikes', 'to wake the people and warn them', 'to steal something to please Fagin', 'to hide in the house until morning'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Oliver was caught by Nancy and Sikes and dragged back to Fagin’s den.'],
       ['해설', 'Around then, Mr. Bumble came to London on business and saw a notice in a newspaper.'],
@@ -254,6 +278,10 @@ export default {
       'What do you think of Rose and Dr. Losberne’s choice to protect the boy who came as a thief?',
       'What tension do the two faces at the window add to the peaceful country story?',
       'What would a society look like that gives second chances to people dragged into wrongdoing?',
+    ],
+    quiz: [
+      { q: '“He was a small, frail child.” What does ‘frail’ mean?', c: ['loud and rude', 'weak and easily hurt', 'clever and quick', 'tall and strong'], a: 1 },
+      { q: 'Whose faces did Oliver see peering in at the window?', c: ['Fagin and the man in the cloak', 'Sikes and his partner Toby', 'the Dodger and Charley Bates', 'Mr. Bumble and Noah Claypole'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Oliver was forced into a robbery and collapsed, wounded, at the same house.'],
@@ -297,6 +325,10 @@ export default {
       'How can we understand Nancy’s choice to refuse the help that was offered?',
       'Why is it so hard for people in difficult situations to get out of them?',
     ],
+    quiz: [
+      { q: '“Nancy hid behind a door and overheard the two men.” What does ‘overheard’ mean?', c: ['argued loudly with someone', 'heard something not meant for her', 'forgot what was said', 'wrote down a message'], a: 1 },
+      { q: 'What did Monks say he had done with the proof left by Oliver’s mother?', c: ['He burned it in the fire.', 'He gave it to Fagin.', 'He threw it into the river.', 'He hid it under the bridge.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Oliver saw Fagin and a strange man at the cottage window.'],
       ['해설', 'The man’s name was Monks. He paid Fagin to do secret work for him.'],
@@ -339,6 +371,10 @@ export default {
       'What does Sikes’ feeling of being chased wherever he goes tell us?',
       'How can others help someone who cannot leave a violent person?',
     ],
+    quiz: [
+      { q: '“Sikes rushed home with fury on his face.” What does ‘fury’ mean?', c: ['deep sadness', 'great fear', 'wild anger', 'quiet joy'], a: 2 },
+      { q: 'What did Charley Bates do in the end?', c: ['He gave up stealing and worked on a farm.', 'He ran away to Australia with Noah.', 'He became Fagin’s new partner.', 'He went to live with Mr. Brownlow.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Nancy secretly met Rose and Mr. Brownlow at London Bridge.'],
       ['해설', 'The listener was Noah Claypole, the apprentice who had bullied Oliver at the undertaker’s.'],
@@ -379,6 +415,10 @@ export default {
       'After learning the secret of his birth, what was Oliver’s greatest gift?',
       'What does Oliver’s wish to pray with Fagin in prison show about how he has grown?',
       'What should society do so that birthplace or poverty does not decide a child’s future?',
+    ],
+    quiz: [
+      { q: '“Mr. Brownlow adopted Oliver as his son.” What does ‘adopted’ mean?', c: ['sent away to school', 'hired as a servant', 'taught how to read', 'took as his own child'], a: 3 },
+      { q: 'What surprising truth came out about Rose?', c: ['She was Agnes’ younger sister.', 'She was Mr. Brownlow’s daughter.', 'She was Monks’ secret wife.', 'She was Nancy’s cousin.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Sikes died while fleeing, and Fagin was caught and put in prison.'],

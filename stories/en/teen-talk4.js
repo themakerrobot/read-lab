@@ -10,6 +10,10 @@ export default {
       'What does single-point perspective show well, and what do landscapes with many viewpoints show well?',
       'When I take a photo or draw a picture, what can I try to create a sense of depth?',
     ],
+    quiz: [
+      { q: 'What does ‘medieval’ mean?', c: ['from ancient Greece', 'from the Middle Ages', 'from modern times', 'from East Asia'], a: 1 },
+      { q: 'In aerial perspective, how do faraway mountains look?', c: ['bigger and darker', 'sharp and bright red', 'the same as nearby ones', 'pale and bluish'], a: 3 },
+    ],
     lines: [
       ['해설', 'Today’s lecture is about perspective, a way to create depth in a picture.'],
       ['해설', 'Our stage is Florence, Italy, in the early fifteenth century.'],
@@ -49,6 +53,10 @@ export default {
       'What did the Impressionists want to paint more than the objects themselves?',
       'What does it tell us that a name meant as a joke became the name of an art movement?',
       'Have I ever seen the same place look different in the morning and in the evening?',
+    ],
+    quiz: [
+      { q: '“They dabbed paint in short, quick strokes.” What does ‘dabbed’ mean?', c: ['poured slowly', 'touched lightly and quickly', 'scraped off', 'mixed fully'], a: 1 },
+      { q: 'Why did paint in metal tubes help these painters?', c: ['It mixed colors on the palette.', 'It made paintings smooth and detailed.', 'It made shadows look black.', 'It made paint easy to carry.'], a: 3 },
     ],
     lines: [
       ['해설', 'Today we go to Paris in nineteenth-century France to meet Impressionist paintings.'],
@@ -90,6 +98,10 @@ export default {
       'How did Jeong Seon, Kim Hong-do, and Shin Yun-bok each try to show something different?',
       'If I left one picture of our day for people three hundred years from now, what would I paint?',
     ],
+    quiz: [
+      { q: '“culture flourished” What does ‘flourished’ mean?', c: ['slowly disappeared', 'stayed the same', 'grew strong and successful', 'was copied from China'], a: 2 },
+      { q: 'Why do our eyes go to the people’s movements in Kim Hong-do’s Wrestling?', c: ['He used bright colors and fine lines.', 'He painted the people very large.', 'He swept dark ink down the rocks.', 'He hardly painted any background.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Today’s story is about the eighteenth century, in late Joseon, when paintings began to show the real Joseon.'],
       ['해설', 'We will meet three painters in turn: Jeong Seon, Kim Hong-do, and Shin Yun-bok.'],
@@ -129,6 +141,10 @@ export default {
       'What do the words octave, scale, and chord each mean?',
       'Does the order of numbers hidden in music make it more beautiful, or does it lock it in a frame?',
       'Can I find out why my favorite song sounds bright or lonely?',
+    ],
+    quiz: [
+      { q: '“a bright, stable sound” What does ‘stable’ mean?', c: ['sad and lonely', 'steady and calm', 'loud and sharp', 'fast and changing'], a: 1 },
+      { q: 'Why is there no black key between mi and fa?', c: ['There is a whole step between them.', 'They are an octave apart.', 'They form a perfect fifth.', 'There is only a half step between them.'], a: 3 },
     ],
     lines: [
       ['해설', 'Today we look at the basic building blocks of music: scales and chords.'],
@@ -170,6 +186,10 @@ export default {
       'Why is Beethoven called a bridge between two periods?',
       'Even in great difficulty, what is something I want to keep holding on to?',
     ],
+    quiz: [
+      { q: 'What does ‘despair’ mean?', c: ['a feeling of great joy', 'a letter to a brother', 'a feeling of having no hope', 'a part of a symphony'], a: 2 },
+      { q: 'Besides receiving support, how did Beethoven make a living?', c: ['by publishing works and holding concerts', 'by teaching Haydn and Mozart', 'by working only for nobles', 'by singing in a choir'], a: 0 },
+    ],
     lines: [
       ['해설', 'Today we see an age of music change through one composer.'],
       ['해설', 'Our main figure is Ludwig van Beethoven, born in Bonn, Germany, in 1770.'],
@@ -209,6 +229,10 @@ export default {
       'In pansori, what roles do the singer, the drummer, and the audience play?',
       'What strengths and weaknesses do songs passed down by memory, without written music, have?',
       'Have I ever used call and response when singing or cheering with friends?',
+    ],
+    quiz: [
+      { q: '“each region’s way of speaking and living seeped into it” What does ‘seeped’ mean?', c: ['quickly ran away', 'was cut out', 'slowly flowed in', 'was written down'], a: 2 },
+      { q: 'What does the saying ‘the drummer first, the singer second’ mean?', c: ['The drum rhythm brings the singing to life.', 'The drummer must start before the singer.', 'The drummer is paid more than the singer.', 'The singer must sit behind the drummer.'], a: 0 },
     ],
     lines: [
       ['해설', 'Today we enter the world of Korean traditional singing: pansori and minyo, or folk songs.'],
@@ -250,6 +274,10 @@ export default {
       'Did Gothic cathedrals become tall and bright because of new technology, or new ideas?',
       'Where can I find columns and arches in my school or neighborhood buildings?',
     ],
+    quiz: [
+      { q: 'What are ‘aqueducts’?', c: ['round roofs made of arches', 'large stone churches', 'supports outside the walls', 'bridges that carry water'], a: 3 },
+      { q: 'Why could Gothic churches have huge stained glass windows?', c: ['The walls carried less weight.', 'The walls were made much thicker.', 'They used only round arches.', 'They had no roofs at all.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Today we follow the history of architecture: how people held up heavy roofs.'],
       ['해설', 'The lecturer has stacked a few wooden blocks and begins to speak.'],
@@ -289,6 +317,10 @@ export default {
       'Can I give three reasons why early cities grew up by big rivers?',
       'If rivers helped civilizations grow, what troubles did rivers bring them?',
       'What role does the river or stream in my neighborhood play in people’s lives?',
+    ],
+    quiz: [
+      { q: '“straight streets and drains” What are ‘drains’?', c: ['tall walls around a city', 'channels that carry water away', 'fields for growing crops', 'boats that carry goods'], a: 1 },
+      { q: 'Why could people who did not farm also live in early cities?', c: ['They were paid in silver.', 'They lived far from floods.', 'They ate only fish from the river.', 'There was enough food.'], a: 3 },
     ],
     lines: [
       ['해설', 'Today we spread out a map and look for where the oldest cities were.'],
@@ -330,6 +362,10 @@ export default {
       'Which saved more lives, doctors’ treatments or engineers’ sewers?',
       'How would my day change if clean water were cut off?',
     ],
+    quiz: [
+      { q: '“Robert Koch identified the germ” What does ‘identified’ mean?', c: ['killed it completely', 'found out exactly what it was', 'spread it widely', 'drank it by mistake'], a: 1 },
+      { q: 'What is the difference between water supply pipes and sewers?', c: ['Supply pipes take used water away, and sewers bring clean water.', 'Both bring clean water from the river.', 'Both carry bad air out of houses.', 'Supply pipes bring clean water, and sewers take used water away.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Today we visit a nineteenth-century European city to learn why clean water matters.'],
       ['해설', 'Our stage is London, England, crowded with people because of the Industrial Revolution.'],
@@ -370,6 +406,10 @@ export default {
       'Why did Joseon make Hanyang its capital and build the wall along the mountain ridges?',
       'How can we look at the modern changes that tore down parts of the wall and gates?',
       'Where and how do old borders or roads remain in my city?',
+    ],
+    quiz: [
+      { q: '“The wall follows the ridges of the four mountains.” What are ‘ridges’?', c: ['deep valleys between hills', 'streams flowing through a city', 'long, narrow tops of mountains', 'gates in a city wall'], a: 2 },
+      { q: 'Why were parts of the wall torn down in modern times?', c: ['to build Gyeongbokgung Palace', 'to make roads and tram lines', 'to dig out mud in the stream', 'to make the city easier to defend'], a: 1 },
     ],
     lines: [
       ['해설', 'Today we walk along Hanyang Doseong, the wall around Hanyang, the old name of Seoul.'],

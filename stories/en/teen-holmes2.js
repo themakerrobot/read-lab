@@ -9,6 +9,10 @@ export default {
       'What was the difference between the police, who called the warning a joke, and Holmes, who saw the danger at once?',
       'In real life, how can past wrongs come back instead of disappearing?',
     ],
+    quiz: [
+      { q: '“John’s father inherited the estate.” What does ‘inherited’ mean?', c: ['sold it for a lot of money', 'burned it in a fire', 'rented it from a farmer', 'received it after the owner died'], a: 3 },
+      { q: 'What did Holmes tell John to put on the sundial?', c: ['five dried orange pips', 'the half-burned page in the brass box', 'a letter to the police', 'his uncle’s whole diary'], a: 1 },
+    ],
     lines: [
       ['해설', 'It was a night in September 1887, and an autumn storm was sweeping over London. Watson was staying at Baker Street.'],
       ['왓슨', 'The doorbell, in this weather? Is it a friend of yours?'],
@@ -51,6 +55,10 @@ export default {
       'How did Holmes reason, from postmarks and dates alone, that the killers traveled on a sailing ship?',
       'What should our society do to stop hatred and discrimination from turning into violence?',
     ],
+    quiz: [
+      { q: '“I have also cabled the Savannah police.” What does ‘cabled’ mean?', c: ['went to see them in person', 'sent them five orange pips', 'wrote about them in a newspaper', 'sent a message by telegram'], a: 3 },
+      { q: 'What happened to the Lone Star in the end?', c: ['It was stopped by the Savannah police.', 'It sailed back to London with the killers.', 'It never reached Savannah because of storms.', 'It sank near Waterloo Bridge.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, John Openshaw received the five orange pips that had taken his uncle and his father.'],
       ['해설', 'After John left, Holmes took down an American encyclopedia and opened it to the letter K.'],
@@ -90,6 +98,10 @@ export default {
       'What questions did Doyle leave in readers’ minds with a groom who vanished on his wedding day?',
       'What did Holmes learn from Mary’s sleeves and nose, and how does it show her character?',
       'How far could you trust someone you only knew through letters, without seeing their face clearly?',
+    ],
+    quiz: [
+      { q: '“Find my fiancé, Mr. Hosmer Angel.” What is a ‘fiancé’?', c: ['her mother’s new husband', 'the man she has promised to marry', 'her uncle in New Zealand', 'the man she works for'], a: 1 },
+      { q: 'What was strange about Hosmer’s letters?', c: ['They were written in French.', 'They had no stamps on them.', 'They were typewritten, even the signature.', 'They were written in red ink.'], a: 2 },
     ],
     lines: [
       ['해설', 'One autumn day, Holmes and Watson sat facing each other by the fire at Baker Street.'],
@@ -133,6 +145,10 @@ export default {
       'What thinking lies behind Holmes’s choice not to tell Mary the truth, and was it right?',
       'How does money tie down one person’s life within a family today?',
     ],
+    quiz: [
+      { q: '“Every e is smudged.” What does ‘smudged’ mean?', c: ['missing completely', 'written as a capital', 'blurred and messy', 'printed upside down'], a: 2 },
+      { q: 'Why did Windibank want to stop Mary from marrying?', c: ['He wanted her to work for his wine company.', 'He wanted her to marry his friend.', 'He thought Hosmer was a criminal.', 'He would lose her hundred pounds a year.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Mary Sutherland asked Holmes to find her fiancé, Hosmer Angel, who vanished on their wedding day.'],
       ['해설', 'The next evening, Watson returned to find Holmes in the middle of a chemistry experiment.'],
@@ -175,6 +191,10 @@ export default {
       'Which of Holmes’s guesses about the hat’s owner sound reasonable, and which seem forced?',
       'Why are innocent people sometimes suspected first because of past mistakes?',
     ],
+    quiz: [
+      { q: 'Holmes was studying a ‘battered’ old hat. What does ‘battered’ mean?', c: ['brand-new and shiny', 'damaged from long, rough use', 'very tall and grand', 'covered in feathers'], a: 1 },
+      { q: 'Where did Peterson’s wife find the blue stone?', c: ['inside the old hat', 'under the fireplace grate', 'in the hotel jewel case', 'in the goose’s crop'], a: 3 },
+    ],
     lines: [
       ['해설', 'On the second morning after Christmas, Watson stopped by Baker Street to wish Holmes a happy holiday.'],
       ['해설', 'Holmes, in a purple dressing gown, was studying a battered old hat hanging on the back of a chair.'],
@@ -215,6 +235,10 @@ export default {
       'What meaning did Doyle give this Christmas story by letting the thief go?',
       'What is clever about the way Holmes used Breckinridge’s love of betting?',
       'Which has more power to change a person, punishment or forgiveness?',
+    ],
+    quiz: [
+      { q: '“Ryder staggered and fell to his knees.” What does ‘staggered’ mean?', c: ['ran away very quickly', 'laughed very loudly', 'stood perfectly still', 'walked unsteadily, almost falling'], a: 3 },
+      { q: 'Why did Ryder take the wrong goose from his sister’s?', c: ['His sister gave him a fat white one.', 'There were two geese with barred tails.', 'Henry Baker took his goose first.', 'Breckinridge sold him the wrong one.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, the stolen blue carbuncle turned up in the crop of a Christmas goose.'],
@@ -258,6 +282,10 @@ export default {
       'What does Violet’s trick of watching the window with a piece of mirror show about her?',
       'What jobs today have strange conditions that people must accept because they badly need money?',
     ],
+    quiz: [
+      { q: 'Violet Hunter was a ‘governess’. What is a ‘governess’?', c: ['a woman who cooks for a family', 'a woman who runs a hotel', 'a woman who teaches children in their home', 'a woman who cuts hair'], a: 2 },
+      { q: 'What did Violet find in the locked drawer?', c: ['a blue dress', 'the key to the closed wing', 'a letter from America', 'a coil of chestnut hair like her own'], a: 3 },
+    ],
     lines: [
       ['해설', 'One early spring morning, Holmes was complaining that cases had become dull lately.'],
       ['해설', 'That day’s client was a governess, Violet Hunter, a young woman with rich chestnut hair.'],
@@ -298,6 +326,10 @@ export default {
       'What did Doyle want to expose through the story of a father who tried to take his daughter’s money?',
       'Violet was afraid but stayed in that house to the end. What kind of person does this make her seem?',
       'How do people still limit someone’s freedom today in the name of family?',
+    ],
+    quiz: [
+      { q: 'Violet locked Mrs. Toller in the ‘cellar’. What is a ‘cellar’?', c: ['a room at the top of the house', 'a small hut in the garden', 'a hall by the front door', 'a room under the ground'], a: 3 },
+      { q: 'How did Alice get out of the locked wing?', c: ['Violet opened the door with a key.', 'Mr. Fowler took her away with a ladder.', 'Holmes and Watson broke down the door.', 'Mrs. Toller let her out through the cellar.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, the governess Violet told Holmes that someone was locked in the closed wing of the Copper Beeches.'],
@@ -340,6 +372,10 @@ export default {
       'What principle did Holmes follow when he took the most common figure to be E?',
       'Should a promise never to ask about a loved one’s past always be kept, or are there times to break it?',
     ],
+    quiz: [
+      { q: '“When my wife saw one, she fainted.” What does ‘fainted’ mean?', c: ['suddenly became unconscious', 'screamed and ran away', 'laughed out loud', 'tore it to pieces'], a: 0 },
+      { q: 'Why did Cubitt not ask his wife about the drawings?', c: ['She had gone back to America.', 'He had promised never to ask about her past.', 'He thought they were a child’s game.', 'Holmes told him not to ask.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Holmes had been doing a chemistry experiment in silence for hours. Suddenly he turned to Watson.'],
       ['홈즈', 'So, Watson, you have decided not to put your money into South African stocks.'],
@@ -380,6 +416,10 @@ export default {
       'What did Doyle want to show with a story where Holmes arrives too late to stop the crime?',
       'How did the smell of gunpowder in the hall and the bullet hole in the window frame change the truth of the case?',
       'When someone from the past threatens your life now, what do you need to ask for help instead of facing it alone?',
+    ],
+    quiz: [
+      { q: '“Handcuffs snapped onto his wrists.” What are ‘handcuffs’?', c: ['gold bracelets worn for luck', 'metal rings that lock a person’s wrists', 'thick gloves worn by police', 'ropes used for tying horses'], a: 1 },
+      { q: 'How did Holmes get Abe Slaney to come to the house?', c: ['He put an ad in the newspaper.', 'He asked Elsie to write to him.', 'He sent Inspector Martin to the farm.', 'He sent a note in the dancing men code.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Holmes discovered that the dancing men were a murder threat against Elsie.'],

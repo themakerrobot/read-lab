@@ -10,6 +10,10 @@ export default {
       'How does knowing the difference between magnitude and intensity change the way I read earthquake news?',
       'If an earthquake or tsunami hit my neighborhood, do I know where to go?',
     ],
+    quiz: [
+      { q: 'In this lecture, what does ‘intensity’ mean?', c: ['how strongly a place shook', 'the total energy a quake releases', 'how long the shaking lasted', 'how deep the quake started'], a: 0 },
+      { q: 'What should you do if you feel strong shaking at the beach?', c: ['Wait for an official warning.', 'Go to high ground right away.', 'Swim out into the sea.', 'Stay on the sand and watch.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Today’s lecture is about volcanoes and earthquakes, where energy bursts out from inside the Earth.'],
       ['해설', 'We will learn why the ground shakes and spits fire, and how to prepare.'],
@@ -52,6 +56,10 @@ export default {
       'Why do many fish gather where warm and cold currents meet?',
       'Have I ever felt how the weather by the sea differs from the weather far inland?',
     ],
+    quiz: [
+      { q: 'What does ‘droughts’ mean?', c: ['long periods without rain', 'sudden heavy storms', 'very high ocean waves', 'strong cold winds'], a: 0 },
+      { q: 'Why were the bath toys lost in 1992 useful to scientists?', c: ['They showed how deep the sea was.', 'Their landing places helped them study currents.', 'They measured the water temperature.', 'They proved the Earth spins.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Today’s lecture is about ocean currents, the giant rivers flowing through the sea.'],
       ['해설', 'We will learn how moving seawater changes weather and climate.'],
@@ -93,6 +101,10 @@ export default {
       'How do the iridium layer and the impact crater support the idea of why dinosaurs disappeared?',
       'If people in the far future looked at today’s rock layers, what would they learn about our time?',
     ],
+    quiz: [
+      { q: 'Birds are called the descendants of dinosaurs. What does ‘descendants’ mean?', c: ['enemies that hunted them', 'older relatives that came before them', 'later family members that come from them', 'animals that only look similar'], a: 2 },
+      { q: 'What do coral fossils tell scientists about a place?', c: ['It was once a warm, shallow sea.', 'It was once a cold, deep lake.', 'It was once a dry desert.', 'It was once covered in ice.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Today’s lecture is about fossils and dinosaurs, the traces of life left in stone.'],
       ['해설', 'We will see how scientists read a world from tens of millions of years ago.'],
@@ -132,6 +144,10 @@ export default {
       'Why does the share of heads get closer to one half the more times we toss a coin?',
       'What should I remember so that I don’t fall for the gambler’s fallacy?',
       'What is my own rule for deciding whether to take an umbrella when I see the chance of rain?',
+    ],
+    quiz: [
+      { q: '“Zero means never, and one means certain.” What does ‘certain’ mean?', c: ['unlikely to happen', 'happening by accident', 'happening only once', 'sure to happen'], a: 3 },
+      { q: 'What problem did Pascal and Fermat solve by writing letters?', c: ['How to split money fairly if a game stops halfway.', 'How to predict tomorrow’s weather.', 'How to win first prize in a lottery.', 'How many pairs a group of people can form.'], a: 0 },
     ],
     lines: [
       ['해설', 'Today’s lecture is about probability, the rules hidden inside chance.'],
@@ -173,6 +189,10 @@ export default {
       'What does it show that simple on and off switches can add up to complex calculations?',
       'In the apps I use every day, what gets turned into zeros and ones and stored?',
     ],
+    quiz: [
+      { q: '“There is also a gate that flips 0 and 1.” What does ‘flips’ mean?', c: ['adds them together', 'stores them forever', 'turns each one into the other', 'counts them twice'], a: 2 },
+      { q: 'How does a computer store letters?', c: ['Each letter gets a number stored in binary.', 'Each letter is kept as a tiny drawing.', 'Each letter has its own vacuum tube.', 'Each letter is split into colored dots.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Today’s lecture is about how computers calculate using only 0 and 1.'],
       ['해설', 'Let’s go inside the smartphones and computers we use.'],
@@ -213,6 +233,10 @@ export default {
       'Why does artificial intelligence sometimes give answers that sound right but are wrong?',
       'What rules do I want to follow when I use artificial intelligence for homework or daily life?',
     ],
+    quiz: [
+      { q: '“If the data it learned from is biased…” What does ‘biased’ mean?', c: ['too small to use', 'full of spelling mistakes', 'kept secret from people', 'leaning unfairly to one side'], a: 3 },
+      { q: 'What happened when AlphaGo played Lee Sedol in 2016?', c: ['AlphaGo won four of the five games.', 'Lee Sedol won four of the five games.', 'AlphaGo won all five games.', 'Lee Sedol won all five games.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Today’s lecture is about a phrase we hear a lot, artificial intelligence, and how it works.'],
       ['해설', 'We will calmly look at what it does well and what we should be careful about.'],
@@ -251,6 +275,10 @@ export default {
       'Compared with papyrus, parchment, and bamboo strips, what are the strengths of paper?',
       'How did the change from scrolls to books with bound pages change the way people read?',
       'What do I like about paper books, and what do I like about reading on a screen?',
+    ],
+    quiz: [
+      { q: 'What is ‘parchment’?', c: ['bamboo strips tied with string', 'paper made from ground wood', 'thin animal skin used for writing', 'stems of a river plant'], a: 2 },
+      { q: 'Why does the lecturer say Cai Lun was not the first to make paper?', c: ['Damjing made paper before him.', 'Pieces of older paper have been found.', 'Paper came to China from Spain.', 'The Romans made paper first.'], a: 1 },
     ],
     lines: [
       ['해설', 'Today’s lecture is about the history of the paper and books we turn every day.'],
@@ -292,6 +320,10 @@ export default {
       'What evidence changed the idea that slaves built the pyramids?',
       'What record or building from our time would I want to last for thousands of years?',
     ],
+    quiz: [
+      { q: 'The pyramids were tombs for the kings. What are ‘tombs’?', c: ['places where the dead are buried', 'rooms for storing grain', 'temples for daily prayer', 'palaces where kings lived'], a: 0 },
+      { q: 'How did the Rosetta Stone help Champollion?', c: ['It showed how the stones were raised.', 'It had the same text in Greek and hieroglyphs.', 'It held a map to Tutankhamun’s tomb.', 'It listed the workers who built the pyramid.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Today’s lecture is about the pyramids of ancient Egypt, standing tall in the desert.'],
       ['해설', 'Let’s travel with the lecturer to the Nile about 4,500 years ago.'],
@@ -331,6 +363,10 @@ export default {
       'What does it teach us that the common belief about who made the rain gauge differs from the records?',
       'What in today’s world could I compare to placing sundials by the roadside?',
     ],
+    quiz: [
+      { q: '“To know when to sow seeds…” What does ‘sow’ mean?', c: ['pick ripe crops', 'sell grain at the market', 'plant seeds in the ground', 'water dry fields'], a: 2 },
+      { q: 'Why was the Angbuilgu placed on busy streets?', c: ['So the king could watch the stars.', 'So ordinary people could tell the time.', 'So towns could measure rainfall.', 'So figures could strike a drum.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Today’s lecture is about Joseon science, which tried to measure the sky, the rain, and time.'],
       ['해설', 'Our stage is fifteenth-century Joseon, under King Sejong.'],
@@ -369,6 +405,10 @@ export default {
       'By comparing the two wards, what clue did Semmelweis find?',
       'Why was a correct idea not accepted for such a long time?',
       'When do I wash my hands during the day, and when do I often forget?',
+    ],
+    quiz: [
+      { q: 'Lister used antiseptics after surgery. What are ‘antiseptics’?', c: ['tools for cutting during surgery', 'bandages that stop bleeding', 'pills that ease pain', 'substances that kill germs'], a: 3 },
+      { q: 'What happened after doctors washed their hands in a chlorine solution?', c: ['More mothers became sick.', 'The midwives left the hospital.', 'The death rate fell sharply.', 'Doctors stopped doing autopsies.'], a: 2 },
     ],
     lines: [
       ['해설', 'Today’s lecture is about handwashing, a habit so ordinary that we easily forget it.'],

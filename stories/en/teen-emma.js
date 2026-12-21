@@ -9,6 +9,10 @@ export default {
       'Emma decided Harriet must come from a good family without knowing her parents. What does that show?',
       'When we try to plan a friend’s future for them, is it friendship or interference?',
     ],
+    quiz: [
+      { q: 'Miss Taylor had been Emma’s ‘governess’ for sixteen years. What does ‘governess’ mean?', c: ['a woman who teaches children at home', 'a woman who cooks for a family', 'a woman who owns a large house', 'a woman who sells clothes in town'], a: 0 },
+      { q: 'Why did Emma tell Harriet not to become too close to the Martins?', c: ['The Martins lived far away in London.', 'Mr. Knightley disliked the Martins.', 'The Martins were Mr. Elton’s relatives.', 'Robert Martin was a farmer.'], a: 3 },
+    ],
     lines: [
       ['해설', 'In the early nineteenth century, Emma Woodhouse lived in Highbury, a large village in Surrey, England.'],
       ['해설', 'Emma was nearly twenty-one. She was handsome, clever, and rich.'],
@@ -49,6 +53,10 @@ export default {
       'What was Emma’s real reason for persuading Harriet to refuse Robert Martin?',
       'Why did Emma misread Mr. Elton’s feelings about the portrait and the riddle?',
       'In what ways do people still judge a partner by class or job today?',
+    ],
+    quiz: [
+      { q: 'Emma said Robert Martin’s letter was ‘passable.’ What does ‘passable’ mean?', c: ['good enough, but not very good', 'beautifully and warmly written', 'impossible to read', 'rude and badly mannered'], a: 0 },
+      { q: 'Why did Mr. Knightley say Emma’s plan for Mr. Elton was useless?', c: ['He thought Mr. Elton disliked portraits.', 'He knew Mr. Elton was leaving Highbury.', 'He believed Mr. Elton would marry money.', 'He planned to marry Harriet himself.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Emma made Harriet Smith her friend and chose Mr. Elton, the vicar, as her match.'],
@@ -91,6 +99,10 @@ export default {
       'When Mr. Elton asked, Miss Smith? What did that reaction reveal about him?',
       'Have you ever believed what you wanted to believe and been proved wrong?',
     ],
+    quiz: [
+      { q: 'Emma told Mr. Elton his voice sounded ‘hoarse.’ What does ‘hoarse’ mean?', c: ['loud and cheerful', 'soft and sweet', 'quick and nervous', 'rough and weak, as with a sore throat'], a: 3 },
+      { q: 'Why did Mr. Elton’s proposal feel even more unpleasant to Emma?', c: ['He had been rude to her father.', 'He had laughed at Harriet’s portrait.', 'He had wanted her fortune and family.', 'He had already promised to marry Harriet.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Emma believed Mr. Elton’s riddle was a love poem for Harriet.'],
       ['해설', 'At Christmas, Emma’s sister Isabella came to Hartfield with her husband John and their children.'],
@@ -131,6 +143,10 @@ export default {
       'What was the real reason Emma could not like Jane Fairfax?',
       'How does Miss Bates’s endless chatter show what kind of person she is?',
       'What do you think of a society where poor women had almost no choice but to become governesses?',
+    ],
+    quiz: [
+      { q: 'Mr. Knightley said Emma saw in Jane the ‘accomplished’ woman she wanted to be. What does ‘accomplished’ mean?', c: ['highly skilled and well trained', 'poor and lonely', 'proud and unkind', 'shy and nervous'], a: 0 },
+      { q: 'What made Emma imagine that Jane was secretly in love with Mr. Dixon?', c: ['Mr. Dixon sent Jane apples from his orchard.', 'Jane read Mr. Dixon’s letters aloud to Emma.', 'Jane said Mr. Dixon was polite and pleasant.', 'Mr. Dixon caught Jane when she nearly fell into the sea.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Emma’s matchmaking ended with Mr. Elton’s surprising proposal, and Harriet was hurt.'],
@@ -173,6 +189,10 @@ export default {
       'How might Frank’s eager agreement with Emma look different when you reread it later?',
       'What misunderstandings can an unsigned gift or a rumor cause in a small community?',
     ],
+    quiz: [
+      { q: '“Now and then he gazed at Jane by the piano.” What does ‘gazed’ mean?', c: ['laughed loudly', 'shouted angrily', 'looked steadily for a long time', 'turned away quickly'], a: 2 },
+      { q: 'Why did Frank suddenly ride all the way to London?', c: ['To visit his sick aunt.', 'To have his hair cut.', 'To meet Mr. Dixon.', 'To fetch his father’s carriage.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Jane Fairfax returned, and news finally came that Frank Churchill was on his way.'],
       ['해설', 'Frank arrived a day early. He was handsome, lively, and a charming talker.'],
@@ -213,6 +233,10 @@ export default {
       'How does the Eltons’ treatment of Harriet contrast with Mr. Knightley’s action?',
       'Mrs. Elton called him just Knightley, which made Emma angry. What does this show about Mrs. Elton?',
       'If someone was left out in front of everyone, what would you do?',
+    ],
+    quiz: [
+      { q: 'Mrs. Elton never stopped ‘boasting’ about Maple Grove. What does ‘boasting’ mean?', c: ['talking proudly about what you have', 'complaining about the weather', 'asking politely for help', 'telling sad stories'], a: 0 },
+      { q: 'Why did Mr. Knightley think the Eltons humiliated Harriet at the ball?', c: ['Harriet had insulted Mrs. Elton.', 'Harriet had refused Mr. Elton’s proposal.', 'They held a grudge against Emma.', 'Mrs. Elton wanted Harriet as a governess.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Frank grew close to Emma, and a piano with no sender’s name arrived for Jane.'],
@@ -255,6 +279,10 @@ export default {
       'What secret does Jane’s reaction during the word game hint at?',
       'Have you ever assumed someone understood you without words, only to find it was a misunderstanding?',
     ],
+    quiz: [
+      { q: 'Frank placed the word ‘blunder’ in front of Jane. What does ‘blunder’ mean?', c: ['a polite greeting', 'a secret promise', 'a careless, foolish mistake', 'a kind of sweet fruit'], a: 2 },
+      { q: 'What had really happened to Frank before he arrived late at Donwell?', c: ['He had met Jane on the road and quarreled with her.', 'He had been surrounded by a band of wanderers.', 'He had ridden to London for a haircut.', 'He had fallen ill from the heat at home.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, when Harriet was left alone at the ball, Mr. Knightley asked her to dance.'],
       ['해설', 'The next morning, Harriet came into Hartfield leaning on Frank’s arm.'],
@@ -295,6 +323,10 @@ export default {
       'Why did one joke from Emma hurt Miss Bates so deeply?',
       'Mr. Knightley scolded Emma because he cared about her. What kind of person does that make him?',
       'How might a joke from a powerful person sound different to someone weaker?',
+    ],
+    quiz: [
+      { q: 'At Box Hill, Frank ‘flattered’ Emma too much. What does ‘flattered’ mean?', c: ['teased in a cruel way', 'ignored on purpose', 'praised too much, often insincerely', 'warned about danger'], a: 2 },
+      { q: 'What did Emma’s joke at Box Hill suggest about Miss Bates?', c: ['She is too poor to join them.', 'She never understands riddles.', 'She is too old for picnics.', 'She talks too much.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Harriet said she loved someone new, and Emma believed it was Frank.'],
@@ -337,6 +369,10 @@ export default {
       'When Harriet named Mr. Knightley, how did all of Emma’s past mistakes connect?',
       'Where do you think the line is between keeping a secret and deceiving people?',
     ],
+    quiz: [
+      { q: 'Emma said Frank and Jane had been ‘deceiving’ everyone. What does ‘deceiving’ mean?', c: ['helping people in trouble', 'praising people kindly', 'making people believe something false', 'visiting people often'], a: 2 },
+      { q: 'Why had Frank and Jane hidden their engagement?', c: ['Colonel Campbell had forbidden it.', 'Mr. Knightley disliked Frank.', 'Jane was promised to Mr. Dixon.', 'His aunt would have objected.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Emma mocked Miss Bates at Box Hill, and Mr. Knightley scolded her.'],
       ['해설', 'The next morning, Emma knocked on the door of Miss Bates’s small rooms.'],
@@ -377,6 +413,10 @@ export default {
       'What was the biggest lesson Emma learned by the end of this long story?',
       'Mr. Knightley said he only ever scolded her. How does his confession change how we see their quarrels?',
       'What mistakes can come from believing that we know other people well?',
+    ],
+    quiz: [
+      { q: 'Mrs. Elton called the wedding ‘shabby.’ What does ‘shabby’ mean?', c: ['grand and costly', 'poor and plain-looking', 'noisy and crowded', 'secret and hidden'], a: 1 },
+      { q: 'Why had Mr. Knightley gone away to London?', c: ['He had to buy a ring for Harriet.', 'He wanted to sell Donwell Abbey.', 'He believed Emma loved Frank and was in pain.', 'He was chasing the turkey thieves.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Frank and Jane’s secret engagement came out, and Emma discovered her own love.'],

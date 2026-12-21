@@ -10,6 +10,10 @@ export default {
       'What attitude do the bamboo grove after the wind and the pond without a shadow show?',
       'Online, it is easy to expose small faults. How could the three things not to do help there?',
     ],
+    quiz: [
+      { q: '“Wind passes through a thin bamboo grove.” What is a ‘grove’?', c: ['a deep pond', 'a narrow path', 'a strong wind', 'a small group of trees'], a: 3 },
+      { q: 'According to the book, what happens if you demand perfect cleanness?', c: ['People will not stay near you.', 'You become rich and famous.', 'Fish gather around you.', 'You live longer than others.'], a: 0 },
+    ],
     lines: [
       ['해설', 'The Caigentan is a collection of short sayings by Hong Zicheng, from the late Ming dynasty in China.'],
       ['해설', 'We know his formal name was Hong Yingming, but almost nothing else about his life.'],
@@ -49,6 +53,10 @@ export default {
       'Why did Pascal think human dignity lies in thought rather than strength?',
       'What two sides of human beings does the image of a weak but thinking reed show?',
       'Many people find it hard to sit quietly alone. How would you like to spend that time?',
+    ],
+    quiz: [
+      { q: '“Editions arrange the fragments in different orders.” What are ‘fragments’?', c: ['long finished chapters', 'small broken-off pieces', 'famous paintings', 'religious songs'], a: 1 },
+      { q: 'Why did Pascal see human beings as more noble than the universe?', c: ['We know we die, but the universe knows nothing.', 'We are stronger than the universe.', 'We can live without air or water.', 'We built a calculating machine.'], a: 0 },
     ],
     lines: [
       ['해설', 'Blaise Pascal was a French mathematician, physicist, and thinker of the seventeenth century.'],
@@ -90,6 +98,10 @@ export default {
       'What does the scene of getting lost in the forest show about teachers and learners?',
       'What lesson from your own experience has stayed with you longest, and how is it different from textbook study?',
     ],
+    quiz: [
+      { q: '“Rousseau suggested carpentry.” What is ‘carpentry’?', c: ['making things out of wood', 'growing food on a farm', 'sewing clothes', 'painting pictures'], a: 0 },
+      { q: 'Why did the tutor not fix the broken window right away?', c: ['He had no money for glass.', 'The weather was warm.', 'So Emile would feel the results himself.', 'Emile wanted to fix it alone.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In 1762, Jean-Jacques Rousseau published Emile, a book about education.'],
       ['해설', 'He shared his ideas through a story about a tutor raising an imaginary boy named Emile.'],
@@ -128,6 +140,10 @@ export default {
       'Why did Descartes want to start by doubting everything once?',
       'What does the image of the lost traveler in the forest say about doubt and decision?',
       'With so much information around us, which of Descartes’s four rules seems most useful today?',
+    ],
+    quiz: [
+      { q: '“Dreams can feel as vivid as waking life.” What does ‘vivid’ mean?', c: ['quiet and calm', 'clear and lifelike', 'short and quick', 'dull and faint'], a: 1 },
+      { q: 'According to Descartes’s rule for daily life, what should a lost traveler do?', c: ['Stay in one place and wait.', 'Follow the shadows back home.', 'Climb a tree to look around.', 'Walk straight in one direction.'], a: 3 },
     ],
     lines: [
       ['해설', 'In 1637, René Descartes published the Discourse on Method in Leiden, in the Netherlands.'],
@@ -170,6 +186,10 @@ export default {
       'What does comparing people to growing trees, not machines, emphasize?',
       'Between free speech and harm to others, where should our society draw the line?',
     ],
+    quiz: [
+      { q: '“Encouraging individuality also helps society.” What is ‘individuality’?', c: ['following the rules of a group', 'what makes a person different from others', 'living alone far from town', 'a law made by the government'], a: 1 },
+      { q: 'What was one of Mill’s reasons for not silencing even one person’s opinion?', c: ['That opinion might actually be true.', 'That person might be a ruler.', 'Most people already agree with it.', 'Silence is bad for health.'], a: 0 },
+    ],
     lines: [
       ['해설', 'In 1859, the English philosopher John Stuart Mill published On Liberty.'],
       ['해설', 'In the opening pages, he said he had shaped its ideas with his late wife, Harriet Taylor.'],
@@ -208,6 +228,10 @@ export default {
       'Why did Thoreau look for real life by keeping only what he needed?',
       'What does Thoreau measuring the pond himself show about how he faced the world?',
       'In a society that always wants more, what would you like to cut back on?',
+    ],
+    quiz: [
+      { q: 'His cabin had three chairs, one for solitude. What does ‘solitude’ mean?', c: ['a large party', 'hard work', 'being alone', 'deep sleep'], a: 2 },
+      { q: 'Why did Thoreau spend a night in jail?', c: ['He refused a tax that he believed supported slavery and war.', 'He built his cabin on land he did not own.', 'He cut holes in the ice of the pond.', 'He would not leave the woods when asked.'], a: 0 },
     ],
     lines: [
       ['해설', 'On July 4, 1845, Henry David Thoreau moved into a small cabin by Walden Pond.'],
@@ -248,6 +272,10 @@ export default {
       'What is Emerson criticizing when he says we built coaches but lost the use of our feet?',
       'When your opinion differs from others, how can you both protect it and improve it?',
     ],
+    quiz: [
+      { q: 'Emerson was a friend and mentor to Thoreau. What is a ‘mentor’?', c: ['a rival who competes with you', 'a person who rents out land', 'a stranger met on a trip', 'a wise guide who teaches and advises'], a: 3 },
+      { q: 'What did Emerson say happens when we travel far to escape ourselves?', c: ['We bring ourselves along.', 'We become new people.', 'We forget our old ideas.', 'We lose our way home.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Ralph Waldo Emerson was a nineteenth-century American thinker and poet.'],
       ['해설', 'Self-Reliance is an essay from his Essays: First Series, published in 1841.'],
@@ -286,6 +314,10 @@ export default {
       'Why did Darwin begin his argument with pigeons raised by people?',
       'What does Darwin’s choice to raise the problems with his own theory first tell us about him?',
       'When you try to persuade someone, how might looking at their objections first change things?',
+    ],
+    quiz: [
+      { q: '“All of them came from one ancestor, the rock pigeon.” What is an ‘ancestor’?', c: ['a young bird that has just hatched', 'an earlier relative that later ones came from', 'a person who breeds birds', 'a wild enemy of pigeons'], a: 1 },
+      { q: 'How did Darwin answer critics who said fossils rarely show in-between forms?', c: ['He said that all fossils were fake.', 'He showed a fossil for every stage.', 'He compared the rock record to a book with torn pages.', 'He said the earth was very young.'], a: 2 },
     ],
     lines: [
       ['해설', 'In November 1859, Charles Darwin published On the Origin of Species.'],
@@ -328,6 +360,10 @@ export default {
       'What does the peacock moth experiment, changing one condition at a time, show about good experiments?',
       'If you watched one small creature near you for a long time, what would you ask and record?',
     ],
+    quiz: [
+      { q: 'Many scientists then studied pinned specimens. What are ‘specimens’?', c: ['living pets in a garden', 'pictures in a field guide', 'samples collected for study', 'tools for digging'], a: 2 },
+      { q: 'What happened when Fabre led the caterpillars into a ring on a pot?', c: ['They found the food right away.', 'They broke the line and left.', 'They spun a web across the pot.', 'They circled the rim for days.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Jean-Henri Fabre’s Souvenirs Entomologiques came out in ten volumes, from 1879 to 1907.'],
       ['해설', 'Today we focus not on his life, but on how he observed insects and tested his ideas.'],
@@ -367,6 +403,10 @@ export default {
       'Why did Einstein say that even the word simultaneous depends on the observer?',
       'How do thought experiments like the train and lightning, or the pulled box, make hard ideas easier?',
       'Think of a time two people saw the same event differently. How could the idea of a reference frame help?',
+    ],
+    quiz: [
+      { q: '“Someone standing on the embankment.” What is an ‘embankment’?', c: ['a raised bank of earth beside a track', 'a seat inside a train', 'a tall tower for watching', 'a waiting room at a station'], a: 0 },
+      { q: 'What was measured during the total solar eclipse in 1919?', c: ['how fast the moon was moving', 'how hot the sun was', 'how long the eclipse lasted', 'how much starlight bent near the sun'], a: 3 },
     ],
     lines: [
       ['해설', 'In 1916, Albert Einstein wrote a small book explaining relativity to general readers.'],
@@ -409,6 +449,10 @@ export default {
       'What does the image of a great fire inside and only chimney smoke outside say about Vincent?',
       'If you had someone like Theo, or became a Theo for someone, what would that be like?',
     ],
+    quiz: [
+      { q: '“People must think I am just idle.” What does ‘idle’ mean?', c: ['very sick', 'not working or busy', 'very rich', 'angry and loud'], a: 1 },
+      { q: 'Who published Vincent’s letters in 1914?', c: ['Theo himself', 'Vincent’s father', 'Theo’s wife Johanna', 'a gallery in Paris'], a: 2 },
+    ],
     lines: [
       ['해설', 'Vincent van Gogh was a Dutch painter who wrote letters all his life to Theo, his brother four years younger.'],
       ['해설', 'More than eight hundred of his letters survive, and most of them were to Theo.'],
@@ -447,6 +491,10 @@ export default {
       'What feeling do the house and trees on empty paper, and the seal Never Forget Each Other, send?',
       'How would you like to keep relationships that do not depend on power or gain?',
     ],
+    quiz: [
+      { q: 'In one corner is a seal that reads Jangmu Sangmang. What is this ‘seal’?', c: ['a sea animal with flippers', 'a lock on a door', 'a stamp that prints a name or words', 'a small painted tree'], a: 2 },
+      { q: 'According to Chusa, why do people often drift away from their friends?', c: ['They move to faraway islands.', 'They grow too old to write.', 'They disagree about books.', 'They made friends for power and profit.'], a: 3 },
+    ],
     lines: [
       ['해설', 'In 1840, the scholar Kim Jeong-hui, known as Chusa, was exiled to Jeju Island at fifty-five.'],
       ['해설', 'In a village called Daejeong, he had to live in a house closed in by a thorn fence.'],
@@ -483,6 +531,10 @@ export default {
       'Do good feelings and the seven emotions really come from different places? What do you think?',
       'What does Yi Hwang’s careful reply to a scholar twenty-six years younger show?',
       'When you debate someone of a different age or rank, what do you need to argue with respect?',
+    ],
+    quiz: [
+      { q: '“They never belittled each other.” What does ‘belittled’ mean?', c: ['made someone seem small or unimportant', 'praised someone highly', 'wrote long letters to someone', 'met someone in person'], a: 0 },
+      { q: 'What did Gi Dae-seung do after Yi Hwang died in 1570?', c: ['He burned all of their letters.', 'He wrote the inscription for Yi’s gravestone.', 'He moved to Hanyang to teach.', 'He finally agreed with Yi’s view.'], a: 1 },
     ],
     lines: [
       ['해설', 'In 1558, Gi Dae-seung, just past thirty, passed the state exam and visited Yi Hwang in Hanyang.'],

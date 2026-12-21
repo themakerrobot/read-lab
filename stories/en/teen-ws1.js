@@ -9,6 +9,10 @@ export default {
       'A realistic story ends as a ghost story. What effect does this ending have?',
       'In our society, how can the voices of unnoticed people like Akaky be heard?',
     ],
+    quiz: [
+      { q: '“Young clerks teased him.” What does ‘teased’ mean?', c: ['helped kindly', 'paid money to', 'made fun of', 'worked beside'], a: 2 },
+      { q: 'How did the important official change after the ghost took his coat?', c: ['He no longer shouted at people below him.', 'He gave all his coats to the poor.', 'He went to work for a tailor.', 'He moved away from St. Petersburg.'], a: 0 },
+    ],
     lines: [
       ['해설', 'In an office in St. Petersburg, there was a low-ranking clerk named Akaky Akakievich.'],
       ['해설', 'His job was copying documents. He enjoyed copying each letter, all by himself.'],
@@ -51,6 +55,10 @@ export default {
       'The hermit let the king find the answer through experience, not words. Why is that convincing?',
       'Why is it hard to care for the person beside us, instead of big plans for the future?',
     ],
+    quiz: [
+      { q: '“Then, exhausted, the king fell asleep on the doorstep.” What does ‘exhausted’ mean?', c: ['very angry', 'very hungry', 'very afraid', 'very tired'], a: 3 },
+      { q: 'According to the hermit, what is the only important time?', c: ['now', 'tomorrow morning', 'a time of war', 'when the sun sets'], a: 0 },
+    ],
     lines: [
       ['해설', 'A king once thought, if I know three things, I will never fail in anything.'],
       ['해설', 'When is the right time to act? Who is the most important person? What is the most important thing to do?'],
@@ -91,6 +99,10 @@ export default {
       'After twenty-six years of unfair suffering, what gave Aksionov the strength to forgive Makar?',
       'How does Aksionov’s silence lead the real murderer to kneel down by himself?',
       'When we are treated unfairly, how can forgiveness and justice both be kept?',
+    ],
+    quiz: [
+      { q: '“He stopped making appeals.” What are ‘appeals’ here?', c: ['prayers sung in church', 'boots made for sale', 'requests to have a decision changed', 'letters to his children'], a: 2 },
+      { q: 'Why did Aksionov’s wife try to stop him from going to the fair?', c: ['She dreamed that his hair turned white.', 'She was very sick at home.', 'She feared robbers on the road.', 'She wanted him at a party.'], a: 0 },
     ],
     lines: [
       ['해설', 'In Vladimir lived a young merchant, Ivan Dmitrich Aksionov. He was a cheerful man who loved to sing.'],
@@ -134,6 +146,10 @@ export default {
       'The letter and Vanka’s memories take turns in the story. What feelings does this create?',
       'If there are still places where children must work without protection, what is needed today?',
     ],
+    quiz: [
+      { q: '“He smoothed a crumpled sheet of paper.” What does ‘crumpled’ mean?', c: ['brand new', 'pressed into wrinkles', 'torn in half', 'wet with ink'], a: 1 },
+      { q: 'Who taught Vanka to read and count?', c: ['his grandfather', 'the shoemaker', 'the workers', 'Miss Olga'], a: 3 },
+    ],
     lines: [
       ['해설', 'Nine-year-old Vanka Zhukov had been learning the trade at a shoemaker’s house in Moscow for three months.'],
       ['해설', 'On Christmas Eve, while his masters were at church, Vanka secretly took out an inkpot and a pen.'],
@@ -175,6 +191,10 @@ export default {
       'What does the ending, where Iona finally tells his sorrow to his horse, tell us?',
       'How do the passengers’ short, careless replies make Iona’s loneliness clearer?',
       'When someone begins to share a sad story, how carefully do we really listen?',
+    ],
+    quiz: [
+      { q: '“Iona felt his grief return.” What is ‘grief’?', c: ['great hunger', 'sudden anger', 'deep sadness', 'bitter cold'], a: 2 },
+      { q: 'What was Iona searching for among the people passing by?', c: ['money to buy oats', 'a ride back home', 'a warm place to sleep', 'someone who would listen to him'], a: 3 },
     ],
     lines: [
       ['해설', 'It was evening. Big, wet snowflakes circled slowly around the street lamps.'],
@@ -218,6 +238,10 @@ export default {
       'How do Belikov’s favorite phrase and his face in the coffin reveal his character?',
       'Where today do we see people who shut themselves in because they fear rules and others’ eyes?',
     ],
+    quiz: [
+      { q: '“Even on sunny days, he wore galoshes.” What are ‘galoshes’?', c: ['rubber shoes worn over other shoes', 'thick wool gloves', 'dark glasses', 'a padded hat'], a: 0 },
+      { q: 'What happened just after Belikov tumbled down the stairs?', c: ['Kovalenko helped him up.', 'Varenka came in and laughed.', 'The principal arrived.', 'Ivan carried him home.'], a: 1 },
+    ],
     lines: [
       ['해설', 'After a late hunt, two men spent the night in a village barn. They were Burkin, a teacher, and Ivan, a vet.'],
       ['해설', 'Unable to sleep, Burkin began talking about Belikov, a Greek teacher he used to work with.'],
@@ -258,6 +282,10 @@ export default {
       'Olenka could only live by loving someone. How do you see her life?',
       'Each time her husband changes, so do Olenka’s opinions. What humor and sadness does this bring?',
       'To have your own thoughts and stand alone, what does a person need, and what does society need?',
+    ],
+    quiz: [
+      { q: '“This time her lodger was Smirnin.” What is a ‘lodger’?', c: ['a doctor for animals', 'a person who rents a room in someone’s house', 'a soldier in a regiment', 'a merchant who sells wood'], a: 1 },
+      { q: 'Why did Smirnin get angry at Olenka?', c: ['She interrupted when he talked with colleagues.', 'She sold the house in the yard.', 'She went to the theater without him.', 'She refused to look after Sasha.'], a: 0 },
     ],
     lines: [
       ['해설', 'Olenka, the daughter of a retired official, was kind and tender-hearted. People called her a darling.'],
@@ -301,6 +329,10 @@ export default {
       'Gerasim cannot speak. Through what actions and scenes do we understand his heart?',
       'What does a society take away when one person can decide another person’s life?',
     ],
+    quiz: [
+      { q: '“When Gerasim saw Tatiana staggering, he gave her up.” What does ‘staggering’ mean?', c: ['singing loudly', 'walking unsteadily', 'crying quietly', 'running fast'], a: 1 },
+      { q: 'Where did Gerasim walk that night, carrying one bundle?', c: ['toward his home village', 'to the lady’s room', 'to Tatiana’s house', 'to the eating house'], a: 0 },
+    ],
     lines: [
       ['해설', 'In a mansion in Moscow lived a stubborn old lady with many serf servants.'],
       ['해설', 'The yard keeper Gerasim had been born unable to hear or speak, but he was as strong as a giant.'],
@@ -341,6 +373,10 @@ export default {
       'What do Samson’s grief and Dunya crying at his grave tell us?',
       'What do the prodigal son pictures mean in this story, and how is the ending different from that parable?',
       'How do class and poverty still block people’s choices today?',
+    ],
+    quiz: [
+      { q: '“The officer’s illness was fake.” What does ‘fake’ mean?', c: ['very serious', 'easy to catch', 'not real', 'long-lasting'], a: 2 },
+      { q: 'How did Dunya leave the post station?', c: ['She rode away in Minsky’s carriage.', 'She walked all the way to St. Petersburg.', 'She went to church with her father.', 'She took a coach with a nurse.'], a: 0 },
     ],
     lines: [
       ['해설', 'When I was young, I traveled all over Russia as a government official, stopping at post stations.'],

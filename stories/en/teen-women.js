@@ -9,6 +9,10 @@ export default {
       'How does the sisters’ first conversation, full of complaints, show each girl’s personality?',
       'How is sharing when you have little different from sharing when you have plenty?',
     ],
+    quiz: [
+      { q: 'The back of Jo’s dress was ‘scorched’. What does ‘scorched’ mean?', c: ['torn into pieces', 'washed and ironed', 'covered with lace', 'burned a little on the surface'], a: 3 },
+      { q: 'Why did Mr. Laurence send ice cream, cake, and flowers?', c: ['It was Jo’s birthday that day.', 'He had heard about the sisters’ breakfast gift.', 'Laurie asked him to say sorry.', 'Mother had invited him to dinner.'], a: 1 },
+    ],
     lines: [
       ['해설', 'In the early 1860s, America was split into North and South, fighting the Civil War.'],
       ['해설', 'In a small northern town, Mr. March was away from home, serving as a chaplain in the Union army.'],
@@ -50,6 +54,10 @@ export default {
       'Marmee admitted that she fights her own anger every day. How did this give Jo strength?',
       'What do you need first to grow close again to someone who made you very angry?',
     ],
+    quiz: [
+      { q: 'Jo talked to herself about a ‘portrait’ in the library. What is a ‘portrait’?', c: ['a large window', 'a shelf of books', 'a painting of a person', 'a piano song'], a: 2 },
+      { q: 'Why was Amy in danger on the river?', c: ['Laurie pushed her by mistake.', 'Jo did not tell her the ice was thin.', 'She went skating in the dark.', 'Her skates were broken.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, the sisters gave their breakfast to a neighbor, and Jo met Laurie at a party.'],
       ['해설', 'One snowy day, while shoveling the path, Jo saw Laurie sitting at a window of the Laurence house.'],
@@ -90,6 +98,10 @@ export default {
       'How was the happiness Marmee wanted for her daughters different from the happiness the Moffats talked about?',
       'What does the week of doing nothing, which ended in a mess, teach the sisters?',
       'What is your own castle in the air, and does it come from other people’s eyes or from your own heart?',
+    ],
+    quiz: [
+      { q: 'Meg’s old clothes looked ‘shabbier’ every day. What does ‘shabbier’ mean?', c: ['more expensive', 'brighter in color', 'more worn out and poor-looking', 'newer and cleaner'], a: 2 },
+      { q: 'What did Meg overhear Mrs. Moffat say?', c: ['Mrs. March wanted a daughter to marry Laurie.', 'Meg’s dress was the prettiest at the party.', 'Laurie was going away to college.', 'Mr. Brooke was in love with Meg.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Beth got a piano from Mr. Laurence, and Jo and Amy made peace.'],
@@ -133,6 +145,10 @@ export default {
       'Jo cried secretly at night after cutting her hair. What kind of person does this show her to be?',
       'If something serious happened to your family, how could you help?',
     ],
+    quiz: [
+      { q: 'A ‘telegram’ arrived from Washington. What is a ‘telegram’?', c: ['a short message sent by wire', 'a long handwritten letter', 'a train ticket', 'a doctor’s report'], a: 0 },
+      { q: 'Why was Amy sent to stay with Aunt March?', c: ['She refused to help at home.', 'Aunt March was very ill.', 'She wanted to learn to sew.', 'She had never had scarlet fever.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Meg learned the cost of vanity, and the sisters shared their dreams.'],
       ['해설', 'In autumn, Jo secretly left a short story at a newspaper office in town.'],
@@ -174,6 +190,10 @@ export default {
       'What does Laurie’s fake love letter prank show about the kind of person he still was?',
       'When your family disagrees with your heart, what would you use to make your choice?',
     ],
+    quiz: [
+      { q: 'The love letter turned out to be a ‘fake’. What is a ‘fake’?', c: ['something very old and torn', 'something written in secret code', 'something not real, made to trick people', 'something sent from far away'], a: 2 },
+      { q: 'What did Aunt March threaten if Meg married Mr. Brooke?', c: ['Meg could never come home again.', 'Mr. Brooke would lose his job.', 'Father would be sent back to the war.', 'Meg would not get a penny of her money.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Jo sold her hair, and Beth became dangerously ill with scarlet fever.'],
       ['해설', 'Just after midnight, Beth’s rough breathing grew quiet, and sweat appeared on her forehead.'],
@@ -213,6 +233,10 @@ export default {
       'What can we learn about marriage from the way Meg and John got past their first fight?',
       'Amy kept smiling at her lunch party even though almost no guests came. What kind of person does she seem?',
       'How does the wish to spend like other people show up today?',
+    ],
+    quiz: [
+      { q: 'Jo ‘revised’ her novel and published it. What does ‘revised’ mean?', c: ['burned in the stove', 'sold to a friend', 'copied by hand', 'changed and improved'], a: 3 },
+      { q: 'What did Jo do with the hundred dollars she won?', c: ['She bought herself a new dress.', 'She paid for Amy’s art lunch.', 'She sent Mother and Beth to the seaside.', 'She gave it to Meg for her house.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Father came home, and Meg got engaged to Mr. Brooke despite Aunt March.'],
@@ -254,6 +278,10 @@ export default {
       'What does the scene of Jo secretly mending his socks show about Jo and Professor Bhaer?',
       'Where do we see people judging others first by their looks or background today?',
     ],
+    quiz: [
+      { q: 'Jo secretly ‘mended’ the professor’s socks. What does ‘mended’ mean?', c: ['washed carefully', 'threw away', 'sold for money', 'fixed something torn'], a: 3 },
+      { q: 'Why did Jo decide to go to New York?', c: ['To study painting like Amy', 'To look for Professor Bhaer', 'To get away from Laurie for a while', 'To sell stories to a newspaper'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Meg married and had twins, and Jo won her first prize for writing.'],
       ['해설', 'One day, Amy took Jo out to pay formal calls on the neighborhood ladies.'],
@@ -293,6 +321,10 @@ export default {
       'How is Jo burning her own stories different from Amy burning Jo’s book in Part 2?',
       'How do Beth’s calm words about her illness make us remember her?',
       'When you must turn down a friend’s confession of love, how can you be both honest and kind?',
+    ],
+    quiz: [
+      { q: 'Jo sold ‘thrilling’ stories to a weekly paper. What does ‘thrilling’ mean?', c: ['very boring', 'very exciting', 'very sad', 'very short'], a: 1 },
+      { q: 'What was Beth’s real secret, as Jo finally understood?', c: ['She knew she would not get better.', 'She was in love with Laurie.', 'She wanted to go to Europe.', 'She was secretly writing a book.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Amy left for Europe, and Jo met Professor Bhaer in New York.'],
@@ -334,6 +366,10 @@ export default {
       'Beth’s death is told in a short, quiet way. What feeling does this leave?',
       'What does it mean to choose a partner for who they are, not for what they have?',
     ],
+    quiz: [
+      { q: 'Amy and Laurie shared their ‘grief’ for Beth. What is ‘grief’?', c: ['great joy', 'deep sadness after a loss', 'sudden anger', 'quiet boredom'], a: 1 },
+      { q: 'What did Beth drop from her window?', c: ['mittens she knitted for schoolchildren', 'letters for Laurie', 'flowers for her mother', 'bread for the birds'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Jo turned down Laurie’s proposal, and Beth said she would not get well.'],
       ['해설', 'Around Christmas, on a promenade in Nice, France, Amy ran into Laurie.'],
@@ -373,6 +409,10 @@ export default {
       'How were the sisters’ childhood dreams and the lives they really lived alike, and how were they different?',
       'If you put the Christmas without presents in Part 1 next to the final apple picking, what do you see?',
       'Like the four sisters Alcott created, how do you want to build your own life?',
+    ],
+    quiz: [
+      { q: 'Jo wrote a story “without any decoration.” What is ‘decoration’?', c: ['a hidden meaning', 'a very long title', 'something added just to look nice', 'a sad ending'], a: 2 },
+      { q: 'Where did Professor Bhaer ask Jo to stay by his side?', c: ['under his umbrella in the rain', 'in the Plumfield orchard', 'at the boarding house in New York', 'in a boat on the lake'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Beth died, and Amy and Laurie got engaged in Europe.'],

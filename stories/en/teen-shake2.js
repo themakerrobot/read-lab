@@ -9,6 +9,10 @@ export default {
       'When you compare quiet Cordelia with her two flattering sisters, what do you notice?',
       'Between pleasant words and honest words, which do I welcome more in my own life?',
     ],
+    quiz: [
+      { q: 'With no ‘dowry’, the Duke of Burgundy took back his offer. What is a ‘dowry’?', c: ['money or land a bride brings when she marries', 'a crown worn by a new queen', 'a letter asking for marriage', 'an army sent to protect a king'], a: 0 },
+      { q: 'Why did Lear become angry with Cordelia?', c: ['She refused to marry the King of France.', 'She asked for the largest share of land.', 'She would not puff up her words of love.', 'She called her sisters liars and thieves.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, Lear, the old king of Britain, decided to set down the burden of the crown.'],
       ['해설', 'He would split his kingdom among his three daughters. The one who loved him most would get the most.'],
@@ -49,6 +53,10 @@ export default {
       'Having lost everything and standing in the storm, what did Lear newly understand?',
       'Gloucester learns the truth only after losing his eyes. What might that mean?',
       'What does the way a society treats old and weak people show about it?',
+    ],
+    quiz: [
+      { q: 'On the wild ‘heath’, Lear shouted into the storm. What is a ‘heath’?', c: ['a stone tower in a castle', 'wild open land with grass and bushes', 'a small hut for farm animals', 'a deep river with strong currents'], a: 1 },
+      { q: 'How did Edmund become the new Earl of Gloucester?', c: ['He won a duel against Edgar.', 'Lear gave him the title before leaving.', 'He married Regan in secret.', 'He betrayed his father to Cornwall.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, King Lear gave his kingdom to the two daughters with sweet words and sent away his honest youngest.'],
@@ -92,6 +100,10 @@ export default {
       'Why did Edgar hide who he was while he guided his blind father?',
       'Can we say there is always time left to clear up misunderstandings in a family?',
     ],
+    quiz: [
+      { q: 'A knight in a helmet ‘challenged’ Edmund. What does ‘challenged’ mean here?', c: ['begged someone for mercy', 'asked someone to fight', 'gave someone a reward', 'warned someone to run away'], a: 1 },
+      { q: 'What did Lear say he and Cordelia would do in prison?', c: ['Plan an escape back to France', 'Write angry letters to Goneril and Regan', 'Talk of the past and ask each other’s forgiveness', 'Pray every day to get his crown back'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Lear wandered in the storm after his daughters drove him out. Gloucester lost his eyes for helping him.'],
       ['해설', 'Gloucester, thrown out of his castle, met Edgar dressed as a beggar. Hiding who he was, Edgar took his father’s hand.'],
@@ -132,6 +144,10 @@ export default {
       'Why could people not easily accept the marriage of Othello and Desdemona?',
       'Which words and actions show that Iago’s outside and inside are different?',
       'How does judging someone by their looks or background still appear today?',
+    ],
+    quiz: [
+      { q: 'The senate held an ‘urgent’ meeting. What does ‘urgent’ mean?', c: ['very long and boring', 'held in secret every year', 'full of music and dancing', 'needing to be dealt with right away'], a: 3 },
+      { q: 'According to Othello, how did he win Desdemona’s heart?', c: ['By using spells and magic drugs', 'By giving her father many gifts', 'By telling her the stories of his life', 'By winning a battle for her city'], a: 2 },
     ],
     lines: [
       ['해설', 'In Venice, the city on the water, there lived a famous general named Othello. He was a brave soldier called the Moor.'],
@@ -174,6 +190,10 @@ export default {
       'Which of Othello’s weak points and old wounds did Iago dig into?',
       'If you have ever doubted someone after hearing only another person’s words, what did you miss?',
     ],
+    quiz: [
+      { q: 'Iago called ‘jealousy’ the green-eyed monster. What is ‘jealousy’?', c: ['fear and anger that a loved one loves another', 'deep thanks for a kind act', 'great pride in winning a war', 'sadness at saying goodbye'], a: 0 },
+      { q: 'What did Iago do with Desdemona’s handkerchief?', c: ['He gave it back to Desdemona.', 'He showed it to Othello at once.', 'He secretly dropped it in Cassio’s room.', 'He threw it into the sea.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Othello married Desdemona, and Iago, who missed the lieutenant’s post, secretly planned revenge.'],
       ['해설', 'The Turkish fleet heading for Cyprus was scattered by a fierce storm. The war ended without a battle.'],
@@ -215,6 +235,10 @@ export default {
       'Is Othello’s tragedy the fault of Iago’s lies, or of Othello’s own doubt?',
       'What courage does Emilia show in the scene where she reveals the truth?',
       'What does our society need so that prejudice and rumor do not destroy a person?',
+    ],
+    quiz: [
+      { q: 'The more Desdemona ‘defended’ Cassio, the angrier Othello grew. What does ‘defended’ mean?', c: ['laughed at someone', 'ran away from someone', 'told lies about someone', 'spoke up to protect someone'], a: 3 },
+      { q: 'Why did Othello believe Cassio was laughing at his wife?', c: ['Cassio told him so to his face.', 'He watched from far away as Cassio joked about Bianca.', 'Emilia whispered it to him at night.', 'Lodovico read it out from a letter.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Iago used a handkerchief to make Othello believe Desdemona and Cassio were close.'],

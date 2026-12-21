@@ -9,6 +9,10 @@ export default {
       'Why do you think the writer put a scientist, a servant, and a harpooner on the same ship?',
       'Where do we see rumors about unknown things making people more afraid today?',
     ],
+    quiz: [
+      { q: 'Ned Land was a ‘harpooner’ from Canada. What is a ‘harpooner’?', c: ['a sailor who steers the ship', 'a scientist who studies fish', 'a servant who packs bags', 'a person who hunts whales with a spear'], a: 3 },
+      { q: 'At first, what did Professor Aronnax write that the creature probably was?', c: ['a giant narwhal', 'a huge shark', 'an iron ship', 'a giant squid'], a: 0 },
+    ],
     lines: [
       ['해설', 'In 1866, strange reports came in from seas all around the world.'],
       ['해설', 'Something bigger and faster than a whale was moving through the sea at night, shining with light.'],
@@ -51,6 +55,10 @@ export default {
       'Aronnax is amazed, while Ned thinks only of escape. What does each of them stand for?',
       'Can you understand someone who chooses to cut all ties with the world? When?',
     ],
+    quiz: [
+      { q: 'The captain’s things carried a Latin ‘motto’. What is a ‘motto’?', c: ['a short saying that shows a belief', 'a map of the deep sea', 'a machine that makes electricity', 'a book in the library'], a: 0 },
+      { q: 'Now that they had seen the ship’s secret, what did Nemo say they could never do again?', c: ['speak French', 'set foot on land', 'read his books', 'eat food from the sea'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, the three men fell into the sea while hunting the monster, and were captured by an iron ship.'],
       ['해설', 'They were locked in a small, dark room. The floor did not move at all.'],
@@ -92,6 +100,10 @@ export default {
       'In the scene of the silent underwater forest, what picture came to your mind most clearly?',
       'What are some examples of new technology that let people go to new places?',
     ],
+    quiz: [
+      { q: 'They carried tanks of ‘compressed’ air. What does ‘compressed’ mean?', c: ['made very hot', 'mixed with water', 'pressed into a smaller space', 'cleaned with salt'], a: 2 },
+      { q: 'What did Nemo show Aronnax near the island of Vanikoro?', c: ['a forest of tall trees on land', 'a city sunk under the sea', 'a secret harbor in a volcano', 'the wrecked ships of La Pérouse'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, the three men began to live on Captain Nemo’s submarine, the Nautilus.'],
       ['해설', 'In November 1867, the captain invited them to hunt in the forests of Crespo Island.'],
@@ -131,6 +143,10 @@ export default {
       'The captain drove the islanders away without hurting them. What does this show about him?',
       'If this event were told by an islander, how would the story change?',
       'Calling strangers savages was common back then. How does that way of seeing remain today?',
+    ],
+    quiz: [
+      { q: 'The captain stared at the ‘horizon’ through his telescope. What is the ‘horizon’?', c: ['the deepest part of the sea', 'the top of a ship’s mast', 'the line where the sky meets the sea', 'the edge of a coral reef'], a: 2 },
+      { q: 'According to Nemo, how would the Nautilus get off the reef?', c: ['The full moon’s high tide would lift it.', 'The crew would push it with poles.', 'The islanders would pull it free.', 'Its guns would break the reef.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, the captain showed them the wrecked ships of La Pérouse under the sea.'],
@@ -172,6 +188,10 @@ export default {
       'What does it suggest about his past when the captain says he belongs to that oppressed country?',
       'How well are people who do dangerous work protected today?',
     ],
+    quiz: [
+      { q: '“Neither sharks nor men can disturb it.” What does ‘disturb’ mean?', c: ['find the way to', 'build something on', 'count the number of', 'break the peace and quiet of'], a: 3 },
+      { q: 'Why did the crew go down to the coral forest in diving suits?', c: ['to hunt sea otters for food', 'to bury their friend who had died', 'to collect pearls from oysters', 'to fix the ship’s propeller'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, the three men were locked up and put to sleep because the captain was hiding something.'],
       ['네모', 'Professor, I hear you are also a doctor. Would you look at one of my wounded men?'],
@@ -211,6 +231,10 @@ export default {
       'The captain sends treasure from the sea floor to oppressed people. Is he an avenger or a savior?',
       'How does the writer build tension when the escape fails right before their eyes?',
       'Who do you think treasure lying at the bottom of the sea belongs to?',
+    ],
+    quiz: [
+      { q: '“A strong current carried it into the Mediterranean.” What is a ‘current’ here?', c: ['a strong flow of water', 'a loud electric sound', 'a dark underwater cave', 'a large school of fish'], a: 0 },
+      { q: 'How did Nemo know there was a tunnel between the Red Sea and the Mediterranean?', c: ['He read about it in an old book.', 'A diver from Greece told him.', 'He saw the same fish living in both seas.', 'He found it on La Pérouse’s map.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, the captain saved a pearl diver of Ceylon from a shark.'],
@@ -252,6 +276,10 @@ export default {
       'This scene shows a legendary city as if it were real. What joy does that give readers?',
       'How can we tell the difference between a story without proof and a scientific fact?',
     ],
+    quiz: [
+      { q: 'Atlantis was a land in ‘legend’. What is a ‘legend’?', c: ['a map drawn by sailors', 'a record kept on a ship', 'an old story that may not be true', 'a law made by a king'], a: 2 },
+      { q: 'Where did Nemo say he planned to go next?', c: ['to the South Pole', 'to the coast of Spain', 'back to Atlantis', 'to the North Pole'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, the captain said he used the treasure of Vigo Bay to help oppressed people.'],
       ['해설', 'At midnight, the captain and Aronnax put on diving suits and stepped onto the floor of the Atlantic.'],
@@ -291,6 +319,10 @@ export default {
       'What does it mean that the captain planted his own flag at the South Pole, not a country’s flag?',
       'What mood does the scene of waiting for the sun to sit half on the horizon create?',
       'What value is there in being the first to go where no one has gone before?',
+    ],
+    quiz: [
+      { q: 'There was a loud crash, and the ship ‘tilted’ hard. What does ‘tilted’ mean?', c: ['moved very fast', 'leaned to one side', 'sank to the bottom', 'stopped and grew quiet'], a: 1 },
+      { q: 'What trapped the Nautilus on its way back north?', c: ['A giant squid wrapped around it.', 'A warship fired at it.', 'A huge iceberg turned over and hit it.', 'A whirlpool pulled it down.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, the captain showed Aronnax Atlantis under the sea, then turned the ship toward the South Pole.'],
@@ -332,6 +364,10 @@ export default {
       'The crewman taken by the squid cried out in French. What might this suggest?',
       'How can the strength to help each other in a crisis grow out of our everyday relationships?',
     ],
+    quiz: [
+      { q: 'A squid wrapped itself around the ‘propeller’. What is a ‘propeller’?', c: ['the spinning blades that move a ship', 'the glass window of a ship', 'the long arm of a squid', 'the tank that holds air'], a: 0 },
+      { q: 'How did Ned save Captain Nemo’s life?', c: ['He gave him the last air tank.', 'He pulled him out of a whirlpool.', 'He drove off a squid with his harpoon.', 'He broke the ice above him.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, after visiting the South Pole, the Nautilus became trapped in the ice.'],
       ['네모', 'The thinnest ice is below us. Everyone, take turns breaking it.'],
@@ -371,6 +407,10 @@ export default {
       'How far can we accept the captain’s belief that his revenge is for justice?',
       'The ending never reveals the captain’s name or country. What feeling does that leave?',
       'What are some examples of science and technology that can both help and harm people?',
+    ],
+    quiz: [
+      { q: '“I am the oppressed, and they are the oppressors.” What are ‘oppressors’?', c: ['people who are poor and weak', 'sailors lost at sea', 'people who rule others cruelly and unfairly', 'scientists who study the sea'], a: 2 },
+      { q: 'Where did Aronnax wake up after the whirlpool?', c: ['in a fisherman’s hut in the Lofoten Islands', 'in his room on the Nautilus', 'in a hospital in Paris', 'on a warship in the Atlantic'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, the captain lost one of his men in a fight with giant squid.'],

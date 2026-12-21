@@ -10,6 +10,10 @@ export default {
       'He came back dusty, pale, and limping. What questions does that picture raise?',
       'Why do people often doubt a new idea the first time they hear it?',
     ],
+    quiz: [
+      { q: 'In the middle of dinner, the Time Traveller ‘staggered’ in. What does ‘staggered’ mean?', c: ['ran in happily', 'crept in quietly', 'marched in proudly', 'walked unsteadily, almost falling'], a: 3 },
+      { q: 'What happened when the Psychologist pushed the lever on the model?', c: ['The model burst into flames.', 'The model grew faint and vanished.', 'The candles went out completely.', 'The model rolled off the table.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Near the end of the nineteenth century, a scientist lived in Richmond, just outside London.'],
       ['해설', 'His friends did not use his name. They simply called him the Time Traveller.'],
@@ -50,6 +54,10 @@ export default {
       'The world of the Eloi seemed free of worry. Why couldn’t the Traveller feel truly happy there?',
       'How did you feel when days and nights blinked past and buildings rose and fell?',
       'If a world came where nobody had to struggle for anything, would people be happier?',
+    ],
+    quiz: [
+      { q: 'The sphinx’s worn face seemed to ‘sneer’ at him. What does ‘sneer’ mean?', c: ['smile in a mocking, unkind way', 'cry in sorrow', 'sing a cheerful song', 'bow politely'], a: 0 },
+      { q: 'Where did the drag marks on the grass lead?', c: ['To the great grey stone hall.', 'To a ruined palace on the hill.', 'To a deep well in the field.', 'To the pedestal of the sphinx.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, the Time Traveller came home covered in dirt and began his amazing story.'],
@@ -93,6 +101,10 @@ export default {
       'He alone saved Weena when nobody else helped. What does this show about him?',
       'What problems might arise in a society where the rich and the workers grow very far apart?',
     ],
+    quiz: [
+      { q: 'When he struck a match, the Morlocks were ‘dazzled.’ What does ‘dazzled’ mean?', c: ['blinded for a moment by bright light', 'made very angry', 'filled with deep sadness', 'made very sleepy'], a: 0 },
+      { q: 'According to the Traveller, how did humans split into the Eloi and the Morlocks?', c: ['A great war divided the land in two.', 'The Morlocks came from another planet.', 'The rich stayed above, and workers were pushed below.', 'The Eloi chose to live in the trees.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, the Traveller reached the far future, but he lost his Time Machine.'],
       ['해설', 'He calmed himself. Before getting angry, he needed to understand this world.'],
@@ -135,6 +147,10 @@ export default {
       'How are the Traveller’s feelings shown when he loses Weena in the fire?',
       'What might the books and records we leave today mean to people in the far future?',
     ],
+    quiz: [
+      { q: 'In the dark, he ‘fumbled’ the levers into place. What does ‘fumbled’ mean?', c: ['threw away angrily', 'polished carefully', 'handled clumsily and with difficulty', 'broke into pieces'], a: 2 },
+      { q: 'How did the great fire in the forest start?', c: ['Lightning struck the trees in a storm.', 'The Morlocks set the forest alight.', 'Weena dropped a burning lump of camphor.', 'The Traveller’s first fire spread into the dry forest.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, the Traveller saw the Morlocks underground and learned the secret of the two races.'],
       ['해설', 'To face the Morlocks, he needed weapons and fire. Only a few matches were left.'],
@@ -175,6 +191,10 @@ export default {
       'What does the lonely beach under a dying sun say about the future of humanity?',
       'What do the two white flowers mean at the end of the story?',
       'However far science advances, what feelings should people never lose?',
+    ],
+    quiz: [
+      { q: 'A huge red sun hung ‘motionless’ above the horizon. What does ‘motionless’ mean?', c: ['moving very fast', 'shining brightly', 'changing color', 'not moving at all'], a: 3 },
+      { q: 'Why was the machine standing in the opposite corner of the workshop?', c: ['Weena had pushed it there.', 'The Morlocks had moved it.', 'The Editor had hidden it.', 'It had crashed into the wall.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, the Traveller lost Weena and escaped the Morlocks’ trap on his machine.'],
@@ -219,6 +239,10 @@ export default {
       'Bandages, blue glasses, and a shiny pink nose. What mood does this picture of the stranger create?',
       'How should we treat someone who looks different from everyone else?',
     ],
+    quiz: [
+      { q: 'He held a napkin over his mouth, so his voice came out ‘muffled.’ What does ‘muffled’ mean?', c: ['loud and sharp', 'quiet and unclear, as if covered', 'high and squeaky', 'clear and cheerful'], a: 1 },
+      { q: 'Why did Mrs. Hall put up with the strange guest?', c: ['He always paid on time.', 'He was her nephew.', 'He fixed the inn’s clock.', 'He promised to leave by spring.'], a: 0 },
+    ],
     lines: [
       ['해설', 'It was early February, a winter day of biting wind and swirling snow.'],
       ['해설', 'A stranger walked from the railway station into Iping, a small village in southern England.'],
@@ -259,6 +283,10 @@ export default {
       'When the stranger unwrapped his bandages, why were the villagers so terrified?',
       'Like the flying chair, which scene showing something invisible struck you most?',
       'If nobody could see you, would you become more honest or less honest?',
+    ],
+    quiz: [
+      { q: 'Mrs. Hall cried that her furniture was ‘haunted.’ What does ‘haunted’ mean?', c: ['covered in thick dust', 'visited by a ghost or spirit', 'broken into pieces', 'sold to a stranger'], a: 1 },
+      { q: 'What did the stranger do when Constable Jaffers tried to seize him?', c: ['He threw off his clothes one by one.', 'He jumped out of the window.', 'He hit Jaffers with a chair.', 'He paid his bill and left quietly.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, a bandaged stranger stayed at the inn in Iping and did suspicious experiments.'],
@@ -301,6 +329,10 @@ export default {
       'How do Marvel’s frightened words and actions add both humour and tension to the story?',
       'When a strong person bullies a weak one into working, what can the people around them do?',
     ],
+    quiz: [
+      { q: 'Thomas Marvel was a ‘tramp’ sitting by the road. What does ‘tramp’ mean?', c: ['a rich landowner', 'a village policeman', 'a famous scientist', 'a person with no home who wanders about'], a: 3 },
+      { q: 'What did the invisible man send Marvel to take from the inn?', c: ['A bag of coins and a revolver.', 'Three notebooks and a bundle of clothes.', 'A new pair of boots.', 'Bottles of chemicals and a lamp.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, the stranger revealed his invisible body and fled from Iping.'],
       ['해설', 'Outside the village, a tramp named Thomas Marvel sat by the road, trying on old boots.'],
@@ -342,6 +374,10 @@ export default {
       'Griffin tells his story without caring about others’ pain. What does his tone reveal about him?',
       'Why does the person who uses a great discovery carry a greater responsibility?',
     ],
+    quiz: [
+      { q: 'Griffin took the drug and ‘endured’ a night that felt like burning. What does ‘endured’ mean?', c: ['quickly forgot', 'happily enjoyed', 'carefully avoided', 'suffered through something painful'], a: 3 },
+      { q: 'What part of the white cat stayed visible after the test?', c: ['A thin shining layer at the back of its eyes.', 'Its long white tail.', 'Its sharp claws and teeth.', 'The tip of its pink nose.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Griffin the invisible man hid in the house of his old friend, Dr. Kemp.'],
       ['해설', 'The next morning, Griffin began to tell Kemp what had happened.'],
@@ -382,6 +418,10 @@ export default {
       'Why could Griffin’s reign of terror never succeed?',
       'At the end, Griffin’s body slowly becomes visible. What feeling does that scene leave?',
       'If others cannot see us, are we free from responsibility?',
+    ],
+    quiz: [
+      { q: 'Griffin wrote, “Today the reign of terror begins.” What does ‘reign’ mean?', c: ['a heavy rainstorm', 'a long journey', 'a period of rule or power', 'a secret meeting'], a: 2 },
+      { q: 'What did Marvel do with the three notebooks years later?', c: ['He sold them to Dr. Kemp.', 'He burned them in the fire.', 'He gave them to Colonel Adye.', 'He secretly opened them at night but could not read them.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Griffin told Kemp how he had become invisible.'],
@@ -425,6 +465,10 @@ export default {
       'In the scene where the Martian first comes out of the cylinder, which description felt most vivid?',
       'If we met a completely unknown being for the first time, how should we approach it?',
     ],
+    quiz: [
+      { q: 'The Martian’s round body ‘glistened’ like wet leather. What does ‘glistened’ mean?', c: ['made a loud noise', 'grew very cold', 'crumbled into dust', 'shone with a wet, bright look'], a: 3 },
+      { q: 'How did the idea of life on Mars spread widely?', c: ['The word canali was translated as canals.', 'A Martian visited London in 1877.', 'Ogilvy wrote a famous novel about it.', 'Newspapers printed long stories about the flames.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Near the end of the nineteenth century, people took it for granted that humans ruled the Earth.'],
       ['해설', 'Meanwhile, on Mars, beings seeking a new home away from their aging planet were watching Earth.'],
@@ -463,6 +507,10 @@ export default {
       'Why did the attempt to talk to the Martians with a white flag fail?',
       'What kind of fear does the first sight of the tripod in the lightning create?',
       'When danger strikes, what would you want to protect first?',
+    ],
+    quiz: [
+      { q: 'A man in uniform crept into the garden. He was an ‘artilleryman.’ What is an ‘artilleryman’?', c: ['a soldier who fires big guns', 'a sailor on a warship', 'a man who drives carts', 'a doctor in the army'], a: 0 },
+      { q: 'What happened to the men who went toward the pit with a white flag?', c: ['The Martians welcomed them.', 'They captured a Martian.', 'None of them came back.', 'They ran safely home.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, a Martian crawled out of the cylinder that fell on Horsell Common.'],
@@ -503,6 +551,10 @@ export default {
       'What hope did the guns at Shepperton and the fight of the Thunder Child give people?',
       'In the scenes of people fleeing London, which image stays with you most?',
       'When a great disaster strikes, what do we need to keep helping one another?',
+    ],
+    quiz: [
+      { q: 'The hot water ‘scalded’ the writer, but he survived. What does ‘scalded’ mean?', c: ['frozen by icy water', 'cut by sharp rocks', 'soaked by heavy rain', 'burned by very hot liquid'], a: 3 },
+      { q: 'Whom did the writer’s brother rescue on the road?', c: ['Mrs. Elphinstone and her sister-in-law.', 'The artilleryman and a curate.', 'The writer’s wife and her cousin.', 'Ogilvy and Henderson.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, the writer sent his wife to safety and then saw a Martian tripod in the lightning.'],
@@ -546,6 +598,10 @@ export default {
       'Compare the different attitudes of the writer and the curate while trapped in the house.',
       'When people are cut off for a long time, what do they need to keep their minds steady?',
     ],
+    quiz: [
+      { q: 'The curate ate the remaining food alone and ‘wailed’ aloud. What does ‘wailed’ mean?', c: ['whispered softly', 'cried loudly in sorrow', 'laughed happily', 'sang a hymn'], a: 1 },
+      { q: 'What did the writer see when he crawled out after fifteen days?', c: ['Soldiers waiting to rescue him.', 'His wife searching the village.', 'Martians sleeping in the pit.', 'Red weed from Mars covering fields and rivers.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, the Martians swept along the Thames, and the people of London fled.'],
       ['해설', 'Having survived the river, the writer drifted downstream in a boat and met a curate.'],
@@ -585,6 +641,10 @@ export default {
       'Martians with mighty weapons were defeated by tiny germs. What does this ending tell us?',
       'Why did the boastful artilleryman and the writer go different ways?',
       'What do you think of the idea that humans are part of nature, not its masters?',
+    ],
+    quiz: [
+      { q: 'From somewhere came an ‘eerie’ howl, ulla, ulla. What does ‘eerie’ mean?', c: ['sweet and calm', 'strange and frightening', 'loud and joyful', 'dull and boring'], a: 1 },
+      { q: 'Why did germs kill the Martians but not humans?', c: ['Humans had taken special medicine.', 'The germs lived only in the red weed.', 'Earth’s living things had built up strength against germs.', 'The Martians drank poisoned river water.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, the writer escaped the ruined house and saw a world covered in red weed.'],

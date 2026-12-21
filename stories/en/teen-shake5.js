@@ -9,6 +9,10 @@ export default {
       'What do you read in Leontes when he shouts that even the oracle is lying?',
       'Who do powerful people need around them to stop a dangerous, mistaken certainty?',
     ],
+    quiz: [
+      { q: 'The oracle called the king a jealous ‘tyrant’. What is a ‘tyrant’?', c: ['a cruel and unfair ruler', 'a wise old priest', 'a brave young soldier', 'a kind and gentle king'], a: 0 },
+      { q: 'What did Camillo do after Leontes ordered him to poison Polixenes?', c: ['He put poison in Polixenes’s wine.', 'He told the queen to run away.', 'He told Polixenes everything and fled with him.', 'He sailed to Apollo’s temple for advice.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Leontes, King of Sicilia, had a friend he had loved like a brother since childhood. It was Polixenes, King of Bohemia.'],
       ['해설', 'Polixenes had stayed in Sicilia for nine months, and now he wanted to go home.'],
@@ -50,6 +54,10 @@ export default {
       'What did sixteen years change for Leontes and the people around him?',
       'What idea lies in Perdita’s words that the same sun shines on palaces and cottages alike?',
       'What does someone who has done great wrong need in order to be trusted again?',
+    ],
+    quiz: [
+      { q: 'Leontes had spent every day of sixteen years in ‘regret’. What is ‘regret’?', c: ['joy at winning a great prize', 'sadness about something wrong you did', 'fear of a coming storm', 'anger at being treated unfairly'], a: 1 },
+      { q: 'What did the queen’s cloak and Antigonus’s letter in the bundle prove?', c: ['Florizel was not really a prince.', 'Camillo had stolen the gold.', 'The shepherd was a lord in disguise.', 'Perdita was the lost princess.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, jealous Leontes lost his wife and son, and his newborn daughter was left in Bohemia.'],
@@ -93,6 +101,10 @@ export default {
       'How did you feel watching Richard tell the audience all about his plots?',
       'In what forms do false rumors and staged shows win support today?',
     ],
+    quiz: [
+      { q: 'Richard put a ring on Anne’s finger, turned, and ‘sneered’. What does ‘sneered’ mean?', c: ['wept quietly', 'smiled in a proud, mocking way', 'bowed politely', 'shouted for help'], a: 1 },
+      { q: 'What did Buckingham tell Richard to do when the citizens came?', c: ['Wear the crown and give a long speech.', 'Hide in the Tower with the princes.', 'Stand between two priests and pretend to refuse the crown.', 'Ride through London on a white horse.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In fifteenth-century England, the houses of York and Lancaster fought for the crown for almost thirty years. This was the Wars of the Roses.'],
       ['해설', 'York won, and Edward the Fourth became king. His youngest brother was Richard, Duke of Gloucester.'],
@@ -133,6 +145,10 @@ export default {
       'Richard got everything he wanted. Why did he end up all alone?',
       'What does his last cry, offering his kingdom for a horse, show about Richard?',
       'When we read history written by the winners, what should we question?',
+    ],
+    quiz: [
+      { q: '“He hesitates. Now I cannot trust Buckingham either.” What does ‘hesitates’ mean?', c: ['agrees at once', 'runs away in fear', 'laughs out loud', 'pauses because he is unsure'], a: 3 },
+      { q: 'What did some lords on Richard’s side do when the battle began?', c: ['They charged ahead of Richard.', 'They captured Richmond’s horse.', 'They held their troops back.', 'They sailed back to France.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Richard pushed aside his brother and nephews and took the crown after a staged show.'],
@@ -177,6 +193,10 @@ export default {
       'Henry answered the tennis balls calmly, not in anger. What impression does his reply give?',
       'When a nation decides on war, whose voices should be heard first?',
     ],
+    quiz: [
+      { q: 'An ‘envoy’ from the French Dauphin brought a gift chest. What is an ‘envoy’?', c: ['a messenger sent by a ruler', 'a soldier who guards a gate', 'a priest of the Church', 'a servant who cooks meals'], a: 0 },
+      { q: 'Besides Henry’s claim to France, why did the Church hope for a war?', c: ['To build new churches in France', 'To punish the Dauphin for his insult', 'To distract the king from a law that would take its wealth', 'To help Princess Katherine learn English'], a: 2 },
+    ],
     lines: [
       ['해설', 'This play has a narrator called the Chorus. He asks us to imagine the small stage as the wide land of France.'],
       ['해설', 'As a prince, young King Henry the Fifth was famous as a wild youth who drank in taverns with rogues.'],
@@ -216,6 +236,10 @@ export default {
       'Was Henry’s victory a glory, or a tragedy paid for with many lives?',
       'In the night talk between the king and Williams, whose words moved you more?',
       'Who pays the price of a leader’s decisions? Can you think of an example today?',
+    ],
+    quiz: [
+      { q: 'Henry said all a king has is ‘ceremony’. What is ‘ceremony’?', c: ['a large army of knights', 'a quiet night of sleep', 'a heavy bag of gold', 'formal acts and shows of honor'], a: 3 },
+      { q: 'Why did Henry say he did not want one man more?', c: ['There was not enough food for more men.', 'The fewer they were, the greater the share of honor.', 'More men would slow down the march.', 'He did not trust any new soldiers.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Henry took Harfleur, but at Agincourt a huge French army blocked his tired troops.'],
@@ -258,6 +282,10 @@ export default {
       'Cleopatra flares with jealousy, then laughs a moment later. What kind of person does she seem?',
       'When your own heart and your duty clash, how should you choose?',
     ],
+    quiz: [
+      { q: 'Cleopatra came up the river on a golden ‘barge’. What is a ‘barge’?', c: ['a large flat boat', 'a royal crown', 'a golden chariot', 'a tall stone tower'], a: 0 },
+      { q: 'What did Enobarbus question about Antony’s battle plan?', c: ['Why let Lepidus lead the army', 'Why wait so long to attack Rome', 'Why leave Cleopatra behind in Egypt', 'Why fight at sea when their army was strong on land'], a: 3 },
+    ],
     lines: [
       ['해설', 'After Caesar’s death, three men shared the rule of Rome: Antony, Octavius, and Lepidus.'],
       ['해설', 'Antony is the same general whose funeral speech stirred the crowd in Julius Caesar.'],
@@ -298,6 +326,10 @@ export default {
       'Among love, power, and honor, what did Antony fail to keep in the end?',
       'They made mistake after mistake, yet never let go of each other. How did you see them?',
       'When someone suffers a great failure, what can the people around them share to help?',
+    ],
+    quiz: [
+      { q: 'In the middle of the battle, Antony ‘abandoned’ the fight. What does ‘abandoned’ mean?', c: ['left it behind and gave it up', 'won it easily', 'watched it closely', 'started it again'], a: 0 },
+      { q: 'What did Octavius really plan to do with Cleopatra?', c: ['Make her the queen of Rome', 'Send her away to live in Greece', 'Marry her to his sister’s son', 'Show her off in his victory parade in Rome'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Antony left Octavia and returned to Egypt, and Octavius declared war.'],

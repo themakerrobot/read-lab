@@ -9,6 +9,10 @@ export default {
       'Gatsby stretched his arms toward a green light in the dark. What might that gesture tell us?',
       'How can trying not to judge others too quickly help us in our own lives?',
     ],
+    quiz: [
+      { q: '“Two women in white were lounging on a long sofa.” What does ‘lounging’ mean?', c: ['standing up straight', 'sitting or lying lazily', 'dancing quickly', 'crying quietly'], a: 1 },
+      { q: 'What did Nick see at the end of a dock across the bay?', c: ['a man waving his arms', 'a red and white mansion', 'a big yellow car', 'a single small green light'], a: 3 },
+    ],
     lines: [
       ['해설', 'In the spring of 1922, Nick Carraway, aged twenty-nine, left his Midwestern hometown and came to New York.'],
       ['해설', 'He had finished Yale and served in the war in Europe. Now he planned to learn the bond business.'],
@@ -51,6 +55,10 @@ export default {
       'What role do the huge eyes on the billboard seem to play in this story?',
       'If you were stuck somewhere uncomfortable, like that drinking party, how would you want to act?',
     ],
+    quiz: [
+      { q: '“They walked into a shabby garage.” What does ‘shabby’ mean?', c: ['new and shiny', 'old and in poor condition', 'very large and busy', 'clean and quiet'], a: 1 },
+      { q: 'Why did Tom hurt Myrtle in the apartment?', c: ['She kept shouting Daisy’s name.', 'She bought a puppy without asking.', 'She told Wilson about Tom.', 'She laughed at Tom’s car.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Nick visited Tom and Daisy and learned that Tom was secretly seeing another woman.'],
       ['해설', 'Between West Egg and New York lay a stretch of gray land. People called it the valley of ashes.'],
@@ -91,6 +99,10 @@ export default {
       'Crowds of guests come, yet nobody knows the host. What does this party show us?',
       'How was the Gatsby of the rumors different from the Gatsby Nick actually met?',
       'What would it take to keep careless people from hurting others?',
+    ],
+    quiz: [
+      { q: '“A man with round glasses was marveling at the shelves.” What does ‘marveling’ mean?', c: ['looking with great wonder', 'complaining loudly', 'searching in a hurry', 'laughing at a joke'], a: 0 },
+      { q: 'Why did Jordan’s answer about her driving bother Nick?', c: ['He thought she would lose her next golf match.', 'He felt others would someday pay for her carelessness.', 'He believed she was spying for Gatsby.', 'He knew she had already had many accidents.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Nick learned about Tom and Myrtle’s affair and saw Tom’s violent side.'],
@@ -133,6 +145,10 @@ export default {
       'What do the white card and the shady business partner make you guess about Gatsby?',
       'If more people break the rules without being punished, what does a society lose?',
     ],
+    quiz: [
+      { q: '“A flashy car, a medal, and a shady partner.” What does ‘shady’ mean here?', c: ['kind and generous', 'very old and weak', 'quiet and shy', 'seeming dishonest or illegal'], a: 3 },
+      { q: 'What did Gatsby say Meyer Wolfsheim had done?', c: ['He secretly fixed the 1919 World Series.', 'He helped the police commissioner.', 'He won a medal in Montenegro.', 'He studied at Oxford with Gatsby.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Nick met Gatsby for the first time at one of his parties.'],
       ['해설', 'One morning in late July, Gatsby pulled up at Nick’s house in a cream-colored car.'],
@@ -171,6 +187,10 @@ export default {
       'Gatsby bought a mansion right across from Daisy’s house. What does that tell us about his love?',
       'He owned a huge mansion, yet he was too afraid of rejection to ask himself. How does he seem to you?',
       'If someone offered you a reward for doing them a favor, what would you do?',
+    ],
+    quiz: [
+      { q: '“Daisy was crying with a letter clutched in her hand.” What does ‘clutched’ mean?', c: ['torn up', 'read aloud', 'thrown away', 'held tightly'], a: 3 },
+      { q: 'Why didn’t Gatsby ask Nick for the favor himself?', c: ['He was too busy with his parties.', 'He wanted Tom to hear about it.', 'He was afraid Nick would say no.', 'He had promised Daisy to stay quiet.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Gatsby told Nick about his past and said Jordan would pass on a request.'],
@@ -213,6 +233,10 @@ export default {
       'What feelings do you think Daisy showed when she broke down over the pile of shirts?',
       'If something you longed for turns out different from your dream, how should you accept that?',
     ],
+    quiz: [
+      { q: '“Gatsby stood there, soaked, his face stiff.” What does ‘soaked’ mean?', c: ['very angry', 'badly hurt', 'very sleepy', 'completely wet'], a: 3 },
+      { q: 'What did Gatsby say he had watched every night?', c: ['the clock on Nick’s mantel', 'the rain falling on the bay', 'the green light at the end of Daisy’s dock', 'the lights of New York City'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jordan told Nick about Gatsby and Daisy’s old love, and Nick agreed to host a tea.'],
       ['해설', 'On the day, rain poured down. From early morning, a worker sent by Gatsby mowed Nick’s lawn.'],
@@ -252,6 +276,10 @@ export default {
       'What did it mean when James Gatz gave himself the new name Jay Gatsby?',
       'Gatsby believed he could turn back time. Why do you think Nick hesitated to answer him?',
       'How is wanting to become a new person different from holding on to the past?',
+    ],
+    quiz: [
+      { q: '“Selling liquor on the sly, I bet.” What does ‘on the sly’ mean?', c: ['loudly', 'cheaply', 'secretly', 'honestly'], a: 2 },
+      { q: 'What did Gatsby want Daisy to tell Tom?', c: ['that she missed her daughter', 'that she had never loved him', 'that Gatsby was richer than him', 'that she would move to Chicago'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Gatsby met Daisy again after five years and showed her his mansion.'],
@@ -293,6 +321,10 @@ export default {
       'Why do you think Daisy could not say the words Gatsby wanted to hear?',
       'Why is it so hard to demand that someone else feel a certain way?',
     ],
+    quiz: [
+      { q: '“Gatsby hired people who would not gossip.” What does ‘gossip’ mean?', c: ['work very hard', 'steal from the house', 'cook fancy meals', 'talk about other people’s private lives'], a: 3 },
+      { q: 'Who did Myrtle think Jordan was?', c: ['Gatsby’s sister', 'Nick’s cousin', 'Tom’s wife', 'Wilson’s friend'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Gatsby hoped Daisy would leave Tom and come back to him as she was five years ago.'],
       ['해설', 'In late summer, the parties at Gatsby’s mansion suddenly stopped. All the servants were replaced too.'],
@@ -332,6 +364,10 @@ export default {
       'After the accident, each character acted differently. What did you notice about them?',
       'Gatsby decided to take the blame for Daisy. Is that love, or just another dream?',
       'When someone does wrong, how is taking responsibility different from covering it up?',
+    ],
+    quiz: [
+      { q: '“Daisy must be terribly shaken.” What does ‘shaken’ mean here?', c: ['very pleased', 'deeply asleep', 'a little hungry', 'upset and frightened'], a: 3 },
+      { q: 'What did Nick see through the kitchen window?', c: ['Tom and Daisy shouting at each other.', 'Daisy packing her bags alone.', 'Tom and Daisy calmly talking at the table.', 'Tom calling the police.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Gatsby and Tom clashed at the hotel, and Daisy left first in Gatsby’s car.'],
@@ -373,6 +409,10 @@ export default {
       'Crowds once filled that mansion, yet the funeral was lonely. What does that tell us?',
       'Why do you think Nick stayed by Gatsby’s side to the very end?',
       'In a society that chases money and success, what should we hold on to no matter what?',
+    ],
+    quiz: [
+      { q: '“Back then I was a penniless officer.” What does ‘penniless’ mean?', c: ['having no friends', 'having no home', 'having no money', 'having no courage'], a: 2 },
+      { q: 'Who came to Gatsby’s funeral besides Nick and a few servants?', c: ['Daisy and Tom', 'Meyer Wolfsheim and Jordan', 'many guests from his parties', 'his father and the man from the library'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Myrtle was killed by Gatsby’s car, and the one driving it was Daisy.'],

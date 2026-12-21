@@ -9,6 +9,10 @@ export default {
       'Was Hester’s refusal to name the father an act of courage, or another burden she chose to carry?',
       'What do you think about punishing a person’s mistake in front of everyone?',
     ],
+    quiz: [
+      { q: 'Hester stood on the scaffold. What is a ‘scaffold’ here?', c: ['a small room inside the prison', 'a church bench for the minister', 'a market stall for selling cloth', 'a raised platform where people are punished in public'], a: 3 },
+      { q: 'What did the stranger do when Hester saw him and turned white?', c: ['He laid a finger on his lips for silence.', 'He called out her name loudly.', 'He climbed up onto the scaffold.', 'He left at once with the Native man.'], a: 0 },
+    ],
     lines: [
       ['해설', 'In the 1640s, Boston was a small town in North America built by Puritans from England.'],
       ['해설', 'Its people tried to rule their new community with strict faith and strict laws.'],
@@ -51,6 +55,10 @@ export default {
       'He hid that he was her husband and took a new name. What does this show about him?',
       'How is revealing the truth different from taking revenge?',
     ],
+    quiz: [
+      { q: 'He was ‘held captive’ by Native people. What does ‘captive’ mean?', c: ['treated as an honored guest', 'taught to be a doctor', 'sent away on a ship', 'kept as a prisoner'], a: 3 },
+      { q: 'Why did Chillingworth want to hide that he was Hester’s husband?', c: ['He feared the town would arrest him.', 'He would not be pointed at as a betrayed husband.', 'He wanted to marry another woman.', 'He planned to leave Boston at once.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Hester came down from the scaffold without naming the father of her child.'],
       ['해설', 'Back in prison, she was badly shaken, and the sick baby cried without stopping.'],
@@ -91,6 +99,10 @@ export default {
       'Why did Hester stay in the town that punished her instead of moving away?',
       'How do the name Pearl and the girl throwing flowers at the letter make you feel?',
       'If a child is bullied because of a parent’s mistake, what should the people around them do?',
+    ],
+    quiz: [
+      { q: 'Hester had a rare gift for ‘needlework’. What is needlework?', c: ['cooking and baking', 'healing with herbs', 'painting pictures', 'sewing and embroidery'], a: 3 },
+      { q: 'What did Pearl do when town children threw dirt at them?', c: ['She hid behind her mother and cried.', 'She threw wildflowers back at them.', 'She charged at them screaming and chased them away.', 'She ran home alone to the cottage.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Hester promised to keep secret that Doctor Chillingworth was her husband.'],
@@ -133,6 +145,10 @@ export default {
       'Dimmesdale defended Hester with his hand on his heart. What might we guess from this?',
       'When deciding who should raise a child, what should matter most?',
     ],
+    quiz: [
+      { q: 'Pearl peered into the armor’s round ‘breastplate’. What is a breastplate?', c: ['a large plate for serving food', 'a mirror hung on the wall', 'armor that covers the chest', 'a shield carried in one hand'], a: 2 },
+      { q: 'How did Pearl answer when Mr. Wilson asked who made her?', c: ['Her Father in heaven made her.', 'Her mother picked her from the rosebush by the prison door.', 'The governor brought her from England.', 'She came from the sea by the cottage.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, a rumor spread that the town leaders wanted to take Pearl away from Hester.'],
       ['해설', 'Carrying gloves the governor had ordered, Hester went with Pearl to Governor Bellingham’s mansion.'],
@@ -174,6 +190,10 @@ export default {
       'How might the story of the dark weeds on the grave have sounded to Dimmesdale?',
       'Why is it dangerous to secretly watch someone while holding their weakness?',
     ],
+    quiz: [
+      { q: 'Pearl stuck prickly ‘burrs’ on the letter. What are burrs?', c: ['small red flowers', 'shiny shells from the beach', 'prickly seed cases that stick to things', 'tiny pieces of gold thread'], a: 2 },
+      { q: 'Why did Dimmesdale refuse to show Chillingworth his inner wound?', c: ['He believed he had no illness at all.', 'He would trust a sick soul only to heaven.', 'Hester had told him not to.', 'He wanted a different doctor.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, with Dimmesdale’s help, Hester was able to keep Pearl.'],
       ['해설', 'Around then, Dimmesdale’s health grew clearly worse. He often pressed a hand to his heart.'],
@@ -214,6 +234,10 @@ export default {
       'Dimmesdale called himself a sinner, yet people respected him even more. What is ironic about this?',
       'He held their hands at night but would not stand with them by day. How might Pearl have seen him?',
       'People read the same light in the sky in different ways. Do we also see only what we want?',
+    ],
+    quiz: [
+      { q: '“A meteor streaked across the sky.” What is a ‘meteor’?', c: ['a loud crash of thunder', 'a bright streak of light from a falling space rock', 'a lantern carried through the market', 'a church bell ringing at night'], a: 1 },
+      { q: 'What did Dimmesdale say when Pearl asked him to stand with them at noon tomorrow?', c: ['Yes, gladly, tomorrow at noon.', 'Only if Chillingworth agreed.', 'Not tomorrow, but someday on the day of judgment.', 'Never, because Pearl was too wild.'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Chillingworth looked at the sleeping Dimmesdale’s chest and was filled with terrible joy.'],
@@ -258,6 +282,10 @@ export default {
       'Hester lied to Pearl for the first time. What feelings can you sense in that moment?',
       'Do you think one person’s efforts can change a label that society has given them?',
     ],
+    quiz: [
+      { q: '“If I become worthy, it will fall away on its own.” What does ‘worthy’ mean?', c: ['rich and powerful', 'old and tired', 'free to travel', 'deserving respect or honor'], a: 3 },
+      { q: 'What did Pearl make on her chest while playing by the tide pool?', c: ['a red rose from the prison bush', 'a cross made of white shells', 'a letter A of green seaweed', 'a letter P of small pebbles'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Dimmesdale held Hester’s and Pearl’s hands on the scaffold at midnight.'],
       ['해설', 'Seven years had passed since Hester first wore the scarlet letter.'],
@@ -298,6 +326,10 @@ export default {
       'Sunlight avoided Hester, then poured down when she removed the letter. What might this symbolize?',
       'After hearing the truth, Dimmesdale chose forgiveness over anger. What did you think of that?',
       'Can starting over where no one knows you really solve a problem?',
+    ],
+    quiz: [
+      { q: 'Hester let Pearl play by the ‘brook’. What is a brook?', c: ['a deep lake', 'a small stream', 'a tall hill', 'a stone wall'], a: 1 },
+      { q: 'What happened when Hester threw away the letter and let down her hair?', c: ['A sudden storm began to blow.', 'Pearl ran away crying into the woods.', 'Chillingworth appeared on the path.', 'Sunlight flooded the whole forest.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Hester decided to tell Dimmesdale who Chillingworth really was.'],
@@ -340,6 +372,10 @@ export default {
       'What do the strange urges Dimmesdale felt after the forest show about his state of mind?',
       'Which do you think is harder: running away from a problem, or facing it directly?',
     ],
+    quiz: [
+      { q: '“No coaxing could calm her.” What does ‘coaxing’ mean?', c: ['gently trying to persuade someone', 'shouting angrily at someone', 'carrying someone in your arms', 'leaving someone alone'], a: 0 },
+      { q: 'What news did the ship’s captain give Hester on Election Day?', c: ['The ship had already left the harbor.', 'Dimmesdale had canceled the trip.', 'Chillingworth would also sail on their ship.', 'The ship would go to Amsterdam instead.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Hester and Dimmesdale agreed to cross the sea together.'],
       ['해설', 'When Hester called, Pearl stopped on the other side of the brook and pointed at her mother’s breast.'],
@@ -381,6 +417,10 @@ export default {
       'What did it mean for Dimmesdale to finally climb the scaffold and reveal the truth?',
       'Hester chose to wear the scarlet letter again. What did the letter come to mean for her?',
       'How can we balance punishing a wrong with giving a person a chance to live again?',
+    ],
+    quiz: [
+      { q: '“A procession passed to the beat of drums.” What is a ‘procession’?', c: ['a crowd shouting at a criminal', 'a line of people moving forward in a ceremony', 'a group of soldiers fighting', 'a ship sailing out of the harbor'], a: 1 },
+      { q: 'What did Chillingworth leave to Pearl when he died?', c: ['his books and herbs', 'the cottage by the sea', 'a letter for her mother', 'a large fortune'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Hester learned that Chillingworth would board the same ship.'],

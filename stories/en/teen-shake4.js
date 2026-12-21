@@ -9,6 +9,10 @@ export default {
       'What view of life do you hear in Jaques saying that all the world is a stage?',
       'Would you rather live where the powerful throw people out, or where people share what they have?',
     ],
+    quiz: [
+      { q: 'The ‘banished’ Duke Senior went to live in the Forest of Arden. What does ‘banished’ mean?', c: ['forced to leave his home and country', 'made king by the people', 'very ill and weak', 'rich and powerful'], a: 0 },
+      { q: 'How did Duke Senior answer when Orlando demanded food with a sword?', c: ['He ordered his lords to fight Orlando.', 'He sent Orlando away hungry.', 'He invited Orlando to sit and eat with them.', 'He asked Orlando to pay for the food.'], a: 2 },
+    ],
     lines: [
       ['해설', 'In a dukedom in France, Frederick drove out his elder brother, the duke, and took his place.'],
       ['해설', 'The banished Duke Senior went to live simply in the Forest of Arden with his loyal lords.'],
@@ -50,6 +54,10 @@ export default {
       'Why did Rosalind hide who she was and test Orlando’s love?',
       'Why could Rosalind, dressed as a young man, speak more freely in the forest?',
       'Have you ever seen people treat someone differently just because their clothes or looks changed?',
+    ],
+    quiz: [
+      { q: '‘Clumsy’ poems praising Rosalind hung on every tree. What does ‘clumsy’ mean here?', c: ['sad and full of tears', 'awkward and not skillful', 'secret and well hidden', 'long and very old'], a: 1 },
+      { q: 'What promise did Ganymede get from Phoebe?', c: ['She would never speak to Silvius again.', 'She would leave the forest forever.', 'She would help Orlando find Rosalind.', 'If she could not marry Ganymede, she would marry Silvius.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Rosalind, Celia, and Orlando each escaped to the Forest of Arden.'],
@@ -93,6 +101,10 @@ export default {
       'What feelings can you sense behind the sharp words Beatrice and Benedick throw at each other?',
       'Have you ever judged someone based only on a rumor you never checked?',
     ],
+    quiz: [
+      { q: 'Benedick was a ‘witty’ soldier. What does ‘witty’ mean?', c: ['shy and very quiet', 'clever and funny with words', 'strong but slow', 'rich but greedy'], a: 1 },
+      { q: 'How did the prince and his friends make Benedick believe Beatrice loved him?', c: ['They sent him a letter in her handwriting.', 'They asked her to tell him at the dance.', 'They talked loudly in the garden, knowing he was listening.', 'They paid a servant to spread a rumor.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Messina, a port city in Sicily. Don Pedro, Prince of Aragon, returned from war and visited Governor Leonato.'],
       ['해설', 'With him came the young lord Claudio, the witty soldier Benedick, and the prince’s half-brother, Don John.'],
@@ -133,6 +145,10 @@ export default {
       'Why did Hero have to pretend to be dead before her name could be cleared?',
       'What is funny, and what is meaningful, about clumsy Dogberry being the one who uncovers the truth?',
       'When we see someone hurt by false rumors, what can we do?',
+    ],
+    quiz: [
+      { q: 'Dogberry said ‘auspicious’ when he meant ‘suspicious’. What does ‘suspicious’ mean?', c: ['bringing good luck', 'very brave and strong', 'tired and sleepy', 'seeming to be doing something wrong'], a: 3 },
+      { q: 'At the wedding, who truly believed that Hero was innocent?', c: ['Leonato and the prince', 'Claudio and Benedick', 'Beatrice and the friar', 'Don John and Borachio'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Don John’s plot left Hero falsely accused of being unfaithful. Borachio was caught by the watch.'],
@@ -176,6 +192,10 @@ export default {
       'When people call Katherina a shrew, what attitude is hidden in that word?',
       'Are there still words today that put down women who speak their minds clearly?',
     ],
+    quiz: [
+      { q: 'Grumio said nobody could beat his master’s ‘stubbornness’. What does ‘stubbornness’ mean?', c: ['refusing to change your mind', 'being very kind to others', 'being afraid of arguments', 'being quick to forgive'], a: 0 },
+      { q: 'How did Lucentio get close to Bianca?', c: ['He paid her father a large dowry.', 'He wrote her letters every day.', 'He disguised himself as her tutor.', 'He fought Petruchio in a duel.'], a: 2 },
+    ],
     lines: [
       ['해설', 'A drunken tinker named Sly fell asleep in the street. He woke to find himself tricked into believing he was a lord.'],
       ['해설', 'The lord behind the joke had a play performed for him. That play is this story.'],
@@ -217,6 +237,10 @@ export default {
       'Is Katherina’s final speech sincere, or is it a choice she makes to survive?',
       'Petruchio starved her and kept her awake, yet called it love. How should we judge his words?',
       'Why is this play’s picture of gender roles criticized today, and what does an equal relationship look like?',
+    ],
+    quiz: [
+      { q: 'Petruchio said he would tame her as a hunter tames a ‘falcon’. What is a ‘falcon’?', c: ['a large dog that guards sheep', 'a horse used for racing', 'a small fish in rivers', 'a bird that hunters train to hunt'], a: 3 },
+      { q: 'What excuse did Petruchio give for throwing away the meat?', c: ['The servants had stolen some of it.', 'It was burnt and bad for his wife.', 'Katherina did not like meat.', 'It was a gift from his enemy.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Katherina was married to Petruchio against her will and taken to his country house.'],
@@ -260,6 +284,10 @@ export default {
       'What feeling do you sense when Antipholus of Syracuse compares himself to a drop of water in the sea?',
       'If a visitor could be killed just for where he came from, could that law be called fair?',
     ],
+    quiz: [
+      { q: 'Egeon’s wife gave birth to ‘identical’ twin sons. What does ‘identical’ mean?', c: ['exactly alike in every way', 'very different from each other', 'born in different years', 'very small and weak'], a: 0 },
+      { q: 'Why was Antipholus of Ephesus locked out of his own house?', c: ['His wife was angry about the gold chain.', 'He had left his key at the inn.', 'The duke had taken his house away.', 'His twin was already inside, treated as the husband.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Ephesus, an ancient Greek port city. Egeon, a merchant from the enemy city of Syracuse, was arrested and brought before the duke.'],
       ['공작', 'No one from Syracuse may set foot here. Pay a thousand marks, or pay with your life.'],
@@ -301,6 +329,10 @@ export default {
       'How were a whole day’s misunderstandings cleared up in a moment, and what did the ending give back?',
       'How do you think Egeon felt when he believed even his own son did not know him?',
       'Have you ever been sure you knew someone by their looks, and been wrong?',
+    ],
+    quiz: [
+      { q: 'The Abbess blamed Adriana’s jealousy and ‘nagging’. What does ‘nagging’ mean?', c: ['complaining or scolding again and again', 'praising someone warmly', 'keeping a secret well', 'singing loudly all day'], a: 0 },
+      { q: 'Who was the Abbess really?', c: ['Adriana and Luciana’s mother', 'The duke’s long-lost sister', 'Angelo the goldsmith’s wife', 'Emilia, the wife Egeon lost at sea'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Antipholus of Syracuse was welcomed as a stranger’s husband, and the real husband was locked out.'],
