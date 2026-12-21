@@ -408,7 +408,7 @@ export default {
     ],
     quiz: [
       { q: '“many independent kinds of evidence” What does ‘independent’ mean?', c: ['all from the same source', 'very old and forgotten', 'separate and not relying on each other', 'decided by the government'], a: 2 },
-      { q: 'What does the IPCC do, according to the lecturer?', c: ['It runs its own experiments.', 'It reviews studies and writes reports.', 'It measures the air on Mauna Loa.', 'It decides each country’s laws.'], a: 1 },
+      { q: 'What does the Intergovernmental Panel on Climate Change do, according to the lecturer?', c: ['It runs its own experiments.', 'It reviews studies and writes reports.', 'It measures the air on Mauna Loa.', 'It decides each country’s laws.'], a: 1 },
     ],
     lines: [
       ['해설', 'Today we look at the evidence scientists use to study climate change.'],
@@ -430,15 +430,15 @@ export default {
       ['강연자', 'By drilling out ice cores and testing that air, we can learn about the distant past.'],
       ['강연자', 'Add to that thermometer records, shrinking glaciers, and rising seas.'],
       ['강연자', 'What matters is that many independent kinds of evidence point the same way.'],
-      ['강연자', 'The group that reviews this research is the Intergovernmental Panel on Climate Change, the IPCC.'],
-      ['강연자', 'The IPCC does not run its own experiments. It reviews scientists’ studies from around the world and writes reports.'],
+      ['강연자', 'The group that reviews this research is the Intergovernmental Panel on Climate Change.'],
+      ['강연자', 'This panel does not run its own experiments. It reviews scientists’ studies from around the world and writes reports.'],
       ['강연자', 'Those reports concluded that human activity is the main cause of recent global warming.'],
       ['정우', 'Then does science also decide what we should do next?'],
       ['강연자', 'Science tells us what is happening and why.'],
       ['강연자', 'How and how fast to respond is for society to discuss and decide together.'],
       ['강연자', 'There are many opinions in that discussion, but it should start from reliable evidence.'],
       ['해설', 'Climate science has grown from many kinds of observation and experiment supporting one another.'],
-      ['해설', 'The IPCC was set up in 1988 by the World Meteorological Organization and the UN Environment Programme.'],
+      ['해설', 'The panel was set up in 1988 by the World Meteorological Organization and the UN Environment Programme.'],
     ],
   },
 };
