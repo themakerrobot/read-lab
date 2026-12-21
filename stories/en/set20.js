@@ -9,6 +9,10 @@ export default {
       'Why do people from many countries live in New York?',
       'Which place in New York would you visit first?',
     ],
+    quiz: [
+      { q: '“She holds up a torch.” What is a ‘torch’?', c: ['a big flag', 'a stick with fire on top', 'a heavy book', 'a gold crown'], a: 1 },
+      { q: 'What does Emily do in Central Park in winter?', c: ['She swims in the lake.', 'She rides a big ship.', 'She goes ice skating.', 'She sells hot dogs.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Today Jungwoo and the Guide arrived in New York.'],
       ['정우', 'Wow! The buildings almost touch the sky!'],
@@ -41,6 +45,10 @@ export default {
       'Did you like the food in New York?',
       'Why can you find food from many countries in New York?',
       'What nickname would you give your town?',
+    ],
+    quiz: [
+      { q: '“The dough is boiled first.” What does ‘boiled’ mean?', c: ['cut into pieces', 'frozen in ice', 'fried in oil', 'cooked in hot water'], a: 3 },
+      { q: 'What is New York’s nickname?', c: ['the Big Bagel', 'the Yellow City', 'the Big Apple', 'the Hot Dog Town'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo saw the famous places in New York.'],
@@ -77,6 +85,10 @@ export default {
       'Where did the Aztec people first build their city?',
       'What would you like to see from a colorful boat?',
     ],
+    quiz: [
+      { q: '“A valley with mountains and volcanoes.” What are ‘volcanoes’?', c: ['mountains that can blow out fire', 'very deep lakes', 'long rivers', 'tall buildings'], a: 0 },
+      { q: 'What can you ride along the water in Xochimilco?', c: ['yellow taxis', 'a cable car', 'big horses', 'colorful boats'], a: 3 },
+    ],
     lines: [
       ['해설', 'Today Jungwoo and the Guide came to Mexico City.'],
       ['정우', 'I can see high mountains. Where are we?'],
@@ -112,6 +124,10 @@ export default {
       'How do people remember their family on the Day of the Dead?',
       'What food does your family eat on holidays?',
     ],
+    quiz: [
+      { q: '“Corn dough is wrapped and steamed.” What does ‘steamed’ mean?', c: ['cooked with hot steam', 'fried in hot oil', 'kept very cold', 'cut in half'], a: 0 },
+      { q: 'Why is Mexico City slowly sinking?', c: ['It has too many buildings.', 'The volcanoes push it down.', 'The rain is very heavy.', 'It stands on soft old lake land.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the city on a lake.'],
       ['정우', 'Something smells good! What is that?'],
@@ -145,6 +161,10 @@ export default {
       'Did you enjoy the trip to Cusco?',
       'What did the Spanish build on top of the Inca walls?',
       'How would you move a very big stone?',
+    ],
+    quiz: [
+      { q: '“Nights are chilly.” What does ‘chilly’ mean?', c: ['a little cold', 'very hot', 'very wet', 'very windy'], a: 0 },
+      { q: 'What did the Spanish build on top of Inca walls?', c: ['zigzag stone walls', 'long mountain roads', 'a big square', 'churches and houses'], a: 3 },
     ],
     lines: [
       ['해설', 'Today Jungwoo and the Guide arrived in Cusco, Peru.'],
@@ -180,6 +200,10 @@ export default {
       'What did the Incas use instead of letters to record numbers?',
       'What is your favorite potato dish?',
     ],
+    quiz: [
+      { q: '“Corn with very big kernels.” What are ‘kernels’?', c: ['the seeds of corn', 'the leaves of a tree', 'the strings of a cloth', 'the walls of a house'], a: 0 },
+      { q: 'What did the Incas use quipu for?', c: ['to carry heavy bags', 'to make purple drinks', 'to record numbers', 'to dry potatoes'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo visited Cusco, the old Inca capital.'],
       ['정우', 'So many potatoes! They are all different colors!'],
@@ -213,6 +237,10 @@ export default {
       'Did you enjoy the trip to Rio?',
       'What does the name Rio de Janeiro mean?',
       'What would you like to see from a cable car?',
+    ],
+    quiz: [
+      { q: '“It looks like a lump of sugar.” What is a ‘lump’?', c: ['a small hard piece', 'a long line', 'a hot drink', 'a big hole'], a: 0 },
+      { q: 'Where did the capital of Brazil move in 1960?', c: ['Rio de Janeiro', 'Brasilia', 'Copacabana', 'Sugarloaf'], a: 1 },
     ],
     lines: [
       ['해설', 'Today Jungwoo and the Guide came to Rio de Janeiro, Brazil.'],
@@ -249,6 +277,10 @@ export default {
       'How did the Tijuca Forest grow back?',
       'What would you wear to dance in a parade?',
     ],
+    quiz: [
+      { q: '“It is frozen and blended.” What does ‘blended’ mean?', c: ['cut into slices', 'baked in an oven', 'dried in the sun', 'mixed until smooth'], a: 3 },
+      { q: 'What do people from Rio call themselves?', c: ['Cariocas', 'Capoeiras', 'Sambas', 'Acais'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo visited Rio, the River of January.'],
       ['정우', 'I am hungry. What do people eat in Rio?'],
@@ -284,6 +316,10 @@ export default {
       'Why are the seasons in Sydney opposite to Korea?',
       'If you designed a building, what shape would it be?',
     ],
+    quiz: [
+      { q: '“Its seasons are opposite to Korea’s.” What does ‘opposite’ mean?', c: ['just the same', 'very short', 'the other way around', 'very cold'], a: 2 },
+      { q: 'Why do many people go to Bondi Beach?', c: ['to find gold', 'to surf the big waves', 'to hear concerts', 'to ride ferries'], a: 1 },
+    ],
     lines: [
       ['해설', 'Today Jungwoo and the Guide came to Sydney, Australia.'],
       ['정우', 'Look! A building with white sails is by the sea!'],
@@ -318,6 +354,10 @@ export default {
       'Did you like the food and life in Sydney?',
       'Between which flags should you swim at the beach?',
       'What would you do on a summer Christmas?',
+    ],
+    quiz: [
+      { q: '“At midnight on New Year’s Eve.” What is ‘midnight’?', c: ['early in the morning', 'lunch time', 'twelve o’clock at night', 'late in the afternoon'], a: 2 },
+      { q: 'What does the kookaburra sound like?', c: ['crying', 'a drum', 'a bell', 'laughing'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo saw the Opera House and the Harbour Bridge.'],

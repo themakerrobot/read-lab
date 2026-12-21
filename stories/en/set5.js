@@ -9,6 +9,10 @@ export default {
       'If you were the Gingerbread Man, would you ride on the fox?',
       'Who do you ask for help when you need it?',
     ],
+    quiz: [
+      { q: 'What is a ‘raisin’?', c: ['a small dried grape', 'a small piece of bread', 'a sweet candy', 'a little seed'], a: 0 },
+      { q: 'Why did the Gingerbread Man stop at the river?', c: ['He was tired.', 'He saw the fox.', 'He would get soft if wet.', 'He wanted to swim.'], a: 2 },
+    ],
     lines: [
       ['해설', 'An old woman and an old man lived in a little house.'],
       ['할머니', 'Today I will make a gingerbread boy!'],
@@ -44,6 +48,10 @@ export default {
       'Thank you for listening! Was the little chick silly?',
       'If you were the Chick, what would you do first?',
       'What do you do when you feel scared?',
+    ],
+    quiz: [
+      { q: 'What is an ‘acorn’?', c: ['a piece of the sky', 'a nut from an oak tree', 'a small stone', 'a little egg'], a: 1 },
+      { q: 'Where did the fox take the friends?', c: ['to the king’s house', 'to the oak tree', 'to a pond', 'to a dark cave'], a: 3 },
     ],
     lines: [
       ['해설', 'One day, a little chick was playing under an oak tree.'],
@@ -81,6 +89,10 @@ export default {
       'If you were as small as Tom, where would you go?',
       'What can you do well, even if you are small?',
     ],
+    quiz: [
+      { q: '“A big fish swallowed him!” What does ‘swallowed’ mean?', c: ['spat out', 'ate in one gulp', 'kissed', 'looked at'], a: 1 },
+      { q: 'What did Tom ride like a horse?', c: ['a mouse', 'a cat', 'a fish', 'a cow'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, a farmer and his wife lived in a small village.'],
       ['엄마', 'I want a baby. Even a baby as small as my thumb!'],
@@ -115,6 +127,10 @@ export default {
       'Good job listening! Did you like Dick and his cat?',
       'If you were Dick, would you go back to London?',
       'What do you keep trying, even when it is hard?',
+    ],
+    quiz: [
+      { q: 'What is a ‘mayor’?', c: ['a ship captain', 'a kitchen cook', 'the leader of a city', 'a church bell'], a: 2 },
+      { q: 'What did the king give for the cat?', c: ['a box of gold', 'a big ship', 'a new house', 'a bag of rice'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, a poor boy named Dick lived in the country.'],
@@ -152,6 +168,10 @@ export default {
       'If you were Jack, how would you carry the milk?',
       'What do you think about before you do something?',
     ],
+    quiz: [
+      { q: '“The cheese melted in his hair!” What does ‘melted’ mean?', c: ['turned soft and runny from heat', 'got very cold', 'got very hard', 'fell down'], a: 0 },
+      { q: 'What did Jack do with the milk?', c: ['He carried it on his head.', 'He put it in his pocket.', 'He drank it all.', 'He pulled it on a string.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, a boy named Jack lived with his mom.'],
       ['해설', 'Jack did nothing all day. He just lay by the fire.'],
@@ -187,6 +207,10 @@ export default {
       'Did you enjoy the story? Hansel and Gretel were brave!',
       'If you were Gretel, what plan would you make?',
       'Who do you help at home?',
+    ],
+    quiz: [
+      { q: 'What are bread ‘crumbs’?', c: ['tiny pieces of bread', 'big loaves of bread', 'bread with honey', 'cold bread soup'], a: 0 },
+      { q: 'What happened to the bread crumbs?', c: ['The rain washed them away.', 'Gretel picked them up.', 'The old woman took them.', 'Birds ate them.'], a: 3 },
     ],
     lines: [
       ['해설', 'Hansel and Gretel lived in a little house near the woods.'],
@@ -224,6 +248,10 @@ export default {
       'If you were the Princess, would you open the door for the frog?',
       'What promise did you make and keep?',
     ],
+    quiz: [
+      { q: 'What does ‘promise’ mean?', c: ['say you will surely do something', 'tell a funny story', 'throw a ball high', 'cry very loudly'], a: 0 },
+      { q: 'Where did the gold ball fall?', c: ['into the soup', 'under the bed', 'into a tree', 'into a well'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, a young princess lived in a castle.'],
       ['해설', 'She had a shiny gold ball. She loved it very much.'],
@@ -258,6 +286,10 @@ export default {
       'Thank you for listening! The little goats were safe.',
       'If you were a little goat, where would you hide?',
       'What do you do when someone knocks on your door?',
+    ],
+    quiz: [
+      { q: 'What is ‘flour’?', c: ['white powder for making bread', 'a soft white cloth', 'sweet food made by bees', 'a small round stone'], a: 0 },
+      { q: 'Where did the littlest goat hide?', c: ['under the table', 'in the big clock', 'in the bed', 'behind the door'], a: 1 },
     ],
     lines: [
       ['해설', 'Once upon a time, a mother goat lived with seven little goats.'],
@@ -295,6 +327,10 @@ export default {
       'If you had a magic pot, what food would you make?',
       'What do you do when you forget something?',
     ],
+    quiz: [
+      { q: 'What is ‘porridge’?', c: ['a kind of pot', 'a cold drink', 'a sweet berry', 'a soft, warm food'], a: 3 },
+      { q: 'Who stopped the pot at the end?', c: ['the mom', 'the girl', 'the neighbor', 'the old woman'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, a kind girl lived with her mom.'],
       ['해설', 'They were very poor. They had no food.'],
@@ -331,6 +367,10 @@ export default {
       'If you were the youngest brother, would you share your bread?',
       'What do you like to share with others?',
     ],
+    quiz: [
+      { q: 'What does ‘stuck’ mean?', c: ['very hungry', 'very shiny', 'fast asleep', 'not able to move away'], a: 3 },
+      { q: 'What did the old bread turn into?', c: ['a golden goose', 'soft cake', 'gold feathers', 'a big apple'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, there were three brothers. People laughed at the youngest one.'],
       ['해설', 'The big brothers met a hungry old man. They did not share their bread.'],
@@ -365,6 +405,10 @@ export default {
       'Good to see you! Did you like Snow White?',
       'If you were Snow White, would you open the door?',
       'How do you help your friends?',
+    ],
+    quiz: [
+      { q: 'What does ‘jealous’ mean?', c: ['very tired and sleepy', 'kind to everyone', 'very hungry', 'upset that someone has more'], a: 3 },
+      { q: 'What did the queen give Snow White?', c: ['a magic mirror', 'a pretty comb', 'a sleepy red apple', 'a piece of cake'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, there was a kind princess named Snow White.'],
@@ -402,6 +446,10 @@ export default {
       'If you were in a tall tower, what would you do all day?',
       'What song do you like to sing?',
     ],
+    quiz: [
+      { q: 'What is a ‘tower’?', c: ['a tall, thin building', 'a deep, dark well', 'a big green garden', 'a long rope ladder'], a: 0 },
+      { q: 'How did the witch get up into the tower?', c: ['She walked up the stairs.', 'She used a silk ladder.', 'She climbed Rapunzel’s hair.', 'She flew in the window.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, a husband and wife wanted a baby.'],
       ['해설', 'Next to their house was a witch’s garden.'],
@@ -437,6 +485,10 @@ export default {
       'Hello! Did you see the stars fall?',
       'If you were the girl, what would you give?',
       'What nice thing did you do for someone today?',
+    ],
+    quiz: [
+      { q: 'What does ‘twinkling’ mean?', c: ['falling down fast', 'making a loud noise', 'shining on and off', 'getting very cold'], a: 2 },
+      { q: 'What did the girl give the boy?', c: ['her hat', 'her bread', 'her jacket', 'her skirt'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, there was a poor girl. She had no home.'],
@@ -474,6 +526,10 @@ export default {
       'If you were the girl, what would you say to the king?',
       'Is it easy or hard for you to keep a promise?',
     ],
+    quiz: [
+      { q: 'What is ‘straw’?', c: ['shiny gold thread', 'a kind of ring', 'a soft baby blanket', 'dry yellow plant stems'], a: 3 },
+      { q: 'What did the girl give the little man first?', c: ['her ring', 'her necklace', 'her baby', 'her crown'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, a poor miller told the king a big story.'],
       ['방앗간주인', 'King, my daughter can make gold from straw!'],
@@ -510,6 +566,10 @@ export default {
       'If you were Cinderella, would you forgive your sisters?',
       'When did you say sorry or forgive someone?',
     ],
+    quiz: [
+      { q: 'What is a ‘pumpkin’?', c: ['a small gray mouse', 'a glass shoe', 'a gold coach', 'a big orange vegetable'], a: 3 },
+      { q: 'When would the magic end?', c: ['at sunrise', 'after one dance', 'at twelve o’clock', 'in one week'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, kind Cinderella lived with her stepmother and two stepsisters.'],
       ['해설', 'Every day, Cinderella cleaned and cleaned. She slept by the fire.'],
@@ -545,6 +605,10 @@ export default {
       'Hello again! Was the cat clever?',
       'If you were the cat, what plan would you make?',
       'When is it important for you to tell the truth?',
+    ],
+    quiz: [
+      { q: 'What is an ‘ogre’?', c: ['a small mouse', 'a big, scary giant', 'a kind king', 'a farmer'], a: 1 },
+      { q: 'What did the cat ask the youngest son for?', c: ['a coach and horses', 'the mill', 'the donkey', 'boots and a bag'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, a miller had three sons.'],

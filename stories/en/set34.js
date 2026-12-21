@@ -9,6 +9,10 @@ export default {
       'Why did people build a fortress on the islands?',
       'If the sky stayed bright at night, what would you do?',
     ],
+    quiz: [
+      { q: '“The sea can freeze.” What does ‘freeze’ mean?', c: ['turn into ice', 'get very warm', 'become very loud', 'dry up'], a: 0 },
+      { q: 'What stands above the steps in Senate Square?', c: ['a rock church', 'a white cathedral', 'a sea fortress', 'a big sauna'], a: 1 },
+    ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Helsinki by boat.'],
       ['정우', 'Look! There are so many little islands!'],
@@ -42,6 +46,10 @@ export default {
       'Did our trip to Helsinki warm you up?',
       'Why do people wear reflectors in the dark winter?',
       'What would you like to borrow from your library?',
+    ],
+    quiz: [
+      { q: '“Some libraries even lend musical instruments!” What does ‘lend’ mean?', c: ['sell for money', 'break into pieces', 'make by hand', 'let you use for a while'], a: 3 },
+      { q: 'Why do people wear reflectors in winter?', c: ['to keep their hands warm', 'so drivers can see them', 'to look pretty at parties', 'to pick berries'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Helsinki.'],
@@ -77,6 +85,10 @@ export default {
       'Why did people lift the sunken ship out of the sea?',
       'If you built a bridge between islands, what would it look like?',
     ],
+    quiz: [
+      { q: 'What is a ‘warship’?', c: ['a ship for fishing', 'a small toy boat', 'a ship used for fighting', 'a ship that carries mail'], a: 2 },
+      { q: 'What happened to the warship Vasa on its first trip?', c: ['It sank.', 'It won a race.', 'It sailed to Finland.', 'It became a museum.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Stockholm.'],
       ['정우', 'Look! There is water and bridges everywhere!'],
@@ -111,6 +123,10 @@ export default {
       'Why do people in Sweden love fika time?',
       'What would you talk about with friends over a snack?',
     ],
+    quiz: [
+      { q: 'We eat meatballs with ‘mashed’ potatoes. What does ‘mashed’ mean?', c: ['crushed until soft', 'cut into long sticks', 'fried until crispy', 'cooked whole'], a: 0 },
+      { q: 'Why are Stockholm’s subway stations special?', c: ['They are under a lake.', 'They have no lights.', 'They sell cinnamon buns.', 'They are full of art.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Stockholm.'],
       ['해설', 'Today, he went to a small restaurant with Elias.'],
@@ -143,6 +159,10 @@ export default {
       'Did you enjoy our first day in Oslo?',
       'Why did Norway change the city name back to Oslo?',
       'How would you feel at the top of a ski jump?',
+    ],
+    quiz: [
+      { q: 'What is a ‘fjord’?', c: ['a long arm of the sea', 'a tall snowy mountain', 'a big frozen lake', 'a wide flat field'], a: 0 },
+      { q: 'What can you do on the roof of the Opera House?', c: ['You can ski on it.', 'You can fish from it.', 'You can ride a tram on it.', 'You can walk on it.'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Oslo by boat.'],
@@ -178,6 +198,10 @@ export default {
       'Why does Oslo send a Christmas tree to London every year?',
       'What would you carry in a parade in your town?',
     ],
+    quiz: [
+      { q: '“The cheese slicer was invented in Norway!” What does ‘invented’ mean?', c: ['bought in a shop', 'lost at sea', 'broken in two', 'made for the first time'], a: 3 },
+      { q: 'What is fårikål?', c: ['lamb and cabbage stew', 'brown cheese on bread', 'a heart-shaped waffle', 'fresh salmon'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Oslo.'],
       ['해설', 'Today, he had breakfast at Ingrid’s grandpa’s house.'],
@@ -210,6 +234,10 @@ export default {
       'Did you enjoy our first day in Copenhagen?',
       'Why did people build a long bridge to Sweden?',
       'What is your favorite Andersen fairy tale?',
+    ],
+    quiz: [
+      { q: 'The name means ‘merchants’ harbor. Who are merchants?', c: ['people who build ships', 'people who catch fish', 'people who buy and sell things', 'people who write stories'], a: 2 },
+      { q: 'Where does the Little Mermaid statue sit?', c: ['on a rock by the sea', 'on top of the tower', 'in front of a castle', 'on a long bridge'], a: 0 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Copenhagen.'],
@@ -245,6 +273,10 @@ export default {
       'Why do so many people in Copenhagen ride bikes?',
       'When do you feel cozy and warm, like hygge?',
     ],
+    quiz: [
+      { q: '“Next, a flaky pastry!” What does ‘flaky’ mean?', c: ['very soft and wet', 'round like a ball', 'breaking into thin layers', 'hard like a rock'], a: 2 },
+      { q: 'What does a legend say about the Danish flag?', c: ['It came from Sweden.', 'It fell from the sky.', 'Andersen drew it.', 'It was found in the sea.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Copenhagen.'],
       ['해설', 'Today, he visited a bakery with Freja.'],
@@ -278,6 +310,10 @@ export default {
       'Did you enjoy our first day in Reykjavik?',
       'Why did people call this place Smoky Bay?',
       'Who would you like to watch the northern lights with?',
+    ],
+    quiz: [
+      { q: '“White steam is rising from the ground!” What does ‘rising’ mean?', c: ['falling down', 'freezing', 'hiding', 'going up'], a: 3 },
+      { q: 'Why did Ingólfur name the place Smoky Bay?', c: ['He saw steam.', 'He saw a forest fire.', 'He saw dark clouds.', 'He saw a Viking ship.'], a: 0 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Reykjavik.'],
@@ -313,6 +349,10 @@ export default {
       'Did our trip to Reykjavik warm you up?',
       'Why is hot water from the ground so important here?',
       'What book would you give someone for Christmas?',
+    ],
+    quiz: [
+      { q: '“People treasure old books.” What does ‘treasure’ mean?', c: ['throw away quickly', 'love and keep carefully', 'hide under the ground', 'sell for money'], a: 1 },
+      { q: 'How do people in Iceland get around?', c: ['by train', 'only by horse', 'by bus and car', 'only by plane'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Reykjavik.'],

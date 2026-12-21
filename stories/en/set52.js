@@ -9,6 +9,10 @@ export default {
       'If you were Robinson, what would you do first on the island?',
       'Did you ever feel sorry for not listening to a grown-up?',
     ],
+    quiz: [
+      { q: '‘The sea is dangerous.’ What does ‘dangerous’ mean?', c: ['very quiet', 'very small', 'not safe', 'very easy'], a: 2 },
+      { q: 'What did Robinson’s father want him to do?', c: ['stay home and learn a job', 'sail around the world', 'build a big ship', 'become a captain'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, a young man lived in England.'],
       ['해설', 'His name was Robinson Crusoe. He loved the sea.'],
@@ -44,6 +48,10 @@ export default {
       'Did you like Part 2?',
       'If you were Robinson, what would you take from the ship first?',
       'What do you do every day without fail?',
+    ],
+    quiz: [
+      { q: '‘This is my calendar.’ What is a ‘calendar’?', c: ['a kind of tent', 'a way to count the days', 'a big hammer', 'a baby goat'], a: 1 },
+      { q: 'Where did the barley come from?', c: ['the broken ship’s garden', 'the goats on the hill', 'an old bag he shook out', 'a bird in the forest'], a: 2 },
     ],
     lines: [
       ['해설', 'Robinson was alone on an island. Do you remember?'],
@@ -81,6 +89,10 @@ export default {
       'If you were Robinson, what words would you teach Poll?',
       'Did you ever fail many times but keep trying?',
     ],
+    quiz: [
+      { q: 'His mud pots ‘cracked’. What does ‘cracked’ mean?', c: ['got very wet', 'turned green', 'grew bigger', 'broke with lines in them'], a: 3 },
+      { q: 'Why did the big boat not move?', c: ['It had a hole in it.', 'Poll was sitting in it.', 'It was too big and far from the sea.', 'The sea was frozen.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Robinson started to grow barley. Do you remember?'],
       ['해설', 'One day, he met a green parrot in the forest.'],
@@ -117,6 +129,10 @@ export default {
       'If you were Friday, what would you teach Robinson?',
       'What did you learn from a friend?',
     ],
+    quiz: [
+      { q: 'Robinson saw a ‘footprint’. What is a ‘footprint’?', c: ['a kind of fruit', 'a small boat', 'a loud sound', 'a mark made by a foot'], a: 3 },
+      { q: 'How did Robinson scare the people away?', c: ['He banged a pot loudly.', 'He made a big fire.', 'He sent out his goats.', 'He threw stones at them.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Robinson baked bread and made a boat. Do you remember?'],
       ['해설', 'One day, Robinson saw something on the sand.'],
@@ -152,6 +168,10 @@ export default {
       'How was the last part?',
       'If you were Robinson, what would you miss about the island?',
       'Who is a friend you want to keep for a long time?',
+    ],
+    quiz: [
+      { q: '‘Be patient.’ What does ‘patient’ mean?', c: ['very hungry', 'always in a hurry', 'able to wait calmly', 'very loud'], a: 2 },
+      { q: 'Who went home with Robinson on the big ship?', c: ['his goats', 'Friday and Poll', 'only Friday', 'the captain’s dog'], a: 1 },
     ],
     lines: [
       ['해설', 'Robinson met his good friend Friday. Do you remember?'],

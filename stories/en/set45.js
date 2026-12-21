@@ -9,6 +9,10 @@ export default {
       'If you were the girl, what would you ask the winds?',
       'What hard thing did you finish without giving up?',
     ],
+    quiz: [
+      { q: '“Drip! Wax fell on his shirt.” What is ‘wax’?', c: ['a drop of rain', 'what a candle is made of', 'a piece of bread', 'a kind of paint'], a: 1 },
+      { q: 'Who could wash the spot off the prince’s shirt?', c: ['the girl', 'the troll princess', 'the North Wind', 'the white bear'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago in Norway, a kind girl lived in a poor house.'],
       ['해설', 'One rainy night, there was a knock. Knock, knock!'],
@@ -44,6 +48,10 @@ export default {
       'If you met the troll, what trick would you use?',
       'When did you use your head, not your muscles?',
     ],
+    quiz: [
+      { q: '“He squeezed the white cheese.” What does ‘squeezed’ mean?', c: ['ate it fast', 'threw it far', 'pressed hard with his hand', 'cut it with a knife'], a: 2 },
+      { q: 'Where did the boy put the food in the eating game?', c: ['in a bag under his shirt', 'under the table', 'in the troll’s bowl', 'out the window'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago in Norway, a father had three sons.'],
       ['아버지', 'We need money. Let us cut wood in the forest.'],
@@ -78,6 +86,10 @@ export default {
       'If you were the boy, what would you ask for?',
       'What did you do when you lost something?',
     ],
+    quiz: [
+      { q: '“The boy stayed at an inn.” What is an ‘inn’?', c: ['a big farm', 'a place to sleep and eat on a trip', 'a school', 'a boat'], a: 1 },
+      { q: 'Why did the boy go to the North Wind?', c: ['He wanted a magic stick.', 'His mom was sick.', 'He was lost.', 'The wind blew away the flour.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago in Norway, a boy lived with his mom.'],
       ['엄마', 'Please get some flour for dinner.'],
@@ -110,6 +122,10 @@ export default {
       'Did the story make you laugh?',
       'If you were the husband, what would you do first?',
       'How can you help at home?',
+    ],
+    quiz: [
+      { q: '“A man always grumbled.” What does ‘grumbled’ mean?', c: ['sang happy songs', 'said unhappy things in a low voice', 'worked very hard', 'slept all day'], a: 1 },
+      { q: 'What made the butter fall over?', c: ['the cow', 'the wife', 'a pig', 'the wind'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago in Norway, a man always grumbled.'],
@@ -145,6 +161,10 @@ export default {
       'If you were the little brother, how would you feel?',
       'What do you keep doing, even when nobody sees?',
     ],
+    quiz: [
+      { q: '“He went halfway up.” What does ‘halfway’ mean?', c: ['all the way to the top', 'not at all', 'to the middle', 'back down'], a: 2 },
+      { q: 'What did the princess give to the rider?', c: ['golden apples', 'a gold horse', 'a glass crown', 'silver coins'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago in Norway, a farmer had three sons.'],
       ['해설', 'Every summer night, someone ate all the grass.'],
@@ -178,6 +198,10 @@ export default {
       'Was the story funny?',
       'If you were the traveler, would you keep asking?',
       'How do you ask grown-ups for help?',
+    ],
+    quiz: [
+      { q: '“A tiny, tiny old man sat inside.” What does ‘tiny’ mean?', c: ['very tall', 'very loud', 'very small', 'very angry'], a: 2 },
+      { q: 'How many times did the traveler ask before he found the father?', c: ['three times', 'seven times', 'two times', 'ten times'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago in Norway, a traveler walked and walked.'],
@@ -213,6 +237,10 @@ export default {
       'If you were the tomte, what would you do?',
       'Were you ever angry, and then sorry?',
     ],
+    quiz: [
+      { q: '“Mom made hot porridge.” What is ‘porridge’?', c: ['a warm, soft food in a bowl', 'a cold drink', 'a kind of bread', 'a sweet cake'], a: 0 },
+      { q: 'What did the tomte do to the cows when he was angry?', c: ['gave them more hay', 'tied their tails together', 'let them out of the barn', 'painted them red'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago in Sweden, a tiny tomte lived on a farm.'],
       ['해설', 'He had a red hat and a white beard.'],
@@ -245,6 +273,10 @@ export default {
       'Did you like the story?',
       'If you were the birch tree, what song would you play?',
       'What is your favorite song?',
+    ],
+    quiz: [
+      { q: '“His tears became blue pearls.” What are ‘pearls’?', c: ['big green leaves', 'loud songs', 'small, round, shiny stones', 'tiny fish'], a: 2 },
+      { q: 'Why was the birch tree crying?', c: ['It lost its leaves in winter.', 'People broke its branches and no one loved it.', 'A bear hurt it.', 'It could not sing.'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago in Finland, an old man sang beautiful songs.'],
@@ -279,6 +311,10 @@ export default {
       'If you were the boy, what would you do?',
       'Who is a good friend that helps you?',
     ],
+    quiz: [
+      { q: '“We can spit the water on it!” What does ‘spit’ mean?', c: ['push water out of your mouth', 'drink very fast', 'pour from a cup', 'blow like the wind'], a: 0 },
+      { q: 'Why did the trolls stop chasing the boy?', c: ['The trolls fell asleep again.', 'The river was too deep.', 'The big troll got stuck in the mountain.', 'The cow ran back to the cave.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago in Iceland, a boy had a cow named Bukolla.'],
       ['해설', 'One morning, Bukolla was gone!'],
@@ -312,6 +348,10 @@ export default {
       'Was the story fun?',
       'If you were the pot, where would you hop?',
       'What did you share with a friend?',
+    ],
+    quiz: [
+      { q: '“The man traded the cow for a little pot.” What does ‘traded’ mean?', c: ['gave one thing to get another', 'lost it on the road', 'sold it for gold', 'hid it in the barn'], a: 0 },
+      { q: 'Where did the pot take the rich man?', c: ['to his gold room', 'to the poor man’s house', 'far away to the hay', 'to the kitchen'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago in Denmark, there was a poor man and his wife.'],

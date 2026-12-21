@@ -9,6 +9,10 @@ export default {
       'Why did people join the seven islands together?',
       'Where would you like to go by train?',
     ],
+    quiz: [
+      { q: '“I can feel the sea breeze!” What is a ‘breeze’?', c: ['a light, soft wind', 'a big wave', 'heavy rain', 'hot sunshine'], a: 0 },
+      { q: 'What was the old name of Mumbai?', c: ['Marathi', 'Koli', 'Bombay', 'Agra'], a: 2 },
+    ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Mumbai, India.'],
       ['정우', 'I can feel the sea breeze!'],
@@ -43,6 +47,10 @@ export default {
       'How do the lunch box carriers find the right person?',
       'What would you put in a lunch box for a friend?',
     ],
+    quiz: [
+      { q: '“Dip buttery bread in vegetable curry.” What does ‘buttery’ mean?', c: ['very dry', 'very spicy', 'full of butter', 'very cold'], a: 2 },
+      { q: 'How do dabbawalas find the owner of each lunch box?', c: ['They ask the taxi drivers.', 'They read marks on each box.', 'They call each house.', 'They guess by the smell.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Mumbai.'],
       ['해설', 'Today, he went to the beach with Aditi.'],
@@ -75,6 +83,10 @@ export default {
       'Did you enjoy our visit to Agra?',
       'Why did the emperor build such a beautiful building?',
       'What would you make for someone you love?',
+    ],
+    quiz: [
+      { q: '“A sultan made Agra his capital.” What is a ‘sultan’?', c: ['a kind of bird', 'a big river', 'a ruler, like a king', 'a famous painter'], a: 2 },
+      { q: 'What is the Taj Mahal made of?', c: ['red stone', 'wood', 'glass', 'white marble'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Agra by train.'],
@@ -110,6 +122,10 @@ export default {
       'Why can’t smoky cars go near the Taj Mahal?',
       'What pattern would you make with little stones?',
     ],
+    quiz: [
+      { q: '“Bedai is puffy fried bread.” What does ‘puffy’ mean?', c: ['flat and thin', 'round and full of air', 'hard and cold', 'wet and soggy'], a: 1 },
+      { q: 'On which day is the Taj Mahal closed to visitors?', c: ['Sunday', 'Monday', 'Saturday', 'Friday'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Agra.'],
       ['해설', 'Today, he went to the morning market with Aman.'],
@@ -143,6 +159,10 @@ export default {
       'Did you enjoy our visit to the rock city of Petra?',
       'How did the Nabataeans get water in the dry land?',
       'If you carved a house in a rock, what would it look like?',
+    ],
+    quiz: [
+      { q: '“They carved big buildings right into the rock!” What does ‘carved’ mean?', c: ['painted it bright', 'cut shapes into it', 'built it with bricks', 'covered it with sand'], a: 1 },
+      { q: 'What did the Nabataeans make to collect rainwater?', c: ['tents', 'boats', 'towers', 'channels'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived at Petra in Jordan.'],
@@ -178,6 +198,10 @@ export default {
       'Why is maqluba called upside down?',
       'How would you welcome a guest to your home?',
     ],
+    quiz: [
+      { q: '“Its water is very salty.” What does ‘salty’ mean?', c: ['full of sugar', 'very sour', 'full of salt', 'very cold'], a: 2 },
+      { q: 'What are Bedouin tents made of?', c: ['palm leaves', 'stone', 'colored sand', 'goat hair'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo visited the rock city of Petra.'],
       ['해설', 'Today, he visited Yara’s home in Wadi Musa.'],
@@ -211,6 +235,10 @@ export default {
       'Did you enjoy our first day on Zanzibar?',
       'What happened when ships from many lands came here?',
       'What special greeting would you make with a friend?',
+    ],
+    quiz: [
+      { q: '“African, Arab, and Indian ways mixed together!” What does ‘mixed’ mean?', c: ['stayed far apart', 'went away', 'came together as one', 'got lost'], a: 2 },
+      { q: 'What are the houses in Stone Town made of?', c: ['wood', 'red bricks', 'white marble', 'coral stone'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Zanzibar by boat.'],
@@ -246,6 +274,10 @@ export default {
       'Why do people call Zanzibar the spice island?',
       'What words would you like to write on your clothes?',
     ],
+    quiz: [
+      { q: '“Children say shikamoo to show respect.” What is ‘respect’?', c: ['a loud laugh', 'polite care for someone important', 'a sad feeling', 'a funny joke'], a: 1 },
+      { q: 'What are dala-dalas?', c: ['wooden boats', 'red monkeys', 'rice dishes', 'small buses'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Stone Town.'],
       ['해설', 'Tonight, he went to the night food market with Juma.'],
@@ -278,6 +310,10 @@ export default {
       'Did you enjoy our first day in windy Wellington?',
       'Why did Wellington become the new capital?',
       'What would you like to do on a very windy day?',
+    ],
+    quiz: [
+      { q: '“Two water guardians lived in the harbor.” What are ‘guardians’?', c: ['ones who steal things', 'ones who sing songs', 'ones who catch fish', 'ones who keep others safe'], a: 3 },
+      { q: 'What did women in New Zealand win in 1893?', c: ['a big boat race', 'a new museum', 'the right to vote', 'a red cable car'], a: 2 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Wellington, New Zealand.'],
@@ -312,6 +348,10 @@ export default {
       'Did you have fun in Wellington?',
       'Why is Te Papa built on rubber pads?',
       'What place in your town would you show a friend?',
+    ],
+    quiz: [
+      { q: '“It is brown and fuzzy, like the kiwi bird.” What does ‘fuzzy’ mean?', c: ['covered in soft short hair', 'smooth and shiny', 'hard and sharp', 'wet and slippery'], a: 0 },
+      { q: 'What is paua shell used for in Maori carvings?', c: ['teeth', 'eyes', 'hair', 'hands'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Wellington.'],

@@ -9,6 +9,10 @@ export default {
       'If you were Sinbad in the sea, what would you think?',
       'Did you ever keep trying when it was hard?',
     ],
+    quiz: [
+      { q: '“You are alive!” What does ‘alive’ mean?', c: ['very wet', 'not dead, still living', 'very rich', 'very tired'], a: 1 },
+      { q: 'What did Sinbad hold on to in the sea?', c: ['a big wooden tub', 'the whale’s tail', 'a long rope', 'a small boat'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, a young man named Sinbad lived in Baghdad.'],
       ['신드바드', 'What is across the sea? I want to see!'],
@@ -45,6 +49,10 @@ export default {
       'If you were Sinbad in the deep valley, what would you do?',
       'Who do you want to share good things with?',
     ],
+    quiz: [
+      { q: '“It landed in a deep valley.” What is a ‘valley’?', c: ['the top of a hill', 'the middle of the sea', 'a big round egg', 'low land between mountains'], a: 3 },
+      { q: 'What did Sinbad first think the big, round, white thing was?', c: ['a house', 'a cloud', 'a rock', 'a ship'], a: 0 },
+    ],
     lines: [
       ['해설', 'Sinbad went to sea again.'],
       ['해설', 'The ship stopped at a pretty island.'],
@@ -80,6 +88,10 @@ export default {
       'If you were Sinbad, what trick would you use?',
       'What can you say when someone takes too much from you?',
     ],
+    quiz: [
+      { q: '“Sinbad squeezed sweet grapes into a big gourd.” What is a ‘gourd’?', c: ['a big wooden boat', 'a hard fruit shell used as a cup', 'a long rope', 'a soft hat'], a: 1 },
+      { q: 'What broke Sinbad’s ship on his fifth trip?', c: ['a giant whale', 'the old man', 'a big rock', 'a big storm'], a: 3 },
+    ],
     lines: [
       ['해설', 'Sinbad went on his fifth trip.'],
       ['해설', 'A big storm broke his ship. Crash, boom!'],
@@ -114,6 +126,10 @@ export default {
       'Did the story make you laugh?',
       'If you were the woodcutter, what would your last wish be?',
       'Did you ever say something when you were angry?',
+    ],
+    quiz: [
+      { q: '“The wife scolded him again and again.” What does ‘scolded’ mean?', c: ['spoke angrily to him', 'gave him a hug', 'cooked him dinner', 'sang him a song'], a: 0 },
+      { q: 'What did the woodcutter wish for first?', c: ['gold', 'a palace', 'a sausage', 'to be a king'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, a poor woodcutter lived with his wife.'],
@@ -151,6 +167,10 @@ export default {
       'If you were the princess, what would you tell Riquet?',
       'What is one good thing about your friend?',
     ],
+    quiz: [
+      { q: '“He had a funny tuft of hair.” What is a ‘tuft’?', c: ['a big hat', 'a small bunch of hair', 'a gold crown', 'a long beard'], a: 1 },
+      { q: 'What did the princess forget?', c: ['the way home', 'how to read', 'her own name', 'her promise to Riquet'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, a prince named Riquet was born.'],
       ['해설', 'He had a funny tuft of hair. He did not look like others.'],
@@ -186,6 +206,10 @@ export default {
       'Was the story exciting?',
       'If you were the daughter, how would you find his name?',
       'Did a small lie ever make a big problem?',
+    ],
+    quiz: [
+      { q: 'What is an ‘imp’?', c: ['a big king', 'a kind of pie', 'a spinning wheel', 'a little magic creature'], a: 3 },
+      { q: 'What did the imp offer to do for the daughter?', c: ['bake pies for her', 'find the king', 'spin thread for her', 'teach her to sing'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, a mother baked five pies.'],
@@ -223,6 +247,10 @@ export default {
       'If you were Molly in the sack, what would you do?',
       'What helps you stay calm when you are scared?',
     ],
+    quiz: [
+      { q: '“The sisters tiptoed out.” What does ‘tiptoed’ mean?', c: ['walked quietly on their toes', 'ran very loudly', 'jumped up and down', 'crawled on the floor'], a: 0 },
+      { q: 'Who got into the sack instead of Molly?', c: ['the giant', 'the giant’s wife', 'Molly’s sister', 'the king'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, Molly and her two sisters got lost in the woods.'],
       ['해설', 'At night, they found a big house.'],
@@ -257,6 +285,10 @@ export default {
       'Did you like clever Jack?',
       'If you were Jack, what trick would you use?',
       'Did you ever fix a problem with a good idea?',
+    ],
+    quiz: [
+      { q: '“Jack blew his horn.” What is a ‘horn’ here?', c: ['a long stick', 'a deep hole', 'a thing you blow to make sound', 'a big rope'], a: 2 },
+      { q: 'How did Jack catch Cormoran?', c: ['The giant fell in a hole.', 'He tied him with rope.', 'He gave him a magic drink.', 'He locked him in a cave.'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, a boy named Jack lived by the sea.'],
@@ -293,6 +325,10 @@ export default {
       'Did the story touch your heart?',
       'If you were the youngest daughter, how would you show love?',
       'How much do you love your family? Like what?',
+    ],
+    quiz: [
+      { q: 'She made a coat from rushes. What are ‘rushes’?', c: ['soft silk', 'old dishes', 'pretty flowers', 'tall grass plants by water'], a: 3 },
+      { q: 'How did the youngest daughter say she loved her father?', c: ['as much as her life', 'more than the whole world', 'like meat loves salt', 'like a bird loves the sky'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, a rich man had three daughters.'],

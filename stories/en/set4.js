@@ -191,6 +191,10 @@ export default {
       'If you were the Rabbit, what would you do?',
       'When you are in trouble, how do you stay calm?',
     ],
+    quiz: [
+      { q: '“You tricked me!” What does ‘tricked’ mean?', c: ['helped', 'fooled', 'carried', 'found'], a: 1 },
+      { q: 'What made the Sea King well?', c: ['a plant the turtle found', 'a rabbit liver', 'a rice cake', 'a long sleep'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, a Sea King lived in a palace under the sea.'],
       ['해설', 'One day, the Sea King got very sick.'],
@@ -226,6 +230,10 @@ export default {
       'Thank you for listening!',
       'If you were the goblins, what would you do?',
       'What makes you happy, like singing?',
+    ],
+    quiz: [
+      { q: 'What is a ‘lump’?', c: ['a kind of hat', 'a long horn', 'a little song', 'a bump on the body'], a: 3 },
+      { q: 'Where did the kind grandpa rest when it got dark?', c: ['under a big tree', 'in an empty house', 'in a goblin cave', 'at his friend’s house'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago, an old man had a big lump on his cheek.'],
@@ -263,6 +271,10 @@ export default {
       'If you were the magpie, what would you do?',
       'Who helped you before? How did you say thank you?',
     ],
+    quiz: [
+      { q: '“A promise is a promise.” What is a ‘promise’?', c: ['saying you will surely do something', 'a kind of bell', 'a long song', 'a small present'], a: 0 },
+      { q: 'Who rang the temple bell?', c: ['the snake', 'the young man', 'a monk', 'the magpies'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, a young man was walking to the big city.'],
       ['해설', 'On the mountain road, he heard a bird. Caw, caw!'],
@@ -298,6 +310,10 @@ export default {
       'Was the story fun?',
       'If you were one of Grandma’s friends, how would you help?',
       'When did you work together with friends?',
+    ],
+    quiz: [
+      { q: 'What is ‘porridge’?', c: ['a cold drink', 'a warm, sweet soup', 'a hard bread', 'a big jar'], a: 1 },
+      { q: 'Where did the turtle hide?', c: ['in the fire', 'under the mat', 'in the water jar', 'on the roof'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, a grandma lived alone near a mountain.'],
@@ -335,6 +351,10 @@ export default {
       'If you were Kongjwi, what would you do?',
       'Who helps you when things are hard?',
     ],
+    quiz: [
+      { q: 'What is a ‘stepmother’?', c: ['a dad’s new wife', 'a mom’s sister', 'a grandma', 'a teacher'], a: 0 },
+      { q: 'What happened when Patjwi tried the shoe?', c: ['It fit just right.', 'The shoe broke.', 'She fell into the water.', 'Her foot did not fit.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, there was a kind girl. Her name was Kongjwi.'],
       ['해설', 'Her stepmother loved only her own girl, Patjwi.'],
@@ -370,6 +390,10 @@ export default {
       'Did you laugh at the story?',
       'If you were the bride, what would you do?',
       'What is something special you are good at?',
+    ],
+    quiz: [
+      { q: 'What does ‘thirsty’ mean?', c: ['wanting sleep', 'very sad', 'very tired', 'wanting water'], a: 3 },
+      { q: 'Why did the bride’s face turn yellow?', c: ['She ate too many pears.', 'She held in her farts.', 'She was very cold.', 'She worked all night.'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago, a young bride came to a new family.'],
@@ -407,6 +431,10 @@ export default {
       'If you were the woodcutter, what would you do?',
       'Is there a promise you keep every day?',
     ],
+    quiz: [
+      { q: 'What is a ‘full moon’?', c: ['a very thin moon', 'the sun at noon', 'a sky with no moon', 'a big, round, bright moon'], a: 3 },
+      { q: 'How did the woodcutter get to the sky?', c: ['He got in a bucket.', 'He put on a fairy dress.', 'He rode the deer.', 'He climbed a tall tree.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, a kind woodcutter lived in the mountains.'],
       ['사슴', 'Help! A hunter is coming! Please hide me!'],
@@ -442,6 +470,10 @@ export default {
       'Did you enjoy the story?',
       'If you were the younger brother, what would you do?',
       'What good things do you share with your family?',
+    ],
+    quiz: [
+      { q: 'What does ‘greedy’ mean?', c: ['happy to share', 'wanting too much for yourself', 'very sleepy', 'very scared'], a: 1 },
+      { q: 'What happened to the older brother’s nose?', c: ['It turned red.', 'It turned blue.', 'It grew long.', 'It fell off.'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, there were two brothers.'],
@@ -479,6 +511,10 @@ export default {
       'If you were the tiger, what would you do?',
       'What was scary to you before, but not now?',
     ],
+    quiz: [
+      { q: 'What is a ‘thief’?', c: ['a person who grows rice', 'a person who sells fruit', 'a person who takes other people’s things', 'a person who helps others'], a: 2 },
+      { q: 'What did the thief think the tiger was?', c: ['a cow', 'a dog', 'a gotgam', 'a horse'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, on a snowy winter night, a tiger came down.'],
       ['호랑이', 'Roar! I am hungry. Let me look in the village.'],
@@ -515,6 +551,10 @@ export default {
       'If you were the brothers, what would you do?',
       'What nice thing can you do for your family?',
     ],
+    quiz: [
+      { q: 'What does ‘quietly’ mean?', c: ['very loudly', 'very fast', 'without making noise', 'with a big smile'], a: 2 },
+      { q: 'Why did the big brother give rice to his brother?', c: ['His brother was sick.', 'His brother asked for it.', 'His wife wanted to move.', 'His brother had a new home.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, two good brothers lived in a village.'],
       ['해설', 'They grew rice together in their fields.'],
@@ -550,6 +590,10 @@ export default {
       'Did you like the story?',
       'If you had the magic millstone, what would you make?',
       'When do you need to stop, even if you want more?',
+    ],
+    quiz: [
+      { q: 'What does ‘salty’ mean?', c: ['tasting of sugar', 'tasting of salt', 'very cold', 'very clean'], a: 1 },
+      { q: 'What did the thief ask the millstone to make?', c: ['salt', 'rice', 'gold', 'sugar'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, a king had a magic millstone.'],

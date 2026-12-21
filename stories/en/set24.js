@@ -9,6 +9,10 @@ export default {
       'Whose name did the city of Vancouver get?',
       'Would you rather visit the sea or the mountains?',
     ],
+    quiz: [
+      { q: '“Winters are mild here.” What does ‘mild’ mean?', c: ['very snowy', 'not too cold', 'very long', 'very dark'], a: 1 },
+      { q: 'What does the steam clock in Gastown do?', c: ['It rings like a bell.', 'It flashes bright lights.', 'It whistles and puffs steam.', 'It plays the drums.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Today Jungwoo and the Guide came to Vancouver, Canada.'],
       ['정우', 'Look! The sea is in front, and mountains are behind!'],
@@ -42,6 +46,10 @@ export default {
       'Did you like the food and life in Vancouver?',
       'What stories did Native people carve on totem poles?',
       'What would you carve on a pole about your family?',
+    ],
+    quiz: [
+      { q: '“You chill it and cut it.” What does ‘chill’ mean?', c: ['make it hot', 'make it cold', 'make it wet', 'make it bigger'], a: 1 },
+      { q: 'What is special about the SkyTrain?', c: ['It runs on water.', 'It flies over mountains.', 'It runs only at night.', 'It has no driver.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo saw Stanley Park and the steam clock.'],
@@ -77,6 +85,10 @@ export default {
       'What does the name Quebec mean?',
       'What would you look for on an old city wall?',
     ],
+    quiz: [
+      { q: 'What does ‘narrow’ mean?', c: ['very tall', 'not wide', 'very new', 'very bright'], a: 1 },
+      { q: 'What is the Chateau Frontenac?', c: ['a hotel like a castle', 'a big waterfall', 'a narrow old street', 'a little cable train'], a: 0 },
+    ],
     lines: [
       ['해설', 'Today Jungwoo and the Guide came to Quebec City, Canada.'],
       ['정우', 'Look! There is a stone wall on the hill!'],
@@ -110,6 +122,10 @@ export default {
       'Did you like the food and winter in Quebec City?',
       'Where do people pour hot syrup to make maple taffy?',
       'What would you like to do on a snowy day?',
+    ],
+    quiz: [
+      { q: '“The cheese squeaks when I chew it.” What does ‘squeaks’ mean?', c: ['makes a small high sound', 'melts away fast', 'tastes very sour', 'turns bright red'], a: 0 },
+      { q: 'When do families often share tourtiere?', c: ['in late January', 'around Christmas', 'around March', 'on hot summer days'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo saw the old walls and the big falls.'],
@@ -145,6 +161,10 @@ export default {
       'Why are the houses in La Boca so colorful?',
       'What colors would you paint the houses on your street?',
     ],
+    quiz: [
+      { q: 'What does ‘leftover’ paint mean?', c: ['paint still left after use', 'brand new paint', 'very dark paint', 'paint from far away'], a: 0 },
+      { q: 'What does the name Buenos Aires mean?', c: ['pink house', 'good air or good winds', 'May Square', 'wide river'], a: 1 },
+    ],
     lines: [
       ['해설', 'Today Jungwoo and the Guide came to Buenos Aires, Argentina.'],
       ['정우', 'The river is as wide as the sea!'],
@@ -178,6 +198,10 @@ export default {
       'Did you like the food and tango in Buenos Aires?',
       'What do you say when you want no more mate?',
       'What food do you want when your family gets together?',
+    ],
+    quiz: [
+      { q: 'Empanadas are baked ‘pastries’. What are pastries?', c: ['cold sweet drinks', 'small fresh fruits', 'fried slices of fish', 'baked foods made of dough'], a: 3 },
+      { q: 'What do kids at public schools wear?', c: ['white coats over their clothes', 'red hats', 'flower necklaces', 'dance shoes'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo walked down colorful Caminito Street.'],
@@ -213,6 +237,10 @@ export default {
       'What did old Hawaiian sailors watch to find their way?',
       'If you followed the stars, which star would you look for?',
     ],
+    quiz: [
+      { q: '“King Kamehameha united the islands.” What does ‘united’ mean?', c: ['broke into many parts', 'sailed far away from', 'built tall walls on', 'joined together into one'], a: 3 },
+      { q: 'What is Diamond Head?', c: ['an old volcano crater', 'a palace for kings', 'a beach for surfing', 'a big canoe'], a: 0 },
+    ],
     lines: [
       ['해설', 'Today Jungwoo and the Guide came to Honolulu, Hawaii.'],
       ['정우', 'The sea is sparkling, and the palm trees are waving!'],
@@ -246,6 +274,10 @@ export default {
       'Mahalo! Did you like the food and culture of Honolulu?',
       'What do hula dancers tell with their hands?',
       'Like a lei, what gift would you give to say thanks?',
+    ],
+    quiz: [
+      { q: '“We cook and pound taro root.” What does ‘pound’ mean?', c: ['cut into thin slices', 'hit hard again and again', 'wash in cold water', 'dry in the sun'], a: 1 },
+      { q: 'What is May first in Hawaii?', c: ['New Year', 'Hula Day', 'Surfing Day', 'Lei Day'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo saw Iolani Palace and Waikiki.'],
@@ -281,6 +313,10 @@ export default {
       'What did the Maori build on the volcano hills?',
       'If you climbed a volcano hill, what would you look at first?',
     ],
+    quiz: [
+      { q: 'What is a ‘harbor’?', c: ['a tall stone tower', 'the top of a volcano', 'a safe place for boats', 'a big field of grass'], a: 2 },
+      { q: 'Where did the capital move in 1865?', c: ['to Wellington', 'to Auckland', 'to Rangitoto Island', 'to the Sky Tower'], a: 0 },
+    ],
     lines: [
       ['해설', 'Today Jungwoo and the Guide came to Auckland, New Zealand.'],
       ['정우', 'Look! So many white sailboats in the harbor!'],
@@ -314,6 +350,10 @@ export default {
       'Did you like the food and Maori culture of Auckland?',
       'How do people do the hongi, and what do they share?',
       'What would you remember and wish for at New Year?',
+    ],
+    quiz: [
+      { q: '“They stamp and shout.” What does ‘stamp’ mean?', c: ['clap hands softly', 'sit down quietly', 'hit the ground hard with feet', 'jump into the water'], a: 2 },
+      { q: 'Why do New Zealanders call themselves Kiwis?', c: ['after a bird that cannot fly', 'after a sweet potato', 'after a Maori chief', 'after a big volcano'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo saw the volcanoes and harbors of Auckland.'],

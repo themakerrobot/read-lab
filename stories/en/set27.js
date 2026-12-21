@@ -9,6 +9,10 @@ export default {
       'If you were Dori, what would you tell Grandpa?',
       'When did a new idea make you feel better?',
     ],
+    quiz: [
+      { q: '“He tripped on a rock.” What does ‘tripped’ mean?', c: ['hit his foot and almost fell', 'sang a song', 'ate some food', 'ran very fast'], a: 0 },
+      { q: 'Dori said ten falls give how many years?', c: ['three years', 'six years', 'thirty years', 'ten years'], a: 2 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there was a special hill.'],
       ['해설', 'People said, if you fall here, you live only three years.'],
@@ -43,6 +47,10 @@ export default {
       'If you were the Judge, how would you find the thief?',
       'When did a strange idea turn out to be smart?',
     ],
+    quiz: [
+      { q: '“I know my mark.” What is a ‘mark’ here?', c: ['a special sign on something', 'a kind of cloth', 'a big stone', 'a loud sound'], a: 0 },
+      { q: 'What did the Judge tell the people to bring?', c: ['stones', 'money', 'silk', 'rice'], a: 2 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a man was selling silk.'],
       ['비단장수', 'I am so tired. I will rest by this stone.'],
@@ -76,6 +84,10 @@ export default {
       'If you were Grandma, what would you share with Puppy?',
       'What funny word do you like to say?',
     ],
+    quiz: [
+      { q: 'What does ‘crooked’ mean?', c: ['very long', 'very new', 'very clean', 'bent, not straight'], a: 3 },
+      { q: 'What did Grandma give the puppy?', c: ['a bone', 'some milk', 'crunchy rice snacks', 'a rice cake'], a: 2 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there was a crooked grandma.'],
       ['해설', 'She had a crooked stick and walked a crooked road.'],
@@ -108,6 +120,10 @@ export default {
       'Did you like the story?',
       'If you were the Woodcutter, would you help the Tiger?',
       'When did someone thank you for your help?',
+    ],
+    quiz: [
+      { q: 'What is your ‘throat’?', c: ['the top of your head', 'the back of your hand', 'the bottom of your foot', 'the inside of your neck'], a: 3 },
+      { q: 'How did the tiger help the woodcutter?', c: ['He gave him a bone.', 'He took him to the special root.', 'He cut wood for him.', 'He made tea for his mother.'], a: 1 },
     ],
     lines: [
       ['해설', 'Once upon a time, a kind woodcutter lived with his mother.'],
@@ -145,6 +161,10 @@ export default {
       'If you were Papa Mole, who would you think is strongest?',
       'What is a great power your family has?',
     ],
+    quiz: [
+      { q: '“When a mole digs under me.” What does ‘digs’ mean?', c: ['flies in the sky', 'makes a hole in the ground', 'swims in the water', 'sings a song'], a: 1 },
+      { q: 'Who did the Sun say was stronger?', c: ['Wind', 'the Stone Statue', 'a mole', 'Cloud'], a: 3 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a mole family lived under the ground.'],
       ['아빠두더지', 'Our daughter needs the strongest husband in the world.'],
@@ -176,6 +196,10 @@ export default {
       'Did you enjoy the story?',
       'If you were the Boy, what would you say to the Mayor?',
       'What can you say when someone asks something silly?',
+    ],
+    quiz: [
+      { q: '“There was a mean mayor.” What does ‘mean’ mean here?', c: ['very rich', 'not kind', 'very funny', 'very old'], a: 1 },
+      { q: 'What did the Mayor tell the farmer to bring?', c: ['a snake', 'a bag of rice', 'some firewood', 'a basket of berries'], a: 3 },
     ],
     lines: [
       ['해설', 'Once upon a time, there was a mean mayor.'],
@@ -209,6 +233,10 @@ export default {
       'If you were the Youngest, would you marry the Toad?',
       'Who is a friend that is kind inside?',
     ],
+    quiz: [
+      { q: 'What does ‘bumpy’ mean?', c: ['very soft', 'very shiny', 'very tiny', 'not smooth'], a: 3 },
+      { q: 'Who was inside the toad skin?', c: ['a little frog', 'an old man', 'a fine young man', 'a sky fairy'], a: 2 },
+    ],
     lines: [
       ['해설', 'Once upon a time, an old couple had no children.'],
       ['해설', 'One day, a toad hopped to Grandma. Hop, hop!'],
@@ -240,6 +268,10 @@ export default {
       'Was the story fun?',
       'If you were Kingfisher, what would you say to Grasshopper?',
       'What can you do when a friend makes a mistake?',
+    ],
+    quiz: [
+      { q: 'What does ‘show off’ mean?', c: ['act like you are the best', 'help your friends', 'go to sleep', 'say sorry'], a: 0 },
+      { q: 'What happened to Kingfisher’s beak?', c: ['It got shiny.', 'It got thin.', 'It broke.', 'It got long.'], a: 3 },
     ],
     lines: [
       ['해설', 'Once upon a time, three friends lived in a field.'],
@@ -273,6 +305,10 @@ export default {
       'Did you enjoy the story?',
       'If you were the Tree Boy, would you help the ants?',
       'When did you help a small animal?',
+    ],
+    quiz: [
+      { q: 'What does ‘floated’ mean?', c: ['sank to the bottom', 'flew in the sky', 'stayed on top of the water', 'ran on the road'], a: 2 },
+      { q: 'Why did the Other Boy tell a lie?', c: ['to trick the Tree Boy', 'to help the ants', 'to get some rice', 'to save his father'], a: 0 },
     ],
     lines: [
       ['해설', 'Once upon a time, a boy was born to a big tree.'],
@@ -308,6 +344,10 @@ export default {
       'If you were the Fire Dog, would you bite the Sun or the Moon?',
       'What would be hard in a world with no sun?',
     ],
+    quiz: [
+      { q: 'What does ‘spat out’ mean?', c: ['pushed out of his mouth', 'ate it all', 'hid it', 'gave it away'], a: 0 },
+      { q: 'Why did the King want the sun?', c: ['He was cold.', 'His land was too dark.', 'He wanted to eat it.', 'His dog was hungry.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there was a very dark land.'],
       ['해설', 'There was no sun and no moon.'],
@@ -340,6 +380,10 @@ export default {
       'Did you like the story?',
       'If you were the Scholar, how would you show you are real?',
       'Where should we throw away our nail clippings?',
+    ],
+    quiz: [
+      { q: 'What is a ‘scholar’?', c: ['a person who cooks', 'a person who fishes', 'a person who sells cats', 'a person who studies a lot'], a: 3 },
+      { q: 'Why did the Judge think the real scholar was fake?', c: ['He had a cat.', 'He looked like a rat.', 'He did not know about the spoons.', 'He was too old.'], a: 2 },
     ],
     lines: [
       ['해설', 'Once upon a time, a scholar studied in the mountains.'],
@@ -375,6 +419,10 @@ export default {
       'If you were the Young Man, would you help others first?',
       'When did helping someone make you happy, too?',
     ],
+    quiz: [
+      { q: '“Luck will follow you.” What does ‘follow’ mean?', c: ['come after', 'run away from', 'forget', 'hide from'], a: 0 },
+      { q: 'Why could the snake not become a dragon?', c: ['He had no pearls.', 'He was too small.', 'He had two magic pearls.', 'He could not swim.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a young man was always poor.'],
       ['총각', 'Why do I have no luck? I will ask the Spirit.'],
@@ -408,6 +456,10 @@ export default {
       'If you were Oseong, what clever idea would you have?',
       'What can you say when something feels unfair?',
     ],
+    quiz: [
+      { q: 'What are ‘servants’?', c: ['children of the lord', 'tall trees', 'friendly neighbors', 'people who work in a house'], a: 3 },
+      { q: 'What did the Old Lord say at the end?', c: ['Fix my door now.', 'Go away, boy.', 'Give back all the persimmons.', 'Cut down the branch.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, people told a story about a clever boy.'],
       ['해설', 'His name was Oseong.'],
@@ -439,6 +491,10 @@ export default {
       'Was the story fun?',
       'If you were the Black Ox, how would you feel?',
       'When did you speak kindly to protect a friend?',
+    ],
+    quiz: [
+      { q: 'What does ‘whispered’ mean?', c: ['shouted loudly', 'spoke very softly', 'sang a song', 'laughed hard'], a: 1 },
+      { q: 'Which ox did the farmer say works a little better?', c: ['the black ox', 'the white ox', 'the yellow ox', 'the brown ox'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, people told a story about Hwang Hui.'],
@@ -473,6 +529,10 @@ export default {
       'If you had the magic hat, what would you do?',
       'When did you do the right thing when nobody saw?',
     ],
+    quiz: [
+      { q: 'What does ‘disappeared’ mean?', c: ['got very big', 'fell asleep', 'started to sing', 'could not be seen'], a: 3 },
+      { q: 'What did his wife use to fix the hole?', c: ['a blue patch', 'some paper', 'a red patch', 'a leaf'], a: 2 },
+    ],
     lines: [
       ['해설', 'One night, a woodcutter saw goblins playing.'],
       ['도깨비', 'Hat on, you cannot see me! Hat off, you can!'],
@@ -504,6 +564,10 @@ export default {
       'Was the story fun?',
       'If you were the Farmer, what would you do with the money?',
       'When did you keep a promise to a friend?',
+    ],
+    quiz: [
+      { q: '“Please lend me three coins.” What does ‘lend’ mean?', c: ['take away', 'give for a short time', 'throw out', 'sell'], a: 1 },
+      { q: 'Why did the goblin come every night?', c: ['He wanted more coins.', 'He liked the farmer’s rice.', 'He forgot he had paid.', 'He lost his way.'], a: 2 },
     ],
     lines: [
       ['해설', 'Once upon a time, a kind farmer lived in a village.'],
@@ -538,6 +602,10 @@ export default {
       'If you were the Turtle, how would you feel?',
       'How do you take care of a pet or a friend?',
     ],
+    quiz: [
+      { q: '“Please be gentle with the turtle.” What does ‘gentle’ mean?', c: ['fast and loud', 'big and strong', 'angry and mean', 'soft and kind'], a: 3 },
+      { q: 'Where did the turtle go at the end?', c: ['to the market', 'to the big brother’s house', 'back to the pond', 'into the mountains'], a: 2 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there were two brothers.'],
       ['해설', 'Big Brother was greedy. Little Brother was kind.'],
@@ -570,6 +638,10 @@ export default {
       'Was the story fun?',
       'If you were the Husband, how would you remember the name?',
       'When did you forget something funny?',
+    ],
+    quiz: [
+      { q: '“It is so chewy!” What does ‘chewy’ mean?', c: ['very hard and crunchy', 'soft and sticky to bite', 'very cold', 'very salty'], a: 1 },
+      { q: 'How did he remember the name chaltteok?', c: ['His wife told him.', 'He wrote it down.', 'He asked Grandma again.', 'His head got puffy like it.'], a: 3 },
     ],
     lines: [
       ['해설', 'Once upon a time, a man always forgot things.'],
@@ -604,6 +676,10 @@ export default {
       'If you got one grain of rice, what would you do?',
       'What small thing did you save to make something big?',
     ],
+    quiz: [
+      { q: '“She traded the chickens for a pig.” What does ‘traded’ mean?', c: ['gave one thing to get another', 'threw away', 'ate up', 'lost'], a: 0 },
+      { q: 'What did the Oldest Bride do with her rice?', c: ['She ate it.', 'She threw it away.', 'She fed it to a chick.', 'She planted it.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, a father lived with his three sons and their brides.'],
       ['시아버지', 'Who should keep the storehouse key?'],
@@ -637,6 +713,10 @@ export default {
       'If you were the Little Monk, would you want more rice?',
       'What are you thankful for today?',
     ],
+    quiz: [
+      { q: '“We have just enough.” What does ‘enough’ mean?', c: ['too little', 'nothing at all', 'as much as you need', 'far too much'], a: 2 },
+      { q: 'Why did more rice come out that day?', c: ['The hole got bigger.', 'The monks sang a song.', 'It rained a lot.', 'A traveler came to stay.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there was a little temple.'],
       ['해설', 'An old monk and a little monk lived there.'],
@@ -669,6 +749,10 @@ export default {
       'Did you enjoy the story?',
       'If you were the Youngest Daughter, what would you say?',
       'What did you do all by yourself?',
+    ],
+    quiz: [
+      { q: '“She invited him.” What does ‘invited’ mean?', c: ['sent him away', 'asked him to come', 'gave him money', 'forgot him'], a: 1 },
+      { q: 'What were the shining stones?', c: ['glass', 'ice', 'gold', 'coal'], a: 2 },
     ],
     lines: [
       ['해설', 'Once upon a time, a rich man had three daughters.'],

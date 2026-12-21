@@ -219,6 +219,10 @@ export default {
       'If you were a pig, what house would you make?',
       'What do you like about your home?',
     ],
+    quiz: [
+      { q: 'What is a ‘chimney’?', c: ['a big front door', 'a pipe for smoke on a roof', 'a small window', 'a pile of bricks'], a: 1 },
+      { q: 'What was the second pig’s house made of?', c: ['straw', 'bricks', 'sticks', 'stones'], a: 2 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there were three little pigs.'],
       ['해설', 'Each pig made a house.'],
@@ -254,6 +258,10 @@ export default {
       'Did you like the story?',
       'If you were Baby Bear, what would you say to Goldilocks?',
       'What is just right for you, hot soup or cold soup?',
+    ],
+    quiz: [
+      { q: 'What does ‘just right’ mean?', c: ['much too hot', 'not too much, not too little', 'very wrong', 'too big'], a: 1 },
+      { q: 'Where did the bears find Goldilocks?', c: ['on Papa Bear’s chair', 'in the kitchen', 'in Baby Bear’s bed', 'outside the house'], a: 2 },
     ],
     lines: [
       ['해설', 'Three bears lived in a little house in the woods.'],
@@ -291,6 +299,10 @@ export default {
       'If you were the Dog, would you help the Hen?',
       'How do you help at home?',
     ],
+    quiz: [
+      { q: 'What is ‘wheat’?', c: ['a plant used to make bread', 'a kind of animal', 'a big tree', 'a kind of fish'], a: 0 },
+      { q: 'What did the friends say when the hen asked for help planting?', c: ['I will!', 'Me too!', 'Not I!', 'Thank you!'], a: 2 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a little red hen lived on a farm.'],
       ['해설', 'One day, she found some seeds.'],
@@ -326,6 +338,10 @@ export default {
       'Did you like the story?',
       'If you were Jack, would you climb the beanstalk?',
       'What would you like to grow in a garden?',
+    ],
+    quiz: [
+      { q: 'What is a ‘giant’?', c: ['a tiny fairy', 'an old cow', 'a small bird', 'a very, very big person'], a: 3 },
+      { q: 'What did Jack get for the cow?', c: ['bread', 'a gold egg', 'magic beans', 'a harp'], a: 2 },
     ],
     lines: [
       ['해설', 'Once upon a time, Jack lived with his mom.'],

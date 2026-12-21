@@ -9,6 +9,10 @@ export default {
       'How did people cross the river before the bridges?',
       'How would you visit a friend across a river?',
     ],
+    quiz: [
+      { q: '“Hilly Buda is on the west.” What does ‘hilly’ mean?', c: ['very flat', 'full of water', 'having many hills', 'covered in snow'], a: 2 },
+      { q: 'What guards both ends of the Chain Bridge?', c: ['stone eagles', 'tall soldiers', 'white swans', 'stone lions'], a: 3 },
+    ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Budapest by train.'],
       ['정우', 'Look! There are beautiful bridges over the river!'],
@@ -42,6 +46,10 @@ export default {
       'Why does Budapest have so many thermal baths?',
       'What grown-up job would you like to try?',
     ],
+    quiz: [
+      { q: '“People honor the first king, Stephen.” What does ‘honor’ mean?', c: ['show deep respect for', 'laugh at', 'forget about', 'run away from'], a: 0 },
+      { q: 'What is Margaret Island?', c: ['a big market hall', 'an old warm bath', 'a park in the middle of the Danube', 'a castle on a hill'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Budapest.'],
       ['해설', 'Today, he went to the big market hall with Réka.'],
@@ -74,6 +82,10 @@ export default {
       'Did you enjoy our first day in Edinburgh?',
       'Why did people build a castle on a high rock?',
       'What would you announce at the same time every day?',
+    ],
+    quiz: [
+      { q: '“A small chapel is the oldest building.” What is a ‘chapel’?', c: ['a big castle', 'a busy street', 'an old ship', 'a small church'], a: 3 },
+      { q: 'What made the castle rock?', c: ['a big earthquake', 'an old volcano', 'the sea', 'people with tools'], a: 1 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Edinburgh by train.'],
@@ -109,6 +121,10 @@ export default {
       'Why do performers from around the world come to Edinburgh?',
       'What does your family do on New Year’s Day?',
     ],
+    quiz: [
+      { q: '“A loyal dog named Bobby.” What does ‘loyal’ mean?', c: ['always staying true to someone', 'very fast and strong', 'very small and cute', 'often angry and loud'], a: 0 },
+      { q: 'What is the national animal of Scotland?', c: ['the lion', 'the dog', 'the deer', 'the unicorn'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Edinburgh.'],
       ['해설', 'Today, he ate breakfast with Isla.'],
@@ -141,6 +157,10 @@ export default {
       'Did you enjoy our first day in Brussels?',
       'Why did people rebuild the Grand Place so beautifully?',
       'Are there signs in two languages near your home?',
+    ],
+    quiz: [
+      { q: '“He has many costumes.” What are ‘costumes’?', c: ['special clothes for dressing up', 'small toy cars', 'big street signs', 'old gold coins'], a: 0 },
+      { q: 'What does the Atomium look like?', c: ['a castle with towers', 'a giant iron crystal', 'a little boy', 'a golden square'], a: 1 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Brussels by train.'],
@@ -177,6 +197,10 @@ export default {
       'Why do people in Belgium paint comics on walls?',
       'What picture would you make with flowers?',
     ],
+    quiz: [
+      { q: '“Brussels waffles are light and crispy.” What does ‘crispy’ mean?', c: ['hard and crunchy when you bite', 'soft and wet', 'very sour', 'very cold'], a: 0 },
+      { q: 'Why are Brussels sprouts named after Brussels?', c: ['A king loved to eat them.', 'They look like the Atomium.', 'Farmers grew them near the city long ago.', 'They came from a comic book.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Brussels.'],
       ['해설', 'Today, he walked near the Grand Place with Noah.'],
@@ -209,6 +233,10 @@ export default {
       'Did you enjoy our first day in Zurich?',
       'What is good and hard about four languages in one country?',
       'What would you do by a clear lake?',
+    ],
+    quiz: [
+      { q: '“White swans float on the water.” What does ‘float’ mean?', c: ['sink to the bottom', 'stay on top of the water', 'fly very high', 'dive under the water'], a: 1 },
+      { q: 'Who made the colorful windows of the Fraumünster?', c: ['Chagall', 'Einstein', 'Charlemagne', 'the Romans'], a: 0 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Zurich by train.'],
@@ -244,6 +272,10 @@ export default {
       'Why can people swim safely in Zurich’s lake and river?',
       'How would you say goodbye to winter?',
     ],
+    quiz: [
+      { q: '“The cheese is so stretchy!” What does ‘stretchy’ mean?', c: ['very hard and dry', 'very hot and spicy', 'cold like ice', 'able to pull long without breaking'], a: 3 },
+      { q: 'What are Swiss trains famous for?', c: ['being very slow', 'having no seats', 'being on time', 'going across the lake'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Zurich.'],
       ['해설', 'Today, he went to an old town restaurant with Luca.'],
@@ -275,6 +307,10 @@ export default {
       'Did you enjoy our first day in Dublin?',
       'Why did monks paint colorful pictures in books?',
       'What book would you look for in an old library?',
+    ],
+    quiz: [
+      { q: '“Wild deer live in this huge park.” What does ‘huge’ mean?', c: ['very small', 'very old', 'very, very big', 'very wet'], a: 2 },
+      { q: 'Why is Ireland called the Emerald Isle?', c: ['It has many green gems.', 'Vikings painted it green.', 'Its buses are all green.', 'It rains a lot, so it is green.'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Dublin by plane.'],
@@ -310,6 +346,10 @@ export default {
       'Why did so many famous writers come from Dublin?',
       'Who would you march with in green clothes?',
     ],
+    quiz: [
+      { q: '“The harp is a symbol of Ireland.” What is a ‘symbol’?', c: ['a kind of fast music', 'a big gold coin', 'a sign that stands for something', 'a tall stone tower'], a: 2 },
+      { q: 'What did people make lanterns from long ago?', c: ['pumpkins', 'potatoes', 'old harps', 'turnips'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Dublin.'],
       ['해설', 'Today, he went to a cozy restaurant with Ciara.'],
@@ -342,6 +382,10 @@ export default {
       'Did you enjoy our first day in Warsaw?',
       'Why did people rebuild the Old Town just like before?',
       'What symbol would you choose to protect your town?',
+    ],
+    quiz: [
+      { q: '“People rebuilt it like before.” What does ‘rebuilt’ mean?', c: ['built it again', 'broke it again', 'left it alone', 'sold it'], a: 0 },
+      { q: 'Where does the big Chopin statue sit?', c: ['on top of a tall column', 'under a willow tree', 'in the Old Town Square', 'on a boat in the lake'], a: 1 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Warsaw by train.'],
@@ -376,6 +420,10 @@ export default {
       'Can you hear the piano music now?',
       'Why do Polish families set an extra plate?',
       'How would you celebrate your name day?',
+    ],
+    quiz: [
+      { q: '“We set an extra plate.” What does ‘extra’ mean?', c: ['very old', 'broken', 'very small', 'one more than usual'], a: 3 },
+      { q: 'What happens when you push a button on some benches?', c: ['They play Chopin music.', 'They light up green.', 'They turn into a bed.', 'They give out doughnuts.'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Warsaw.'],

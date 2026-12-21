@@ -9,6 +9,10 @@ export default {
       'If you were the Jumper, where would you jump?',
       'Do you think before you talk big?',
     ],
+    quiz: [
+      { q: 'What is a ‘contest’?', c: ['a big party', 'a game to see who is best', 'a kind of toy', 'a royal prize'], a: 1 },
+      { q: 'Why did the king say the flea’s jump was like no jump?', c: ['It was too low.', 'It hit his nose.', 'The flea did not try.', 'Nobody saw it.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a king had a jumping contest.'],
       ['임금님', 'The best jumper will get a big prize!'],
@@ -45,6 +49,10 @@ export default {
       'If you were the Needle, what would you tell the glass?',
       'What are you really good at?',
     ],
+    quiz: [
+      { q: 'What is a ‘gutter’?', c: ['a kitchen drawer', 'a narrow ditch by the road', 'a shiny diamond', 'a big cart'], a: 1 },
+      { q: 'What did the needle think the broken glass was?', c: ['a diamond', 'an eggshell', 'a pin', 'a sock'], a: 0 },
+    ],
     lines: [
       ['해설', 'A big, thick needle lived in a kitchen drawer.'],
       ['해설', 'It was a needle for fixing socks.'],
@@ -80,6 +88,10 @@ export default {
       'Did you like the snail family?',
       'If you were Little Snail, what would you say to the bride?',
       'When are you happiest with your family?',
+    ],
+    quiz: [
+      { q: 'What are a snail’s ‘feelers’?', c: ['long thin parts on its head', 'its hard shell', 'big green leaves', 'drops of rain'], a: 0 },
+      { q: 'Why did the old snails say no to the ant queen?', c: ['The queen was too big.', 'The ants were rude.', 'The queen lived too far away.', 'A snail cannot live in an ant hole.'], a: 3 },
     ],
     lines: [
       ['해설', 'Big leaves grew behind an old house.'],

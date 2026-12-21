@@ -9,6 +9,10 @@ export default {
       'Why did many people come to Busan during the war?',
       'What would you do if you lived by the sea?',
     ],
+    quiz: [
+      { q: '“Busan was the temporary capital.” What does ‘temporary’ mean?', c: ['forever and ever', 'for a short time only', 'very old', 'very big'], a: 1 },
+      { q: 'What does Gamcheon Culture Village have?', c: ['colorful houses on a hill', 'a long sandy beach', 'a bridge over the sea', 'a big fish market'], a: 0 },
+    ],
     lines: [
       ['해설', 'Jungwoo and the Guide took a train to Busan.'],
       ['정우', 'I can smell the sea! Where is Busan?'],
@@ -41,6 +45,10 @@ export default {
       'How did milmyeon begin, according to the story?',
       'If you made a movie, what would it be about?',
     ],
+    quiz: [
+      { q: '“The fish are flapping!” What does ‘flapping’ mean?', c: ['sleeping quietly', 'moving up and down fast', 'swimming far away', 'turning red'], a: 1 },
+      { q: 'Why can Yeongdo Bridge lift up?', c: ['so trains can cross', 'so people can watch movies', 'so big ships can pass', 'so fish can jump'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about Busan’s history and beaches.'],
       ['해설', 'Today, they went to Jagalchi, a big fish market.'],
@@ -72,6 +80,10 @@ export default {
       'Did you enjoy our first day on Jeju Island?',
       'Why does Jeju have so many black rocks and caves?',
       'What would you do on an island for one day?',
+    ],
+    quiz: [
+      { q: '“A merchant named Kim Mandeok shared rice.” What is a ‘merchant’?', c: ['a person who grows rice', 'a king of an old land', 'a person who dives in the sea', 'a person who sells things'], a: 3 },
+      { q: 'What does Yongduam look like?', c: ['a big bottle', 'a dragon’s head', 'a stone grandpa', 'a round sun'], a: 1 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide flew over the sea to Jeju.'],
@@ -106,6 +118,10 @@ export default {
       'How do haenyeo work under the sea?',
       'If your home had jeongnang, what rule would you make?',
     ],
+    quiz: [
+      { q: '“I hold my breath and dive.” What does ‘dive’ mean?', c: ['go down under the water', 'climb up a hill', 'run very fast', 'cook some soup'], a: 0 },
+      { q: 'Why do people in Jeju build black stone walls?', c: ['to keep tangerines', 'to catch fish', 'to show if someone is home', 'to block the wind'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about Jeju’s volcanoes and Tamna.'],
       ['해설', 'Today, they met a haenyeo grandma by the sea.'],
@@ -138,6 +154,10 @@ export default {
       'Did you enjoy our first day in Shanghai?',
       'How did a small river village become a big port?',
       'Would you visit the old side or the new side first?',
+    ],
+    quiz: [
+      { q: '“A small fishing and trading village.” What does ‘trading’ mean?', c: ['singing and dancing', 'buying and selling', 'growing rice', 'building ships'], a: 1 },
+      { q: 'What is the Bund?', c: ['a tall tower like beads', 'an old garden with ponds', 'a big dumpling shop', 'a street along the river'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide flew to Shanghai in China.'],
@@ -172,6 +192,10 @@ export default {
       'Why should you eat xiaolongbao slowly and carefully?',
       'Where in another country can you find Korean history?',
     ],
+    quiz: [
+      { q: '“Sip the soup first.” What does ‘sip’ mean?', c: ['drink a little at a time', 'pour it all away', 'eat it in one bite', 'blow on it hard'], a: 0 },
+      { q: 'What does the name Shanghai mean?', c: ['lion city', 'eastern capital', 'on the sea', 'big river'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about Shanghai’s history and river.'],
       ['해설', 'Today, they went into a steamy dumpling shop.'],
@@ -203,6 +227,10 @@ export default {
       'Did you enjoy our first day in Osaka?',
       'Why was Osaka called the kitchen of the nation?',
       'What nickname would you give your town?',
+    ],
+    quiz: [
+      { q: '“Stone walls and water surround it.” What does ‘surround’ mean?', c: ['fall on top of it', 'stay far away', 'go under it', 'go all around it'], a: 3 },
+      { q: 'What was Osaka called long ago?', c: ['Naniwa', 'Edo', 'Hanyang', 'Tamna'], a: 0 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Osaka, Japan.'],
@@ -238,6 +266,10 @@ export default {
       'Why do people dip kushikatsu in the sauce only once?',
       'What table rules do you keep with your friends?',
     ],
+    quiz: [
+      { q: '“Sauce and fish flakes go on top.” What are ‘flakes’?', c: ['thin little pieces', 'big round balls', 'long noodles', 'hot drinks'], a: 0 },
+      { q: 'What is manzai?', c: ['a festival with boats', 'a funny show with two talkers', 'a ball with octopus inside', 'a long shopping street'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about Osaka’s history and castle.'],
       ['해설', 'Today, they walked down a long covered shopping street.'],
@@ -270,6 +302,10 @@ export default {
       'Did you enjoy our first day in Singapore?',
       'How did a small island become a busy port?',
       'If you named a city, which animal would you choose?',
+    ],
+    quiz: [
+      { q: '“Showers come often.” What are ‘showers’ here?', c: ['big snowstorms', 'hot sunny days', 'short falls of rain', 'strong winds'], a: 2 },
+      { q: 'Who opened a trading port in Singapore in 1819?', c: ['a prince from long ago', 'a king from Malaysia', 'a fisher from China', 'Raffles from Britain'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Singapore, near the equator.'],
@@ -304,6 +340,10 @@ export default {
       'Was our food trip in Singapore yummy?',
       'Why does a hawker center have food from many cultures?',
       'What food would you share at a festival with friends?',
+    ],
+    quiz: [
+      { q: '“A hawker center full of food stalls.” What are ‘stalls’?', c: ['tall towers', 'big ships', 'small shops or stands', 'school buses'], a: 2 },
+      { q: 'What did Singapore’s law in 1992 stop?', c: ['selling gum', 'selling crabs', 'riding buses', 'lighting lamps'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about Singapore’s history and gardens.'],

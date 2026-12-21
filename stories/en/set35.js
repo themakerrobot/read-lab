@@ -9,6 +9,10 @@ export default {
       'Why did old Athenians vote together on things?',
       'Have you ever voted on something with your friends?',
     ],
+    quiz: [
+      { q: '“Citizens met and voted here.” What does ‘voted’ mean?', c: ['ran a long race', 'made a choice together', 'built a big temple', 'sang a song'], a: 1 },
+      { q: 'What does the word Acropolis mean?', c: ['the white stadium', 'the old street', 'the high city', 'the blue sea'], a: 2 },
+    ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Athens by plane.'],
       ['정우', 'Look! White columns stand on the hill!'],
@@ -42,6 +46,10 @@ export default {
       'Did you enjoy our tasty trip to Athens?',
       'Why do Greek people use so much olive oil?',
       'Who would you play the egg game with?',
+    ],
+    quiz: [
+      { q: '“We dye eggs red.” What does ‘dye’ mean?', c: ['cook in hot water', 'hide in the yard', 'change the color of', 'break open'], a: 2 },
+      { q: 'Where does the Athens Marathon still end?', c: ['at the Parthenon', 'in the marble stadium', 'at a metro station', 'in the busy market'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Athens.'],
@@ -77,6 +85,10 @@ export default {
       'Why did the king move his court to the middle of Spain?',
       'Which painting would you like to see in a museum?',
     ],
+    quiz: [
+      { q: '“You can row a boat on the lake.” What does ‘row’ mean?', c: ['move a boat with paddles', 'paint a boat', 'sleep in a boat', 'fix a boat'], a: 0 },
+      { q: 'What was Retiro Park long ago?', c: ['a small fort', 'a train station', 'a big museum', 'a royal garden'], a: 3 },
+    ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Madrid by train.'],
       ['정우', 'The sky is so blue and sunny!'],
@@ -110,6 +122,10 @@ export default {
       'Did you have fun in Madrid today?',
       'Why do people in Madrid eat twelve grapes at New Year?',
       'What does your family do on New Year’s Day?',
+    ],
+    quiz: [
+      { q: '“People gather in Sol Square.” What does ‘gather’ mean?', c: ['run away fast', 'fall asleep', 'come together in one place', 'go back home'], a: 2 },
+      { q: 'What is special about the Kilometer Zero sign?', c: ['The festival dance starts there.', 'Big roads measure distance from it.', 'The fast trains stop there.', 'The bear statue stands on it.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Madrid.'],
@@ -146,6 +162,10 @@ export default {
       'Why did the Medici family help artists?',
       'If you were a sculptor, what would you make?',
     ],
+    quiz: [
+      { q: '“Its red brick dome is so big.” What is a ‘dome’?', c: ['a tall tower', 'a long bridge', 'a stone wall', 'a round roof'], a: 3 },
+      { q: 'What can you see in the Accademia?', c: ['a bridge with shops', 'the Arno River', 'Michelangelo’s David', 'Brunelleschi’s red dome'], a: 2 },
+    ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Florence by train.'],
       ['정우', 'Look! A huge dome rises over the red roofs!'],
@@ -181,6 +201,10 @@ export default {
       'Why did people in Florence never throw away old bread?',
       'What have you made with your own hands?',
     ],
+    quiz: [
+      { q: 'Florence is a city of ‘craftspeople’. Who are they?', c: ['people who make things by hand', 'people who sell ice cream', 'people who drive buses', 'people who play ball games'], a: 0 },
+      { q: 'What does the name ribollita mean?', c: ['fresh bread', 'boiled again', 'soft ice cream', 'thick steak'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Florence.'],
       ['해설', 'Today, he went to the big central market with Marco.'],
@@ -214,6 +238,10 @@ export default {
       'Did you enjoy our first day in Taipei?',
       'Why does a tall building have a big ball inside?',
       'If you carved food from stone, what would you make?',
+    ],
+    quiz: [
+      { q: '“Mountains surround it.” What does ‘surround’ mean?', c: ['are far away from it', 'are under it', 'fall on it', 'are all around it'], a: 3 },
+      { q: 'What is the most popular treasure in the Palace Museum?', c: ['a cabbage made of jade', 'a giant golden ball', 'a dragon from a roof', 'an old city gate'], a: 0 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Taipei by plane.'],
@@ -250,6 +278,10 @@ export default {
       'Why do garbage trucks in Taipei play music?',
       'What wish would you write on a sky lantern?',
     ],
+    quiz: [
+      { q: 'Bubble tea has ‘chewy’ balls. What does ‘chewy’ mean?', c: ['hard and crunchy', 'hot and spicy', 'sour and juicy', 'soft but needs lots of chewing'], a: 3 },
+      { q: 'What can you not do on the Taipei metro?', c: ['drink water', 'sit down', 'read a book', 'look out the window'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Taipei.'],
       ['해설', 'Today, he went to a night market with Mei.'],
@@ -282,6 +314,10 @@ export default {
       'Did you enjoy our first day in Hong Kong?',
       'Why are the buildings in Hong Kong so close together?',
       'Have you ever looked down from a high place?',
+    ],
+    quiz: [
+      { q: '“The tram climbs a steep hill.” What does ‘steep’ mean?', c: ['flat and wide', 'going up sharply', 'soft and wet', 'dark and cold'], a: 1 },
+      { q: 'What can you ride to get to the big Buddha statue?', c: ['the Peak Tram', 'a green and white ferry', 'a dragon boat', 'a cable car'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Hong Kong by plane.'],
@@ -318,6 +354,10 @@ export default {
       'Did you enjoy our tasty trip to Hong Kong?',
       'Why is the bun called a pineapple bun?',
       'If you could try many small dishes, which would you pick?',
+    ],
+    quiz: [
+      { q: 'Children get money in red ‘envelopes’. What are envelopes?', c: ['small cups for tea', 'bamboo baskets for food', 'paper covers for money or letters', 'paper lanterns'], a: 2 },
+      { q: 'What is special about the long outdoor escalator?', c: ['It runs only at New Year.', 'It goes down in the morning, up later.', 'It goes under the sea.', 'It is covered in buns.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Hong Kong.'],

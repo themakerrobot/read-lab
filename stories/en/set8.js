@@ -9,6 +9,10 @@ export default {
       'If you were the Swallow, would you stay with the Prince?',
       'What would you like to share with a friend?',
     ],
+    quiz: [
+      { q: 'What does ‘curled up’ mean?', c: ['flew up high', 'made his body round', 'sang a loud song', 'looked for food'], a: 1 },
+      { q: 'What did the Swallow take to the sick child?', c: ['a blue jewel', 'some gold', 'the red ruby', 'warm soup'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, a statue stood high above a town.'],
       ['해설', 'It was the Happy Prince. He was all gold.'],
@@ -45,6 +49,10 @@ export default {
       'If you were the Giant, when would you break the wall?',
       'What place is more fun when you share it with friends?',
     ],
+    quiz: [
+      { q: 'What does ‘selfish’ mean?', c: ['only thinking of yourself', 'very tall and strong', 'very tired', 'kind to others'], a: 0 },
+      { q: 'What happened when the children sat in the trees?', c: ['It began to snow.', 'The giant got angry.', 'The trees bloomed.', 'The birds flew away.'], a: 2 },
+    ],
     lines: [
       ['해설', 'There was a big, beautiful garden full of flowers.'],
       ['해설', 'Every day, children came to play there.'],
@@ -78,6 +86,10 @@ export default {
       'Thank you for listening so well.',
       'If you were Simon, would you give your coat to a stranger?',
       'When did someone’s kindness make you smile?',
+    ],
+    quiz: [
+      { q: 'What are ‘twin’ girls?', c: ['girls who are very tall', 'girls who live far away', 'girls who make shoes', 'two girls born at the same time'], a: 3 },
+      { q: 'Who was Michael really?', c: ['an angel', 'a rich man', 'Simon’s brother', 'a king'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, a poor shoemaker named Simon lived in Russia.'],
@@ -115,6 +127,10 @@ export default {
       'If you were Ivan, would you share with your brothers?',
       'What hard work made you feel proud?',
     ],
+    quiz: [
+      { q: 'What does ‘greedy’ mean?', c: ['very sleepy', 'wanting too much', 'very kind', 'afraid of the dark'], a: 1 },
+      { q: 'What happened to the old imp on the tower?', c: ['He became the king.', 'He found some gold.', 'He rolled down the stairs.', 'He fell asleep.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, there were three brothers.'],
       ['해설', 'People called the youngest one Ivan the Fool.'],
@@ -149,6 +165,10 @@ export default {
       'What did you think of the story?',
       'If you were Elisha, would you help the family or keep going?',
       'Did you ever stop your plans to help a friend?',
+    ],
+    quiz: [
+      { q: 'The family was very ‘weak’. What does ‘weak’ mean?', c: ['very loud', 'very rich', 'not strong', 'very happy'], a: 2 },
+      { q: 'What did Elisha buy for the hungry family?', c: ['a field, a cow, and seeds', 'a new house and a horse', 'a cart and some milk', 'a bell for the church'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, two old friends lived in a village.'],
@@ -186,6 +206,10 @@ export default {
       'If you were the Baby Elephant, would you go to the river alone?',
       'What do you wonder about these days?',
     ],
+    quiz: [
+      { q: 'He ‘sprayed’ cool water. What does ‘sprayed’ mean?', c: ['shot out in drops', 'drank slowly', 'kept in a cup', 'made very hot'], a: 0 },
+      { q: 'Who helped the baby elephant pull away from the crocodile?', c: ['the giraffe', 'the Kolokolo Bird', 'the python', 'his mother'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, elephants had short, fat noses.'],
       ['해설', 'A baby elephant asked questions all day long.'],
@@ -222,6 +246,10 @@ export default {
       'If you were the Horse, what would you say to the Camel?',
       'How do you get ready for a job you do not like?',
     ],
+    quiz: [
+      { q: 'What does ‘lazy’ mean?', c: ['very fast', 'very hungry', 'very kind', 'not wanting to work'], a: 3 },
+      { q: 'What did the camel always say to his friends?', c: ['Okay!', 'Thank you!', 'Humph!', 'Help me!'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, all the animals worked to help people.'],
       ['해설', 'But a lazy camel lived in the middle of the desert.'],
@@ -256,6 +284,10 @@ export default {
       'Did you like the story?',
       'If you were the Leopard, what pattern would you want?',
       'Have you ever moved to a new place? How was it?',
+    ],
+    quiz: [
+      { q: 'What does ‘bored’ mean?', c: ['very angry', 'very hungry', 'very scared', 'having nothing fun to do'], a: 3 },
+      { q: 'Why did the giraffe and the zebra move to the forest?', c: ['They could not hide in the field.', 'The forest had more food.', 'The baboon told them to.', 'The field was too cold.'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, the leopard was all sandy yellow.'],
@@ -292,6 +324,10 @@ export default {
       'If you were Alois, what would you do for Nello?',
       'Who is always there for you, a friend or a pet?',
     ],
+    quiz: [
+      { q: 'What is a ‘contest’?', c: ['a long trip', 'a kind of food', 'a game to see who is best', 'a church bell'], a: 2 },
+      { q: 'What did Nello and Patrasche pull every day?', c: ['a milk cart', 'a big painting', 'a money bag', 'a snow sled'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, a boy named Nello lived in Flanders.'],
       ['해설', 'He lived with his old grandpa in a small house.'],
@@ -326,6 +362,10 @@ export default {
       'Did you enjoy the story?',
       'If you were Scrooge, what would you do first?',
       'What would you like to share at Christmas?',
+    ],
+    quiz: [
+      { q: 'Tim had a small ‘crutch’. What is a ‘crutch’?', c: ['a warm hat', 'a toy train', 'a stick to help you walk', 'a small bed'], a: 2 },
+      { q: 'What did the Ghost of Christmas Past show Scrooge?', c: ['Bob’s family eating together', 'a big turkey', 'Tim with his crutch', 'young Scrooge alone in a classroom'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago in London, there lived a man named Scrooge.'],
@@ -362,6 +402,10 @@ export default {
       'What did you think of the story?',
       'If you were Changnam, would you give your clothes away?',
       'What did you share with a friend or neighbor?',
+    ],
+    quiz: [
+      { q: 'What are ‘patches’ on pants?', c: ['big pockets', 'bright colors', 'long belts', 'pieces sewn on to cover holes'], a: 3 },
+      { q: 'What did the teacher give Changnam?', c: ['his scarf', 'his coat', 'a new shirt', 'his socks'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago, there was a cheerful boy named Changnam.'],

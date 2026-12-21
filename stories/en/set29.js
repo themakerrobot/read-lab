@@ -9,6 +9,10 @@ export default {
       'If you were Mary, what would you say to the robin?',
       'Did you ever make a friend in a new place?',
     ],
+    quiz: [
+      { q: 'Mary always ‘frowned’. What does ‘frowned’ mean?', c: ['laughed a lot', 'sang softly', 'made an unhappy face', 'ran very fast'], a: 2 },
+      { q: 'Why was one garden locked?', c: ['A robin lived there.', 'The master was very sad.', 'It had no flowers.', 'It was too big.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, a girl named Mary lived in hot India.'],
       ['해설', 'She could not even dress by herself.'],
@@ -43,6 +47,10 @@ export default {
       'Was Part 2 exciting?',
       'If you were Mary, what would you plant in the garden?',
       'Did you ever take care of a plant or a pet?',
+    ],
+    quiz: [
+      { q: '‘Here are little green shoots!’ What are ‘shoots’?', c: ['loud sounds', 'small birds', 'new baby plants', 'old keys'], a: 2 },
+      { q: 'What did Martha give Mary?', c: ['a key', 'a jump rope', 'flower seeds', 'a pipe'], a: 1 },
     ],
     lines: [
       ['해설', 'Mary made friends with a robin. Do you remember?'],
@@ -79,6 +87,10 @@ export default {
       'If you were Colin, what would you do first in the garden?',
       'Was something scary really okay in the end?',
     ],
+    quiz: [
+      { q: '‘There is a lump on my back!’ What is a ‘lump’?', c: ['a long scratch', 'a small hard bump', 'a soft pillow', 'a big hole'], a: 1 },
+      { q: 'Whose arm did Colin hold when he stood up?', c: ['Mary’s', 'Ben’s', 'his father’s', 'Dickon’s'], a: 3 },
+    ],
     lines: [
       ['해설', 'Mary followed the crying sound. Do you remember?'],
       ['해설', 'A boy was crying in a big bed.'],
@@ -114,6 +126,10 @@ export default {
       'If you were Colin, what would you say to your father?',
       'What did you do with a friend as a team?',
     ],
+    quiz: [
+      { q: 'Colin ‘practiced’ walking. What does ‘practiced’ mean?', c: ['stopped doing it', 'was afraid of it', 'did it again and again', 'forgot about it'], a: 2 },
+      { q: 'Who ran into Mr. Craven’s arms?', c: ['Mary', 'Colin', 'Dickon', 'Martha'], a: 1 },
+    ],
     lines: [
       ['해설', 'Colin stood up in the garden. Do you remember?'],
       ['해설', 'Every day, Colin practiced walking.'],
@@ -147,6 +163,10 @@ export default {
       'Did you like Part 1?',
       'If you were Judy, what would you write in your first letter?',
       'Did you ever write a thank-you letter?',
+    ],
+    quiz: [
+      { q: 'Judy lived in an ‘orphan’ home. What is an ‘orphan’?', c: ['a child with no mom or dad', 'a very old man', 'a school teacher', 'a rich visitor'], a: 0 },
+      { q: 'What must Judy do every month?', c: ['visit his house', 'write him a letter', 'draw a spider', 'ride a train'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago, a girl named Judy lived in an orphan home.'],
@@ -182,6 +202,10 @@ export default {
       'If you were Judy, what would you do when you did not know something?',
       'What do you want to learn these days?',
     ],
+    quiz: [
+      { q: 'Michelangelo was a ‘famous’ painter. What does ‘famous’ mean?', c: ['known by many people', 'very poor', 'very shy', 'very young'], a: 0 },
+      { q: 'Who did Judy show around the school?', c: ['Sallie’s father', 'Julia’s mother', 'Julia’s uncle, Jervis', 'a farm worker'], a: 2 },
+    ],
     lines: [
       ['해설', 'Judy wrote her first letter. Do you remember?'],
       ['해설', 'At college, Judy made two friends.'],
@@ -215,6 +239,10 @@ export default {
       'Did you enjoy the last part?',
       'If you were Judy, what would you say to Daddy-Long-Legs?',
       'Did you ever say thank you to a secret helper?',
+    ],
+    quiz: [
+      { q: 'Judy wanted to be a ‘writer’. What is a ‘writer’?', c: ['a person who paints pictures', 'a person who grows food', 'a person who writes stories', 'a person who sings songs'], a: 2 },
+      { q: 'Why did Judy not go to Sallie’s lake camp?', c: ['Mr. Smith wanted her on the farm.', 'She was sick in bed.', 'She had to study.', 'Sallie changed her mind.'], a: 0 },
     ],
     lines: [
       ['해설', 'Judy had a happy summer on the farm. Do you remember?'],
@@ -251,6 +279,10 @@ export default {
       'If you were Ben, would you give your apple to paint?',
       'Did you ever make a boring job fun?',
     ],
+    quiz: [
+      { q: '‘Did you skip school?’ What does ‘skip’ mean here?', c: ['run to', 'like a lot', 'clean up', 'miss on purpose'], a: 3 },
+      { q: 'Why did Ben want to paint the fence?', c: ['Aunt Polly told him to.', 'Tom made it look fun.', 'He wanted an apple.', 'He liked the color white.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, a boy named Tom lived by a big river.'],
       ['해설', 'He lived with his Aunt Polly.'],
@@ -285,6 +317,10 @@ export default {
       'Was Part 2 exciting?',
       'If you were Tom, would you tell a grown-up?',
       'Did a secret ever make your heart feel heavy?',
+    ],
+    quiz: [
+      { q: 'The boys crossed the river on a ‘raft’. What is a ‘raft’?', c: ['a big bridge', 'a flat boat made of logs', 'a fishing net', 'a tall tower'], a: 1 },
+      { q: 'What did Tom give Muff through the jail window?', c: ['some food', 'a key', 'a letter', 'his medicine'], a: 0 },
     ],
     lines: [
       ['해설', 'Tom and Huck went out at midnight. Do you remember?'],
@@ -321,6 +357,10 @@ export default {
       'If you were Tom, could you tell the truth at the trial?',
       'Did you ever bravely tell the truth?',
     ],
+    quiz: [
+      { q: '‘Tom was naughty.’ What does ‘naughty’ mean?', c: ['very sleepy', 'very rich', 'often doing small bad things', 'very quiet'], a: 2 },
+      { q: 'Where did Tom hide when he secretly went home?', c: ['in the barn', 'under the bed', 'behind a tree', 'in the church'], a: 1 },
+    ],
     lines: [
       ['해설', 'Three boys went to an island as pirates. Do you remember?'],
       ['해설', 'They made a campfire. Crackle, crackle!'],
@@ -355,6 +395,10 @@ export default {
       'Did you enjoy the last part?',
       'If you were lost in a cave, what would you do?',
       'Did you ever keep trying and not give up?',
+    ],
+    quiz: [
+      { q: 'The children went on a ‘picnic’. What is a ‘picnic’?', c: ['a big cave', 'a meal eaten outside for fun', 'a school test', 'a kind of candle'], a: 1 },
+      { q: 'How did Tom find the way out of the cave?', c: ['He saw a tiny light far away.', 'Joe showed him the way.', 'Bats led him out.', 'Becky’s father found him.'], a: 0 },
     ],
     lines: [
       ['해설', 'Tom told the truth and became a hero. Do you remember?'],
@@ -391,6 +435,10 @@ export default {
       'If you were Jim, where would you take the map?',
       'Did you ever stay calm when something scary happened?',
     ],
+    quiz: [
+      { q: 'A ‘blind’ man came. What does ‘blind’ mean?', c: ['not able to hear', 'not able to see', 'very tall', 'very rich'], a: 1 },
+      { q: 'What was in the packet from the captain’s chest?', c: ['gold coins', 'the black spot', 'a letter from Black Dog', 'a treasure map'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, Jim and his mother ran an inn by the sea.'],
       ['해설', 'One day, an old captain came with a big sea chest.'],
@@ -424,6 +472,10 @@ export default {
       'Was Part 2 exciting?',
       'If you were Jim, what would you do in the apple barrel?',
       'Did something look good at first but turn out different?',
+    ],
+    quiz: [
+      { q: 'Jim climbed into an apple ‘barrel’. What is a ‘barrel’?', c: ['a tall pole', 'a small boat', 'a parrot’s cage', 'a big round wooden box'], a: 3 },
+      { q: 'What did Silver plan to do after they found the treasure?', c: ['go home quietly', 'take the ship', 'give it to the captain', 'buy a new parrot'], a: 1 },
     ],
     lines: [
       ['해설', 'Jim was going to sea with a map. Do you remember?'],
@@ -459,6 +511,10 @@ export default {
       'If you were Ben Gunn, what would you miss on the island?',
       'Did you ever do something brave alone?',
     ],
+    quiz: [
+      { q: 'The ship began to ‘drift’. What does ‘drift’ mean?', c: ['sink to the bottom', 'stop very fast', 'fly up high', 'move slowly with the water'], a: 3 },
+      { q: 'What did Ben Gunn want to eat?', c: ['cheese', 'apples', 'fish', 'bread'], a: 0 },
+    ],
     lines: [
       ['해설', 'Jim ran into the island forest. Do you remember?'],
       ['해설', 'The forest was hot. Birds cried. Caw, caw!'],
@@ -492,6 +548,10 @@ export default {
       'Did you enjoy the last part?',
       'If you were Jim, what would you do with the treasure?',
       'Did you ever share something and feel happy?',
+    ],
+    quiz: [
+      { q: 'Jim ‘steered’ the ship onto a beach. What does ‘steered’ mean?', c: ['made it sink', 'painted it', 'made it go one way', 'sold it'], a: 2 },
+      { q: 'What happened when Hands climbed after Jim?', c: ['He caught Jim.', 'He slipped and fell into the sea.', 'He found the treasure.', 'He fell asleep.'], a: 1 },
     ],
     lines: [
       ['해설', 'Jim met a pirate on the big ship. Do you remember?'],
@@ -527,6 +587,10 @@ export default {
       'Did you like Part 1?',
       'If you were Mole, what would you eat at the picnic?',
       'Did a friend ever teach you something new?',
+    ],
+    quiz: [
+      { q: 'Rat ‘rowed’ his boat. What does ‘rowed’ mean?', c: ['moved a boat with long paddles', 'swam under the water', 'made a picnic', 'dug a hole'], a: 0 },
+      { q: 'Why did the cart fall into a ditch?', c: ['Toad drove too fast.', 'A car scared the horse.', 'Mole pulled too hard.', 'It began to rain.'], a: 1 },
     ],
     lines: [
       ['해설', 'One spring day, Mole was cleaning his house.'],
@@ -564,6 +628,10 @@ export default {
       'If you were Rat, would you go into the snowy woods?',
       'Who helped you when you were lost or scared?',
     ],
+    quiz: [
+      { q: '‘It is so warm and cozy here.’ What does ‘cozy’ mean?', c: ['dark and scary', 'cold and wet', 'big and empty', 'warm and comfortable'], a: 3 },
+      { q: 'How did Rat and Mole find Badger’s door?', c: ['Badger called their names.', 'Mole tripped on a door mat.', 'They saw a bright light.', 'A bird showed them.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Toad wanted a car very much. Do you remember?'],
       ['해설', 'Now it was cold winter.'],
@@ -598,6 +666,10 @@ export default {
       'Did you enjoy the last part?',
       'If you were Toad, how would you thank your friends?',
       'Did you ever fix a mistake?',
+    ],
+    quiz: [
+      { q: 'Toad ‘sneaked’ out of the castle. What does ‘sneaked’ mean?', c: ['ran out shouting', 'danced out happily', 'went quietly so no one saw', 'was carried out'], a: 2 },
+      { q: 'Who took Toad’s house?', c: ['Mr. Badger', 'the jailer', 'Rat and Mole', 'the weasels'], a: 3 },
     ],
     lines: [
       ['해설', 'Mole and Rat stayed at Badger’s warm house. Do you remember?'],

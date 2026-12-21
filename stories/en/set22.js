@@ -10,6 +10,10 @@ export default {
       'Why did the town move many times?',
       'If your house could move, where would you go?',
     ],
+    quiz: [
+      { q: '“Genghis Khan united the Mongol tribes.” What does ‘united’ mean?', c: ['fought against', 'brought together as one', 'ran away from', 'forgot about'], a: 1 },
+      { q: 'What does the name Ulaanbaatar mean?', c: ['cool water', 'lion city', 'red hero', 'eastern capital'], a: 2 },
+    ],
     lines: [
       ['해설', 'Today, Jungwoo and the Guide arrived in Ulaanbaatar.'],
       ['정우', 'The wind is cold! Where are we?'],
@@ -41,6 +45,10 @@ export default {
       'Was our visit to the ger warm and fun?',
       'What three games do people play at Naadam?',
       'What would you do in a ger for one night?',
+    ],
+    quiz: [
+      { q: '“A ger is made of wood and thick felt.” What is ‘felt’?', c: ['a kind of metal', 'a thick soft cloth', 'a hard stone', 'a thin paper'], a: 1 },
+      { q: 'What is suutei tsai?', c: ['a fried meat pastry', 'steamed meat dumplings', 'sweet fruit juice', 'milk tea with salt'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Ulaanbaatar.'],
@@ -74,6 +82,10 @@ export default {
       'Did you enjoy our first day in Samarkand?',
       'Why did traders come to Samarkand long ago?',
       'What do you want to know about the stars?',
+    ],
+    quiz: [
+      { q: '“A Mongol army attacked the city.” What does ‘attacked’ mean?', c: ['fought against it', 'built it up', 'visited it kindly', 'cleaned it'], a: 0 },
+      { q: 'What did camels carry on the Silk Road?', c: ['gold and oil', 'silk, paper, and spices', 'fish and pearls', 'rice and tea'], a: 1 },
     ],
     lines: [
       ['해설', 'Today, Jungwoo and the Guide came to Samarkand.'],
@@ -109,6 +121,10 @@ export default {
       'Why don’t people put bread upside down?',
       'How does your family welcome guests?',
     ],
+    quiz: [
+      { q: '“We stamp a pretty pattern in the middle.” What does ‘stamp’ mean?', c: ['cut it in half', 'throw it away', 'paint it blue', 'press a mark into it'], a: 3 },
+      { q: 'What does Registan mean?', c: ['a sandy place', 'a blue school', 'a big market', 'a star place'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Samarkand.'],
       ['해설', 'Today, he went to a big market.'],
@@ -141,6 +157,10 @@ export default {
       'Did you enjoy our first day in Dubai?',
       'What did people in old Dubai do in the sea?',
       'How would you keep a house cool on a hot day?',
+    ],
+    quiz: [
+      { q: '“A long waterway called Dubai Creek.” What is a ‘waterway’?', c: ['a high road', 'a sandy hill', 'a long path of water', 'a tall tower'], a: 2 },
+      { q: 'What did people find under the sea in the 1960s?', c: ['gold', 'an old ship', 'a lost city', 'oil'], a: 3 },
     ],
     lines: [
       ['해설', 'Today, Jungwoo and the Guide came to Dubai.'],
@@ -176,6 +196,10 @@ export default {
       'What do you do with your cup when you finish coffee?',
       'What would you share with friends from other countries?',
     ],
+    quiz: [
+      { q: '“We use tiny cups.” What does ‘tiny’ mean?', c: ['very big', 'very small', 'very hot', 'very old'], a: 1 },
+      { q: 'What is luqaimat?', c: ['rice with spices and meat', 'coffee with cardamom', 'fried dough balls with syrup', 'a small wooden boat'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Dubai.'],
       ['해설', 'Today, he went to an old market called a souk.'],
@@ -210,6 +234,10 @@ export default {
       'Why is Marrakech called the Red City?',
       'If you were a storyteller, what story would you tell?',
     ],
+    quiz: [
+      { q: '“Traders stopped here on the way across the desert.” Who are ‘traders’?', c: ['people who tell stories', 'people who buy and sell', 'people who build towers', 'people who play drums'], a: 1 },
+      { q: 'Where does the name Morocco come from?', c: ['the Atlas Mountains', 'the Koutoubia tower', 'Bahia Palace', 'Marrakech'], a: 3 },
+    ],
     lines: [
       ['해설', 'Today, Jungwoo and the Guide arrived in Marrakech.'],
       ['정우', 'The houses and walls are all red!'],
@@ -243,6 +271,10 @@ export default {
       'Was our food trip in Marrakech yummy?',
       'Is tagine the name of a pot or a food?',
       'What would you like to buy at the market?',
+    ],
+    quiz: [
+      { q: '“A clay pot with a pointy lid.” What is a ‘lid’?', c: ['a handle on a cup', 'the bottom of a plate', 'a spoon for soup', 'a top that covers a pot'], a: 3 },
+      { q: 'When do many families eat couscous together?', c: ['on Mondays', 'on Fridays', 'every morning', 'only at night'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Marrakech.'],
@@ -280,6 +312,10 @@ export default {
       'How did Nairobi begin?',
       'Which wild animal would you like to see up close?',
     ],
+    quiz: [
+      { q: '“I protect animals there.” What does ‘protect’ mean?', c: ['chase away', 'sell', 'forget', 'keep safe'], a: 3 },
+      { q: 'What does the baby elephant drink milk from?', c: ['a small river', 'a tiny cup', 'a big bottle', 'a clay pot'], a: 2 },
+    ],
     lines: [
       ['해설', 'Today, Jungwoo and the Guide arrived in Nairobi.'],
       ['안내인', 'Nairobi is the capital of Kenya, in East Africa.'],
@@ -313,6 +349,10 @@ export default {
       'Was our day with Amani fun?',
       'What does the name sukuma wiki mean?',
       'Where would you plant a tree in your town?',
+    ],
+    quiz: [
+      { q: '“Roll a little ball. Scoop up some food.” What does ‘scoop’ mean?', c: ['throw away', 'cut up', 'pick up', 'wash off'], a: 2 },
+      { q: 'What is a matatu?', c: ['a small bus', 'grilled meat', 'a green vegetable', 'a school uniform'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Nairobi.'],
