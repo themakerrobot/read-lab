@@ -9,6 +9,10 @@ export default {
       'Which place in Paris would you visit first?',
       'Is there an old building or bridge in your town?',
     ],
+    quiz: [
+      { q: '“The Eiffel Tower was built for a big fair.” What is a ‘fair’?', c: ['a long fight', 'a hot summer day', 'a wide river', 'a big show for many people'], a: 3 },
+      { q: 'Where does the name Paris come from?', c: ['the Parisii people', 'the Romans', 'the Seine River', 'a royal palace'], a: 0 },
+    ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrive in Paris.'],
       ['정우', 'Where is Paris?'],
@@ -43,6 +47,10 @@ export default {
       'Why do people say bonjour in a shop?',
       'Which would you like to try, a baguette or a crepe?',
     ],
+    quiz: [
+      { q: '“Crunch, crunch! It is so flaky!” What does ‘flaky’ mean?', c: ['sticks like glue', 'melts like ice', 'bends like rubber', 'breaks into thin layers'], a: 3 },
+      { q: 'Why did the Eiffel Tower stay?', c: ['It was too heavy to move.', 'It was useful for radio.', 'A king lived in it.', 'The Mona Lisa was in it.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Paris.'],
       ['해설', 'Today, he visits a bakery.'],
@@ -75,6 +83,10 @@ export default {
       'Did you have fun in London?',
       'How did people rebuild London after the great fire?',
       'How would you feel if you saw a bridge open up?',
+    ],
+    quiz: [
+      { q: '“The first underground railway.” What does ‘underground’ mean?', c: ['over the sea', 'under the ground', 'up in the sky', 'on the roof'], a: 1 },
+      { q: 'What is Big Ben?', c: ['a famous royal palace', 'a bridge that opens up', 'a big bell in a clock tower', 'a tall fur hat'], a: 2 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrive in London.'],
@@ -110,6 +122,10 @@ export default {
       'Why do people in Britain think waiting in line matters?',
       'Where would you sit on a double-decker bus?',
     ],
+    quiz: [
+      { q: '“People wait in line politely.” What does ‘politely’ mean?', c: ['in a rude way', 'very fast', 'very loudly', 'in a nice, kind way'], a: 3 },
+      { q: 'What does Oliver put on his fish and chips?', c: ['cream and jam', 'salt and vinegar', 'beans and toast', 'ketchup and curry'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of London.'],
       ['해설', 'Today, he visits Oliver’s grandma.'],
@@ -143,6 +159,10 @@ export default {
       'Did you like our trip to Rome?',
       'Why did the Pantheon have a hole in its roof?',
       'What wish would you make at the Trevi Fountain?',
+    ],
+    quiz: [
+      { q: '“Small holes in the floor drain the water.” What does ‘drain’ mean?', c: ['make it hot', 'turn it to ice', 'make it dirty', 'let it flow away'], a: 3 },
+      { q: 'What will happen if you throw a coin into the Trevi Fountain?', c: ['You will get rich.', 'You will come back to Rome.', 'The water will turn gold.', 'You will meet the twins.'], a: 1 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrive in Rome.'],
@@ -178,6 +198,10 @@ export default {
       'Why do many people in Rome ride scooters?',
       'What gelato flavor would you pick?',
     ],
+    quiz: [
+      { q: '“The streets are narrow.” What does ‘narrow’ mean?', c: ['very long', 'very clean', 'not wide', 'very loud'], a: 2 },
+      { q: 'What are the coins from the Trevi Fountain used for?', c: ['to help people', 'to build roads', 'to buy gelato', 'to fix the Colosseum'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo saw the Colosseum and the Trevi Fountain.'],
       ['해설', 'Today, he visits a little restaurant.'],
@@ -211,6 +235,10 @@ export default {
       'Did you enjoy our trip to Barcelona?',
       'How does it feel to build something for so long?',
       'If you were a builder, what would you build?',
+    ],
+    quiz: [
+      { q: '“The Gothic Quarter has old, twisty streets.” What does ‘twisty’ mean?', c: ['straight and wide', 'turning this way and that', 'new and shiny', 'wet and muddy'], a: 1 },
+      { q: 'What is the capital of Spain?', c: ['Madrid', 'Barcelona', 'Rome', 'Paris'], a: 0 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrive in Barcelona, Spain.'],
@@ -246,6 +274,10 @@ export default {
       'What is most important for building a human tower?',
       'What book would you give a friend?',
     ],
+    quiz: [
+      { q: '“Rub tomato on bread.” What does ‘rub’ mean?', c: ['press and move it around', 'cut it into pieces', 'boil it in water', 'throw it away'], a: 0 },
+      { q: 'Who climbs to the top of a human tower?', c: ['the tallest man', 'a child', 'a grandma', 'the seller'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo saw Gaudi’s amazing buildings.'],
       ['해설', 'Today, he visits a big food market with Marta.'],
@@ -280,6 +312,10 @@ export default {
       'How did people feel when the wall came down?',
       'What would you say to a friend you have not seen for long?',
     ],
+    quiz: [
+      { q: '“Berlin was split into east and west.” What does ‘split’ mean?', c: ['made bigger', 'painted red', 'cut into parts', 'cleaned up'], a: 2 },
+      { q: 'What can you walk up on the parliament building?', c: ['a clock tower', 'a stone gate', 'a tall wall', 'a glass dome'], a: 3 },
+    ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrive in Berlin.'],
       ['정우', 'Where is Berlin?'],
@@ -313,6 +349,10 @@ export default {
       'Did you enjoy the food in Berlin?',
       'Why is it good to return empty bottles?',
       'What gift would you like on your first school day?',
+    ],
+    quiz: [
+      { q: '“Children get a big paper cone.” What is a ‘cone’?', c: ['a flat square', 'a long stick', 'a round ball', 'a round shape with a point'], a: 3 },
+      { q: 'What is the symbol of Berlin?', c: ['a lizard', 'a wolf', 'a bear', 'a pretzel'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the Berlin Wall.'],

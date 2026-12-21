@@ -12,6 +12,10 @@ export default {
       'If you were Momotaro, which friend would you take with you?',
       'Who helps you when something is hard?',
     ],
+    quiz: [
+      { q: '“Ogres came from an island.” What are ‘ogres’?', c: ['big, scary monsters', 'little birds', 'kind farmers', 'tiny fish'], a: 0 },
+      { q: 'Where did Momotaro come from?', c: ['a rice cake', 'a boat', 'a tree', 'a big peach'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago in Japan, an old man and woman lived together.'],
       ['해설', 'One day, Grandma saw a big peach in the river.'],
@@ -46,6 +50,10 @@ export default {
       'Thank you for listening!',
       'If you were the mayor, what would you say to the piper?',
       'What promise did you keep this week?',
+    ],
+    quiz: [
+      { q: '“The rats followed him.” What does ‘followed’ mean?', c: ['went after him', 'ran away from him', 'bit him', 'hid from him'], a: 0 },
+      { q: 'What did the mayor do after the rats were gone?', c: ['He gave the piper a pipe.', 'He went away with the rats.', 'He sang a new song.', 'He did not pay all the gold.'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, a town in Germany had a big problem.'],
@@ -86,6 +94,10 @@ export default {
       'If you had a magic lamp, what would you wish for?',
       'When were you brave and smart?',
     ],
+    quiz: [
+      { q: '“Mother rubbed the old lamp.” What does ‘rubbed’ mean?', c: ['threw it far away', 'moved her hand on it again and again', 'dropped it on the floor', 'filled it with water'], a: 1 },
+      { q: 'What did the wizard give the princess for the old lamp?', c: ['a gold ring', 'a big palace', 'a new lamp', 'yummy food'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, a poor boy named Aladdin lived with his mother.'],
       ['해설', 'One day, a strange wizard came to see him.'],
@@ -125,6 +137,10 @@ export default {
       'If you were Anansi, how would you catch the snake?',
       'What is your favorite story?',
     ],
+    quiz: [
+      { q: '“The nights were boring.” What does ‘boring’ mean?', c: ['not fun', 'very cold', 'very bright', 'very scary'], a: 0 },
+      { q: 'How did Anansi catch the leopard?', c: ['He used a long stick.', 'He dug a hole.', 'He splashed water.', 'He used a pot.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, all the stories were in a box in the sky.'],
       ['해설', 'There were no stories on the ground. The nights were boring.'],
@@ -158,6 +174,10 @@ export default {
       'Hi there! Did you enjoy the flying tortoise?',
       'If you were the Tortoise, could you keep your mouth closed?',
       'When is it hard for you to be quiet?',
+    ],
+    quiz: [
+      { q: '“A tortoise lived in a pond.” What is a ‘pond’?', c: ['a tall tree', 'a big hill', 'a dry field', 'a small lake'], a: 3 },
+      { q: 'Why did the tortoise need to go to a new lake?', c: ['The swans were angry.', 'He wanted to fly.', 'There was no rain.', 'The children chased him.'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago in India, a tortoise lived in a pond.'],
@@ -193,6 +213,10 @@ export default {
       'Trip, trap! Was the story fun?',
       'If you were the Little Goat, what would you say to the Troll?',
       'Who helps you when you feel scared?',
+    ],
+    quiz: [
+      { q: '“A grumpy troll lived under the bridge.” What does ‘grumpy’ mean?', c: ['cross and in a bad mood', 'very small', 'kind and happy', 'very fast'], a: 0 },
+      { q: 'What happened to the troll at the end?', c: ['He ate the grass.', 'He became the goats’ friend.', 'He fell into the river.', 'He fixed the bridge.'], a: 2 },
     ],
     lines: [
       ['해설', 'Once upon a time, there were three goat brothers.'],

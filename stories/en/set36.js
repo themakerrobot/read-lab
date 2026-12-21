@@ -9,6 +9,10 @@ export default {
       'How did people move so many big stones long ago?',
       'If you carved a stone face, what face would you make?',
     ],
+    quiz: [
+      { q: 'Angkor Wat has a wide ‘moat’ around it. What is a moat?', c: ['a ditch of water around a place', 'a tall stone tower', 'a big stone face', 'a garden of flowers'], a: 0 },
+      { q: 'What is on the flag of Cambodia?', c: ['a big lake', 'Angkor Wat', 'a smiling stone face', 'a palm tree'], a: 1 },
+    ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Siem Reap, Cambodia.'],
       ['정우', 'It is so hot! There are palm trees everywhere!'],
@@ -43,6 +47,10 @@ export default {
       'Why do people by the lake build houses on tall poles?',
       'At a water festival, who would you splash first?',
     ],
+    quiz: [
+      { q: '“At Khmer New Year in April, we splash water!” What does ‘splash’ mean?', c: ['throw water around', 'drink cold water', 'boil water', 'carry water home'], a: 0 },
+      { q: 'What is a tuk-tuk?', c: ['a long racing boat', 'a house on tall poles', 'a motorbike pulling a little cart', 'a big temple'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about Angkor Wat.'],
       ['해설', 'Today, he went to the old market with Bopha.'],
@@ -75,6 +83,10 @@ export default {
       'Did you enjoy our first day in Washington?',
       'Why does Washington have so many memorials?',
       'Which museum would you visit first?',
+    ],
+    quiz: [
+      { q: '“In 1846, the Smithsonian was founded.” What does ‘founded’ mean?', c: ['closed down', 'started or set up', 'painted white', 'moved away'], a: 1 },
+      { q: 'Who is the city of Washington named after?', c: ['Abraham Lincoln', 'a sailor from Spain', 'the Potomac River', 'the first president of the United States'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Washington, the US capital.'],
@@ -110,6 +122,10 @@ export default {
       'Why is it good when museums are free for everyone?',
       'If you named a street, what name would you choose?',
     ],
+    quiz: [
+      { q: '“Look up at its beautiful ceiling!” What is a ‘ceiling’?', c: ['the floor of a room', 'the top inside part of a room', 'a big front door', 'a window in a wall'], a: 1 },
+      { q: 'What is true about the Smithsonian museums?', c: ['They open only in spring.', 'They are only for grown-ups.', 'They are under the river.', 'They are free for everyone.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo visited memorials and museums.'],
       ['해설', 'Today, he looked for good food with Ella.'],
@@ -142,6 +158,10 @@ export default {
       'Did you enjoy our first day in San Francisco?',
       'How did the gold rush change the city?',
       'How would you go down a twisty hill?',
+    ],
+    quiz: [
+      { q: '“And look at the fog!” What is ‘fog’?', c: ['heavy snow', 'a strong wind', 'bright sunshine', 'a cloud close to the ground'], a: 3 },
+      { q: 'Why did people come here during the Gold Rush?', c: ['to build a bridge', 'to find gold', 'to start a Chinatown', 'to ride cable cars'], a: 1 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in San Francisco.'],
@@ -176,6 +196,10 @@ export default {
       'How does a cable car climb a steep hill?',
       'If bread was a bowl, what would you put in it?',
     ],
+    quiz: [
+      { q: '“Sea lions nap on wooden docks!” What does ‘nap’ mean?', c: ['swim very fast', 'eat lots of fish', 'sleep for a short time', 'fight with each other'], a: 2 },
+      { q: 'How does a cable car go up the hill?', c: ['Workers push it up the hill.', 'It grabs a moving cable under the street.', 'A horse pulls it.', 'It flies over the street.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the Golden Gate Bridge.'],
       ['해설', 'Today, he went to the pier with Leo.'],
@@ -207,6 +231,10 @@ export default {
       'Did you enjoy our first day in Cape Town?',
       'How can people of all colors live happily together?',
       'What color would you paint your house?',
+    ],
+    quiz: [
+      { q: '“Seasons are opposite to Korea.” What does ‘opposite’ mean?', c: ['exactly the same', 'very short', 'the other way around', 'very cold'], a: 2 },
+      { q: 'What lives at Boulders Beach?', c: ['African penguins', 'sea lions', 'blue crabs', 'big whales'], a: 0 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Cape Town, South Africa.'],
@@ -242,6 +270,10 @@ export default {
       'Why do so many special plants grow only around Cape Town?',
       'At a barbecue with friends, what would you cook first?',
     ],
+    quiz: [
+      { q: '“It is so sweet and sticky!” What does ‘sticky’ mean?', c: ['dry and dusty', 'sticking to your fingers', 'cold and icy', 'hard and crunchy'], a: 1 },
+      { q: 'What is the national flower of South Africa?', c: ['the cherry blossom', 'the rose', 'the lotus', 'the king protea'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about Table Mountain.'],
       ['해설', 'Today, he looked for good food with Thandi.'],
@@ -273,6 +305,10 @@ export default {
       'Did you enjoy our first day in Melbourne?',
       'Why were many grand buildings built during the gold rush?',
       'If you painted a wall in a lane, what would you paint?',
+    ],
+    quiz: [
+      { q: '“Settlers from Britain built a town.” Who are ‘settlers’?', c: ['people who sell coffee', 'people who paint walls', 'people who look for penguins', 'people who move to live in a new place'], a: 3 },
+      { q: 'Where do people in Melbourne often meet?', c: ['on top of the big dome', 'on a boat in the bay', 'under the clocks at the station', 'at the tennis court'], a: 2 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Melbourne, Australia.'],
@@ -307,6 +343,10 @@ export default {
       'Did you enjoy riding around Melbourne?',
       'Why do cars in Melbourne make hook turns?',
       'If you met a penguin at night, what would you ask?',
+    ],
+    quiz: [
+      { q: '“There is a big tennis tournament!” What is a ‘tournament’?', c: ['a quiet walk in the park', 'a kind of meat pie', 'a big contest with many games', 'a busy tram stop'], a: 2 },
+      { q: 'What do the little penguins do at sunset?', c: ['They climb down from the trees.', 'They come home from the sea.', 'They jump into the river.', 'They hide under the tram.'], a: 1 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about Melbourne’s history.'],

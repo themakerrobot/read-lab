@@ -9,6 +9,10 @@ export default {
       'If you were the Snow Girl, what would you do in spring?',
       'What do you like to play in winter?',
     ],
+    quiz: [
+      { q: '“They felt a little lonely.” What does ‘lonely’ mean?', c: ['very hungry', 'sad because you are alone', 'very cold', 'very excited'], a: 1 },
+      { q: 'How did the Snow Girl come back?', c: ['as the first snow', 'as a white bird', 'as a little cloud', 'as a spring flower'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago in Russia, an old couple lived in a snowy village.'],
       ['해설', 'They had no children. They felt a little lonely.'],
@@ -42,6 +46,10 @@ export default {
       'Was the story fun?',
       'If you were the Bear, would you believe the Fox?',
       'What can you do when something sounds too easy?',
+    ],
+    quiz: [
+      { q: '“Only a short, stubby tail was left.” What does ‘stubby’ mean?', c: ['long and thin', 'soft and fluffy', 'wet and cold', 'short and thick'], a: 3 },
+      { q: 'How did the fox say he caught the fish?', c: ['with a net', 'with his paws', 'with his tail', 'with a stick'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, the bear had a long, fluffy tail.'],
@@ -79,6 +87,10 @@ export default {
       'If you were Oona, how would you send the giant away?',
       'When did you solve a problem with a clever idea?',
     ],
+    quiz: [
+      { q: '“He lay in a big cradle.” What is a ‘cradle’?', c: ['a big oven', 'a small boat', 'a bed for a baby', 'a hard rock'], a: 2 },
+      { q: 'Why did the Big Giant run home?', c: ['Oona chased him with bread.', 'He thought Finn’s dad was very strong.', 'The sea was rising fast.', 'Finn came home to fight.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago in Ireland, there lived a giant named Finn.'],
       ['해설', 'He lived on a hill with his wife, Oona.'],
@@ -112,6 +124,10 @@ export default {
       'What did you think of the story?',
       'If you were the Fisherman, what would you promise?',
       'How have you been kind to an animal?',
+    ],
+    quiz: [
+      { q: '“Only your touch can heal him.” What does ‘heal’ mean?', c: ['make well again', 'make sleepy', 'make bigger', 'make wet'], a: 0 },
+      { q: 'Who was the stranger on the horse?', c: ['a rich fisherman', 'the baby seal’s father', 'the king of Scotland', 'a lost traveler'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago in Scotland, a fisherman caught seals.'],
@@ -147,6 +163,10 @@ export default {
       'If you were Befana, would you go with the visitors?',
       'Have you ever missed something because you were busy?',
     ],
+    quiz: [
+      { q: '“Every day, she swept her house with a broom.” What does ‘swept’ mean?', c: ['painted the walls', 'cooked dinner', 'locked the door', 'cleaned the floor with a broom'], a: 3 },
+      { q: 'Where did Befana put the candy?', c: ['under the bright star', 'in the socks of sleeping children', 'in the visitors’ bags', 'on the kitchen table'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago in Italy, there lived an old woman named Befana.'],
       ['해설', 'Every day, she swept her house with a broom.'],
@@ -179,6 +199,10 @@ export default {
       'Was the story fun?',
       'If you were Half-Chick, would you help Stream, Fire, and Wind?',
       'What do you do when someone asks for help?',
+    ],
+    quiz: [
+      { q: '“He became a weathervane.” What is a ‘weathervane’?', c: ['a small cooking pot', 'a roof arrow that turns in the wind', 'a big palace door', 'a kind of farm bird'], a: 1 },
+      { q: 'Why did the stream not help Half-Chick?', c: ['He did not help the stream before.', 'The stream was too cold.', 'The stream was asleep.', 'The king told it not to.'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago on a farm in Spain, a strange chick was born.'],
@@ -216,6 +240,10 @@ export default {
       'If you were Skuba, how would you send the dragon away?',
       'When did you solve a hard problem in a new way?',
     ],
+    quiz: [
+      { q: '“Skuba, a young shoemaker, raised his hand.” What does a ‘shoemaker’ do?', c: ['bakes bread', 'fights dragons', 'makes shoes', 'sells sheep'], a: 2 },
+      { q: 'Why did the dragon drink so much water?', c: ['He wanted to swim.', 'His tummy was very hot.', 'The king gave him water.', 'He was playing a game.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago in Poland, a dragon lived in a cave.'],
       ['해설', 'The cave was under Wawel Hill in Krakow.'],
@@ -250,6 +278,10 @@ export default {
       'Was the story fun?',
       'If you were the Rooster, what would you say to the King?',
       'What can you say if someone takes your things?',
+    ],
+    quiz: [
+      { q: '“The bees stung the king’s bottom.” What does ‘stung’ mean?', c: ['gave a hug to', 'sang a song to', 'hurt with a sharp point', 'carried away'], a: 2 },
+      { q: 'Where did the king put the rooster first?', c: ['by the hot stove', 'in the well', 'in the bee room', 'in a cage'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago in Hungary, a grandma had a little rooster.'],
@@ -286,6 +318,10 @@ export default {
       'If you were the Mother, which month would you like best?',
       'Which month do you like best? Why?',
     ],
+    quiz: [
+      { q: '“I only complained.” What does ‘complained’ mean?', c: ['said I was not happy about things', 'said thank you a lot', 'sang happy songs', 'cried for help'], a: 0 },
+      { q: 'What did the poor mother say about the twelve months?', c: ['She liked only summer.', 'She did not like winter.', 'She liked them all.', 'She liked only spring.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago in Greece, a poor mother lived in the hills.'],
       ['해설', 'One day, she got lost on a mountain.'],
@@ -319,6 +355,10 @@ export default {
       'Was the story fun?',
       'If you were Raven, what would you say to Owl?',
       'How do you wait when a friend makes something for you?',
+    ],
+    quiz: [
+      { q: '“Raven made Owl a spotted coat.” What does ‘spotted’ mean?', c: ['very long', 'with lots of small dots', 'very soft', 'all one color'], a: 1 },
+      { q: 'What did Owl make for Raven?', c: ['a spotted coat', 'a warm hat', 'a pair of shiny boots', 'a black cape'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, Owl and Raven lived in a land of snow.'],
@@ -354,6 +394,10 @@ export default {
       'If you were Akik, what would you say to the lights?',
       'How do you feel when you think of someone you miss?',
     ],
+    quiz: [
+      { q: '“A boy named Akik lived in an igloo.” What is an ‘igloo’?', c: ['a tall tree', 'a big boat', 'a warm coat', 'a house made of snow'], a: 3 },
+      { q: 'What did Grandma say the fast-moving lights were?', c: ['birds flying home', 'spirits kicking a ball', 'stars falling down', 'the sun waking up'], a: 1 },
+    ],
     lines: [
       ['해설', 'Far in the north, a boy named Akik lived in an igloo.'],
       ['해설', 'Winter there was long and very dark.'],
@@ -387,6 +431,10 @@ export default {
       'If you were the Sun’s Daughter, what gift would you give?',
       'How do you take care of a special gift?',
     ],
+    quiz: [
+      { q: '“The people walked far to find moss.” What is ‘moss’?', c: ['a kind of fish', 'a big rock', 'a soft green plant', 'a warm coat'], a: 2 },
+      { q: 'How did the Sun’s daughter come down to the land?', c: ['on a reindeer’s back', 'on a big sled', 'on a white cloud', 'on a ladder of sunlight'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, the Sun and his daughter lived high in the sky.'],
       ['해설', 'The daughter took care of shining reindeer.'],
@@ -418,6 +466,10 @@ export default {
       'What did you think of the story?',
       'If you were Kiwi, would you give up your wings?',
       'When did you give up something you liked for others?',
+    ],
+    quiz: [
+      { q: '“Only the leaves rustled.” What does ‘rustled’ mean?', c: ['fell into the river', 'made a soft, dry sound', 'turned bright red', 'grew very tall'], a: 1 },
+      { q: 'What was eating the tree roots?', c: ['birds', 'rabbits', 'bugs', 'fish'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago in New Zealand, Tane was the forest god.'],
@@ -454,6 +506,10 @@ export default {
       'If you were Tiddalik, how would you say sorry?',
       'What funny thing did you do to make a friend laugh?',
     ],
+    quiz: [
+      { q: '“Tiddalik woke up very thirsty.” What does ‘thirsty’ mean?', c: ['wanting to drink', 'wanting to sleep', 'wanting to run', 'wanting to sing'], a: 0 },
+      { q: 'What happened when Tiddalik laughed?', c: ['He fell asleep.', 'Water rushed out of his mouth.', 'He jumped into a lake.', 'He got even bigger.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago in Australia, there lived a big frog named Tiddalik.'],
       ['해설', 'One morning, Tiddalik woke up very thirsty.'],
@@ -488,6 +544,10 @@ export default {
       'If you were a Menehune, what would you build in one night?',
       'When did you work with friends to do something big?',
     ],
+    quiz: [
+      { q: '“They were shy, so they only worked at night.” What does ‘shy’ mean?', c: ['not liking to be seen by others', 'very strong', 'very hungry', 'very loud'], a: 0 },
+      { q: 'What did the chief give the Menehune as a thank-you gift?', c: ['a big fish pond', 'heavy stones', 'lots of shrimp', 'warm blankets'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago in Hawaii, small people lived deep in the forest.'],
       ['해설', 'They were the Menehune. They were small but strong.'],
@@ -520,6 +580,10 @@ export default {
       'Was the story fun?',
       'If you were Nasreddin, what would you say to the host?',
       'What should we look at first in a person?',
+    ],
+    quiz: [
+      { q: '“He put his coat sleeve in the soup.” What is a ‘sleeve’?', c: ['the arm part of a coat', 'a big spoon', 'a soup bowl', 'a coat pocket'], a: 0 },
+      { q: 'Why did no one give Nasreddin food at first?', c: ['He came too late.', 'He did not say hello.', 'He sat at the wrong table.', 'He wore old, dirty clothes.'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago in Turkey, there lived a funny man named Nasreddin.'],
@@ -555,6 +619,10 @@ export default {
       'If you were the Neighbor, would you believe the pot had a baby?',
       'Do you only believe words that are good for you?',
     ],
+    quiz: [
+      { q: '“Nasreddin borrowed a big pot.” What does ‘borrowed’ mean?', c: ['bought it at a shop', 'took it to use and give back', 'made it himself', 'threw it away'], a: 1 },
+      { q: 'What was inside the big pot when Nasreddin first gave it back?', c: ['some soup', 'a gold coin', 'a little pot', 'a baby bird'], a: 2 },
+    ],
     lines: [
       ['해설', 'One day, Nasreddin borrowed a big pot from his neighbor.'],
       ['나스레딘', 'May I use your pot for a party?'],
@@ -588,6 +656,10 @@ export default {
       'Was the story fun?',
       'If you were the Wise Man, how would you help the brothers?',
       'What is a good way to share with friends?',
+    ],
+    quiz: [
+      { q: '“That is not fair!” What does ‘fair’ mean?', c: ['very far away', 'very fast', 'very funny', 'right and the same for everyone'], a: 3 },
+      { q: 'What happened to the one camel that was left?', c: ['The wise man rode it away.', 'The oldest son took it.', 'The youngest son took it.', 'It ran into the desert.'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago in the desert, a father had seventeen camels.'],

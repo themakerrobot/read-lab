@@ -9,6 +9,10 @@ export default {
       'If you were Pinocchio, would you listen to the cricket?',
       'Has someone given you something special?',
     ],
+    quiz: [
+      { q: 'Geppetto called Pinocchio a ‘rascal’. What is a ‘rascal’?', c: ['a kind teacher', 'a child who plays tricks', 'a tired old man', 'a big log'], a: 1 },
+      { q: 'What did Geppetto give Pinocchio when he was hungry?', c: ['his only coat', 'a new book', 'all of his pears', 'some milk'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, an old man named Geppetto lived in Italy.'],
       ['해설', 'He was a woodcarver. He made things from wood.'],
@@ -42,6 +46,10 @@ export default {
       'Was Part 2 exciting?',
       'If you were Pinocchio, would you go with the fox?',
       'What would you do with five gold coins?',
+    ],
+    quiz: [
+      { q: 'Fire-Eater ‘sneezed’. What does ‘sneezed’ mean?', c: ['laughed very loudly', 'fell asleep', 'made a sudden achoo sound', 'sang a song'], a: 2 },
+      { q: 'What did the fox say would grow in the Magic Field?', c: ['a cherry tree', 'big pears', 'gold flowers', 'a money tree'], a: 3 },
     ],
     lines: [
       ['해설', 'Pinocchio was on his way to school. Do you remember?'],
@@ -77,6 +85,10 @@ export default {
       'Did you enjoy Part 3?',
       'If you were Pinocchio, what would you tell the fairy?',
       'How do you feel after you tell the truth?',
+    ],
+    quiz: [
+      { q: 'The fairy gave him ‘medicine’. What is ‘medicine’?', c: ['a kind of candy', 'a soft bed', 'a gold coin', 'something to make you well'], a: 3 },
+      { q: 'Where did Pinocchio hide the coins when he ran away?', c: ['in his shoe', 'under his tongue', 'in a sack', 'under a tree'], a: 1 },
     ],
     lines: [
       ['해설', 'Pinocchio stayed at an inn with the fox and the cat.'],
@@ -114,6 +126,10 @@ export default {
       'If you were Pinocchio, would you go to Toy Land?',
       'Tell me about a promise you kept.',
     ],
+    quiz: [
+      { q: '‘The coach comes tonight.’ What is a ‘coach’ here?', c: ['a school teacher', 'a toy boat', 'a cart pulled by animals', 'a big drum'], a: 2 },
+      { q: 'Why did Pinocchio first say no to Toy Land?', c: ['He made a promise to the fairy.', 'He was afraid of donkeys.', 'He was sick in bed.', 'He had no money.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Pinocchio met the fox and the cat again. Do you remember?'],
       ['여우', 'Here is the Magic Field. Plant your coins!'],
@@ -148,6 +164,10 @@ export default {
       'Did you like the last part?',
       'If you were Pinocchio, how would you help your father?',
       'How do you help your family at home?',
+    ],
+    quiz: [
+      { q: 'They ‘tiptoed’ out. What does ‘tiptoed’ mean?', c: ['swam very fast', 'jumped very high', 'cried very loudly', 'walked very quietly'], a: 3 },
+      { q: 'What took off Pinocchio’s donkey fur?', c: ['the big shark', 'fish in the sea', 'the fairy', 'his owner'], a: 1 },
     ],
     lines: [
       ['해설', 'Pinocchio had donkey ears in Toy Land. Do you remember?'],
@@ -185,6 +205,10 @@ export default {
       'If you were Alice, would you follow the rabbit?',
       'What are you curious about?',
     ],
+    quiz: [
+      { q: 'The rabbit wore a ‘vest’. What is a ‘vest’?', c: ['a small watch', 'a jacket with no sleeves', 'a kind of hat', 'a big shoe'], a: 1 },
+      { q: 'What happened after Alice ate the little cake?', c: ['She grew very tall.', 'She got very small.', 'She fell asleep.', 'She found the key.'], a: 0 },
+    ],
     lines: [
       ['해설', 'One summer day, Alice sat by the river with her sister.'],
       ['해설', 'Her sister read a book with no pictures.'],
@@ -220,6 +244,10 @@ export default {
       'Was Part 2 fun?',
       'If you were Alice, which side of the mushroom would you eat?',
       'If you could be very big or very small, which would you pick?',
+    ],
+    quiz: [
+      { q: 'What is a ‘caterpillar’?', c: ['a big bird', 'a kind of mushroom', 'a small crawling bug', 'a little fish'], a: 2 },
+      { q: 'Why did the animals run a race?', c: ['to win a candy', 'to find the rabbit', 'to see the Duchess', 'to get dry'], a: 3 },
     ],
     lines: [
       ['해설', 'Alice fell into her pool of tears. Do you remember?'],
@@ -257,6 +285,10 @@ export default {
       'If you were Alice, would you stay at the party?',
       'What snack would you bring to a tea party?',
     ],
+    quiz: [
+      { q: 'The Hatter told a ‘riddle’. What is a ‘riddle’?', c: ['a cup of tea', 'a tall hat', 'a tricky question', 'a little door'], a: 2 },
+      { q: 'What was left when the Cheshire Cat disappeared?', c: ['only its tail', 'only its smile', 'only its eyes', 'only its hat'], a: 1 },
+    ],
     lines: [
       ['해설', 'Alice saw a big smile in a tree. Do you remember?'],
       ['해설', 'It was a cat with a very, very big smile.'],
@@ -291,6 +323,10 @@ export default {
       'Did you like the end of Alice’s dream?',
       'If you were Alice, what would you say to the Queen?',
       'What strange dream have you had?',
+    ],
+    quiz: [
+      { q: 'Alice said, ‘It is backward!’ What does ‘backward’ mean here?', c: ['in the wrong order', 'very fast', 'very funny', 'too loud'], a: 0 },
+      { q: 'What was on Alice’s face when she woke up?', c: ['cards', 'leaves', 'roses', 'tarts'], a: 1 },
     ],
     lines: [
       ['해설', 'Alice saw card soldiers painting roses. Do you remember?'],
@@ -328,6 +364,10 @@ export default {
       'If you were Dorothy, how would you feel in a new land?',
       'Who would you take on an adventure?',
     ],
+    quiz: [
+      { q: '‘Go down to the cellar!’ What is a ‘cellar’?', c: ['a big field', 'a small dog bed', 'a room under the house', 'the top of a tree'], a: 2 },
+      { q: 'What did the bad Witch of the East leave behind?', c: ['her magic hat', 'her silver shoes', 'a shiny mark', 'a yellow brick'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, a girl named Dorothy lived in Kansas.'],
       ['해설', 'She lived with Aunt Em, Uncle Henry, and her dog, Toto.'],
@@ -361,6 +401,10 @@ export default {
       'Was Part 2 fun?',
       'If you were the Scarecrow, what would you think about first?',
       'Who helps you when you have a problem?',
+    ],
+    quiz: [
+      { q: 'The Scarecrow ‘stretched’. What does ‘stretched’ mean?', c: ['made his body long', 'fell down hard', 'laughed loudly', 'ran away'], a: 0 },
+      { q: 'Why did the Tin Woodman walk carefully?', c: ['His legs were still rusty.', 'He did not want to step on ants.', 'The road was full of water.', 'Dorothy told him to.'], a: 1 },
     ],
     lines: [
       ['해설', 'Someone winked at Dorothy in a cornfield. Do you remember?'],
@@ -397,6 +441,10 @@ export default {
       'If you were the Lion, how would you thank the mice?',
       'When did a small friend help you?',
     ],
+    quiz: [
+      { q: '‘Ask Oz for courage.’ What is ‘courage’?', c: ['being sleepy', 'being hungry', 'being brave', 'being small'], a: 2 },
+      { q: 'Why did Dorothy and Toto fall asleep?', c: ['They walked all night.', 'The red flowers made them sleepy.', 'The Lion told them to.', 'The mice sang to them.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Dorothy and her friends heard a roar. Do you remember?'],
       ['해설', 'A big lion jumped out. He knocked down the Scarecrow.'],
@@ -430,6 +478,10 @@ export default {
       'Was Part 4 exciting?',
       'If you were Dorothy, how would you feel in the castle?',
       'What do you do when something is hard?',
+    ],
+    quiz: [
+      { q: 'The witch ‘tripped’ Dorothy. What does ‘tripped’ mean?', c: ['gave her a gift', 'sang to her', 'washed her shoes', 'made her fall down'], a: 3 },
+      { q: 'What did Oz tell the friends to do first?', c: ['stop the Witch of the West', 'find the silver shoes', 'bring him a lion', 'clean the Emerald City'], a: 0 },
     ],
     lines: [
       ['해설', 'Dorothy and her friends were in the Emerald City. Do you remember?'],
@@ -466,6 +518,10 @@ export default {
       'Did you like the end of the story?',
       'If you were Dorothy, what would you say to your friends?',
       'What is your favorite place at home?',
+    ],
+    quiz: [
+      { q: '‘Click your heels three times.’ What are your ‘heels’?', c: ['the tips of your fingers', 'the tops of your ears', 'the back parts of your feet', 'the front of your knees'], a: 2 },
+      { q: 'Who was behind the screen?', c: ['a little old man', 'a big lion', 'a good witch', 'a giant head'], a: 0 },
     ],
     lines: [
       ['해설', 'Dorothy and her friends came back to Oz. Do you remember?'],

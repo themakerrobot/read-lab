@@ -9,6 +9,10 @@ export default {
       'If you were the Star-Child, what would you say to your mother?',
       'Have you ever said sorry to someone? How did you feel?',
     ],
+    quiz: [
+      { q: 'The Star-Child was ‘proud’. What does ‘proud’ mean here?', c: ['very sleepy', 'very afraid', 'very hungry', 'thinking you are better than others'], a: 3 },
+      { q: 'Why did the Star-Child’s face become bumpy?', c: ['He was mean to his mother.', 'He ate bad food.', 'He fell into a trap.', 'A star hit him.'], a: 0 },
+    ],
     lines: [
       ['해설', 'One cold winter night, a star fell in the forest.'],
       ['해설', 'A woodcutter found a baby in a gold cloak.'],
@@ -44,6 +48,10 @@ export default {
       'Did you enjoy the story of the Young King?',
       'If you were the Young King, which clothes would you wear?',
       'Who do you think made your clothes and toys?',
+    ],
+    quiz: [
+      { q: 'People were ‘weaving’. What does ‘weaving’ mean?', c: ['digging for rocks', 'swimming in the sea', 'making cloth with thread', 'baking bread'], a: 2 },
+      { q: 'Why did the Young King not wear the robe and crown?', c: ['Tired people worked hard to make them.', 'They were too heavy.', 'The bishop said no.', 'They were too small.'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, a shepherd boy lived in the hills.'],
@@ -81,6 +89,10 @@ export default {
       'If you were the Little Squib, what would you say to the Rocket?',
       'When did you feel happy together with a friend?',
     ],
+    quiz: [
+      { q: 'What does ‘bragging’ mean?', c: ['crying very loudly', 'talking proudly about yourself', 'spinning round and round', 'sleeping all day'], a: 1 },
+      { q: 'Why could nobody see the Rocket’s sparks at the end?', c: ['It was daytime.', 'It was raining.', 'Everyone was asleep.', 'He was still in the ditch.'], a: 0 },
+    ],
     lines: [
       ['해설', 'A prince was getting married.'],
       ['해설', 'There would be fireworks in the night sky.'],
@@ -116,6 +128,10 @@ export default {
       'Did you enjoy the rhino story?',
       'If you were the Rhino, what would you do with the cake?',
       'When did someone say thank you to you?',
+    ],
+    quiz: [
+      { q: 'What does ‘rude’ mean?', c: ['very hot', 'very fast', 'very smooth', 'not polite'], a: 3 },
+      { q: 'What did the cook put inside the Rhino’s skin?', c: ['hot sand', 'palm leaves', 'cake crumbs', 'sea water'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, a cook lived on a sunny island.'],
@@ -153,6 +169,10 @@ export default {
       'If you were the Cat, how would you get into the cave?',
       'When do you want to be alone? When do you want friends?',
     ],
+    quiz: [
+      { q: 'What is ‘praise’?', c: ['kind words for doing well', 'a bowl of milk', 'a warm fire', 'a loud cry'], a: 0 },
+      { q: 'What did the Dog agree to do for the family?', c: ['give them milk', 'sing to the baby', 'chase the mice', 'hunt and guard the cave'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, all the animals were wild.'],
       ['고양이', 'I am the Cat. I walk by myself. I go where I like.'],
@@ -188,6 +208,10 @@ export default {
       'Did you like the armadillo story?',
       'If you were the Hedgehog, what would you learn from Tortoise?',
       'What can you learn from a friend? What can you teach?',
+    ],
+    quiz: [
+      { q: 'What does ‘prickly’ mean?', c: ['very slow', 'covered in sharp points', 'very wet', 'soft and fluffy'], a: 1 },
+      { q: 'What happened when the Jaguar put the Tortoise in the river?', c: ['The Tortoise swam far away.', 'The Tortoise opened up.', 'The Tortoise sank down.', 'The Tortoise bit him.'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, a spotted Jaguar lived by a big river.'],

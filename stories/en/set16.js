@@ -9,6 +9,10 @@ export default {
       'If you were Anansi, would you share the wisdom?',
       'Who helped you learn something new?',
     ],
+    quiz: [
+      { q: '“The pot was full of all the wisdom in the world.” What is ‘wisdom’?', c: ['shiny gold', 'yummy food', 'being smart and knowing a lot', 'sweet honey'], a: 2 },
+      { q: 'What happened when the pot broke?', c: ['Anansi fell from the tree.', 'The wisdom flew all over the world.', 'The Sky God took it back.', 'Ntikuma hid the wisdom.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, Anansi the spider lived in a forest in Ghana.'],
       ['해설', 'One day, the Sky God gave Anansi a big pot.'],
@@ -40,6 +44,10 @@ export default {
       'Was Anansi’s story fun?',
       'If you were Turtle, how would you feel?',
       'What snack do you like to share with friends?',
+    ],
+    quiz: [
+      { q: '“Anansi jumped in, but he floated up.” What does ‘floated’ mean?', c: ['sank to the bottom', 'swam very fast', 'fell asleep', 'stayed on top of the water'], a: 3 },
+      { q: 'Why did Anansi float up at Turtle’s house?', c: ['Turtle pushed him up.', 'He took off his heavy jacket.', 'He ate too many yams.', 'The river was too fast.'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago, Anansi the spider lived in West Africa.'],
@@ -73,6 +81,10 @@ export default {
       'Did you like this funny story?',
       'If you were Mosquito, what would you say to Lion?',
       'When did you tell the truth, even when it was hard?',
+    ],
+    quiz: [
+      { q: '“A chatty mosquito lived in a forest.” What does ‘chatty’ mean?', c: ['very quiet', 'very big', 'very sleepy', 'talking a lot'], a: 3 },
+      { q: 'Why did Iguana put sticks in his ears?', c: ['His ears were cold.', 'He did not want to hear the silly story.', 'He wanted to look funny.', 'The lion told him to.'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago, a chatty mosquito lived in a forest.'],
@@ -109,6 +121,10 @@ export default {
       'If you were the Sun, would you open the door?',
       'How do you welcome friends to your home?',
     ],
+    quiz: [
+      { q: '“The water was up to their knees.” Where are your ‘knees’?', c: ['on top of your head', 'in the middle of your legs', 'at the end of your arms', 'on your face'], a: 1 },
+      { q: 'What did Water become at the end?', c: ['rivers and seas', 'clouds and rain', 'a big house', 'the moon'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, the Sun and the Moon lived on the earth.'],
       ['해설', 'Their best friend was Water.'],
@@ -142,6 +158,10 @@ export default {
       'If you were a bird, would you lend Tortoise a feather?',
       'When do you share food with your friends?',
     ],
+    quiz: [
+      { q: '“My smooth shell is cracked.” What does ‘cracked’ mean?', c: ['broken with lines in it', 'very shiny', 'painted green', 'very soft'], a: 0 },
+      { q: 'Why did the birds take back their feathers?', c: ['Tortoise sang too loudly.', 'The party was over too soon.', 'Tortoise ate almost all the food.', 'The feathers were wet.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, Tortoise had a smooth, shiny shell.'],
       ['해설', 'One day, the birds were invited to a party in the sky.'],
@@ -174,6 +194,10 @@ export default {
       'Was the tug-of-war fun?',
       'If you were Hare, what would you say to your friends?',
       'What game do you like to play with friends?',
+    ],
+    quiz: [
+      { q: '“Hare hid in the bushes.” What are ‘bushes’?', c: ['small, thick plants', 'tall mountains', 'deep rivers', 'big rocks'], a: 0 },
+      { q: 'When did Hippo pull the rope?', c: ['when Elephant called him', 'when Hare shook it', 'when the sun came up', 'when the rope broke'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago in Africa, there lived a clever little hare.'],
@@ -209,6 +233,10 @@ export default {
       'If you were Gingile, how would you share the honey?',
       'Who helps you, and how do you thank them?',
     ],
+    quiz: [
+      { q: '“Where is my share?” What does ‘share’ mean here?', c: ['a big tree', 'a loud song', 'a long way', 'the part that is for me'], a: 3 },
+      { q: 'How did Gingile make the bees fly away?', c: ['He threw stones.', 'He sang a song.', 'He made smoke.', 'He poured water.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, a young man named Gingile went hunting.'],
       ['꿀잡이새', 'Chit, chit! Follow me! I know where honey is!'],
@@ -242,6 +270,10 @@ export default {
       'Did you like the story about the sky?',
       'If you were the woman, what would you do with the extra food?',
       'What can you do to not waste food?',
+    ],
+    quiz: [
+      { q: '“If you waste me, I will go far away.” What does ‘waste’ mean?', c: ['keep safe', 'eat slowly', 'give to friends', 'throw away good things'], a: 3 },
+      { q: 'What did people do after the sky went away?', c: ['They ate the clouds.', 'They built a ladder.', 'They grew food on farms.', 'They had another party.'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, the sky was very close to the ground.'],
@@ -277,6 +309,10 @@ export default {
       'If you were Rabbit, what would you say to the doll?',
       'What do you do when you feel angry?',
     ],
+    quiz: [
+      { q: '“You are rude!” What does ‘rude’ mean?', c: ['very sleepy', 'very kind', 'very small', 'not polite'], a: 3 },
+      { q: 'Why was Rabbit happy in the thorn bush?', c: ['He was born there.', 'His friends were there.', 'There was food there.', 'Fox could not see him.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, a clever rabbit lived in the woods.'],
       ['해설', 'Rabbit liked to play tricks on Fox.'],
@@ -309,6 +345,10 @@ export default {
       'Was the story about the cheese fun?',
       'If you were Coyote, would you believe Rabbit?',
       'Did you ever think something was real, but it was not?',
+    ],
+    quiz: [
+      { q: '“His tummy got big.” What is a ‘tummy’?', c: ['belly', 'tail', 'nose', 'foot'], a: 0 },
+      { q: 'What did Rabbit tell Coyote to do to get the cheese?', c: ['jump into the pond', 'wait until morning', 'dig a hole', 'drink the water'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago in Mexico, there lived a clever rabbit.'],
@@ -343,6 +383,10 @@ export default {
       'If you were Fox, what would you say to Condor?',
       'What kind words can you say to a friend today?',
     ],
+    quiz: [
+      { q: '“Your voices are terrible!” What does ‘terrible’ mean?', c: ['very pretty', 'very quiet', 'very bad', 'very fast'], a: 2 },
+      { q: 'What grew from the seeds in Fox’s bag?', c: ['big trees', 'red flowers', 'corn', 'a grain called quinoa'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, a fox and a condor lived in the Andes.'],
       ['콘도르', 'Tomorrow, I am going to a party in the sky.'],
@@ -376,6 +420,10 @@ export default {
       'Did you like the story of the night?',
       'If you were a helper, would you open the coconut?',
       'What do you like to do at night?',
+    ],
+    quiz: [
+      { q: '“Even when you are curious, keep your promises.” What does ‘curious’ mean?', c: ['very tired', 'wanting to know something', 'very angry', 'very sad'], a: 1 },
+      { q: 'Why could the daughter not sleep?', c: ['The frogs were too loud.', 'She was too hungry.', 'It was always bright.', 'Her bed was too hard.'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, there was no night. It was always day.'],
@@ -412,6 +460,10 @@ export default {
       'If you were an animal in the line, how would you help?',
       'What hard thing did you do with your friends?',
     ],
+    quiz: [
+      { q: '“Coyote grabbed a burning stick.” What does ‘grabbed’ mean?', c: ['threw it away', 'took it quickly', 'put it out', 'broke it'], a: 1 },
+      { q: 'Where did Frog throw the fire?', c: ['into a big tree', 'into the pond', 'up the mountain', 'to the Fire Keepers'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, people had no fire.'],
       ['해설', 'In winter, everyone was very cold. Brr!'],
@@ -446,6 +498,10 @@ export default {
       'If you were Coyote, would you go slowly?',
       'What do you do slowly and carefully?',
     ],
+    quiz: [
+      { q: '“The Star Keeper had a blanket.” What is a ‘blanket’?', c: ['a big rock', 'a tall tree', 'a soft cover for your bed', 'a small cup'], a: 2 },
+      { q: 'What did some stars make when Coyote shook the blanket?', c: ['a long, bright river', 'a big round moon', 'a white cloud', 'a tall mountain'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, the night sky was dark. There were no stars.'],
       ['해설', 'The Star Keeper had a blanket full of shining stones.'],
@@ -478,6 +534,10 @@ export default {
       'Did you like Possum’s story?',
       'If you were Possum, how would you feel?',
       'What are you good at, and how can you share it kindly?',
+    ],
+    quiz: [
+      { q: '“Possum had a big, fluffy tail.” What does ‘fluffy’ mean?', c: ['short and bare', 'soft with lots of hair', 'long and thin', 'wet and cold'], a: 1 },
+      { q: 'What did Possum do when everyone laughed?', c: ['He fell over and lay very still.', 'He ran home fast.', 'He laughed, too.', 'He sang a new song.'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, Possum had a big, fluffy tail.'],

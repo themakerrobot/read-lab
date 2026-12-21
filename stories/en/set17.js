@@ -9,6 +9,10 @@ export default {
       'Why did Joseon choose a city by the Han River?',
       'Which place in Seoul would you like to visit?',
     ],
+    quiz: [
+      { q: '“The wide Han River flows through the city.” What does ‘flows’ mean?', c: ['stays still', 'dries up', 'moves along', 'freezes hard'], a: 2 },
+      { q: 'What can you see from the tower on Namsan?', c: ['all of Seoul', 'the wide sea', 'a big red lantern', 'a tall mountain of snow'], a: 0 },
+    ],
     lines: [
       ['해설', 'Today, Jungwoo and the Guide went to Seoul.'],
       ['정우', 'Seoul is the capital of Korea, right?'],
@@ -42,6 +46,10 @@ export default {
       'What did the big gates do in old Seoul?',
       'Which Seoul food do you want to try most?',
     ],
+    quiz: [
+      { q: 'What does ‘elders’ mean?', c: ['little babies', 'market sellers', 'older people', 'palace guards'], a: 2 },
+      { q: 'What is seolleongtang?', c: ['a milky beef bone soup', 'a spicy rice cake', 'a crispy bean pancake', 'a sweet bean bread'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Seoul.'],
       ['해설', 'Today, he went to an old market.'],
@@ -73,6 +81,10 @@ export default {
       'Did you enjoy our first day in Gyeongju?',
       'Why did Silla people watch the stars?',
       'What would you build for people a thousand years later?',
+    ],
+    quiz: [
+      { q: 'What is a ‘legend’?', c: ['a new song', 'an old story', 'a big map', 'a stone tower'], a: 1 },
+      { q: 'Where does the stone Buddha of Seokguram sit?', c: ['on a wooden stage', 'by a pond', 'under a bridge', 'in a stone cave'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide took a train to Gyeongju.'],
@@ -107,6 +119,10 @@ export default {
       'Why should we not climb on the royal tombs?',
       'What would you show people in your town?',
     ],
+    quiz: [
+      { q: '“The museum has a huge old bell.” What does ‘huge’ mean?', c: ['very big', 'very small', 'very new', 'very quiet'], a: 0 },
+      { q: 'What is inside Gyeongju bread?', c: ['rice and sauce', 'sweet red beans', 'green onion', 'fresh lettuce'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about old Silla in Gyeongju.'],
       ['해설', 'Today, his friend Jiu showed him around.'],
@@ -138,6 +154,10 @@ export default {
       'Did you enjoy our first day in Tokyo?',
       'How did the small village of Edo become a big city?',
       'After a big earthquake, what would you rebuild first?',
+    ],
+    quiz: [
+      { q: '“People rebuilt the city.” What does ‘rebuilt’ mean?', c: ['tore down', 'painted red', 'built again', 'moved away'], a: 2 },
+      { q: 'What does the name Tokyo mean?', c: ['northern capital', 'eastern capital', 'small village', 'big island'], a: 1 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide flew to Tokyo, the capital of Japan.'],
@@ -172,6 +192,10 @@ export default {
       'Why do people in Tokyo talk quietly on trains?',
       'What do you say before you eat?',
     ],
+    quiz: [
+      { q: '“Crowds cross a big street.” What are ‘crowds’?', c: ['big cars', 'lots of people', 'tall trees', 'loud trains'], a: 1 },
+      { q: 'What do kids in Tokyo carry to school?', c: ['red lanterns', 'tiny spatulas', 'square school bags', 'small shrines'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned how Edo became Tokyo.'],
       ['해설', 'Today, he learned about food and life in Tokyo.'],
@@ -203,6 +227,10 @@ export default {
       'Did you enjoy our first day in Kyoto?',
       'Why are Kyoto’s streets straight like a game board?',
       'How would you feel walking through the red gates?',
+    ],
+    quiz: [
+      { q: '“A golden building shines over a pond.” What does ‘shines’ mean?', c: ['is dark', 'is broken', 'is bright', 'is wet'], a: 2 },
+      { q: 'What are torii?', c: ['red gates', 'golden buildings', 'wooden stages', 'stone towers'], a: 0 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Kyoto, an old capital of Japan.'],
@@ -237,6 +265,10 @@ export default {
       'Why should we ask before taking a photo of someone?',
       'If streets in your town had numbers, how would you name them?',
     ],
+    quiz: [
+      { q: '“It is tea powder.” What is ‘powder’?', c: ['a big hot drink', 'a long noodle', 'very tiny dry bits', 'a soft cake'], a: 2 },
+      { q: 'What does Shijo mean?', c: ['the fourth street', 'the first street', 'a small tea shop', 'a big float'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo visited famous places in Kyoto.'],
       ['해설', 'Today, he went into a small tea shop.'],
@@ -269,6 +301,10 @@ export default {
       'Did you enjoy our first day in Beijing?',
       'Why are the palace roofs yellow?',
       'Who would you like to walk the Great Wall with?',
+    ],
+    quiz: [
+      { q: '“Emperors prayed for good crops.” What are ‘crops’?', c: ['big palaces', 'long walls', 'yellow roofs', 'plants grown for food'], a: 3 },
+      { q: 'What does the Great Wall look like to Jungwoo?', c: ['a dragon on the hills', 'a bottle on a table', 'a bird in the sky', 'a boat on a river'], a: 0 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Beijing, the capital of China.'],
@@ -303,6 +339,10 @@ export default {
       'Was our food trip in Beijing tasty?',
       'Why do the hutong houses have a yard in the middle?',
       'What food does your family make on New Year’s Day?',
+    ],
+    quiz: [
+      { q: 'What is an ‘alley’?', c: ['a small narrow street', 'a big wide road', 'a tall tower', 'a green park'], a: 0 },
+      { q: 'What do children get at Lunar New Year?', c: ['red fruits on a stick', 'square school bags', 'kites and shuttlecocks', 'money in red envelopes'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo visited the Forbidden City.'],

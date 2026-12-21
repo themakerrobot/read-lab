@@ -9,6 +9,10 @@ export default {
       'If you were the son-in-law, how would you help?',
       'What are you good at?',
     ],
+    quiz: [
+      { q: 'What does ‘copy’ mean?', c: ['say thank you', 'do the same thing as someone', 'eat quickly', 'go to sleep'], a: 1 },
+      { q: 'Why did the mother-in-law laugh?', c: ['He dropped his spoon.', 'He sang a song.', 'He had not eaten the soup yet.', 'The soup was cold.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, there lived a kind but silly young man.'],
       ['해설', 'He married a girl from the next village.'],
@@ -43,6 +47,10 @@ export default {
       'Did you like the story?',
       'If you were the youngest daughter, would you go far to find him?',
       'Did you ever judge someone by looks and learn you were wrong?',
+    ],
+    quiz: [
+      { q: 'What does ‘handsome’ mean?', c: ['very short', 'very old', 'good-looking', 'very sleepy'], a: 2 },
+      { q: 'What did the oldest sister want to do with the snake skin?', c: ['throw it in the river', 'wear it', 'give it back', 'sell it'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, an old woman had a baby.'],
@@ -79,6 +87,10 @@ export default {
       'If you were the judge, what would you say to the miser?',
       'Do you share yummy food with friends?',
     ],
+    quiz: [
+      { q: 'What is a ‘miser’?', c: ['a person who cooks meat', 'a town judge', 'a kind neighbor', 'a person who hates to spend money'], a: 3 },
+      { q: 'How much did the miser want for the smell?', c: ['one coin', 'ten coins', 'a bowl of rice', 'some meat'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, a poor young man lived by the market.'],
       ['해설', 'For lunch, he only had a bowl of plain rice.'],
@@ -113,6 +125,10 @@ export default {
       'Did you like the story?',
       'If you were Boksun, how would you thank the toad?',
       'Did you ever take care of a small animal?',
+    ],
+    quiz: [
+      { q: '“I will protect you!” What does ‘protect’ mean?', c: ['keep safe', 'make fun of', 'run from', 'eat up'], a: 0 },
+      { q: 'How big did the toad grow?', c: ['as big as a cow', 'as big as a house', 'as small as a bug', 'as big as a puppy'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, a kind girl named Boksun lived in a mountain village.'],
@@ -149,6 +165,10 @@ export default {
       'If you lived on the island, how would you find more cloth?',
       'Did you ever work together with friends to do something big?',
     ],
+    quiz: [
+      { q: 'What is an ‘island’?', c: ['a very tall mountain', 'land with water all around', 'a long bridge', 'a big skirt'], a: 1 },
+      { q: 'What did the bits of dirt from her skirt become?', c: ['small hills', 'small rivers', 'tall trees', 'big rocks'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long, long ago, there was nothing in the middle of the sea.'],
       ['해설', 'People say a giant grandma lived then. Her name was Seolmundae.'],
@@ -183,6 +203,10 @@ export default {
       'Did you like Part 1?',
       'If you were Sara, what would you tell your doll Emily?',
       'Did you ever help a friend with schoolwork?',
+    ],
+    quiz: [
+      { q: '‘I always forget.’ What does ‘forget’ mean?', c: ['can sing well', 'cannot remember', 'can run fast', 'feel very happy'], a: 1 },
+      { q: 'How did Sara help Ermengarde?', c: ['She gave her a doll.', 'She did her homework.', 'She spoke French to her.', 'She told the lesson like a story.'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, a girl named Sara lived in hot India.'],
@@ -219,6 +243,10 @@ export default {
       'If you were Sara, what would you say to tired Becky?',
       'Were you ever kind to someone who looked tired?',
     ],
+    quiz: [
+      { q: 'Lavinia was ‘jealous’ of Sara. What does ‘jealous’ mean?', c: ['upset that someone else has more', 'very tired', 'very hungry', 'very kind'], a: 0 },
+      { q: 'What did Sara share with Becky?', c: ['her doll Emily', 'a warm coat', 'a gold coin', 'a piece of cake'], a: 3 },
+    ],
     lines: [
       ['해설', 'Sara made her first friend, Ermengarde. Do you remember?'],
       ['해설', 'Little Lottie was only four years old.'],
@@ -253,6 +281,10 @@ export default {
       'Did you like Part 3?',
       'If you were Becky, what would you say to sad Sara?',
       'Who stayed with you when you were sad?',
+    ],
+    quiz: [
+      { q: 'Sara climbed the ‘narrow’ stairs. What does ‘narrow’ mean?', c: ['very tall', 'very bright', 'very soft', 'not wide'], a: 3 },
+      { q: 'Where did Miss Minchin send Sara?', c: ['up to the attic', 'back to India', 'to the kitchen', 'to the market'], a: 0 },
     ],
     lines: [
       ['해설', 'At last, it was Sara’s eleventh birthday.'],
@@ -289,6 +321,10 @@ export default {
       'If you were Sara, how many buns would you give the girl?',
       'Did you ever share something you had?',
     ],
+    quiz: [
+      { q: 'Sara ran ‘errands’ all day. What are ‘errands’?', c: ['long stories', 'small jobs like going to shops', 'French lessons', 'warm buns'], a: 1 },
+      { q: 'What did Sara name the little rat?', c: ['Emily', 'Lottie', 'Melchisedec', 'Becky'], a: 2 },
+    ],
     lines: [
       ['해설', 'Now Sara lived in the cold attic. Do you remember?'],
       ['해설', 'She ran errands and taught the little girls all day.'],
@@ -323,6 +359,10 @@ export default {
       'Did you like the last part?',
       'If you were Sara, what would you do first with your money?',
       'How do you help friends in need?',
+    ],
+    quiz: [
+      { q: '‘So you were the magician!’ What is a ‘magician’?', c: ['a kind of monkey', 'a person who does magic', 'a rich student', 'a school teacher'], a: 1 },
+      { q: 'How did Sara meet Mr. Carrisford?', c: ['She took his monkey home.', 'Becky took her there.', 'He came to her school.', 'She found his coin.'], a: 0 },
     ],
     lines: [
       ['해설', 'A gentleman from India lived next door. Do you remember?'],

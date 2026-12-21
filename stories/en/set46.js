@@ -9,6 +9,10 @@ export default {
       'If you were Elsie, what would you do with the pickaxe?',
       'Do you sometimes worry about things that did not happen?',
     ],
+    quiz: [
+      { q: 'What is a ‘cellar’?', c: ['a room on the roof', 'a big wheat field', 'a shop for juice', 'a room under a house'], a: 3 },
+      { q: 'What did Hans put on Elsie in the field?', c: ['a warm blanket', 'a big hat', 'a net with bells', 'a pickaxe'], a: 2 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there was a girl named Elsie.'],
       ['해설', 'Elsie worried a lot. She worried about everything.'],
@@ -44,6 +48,10 @@ export default {
       'Did you enjoy the story?',
       'If you were Sultan, what would you say to the wolf?',
       'What can you say when a friend wants to do something wrong?',
+    ],
+    quiz: [
+      { q: '“He can not guard the house.” What does ‘guard’ mean?', c: ['clean it', 'paint it', 'sell it', 'keep it safe'], a: 3 },
+      { q: 'What did the cat think the pig’s ear was?', c: ['a sword', 'a mouse', 'a leaf', 'a bird'], a: 1 },
     ],
     lines: [
       ['해설', 'Once upon a time, a farmer had an old dog named Sultan.'],
@@ -81,6 +89,10 @@ export default {
       'If you were the Donkey, how would you feel at the well?',
       'What did you practice a lot to get good at?',
     ],
+    quiz: [
+      { q: 'What are ‘hooves’?', c: ['hard feet of a horse or donkey', 'strings on a lute', 'long donkey ears', 'soft bird feathers'], a: 0 },
+      { q: 'What did the king do with the donkey skin?', c: ['He threw it in the well.', 'He hid it far away.', 'He gave it to the princess.', 'He wore it himself.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a king and queen had no children.'],
       ['왕비', 'I wish we had a baby.'],
@@ -117,6 +129,10 @@ export default {
       'If you were the father, who would get the house?',
       'What skill do you want to practice every day?',
     ],
+    quiz: [
+      { q: 'What is a ‘skill’?', c: ['a small house', 'something you can do well', 'a kind of sword', 'a big prize'], a: 1 },
+      { q: 'Why did the father give the house to the third son?', c: ['His sword kept the rain off him.', 'He cut the rabbit’s whiskers.', 'He put shoes on a running horse.', 'He was the oldest son.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a father had three sons.'],
       ['해설', 'He had only one small house.'],
@@ -151,6 +167,10 @@ export default {
       'Did you like the story?',
       'If you were the youngest son, how would you feel near the bull?',
       'When did your brother, sister, or friend help you?',
+    ],
+    quiz: [
+      { q: 'What are ‘giants’?', c: ['very big people', 'tiny flying birds', 'old wise women', 'wild bulls'], a: 0 },
+      { q: 'What was inside the egg?', c: ['a fire bird', 'a crystal ball', 'a magic hat', 'a small mirror'], a: 1 },
     ],
     lines: [
       ['해설', 'Once upon a time, a mother could do magic.'],

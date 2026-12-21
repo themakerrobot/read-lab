@@ -9,6 +9,10 @@ export default {
       'If you were Thumbelina, what would you do for the cold bird?',
       'Who helped you when you needed help?',
     ],
+    quiz: [
+      { q: 'What does ‘tiny’ mean?', c: ['very tall', 'very old', 'very, very small', 'very loud'], a: 2 },
+      { q: 'Who did the toad want Thumbelina to marry?', c: ['the mole', 'the flower prince', 'a fish', 'his son'], a: 3 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a woman planted a little seed.'],
       ['해설', 'A flower opened. Inside was a very tiny girl!'],
@@ -45,6 +49,10 @@ export default {
       'If you were the Princess, what would you say in the morning?',
       'How do you sleep at night? Do you have a soft bed?',
     ],
+    quiz: [
+      { q: 'What are ‘mattresses’?', c: ['tall ladders', 'small green peas', 'soft pads you sleep on', 'warm winter coats'], a: 2 },
+      { q: 'How did the princess sleep that night?', c: ['She did not sleep at all.', 'She slept very well.', 'She slept on the floor.', 'She slept all day.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a prince wanted to marry a real princess.'],
       ['해설', 'He went all over the world. He met many princesses.'],
@@ -79,6 +87,10 @@ export default {
       'Did you enjoy the trip with the tin soldier?',
       'If you were the soldier on the paper boat, how would you feel?',
       'What is your favorite toy?',
+    ],
+    quiz: [
+      { q: '“Show me your ticket!” What is a ‘ticket’?', c: ['a paper that lets you pass', 'a small paper boat', 'a kind of toy', 'a big fish'], a: 0 },
+      { q: 'What was the dancer made of?', c: ['tin', 'wood', 'glass', 'paper'], a: 3 },
     ],
     lines: [
       ['해설', 'A boy got twenty-five tin soldiers for his birthday.'],
@@ -116,6 +128,10 @@ export default {
       'If you were the Nightingale, would you come back to sing?',
       'What song do you like to sing?',
     ],
+    quiz: [
+      { q: '“It is a small, plain bird.” What does ‘plain’ mean?', c: ['simple, not fancy', 'very shiny', 'very big', 'very loud'], a: 0 },
+      { q: 'What did the nightingale say was her gift?', c: ['shiny jewels', 'a gold cage', 'the emperor’s tears', 'a toy bird'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, an emperor lived in a beautiful palace.'],
       ['해설', 'In the forest, there was a small gray bird. It was a nightingale.'],
@@ -151,6 +167,10 @@ export default {
       'Was the story exciting?',
       'If you were the Princess, could you stay quiet for a long time?',
       'What do you do for your family?',
+    ],
+    quiz: [
+      { q: 'What does ‘prickly’ mean?', c: ['having sharp little points', 'soft and smooth', 'sweet and tasty', 'bright and shiny'], a: 0 },
+      { q: 'What must the princess not do until she finished?', c: ['sleep at night', 'say a word', 'eat any food', 'go to the castle'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago, there were eleven princes and one little princess.'],
@@ -188,6 +208,10 @@ export default {
       'If you were Gerda, would you go far to find your friend?',
       'Who is your best friend?',
     ],
+    quiz: [
+      { q: 'What is a ‘sled’?', c: ['a kind of rose', 'something you ride on snow', 'a small mirror', 'a big ice palace'], a: 1 },
+      { q: 'Who gave Gerda a reindeer?', c: ['the crow', 'the Snow Queen', 'Kai', 'the robber girl'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, a bad mirror broke into tiny pieces.'],
       ['해설', 'Kai and Gerda were best friends. They played by the roses.'],
@@ -224,6 +248,10 @@ export default {
       'If you saw the girl in the snow, what would you do?',
       'What makes you feel warm on a cold day?',
     ],
+    quiz: [
+      { q: 'What are ‘matches’?', c: ['warm shoes', 'small sticks that make fire', 'pieces of bread', 'little stars'], a: 1 },
+      { q: 'Who did the girl see when she lit one more match?', c: ['her grandma', 'her mom', 'a busy man', 'a little boy'], a: 0 },
+    ],
     lines: [
       ['해설', 'It was the last night of the year. Snow was falling.'],
       ['해설', 'A little girl walked in the cold street. She had no shoes.'],
@@ -258,6 +286,10 @@ export default {
       'Did you like the Little Mermaid?',
       'If you were the Little Mermaid, what would you wish for?',
       'When did you wish for a friend to be happy?',
+    ],
+    quiz: [
+      { q: 'What is a ‘storm’?', c: ['a sunny day', 'a quiet night', 'strong wind and rain', 'a big ship'], a: 2 },
+      { q: 'Why could the mermaid not tell the prince she saved him?', c: ['She was far away.', 'He was asleep.', 'She forgot.', 'She had no voice.'], a: 3 },
     ],
     lines: [
       ['해설', 'Deep in the blue sea, there lived six mermaid sisters.'],
@@ -295,6 +327,10 @@ export default {
       'If you were the young fairy, what gift would you give?',
       'How long can you wait for something good?',
     ],
+    quiz: [
+      { q: 'What does ‘thorny’ mean?', c: ['full of flowers', 'very soft', 'very short', 'full of sharp points'], a: 3 },
+      { q: 'Why did the fairy make everyone sleep, too?', c: ['so the old fairy could not come', 'so the prince could find them', 'so the princess would not be lonely', 'because the king asked her'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, a baby princess was born. Everyone was happy.'],
       ['해설', 'The king had a party. Seven good fairies came.'],
@@ -330,6 +366,10 @@ export default {
       'Was the story fun?',
       'If you were the older sister, what would you say at the well?',
       'What kind words did you say today?',
+    ],
+    quiz: [
+      { q: '“The younger sister was kind and hard-working.” What does ‘hard-working’ mean?', c: ['very lazy', 'very rude', 'doing a lot of work', 'always sleepy'], a: 2 },
+      { q: 'What came out when the older sister talked?', c: ['roses and jewels', 'frogs and toads', 'cool water', 'gold coins'], a: 1 },
     ],
     lines: [
       ['해설', 'Once upon a time, a mother had two girls.'],
@@ -367,6 +407,10 @@ export default {
       'If you were Little Thumb, what would you drop on the path?',
       'When were you brave?',
     ],
+    quiz: [
+      { q: '“Maybe someone in the forest can feed the children.” What does ‘feed’ mean?', c: ['play with', 'teach', 'wash', 'give food to'], a: 3 },
+      { q: 'How did the boys find their way home the first time?', c: ['They followed the birds.', 'They followed a light.', 'They followed the white stones.', 'They asked the giant.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, a poor family had seven boys.'],
       ['해설', 'The youngest was very small. His name was Little Thumb.'],
@@ -402,6 +446,10 @@ export default {
       'Did you like the magic words?',
       'If you were Morgiana, what would you do with the marks?',
       'When did you share instead of taking all?',
+    ],
+    quiz: [
+      { q: '“I will not be greedy again.” What does ‘greedy’ mean?', c: ['very sleepy', 'very kind', 'wanting too much', 'afraid of the dark'], a: 2 },
+      { q: 'Why was Kasim stuck in the cave?', c: ['The thieves tied him up.', 'His donkey ran away.', 'He fell asleep inside.', 'He forgot the magic words.'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, there lived a poor but kind man, Ali Baba.'],
@@ -439,6 +487,10 @@ export default {
       'If you were the Monkey in the river, what would you do?',
       'What do you do when you feel scared?',
     ],
+    quiz: [
+      { q: '“The monkey was scared.” What does ‘scared’ mean?', c: ['hungry', 'sleepy', 'afraid', 'very happy'], a: 2 },
+      { q: 'What did the crocodile’s wife want?', c: ['more mangoes', 'a new house', 'a big fish', 'the monkey’s heart'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, a big mango tree grew by a river.'],
       ['해설', 'A monkey lived in the tree. He ate sweet mangoes.'],
@@ -474,6 +526,10 @@ export default {
       'Did you like the stone soup?',
       'If you were in the village, what would you bring for the soup?',
       'What do you like to share with your family?',
+    ],
+    quiz: [
+      { q: '“He put in one smooth stone.” What does ‘smooth’ mean?', c: ['very sharp', 'not rough, nice to touch', 'very heavy', 'broken into bits'], a: 1 },
+      { q: 'What did the traveler say was the real magic?', c: ['the stone', 'the big pot', 'sharing', 'the salt'], a: 2 },
     ],
     lines: [
       ['해설', 'Once upon a time, a hungry man came to a village.'],
@@ -511,6 +567,10 @@ export default {
       'If you were in the mitten, would you let the bear in?',
       'Do you share your space with friends?',
     ],
+    quiz: [
+      { q: '“The mitten started to rip!” What does ‘rip’ mean?', c: ['get smaller', 'get warmer', 'tear open', 'fly away'], a: 2 },
+      { q: 'Which animal pushed in last?', c: ['the wolf', 'the fox', 'the frog', 'the bear'], a: 3 },
+    ],
     lines: [
       ['해설', 'On a snowy day, Grandpa walked in the forest.'],
       ['할아버지', 'Achoo! It is so cold today.'],
@@ -546,6 +606,10 @@ export default {
       'Did you like the crane’s story?',
       'If you were Grandpa, would you look into the room?',
       'What promise did you keep?',
+    ],
+    quiz: [
+      { q: '“Grandpa saw a crane in a trap.” What is a ‘trap’?', c: ['a soft bed', 'a big nest', 'a thing that catches animals', 'a small pond'], a: 2 },
+      { q: 'What did the young woman ask them never to do?', c: ['look into her room', 'sell the cloth', 'open the front door', 'go out in the snow'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, Grandpa and Grandma lived in the snowy hills.'],

@@ -9,6 +9,10 @@ export default {
       'If you were Mowgli, what would you say to Mother Wolf?',
       'Who in your family takes care of you?',
     ],
+    quiz: [
+      { q: '‘Mowgli is part of our pack now!’ What is a ‘pack’ here?', c: ['a big bag', 'a group of wolves', 'a small cave', 'a kind of food'], a: 1 },
+      { q: 'Why could Shere Khan not get into the cave?', c: ['Mother Wolf was too strong.', 'Baloo stood at the door.', 'He was afraid of the dark.', 'The cave was too small.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, a wolf family lived in a big jungle in India.'],
       ['해설', 'One night, a little baby walked to their cave.'],
@@ -43,6 +47,10 @@ export default {
       'Was the story exciting?',
       'If you were Mowgli, would you play with the monkeys?',
       'Who helps you when you are in trouble?',
+    ],
+    quiz: [
+      { q: 'The monkeys ‘grabbed’ Mowgli. What does ‘grabbed’ mean?', c: ['sang to', 'pushed away', 'took hold of quickly', 'looked at'], a: 2 },
+      { q: 'Who told Baloo where Mowgli was?', c: ['Kaa the snake', 'a bird in the sky', 'a little monkey', 'Shere Khan'], a: 1 },
     ],
     lines: [
       ['해설', 'Mowgli was a wolf boy now. Baloo taught him every day.'],
@@ -80,6 +88,10 @@ export default {
       'If you were Mowgli, who would you say goodbye to first?',
       'When were you brave?',
     ],
+    quiz: [
+      { q: 'Mowgli carried a pot of hot ‘coals’. What are ‘coals’?', c: ['red flowers', 'small white stones', 'small burning black lumps', 'drops of water'], a: 2 },
+      { q: 'What did the wolves do when Mowgli held up the burning stick?', c: ['They jumped at him.', 'They began to sing.', 'They fell asleep.', 'They stepped back.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Mowgli was a brave jungle boy now. But Akela was getting old.'],
       ['바기라', 'Mowgli, Shere Khan is talking to the young wolves.'],
@@ -114,6 +126,10 @@ export default {
       'Did you enjoy Heidi’s story?',
       'If you were Heidi, what would you do first on the mountain?',
       'How did you feel in a new place?',
+    ],
+    quiz: [
+      { q: '‘Come to the meadow with me!’ What is a ‘meadow’?', c: ['a dark forest', 'a field of grass and flowers', 'a big city', 'a small hut'], a: 1 },
+      { q: 'What did Grandfather fix for Peter’s grandmother?', c: ['her window', 'her door', 'her bed', 'her chair'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, a little girl named Heidi lived in Switzerland.'],
@@ -151,6 +167,10 @@ export default {
       'If you were Clara, what would you say to Heidi?',
       'Have you ever missed your home?',
     ],
+    quiz: [
+      { q: 'Heidi brought ‘kittens’ home. What are ‘kittens’?', c: ['baby goats', 'baby cats', 'little birds', 'small dogs'], a: 1 },
+      { q: 'Why did Heidi put white bread in her pocket?', c: ['She was very hungry.', 'It was for the kittens.', 'Clara asked her to.', 'It was for Peter’s grandmother.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Heidi went to a big city called Frankfurt.'],
       ['해설', 'There she met Clara. Clara could not walk.'],
@@ -187,6 +207,10 @@ export default {
       'If you were Peter, how would you say sorry?',
       'Did you ever cheer for a friend?',
     ],
+    quiz: [
+      { q: 'Clara came in her ‘wheelchair’. What is a ‘wheelchair’?', c: ['a chair with wheels for moving', 'a soft hay bed', 'a cart for goats', 'a seat on a train'], a: 0 },
+      { q: 'Who held Clara’s other arm when she tried to walk?', c: ['Grandfather', 'Peter', 'Clara’s father', 'Grandmother'], a: 1 },
+    ],
     lines: [
       ['해설', 'Heidi was back on the mountain with Grandfather.'],
       ['할아버지', 'Ha ha! My Heidi is home!'],
@@ -221,6 +245,10 @@ export default {
       'Was Gulliver’s story fun?',
       'If you were Gulliver, what would you say to the tiny people?',
       'Do you take care of someone smaller than you?',
+    ],
+    quiz: [
+      { q: 'A big ‘storm’ hit his ship. What is a ‘storm’?', c: ['very bad weather with strong wind', 'a sunny day', 'a big ship', 'a quiet beach'], a: 0 },
+      { q: 'How big was the bread the tiny people brought?', c: ['as big as a house', 'as long as a ladder', 'as big as a horse', 'as small as a bean'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, Gulliver was a ship doctor in England.'],
@@ -257,6 +285,10 @@ export default {
       'If you were Gulliver, what would you tell the two countries?',
       'Did you ever fight with a friend over a small thing?',
     ],
+    quiz: [
+      { q: '‘They want to attack!’ What does ‘attack’ mean?', c: ['make friends', 'go to sleep', 'build a ship', 'start a fight'], a: 3 },
+      { q: 'What was the big silver box in Gulliver’s pocket?', c: ['a music box', 'his watch', 'a box of eggs', 'his lunch'], a: 1 },
+    ],
     lines: [
       ['해설', 'Gulliver lived in Lilliput and learned their words.'],
       ['걸리버', 'Your Majesty, please take off my chain. I will be good.'],
@@ -291,6 +323,10 @@ export default {
       'Did you like Gulliver’s last story?',
       'If you were Gulliver, would you say no to the Emperor?',
       'How can you use your strength to help others?',
+    ],
+    quiz: [
+      { q: 'Gulliver took fifty ‘hooks’. What are ‘hooks’?', c: ['long ropes', 'tiny ships', 'bent pieces of metal for holding', 'big sails'], a: 2 },
+      { q: 'What did Gulliver take home in his pocket?', c: ['fifty little ships', 'a silver box', 'some tiny eggs', 'tiny cows and sheep'], a: 3 },
     ],
     lines: [
       ['해설', 'The Emperor asked Gulliver to stop the Blefuscu ships.'],
@@ -327,6 +363,10 @@ export default {
       'If you were Wendy, would you fly with Peter?',
       'If you could fly, where would you go?',
     ],
+    quiz: [
+      { q: '‘I can sew your shadow on.’ What does ‘sew’ mean?', c: ['wash with soap', 'fly in the sky', 'cut with scissors', 'join with a needle and thread'], a: 3 },
+      { q: 'What did Peter give Wendy to say thank you?', c: ['some fairy dust', 'an acorn button', 'his shadow', 'a little star'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago in London, Wendy, John, and Michael lived together.'],
       ['해설', 'Their nanny was a big dog named Nana.'],
@@ -361,6 +401,10 @@ export default {
       'Did you like Wendy’s new house?',
       'If you were Tootles, how would you say sorry?',
       'How do you say sorry to a friend?',
+    ],
+    quiz: [
+      { q: 'They used John’s hat for the ‘chimney’. What is a ‘chimney’?', c: ['a small window', 'a pipe on a roof for smoke', 'a front door', 'a soft bed'], a: 1 },
+      { q: 'Why did Tootles shoot an arrow at Wendy?', c: ['He thought she was a pirate.', 'Wendy asked him to.', 'Peter showed him how.', 'Tinker Bell told him to.'], a: 3 },
     ],
     lines: [
       ['해설', 'The children flew all night. At last, they came to Neverland.'],
@@ -398,6 +442,10 @@ export default {
       'If you were Tinker Bell, what would you do for Peter?',
       'When were you brave for a friend?',
     ],
+    quiz: [
+      { q: 'Her light grew ‘dim’. What does ‘dim’ mean?', c: ['very loud', 'very fast', 'very big', 'not bright'], a: 3 },
+      { q: 'What did Peter ask children everywhere to do?', c: ['go to sleep', 'sing a song', 'clap their hands', 'fly to Neverland'], a: 2 },
+    ],
     lines: [
       ['해설', 'In Neverland, Wendy was a happy mother for the boys.'],
       ['해설', 'On a pirate ship, Captain Hook was angry.'],
@@ -432,6 +480,10 @@ export default {
       'Did you like the end of Peter Pan?',
       'If you were Peter, would you grow up or stay in Neverland?',
       'What happy thought do you want to keep forever?',
+    ],
+    quiz: [
+      { q: 'They were tied to the ‘mast’. What is a ‘mast’?', c: ['a pirate’s hat', 'a small boat', 'a long rope', 'a tall pole on a ship'], a: 3 },
+      { q: 'Who followed Hook when he swam away?', c: ['the crocodile', 'Peter Pan', 'Tinker Bell', 'the Lost Boys'], a: 0 },
     ],
     lines: [
       ['해설', 'Peter flew to the pirate ship to save his friends.'],

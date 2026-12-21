@@ -9,6 +9,10 @@ export default {
       'If you were the Donkey, what friends would you take?',
       'What music do you like to play or sing?',
     ],
+    quiz: [
+      { q: 'What does ‘tired’ mean?', c: ['needing rest', 'very hungry', 'very happy', 'very fast'], a: 0 },
+      { q: 'How did the four animals scare the bad men?', c: ['They threw stones at the house.', 'They ate all the food.', 'They locked the door.', 'They stood up tall and sang loud.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there was an old donkey.'],
       ['해설', 'He was old and tired. He could not carry big bags.'],
@@ -43,6 +47,10 @@ export default {
       'Was that a fun story?',
       'If you were Red Riding Hood, what would you say to the wolf?',
       'Who do you tell when a stranger talks to you?',
+    ],
+    quiz: [
+      { q: 'What are ‘strangers’?', c: ['your best friends', 'your mom and dad', 'people you do not know', 'your brothers and sisters'], a: 2 },
+      { q: 'Who came to help Red Riding Hood?', c: ['her mom', 'a hunter', 'a big dog', 'a woodcutter'], a: 3 },
     ],
     lines: [
       ['해설', 'Once upon a time, there was a little girl. She always wore a red hood.'],
@@ -80,6 +88,10 @@ export default {
       'If you were the shoemaker, what gift would you make for the elves?',
       'Who helps you every day? How can you say thank you?',
     ],
+    quiz: [
+      { q: 'What is ‘leather’?', c: ['a kind of bread', 'a small window', 'a warm hat', 'material for making shoes'], a: 3 },
+      { q: 'Why did the shoemaker and his wife make clothes for the elves?', c: ['The elves asked for them.', 'The elves were cold.', 'A customer wanted them.', 'The elves had a party.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there was a kind shoemaker.'],
       ['해설', 'He worked hard, but he was very poor.'],
@@ -113,6 +125,10 @@ export default {
       'Did you like the story?',
       'If you were the little bird, how would you feel?',
       'What can you do well? What do you want to learn?',
+    ],
+    quiz: [
+      { q: 'What does ‘ugly’ mean?', c: ['very small', 'not nice to look at', 'very happy', 'very fast'], a: 1 },
+      { q: 'What did the little bird see in the water?', c: ['a gray duck', 'a yellow duck', 'a white swan', 'a big fish'], a: 2 },
     ],
     lines: [
       ['해설', 'It was summer. A mother duck sat on her eggs.'],
@@ -148,6 +164,10 @@ export default {
       'If you were the child, would you say it too?',
       'When did you tell the truth, even when it was hard?',
     ],
+    quiz: [
+      { q: 'What is ‘underwear’?', c: ['a big gold crown', 'a long warm coat', 'shoes for walking', 'clothes worn under other clothes'], a: 3 },
+      { q: 'Who said the emperor had no clothes first?', c: ['the helper', 'a child', 'the emperor', 'a tailor'], a: 1 },
+    ],
     lines: [
       ['해설', 'Once upon a time, there was an emperor. He loved new clothes.'],
       ['해설', 'One day, two tailors came to see him.'],
@@ -181,6 +201,10 @@ export default {
       'Did you have fun?',
       'If you were the little mouse, what would you say?',
       'What did you do with your family or friends together?',
+    ],
+    quiz: [
+      { q: '“They pulled and pulled.” What does ‘pulled’ mean?', c: ['pushed it far away', 'jumped up and down', 'cut it into pieces', 'held and moved it toward them'], a: 3 },
+      { q: 'Who came last to help pull the turnip?', c: ['a little mouse', 'a cat', 'a puppy', 'the girl'], a: 0 },
     ],
     lines: [
       ['해설', 'Once upon a time, Grandpa planted a turnip seed.'],
@@ -218,6 +242,10 @@ export default {
       'If you were the brother, what would you do?',
       'Do you like the sun or the moon more? Why?',
     ],
+    quiz: [
+      { q: '“The hand was big and furry.” What does ‘furry’ mean?', c: ['very small', 'very wet', 'very cold', 'covered with soft hair'], a: 3 },
+      { q: 'What did the sister become?', c: ['the moon', 'the sun', 'a star', 'a tiger'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago in Korea, a mom lived with her son and daughter.'],
       ['해설', 'One day, Mom went to work. She got some rice cakes.'],
@@ -254,6 +282,10 @@ export default {
       'If you were Heungbu, would you help Nolbu?',
       'What do you like to share with your friends?',
     ],
+    quiz: [
+      { q: 'What does ‘on purpose’ mean?', c: ['by mistake', 'very slowly', 'because you wanted to', 'in the dark'], a: 2 },
+      { q: 'What came out of Heungbu’s gourd?', c: ['rice and gold', 'goblins', 'a baby swallow', 'red beans'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago in Korea, there were two brothers, Heungbu and Nolbu.'],
       ['해설', 'Nolbu was the big brother. He wanted everything for himself.'],
@@ -288,6 +320,10 @@ export default {
       'Did you like the story?',
       'If you were the green frog, what would you say to Mom?',
       'What does your mom or dad often tell you?',
+    ],
+    quiz: [
+      { q: 'What does ‘the opposite’ mean?', c: ['the other way around', 'the same way', 'very fast', 'very quietly'], a: 0 },
+      { q: 'Where did the green frog make the stone tower?', c: ['on the hill', 'by the river', 'in the forest', 'by the house'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago, a mom frog lived by a river. She had a little green frog.'],

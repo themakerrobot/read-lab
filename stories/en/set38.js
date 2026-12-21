@@ -9,6 +9,10 @@ export default {
       'Why did the emperor want so many clay soldiers?',
       'If you rode a bike on the city wall, what would you look at?',
     ],
+    quiz: [
+      { q: '“Clay soldiers stand in long lines.” What is ‘clay’?', c: ['hard shiny metal', 'soft earth for making pots', 'soft white cloth', 'thin dry paper'], a: 1 },
+      { q: 'Why did a monk build the Big Wild Goose Pagoda?', c: ['to keep books from India', 'to guard the emperor', 'to ring a big bell', 'to look over the city wall'], a: 0 },
+    ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Xi’an, an old capital of China.'],
       ['정우', 'Look! A big wall goes all around the city!'],
@@ -44,6 +48,10 @@ export default {
       'How do shadow puppets tell a story with light?',
       'Have you ever torn bread into tiny pieces?',
     ],
+    quiz: [
+      { q: '“Tear the bread into tiny pieces.” What does ‘tear’ mean?', c: ['bake in an oven', 'pull apart with your hands', 'spread with butter', 'dip in soup'], a: 1 },
+      { q: 'What do people in northern China eat a lot of?', c: ['rice', 'fish', 'fruit', 'wheat foods'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Xi’an.'],
       ['해설', 'Today, he went to a food street with Haoran.'],
@@ -77,6 +85,10 @@ export default {
       'Did you enjoy our first day in snowy Sapporo?',
       'Why are the streets of Sapporo straight like a grid?',
       'What would you make with lots of snow?',
+    ],
+    quiz: [
+      { q: '“Boys, be ambitious!” What does ‘ambitious’ mean?', c: ['very quiet and shy', 'tired and sleepy', 'wanting to do big things', 'always hungry'], a: 2 },
+      { q: 'What is the Clock Tower made of?', c: ['wood', 'stone', 'snow', 'ice'], a: 0 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in snowy Sapporo.'],
@@ -113,6 +125,10 @@ export default {
       'Why did Sapporo build long walkways under the ground?',
       'What snow statue would you like to make?',
     ],
+    quiz: [
+      { q: '“On winter mornings, everyone shovels snow.” What does ‘shovels’ mean?', c: ['melts it with fire', 'makes it into statues', 'throws it at friends', 'moves it with a big scoop'], a: 3 },
+      { q: 'What is special about Sapporo’s subway trains?', c: ['They run on top of snow.', 'They have no roofs.', 'They have rubber tires.', 'They go around in a loop.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Sapporo.'],
       ['해설', 'Today, he went to eat warm food with Sora.'],
@@ -145,6 +161,10 @@ export default {
       'Did you enjoy our first day in Ho Chi Minh City?',
       'Why do people still call the city Saigon?',
       'What would you buy first at a market?',
+    ],
+    quiz: [
+      { q: '“People in the south speak with a different accent.” What is an ‘accent’?', c: ['a kind of street food', 'a way of saying words', 'a type of boat', 'a big building'], a: 1 },
+      { q: 'What is the Saigon Notre-Dame Cathedral made of?', c: ['white stone', 'wood', 'red bricks', 'glass'], a: 2 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Ho Chi Minh City.'],
@@ -181,6 +201,10 @@ export default {
       'Can you think of another food named after a sound?',
       'What would you do with a friend under a full moon?',
     ],
+    quiz: [
+      { q: '“Coffee drips through a little metal filter.” What is a ‘filter’?', c: ['a thing that lets only liquid pass', 'a cup with a handle', 'a big cooking pot', 'a long metal spoon'], a: 0 },
+      { q: 'Where did the bread for banh mi come from?', c: ['Chinese steamed buns', 'Korean rice cakes', 'the French baguette', 'Indian flat bread'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of the city.'],
       ['해설', 'Today, he looked for street food with Bao.'],
@@ -214,6 +238,10 @@ export default {
       'Did you enjoy our first day in Kuala Lumpur?',
       'Why did a city grow where two rivers meet?',
       'If you could learn a new language, which one would it be?',
+    ],
+    quiz: [
+      { q: '“A bridge connects the two towers.” What does ‘connects’ mean?', c: ['joins together', 'pulls apart', 'hides', 'breaks'], a: 0 },
+      { q: 'What should you do near the Batu Caves?', c: ['Feed the monkeys.', 'Swim in the river.', 'Hold on to your snacks.', 'Ride a cable car.'], a: 2 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Kuala Lumpur.'],
@@ -250,6 +278,10 @@ export default {
       'How do people from many cultures share holidays?',
       'What food would you make for a friend at your home?',
     ],
+    quiz: [
+      { q: '“Look, he spins the dough!” What does ‘spins’ mean?', c: ['turns it round and round', 'cuts it into pieces', 'drops it on the floor', 'hides it in a box'], a: 0 },
+      { q: 'Why do some buses and hotels not allow durian?', c: ['It is too heavy.', 'It is too sweet.', 'It melts fast.', 'It smells bad.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Kuala Lumpur.'],
       ['해설', 'Today, he ate breakfast with Amir.'],
@@ -283,6 +315,10 @@ export default {
       'Did you enjoy our first day in Kathmandu?',
       'Why do you think people said the valley was once a lake?',
       'How would you feel if you saw snowy mountains?',
+    ],
+    quiz: [
+      { q: '“Kathmandu sits in a wide valley.” What is a ‘valley’?', c: ['the top of a mountain', 'a big lake', 'low land between mountains', 'a wide sea'], a: 2 },
+      { q: 'What is painted on the white tower of Swayambhunath?', c: ['monkeys', 'colorful flags', 'snowy mountains', 'big eyes'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Kathmandu, the capital of Nepal.'],
@@ -318,6 +354,10 @@ export default {
       'Was our food trip in Kathmandu tasty?',
       'Why do people thank dogs during Tihar?',
       'Which animal would you like to thank?',
+    ],
+    quiz: [
+      { q: '“The flag of Nepal is not a rectangle.” What is a ‘rectangle’?', c: ['a round shape', 'a shape with four straight sides', 'a shape with three sides', 'a star shape'], a: 1 },
+      { q: 'What is special about the time in Nepal?', c: ['It changes on every holiday.', 'It is the same as Korea.', 'It is set by the king.', 'It is fifteen minutes different from India.'], a: 3 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Kathmandu.'],

@@ -9,6 +9,10 @@ export default {
       'Why did people build a dam on the Amstel River?',
       'If you built a house on the water, what would it look like?',
     ],
+    quiz: [
+      { q: '“The land is very flat.” What does ‘flat’ mean?', c: ['with no hills', 'very steep', 'very wet', 'full of trees'], a: 0 },
+      { q: 'Which famous painting is in the national art museum?', c: ['the Mona Lisa', 'the Night Watch', 'the Golden Age', 'the Canal Ring'], a: 1 },
+    ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Amsterdam.'],
       ['정우', 'Look! There are canals everywhere!'],
@@ -43,6 +47,10 @@ export default {
       'Why do the canal houses have hooks at the top?',
       'Where would you go by bike in your town?',
     ],
+    quiz: [
+      { q: '“It is lightly salted raw fish.” What does ‘raw’ mean?', c: ['not cooked', 'very spicy', 'frozen hard', 'burnt black'], a: 0 },
+      { q: 'Why can kids and grandmas ride bikes so easily here?', c: ['There are no buses.', 'Bikes are free.', 'The land is flat.', 'The canals are frozen.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Amsterdam.'],
       ['해설', 'Today, he went to a street market with Jan.'],
@@ -75,6 +83,10 @@ export default {
       'Did you enjoy our first day in Vienna?',
       'Why did so many famous musicians come to Vienna?',
       'What music or instrument do you like?',
+    ],
+    quiz: [
+      { q: '“But the city held on.” What does ‘held on’ mean?', c: ['did not give up', 'fell down', 'ran away', 'went to sleep'], a: 0 },
+      { q: 'Which famous musicians lived in Vienna?', c: ['the Habsburg family', 'Roman soldiers', 'Mozart and Beethoven', 'Rembrandt and Jan'], a: 2 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Vienna.'],
@@ -110,6 +122,10 @@ export default {
       'Why do people in Vienna like to sit long in cafes?',
       'Have you ever danced or gone to a concert with your family?',
     ],
+    quiz: [
+      { q: '“It is a torn, fluffy pancake.” What does ‘torn’ mean?', c: ['rolled up tight', 'pulled into pieces', 'frozen hard', 'boiled in water'], a: 1 },
+      { q: 'What does Kaiser mean?', c: ['pancake', 'dance', 'emperor', 'coffee'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Vienna.'],
       ['해설', 'Today, he went to an old restaurant with Lena.'],
@@ -142,6 +158,10 @@ export default {
       'Did you enjoy our first day in Prague?',
       'Why was it special that the two countries split peacefully?',
       'What kind of special clock would you like in your room?',
+    ],
+    quiz: [
+      { q: '“The city of a hundred spires.” What are ‘spires’?', c: ['old stone bridges', 'red roofs', 'little windows', 'tall pointy tops of towers'], a: 3 },
+      { q: 'What happens every hour at the old clock?', c: ['A big bell falls down.', 'Little windows open and figures move.', 'Fireworks fly up.', 'A princess sings a song.'], a: 1 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Prague.'],
@@ -177,6 +197,10 @@ export default {
       'Why do so many people touch the statue on Charles Bridge?',
       'If you made a puppet show, who would be the hero?',
     ],
+    quiz: [
+      { q: '“They are soft and soak up the sauce!” What does ‘soak up’ mean?', c: ['take in liquid', 'dry out', 'fall apart', 'turn black'], a: 0 },
+      { q: 'What do many families eat on Christmas Eve?', c: ['goulash', 'sardines', 'carp', 'herring'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Prague.'],
       ['해설', 'Today, he visited Tomas’s grandpa for dinner.'],
@@ -209,6 +233,10 @@ export default {
       'Did you enjoy our first day in Venice?',
       'Why did people long ago move to the small islands?',
       'If you lived on an island, how would you go to school?',
+    ],
+    quiz: [
+      { q: '“Venice traded with far countries by ship.” What does ‘traded’ mean?', c: ['fought wars', 'built churches', 'bought and sold things', 'caught fish'], a: 2 },
+      { q: 'What is on the Rialto Bridge?', c: ['a clock', 'tall trees', 'a garden', 'shops'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Venice by boat.'],
@@ -244,6 +272,10 @@ export default {
       'With no cars, how do people in Venice carry heavy things?',
       'If you made a carnival mask, what colors would you use?',
     ],
+    quiz: [
+      { q: '“I stand and row with one oar.” What is an ‘oar’?', c: ['a long stick for rowing', 'a big sail', 'a boat engine', 'a fishing net'], a: 0 },
+      { q: 'What makes the risotto black?', c: ['burnt rice', 'cuttlefish ink', 'black beans', 'chocolate'], a: 1 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Venice.'],
       ['해설', 'Today, he went to a small restaurant by a canal.'],
@@ -278,6 +310,10 @@ export default {
       'How did people build Lisbon again after the earthquake?',
       'If you sailed to a faraway land, where would you go?',
     ],
+    quiz: [
+      { q: '“Vasco da Gama’s ships reached India by sea.” What does ‘reached’ mean?', c: ['left', 'missed', 'got to', 'lost'], a: 2 },
+      { q: 'What did people build after the big earthquake?', c: ['straight streets and strong buildings', 'a white stone tower', 'seven new hills', 'a big ship to India'], a: 0 },
+    ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Lisbon.'],
       ['정우', 'So many hills! Up, up, up!'],
@@ -311,6 +347,10 @@ export default {
       'Was our food trip in Lisbon sweet and tasty?',
       'How do people in Lisbon go up the steep hills?',
       'If you painted a wall in your town, what would you paint?',
+    ],
+    quiz: [
+      { q: '“How do people go up the steep hills?” What does ‘steep’ mean?', c: ['flat and wide', 'wet and muddy', 'very short', 'going up sharply'], a: 3 },
+      { q: 'What is bacalhau?', c: ['a little egg tart', 'grilled sardines', 'salted, dried cod', 'a sad song'], a: 2 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo learned about the history of Lisbon.'],

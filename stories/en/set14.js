@@ -9,6 +9,10 @@ export default {
       'If you were the farmer, could you wait three days?',
       'Who helps you every day? How can you say thank you?',
     ],
+    quiz: [
+      { q: 'What does ‘patiently’ mean?', c: ['very angrily', 'calmly, without hurrying', 'very loudly', 'very quickly'], a: 1 },
+      { q: 'Where did the farmer put the snail?', c: ['in the rice field', 'on the table', 'in his pocket', 'in a big water jar'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, a poor young farmer lived alone.'],
       ['해설', 'Every day, he worked hard in the rice field.'],
@@ -44,6 +48,10 @@ export default {
       'If you were a magpie, how would you help them?',
       'Who do you miss? When can you see them?',
     ],
+    quiz: [
+      { q: 'What is the ‘Milky Way’?', c: ['a long road of rocks', 'a big river of stars', 'a big field of cows', 'a tall tower of clouds'], a: 1 },
+      { q: 'Who made the bridge for Gyeonu and Jiknyeo?', c: ['the Sky King', 'the cows', 'the magpies', 'the people on earth'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, Jiknyeo lived in the sky. She made beautiful cloth.'],
       ['해설', 'Gyeonu lived across the Milky Way. He took care of cows.'],
@@ -77,6 +85,10 @@ export default {
       'Was the story fun?',
       'If you were the dog, what would you say to the cat?',
       'What did you do together with a friend?',
+    ],
+    quiz: [
+      { q: '“She left a fake one.” What does ‘fake’ mean?', c: ['not real', 'very old', 'very big', 'very shiny'], a: 0 },
+      { q: 'Who helped the cat find the bead in the house?', c: ['the dog', 'the carp', 'the mice', 'Grandpa'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, a kind grandpa lived by a river.'],
@@ -114,6 +126,10 @@ export default {
       'If you were the teacher, what would you say at first?',
       'Who do you want to share yummy food with?',
     ],
+    quiz: [
+      { q: 'What is a ‘punishment’?', c: ['a sweet snack', 'something bad for doing wrong', 'a school book', 'a nice present'], a: 1 },
+      { q: 'What was really in the teacher’s pot?', c: ['medicine', 'ink', 'rice', 'honey'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, a teacher taught children in a village school.'],
       ['해설', 'He had a little pot in his closet.'],
@@ -149,6 +165,10 @@ export default {
       'Was the story fun?',
       'If you were the first host, would you give him a mouse?',
       'What small thing is very special to you?',
+    ],
+    quiz: [
+      { q: 'What is ‘millet’?', c: ['a big red fruit', 'a small gray mouse', 'a tiny yellow grain', 'a kind of coin'], a: 2 },
+      { q: 'Why did the minister let him marry his daughter?', c: ['He had lots of gold.', 'He was very tall.', 'He gave him a cat.', 'He cared about small things.'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, a young man set out with one grain of millet.'],
@@ -186,6 +206,10 @@ export default {
       'If you were Banjjogi, would you forgive your brothers?',
       'What is something good about your friend?',
     ],
+    quiz: [
+      { q: 'What does ‘brave’ mean?', c: ['very sleepy', 'not afraid', 'very small', 'very sad'], a: 1 },
+      { q: 'What did Banjjogi do to the tigers?', c: ['He gave them rice.', 'He tied them to a rock.', 'He hid behind a tree.', 'He spun them by their tails.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, a mother had three sons.'],
       ['해설', 'The youngest was Banjjogi. His name means half boy.'],
@@ -221,6 +245,10 @@ export default {
       'If you were one of the friends, what skill would you want?',
       'What are you good at? How can it help a friend?',
     ],
+    quiz: [
+      { q: 'What is a ‘contest’?', c: ['a big party', 'a game to see who wins', 'a long trip', 'a deep river'], a: 1 },
+      { q: 'What did Big Ears hear in the mountains?', c: ['a bell ringing', 'rain falling', 'tigers coming', 'a baby crying'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago, there were five friends with special skills.'],
       ['주먹이', 'One punch, and a big tree falls down!'],
@@ -255,6 +283,10 @@ export default {
       'What did you think of the story?',
       'If you met a tiger, what idea would you have?',
       'How can you say thank you to your family?',
+    ],
+    quiz: [
+      { q: '“The tiger blinked.” What does ‘blinked’ mean?', c: ['jumped up high', 'shut and opened his eyes fast', 'shouted loudly', 'ran away'], a: 1 },
+      { q: 'What did the woodcutter take to the tiger?', c: ['honey', 'berries', 'firewood', 'rice cakes'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, a kind woodcutter lived with his old mother.'],
@@ -292,6 +324,10 @@ export default {
       'If you were the traveler, would you help the tiger out?',
       'When someone helped you, how did you say thank you?',
     ],
+    quiz: [
+      { q: '“The tiger was stuck again!” What does ‘stuck’ mean?', c: ['very happy', 'not able to get out', 'very hungry', 'running fast'], a: 1 },
+      { q: 'Who did they ask first?', c: ['a pine tree', 'an old ox', 'a rabbit', 'a fox'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, a tiger fell into a deep hole.'],
       ['호랑이', 'Help! Please get me out!'],
@@ -327,6 +363,10 @@ export default {
       'If you were the rich man, would you sell the shade?',
       'What do you share with your friends?',
     ],
+    quiz: [
+      { q: 'What is ‘shade’?', c: ['a big, hot fire', 'a cool, dark place out of the sun', 'a deep hole', 'a tall wall'], a: 1 },
+      { q: 'How much did the young man pay for the shade?', c: ['five coins', 'one coin', 'ten coins', 'a bag of rice'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, a greedy rich man lived in a village.'],
       ['해설', 'A big tree stood in front of his house.'],
@@ -359,6 +399,10 @@ export default {
       'What did you think of the story?',
       'If you were the greedy man, how much would you drink?',
       'Did you ever eat too much? What happened?',
+    ],
+    quiz: [
+      { q: '“His back was straight.” What does ‘straight’ mean?', c: ['very sore', 'very wet', 'not bent', 'very fat'], a: 2 },
+      { q: 'What happened to the greedy man?', c: ['He became a baby.', 'He became an ox.', 'He became very old.', 'He became a fish.'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, a kind grandpa and grandma lived on a mountain.'],
@@ -395,6 +439,10 @@ export default {
       'If you were the little brother, could you throw the gold away?',
       'What is more special than money or toys?',
     ],
+    quiz: [
+      { q: 'What does ‘shiny’ mean?', c: ['dark and dirty', 'soft and wet', 'bright and sparkling', 'big and heavy'], a: 2 },
+      { q: 'What did the big brother do with his gold?', c: ['He gave it to the boatman.', 'He threw it in the river.', 'He kept it in his pocket.', 'He gave it to his brother.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, two brothers loved each other very much.'],
       ['해설', 'One day, they saw something shiny on the road.'],
@@ -427,6 +475,10 @@ export default {
       'Was the story fun?',
       'If you were the ox, what would you be sorry about?',
       'What do you have to do, even when you do not want to?',
+    ],
+    quiz: [
+      { q: 'What does ‘lazy’ mean?', c: ['very strong', 'very kind', 'very fast', 'not wanting to work'], a: 3 },
+      { q: 'What must the ox never eat?', c: ['radish', 'rice', 'grass', 'apples'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, there was a very lazy man.'],
@@ -463,6 +515,10 @@ export default {
       'If you were the woodcutter, how would you use the fans?',
       'If you had a magic fan, who would you help?',
     ],
+    quiz: [
+      { q: 'What does ‘bored’ mean?', c: ['very angry', 'having nothing fun to do', 'very scared', 'very busy'], a: 1 },
+      { q: 'How far did the woodcutter’s long nose go?', c: ['to the river', 'into the yard', 'to the mountain', 'up into the sky'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, a poor woodcutter found two fans.'],
       ['해설', 'One fan was red. One fan was blue.'],
@@ -497,6 +553,10 @@ export default {
       'Was the story fun?',
       'If you were Ttokbo, what would the circle make you think of?',
       'What is your favorite food in the world?',
+    ],
+    quiz: [
+      { q: 'What is a ‘beard’?', c: ['a long hat', 'a kind of rice cake', 'hair on a man’s chin', 'a big ring'], a: 2 },
+      { q: 'What did Ttokbo draw after the circle?', c: ['a star', 'a heart', 'a fish', 'a square'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, there was a man named Ttokbo.'],
@@ -533,6 +593,10 @@ export default {
       'If you were the son, how many times would you look at the fish?',
       'What things do you take good care of?',
     ],
+    quiz: [
+      { q: 'What does ‘stingy’ mean?', c: ['happy to give a lot', 'not liking to spend or give', 'very lazy', 'very funny'], a: 1 },
+      { q: 'Why did Jaringobi run after the fly?', c: ['It ate his fish.', 'It bit his son.', 'It took his rice.', 'It had his soy sauce on its legs.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago, a very stingy man lived in a village.'],
       ['해설', 'People called him Jaringobi. He never wasted anything.'],
@@ -567,6 +631,10 @@ export default {
       'Did you like the story?',
       'If you were a story in the pouch, what would you say?',
       'What is your favorite story? Who will you tell it to?',
+    ],
+    quiz: [
+      { q: 'What is an ‘attic’?', c: ['a room under the roof', 'a room under the ground', 'a big garden', 'a small boat'], a: 0 },
+      { q: 'What did the boy do with the pouch at the end?', c: ['He hid it.', 'He sold it.', 'He gave it to the helper.', 'He opened it.'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, a boy loved to hear stories.'],
@@ -603,6 +671,10 @@ export default {
       'If you were the tiger, which trick would surprise you most?',
       'When did you think hard and solve a problem?',
     ],
+    quiz: [
+      { q: 'What does ‘frozen’ mean?', c: ['turned to ice', 'very hot', 'very dry', 'very long'], a: 0 },
+      { q: 'What did the rabbit put on the fire?', c: ['rice cakes', 'round stones', 'fish', 'honey'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, a clever rabbit lived in the mountains.'],
       ['해설', 'One day, a hungry tiger stopped the rabbit.'],
@@ -638,6 +710,10 @@ export default {
       'If you were Flounder, what would you say to Anchovy?',
       'Do you remember a dream you had?',
     ],
+    quiz: [
+      { q: '“You are ruining my good dream!” What does ‘ruining’ mean?', c: ['spoiling', 'fixing', 'telling', 'sharing'], a: 0 },
+      { q: 'Why did the catfish’s mouth get big?', c: ['He ate too much.', 'He laughed so hard.', 'Anchovy slapped him.', 'He yelled loudly.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago, an old anchovy lived in the sea.'],
       ['해설', 'An anchovy is a small fish. One night, he had a strange dream.'],
@@ -672,6 +748,10 @@ export default {
       'Was the story fun?',
       'If you were the daughter, what would you do first?',
       'What did you secretly do for your family?',
+    ],
+    quiz: [
+      { q: '“Now they were shorts!” What are ‘shorts’?', c: ['long pants', 'short pants', 'a warm hat', 'a big coat'], a: 1 },
+      { q: 'Why could the daughter not help Dad at first?', c: ['Her legs hurt.', 'She had too much washing.', 'She had to take care of her brothers.', 'She was at the market.'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, a happy family lived in a village.'],

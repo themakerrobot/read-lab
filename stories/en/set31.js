@@ -9,6 +9,10 @@ export default {
       'If you were the Soldier, what would you ask the dogs?',
       'Who would you help with a magic box?',
     ],
+    quiz: [
+      { q: 'What is a ‘jail’?', c: ['a big box of gold', 'a place where people are locked up', 'a hole in a tree', 'a room for parties'], a: 1 },
+      { q: 'What did the old woman want from the tree?', c: ['the old tinderbox', 'all the gold', 'the three dogs', 'a candle'], a: 0 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a soldier walked home.'],
       ['할멈', 'Soldier, there is money in this tree.'],
@@ -45,6 +49,10 @@ export default {
       'If you were the Young Man, what would you tell the Princess?',
       'Where would you fly in a magic trunk?',
     ],
+    quiz: [
+      { q: 'What are ‘fireworks’?', c: ['bright lights that bang in the sky', 'small candles', 'warm blankets', 'tall towers'], a: 0 },
+      { q: 'Why could the trunk not fly anymore?', c: ['The lock broke.', 'A spark burned it.', 'It fell into the sea.', 'The king took it.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Once upon a time, a rich man had a son.'],
       ['해설', 'The son spent all the money.'],
@@ -80,6 +88,10 @@ export default {
       'If you were the Fir Tree, what would you enjoy in the forest?',
       'What was the best part of your day today?',
     ],
+    quiz: [
+      { q: 'What is an ‘attic’?', c: ['a room under the ground', 'a big kitchen', 'a garden shed', 'a room under the roof'], a: 3 },
+      { q: 'What fell from the tree in spring?', c: ['a star', 'a pinecone', 'a candle', 'a candy'], a: 1 },
+    ],
     lines: [
       ['해설', 'A little fir tree lived in the forest.'],
       ['해설', 'The sun and the wind were kind to it.'],
@@ -114,6 +126,10 @@ export default {
       'How was the story?',
       'If you were Karen, would you stay with Grandma?',
       'When did you want something but had a job to do?',
+    ],
+    quiz: [
+      { q: '“Then Grandma got sick.” What does ‘sick’ mean?', c: ['very happy', 'very busy', 'not well', 'very rich'], a: 2 },
+      { q: 'When did the red shoes stop?', c: ['when the sun came up', 'when Karen was truly sorry', 'when Grandma called her', 'when the soldier tapped them'], a: 1 },
     ],
     lines: [
       ['해설', 'Once upon a time, there was a poor girl, Karen.'],
@@ -151,6 +167,10 @@ export default {
       'If you were the Little Pea, what would you say to the Girl?',
       'When did a small thing make you happy?',
     ],
+    quiz: [
+      { q: 'What is a ‘puddle’?', c: ['a pea pod', 'a small pool of water', 'a window crack', 'a pink flower'], a: 1 },
+      { q: 'How did the sick girl change as the plant grew?', c: ['She got sicker.', 'She moved away.', 'She got angry.', 'She got stronger.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Five green peas sat in one pod.'],
       ['첫째콩', 'When can we go out? I want to see the world!'],
@@ -186,6 +206,10 @@ export default {
       'If you were the Sweep, what would you do on the chimney top?',
       'Where do you feel most safe and happy?',
     ],
+    quiz: [
+      { q: 'What is a ‘chimney’?', c: ['a big cupboard', 'a pipe that takes smoke up', 'a table leg', 'a china doll'], a: 1 },
+      { q: 'What happened to the Old China Man after he was glued?', c: ['He could talk.', 'He could walk.', 'He could not nod.', 'He could sing.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Little china dolls lived on a table.'],
       ['해설', 'The Shepherdess and the Sweep loved each other.'],
@@ -220,6 +244,10 @@ export default {
       'Was the story fun?',
       'If you were Hans, what funny thing would you say?',
       'When did you speak up even though you were nervous?',
+    ],
+    quiz: [
+      { q: 'What is a ‘dictionary’?', c: ['a fine horse', 'a book of words and meanings', 'a wooden shoe', 'a hot palace room'], a: 1 },
+      { q: 'What did Hans use for sauce?', c: ['an egg', 'a wooden shoe', 'chicken soup', 'mud'], a: 3 },
     ],
     lines: [
       ['해설', 'Once upon a time, a man had three sons.'],
@@ -257,6 +285,10 @@ export default {
       'If you were Grandma, what would you say about the apples?',
       'What do you want to thank your family for?',
     ],
+    quiz: [
+      { q: 'What does ‘trade’ mean?', c: ['give one thing to get another', 'sell it for gold', 'throw it away', 'cook it for dinner'], a: 0 },
+      { q: 'What did the gentlemen give Grandpa at the end?', c: ['a bag of apples', 'a horse', 'a bag of gold', 'a hen'], a: 2 },
+    ],
     lines: [
       ['해설', 'An old man and an old woman had one horse.'],
       ['할머니', 'Please trade the horse for something good.'],
@@ -290,6 +322,10 @@ export default {
       'Did you like the story?',
       'If you were the Snowman, how would you feel about the stove?',
       'What do you love and miss the most?',
+    ],
+    quiz: [
+      { q: '“You will melt there.” What does ‘melt’ mean?', c: ['get very big', 'turn into water', 'fall asleep', 'run away'], a: 1 },
+      { q: 'What was in the puddle?', c: ['a carrot', 'a hat', 'a stove poker', 'a stone'], a: 2 },
     ],
     lines: [
       ['해설', 'On a cold day, children made a big snowman.'],
@@ -325,6 +361,10 @@ export default {
       'If you were the Piggy Bank, would you join the play?',
       'What was more fun because you did it with friends?',
     ],
+    quiz: [
+      { q: '“I only showed off.” What does ‘showed off’ mean?', c: ['said sorry', 'helped a friend', 'fell asleep', 'acted proud and bragged'], a: 3 },
+      { q: 'Where did the piggy bank sit after it was fixed?', c: ['on a tall cupboard', 'under the bed', 'on a low shelf with the toys', 'on the stage'], a: 2 },
+    ],
     lines: [
       ['해설', 'A piggy bank sat on a tall cupboard.'],
       ['해설', 'It was full of coins. Clink, clink!'],
@@ -359,6 +399,10 @@ export default {
       'If you were Ida, what would you say to the dancing flowers?',
       'What did you take good care of?',
     ],
+    quiz: [
+      { q: '“She peeked into the next room.” What does ‘peeked’ mean?', c: ['ran very fast', 'sang a song', 'looked quickly and quietly', 'shut the door'], a: 2 },
+      { q: 'Who told Ida the flowers danced all night?', c: ['a student', 'her doll', 'her mom', 'a rose'], a: 0 },
+    ],
     lines: [
       ['해설', 'Little Ida loved flowers.'],
       ['해설', 'But today, her flowers looked tired.'],
@@ -392,6 +436,10 @@ export default {
       'Did you like the story?',
       'If you were the Teapot, how would you feel when you broke?',
       'Did you ever use an old thing in a new way?',
+    ],
+    quiz: [
+      { q: 'What is a teapot’s ‘spout’?', c: ['the top cover', 'the part where tea comes out', 'the part you hold', 'a small cup'], a: 1 },
+      { q: 'What did the woman plant in the teapot?', c: ['a pea', 'a pinecone', 'a flower bulb', 'an apple seed'], a: 2 },
     ],
     lines: [
       ['해설', 'There was a shiny white teapot.'],

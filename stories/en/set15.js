@@ -9,6 +9,10 @@ export default {
       'If you were Taro, would you open the box?',
       'What promise did you keep?',
     ],
+    quiz: [
+      { q: '“Some kids poked a little turtle.” What does ‘poked’ mean?', c: ['pushed with a stick', 'gave food to', 'sang to', 'picked up gently'], a: 0 },
+      { q: 'Three days under the sea were how long on land?', c: ['three days', 'three weeks', 'three months', 'three hundred years'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago in Japan, a fisherman named Taro lived by the sea.'],
       ['해설', 'One day, some kids poked a little turtle with a stick.'],
@@ -44,6 +48,10 @@ export default {
       'Was the story fun?',
       'If you were Shiro, how would you feel?',
       'Where would you like to make flowers bloom?',
+    ],
+    quiz: [
+      { q: '“My bowl is now ashes.” What are ‘ashes’?', c: ['what is left after a fire', 'pretty pink flowers', 'shiny gold coins', 'broken plates'], a: 0 },
+      { q: 'What did Grandpa find when Shiro said, ‘Dig here’?', c: ['broken plates', 'rice cakes', 'a little tree', 'gold coins'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago in Japan, a kind old man and woman lived together.'],
@@ -81,6 +89,10 @@ export default {
       'If you were Grandpa, which box would you pick?',
       'What yummy food do you share with friends?',
     ],
+    quiz: [
+      { q: '“The old man leaned in.” What does ‘leaned in’ mean?', c: ['bent his body forward', 'ran far away', 'sat down to rest', 'jumped up high'], a: 0 },
+      { q: 'How did the greedy man scare the mice?', c: ['He yelled very loudly.', 'He said meow, meow.', 'He threw rocks.', 'He turned off the lights.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago in Japan, an old man went to the mountain.'],
       ['할머니', 'Here are rice balls for your lunch.'],
@@ -116,6 +128,10 @@ export default {
       'If you were the Ox, how would you feel?',
       'What is your animal year?',
     ],
+    quiz: [
+      { q: '“Okay, hold on tight.” What does ‘hold on tight’ mean?', c: ['hold very strongly', 'let go fast', 'sit very still', 'look far away'], a: 0 },
+      { q: 'How did the rat get across the river?', c: ['He swam very fast.', 'He jumped on logs.', 'He flew over it.', 'He rode on the ox’s back.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago in China, the years had no names.'],
       ['옥황상제', 'Animals, cross the big river! The first twelve will name the years.'],
@@ -150,6 +166,10 @@ export default {
       'If you were Hou Yi, would you save the last sun?',
       'What do you do on a very hot day?',
     ],
+    quiz: [
+      { q: '“The naughty suns did not listen.” What does ‘naughty’ mean?', c: ['very sleepy', 'very kind', 'very small', 'behaving badly'], a: 3 },
+      { q: 'What did each sun turn into when the arrow hit it?', c: ['a black bird', 'a white cloud', 'a big star', 'a drop of rain'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago, there were ten suns in the sky.'],
       ['해설', 'Each day, one sun came out. They took turns.'],
@@ -182,6 +202,10 @@ export default {
       'Was the story beautiful?',
       'If you were Chang’e, what would you do?',
       'What do you see on the full moon?',
+    ],
+    quiz: [
+      { q: '“She became light like a feather.” What is a ‘feather’?', c: ['a heavy rock', 'a big cake', 'a small box', 'a soft part of a bird'], a: 3 },
+      { q: 'Who did Chang’e meet on the moon?', c: ['the Jade Rabbit', 'the Queen Mother', 'Peng Meng', 'Hou Yi'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago in China, Hou Yi and his wife Chang’e lived together.'],
@@ -216,6 +240,10 @@ export default {
       'Was the rabbit clever?',
       'If you were the Rabbit, what would you do?',
       'Have you seen yourself in the water?',
+    ],
+    quiz: [
+      { q: '“He was so ashamed.” What does ‘ashamed’ mean?', c: ['very hungry', 'very proud', 'very cold', 'feeling bad about what you did'], a: 3 },
+      { q: 'Where did the rabbit take the lion?', c: ['to a big river', 'to a dark cave', 'to a deep well', 'to the king’s house'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago in India, a mean lion lived in the forest.'],
@@ -253,6 +281,10 @@ export default {
       'If you were the Brahman, would you open the cage?',
       'How do you say thank you to people?',
     ],
+    quiz: [
+      { q: '“He saw a tiger in a cage.” What is a ‘cage’?', c: ['a tall tree', 'a soft bed', 'a long road', 'a box with bars'], a: 3 },
+      { q: 'What did the tiger say after the Brahman let him out?', c: ['He would eat the Brahman.', 'He would be his friend.', 'He would go home.', 'He would teach him.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Long ago in India, there lived a kind teacher.'],
       ['해설', 'People called him the Brahman.'],
@@ -288,6 +320,10 @@ export default {
       'If you touched the elephant, what would you say?',
       'Have you ever disagreed with a friend?',
     ],
+    quiz: [
+      { q: '“They argued and argued.” What does ‘argued’ mean?', c: ['talked in an angry way', 'laughed a lot', 'sang songs', 'slept well'], a: 0 },
+      { q: 'Why was each person only a little right?', c: ['The elephant ran away.', 'Each touched only one part.', 'They did not touch it.', 'The king told them wrong things.'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago in India, four people could not see.'],
       ['해설', 'They had never met an elephant.'],
@@ -320,6 +356,10 @@ export default {
       'Did you like the kind rabbit?',
       'If you were the Rabbit, what would you give?',
       'Can you find the rabbit in the moon tonight?',
+    ],
+    quiz: [
+      { q: '“The old man turned into a shining god.” What does ‘shining’ mean?', c: ['very hungry', 'very old', 'giving off bright light', 'very sad'], a: 2 },
+      { q: 'What did the otter give the old man?', c: ['a fish', 'a mango', 'a bowl of milk', 'some grass'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago in India, four animal friends lived in a forest.'],
@@ -354,6 +394,10 @@ export default {
       'If you were An Tiem, what would you do first?',
       'What have you planted and grown?',
     ],
+    quiz: [
+      { q: '“Big green fruits grew on the vines.” What are ‘vines’?', c: ['tall stone walls', 'small fishing boats', 'white birds', 'long plants that grow along the ground'], a: 3 },
+      { q: 'Who dropped the black seeds on the island?', c: ['the king', 'white birds', 'An Tiem’s wife', 'an officer'], a: 1 },
+    ],
     lines: [
       ['해설', 'Long ago in Vietnam, there lived a young man named An Tiem.'],
       ['신하', 'The king gave us all these nice things!'],
@@ -387,6 +431,10 @@ export default {
       'Did you like the rice cakes?',
       'If you were Lang Lieu, how would you feel?',
       'What do you eat on New Year’s Day?',
+    ],
+    quiz: [
+      { q: '“I will find a rare fish.” What does ‘rare’ mean?', c: ['very cheap', 'not easy to find', 'very small', 'very wet'], a: 1 },
+      { q: 'Who told Lang Lieu to make rice cakes?', c: ['the king', 'the big prince', 'his mother', 'a spirit in his dream'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago in Vietnam, a king had many sons.'],
@@ -423,6 +471,10 @@ export default {
       'If you were Suho, what would you say to the lord?',
       'What do you do when you miss someone?',
     ],
+    quiz: [
+      { q: '“Suho made a fiddle with a horse head.” What is a ‘fiddle’?', c: ['a kind of music maker with strings', 'a big tent', 'a horse cart', 'a kind of hat'], a: 0 },
+      { q: 'Why did Suho say no to the lord?', c: ['The horse did not win.', 'He wanted more money.', 'The horse was sick.', 'His horse was his family.'], a: 3 },
+    ],
     lines: [
       ['해설', 'Long ago in Mongolia, a boy named Suho lived with Grandma.'],
       ['해설', 'One evening, Suho found a little white horse on the grass.'],
@@ -458,6 +510,10 @@ export default {
       'If you were Kancil, how would you cross the river?',
       'When did you use a good idea?',
     ],
+    quiz: [
+      { q: '“We were tricked!” What does ‘tricked’ mean?', c: ['given a gift', 'very tired', 'lost in the woods', 'fooled by a lie'], a: 3 },
+      { q: 'How did Kancil cross the river?', c: ['He swam across fast.', 'He rode a boat.', 'He hopped on the crocodiles’ backs.', 'He climbed a tree.'], a: 2 },
+    ],
     lines: [
       ['해설', 'Long ago in Indonesia, there lived a little deer named Kancil.'],
       ['칸칠', 'Yummy fruit is on that tree across the river!'],
@@ -491,6 +547,10 @@ export default {
       'Did you like the story?',
       'If you were the Turtle, what would you say?',
       'What did you share with a friend?',
+    ],
+    quiz: [
+      { q: '“You can have the peels!” What are ‘peels’?', c: ['sweet seeds', 'green leaves', 'sharp thorns', 'the outside skin of fruit'], a: 3 },
+      { q: 'Which part of the banana tree did the monkey choose?', c: ['the bottom with roots', 'the middle part', 'the top with leaves', 'the whole tree'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago in the Philippines, a monkey and a turtle were friends.'],

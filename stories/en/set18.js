@@ -9,6 +9,10 @@ export default {
       'What is the old story about Hoan Kiem Lake?',
       'What would you like to see in a very old city?',
     ],
+    quiz: [
+      { q: 'Thang Long means rising dragon. What does ‘rising’ mean?', c: ['falling down', 'sleeping', 'going up', 'hiding'], a: 2 },
+      { q: 'What do the stone turtles carry?', c: ['magic swords', 'tablets with old names', 'silver and bamboo', 'big red lanterns'], a: 1 },
+    ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrive in Hanoi, Vietnam.'],
       ['정우', 'Wow, so many motorbikes! Vroom, vroom!'],
@@ -44,6 +48,10 @@ export default {
       'Where do people stand in a water puppet show?',
       'Which Hanoi food do you want to try?',
     ],
+    quiz: [
+      { q: '“Egg coffee with sweet foam.” What is ‘foam’?', c: ['a hard shell', 'tiny bubbles on top', 'a cold ice cube', 'a thin noodle'], a: 1 },
+      { q: 'How should you cross the busy street in Hanoi?', c: ['Hold a grown-up’s hand and go slowly.', 'Run across very fast.', 'Ride a motorbike across.', 'Close your eyes and jump.'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo visited old Hanoi. Today, he tries the food.'],
       ['린', 'Let’s eat pho for breakfast!'],
@@ -76,6 +84,10 @@ export default {
       'Did you like our trip to Bangkok?',
       'When was Bangkok made the capital?',
       'How would you make your own special hello?',
+    ],
+    quiz: [
+      { q: '“Colorful bits of china make it sparkle.” What does ‘sparkle’ mean?', c: ['get very dirty', 'fall apart', 'shine brightly', 'turn dark'], a: 2 },
+      { q: 'What is the Emerald Buddha made of?', c: ['green stone', 'shiny gold', 'red brick', 'old wood'], a: 0 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrive in Bangkok, Thailand.'],
@@ -111,6 +123,10 @@ export default {
       'What did people first do with water at Songkran?',
       'Who would you wish good luck to at New Year?',
     ],
+    quiz: [
+      { q: '“Squeeze some lime.” What does ‘squeeze’ mean?', c: ['cut into tiny pieces', 'throw it away', 'cook it in oil', 'press hard to get juice'], a: 3 },
+      { q: 'How do Thai people use the fork?', c: ['to push food onto the spoon', 'to cut the meat', 'to stir the soup', 'to eat noodles alone'], a: 0 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo saw temples in Bangkok. Today, he eats!'],
       ['해설', 'First, he tries tom yum goong, a spicy shrimp soup.'],
@@ -143,6 +159,10 @@ export default {
       'Did you enjoy our trip to Delhi?',
       'What else did the emperor Shah Jahan build?',
       'Have you ever visited an old castle or tower?',
+    ],
+    quiz: [
+      { q: '“It honors Indian soldiers.” What does ‘honors’ mean?', c: ['laughs at', 'shows respect for', 'forgets about', 'is afraid of'], a: 1 },
+      { q: 'What does Ravi do on August 15 each year?', c: ['He flies kites.', 'He swims in the river.', 'He climbs the tower.', 'He builds a fort.'], a: 0 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrive in Delhi, India.'],
@@ -178,6 +198,10 @@ export default {
       'What do people light at Diwali?',
       'How would you decorate your home for a festival of lights?',
     ],
+    quiz: [
+      { q: '“Tear the bread and dip it in the curry.” What does ‘tear’ mean?', c: ['bake it again', 'spread butter on it', 'give it away', 'pull it into pieces'], a: 3 },
+      { q: 'What is paratha?', c: ['a spiced milk tea', 'a soft and creamy curry', 'a flat bread with potato inside', 'a snack with yogurt'], a: 2 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo saw old Delhi. Today, he visits a market.'],
       ['라비', 'Let’s go to Chandni Chowk!'],
@@ -210,6 +234,10 @@ export default {
       'Did you enjoy our trip to Istanbul?',
       'Which two continents is Istanbul on?',
       'How would you feel crossing to another continent by boat?',
+    ],
+    quiz: [
+      { q: '“It is a very rare city.” What does ‘rare’ mean?', c: ['very dirty', 'very new', 'not common', 'very cold'], a: 2 },
+      { q: 'Which city became the capital of Turkey in 1923?', c: ['Istanbul', 'Constantinople', 'Byzantion', 'Ankara'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrive in Istanbul, Turkey.'],
@@ -245,6 +273,10 @@ export default {
       'How do people in Istanbul care for street cats?',
       'What would you like to take care of in your town?',
     ],
+    quiz: [
+      { q: '“A huge covered market.” What does ‘covered’ mean here?', c: ['with a roof over it', 'with no walls', 'full of water', 'very small'], a: 0 },
+      { q: 'What do people put out for the street cats?', c: ['lamps and rugs', 'tea and simit', 'candy and tulips', 'food and water'], a: 3 },
+    ],
     lines: [
       ['해설', 'Last time, Jungwoo saw old Istanbul. Today, he takes a boat.'],
       ['해설', 'He crosses the sea from Europe to Asia.'],
@@ -276,6 +308,10 @@ export default {
       'Did you enjoy our trip to Cairo?',
       'Which is older, the pyramids or the city of Cairo?',
       'What would you leave for kids far in the future?',
+    ],
+    quiz: [
+      { q: '“How did people stack such big stones?” What does ‘stack’ mean?', c: ['put one on top of another', 'break into small bits', 'paint in bright colors', 'throw far away'], a: 0 },
+      { q: 'What were the pyramids of Giza?', c: ['schools for children', 'markets for spices', 'forts on a hill', 'tombs for kings'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrive in Cairo, Egypt.'],
@@ -309,6 +345,10 @@ export default {
       'Was the Cairo food trip yummy?',
       'What makes a felucca move on the Nile?',
       'What would you put in your own mixed bowl?',
+    ],
+    quiz: [
+      { q: '“It is so filling!” What does ‘filling’ mean?', c: ['is very spicy', 'makes you feel full', 'is very cold', 'makes you thirsty'], a: 1 },
+      { q: 'Which way does the Nile flow?', c: ['from south to north', 'from north to south', 'from east to west', 'from west to east'], a: 0 },
     ],
     lines: [
       ['해설', 'Last time, Jungwoo saw the pyramids. Today, he tries Cairo food.'],
