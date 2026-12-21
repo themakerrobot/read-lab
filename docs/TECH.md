@@ -168,7 +168,8 @@ Tab S8(Qualcomm Adreno)에서 WebGPU 32비트로 돌리면 목소리 대신 "딴
 - 보이는 조건: `VideoEncoder`·`AudioEncoder`·`VideoFrame`·`AudioData`·`OfflineAudioContext`가 모두 있는 브라우저(크롬·엣지). 3D 장면이 꺼져 있거나 그림 이야기(`story.image`)면 안내만 나옴.
 - 순서: ① 문장마다 목소리 합성(앱의 합성 캐시 `audioFor`를 그대로 씀) ② 시간표(처음 0.8초, 문장 사이 쉼은 재생과 같게, 끝 1.6초) ③ OfflineAudioContext 48kHz로 목소리(나이 음높이는 재생 속도)와 효과음(`createSFX`에 오프라인 컨텍스트를 줌)을 섞음 ④ `scene3d.record(1280, 720)` 후 1/24초마다 `step(시각)`으로 그리고, 말하는 인물에 `talk`·`--amp`를 주어 들썩임·손짓·카메라 다가감이 재생 때와 같게 나옴 ⑤ canvas에 제목 화면, 자막(이름은 인물 색, 읽는 낱말은 노랗게), 이름 말풍선, 날씨 알갱이, 밤·저녁 덧칠, 처음·끝 어둡게를 덧그림 ⑥ `VideoEncoder`(2.5Mbps, 2초마다 키 프레임) + `AudioEncoder`(96kbps) → `mp4-muxer`.
 - 크기: 2.5Mbps라 1분에 약 19MB.
-- 넣지 않는 것: 배경음악(`bgm.js`)과 배경 자연 소리(타이머로 예약하는 구조라 오프라인으로 못 그림).
+- 배경음악: 앱에서 꺼 두었어도 영상에는 넣음. `createBGM(get, { offline: true, ahead: 영상 길이 })`는 타이머 없이 처음에 곡 전체를 예약하고, 문장마다 `duck`으로 목소리 구간에서 줄임(앱과 같음). 끝 1.2초는 서서히 줄임.
+- 넣지 않는 것: 배경 자연 소리(`sfx.js`의 자연 소리는 타이머로 조금씩 예약하는 구조).
 - 저장: `showSaveFilePicker`가 있는 브라우저(PC 크롬·엣지)는 단추를 누르자마자 저장할 곳을 고르고(다 만든 뒤에는 누른 효력이 끝나 창을 못 띄움), 없으면 `<a download>`로 내려받음. headless Chromium은 `download` 이름에 한글이 있으면 "download"로 바꿔서, 휴대폰 크롬의 한글 파일 이름은 확인 필요.
 - 만드는 동안 화면 꺼짐 방지(Wake Lock, 지원 브라우저만). 그만두기 단추로 멈춤. 오픈소스 Chromium은 AAC를 못 만들어 Opus로 담김.
 

@@ -931,6 +931,7 @@ async function saveVideo() {
       lines, synth: (i) => audioFor(i), srcRate: tts.sampleRate, scene: scene3d,
       stars: story.scene?.bg === 'night', reduce: reduceMotion(),
       makeSfx: sfx.enabled ? (get) => createSFX(get) : null,
+      makeBgm: (get, len) => createBGM(get, { offline: true, ahead: len }), mood: story.scene?.bg,
       isCancelled: () => job.cancel,
       onProgress: (kind, n, m) => {
         if (kind === 'voice') show(t('videoVoice', n, m), (n / m) * 0.6);
