@@ -83,59 +83,59 @@ const DEFAULT_OUTRO_EN = ['Did you like the story?', 'What part did you like bes
 // 화면 글자. 영문 모드에서는 모두 영어로(index.html 의 data-i18n* 속성 + 아래 t()).
 const UI = {
   ko: {
-    shelf: '📚 이야기 목록', kids: '어린이', teens: '청소년', app: 'Read Lab', toCover: '처음 표지로', theater: '극장 모드', theaterExit: '극장 모드 끝내기', video: '영상(MP4)으로 저장', videoVoice: (n, m) => `목소리 만드는 중 ${n}/${m}`, videoSound: '소리 섞는 중', videoFrames: (p) => `영상 만드는 중 ${p}%`, videoCancel: '그만두기', videoDone: '영상을 저장했어요', videoNeed: '이야기를 열고 AI 목소리가 준비되면 만들 수 있어요', videoNeed3d: '3D 장면이 켜져 있어야 영상을 만들 수 있어요', videoFail: (m) => `영상을 만들지 못했어요 (${m})`, videoNote: '한 번 만들어 두면 볼 때는 목소리 합성이 없어요. 화면을 켜 둔 채 기다려 주세요.', scene3d: '3D 장면', ai: '🤖 AI 목소리', aiTitle: 'AI 목소리 안내',
-    langBtn: 'A English', langTitle: '영어로 바꾸기', coverLang: 'A 영어로 듣기',
-    open: '📖 책 펼치기', close: '닫기', playlist: '재생목록', plPlay: '▶ 목록 재생', plClear: '비우기',
-    plEmpty: '이야기 옆 ＋를 누르면 여기에 담겨요.', plAddShown: '아래 목록 모두 담기', choose: '이야기 고르기',
-    voices: '목소리 바꾸기', pgPrev: '◀ 앞 쪽', pgNext: '다음 쪽 ▶', repeat: '반복', rOff: '반복 안 함', rOne: '한 편 반복',
-    rList: '목록 반복', quality: '목소리 품질', qFast: '빠르게', qMid: '보통', qGood: '좋게',
+    shelf: '이야기 목록', kids: '어린이', teens: '청소년', app: 'Read Lab', toCover: '처음 표지로', theater: '극장 모드', theaterExit: '극장 모드 끝내기', video: '영상(MP4)으로 저장', videoShort: '영상 저장', videoVoice: (n, m) => `목소리 만드는 중 ${n}/${m}`, videoSound: '소리 섞는 중', videoFrames: (p) => `영상 만드는 중 ${p}%`, videoCancel: '그만두기', videoDone: '영상을 저장했어요', videoNeed: '이야기를 열고 AI 목소리가 준비되면 만들 수 있어요', videoNeed3d: '3D 장면이 켜져 있어야 영상을 만들 수 있어요', videoFail: (m) => `영상을 만들지 못했어요 (${m})`, videoNote: '한 번 만들어 두면 볼 때는 목소리 합성이 없어요. 화면을 켜 둔 채 기다려 주세요.', scene3d: '3D 장면', scene3dNote: '끄면 그림으로 보여요. 기기가 뜨거울 때 끄세요.', ai: 'AI 목소리', aiTitle: '안내 보기', aiCover: '목소리는 AI가 만들어요',
+    settings: '설정', langName: '언어', qualityNote: '좋게 할수록 만드는 데 오래 걸려요.', seek: '듣는 위치', srcPick: '이야기 모음 고르기', shelfPick: '모음에서 고르기',
+    today: '오늘의 이야기', resumeLabel: '이어 듣기', libSearch: '책 찾기', none: (q) => `‘${q}’ 이야기를 찾지 못했어요.`, noneOther: (a, n) => `${a} 이야기에서 ${n}편 보기`,
+    coverLang: 'English',
+    close: '닫기', playlist: '재생목록', plPlay: '목록 재생', plClear: '비우기',
+    plEmpty: '＋를 누르면 재생목록에 담겨요', plAddShown: '모두 담기',
+    voices: '목소리 바꾸기', pgPrev: '앞 쪽', pgNext: '다음 쪽', repeat: '반복', rOff: '반복 안 함', rOne: '이 이야기만 계속',
+    rList: '재생목록을 계속', quality: '목소리 품질', qFast: '빠르게', qMid: '보통', qGood: '좋게',
     prevLine: '이전 문장', nextLine: '다음 문장', play: '재생', pause: '일시정지', all: '전체', count: (n) => `${n}편`,
     up: '위로', down: '아래로', remove: '빼기', addOnce: '재생목록에 담기', addAgain: '재생목록에 한 번 더 담기',
     clearAsk: '재생목록을 비울까요?', slow: '목소리를 만드는 중이에요…', again: '처음부터 다시 들려줄게요.',
     nextStory: '다음 이야기로 넘어갈게요.', end: '끝! 다시 들으려면 재생을 눌러 주세요.', pic: '그림', voiceOf: '목소리', ageOf: '나이',
     hear: '들어보기', think: '생각해 볼까요?', quiz: '문제를 풀어 볼까요?', cover: '표지', page: (a, b) => `${a} / ${b} 쪽`, prog: (a, b) => `${a}/${b} 문장`, progTitle: '읽는 문장 / 전체 문장(제목 포함)',
     tapHint: '재생을 누르거나, 듣고 싶은 문장을 눌러 주세요.', readFirst: '목소리를 준비하는 동안 먼저 읽어 보세요.',
-    coverTotal: (all, k, tn) => `모두 ${all.toLocaleString('ko-KR')}편 · 어린이 ${k.toLocaleString('ko-KR')} · 청소년 ${tn.toLocaleString('ko-KR')}`,
-    coverSub: (n) => `목소리로 듣는 ${age === 'teen' ? '청소년' : '어린이'} 이야기 ${n}편`, resume: (t) => `▶ 이어 읽기 · ${t}`,
+    coverSub: (n) => `목소리로 듣는 ${age === 'teen' ? '청소년' : '어린이'} 이야기 ${n.toLocaleString('ko-KR')}편`,
     ready: (b, s) => `준비 완료 (${b} · ${s})`, synthFail: (m) => `음성을 만들지 못했어요: ${m}`,
     loadFail: '음성 엔진을 불러오지 못했어요 (모델 파일을 받지 못함)', loadFailMsg: (m) => `음성 엔진을 불러오지 못했어요: ${m}`,
     cast: '등장인물', pages: '쪽 넘기기', controls: '재생 조작', loading: '음성 엔진 불러오는 중',
     minutes: (m) => `약 ${m}분`, episodes: (n) => `${n}화`, epLabel: (n) => `${n}화`, addSeries: '연재 전체를 재생목록에 담기',
     search: '제목·작가로 찾기', nextEp: '다음 화로 넘어갈게요.',
-    repeatTitle: '반복 안 함: 재생목록을 끝까지 한 번 · 한 편 반복: 지금 이야기만 계속 · 목록 반복: 재생목록을 처음부터 다시',
     engineSet: '엔진 설정', engModel: '모델', engMAuto: '자동 (기기에 맞춰 고름)', engMF32: '32비트 (원본과 같음, 약 400MB)',
     engMInt8: '8비트 (가벼움, 약 177MB)',
     engHint: 'PC에서만 바꿀 수 있습니다. 32비트는 원본과 같은 음질이고 WebGPU(안 되면 CPU)로, 8비트는 가볍고 CPU로 돕니다. 바꾸면 모델을 새로 받고 페이지를 다시 불러옵니다.',
     engApply: '적용', engClear: '받은 모델 지우기', engClearAsk: '이 기기에 받아 둔 음성 모델을 지울까요? 다음에 열 때 다시 받습니다.',
-    library: '📚 책장으로 보기', libTitle: '책장', libCover: '← 표지', libRead: '📖 읽기', libPutBack: '책장에 꽂기',
+    library: '책장 전체 보기', libTitle: '책장', libCover: '표지로', libRead: '읽기', libPutBack: '책장에 꽂기',
     libMore: (n) => `모두 보기 · ${n}권`, libLess: '접기', libBooks: (n) => `${n}권`, libJump: '모음 바로 가기', bgm: '배경음악', sfx: '효과음·자연 소리',
   },
   en: {
-    shelf: '📚 Stories', kids: 'Kids', teens: 'Teens', app: 'Read Lab', toCover: 'Back to the cover', theater: 'Theater mode', theaterExit: 'Exit theater mode', video: 'Save as video (MP4)', videoVoice: (n, m) => `Making voices ${n}/${m}`, videoSound: 'Mixing sound', videoFrames: (p) => `Making the video ${p}%`, videoCancel: 'Cancel', videoDone: 'Video saved', videoNeed: 'Open a story and wait for the AI voice to be ready', videoNeed3d: 'Turn on the 3D scene to make a video', videoFail: (m) => `Could not make the video (${m})`, videoNote: 'Once saved, watching it needs no voice making. Keep the screen on while it works.', scene3d: '3D scene', ai: '🤖 AI Voice', aiTitle: 'About the AI voice',
-    langBtn: '가 한국어', langTitle: 'Switch to Korean', coverLang: '가 한국어로 듣기',
-    open: '📖 Open the Book', close: 'Close', playlist: 'Playlist', plPlay: '▶ Play list', plClear: 'Clear',
-    plEmpty: 'Tap ＋ next to a story to add it here.', plAddShown: 'Add all stories below', choose: 'Choose a story',
-    voices: 'Change voices', pgPrev: '◀ Back', pgNext: 'Next ▶', repeat: 'Repeat', rOff: 'No repeat', rOne: 'Repeat one',
-    rList: 'Repeat list', quality: 'Voice quality', qFast: 'Fast', qMid: 'Normal', qGood: 'Best',
+    shelf: 'Stories', kids: 'Kids', teens: 'Teens', app: 'Read Lab', toCover: 'Back to the cover', theater: 'Theater mode', theaterExit: 'Exit theater mode', video: 'Save as video (MP4)', videoShort: 'Save video', videoVoice: (n, m) => `Making voices ${n}/${m}`, videoSound: 'Mixing sound', videoFrames: (p) => `Making the video ${p}%`, videoCancel: 'Cancel', videoDone: 'Video saved', videoNeed: 'Open a story and wait for the AI voice to be ready', videoNeed3d: 'Turn on the 3D scene to make a video', videoFail: (m) => `Could not make the video (${m})`, videoNote: 'Once saved, watching it needs no voice making. Keep the screen on while it works.', scene3d: '3D scene', scene3dNote: 'Off shows a drawing instead. Turn it off if the device gets hot.', ai: 'AI voice', aiTitle: 'About', aiCover: 'The voices are made by AI',
+    settings: 'Settings', langName: 'Language', qualityNote: 'Better quality takes longer to make.', seek: 'Position', srcPick: 'Choose a collection', shelfPick: 'Choose a collection',
+    today: 'Story of the day', resumeLabel: 'Keep listening', libSearch: 'Find a book', none: (q) => `No story found for “${q}”.`, noneOther: (a, n) => `See ${n} in ${a}`,
+    coverLang: '한국어',
+    close: 'Close', playlist: 'Playlist', plPlay: 'Play list', plClear: 'Clear',
+    plEmpty: 'Tap ＋ to add to the playlist', plAddShown: 'Add all',
+    voices: 'Change voices', pgPrev: 'Back', pgNext: 'Next', repeat: 'Repeat', rOff: 'No repeat', rOne: 'This story only',
+    rList: 'The whole playlist', quality: 'Voice quality', qFast: 'Fast', qMid: 'Normal', qGood: 'Best',
     prevLine: 'Previous sentence', nextLine: 'Next sentence', play: 'Play', pause: 'Pause', all: 'All',
     count: (n) => `${n}`, up: 'up', down: 'down', remove: 'remove', addOnce: 'add to playlist', addAgain: 'add again',
     clearAsk: 'Clear the playlist?', slow: 'Making the voice…', again: 'Let’s hear it again!',
     nextStory: 'Next story!', end: 'The end! Press play to hear it again.', pic: 'picture', voiceOf: 'voice', ageOf: 'age',
     hear: 'Listen', think: 'Let’s think!', quiz: 'Quiz time!', cover: 'Cover', page: (a, b) => `Page ${a} / ${b}`, prog: (a, b) => `Line ${a}/${b}`, progTitle: 'Line being read / all lines (title included)',
     tapHint: 'Press play, or tap a sentence to hear it.', readFirst: 'Read first while the voice gets ready.',
-    coverTotal: (all, k, tn) => `${all.toLocaleString('en-US')} stories in all · Kids ${k.toLocaleString('en-US')} · Teens ${tn.toLocaleString('en-US')}`,
-    coverSub: (n) => `${n} stories in English`, resume: (t) => `▶ Keep reading · ${t}`,
+    coverSub: (n) => `${n.toLocaleString('en-US')} stories to hear in English`,
     ready: (b) => `Ready (${b})`, synthFail: (m) => `Could not make the voice: ${m}`,
     loadFail: 'Could not load the voice engine (model files)', loadFailMsg: (m) => `Could not load the voice engine: ${m}`,
     cast: 'Characters', pages: 'Turn pages', controls: 'Player controls', loading: 'Loading the voice engine…',
     minutes: (m) => `about ${m} min`, episodes: (n) => `${n} parts`, epLabel: (n) => `Part ${n}`, addSeries: 'add all parts to playlist',
     search: 'Search by title', nextEp: 'On to the next part!',
-    repeatTitle: 'No repeat: play the list once · Repeat one: this story again and again · Repeat list: start the list again',
     engineSet: 'Engine settings', engModel: 'Model', engMAuto: 'Auto (picked for this device)', engMF32: '32-bit (same as original, ~400 MB)',
     engMInt8: '8-bit (light, ~177 MB)',
     engHint: 'Available on computers only. 32-bit sounds the same as the original and runs on WebGPU (or the CPU if WebGPU is unavailable); 8-bit is lighter and runs on the CPU. Changing this downloads the model again and reloads the page.',
     engApply: 'Apply', engClear: 'Delete saved models', engClearAsk: 'Delete the voice model saved on this device? It will download again next time.',
-    library: '📚 Bookshelf', libTitle: 'Bookshelf', libCover: '← Cover', libRead: '📖 Read', libPutBack: 'Put it back',
+    library: 'See the whole bookshelf', libTitle: 'Bookshelf', libCover: 'Cover', libRead: 'Read', libPutBack: 'Put it back',
     libMore: (n) => `Show all · ${n}`, libLess: 'Show less', libBooks: (n) => `${n} books`, libJump: 'Jump to a shelf', bgm: 'Background music', sfx: 'Sound effects',
   },
 };
@@ -213,6 +213,17 @@ const el = {
   play: $('playBtn'), prev: $('prevBtn'), next: $('nextBtn'), steps: $('steps'), progress: $('progress'),
   editor: $('editor'), openEditor: $('openEditor'), edTitle: $('edTitle'), edBody: $('edBody'),
 };
+
+// 단추 그림 바꾸기(index.html 의 <symbol>)
+const setIcon = (b, name) => b.querySelector('use').setAttribute('href', `#i-${name}`);
+// 듣는 위치: 진행 막대와 "몇 번째 / 전체" 글자를 함께 바꿈(n: 1부터, 0 = 아직 안 들음)
+const seek = $('seek');
+function showProgress(n) {
+  el.progress.textContent = t('prog', n, seq.length);
+  seek.max = Math.max(1, seq.length);
+  seek.value = n;
+  seek.style.setProperty('--p', `${(n / Math.max(1, seq.length)) * 100}%`);
+}
 
 // 음성 엔진은 가능하면 별도 스레드(워커)에서 돌림 → 합성 중에도 화면이 멈추지 않음
 const tts = await createTTS();
@@ -374,7 +385,7 @@ function buildSeq() {
     quiz.push({ who: NARRATOR, text: en ? `Question ${k + 1}. ${q}` : `${['첫', '두', '세'][k] || k + 1} 번째 문제예요. ${q}`, ask: true, q: false, kind: 'quiz' });
     c.forEach((x, j) => quiz.push({ who: NARRATOR, text: en ? `Number ${j + 1}, ${x.replace(/[.!?]$/, '')}.` : `${j + 1}번, ${x}.`, ask: true, q: j === c.length - 1, kind: 'opt' }));
     const ans = c[a].replace(/[.!?]$/, '');
-    quiz.push({ who: NARRATOR, text: en ? `The answer is number ${a + 1}: ${ans}!` : `정답은 ${a + 1}번, ${ans}!`, ask: true, q: false, kind: 'ans' });
+    quiz.push({ who: NARRATOR, text: en ? `The answer is number ${a + 1}: ${ans}!` : `정답은 ${a + 1}번, ${ans}!`, ask: true, q: false, kind: 'ans', right: a });
   });
   return [title, ...body, ...quiz];
 }
@@ -541,7 +552,7 @@ function renderPlaylist() {
     return li;
   }));
   el.plCount.textContent = playlist.length ? t('count', playlist.length) : '';
-  el.plEmpty.hidden = playlist.length > 0;
+  $('plist').classList.toggle('empty', !playlist.length);
   el.plPlay.disabled = !ready || !playlist.length;
 }
 el.plPlay.onclick = () => playFromList(0);
@@ -555,7 +566,7 @@ el.plClear.onclick = () => {
 };
 // 지금 목록에 보이는(태그로 거른) 이야기 가운데 아직 안 담긴 것을 모두 담기
 $('plAddShown').onclick = () => {
-  shownStories().filter((s) => !playlist.includes(s.id)).forEach((s) => playlist.push(s.id));
+  listItems().flatMap((x) => (x.group ? x.eps : [x])).filter((s) => !playlist.includes(s.id)).forEach((s) => playlist.push(s.id));
   savePlaylist();
   renderPlaylist();
   renderStoryList();
@@ -576,21 +587,16 @@ function shownStories() {
 }
 function renderFilter() {
   if (srcFilter !== 'all' && !sources().includes(srcFilter)) srcFilter = 'all';
-  const tags = [['all', t('all'), stories.length], ...sources().map((src) => [src, srcLabel(src), stories.filter((s) => s.source === src).length])];
-  $('srcFilter').replaceChildren(...tags.map(([val, label, n]) => {
-    const b = document.createElement('button');
-    b.className = 'tag';
-    b.setAttribute('aria-pressed', String(srcFilter === val));
-    b.append(label, Object.assign(document.createElement('span'), { className: 'n', textContent: n }));
-    b.onclick = () => {
-      srcFilter = val;
-      try { localStorage.setItem(FILTER_KEY, val); } catch (_) { /* ignore */ }
-      renderFilter();
-      renderStoryList();
-    };
-    return b;
-  }));
+  // 수는 표지·책장과 같게 작품 단위(연재 여러 화 = 1편)
+  const opts = [['all', t('all'), stories], ...sources().map((src) => [src, srcLabel(src), stories.filter((s) => s.source === src)])];
+  $('srcFilter').replaceChildren(...opts.map(([val, label, list]) => new Option(`${label} (${groupSeries(list).length})`, val, false, val === srcFilter)));
 }
+$('srcFilter').onchange = (e) => {
+  srcFilter = e.target.value;
+  try { localStorage.setItem(FILTER_KEY, srcFilter); } catch (_) { /* ignore */ }
+  renderStoryList();
+  el.shelf.scrollTop = 0;
+};
 
 /* ---------- 실감 효과: 말하는 인물, 읽는 낱말 밝히기, 효과음 ---------- */
 // 문장 소리를 받으면 소리 크기 흐름(envelope)을 뽑아, 소리가 나는 동안 화면을 그에 맞춰 움직임.
@@ -1024,11 +1030,14 @@ $('thStage').onclick = () => { if (ready && story) { ensureCtx(); el.play.click(
 document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && theater && wentFull) setTheater(false); });
 
 /* ---------- 책 펼침: 넓은 가로 화면에서는 왼쪽에 그림, 오른쪽에 글 ---------- */
-// 왼쪽 그림이 작아지지 않을 만큼 책이 놓인 칸이 넓고(1050px 이상) 화면이 가로이고 충분히 높을(660px 이상) 때만.
-// 그보다 좁으면 그림은 늘 위쪽에 넓게. 쪽을 나누기 전에 정함
+// 왼쪽 그림이 작아지지 않을 만큼 책이 놓인 칸이 넓고(1050px 이상) 화면이 가로이고 충분히 높을(660px 이상) 때,
+// 또는 화면이 낮아(휴대폰 가로) 그림을 위에 둘 자리가 없을 때(low). 그 밖에는 그림은 늘 위쪽에 넓게. 쪽을 나누기 전에 정함
 function checkSpread() {
   const w = document.querySelector('.stage')?.clientWidth || 0;
-  document.body.classList.toggle('spread', w >= 1050 && window.innerWidth > window.innerHeight && window.innerHeight >= 660);
+  const wide = window.innerWidth > window.innerHeight;
+  const low = wide && window.innerHeight < 660 && w >= 560;
+  document.body.classList.toggle('spread', low || (w >= 1050 && wide && window.innerHeight >= 660));
+  document.body.classList.toggle('low', low);
 }
 
 /* ---------- 재생 루프 ---------- */
@@ -1056,7 +1065,7 @@ async function run(from) {
       clearTimeout(slow);
       if (my !== runId) return;
       console.error(e);
-      el.engine.textContent = t('synthFail', e.message);
+      engineTrouble(e);
       break;
     }
     if (my !== runId) return;
@@ -1120,13 +1129,28 @@ function seriesTitle(first) {
 let query = '';
 const openSeries = new Set();
 function listItems() {
-  const base = shownStories();
   const q = query.trim().toLowerCase();
-  if (q) {
-    return base.filter((s) => [s.title, s.koTitle, s.author, s.source, srcLabel(s.source)]
-      .some((v) => v && v.toLowerCase().includes(q)));
-  }
-  return groupSeries(base);
+  // 찾을 때는 고른 모음과 상관없이 모든 모음에서
+  return q ? stories.filter((s) => matches(s, q)) : groupSeries(shownStories());
+}
+const matches = (s, q) => [s.title, s.koTitle, s.author, s.source, srcLabel(s.source)].some((v) => v && v.toLowerCase().includes(q));
+// 찾은 이야기가 없을 때: 다른 독자(어린이 ↔ 청소년) 쪽에 있으면 그리로 가는 단추를 보여 줌
+function renderNone(empty) {
+  const box = $('storyNone');
+  box.hidden = !empty;
+  if (!empty) return;
+  const q = query.trim();
+  const p = document.createElement('p');
+  p.textContent = t('none', q);
+  box.replaceChildren(p);
+  const other = age === 'teen' ? 'kid' : 'teen';
+  const n = isEn() && !HAS_TEEN_EN ? 0 : storiesFor(lang, other).filter((s) => matches(s, q.toLowerCase())).length;
+  if (!n) return;
+  const b = document.createElement('button');
+  b.className = 'mini';
+  b.textContent = t('noneOther', t(other === 'teen' ? 'teens' : 'kids'), n);
+  b.onclick = () => setAge(other);
+  box.append(b);
 }
 // 연재(같은 sr)는 한 묶음 { group, sr, eps } 으로. 한 화뿐인 묶음은 그냥 한 편으로
 function groupSeries(base) {
@@ -1204,7 +1228,9 @@ function seriesRow(g) {
   return li;
 }
 function renderStoryList() {
-  el.storyList.replaceChildren(...listItems().map((x) => (x.group ? seriesRow(x) : storyRow(x))));
+  const items = listItems();
+  el.storyList.replaceChildren(...items.map((x) => (x.group ? seriesRow(x) : storyRow(x))));
+  renderNone(!items.length && !!query.trim());
 }
 // 인물 이모지는 3D 그림(art/emoji/<코드포인트>.webp, Fluent Emoji 3D)으로. 그림이 없으면(직접 만든 이야기 등) 글자 이모지 그대로
 const emojiFile = (e) => [...e].map((c) => c.codePointAt(0).toString(16)).filter((h) => h !== 'fe0f').join('-');
@@ -1353,7 +1379,7 @@ function mount3d() {
   });
 }
 // WebGL이 없는 기기는 3D 단추를 숨김(눌러도 2D 그대로라서)
-function render3dBtn() { $('s3dBtn').hidden = !scene3d.available(); $('s3dBtn').setAttribute('aria-pressed', String(use3d && scene3d.available())); }
+function render3dBtn() { $('set3dRow').hidden = !scene3d.available(); $('s3dBtn').setAttribute('aria-pressed', String(use3d && scene3d.available())); }
 render3dBtn();
 // 처음 누르거나 키를 칠 때 3D 파일을 미리 받아 둠
 if (use3d) {
@@ -1417,7 +1443,7 @@ function renderCast() {
       const text = line ? line[1] : isEn() ? `Hello, I am ${nameOf(name)}.` : `안녕, 나는 ${name}이야.`;
       hear.disabled = true;
       try { await playPCM(await tts.synth(text, { voice: c.voice, steps: Number(el.steps.value), ...speechOf(c) }), 0, ageOf(c).pitch); }
-      catch (e) { console.error(e); el.engine.textContent = `음성을 만들지 못했어요: ${e.message}`; }
+      catch (e) { console.error(e); engineTrouble(e); }
       finally { hear.disabled = false; }
     };
     chip.append(n, sel, ageSel, hear);
@@ -1443,6 +1469,12 @@ function renderBook() {
     const s = document.createElement(ask ? 'p' : 'span');
     s.className = ask ? `sent${kind ? ` ${kind}` : q ? ' q' : ''}` : 'sent';
     s.onclick = () => { if (!ready) return; ensureCtx(); run(i); };
+    if (kind === 'opt') {
+      s.tabIndex = 0;
+      s.setAttribute('role', 'button');
+      s.onclick = () => choose(i);
+      s.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); choose(i); } };
+    }
     sents.push(s);
     if (ask) {
       // 4지선다: 두 번째 문제부터는 새 상자(새 쪽)에서 시작해 문제·보기·정답이 한 쪽에 모이게
@@ -1511,6 +1543,20 @@ function renderBook() {
   units.forEach((u) => { if (u.node) u.kids = [...u.node.childNodes]; });
   paginate(0);
 }
+// 문제 풀기: 보기를 누르면 맞았는지 보기에 표시하고 정답 줄을 바로 읽어 줌(목소리가 아직 없으면 표시만)
+function choose(i) {
+  let first = i;
+  while (seq[first - 1]?.kind === 'opt') first--;
+  let ans = i;
+  while (seq[ans]?.kind === 'opt') ans++;
+  const right = first + seq[ans].right;
+  for (let k = first; k < ans; k++) {
+    sents[k].classList.toggle('right', k === right);
+    sents[k].classList.toggle('wrong', k === i && i !== right);
+  }
+  sents[ans].classList.add('seen');
+  if (ready) { ensureCtx(); run(ans); }
+}
 // 문장 하나를 낱말 단위로 잘라 앞부분만 지금 쪽에 남김(cap 안에 들어가는 만큼). 뒷부분 조각(.part)을 돌려주고, 못 자르면 null.
 // 조각은 첫 조각(sents[i])의 _parts에 차례로 모아 둠 → 강조 표시·쪽 넘김에 씀. 원래 글은 _full에 보관
 function splitSentence(f, fits) {
@@ -1553,14 +1599,19 @@ function paginate(keepIdx = 0) {
   const tailH = el.pager.offsetHeight + el.hint.offsetHeight + 40;
   let pg = null;
   let cap = 0;
-  const newPage = () => {
+  const newPage = (quiz = false) => {
     if (pg) pg.hidden = true;
     pg = document.createElement('div');
-    pg.className = 'pg';
+    pg.className = quiz ? 'pg quiz-pg' : 'pg';
     el.book.append(pg);
     pages.push(pg);
     el.page.classList.toggle('compact', pages.length > 1);
     el.page.classList.toggle('cover-page', pages.length === 1);
+    el.page.classList.toggle('quiz-page', quiz);
+    el.page.classList.remove('quiz-tight');
+    measure();
+  };
+  const measure = () => {
     const top = el.book.getBoundingClientRect().top;
     // 아래 한도는 낮게: 좁은 휴대폰은 본문 칸이 120px 안팎이라, 높게 잡으면 쪽 넘김 단추가 재생바 뒤로 밀림
     cap = Math.max(90, window.innerHeight - top - transportH - tailH);
@@ -1578,8 +1629,9 @@ function paginate(keepIdx = 0) {
   let afterCover = false;
   units.forEach((u) => {
     if (u.cover) { u.page = 0; afterCover = true; return; }
-    if (afterCover) { newPage(); afterCover = false; }
-    if (u.ask && pg.childElementCount) newPage();
+    const quiz = !!u.node.classList.contains('quizbox');
+    if (afterCover) { newPage(quiz); afterCover = false; }
+    if (u.ask && pg.childElementCount) newPage(quiz);
     pg.append(u.node);
     if (pg.offsetHeight > cap && pg.childElementCount > 1 && !splittable(u.node)) {
       u.node.remove();
@@ -1590,6 +1642,8 @@ function paginate(keepIdx = 0) {
     let node = u.node;
     // 문제 상자는 cap의 여유(40px) 안이면 넘치더라도 한 쪽에 둠(정답 한 줄만 다음 쪽으로 밀리지 않게)
     const over = () => pg.offsetHeight > cap + (node.classList.contains('quizbox') ? 36 : 0);
+    // 그래도 넘치면 그림을 접고 촘촘히 놓아 문제 하나가 한 쪽에 들어가게
+    if (quiz && over()) { pg.classList.add('quiz-tight'); el.page.classList.add('quiz-tight'); measure(); }
     while (splittable(node) && over()) {
       const cont = node.cloneNode(false);
       cont.classList.add('cont');
@@ -1619,7 +1673,7 @@ function paginate(keepIdx = 0) {
       }
       if (!cont.querySelector('.sent')) break;
       while (cont.firstChild && cont.firstChild.nodeType === 3) cont.firstChild.remove(); // 앞 공백
-      newPage();
+      newPage(quiz);
       pg.append(cont);
       node = cont;
     }
@@ -1642,6 +1696,7 @@ function showPage(n) {
   pages.forEach((p, k) => { p.hidden = k !== curPage; });
   el.page.classList.toggle('compact', curPage > 0);
   el.page.classList.toggle('cover-page', curPage === 0);
+  for (const [c, on] of [['quiz-page', 'quiz-pg'], ['quiz-tight', 'quiz-tight']]) el.page.classList.toggle(c, !!pages[curPage]?.classList.contains(on));
   el.scene.classList.toggle('kb-b', curPage % 2 === 1);
   // 쪽마다 그림: 표지는 정해진 그림, 본문 쪽은 같은 배경·같은 지역의 다른 그림을 차례로. 다음 쪽 그림은 미리 받아 둠
   if (story && !story.image) {
@@ -1711,7 +1766,7 @@ function turnPage(d) {
   idx = i;
   highlight(-1);
   flip(d > 0 ? 'fwd' : 'back', () => showPage(n));
-  el.progress.textContent = t('prog', i + 1, seq.length);
+  showProgress(i + 1);
   saveLast();
   cancelPending(i);
   warmup(i);
@@ -1755,7 +1810,10 @@ function closeShelf() {
   el.openShelf.setAttribute('aria-expanded', 'false');
 }
 el.openShelf.onclick = openShelf;
-$('aboutBtn').onclick = () => $('about').showModal();
+$('settingsBtn').onclick = () => $('settings').showModal();
+$('aboutBtn').onclick = $('coverAbout').onclick = () => $('about').showModal();
+// 창 바깥을 누르면 닫힘(글을 쓰던 "내 이야기 넣기"는 빼고)
+for (const d of [$('settings'), $('about')]) d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
 
 // 엔진 설정(PC만): 모델을 기기에 저장 → 다시 불러오면 tts-client 가 엔진에 넘김.
 // 휴대폰·태블릿은 32비트가 메모리 부족으로 멈출 수 있고 GPU(WebGPU) 결과가 틀린 적이 있어 설정을 보이지 않음(자동 = 8비트·WASM)
@@ -1784,7 +1842,7 @@ function highlight(i) {
     if (k <= i) s.classList.add('seen'); // 정답은 읽을 차례가 되어야 보임
     s._parts?.forEach((p) => p.classList.toggle('now', k === i));
   });
-  el.progress.textContent = t('prog', i >= 0 ? i + 1 : 0, seq.length);
+  showProgress(i + 1);
   setWeather(i);
   theaterSub(i);
   if (i < 0) return;
@@ -1801,7 +1859,7 @@ function renderPlayState() {
   document.body.classList.toggle('is-playing', playing);
   depthWake();
   scene3d.poke();
-  el.play.textContent = playing ? '❚❚' : '▶';
+  setIcon(el.play, playing ? 'pause' : 'play');
   el.play.setAttribute('aria-label', playing ? t('pause') : t('play'));
   el.play.disabled = !ready || !story;
   syncWakeLock();
@@ -1942,6 +2000,10 @@ el.play.onclick = () => {
 };
 el.prev.onclick = () => jump(idx - 1);
 el.next.onclick = () => jump(idx + 1);
+// 진행 막대: 끄는 동안은 숫자만 바꾸고, 놓으면 그 문장으로
+seek.oninput = () => showProgress(Number(seek.value));
+seek.onchange = () => jump(Math.max(1, Number(seek.value)) - 1);
+seek.addEventListener('pointerup', () => seek.blur()); // 놓은 뒤에는 Space 가 다시 재생 단추로
 el.steps.onchange = () => {
   if (playing) run(idx);
   else { cancelPending(); warmup(idx); }
@@ -1962,31 +2024,60 @@ document.addEventListener('keydown', (e) => {
 /* ---------- 앱 표지 (Read Lab) ---------- */
 // 들어올 때와 "Read Lab"을 누를 때 보여 줌. 표지의 버튼을 누르는 순간 오디오도 깨워 둠(브라우저 자동 재생 정책).
 const cover = $('cover');
+// 표지의 이야기 카드(이어 듣기 · 오늘의 이야기): 배경 그림 위에 인물, 제목과 길이
+function fillCard(card, label, s) {
+  const art = card.querySelector('.pc-art');
+  const sc = s.scene || { bg: 'field', items: [s.emoji || '📖'] };
+  art.style.setProperty('--art', `url("${artOf(sc, s.id)}")`);
+  art.replaceChildren(...sc.items.slice(0, 2).map(emojiImg));
+  card.querySelector('.pc-label').textContent = label;
+  card.querySelector('.pc-title').textContent = s.title;
+  card.querySelector('.pc-meta').textContent = `${srcLabel(s.source)}, ${t('minutes', minutesOf(s))}`;
+}
+// 오늘의 이야기: 날짜로 정해 하루 동안 같음. 연재는 1화
+function todayStory() {
+  const list = groupSeries(stories.filter((s) => !s.user));
+  const d = new Date();
+  const x = list[hashOf(`${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`) % list.length];
+  return x.group ? x.eps[0] : x;
+}
 function renderCover() {
   // 수는 작품 단위(연재 여러 화 = 1편)
   $('coverSub').textContent = t('coverSub', groupSeries(stories).length);
-  // 전체 수: 앱에 든 이야기(직접 만든 이야기 빼고), 영문 모드는 영어 원고가 있는 것만
-  const base = INDEX.filter((s) => lang !== 'en' || s.en);
-  const kidN = groupSeries(base.filter((s) => s.age !== 'teen')).length;
-  const teenN = groupSeries(base.filter((s) => s.age === 'teen')).length;
-  $('coverTotal').textContent = t('coverTotal', kidN + teenN, kidN, teenN);
+  // 모음마다 책 한 권: 누르면 책장의 그 칸으로
   $('coverToc').replaceChildren(...sources().map((src) => {
     const b = document.createElement('button');
-    b.append(srcLabel(src), Object.assign(document.createElement('span'), { textContent: groupSeries(stories.filter((s) => s.source === src)).length }));
-    b.onclick = () => {
-      srcFilter = src;
-      try { localStorage.setItem(FILTER_KEY, src); } catch (_) { /* ignore */ }
-      openBook(stories.find((s) => s.source === src).id, 0);
-      if (matchMedia('(max-width: 1100px)').matches) openShelf();
-    };
+    const label = srcLabel(src);
+    const n = groupSeries(stories.filter((s) => s.source === src)).length;
+    const latin = !/[가-힣]/.test(label);
+    // 긴 이름은 키가 큰 책에. 영어 이름은 두 줄까지
+    const len = [...label].length;
+    const h = Math.min(162, Math.max(128 + (hashOf(src) % 3) * 8, latin ? 146 : len * 12.5 + 64));
+    const fs = Math.max(10.5, Math.min(19, (h - 68) / (len * (latin ? 0.36 : 1.04))));
+    b.className = `spine st${hashOf(`${src}#`) % 4}${latin ? ' latin' : ''}`;
+    b.style.cssText = `--sw:${46 + Math.min(16, Math.round(n / 6))}px;--sh:${h}px;--bc:${colorOfSource(src)};--fs:${fs.toFixed(1)}px`;
+    b.append(Object.assign(document.createElement('span'), { className: 'sp-title', textContent: label }),
+      Object.assign(document.createElement('span'), { className: 'sp-eps', textContent: n }));
+    b.setAttribute('aria-label', `${label}, ${t('libBooks', n)}`);
+    b.title = label;
+    b.onclick = () => { ensureCtx(); showLibrary(src); };
     return b;
   }));
+  $('coverToc').scrollLeft = 0;
   const last = loadLast();
   const resume = $('coverResume');
   const lastStory = last && stories.find((s) => s.id === last.id);
+  const today = todayStory();
   resume.hidden = !lastStory || (last.idx === 0 && lastStory === stories[0]);
-  if (lastStory) resume.textContent = t('resume', lastStory.title);
+  if (lastStory) fillCard(resume, t('resumeLabel'), lastStory);
   resume.onclick = () => openBook(last.id, last.idx);
+  fillCard($('coverOpen'), t('today'), today);
+  $('coverOpen').hidden = !resume.hidden && lastStory === today;
+  $('coverOpen').onclick = () => {
+    srcFilter = 'all';
+    try { localStorage.setItem(FILTER_KEY, 'all'); } catch (_) { /* ignore */ }
+    openBook(today.id, 0);
+  };
 }
 function showCover() {
   pause();
@@ -2002,7 +2093,7 @@ async function openBook(id, at = 0) {
   if (at > 0 && at < seq.length) {
     idx = at;
     showPage(pageOf[at]);
-    el.progress.textContent = t('prog', at + 1, seq.length);
+    showProgress(at + 1);
     cancelPending(at);
     warmup(at);
   }
@@ -2011,11 +2102,6 @@ async function openBook(id, at = 0) {
   setTimeout(() => { cover.hidden = true; cover.classList.remove('opening'); }, 900);
 }
 $('coverLib').onclick = () => { ensureCtx(); showLibrary(); };
-$('coverOpen').onclick = () => {
-  srcFilter = 'all';
-  try { localStorage.setItem(FILTER_KEY, 'all'); } catch (_) { /* ignore */ }
-  openBook(stories[0].id, 0);
-};
 
 /* ---------- 책장으로 보기 ---------- */
 // 모음마다 책장 한 칸. 연재는 두꺼운 책 한 권. 책을 누르면 책등이 앞으로 빠져나와 돌면서 앞표지가 보이고,
@@ -2056,6 +2142,7 @@ function spineOf(x) {
   if (x.group) b.append(Object.assign(document.createElement('span'), { className: 'sp-eps', textContent: t('episodes', x.eps.length) }));
   b.setAttribute('aria-label', x.group ? `${title}, ${t('episodes', x.eps.length)}` : title);
   b.title = title;
+  b._q = [title, first.koTitle, first.author, first.source, srcLabel(first.source), ...(x.group ? x.eps.map((e) => e.title) : [])].filter(Boolean).join('\n').toLowerCase();
   b.setAttribute('aria-current', String(x.group ? x.eps.some((e) => e.id === story?.id) : x.id === story?.id));
   b.onclick = () => pullOut(x, b);
   return b;
@@ -2136,15 +2223,37 @@ library.addEventListener('scroll', () => {
   if (jumpTick) return;
   jumpTick = requestAnimationFrame(() => { jumpTick = 0; markJump(); });
 }, { passive: true });
-function showLibrary() {
+// 책 찾기: 맞는 책만 남기고 빈 책장은 숨김(찾는 동안은 모두 펼침)
+function filterLibrary() {
+  const q = $('libSearch').value.trim().toLowerCase();
+  library.classList.toggle('finding', !!q);
+  let any = false;
+  for (const sec of $('libShelves').children) {
+    let n = 0;
+    for (const b of sec.querySelectorAll('.spine')) { b.hidden = !!q && !b._q.includes(q); if (!b.hidden) n++; }
+    sec.hidden = !n;
+    any = any || !!n;
+  }
+  $('libNone').hidden = any;
+  $('libNone').textContent = any ? '' : t('none', $('libSearch').value.trim());
+  library.scrollTop = 0;
+}
+$('libSearch').addEventListener('input', filterLibrary);
+// src 를 주면 그 모음 칸으로, 없으면 방금 읽던 책으로
+function showLibrary(src) {
   pause();
   closeShelf();
   renderLang();
+  $('libSearch').value = '';
+  library.classList.remove('finding');
+  $('libNone').hidden = true;
   renderLibrary();
   library.hidden = false;
   fromLibrary = true;
   // 방금 읽던 책이 보이게
   requestAnimationFrame(() => {
+    if (src) { measureLibTop(); $(`libShelf${sources().indexOf(src)}`)?.scrollIntoView(); return; }
+    library.scrollTop = 0;
     const cur = library.querySelector('.spine[aria-current="true"]');
     if (cur) {
       cur.closest('.lib-books')?.classList.remove('collapsed');
@@ -2278,8 +2387,15 @@ window.addEventListener('resize', () => {
   if (pulled) putBack();
   if (!library.hidden) measureLibTop();
 });
+// 준비된 뒤에 합성이 실패하면 진행 막대 자리에 오류를 보여 주고, 6초 뒤 막대로 돌아옴
+function engineTrouble(e) {
+  document.body.classList.remove('engine-ready');
+  el.engine.textContent = t('synthFail', e.message);
+  setTimeout(() => { if (engineState === 'ready') renderEngine(); }, 6000);
+}
 // 한국어 ↔ 영문(학습용) 모드 바꾸기: 상단과 표지의 버튼
 function renderEngine() {
+  document.body.classList.toggle('engine-ready', engineState === 'ready');
   if (engineState === 'ready') el.engine.textContent = t('ready', tts.backend, tts.source);
   else if (engineState === 'fail') el.engine.textContent = /모델을 찾지 못했어요/.test(engineErr) ? t('loadFail') : t('loadFailMsg', engineErr);
   else el.engine.textContent = !statusMsg ? t('loading') : isEn() ? enStatus(statusMsg) : statusMsg;
@@ -2288,14 +2404,14 @@ function renderLang() {
   document.documentElement.lang = lang;
   applyUI();
   renderEngine();
-  $('langBtn').setAttribute('aria-pressed', String(isEn()));
+  for (const b of document.querySelectorAll('[data-setlang]')) b.setAttribute('aria-pressed', String(b.dataset.setlang === lang));
   el.openEditor.hidden = isEn(); // 내 이야기는 한국어 모드에서만
   const hasEn = HAS_EN; // 영어 원고가 없으면 버튼을 숨김
-  $('langBtn').hidden = !hasEn;
+  $('setLangRow').hidden = !hasEn;
   $('coverLang').hidden = !hasEn;
   $('libLang').hidden = !hasEn;
   // 어린이/청소년 고르기: 청소년 영어 원고가 없으면 영문 모드에서는 숨김
-  for (const box of document.querySelectorAll('.age-tabs')) {
+  for (const box of document.querySelectorAll('.age-tabs:not(.lang-tabs)')) {
     box.hidden = isEn() && !HAS_TEEN_EN;
     for (const b of box.querySelectorAll('button')) b.setAttribute('aria-pressed', String(b.dataset.age === age));
   }
@@ -2322,19 +2438,19 @@ function switchShelf() {
   story = null;
   selectStory((loadLast() || { id: stories[0].id }).id, -1, { anim: false });
   renderCover();
-  if (!library.hidden) renderLibrary();
+  if (!library.hidden) { renderLibrary(); filterLibrary(); }
   renderPlaylist();
 }
-$('langBtn').onclick = () => setLang(isEn() ? 'ko' : 'en');
+for (const b of document.querySelectorAll('[data-setlang]')) b.onclick = () => setLang(b.dataset.setlang);
 $('coverLang').onclick = () => setLang(isEn() ? 'ko' : 'en');
 $('libLang').onclick = () => setLang(isEn() ? 'ko' : 'en');
-for (const b of document.querySelectorAll('.age-tabs button')) b.onclick = () => setAge(b.dataset.age);
+for (const b of document.querySelectorAll('.age-tabs [data-age]')) b.onclick = () => setAge(b.dataset.age);
 renderLang();
 $('homeBtn').onclick = () => (fromLibrary ? showLibrary() : showCover());
 $('homeTitle').onclick = () => { fromLibrary = false; showCover(); };
 $('homeTitle').onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fromLibrary = false; showCover(); } };
-// 엔진 상태를 표지에도 보여 줌
-new MutationObserver(() => { $('coverEngine').textContent = el.engine.textContent; })
+// 엔진 상태를 표지와 설정 창에도 보여 줌
+new MutationObserver(() => { $('coverEngine').textContent = $('setEngine').textContent = el.engine.textContent; })
   .observe(el.engine, { childList: true, characterData: true, subtree: true });
 
 /* ---------- 시작 ---------- */
@@ -2391,3 +2507,4 @@ const showEngineDetail = () => {
 };
 el.engine.addEventListener('click', showEngineDetail);
 $('coverEngine').addEventListener('click', showEngineDetail);
+$('setEngine').addEventListener('click', showEngineDetail);
