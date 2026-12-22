@@ -35,50 +35,85 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- 화면 단추 그림(선 그림, 글자색을 따라감) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11.2 12 4.5l8 6.700V19a1.2 1.2 0 0 1-1.2 1.200H14.800v-5.700H9.200v5.700H5.200A1.2 1.2 0 0 1 4 19z"/></symbol>
+      <symbol id="i-list" viewBox="0 0 24 24"><path d="M5 4.500h3.500v15H5zM8.5 7H12v12.500H8.500zM13.6 7.600l3.3-.9 3.3 12-3.3.9z"/></symbol>
+      <symbol id="i-gear" viewBox="0 0 24 24"><path d="M4 7h8M17.5 7H20M4 17h2.500M12 17h8"/><circle cx="14.7" cy="7" r="2.7"/><circle cx="9.3" cy="17" r="2.7"/></symbol>
+      <symbol id="i-theater" viewBox="0 0 24 24"><path d="M4 9V5.500A1.5 1.5 0 0 1 5.5 4H9M15 4h3.500A1.5 1.5 0 0 1 20 5.500V9M20 15v3.500a1.5 1.5 0 0 1-1.5 1.500H15M9 20H5.500A1.5 1.5 0 0 1 4 18.500V15"/></symbol>
+      <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6" width="12.5" height="12" rx="2.5"/><path d="m15.5 10.5 5.5-3v9l-5.5-3z"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path class="fill" d="M8 5.300v13.400a.8.8 0 0 0 1.2.7l10.7-6.700a.8.8 0 0 0 0-1.400L9.2 4.600a.8.8 0 0 0-1.2.7z"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><path class="fill" d="M7 5h3.500v14H7zM13.5 5H17v14h-3.500z"/></symbol>
+      <symbol id="i-prev" viewBox="0 0 24 24"><path class="fill" d="M18.5 6.300v11.400a.7.7 0 0 1-1.1.6L9 12.600a.7.7 0 0 1 0-1.200l8.4-5.700a.7.7 0 0 1 1.1.6z"/><path d="M6 6v12"/></symbol>
+      <symbol id="i-next" viewBox="0 0 24 24"><path class="fill" d="M5.5 6.300v11.400a.7.7 0 0 0 1.1.6l8.4-5.700a.7.7 0 0 0 0-1.200L6.6 5.700a.7.7 0 0 0-1.1.6z"/><path d="M18 6v12"/></symbol>
+      <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 17.500V6l10-2v11.5"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="15.5" r="2.5"/></symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16.500V11a6 6 0 0 1 12 0v5.500l1.5 1.500h-15zM10 20.500h4"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    </defs>
+  </svg>
   <header class="top">
-    <button id="homeBtn" class="home-btn" title="처음 표지로" aria-label="처음 표지로" data-i18n-title="toCover" data-i18n-aria="toCover">🏠</button>
-    <button id="openShelf" class="shelf-btn" aria-controls="shelf" aria-expanded="false" data-i18n="shelf">📚 이야기 목록</button>
+    <button id="homeBtn" class="icon-btn" title="처음 표지로" aria-label="처음 표지로" data-i18n-title="toCover" data-i18n-aria="toCover"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg></button>
+    <button id="openShelf" class="icon-btn shelf-btn" aria-controls="shelf" aria-expanded="false"><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg><span data-i18n="shelf">이야기 목록</span></button>
     <h1 id="homeTitle" role="button" tabindex="0" title="처음 표지로" data-i18n="app" data-i18n-title="toCover">Read Lab</h1>
-    <span class="top-br" aria-hidden="true"></span>
-    <p id="engine" class="engine" aria-live="polite">음성 엔진 불러오는 중</p>
-    <button id="s3dBtn" class="home-btn s3d-btn" aria-pressed="false" title="3D 장면" aria-label="3D 장면" data-i18n-title="scene3d" data-i18n-aria="scene3d">3D</button>
-    <button id="theaterBtn" class="home-btn theater-btn" title="극장 모드" aria-label="극장 모드" data-i18n-title="theater" data-i18n-aria="theater">🎬</button>
-    <button id="videoBtn" class="home-btn video-btn" title="영상(MP4)으로 저장" aria-label="영상(MP4)으로 저장" data-i18n-title="video" data-i18n-aria="video" hidden>MP4</button>
-    <button id="langBtn" class="ai-badge lang-btn" aria-pressed="false" data-i18n="langBtn" data-i18n-title="langTitle">A English</button>
-    <button id="aboutBtn" class="ai-badge" aria-haspopup="dialog" data-i18n="ai" data-i18n-title="aiTitle">🤖 AI 목소리</button>
+    <button id="theaterBtn" class="icon-btn" title="극장 모드" aria-label="극장 모드" data-i18n-title="theater" data-i18n-aria="theater"><svg class="ic" aria-hidden="true"><use href="#i-theater"/></svg><span class="lbl" data-i18n="theater">극장 모드</span></button>
+    <button id="videoBtn" class="icon-btn" title="영상(MP4)으로 저장" aria-label="영상(MP4)으로 저장" data-i18n-title="video" data-i18n-aria="video" hidden><svg class="ic" aria-hidden="true"><use href="#i-video"/></svg><span class="lbl" data-i18n="videoShort">영상 저장</span></button>
+    <button id="settingsBtn" class="icon-btn" aria-haspopup="dialog" title="설정" aria-label="설정" data-i18n-title="settings" data-i18n-aria="settings"><svg class="ic" aria-hidden="true"><use href="#i-gear"/></svg><span class="lbl" data-i18n="settings">설정</span></button>
   </header>
 
   <!-- 앱 표지: 들어올 때와 "Read Lab"을 누를 때 -->
   <section id="cover" class="cover" aria-label="Read Lab 표지">
     <div class="cover-book">
-      <div class="cover-deco" aria-hidden="true">🦊 🐢 🐯 🍎 👑 🐷</div>
-      <h2 class="cover-title" data-i18n="app">Read Lab</h2>
-      <p id="coverSub" class="cover-sub">옛이야기를 목소리로 들려줘요</p>
-      <p id="coverTotal" class="cover-total"></p>
-      <div id="coverAge" class="age-tabs" role="group" aria-label="독자 고르기"><button data-age="kid" data-i18n="kids">어린이</button><button data-age="teen" data-i18n="teens">청소년</button></div>
-      <button id="coverLib" class="cover-btn lib-open-btn" data-i18n="library">📚 책장으로 보기</button>
-      <div id="coverToc" class="cover-toc" role="group" aria-label="모음 고르기"></div>
-      <div class="cover-actions">
-        <button id="coverOpen" class="cover-btn" data-i18n="open">📖 책 펼치기</button>
-        <button id="coverResume" class="cover-btn ghost-btn" hidden></button>
+      <div class="cover-top">
+        <button id="coverAbout" class="cover-link" aria-haspopup="dialog" data-i18n="aiCover">목소리는 AI가 만들어요</button>
+        <button id="coverLang" class="cover-link" data-i18n="coverLang">English</button>
       </div>
-      <button id="coverLang" class="cover-lang" data-i18n="coverLang">A 영어로 듣기</button>
-      <p id="coverEngine" class="cover-engine" aria-live="polite"></p>
+      <div class="cover-main">
+        <div class="cover-head">
+          <h2 class="cover-title" data-i18n="app">Read Lab</h2>
+          <p id="coverSub" class="cover-sub">목소리로 듣는 이야기</p>
+          <div id="coverAge" class="age-tabs" role="group" aria-label="독자 고르기"><button data-age="kid" data-i18n="kids">어린이</button><button data-age="teen" data-i18n="teens">청소년</button></div>
+        </div>
+        <div class="cover-picks">
+          <button id="coverResume" class="pick-card" hidden>
+            <span class="pc-art" aria-hidden="true"></span>
+            <span class="pc-text"><span class="pc-label"></span><span class="pc-title"></span><span class="pc-meta"></span></span>
+            <span class="pc-go" aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg></span>
+          </button>
+          <button id="coverOpen" class="pick-card">
+            <span class="pc-art" aria-hidden="true"></span>
+            <span class="pc-text"><span class="pc-label"></span><span class="pc-title"></span><span class="pc-meta"></span></span>
+            <span class="pc-go" aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg></span>
+          </button>
+          <p id="coverEngine" class="cover-engine" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="cover-shelf">
+        <div class="cover-shelf-head">
+          <h3 data-i18n="shelfPick">모음에서 고르기</h3>
+          <button id="coverLib" class="cover-lib" data-i18n="library">책장 전체 보기</button>
+        </div>
+        <div id="coverToc" class="cover-toc" role="group" aria-label="모음 고르기"></div>
+      </div>
     </div>
   </section>
 
   <!-- 책장: 모음마다 책장 한 칸, 책을 누르면 꺼내서 표지를 보여 주고 펼침 -->
   <section id="library" class="library" aria-label="책장" data-i18n-aria="libTitle" hidden>
     <div class="lib-top">
-      <button id="libHome" class="lib-home" data-i18n="libCover">← 표지</button>
+      <button id="libHome" class="lib-home" data-i18n="libCover">표지로</button>
       <h2 class="lib-title" data-i18n="libTitle">책장</h2>
       <div id="libAge" class="age-tabs" role="group" aria-label="독자 고르기"><button data-age="kid" data-i18n="kids">어린이</button><button data-age="teen" data-i18n="teens">청소년</button></div>
-      <button id="libLang" class="lib-lang" data-i18n="langBtn">A English</button>
-      <nav id="libJump" class="lib-jump" aria-label="모음 바로 가기" data-i18n-aria="libJump"></nav>
+      <button id="libLang" class="lib-lang" data-i18n="coverLang">English</button>
+      <div class="lib-find">
+        <input id="libSearch" class="search lib-search" type="search" placeholder="책 찾기" data-i18n-ph="libSearch" data-i18n-aria="libSearch" aria-label="책 찾기">
+        <nav id="libJump" class="lib-jump" aria-label="모음 바로 가기" data-i18n-aria="libJump"></nav>
+      </div>
     </div>
     <div id="libShelves" class="lib-shelves"></div>
+    <p id="libNone" class="lib-none" aria-live="polite" hidden></p>
     <div id="libStage" class="lib-stage" role="dialog" aria-modal="true" aria-labelledby="libInfoTitle" hidden>
-      <button id="libClose" class="lib-close" aria-label="닫기" data-i18n-aria="close">✕</button>
+      <button id="libClose" class="lib-close" aria-label="닫기" data-i18n-aria="close"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
       <div class="lib-stage-inner">
         <div id="libSlot" class="lib-slot" aria-hidden="true"></div>
         <div class="lib-info">
@@ -86,7 +121,7 @@
           <p id="libInfoMeta" class="lib-info-meta"></p>
           <div id="libEps" class="lib-eps" role="group"></div>
           <div class="lib-info-actions">
-            <button id="libRead" class="cover-btn lib-read" data-i18n="libRead">📖 읽기</button>
+            <button id="libRead" class="cover-btn lib-read" data-i18n="libRead">읽기</button>
             <button id="libPutBack" class="lib-putback" data-i18n="libPutBack">책장에 꽂기</button>
           </div>
         </div>
@@ -102,28 +137,32 @@
   <div class="layout">
     <aside id="shelf" class="shelf" aria-label="이야기 목록과 재생목록">
       <div class="shelf-top">
-        <strong data-i18n="shelf">📚 이야기 목록</strong>
-        <button id="closeShelf" class="shelf-close" aria-label="닫기" data-i18n-aria="close">✕</button>
+        <strong data-i18n="shelf">이야기 목록</strong>
+        <button id="closeShelf" class="icon-btn" aria-label="닫기" data-i18n-aria="close"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="shelf-find">
+      <input id="storySearch" class="search" type="search" placeholder="제목·작가로 찾기" data-i18n-ph="search" data-i18n-aria="search" aria-label="제목·작가로 찾기">
+      <div class="shelf-pick">
+        <div class="age-tabs" role="group" aria-label="독자 고르기"><button data-age="kid" data-i18n="kids">어린이</button><button data-age="teen" data-i18n="teens">청소년</button></div>
+        <select id="srcFilter" class="src-pick" aria-label="이야기 모음 고르기" data-i18n-aria="srcPick"></select>
+      </div>
       </div>
 
-      <section class="plist" aria-label="재생목록">
+      <section id="plist" class="plist" aria-label="재생목록" data-i18n-aria="playlist">
         <div class="plist-head">
           <h2><span data-i18n="playlist">재생목록</span> <span id="plCount" class="count"></span></h2>
-          <button id="plPlay" class="mini solid-mini" disabled data-i18n="plPlay">▶ 목록 재생</button>
+          <button id="plPlay" class="mini solid-mini" disabled data-i18n="plPlay">목록 재생</button>
           <button id="plClear" class="mini" data-i18n="plClear">비우기</button>
         </div>
         <ol id="playlist" class="playlist"></ol>
-        <p id="plEmpty" class="hint" data-i18n="plEmpty">이야기 옆 ＋를 누르면 여기에 담겨요.</p>
         <div class="plist-add">
-          <button id="plAddShown" class="mini" data-i18n="plAddShown">아래 목록 모두 담기</button>
+          <p id="plEmpty" class="hint" data-i18n="plEmpty">＋를 누르면 재생목록에 담겨요</p>
+          <button id="plAddShown" class="mini" data-i18n="plAddShown">모두 담기</button>
         </div>
       </section>
 
-      <h2 data-i18n="choose">이야기 고르기</h2>
-      <div class="age-tabs" role="group" aria-label="독자 고르기"><button data-age="kid" data-i18n="kids">어린이</button><button data-age="teen" data-i18n="teens">청소년</button></div>
-      <input id="storySearch" class="search" type="search" placeholder="제목·작가로 찾기" data-i18n-ph="search" data-i18n-aria="search" aria-label="제목·작가로 찾기">
-      <div id="srcFilter" class="filter" role="group" aria-label="이야기 모음 고르기"></div>
       <ul id="storyList" class="story-list"></ul>
+      <div id="storyNone" class="story-none" aria-live="polite" hidden></div>
       <button id="openEditor" class="ghost">내 이야기 넣기</button>
     </aside>
     <div id="shelfBackdrop" class="backdrop" hidden></div>
@@ -146,9 +185,9 @@
         <div id="book" class="book"></div>
 
         <nav class="pager" aria-label="쪽 넘기기" data-i18n-aria="pages">
-          <button id="pgPrev" class="pg-btn" data-i18n="pgPrev">◀ 앞 쪽</button>
+          <button id="pgPrev" class="pg-btn" data-i18n="pgPrev">앞 쪽</button>
           <span id="pgNum" class="pg-num"></span>
-          <button id="pgNext" class="pg-btn" data-i18n="pgNext">다음 쪽 ▶</button>
+          <button id="pgNext" class="pg-btn" data-i18n="pgNext">다음 쪽</button>
         </nav>
         <p id="hint" class="hint-line" aria-live="polite"></p>
       </article>
@@ -157,7 +196,7 @@
 
   <!-- 극장 모드: 그림을 크게, 글은 자막으로 -->
   <section id="theater" class="theater" aria-label="극장 모드" data-i18n-aria="theater" hidden>
-    <button id="theaterExit" class="theater-exit" aria-label="극장 모드 끝내기" data-i18n-aria="theaterExit">✕</button>
+    <button id="theaterExit" class="theater-exit" aria-label="극장 모드 끝내기" data-i18n-aria="theaterExit"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
     <div id="thStage" class="th-stage"></div>
     <p id="thSub" class="th-sub"></p>
   </section>
@@ -173,27 +212,56 @@
   </div>
 
   <nav class="transport" aria-label="재생 조작" data-i18n-aria="controls">
-    <button id="prevBtn" class="tbtn" aria-label="이전 문장" data-i18n-aria="prevLine">◀◀</button>
-    <button id="playBtn" class="tbtn play" aria-label="재생" disabled>▶</button>
-    <button id="nextBtn" class="tbtn" aria-label="다음 문장" data-i18n-aria="nextLine">▶▶</button>
-    <button id="bgmBtn" class="tbtn bgm" aria-pressed="false" aria-label="배경음악" data-i18n-aria="bgm">🎵</button>
-    <button id="sfxBtn" class="tbtn bgm" aria-pressed="true" aria-label="효과음·자연 소리" data-i18n-aria="sfx">🔔</button>
-    <label class="repeat" data-i18n-title="repeatTitle"><span data-i18n="repeat">반복</span>
-      <select id="repeat">
-        <option value="off" data-i18n="rOff">반복 안 함</option>
-        <option value="one" data-i18n="rOne">한 편 반복</option>
-        <option value="list" data-i18n="rList">목록 반복</option>
-      </select>
-    </label>
-    <label class="quality"><span data-i18n="quality">목소리 품질</span>
-      <select id="steps">
-        <option value="5" data-i18n="qFast">빠르게</option>
-        <option value="8" selected data-i18n="qMid">보통</option>
-        <option value="12" data-i18n="qGood">좋게</option>
-      </select>
-    </label>
-    <span id="progress" class="progress" data-i18n-title="progTitle"></span>
+    <button id="prevBtn" class="tbtn t-prev" aria-label="이전 문장" data-i18n-aria="prevLine" data-i18n-title="prevLine"><svg class="ic" aria-hidden="true"><use href="#i-prev"/></svg></button>
+    <button id="playBtn" class="tbtn play t-play" aria-label="재생" disabled><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg></button>
+    <button id="nextBtn" class="tbtn t-next" aria-label="다음 문장" data-i18n-aria="nextLine" data-i18n-title="nextLine"><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></button>
+    <div class="track">
+      <!-- 음성 엔진 준비 상태: 준비되면 숨고 이야기 진행 막대가 나옴 -->
+      <p id="engine" class="engine" aria-live="polite">음성 엔진 불러오는 중</p>
+      <input id="seek" class="seek" type="range" min="0" max="1" value="0" step="1" aria-label="듣는 위치" data-i18n-aria="seek">
+      <span id="progress" class="progress" data-i18n-title="progTitle"></span>
+    </div>
+    <button id="bgmBtn" class="tbtn bgm t-bgm" aria-pressed="false" aria-label="배경음악" data-i18n-aria="bgm"><svg class="ic" aria-hidden="true"><use href="#i-music"/></svg></button>
+    <button id="sfxBtn" class="tbtn bgm t-sfx" aria-pressed="true" aria-label="효과음·자연 소리" data-i18n-aria="sfx"><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg></button>
   </nav>
+
+  <!-- 설정: 자주 바꾸지 않는 것을 한곳에 -->
+  <dialog id="settings" class="editor settings" aria-labelledby="setTitle">
+    <form method="dialog" class="editor-form">
+      <div class="set-head">
+        <h2 id="setTitle" data-i18n="settings">설정</h2>
+        <button value="close" class="icon-btn" aria-label="닫기" data-i18n-aria="close"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <div id="setLangRow" class="set-row">
+        <span class="set-name" data-i18n="langName">언어</span>
+        <div class="age-tabs lang-tabs" role="group" aria-label="언어" data-i18n-aria="langName"><button type="button" data-setlang="ko" lang="ko">한국어</button><button type="button" data-setlang="en" lang="en">English</button></div>
+      </div>
+      <div id="set3dRow" class="set-row">
+        <span class="set-name"><span data-i18n="scene3d">3D 장면</span><small data-i18n="scene3dNote">끄면 그림으로 보여요. 기기가 뜨거울 때 끄세요.</small></span>
+        <button type="button" id="s3dBtn" class="switch" aria-pressed="false" aria-label="3D 장면" data-i18n-aria="scene3d"></button>
+      </div>
+      <label class="set-row">
+        <span class="set-name"><span data-i18n="repeat">반복</span></span>
+        <select id="repeat">
+          <option value="off" data-i18n="rOff">반복 안 함</option>
+          <option value="one" data-i18n="rOne">이 이야기만 계속</option>
+          <option value="list" data-i18n="rList">재생목록을 계속</option>
+        </select>
+      </label>
+      <label class="set-row">
+        <span class="set-name"><span data-i18n="quality">목소리 품질</span><small data-i18n="qualityNote">좋게 할수록 만드는 데 오래 걸려요.</small></span>
+        <select id="steps">
+          <option value="5" data-i18n="qFast">빠르게</option>
+          <option value="8" selected data-i18n="qMid">보통</option>
+          <option value="12" data-i18n="qGood">좋게</option>
+        </select>
+      </label>
+      <div class="set-row">
+        <span class="set-name"><span data-i18n="ai">AI 목소리</span><small id="setEngine" class="set-engine"></small></span>
+        <button type="button" id="aboutBtn" class="mini" aria-haspopup="dialog" data-i18n="aiTitle">안내 보기</button>
+      </div>
+    </form>
+  </dialog>
 
   <dialog id="editor" class="editor">
     <form method="dialog" class="editor-form">
