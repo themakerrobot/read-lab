@@ -33,7 +33,7 @@ export default (k) => {
   const folk = [
     { body: 'tall', face: 'plain', hair: 'curly', beard: 'full', wear: 'himation' }, { body: 'norm', face: 'soft', hair: 'updo', wear: 'peplos', pattern: 'dot', on: 'low' },
     { body: 'stocky', face: 'square', hair: 'short', wear: 'chiton' }, { body: 'pear', face: 'round', hair: 'bun', hat: 'veil', wear: 'peplos' },
-    { body: 'stoop', face: 'gentle', hair: 'ring', beard: 'long', grey: true, old: true, wear: 'himation' }, { body: 'slight', face: 'mild', hair: 'high', wear: 'peplos', pattern: 'wave', on: 'low' }];
+    { body: 'stoop', face: 'gentle', hair: 'ring', beard: 'long', grey: true, old: true, wear: 'himation' }, { body: 'slight', face: 'mild', hair: 'wavy', wear: 'peplos', pattern: 'wave', on: 'low' }];
   const man = (i, o = {}) => who({ ...folk[i % 6], ...o });
   const ground = (y = 590) => P(`M-40,${y} C300,${y - 8} 800,${y + 8} 1240,${y} V715 H-40Z`, `fill="${K}"`);
   // 바위 언덕(아크로폴리스): 윗면 y
