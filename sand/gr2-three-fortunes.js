@@ -1,6 +1,6 @@
 // 세 가지 행운
 // 아버지 — 바싹 마른 할아버지, 주걱턱, 두 갈래 흰 수염, 잠모자
-// 첫째 — 가르마 머리에 콧대가 높은 멋쟁이, 넓은 챙모자    둘째 — 떡 벌어진 어깨, 구레나룻, 짧은 머리    셋째 — 작고 들창코, 묶은 머리, 가로줄 목도리
+// 첫째 — 가르마 머리에 콧대가 높은 멋쟁이, 넓은 챙모자    둘째 — 떡 벌어진 어깨, 구레나룻, 짧은 머리    셋째 — 작고 들창코, 털모자 밑으로 나온 곱슬머리, 가로줄 목도리
 // 임금님 — 작고 마른 몸에 머리만 한 큰 관    고양이 — 등이 삐죽한 까만 말라깽이
 // 세 선물(수탉·낫·고양이)이 저마다 낯선 땅으로: 바다 → 밀밭 → 쥐가 들끓는 성
 import look from './kit-look.js';
@@ -15,7 +15,7 @@ export default (k) => {
   const F = { face: 'lantern', body: 'thin', hair: 'wisp', grey: true, old: true, beard: 'fork', hat: 'night', wear: 'monk', belt: true, topC: 'mid' };
   const S1 = { face: 'roman', body: 'tall', hair: 'part', hat: 'floppy', wear: 'waistcoat', beard: 'pencil' };
   const S2 = { face: 'square', body: 'strong', hair: 'crop', beard: 'mutton', wear: 'shirt', topC: 'light', lowC: 'dark' };
-  const S3 = { face: 'snub', body: 'slight', height: 0.88, hair: 'pony', wear: 'tunic', topC: 'mid', scarf: true, pattern: 'hoop', on: 'low' };
+  const S3 = { face: 'snub', body: 'slight', height: 0.88, hair: 'curly', hat: 'beanie', wear: 'tunic', topC: 'mid', scarf: true, pattern: 'hoop', on: 'low' };
   const KG = { face: 'egg', body: 'small', head: 1.15, hat: 'crown', hair: 'curly', hairC: 'light', beard: 'goatee', wear: 'royal', brow: 'raise' };
   const fa = (o = {}) => who({ ...F, ...o }), s1 = (o = {}) => who({ ...S1, ...o }), s2 = (o = {}) => who({ ...S2, ...o }), s3 = (o = {}) => who({ ...S3, ...o }), ki = (o = {}) => who({ ...KG, ...o });
   const isl = (i, o = {}) => who({ ...cast(`fortune-isle${i}`, { land: 'west', age: i === 1 ? 9 : i === 3 ? 'old' : 'adult' }), hat: ['kerchief', 'none', 'cap', 'hood'][i], hair: ['bun', 'curly', 'short', 'page'][i], ...o });
@@ -52,9 +52,9 @@ export default (k) => {
     { ko: [8], en: [], sky: 'dusk', light: [0.4, 0.4], draw: () => `${s.sunset(240, 400, 90)}${P('M-40,400 C300,370 700,420 1240,340 V715 H-40Z', `fill="${K}" opacity=".3"`)}${P('M-40,640 C300,610 700,560 1240,440 V715 H-40Z', `fill="${K}"`)}${G(560, 588, A(`${an.donkey({ walk: true })}${packs()}`, { t: [[0, 0], [10, -2]] }), 1.45, 1, -6)}${G(900, 540, A(s1({ walk: true, mood: 'laugh', arm2: [-70, -150], arm: [40, -240] }), { t: [[0, 0], [10, -2]] }), 1.25)}${n1(910, 150)}${gold(5, 300, 610, 160, 20)}${G(1130, 460, s.homeCottage({}), 0.5)}` },
     // 막대기로 밀을 두드리는 마을
     { ko: [9, 10], en: [7, 8], sky: 'day', light: [0.5, 0.3], draw: () => k.at.step < 1 ? `${s.mtRidge({ y: 380, op: 0.15 })}${G(1010, 400, W.windmill({}), 0.7)}${P('M-40,400 H1240 V715 H-40Z', `fill="${K}" opacity=".2"`)}${wheat(-10, 1210, 520, 60, 44)}${G(330, 640, A(s2({ walk: true, prop: sickle(0.75, 20), arm: [70, -160] }), { t: [[0, 0], [12, 0]] }), 1.5)}${n2(330, 200)}${P('M-40,636 H1240 V715 H-40Z', `fill="${K}"`)}`
-      : `${wheat(-10, 1210, 560, 90, 40, 20)}${floor(600)}${[[170, 1, 0], [620, 1, 1], [1040, -1, 2]].map(([x, f, i]) => G(x, 604, A(reaper(i, { lean: 18, mood: 'dizzy', arm: [80, -200], arm2: [60, -190], prop: line('M-30,-20 L120,60', 12) }), { r: i % 2 ? [-10, 8] : [8, -10] }), 1.35, f)).join('')}${[[250, 180], [170, 190], [700, 180], [620, 190], [960, 180]].map(([x, y]) => sweat(x, y)).join('')}${line('M370,440 l24,-20 M400,470 h34 M820,440 l24,-20 M850,470 h34 M830,410 l6,-30', 9, RED)}` },
+      : `${wheat(-10, 1210, 560, 90, 40, 20)}${floor(600)}${[[150, 1, 0], [540, 1, 1], [1110, -1, 2]].map(([x, f, i]) => G(x, 604, A(reaper(i, { lean: 18, mood: 'dizzy', arm: [80, -200], arm2: [60, -190], prop: line('M-30,-20 L120,60', 12) }), { r: i % 2 ? [-10, 8] : [8, -10] }), 1.35, f)).join('')}${[[250, 180], [170, 190], [620, 180], [540, 190], [1030, 180]].map(([x, y]) => sweat(x, y)).join('')}${line('M370,440 l24,-20 M400,470 h34 M750,450 l24,-20 M780,480 h34 M880,450 l-24,-20', 9, RED)}` },
     // 쓱싹쓱싹
-    { ko: [11, 12, 13], en: [9, 10, 10], sky: 'day', light: [0.5, 0.35], draw: () => k.at.step < 1 ? `${wheat(560, 1210, 600, 230, 22, 3)}${wheat(60, 520, 640, 60, 18, 30)}${floor(620)}${A(G(540, 420, `<g transform="translate(10,-10) rotate(48)">${sickle(2.6)}</g>${hand({ pose: 'grab', wear: 'slim' })}`, 1.25), { r: [-8, 8], o: [100, 470] })}${line('M640,200 C780,220 900,330 920,470 M700,170 C860,200 980,320 1000,460', 9, K, 'opacity=".5"')}${n2(200, 260)}`
+    { ko: [11, 12, 13], en: [9, 10, 10], sky: 'day', light: [0.5, 0.35], draw: () => k.at.step < 1 ? `${wheat(560, 1210, 600, 230, 22, 3)}${wheat(60, 520, 640, 60, 18, 30)}${floor(620)}${A(G(540, 420, `<g transform="translate(10,-10) rotate(48)">${sickle(2.6)}</g>${hand({ pose: 'grab', wear: 'slim', sleeve: 480 })}`, 1.25), { r: [-8, 8], o: [100, 470] })}${line('M640,200 C780,220 900,330 920,470 M700,170 C860,200 980,320 1000,460', 9, K, 'opacity=".5"')}${n2(200, 260)}`
       : k.at.step < 2 ? `${floor(600)}${[90, 210, 1050, 1150].map((x, i) => sheaf(x, 602 - (i % 2) * 6, 1.15)).join('')}${G(640, 604, s2({ mood: 'proud', arm: [70, -230], prop: sickle(0.85, 10), arm2: [-50, -120] }), 1.5)}${n2(630, 150)}${G(370, 604, A(reaper(0, { mood: 'surprise', arm: [80, -180] }), { r: [0, 2] }), 1.3)}${nv(370, 200)}${G(900, 604, A(reaper(1, { mood: 'laugh', arm: [40, -240], arm2: [-40, -240] }), { t: [[0, 0], [0, -10]] }), 1.25, -1)}`
         : `${s.mtRidge({ y: 430, op: 0.16 })}${wheat(40, 330, 470, 40, 12, 24)}${P('M-40,560 C300,540 700,600 1240,520 V715 H-40Z', `fill="${K}"`)}${[90, 230].map((x) => sheaf(x, 562, 0.7)).join('')}${G(620, 580, A(s2({ walk: true, lean: 16, mood: 'laugh', pack: null, arm: [54, -120] }), { t: [[0, 0], [14, -2]] }), 1.5)}${n2(690, 160)}${G(500, 330, W.coinBag(), 1.9, 1, -14)}${line('M470,340 C540,300 600,300 640,330', 9, L)}${gold(5, 420, 580, 140, 24)}${nv(110, 330)}${G(1060, 545, s.homeCottage({}), 0.7)}` },
     // 셋째와 고양이
