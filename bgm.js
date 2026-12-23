@@ -2,7 +2,7 @@
 // 배경(scene.bg) 8가지마다 8마디짜리 짧은 곡을 3곡씩 새로 지어 넣었음.
 // 들을 때 그 배경의 곡 가운데 하나를 무작위로 고르고, 두 바퀴 돌면 다른 곡으로 넘어감.
 // 모음(카테고리)마다 악기 묶음이 다름(SETS): 한국 전통은 가야금·거문고·장구로 우리 음계의 곡을, 동아시아는 고쟁으로 오음 음계의 곡을,
-// 서양 옛이야기는 하프, 세계 이야기는 칼림바·기타, 근현대·지식은 피아노·기타로 배경마다의 곡을 연주함.
+// 서양 옛이야기는 하프, 세계 이야기는 칼림바·기타, 근현대·지식은 피아노·기타로 그 묶음의 곡과 배경마다의 곡을 번갈아 연주함.
 // 줄 소리는 Karplus-Strong(뜯은 줄의 떨림을 짧은 되돌림으로 계산)으로 만들어 음마다 한 번만 계산해 둠.
 // 목소리가 나오는 동안에는 음악을 작게 줄이고(ducking), 문장 사이·생각할 시간에는 조금 키움.
 
@@ -119,8 +119,22 @@ const TRIM = { field: 0.92, forest: 0.76, sky: 1.05, river: 0.95, house: 0.98, v
 const AHEAD = 2.5; // 몇 초 앞까지 미리 예약할지(화면이 꺼져 타이머가 느려져도 끊기지 않게)
 const LOOPS = 2; // 한 곡을 몇 바퀴 돌고 다른 곡으로 넘어갈지
 
-// 악기 묶음마다 따로 지은 곡. 박은 8분음표 하나, 한 마디 12박(굿거리·자진모리 꼴). low: 마디마다 낮은 줄의 첫 음, calm: 잔잔한 곡
-const own = (low, mel, bpm, calm) => ({ low: low.split(' '), mel: bars(mel), bpm, calm, beats: 12 });
+// 낮은 줄이 한 마디를 채우는 꼴: beats 한 마디 박 수(8분음표), hits [때, 첫 음에서 반음 몇 개 위('t'는 옥타브 위 3음), 세기]
+const PAT = {
+  trad: { beats: 12, hits: [[0, 0, 0.9], [6, 7, 0.55], [9, 12, 0.45]] },
+  tradCalm: { beats: 12, hits: [[0, 0, 0.9], [6, 7, 0.55]] },
+  jig: { beats: 12, hits: [[0, 0, 0.85], [3, 12, 0.36], [3, 't', 0.3], [6, 7, 0.6], [9, 12, 0.36], [9, 't', 0.3]] }, // 8분의 6박자 춤곡
+  harp: { beats: 12, hits: [[0, 0, 0.8], [2, 7, 0.36], [3, 12, 0.42], [6, 't', 0.42], [8, 12, 0.32], [9, 7, 0.36]] }, // 펼침화음
+  waltz: { beats: 12, hits: [[0, 0, 0.8], [2, 12, 0.32], [2, 't', 0.28], [4, 12, 0.28], [4, 't', 0.24], [6, 7, 0.6], [8, 12, 0.32], [8, 't', 0.28], [10, 12, 0.28], [10, 't', 0.24]] }, // 쿵짝짝 두 번
+  round: { beats: 12, hits: [[0, 0, 0.8], [3, 7, 0.45], [6, 12, 0.5], [8, 7, 0.36], [10, 12, 0.4]] },
+  sway: { beats: 12, hits: [[0, 0, 0.8], [3, 7, 0.42], [6, 12, 0.42], [9, 7, 0.36]] },
+  hop: { beats: 8, hits: [[0, 0, 0.8], [3, 7, 0.5], [6, 12, 0.45]] }, // 3+3+2
+  drift: { beats: 8, hits: [[0, 0, 0.8], [2, 7, 0.4], [4, 12, 0.42], [6, 7, 0.36]] },
+  ballad: { beats: 8, hits: [[0, 0, 0.7], [1, 7, 0.32], [2, 12, 0.36], [3, 't', 0.36], [4, 7, 0.38], [5, 12, 0.32], [6, 't', 0.34], [7, 12, 0.28]] },
+  stride: { beats: 8, hits: [[0, 0, 0.7], [2, 12, 0.32], [2, 't', 0.3], [4, 7, 0.5], [6, 12, 0.32], [6, 't', 0.3]] },
+};
+// 악기 묶음마다 따로 지은 곡. low: 마디마다 낮은 줄의 첫 음(뒤에 m은 단화음), calm: 잔잔한 곡, pat: 낮은 줄 꼴, vol: 곡마다 음량 맞춤
+const own = (low, mel, bpm, calm, pat = calm ? 'tradCalm' : 'trad', vol = 1) => ({ low: low.split(' '), mel: bars(mel), bpm, calm, pat, vol });
 const TRAD = {
   kr: [
     // 평조(솔라도레미), 굿거리
@@ -134,21 +148,109 @@ const TRAD = {
       'D5:2 E5:1 F#5:3 E5:2 D5:1 B4:3', 'A4:2 B4:1 D5:2 B4:1 A4:3 F#4:3', 'E4:2 F#4:1 A4:2 B4:1 A4:3 F#4:3', 'E4:2 F#4:1 D4:3 D4:6'], 216, false),
     // 계면조, 달밤처럼 띄엄띄엄
     own('E2 G2 A2 E2 D3 A2 B2 E2', ['E4:6 G4:3 A4:3', 'B4:6 A4:6', 'D5:3 B4:3 A4:6', 'G4:3 A4:3 E4:6', 'A4:4 B4:2 D5:6', 'E5:6 D5:3 B4:3', 'A4:3 G4:3 A4:3 B4:3', 'G4:3 D4:3 E4:6'], 118, true),
+    // 계면조(라도레파솔), 중모리처럼 느긋하게
+    own('D3 D3 G2 D3 F2 C3 G2 D3', ['A4:3 D5:3 C5:2 A4:4', 'G4:2 A4:1 F4:3 D4:6', 'G4:3 A4:2 G4:1 C5:3 D5:3', 'A4:4 G4:2 A4:6',
+      'C5:3 D5:3 F5:2 D5:4', 'C5:2 D5:1 C5:3 A4:2 G4:4', 'G4:3 F4:2 G4:1 A4:3 C5:3', 'A4:2 G4:1 F4:3 D4:6'], 134, true),
+    // 평조(레미솔라시), 굿거리 어깨춤
+    own('G2 D3 E2 G2 D3 A2 E2 G2', ['G4:3 B4:2 A4:1 G4:3 E4:3', 'D4:2 E4:1 G4:3 A4:6', 'B4:3 D5:2 B4:1 A4:3 B4:3', 'G4:2 A4:1 B4:2 A4:1 G4:6',
+      'D5:3 E5:2 D5:1 B4:3 D5:3', 'E5:2 D5:1 B4:3 A4:6', 'B4:2 A4:1 G4:3 E4:2 G4:1 A4:3', 'G4:3 E4:2 D4:1 G4:6'], 184, false),
+    // 계면조(미솔라시레), 자진모리로 메기고 받기
+    own('E2 G2 E2 E2 A2 G2 D3 E2', ['E4:2 E4:1 G4:2 A4:1 B4:3 A4:3', 'B4:2 D5:1 B4:2 A4:1 G4:3 A4:3', 'B4:3 B4:2 A4:1 G4:2 A4:1 E4:3', 'G4:2 A4:1 G4:2 E4:1 E4:6',
+      'E5:2 D5:1 E5:3 D5:2 B4:1 A4:3', 'B4:2 D5:1 E5:2 D5:1 B4:6', 'A4:2 B4:1 A4:2 G4:1 A4:3 B4:3', 'G4:2 A4:1 G4:2 E4:1 E4:6'], 220, false, 'trad', 0.88),
+    // 평조(도레파솔라), 봄 마루처럼 한가롭게
+    own('F2 C3 D3 C3 F2 D3 C3 F2', ['F4:6 G4:3 A4:3', 'C5:6 A4:6', 'D5:4 C5:2 A4:3 G4:3', 'A4:3 F4:3 G4:6',
+      'A4:3 C5:3 D5:6', 'F5:6 D5:3 C5:3', 'A4:4 G4:2 F4:3 G4:3', 'F4:3 D4:3 F4:6'], 124, true, 'tradCalm', 1.12),
+    // 계면조(솔시♭도레파), 굿거리
+    own('G2 Bb2 G2 F2 G2 C3 Bb2 G2', ['D5:3 C5:2 D5:1 Bb4:3 G4:3', 'Bb4:2 C5:1 D5:3 C5:6', 'D5:3 F5:2 D5:1 C5:3 Bb4:3', 'C5:2 Bb4:1 G4:3 F4:6',
+      'G4:3 Bb4:2 C5:1 D5:3 F5:3', 'G5:2 F5:1 D5:3 C5:6', 'Bb4:3 C5:2 Bb4:1 G4:2 F4:1 G4:3', 'Bb4:2 G4:1 F4:3 G4:6'], 172, false),
+    // 평조(미파♯라시도♯), 중모리 걸음
+    own('A2 E2 A2 E2 A2 B2 E2 A2', ['E4:2 A4:4 B4:3 C#5:3', 'B4:3 A4:2 F#4:1 E4:6', 'A4:2 B4:1 C#5:3 E5:4 C#5:2', 'B4:6 C#5:3 B4:3',
+      'E5:3 F#5:3 E5:2 C#5:4', 'B4:2 C#5:1 B4:3 A4:3 F#4:3', 'E4:3 F#4:3 A4:4 B4:2', 'C#5:2 B4:1 A4:3 A4:6'], 140, true),
   ],
   ea: [
     own('D3 A2 G2 A2 B2 G2 A2 D3', ['D5:3 E5:3 F#5:4 A5:2', 'E5:6 D5:3 B4:3', 'A4:3 B4:3 D5:6', 'E5:4 D5:2 B4:6', 'F#5:3 A5:3 B5:4 A5:2', 'F#5:3 E5:3 D5:6', 'B4:3 D5:3 E5:3 F#5:3', 'E5:3 B4:3 D5:6'], 156, false),
     own('A2 E3 D3 E3 A2 C3 D3 A2', ['A4:6 C5:3 D5:3', 'E5:9 D5:3', 'G5:3 E5:3 D5:6', 'C5:3 D5:3 E5:6', 'A5:4 G5:2 E5:6', 'D5:3 E5:3 C5:6', 'D5:3 C5:3 A4:3 G4:3', 'A4:12'], 126, true),
-    own('G2 G2 C3 D3 E3 C3 D3 G2', ['G4:3 A4:3 B4:3 D5:3', 'E5:4 D5:2 B4:6', 'G5:3 E5:3 D5:3 E5:3', 'D5:3 B4:3 A4:6', 'B4:3 D5:3 E5:4 G5:2', 'E5:3 D5:3 B4:6', 'A4:3 B4:3 D5:3 B4:3', 'A4:3 E4:3 G4:6'], 168, false),
+    own('G2 G2 C3 D3 E3 E3 D3 G2', ['G4:3 A4:3 B4:3 D5:3', 'E5:4 D5:2 B4:6', 'G5:3 E5:3 D5:3 E5:3', 'D5:3 B4:3 A4:6', 'B4:3 D5:3 E5:4 G5:2', 'E5:3 D5:3 B4:6', 'A4:3 B4:3 D5:3 B4:3', 'A4:3 E4:3 G4:6'], 168, false),
+    // 물 위의 달: 파 오음, 느리게
+    own('F2 D3 G2 F2 D3 C3 D3 F2', ['C5:6 D5:3 F5:3', 'A5:6 G5:3 F5:3', 'D5:4 F5:2 G5:6', 'F5:3 D5:3 C5:6',
+      'A4:3 C5:3 D5:3 F5:3', 'G5:4 A5:2 C6:6', 'A5:3 G5:3 F5:3 D5:3', 'C5:3 G5:3 F5:6'], 120, true),
+    // 장터 길: 도 오음, 가볍게
+    own('C3 A2 C3 G2 A2 C3 A2 C3', ['C5:2 D5:1 E5:3 G5:2 E5:1 D5:3', 'E5:2 D5:1 C5:3 A4:6', 'G4:2 A4:1 C5:3 D5:2 E5:1 G5:3', 'E5:3 C5:3 D5:6',
+      'A5:2 G5:1 E5:3 G5:2 E5:1 D5:3', 'E5:2 G5:1 A5:3 G5:6', 'E5:2 D5:1 C5:3 D5:2 C5:1 A4:3', 'G4:3 A4:3 C5:6'], 184, false),
+    // 가을 강: 레 단조 오음
+    own('D3 D3 F2 G2 F2 D3 C3 D3', ['D5:3 A5:5 G5:4', 'F5:3 G5:3 D5:6', 'C5:3 D5:3 F5:6', 'G5:4 F5:2 D5:3 C5:3',
+      'A4:6 C5:3 D5:3', 'F5:3 G5:3 A5:6', 'C6:4 A5:2 G5:3 F5:3', 'G5:3 F5:3 D5:6'], 132, true),
+    // 말 달리는 들: 라 오음, 빠르게
+    own('A2 F#2 A2 E2 F#2 E2 B2 A2', ['E5:3 C#5:2 B4:1 A4:3 B4:3', 'C#5:3 E5:3 F#5:6', 'A5:3 F#5:2 E5:1 C#5:3 E5:3', 'B4:3 C#5:3 B4:6',
+      'F#5:3 A5:3 F#5:2 E5:1 C#5:3', 'E5:3 F#5:2 E5:1 B4:6', 'F#4:3 A4:3 B4:3 E5:3', 'C#5:3 B4:3 A4:6'], 196, false),
+    // 안개 낀 산: 미♭ 오음, 아주 느리게
+    own('Eb3 C3 Eb3 C3 Bb2 C3 Bb2 Eb3', ['G5:6 F5:3 Eb5:3', 'C5:4 Eb5:2 F5:6', 'Bb5:6 G5:3 F5:3', 'Eb5:3 F5:3 C5:6',
+      'Bb4:3 C5:3 Eb5:6', 'G5:4 F5:2 Eb5:3 C5:3', 'F5:3 G5:3 Bb5:3 C6:3', 'Bb5:3 G5:3 Eb5:6'], 116, true),
+  ],
+  west: [
+    // 레 도리안, 8분의 6박자 춤곡
+    own('D3m C3 D3m D3m F2 G2 C3 D3m', ['A4:2 D5:1 D5:1 E5:1 F5:1 E5:2 D5:1 A4:3', 'G4:1 A4:1 C5:1 E5:2 C5:1 D5:2 C5:1 A4:3', 'A4:2 D5:1 D5:1 E5:1 F5:1 G5:2 E5:1 D5:3', 'F5:1 E5:1 D5:1 C5:2 E5:1 D5:6',
+      'A5:2 F5:1 D5:2 F5:1 G5:2 E5:1 C5:3', 'B4:2 D5:1 G5:2 F5:1 E5:2 D5:1 B4:3', 'C5:1 D5:1 E5:1 G5:2 E5:1 F5:2 D5:1 E5:3', 'D5:2 C5:1 A4:2 C5:1 D5:6'], 226, false, 'jig', 0.88),
+    // 솔 믹솔리디안, 8분의 6박자 춤곡
+    own('G2 F2 G2 C3 G2 F2 C3 G2', ['G4:2 B4:1 D5:2 B4:1 G5:2 F5:1 D5:3', 'C5:2 A4:1 F5:2 E5:1 C5:3 A4:3', 'B4:2 D5:1 G5:2 D5:1 B4:1 C5:1 D5:1 G4:3', 'C5:2 E5:1 D5:2 C5:1 E5:6',
+      'D5:2 D5:1 G5:2 A5:1 B5:2 A5:1 G5:3', 'F5:2 A5:1 G5:2 F5:1 E5:3 C5:3', 'E5:1 F5:1 G5:1 E5:2 C5:1 D5:2 C5:1 A4:3', 'B4:2 D5:1 A4:2 B4:1 G4:6'], 214, false, 'jig'),
+    // 파 장조, 느린 왈츠
+    own('F2 G2m C3 F2 D3m Bb2 C3 F2', ['C5:4 A4:2 F5:4 E5:2', 'D5:4 Bb4:2 G4:6', 'C5:2 D5:2 E5:2 G5:4 E5:2', 'F5:4 E5:2 C5:6',
+      'A5:4 F5:2 D5:4 F5:2', 'Bb5:2 A5:2 G5:2 F5:4 D5:2', 'E5:2 G5:2 Bb5:2 A5:4 G5:2', 'A5:4 G5:2 F5:6'], 176, true, 'waltz'),
+    // 레 장조, 무도회 왈츠
+    own('D3 G2 A2 D3 B2m G2 A2 D3', ['D5:3 E5:1 F#5:2 A5:4 F#5:2', 'G5:3 F#5:1 E5:2 B4:6', 'C#5:3 D5:1 E5:2 G5:4 E5:2', 'F#5:3 E5:1 D5:2 A4:6',
+      'B4:3 C#5:1 D5:2 F#5:4 D5:2', 'G5:2 A5:2 B5:2 D6:4 B5:2', 'A5:2 G5:2 E5:2 C#5:2 D5:2 E5:2', 'F#5:2 E5:2 D5:2 D5:6'], 244, false, 'waltz'),
+    // 라 도리안, 옛 성의 저녁
+    own('A2m G2 D3 A2m C3 G2 E2m A2m', ['E5:3 C5:2 B4:1 A4:6', 'B4:3 D5:2 E5:1 G5:6', 'F#5:3 E5:2 D5:1 A4:4 D5:2', 'C5:2 B4:1 G4:3 A4:6',
+      'G5:3 E5:2 C5:1 E5:4 G5:2', 'D5:3 B4:2 G4:1 B4:6', 'G4:2 B4:1 E5:3 D5:2 B4:1 G4:3', 'C5:2 B4:1 A4:3 A4:6'], 146, true, 'harp'),
+    // 미♭ 장조, 8분의 6박자 자장가
+    own('Eb3 Ab2 Bb2 Eb3 C3m Ab2 Bb2 Eb3', ['Bb4:2 Eb5:1 G5:3 F5:2 Eb5:1 Bb4:3', 'C5:2 Eb5:1 Ab5:3 G5:6', 'F5:3 G5:2 F5:1 D5:3 Bb4:3', 'Eb5:2 F5:1 G5:3 Bb5:6',
+      'C6:3 Bb5:2 G5:1 Eb5:3 G5:3', 'Ab5:3 G5:2 Eb5:1 C5:6', 'D5:2 Eb5:1 F5:3 Ab5:2 F5:1 D5:3', 'G5:2 F5:1 Eb5:3 Eb5:6'], 150, true, 'harp'),
+  ],
+  world: [
+    // 도 오음, 두 박 무늬를 세 박 위에 얹음
+    own('C3 C3 G2 D3 A2 C3 D3 C3', ['G4:2 C5:2 E5:2 D5:2 C5:2 A4:2', 'G4:2 A4:2 C5:2 A4:3 G4:3', 'G4:2 C5:2 E5:2 G5:2 E5:2 C5:2', 'D5:2 E5:1 D5:2 C5:1 A4:6',
+      'A5:2 G5:2 E5:2 G5:2 E5:2 D5:2', 'C5:2 D5:2 E5:2 D5:3 G4:3', 'A4:2 C5:2 D5:2 E5:2 D5:2 C5:2', 'G4:2 A4:2 D5:2 C5:6'], 212, false, 'round'),
+    // 라 단조 6음, 3+3+2로 통통
+    own('A2 G2 A2 G2 C3 G2 G2 A2', ['A4:1 C5:2 E5:1 D5:2 C5:2', 'B4:1 D5:2 G5:1 E5:4', 'A4:1 C5:2 E5:1 G5:2 E5:2', 'D5:1 E5:2 D5:1 B4:4',
+      'C5:1 E5:2 G5:1 A5:2 G5:2', 'E5:1 G5:2 E5:1 D5:4', 'D5:1 E5:2 G5:1 E5:1 D5:1 B4:2', 'C5:1 B4:2 G4:1 A4:4'], 206, false, 'hop'),
+    // 레미파라도 5음, 사막의 밤
+    own('D3 A2 F2 A2 D3 F2 A2 D3', ['A4:2 D5:1 E5:1 F5:4', 'E5:2 C5:1 D5:1 A4:4', 'C5:2 F5:1 E5:1 D5:2 C5:2', 'E5:2 D5:1 C5:1 D5:4',
+      'F5:2 A5:1 F5:1 E5:4', 'C5:2 E5:1 C5:1 D5:2 A4:2', 'A4:1 C5:1 D5:1 E5:1 F5:2 E5:2', 'D5:2 C5:1 A4:1 D5:4'], 138, true, 'drift'),
+    // 미 단조 5음, 높은 산 마을
+    own('E2 G2 D3 G2 G2 D3 A2 E2', ['B4:2 E5:1 E5:1 D5:1 E5:1 G5:2', 'E5:1 D5:1 B4:2 D5:4', 'A4:2 D5:1 D5:1 B4:1 D5:1 E5:2', 'D5:1 B4:1 A4:2 B4:4',
+      'G5:2 A5:1 G5:1 E5:1 G5:1 D5:2', 'A5:2 G5:1 E5:1 D5:4', 'E5:1 D5:1 B4:2 A4:1 B4:1 D5:2', 'B4:1 A4:1 G4:2 E4:4'], 196, false, 'hop'),
+    // 파 장조 6음, 섬의 물결
+    own('F2 C3 D3 A2 D3 C3 G2 F2', ['A4:3 C5:1 F5:2 E5:3 C5:3', 'G4:3 C5:1 E5:2 D5:6', 'A4:3 D5:1 F5:2 E5:3 D5:3', 'C5:3 D5:1 C5:2 A4:6',
+      'F5:3 G5:1 A5:2 G5:3 F5:3', 'E5:3 F5:1 E5:2 C5:6', 'D5:3 E5:1 F5:2 D5:3 G4:3', 'A4:3 G4:1 A4:2 F4:6'], 160, true, 'sway', 1.12),
+  ],
+  modern: [
+    // 도 장조, 창가의 오후
+    own('C3 G2 A2m E2m F2 C3 G2 C3', ['E5:3 D5:1 C5:2 G4:2', 'B4:3 C5:1 D5:4', 'C5:2 E5:2 A5:3 G5:1', 'G5:2 E5:1 D5:1 B4:4',
+      'A4:2 C5:1 F5:1 E5:2 D5:2', 'E5:3 G5:1 C5:4', 'D5:1 E5:1 F5:2 D5:1 C5:1 B4:2', 'C5:6 -:2'], 136, true, 'ballad'),
+    // 솔 장조, 아침 산책
+    own('G2 B2m C3 D3 E2m C3 D3 G2', ['D5:1 G5:1 B5:2 A5:1 G5:1 D5:2', 'F#5:2 D5:1 F#5:1 B4:4', 'E5:1 G5:1 C6:2 B5:1 G5:1 E5:2', 'A5:3 F#5:1 D5:4',
+      'G5:1 F#5:1 E5:2 B5:3 G5:1', 'E5:2 C5:1 E5:1 G5:4', 'F#5:1 G5:1 A5:2 F#5:1 E5:1 D5:2', 'G5:2 B4:1 D5:1 G4:4'], 200, false, 'stride'),
+    // 라 단조, 오래된 편지
+    own('A2m F2 C3 G2 D3m A2m E2m A2m', ['A4:2 C5:1 E5:1 D5:1 C5:1 E5:2', 'C5:3 A4:1 F5:2 E5:2', 'E5:2 G5:2 E5:1 D5:1 C5:2', 'D5:3 B4:1 G4:4',
+      'F5:2 A5:2 G5:1 F5:1 D5:2', 'E5:3 C5:1 A4:4', 'B4:2 G4:1 B4:1 E5:2 D5:2', 'C5:2 B4:1 G4:1 A4:4'], 126, true, 'ballad'),
+    // 레 장조, 새 길
+    own('D3 A2 B2m G2 D3 G2 A2 D3', ['A4:3 D5:3 F#5:2', 'E5:3 C#5:3 A4:2', 'D5:3 F#5:3 A5:2', 'B5:2 A5:1 G5:1 D5:4',
+      'F#5:3 A5:3 D6:2', 'B5:3 G5:3 E5:2', 'C#5:1 D5:1 E5:2 G5:1 F#5:1 E5:2', 'F#5:3 E5:1 D5:4'], 188, false, 'stride'),
+    // 파 장조, 저녁 불빛
+    own('Bb2 C3 A2m D3m G2m C3 F2 F2', ['D5:3 F5:1 A5:4', 'G5:3 F5:1 E5:2 C5:2', 'C5:2 E5:2 G5:3 E5:1', 'F5:4 D5:2 A4:2',
+      'Bb4:2 D5:2 G5:3 F5:1', 'E5:2 F5:1 G5:1 C5:4', 'A4:1 C5:1 F5:3 G5:1 F5:2', 'A5:2 G5:1 E5:1 F5:4'], 120, true, 'ballad'),
   ],
 };
 // 배경마다의 곡을 다른 악기로 연주할 때: 원래 악기 → 바꿀 악기
 const all = (lead, comp, low, padOn) => ({ box: lead, bell: lead, flute: lead, harp: lead, pluck: comp, bass: low, pad: padOn ? 'pad' : null });
+// songs와 swap이 함께 있으면 그 묶음의 곡과 배경마다의 곡을 번갈아 냄(pickSong)
 const SETS = {
   kr: { songs: TRAD.kr, lead: 'gayageum', low: 'geomungo', drum: true },
   ea: { songs: TRAD.ea, lead: 'zheng', low: 'zhengLow' },
-  west: { swap: all('harpS', 'harpS', 'harpS', true) },
-  world: { swap: all('kalimba', 'guitar', 'guitar', false) },
-  modern: { swap: all('piano', 'guitar', 'piano', false) },
+  west: { songs: TRAD.west, lead: 'harpS', low: 'harpS', swap: all('harpS', 'harpS', 'harpS', true) },
+  world: { songs: TRAD.world, lead: 'kalimba', low: 'guitar', swap: all('kalimba', 'guitar', 'guitar', false) },
+  modern: { songs: TRAD.modern, lead: 'piano', low: 'piano', swap: all('piano', 'guitar', 'piano', false) },
 };
 // 모음 → 악기 묶음. 여기 없는 모음(자연 관찰, 논리, 안전 등)은 배경마다의 원래 악기로
 const SET_OF = {
@@ -187,7 +289,7 @@ export function createBGM(getCtx, opts = {}) {
   let out = null; // 지금 연주의 통로(배경이 바뀌거나 멈추면 이 통로만 서서히 줄임)
   let mood = null;
   let cur = null; // 지금 곡
-  let curNo = -1;
+  let last = null; // 방금 낸 곡
   let timer = 0;
   let bar = 0;
   let loops = 0;
@@ -342,7 +444,7 @@ export function createBGM(getCtx, opts = {}) {
     s0.stop(t + 0.09);
   }
   function voice(kind0, n, t, dur, vel) {
-    const kind = set?.swap ? set.swap[kind0] : kind0;
+    const kind = set?.swap && kind0 in set.swap ? set.swap[kind0] : kind0;
     if (!kind) return;
     const f = hz(n);
     if (STRING[kind]) { pluckString(kind, n, t, dur, vel); return; }
@@ -393,30 +495,30 @@ export function createBGM(getCtx, opts = {}) {
     }
   }
 
-  // 따로 지은 곡(한국 전통·동아시아) 한 마디: 가락 + 낮은 줄 + (흥겨운 곡이면) 장구
+  // 따로 지은 곡 한 마디: 가락 + 낮은 줄 + (한국 전통의 흥겨운 곡이면) 장구
   function playOwn(sg, i, t0) {
     const spb = 60 / sg.bpm;
+    const pat = PAT[sg.pat];
     let t = t0, k = 0;
     for (const [n, d] of sg.mel[i]) {
       if (n !== '-') {
         const m = midi(n);
-        if (d >= 6 && k === 0 && i % 2) voice(set.lead, m - 12, t - 0.02, 0.4, 0.4); // 긴 음 앞에 옥타브 아래를 슬쩍
-        voice(set.lead, m, t, d * spb, t === t0 ? 0.95 : 0.8);
+        if (!set.swap && d >= 6 && k === 0 && i % 2) voice(set.lead, m - 12, t - 0.02, 0.4, 0.4 * sg.vol); // 긴 음 앞에 옥타브 아래를 슬쩍
+        voice(set.lead, m, t, d * spb, (t === t0 ? 0.95 : 0.8) * sg.vol);
       }
       t += d * spb;
       k++;
     }
-    const root = midi(sg.low[i]);
-    voice(set.low, root, t0, 6 * spb, 0.9);
-    voice(set.low, root + 7, t0 + 6 * spb, 3 * spb, 0.55);
-    if (!sg.calm) voice(set.low, root + 12, t0 + 9 * spb, 3 * spb, 0.45);
+    const minor = sg.low[i].endsWith('m');
+    const root = midi(sg.low[i].replace('m', ''));
+    for (const [at, step, vel] of pat.hits) voice(set.low, root + (step === 't' ? (minor ? 15 : 16) : step), t0 + at * spb, 3 * spb, vel * sg.vol);
     if (set.drum && !sg.calm) {
       drum('kung', t0, 0.75); drum('deok', t0, 0.5);
       drum('deok', t0 + 3 * spb, 0.4);
       drum('kung', t0 + 6 * spb, 0.55);
       drum('deok', t0 + 9 * spb, 0.42); drum('deok', t0 + 11 * spb, 0.24);
     }
-    return 12 * spb;
+    return pat.beats * spb;
   }
 
   // 한 마디 예약
@@ -456,12 +558,16 @@ export function createBGM(getCtx, opts = {}) {
   function pickSong() {
     // 따로 지은 곡이 있는 묶음: 밤·물가·집 안·하늘은 잔잔한 곡, 그 밖은 흥겨운 곡도
     const calm = ['night', 'river', 'house', 'sky'].includes(mood);
-    const list = set?.songs ? (calm ? set.songs.filter((x) => x.calm) : set.songs) : MOODS[mood].songs;
-    let n = Math.floor(Math.random() * list.length);
-    if (list.length > 1 && n === curNo) n = (n + 1 + Math.floor(Math.random() * (list.length - 1))) % list.length;
-    if (opts.song != null) n = opts.song;
-    curNo = n;
-    cur = list[n];
+    const mine = set?.songs ? (calm ? set.songs.filter((x) => x.calm) : set.songs) : [];
+    const base = !set?.songs || set.swap ? MOODS[mood].songs : [];
+    if (opts.song != null) cur = [...mine, ...base][opts.song];
+    else {
+      // 둘 다 있으면 번갈아(처음은 반반)
+      const list = mine.length && (!base.length || (last ? !last.low : Math.random() < 0.5)) ? mine : base;
+      const rest = list.filter((x) => x !== last);
+      cur = rest[Math.floor(Math.random() * rest.length)];
+    }
+    last = cur;
     bar = 0;
     loops = 0;
   }
@@ -504,7 +610,6 @@ export function createBGM(getCtx, opts = {}) {
     out.gain.setValueAtTime(0, ctx.currentTime);
     out.gain.linearRampToValueAtTime(nextSet ? SET_TRIM[setName] : TRIM[next] || 1, ctx.currentTime + 1.2);
     out.connect(master);
-    if (next !== mood || nextSet !== set) curNo = -1;
     mood = next;
     set = nextSet;
     pickSong();
