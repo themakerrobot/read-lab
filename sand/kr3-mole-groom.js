@@ -1,4 +1,6 @@
 // 두더지 사위 찾기. ko·en: 단계마다 시작하는 본문 줄 번호
+// 두더지들 — 뾰족한 분홍 코와 삽 같은 앞발. 아빠는 작은 갓, 엄마는 쪽머리에 비녀, 딸은 작은 몸에 붉은 댕기, 이웃 총각은 머리띠
+// 해님·구름·바람 — 얼굴이 있는 자연 / 돌부처 — 납작한 돌 갓을 쓴 큰 앞모습 석불
 import korea from './kit-korea.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, limb, cut, pine, grass, hills, ground, cloud, moon } = k;
