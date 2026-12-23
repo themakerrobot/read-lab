@@ -86,7 +86,7 @@ export default {
       'Who would you live with on the wide grassland?',
     ],
     quiz: [
-      { q: 'What does ‘wild’ horses mean?', c: ['horses that live in houses', 'horses made of wood', 'horses that wear hats', 'horses that people do not keep'], a: 3 },
+      { q: 'What are ‘wild’ horses?', c: ['horses that live in houses', 'horses made of wood', 'horses that wear hats', 'horses that people do not keep'], a: 3 },
       { q: 'What did explorers find at the red cliffs in 1923?', c: ['dinosaur eggs', 'a white tent', 'gold coins', 'baby camels'], a: 0 },
     ],
     lines: [
@@ -468,7 +468,7 @@ export default {
       'Where would you fly in a balloon?',
     ],
     quiz: [
-      { q: 'What does ‘basket’ mean in this story?', c: ['the rock people sit on', 'the fire that heats the air', 'the part people stand in', 'the lake down below'], a: 2 },
+      { q: 'What does ‘basket’ mean in this story?', c: ['the rock people sit on', 'the fire that heats the air', 'the part that people ride in', 'the lake down below'], a: 2 },
       { q: 'What did a man find behind his wall?', c: ['a lake of yogurt', 'the way to an underground city', 'a house for birds', 'a box of honey'], a: 1 },
     ],
     lines: [
