@@ -12,7 +12,7 @@ export default (k) => {
   const tigerUp = (o) => face(k.tigerUp(o)).replace('>', `><ellipse cx="-12" cy="-100" rx="82" ry="72"/>`).replace(/<\/g>$/, `${cut('M-72,-88 Q-50,-44 0,-46', 4)}</g>`);
   const head = (mood = 1) => `<g transform="scale(-1,1)" fill="${K}">${face(k.thead(true, mood))}</g>`; // 멍석 밖으로 내민 호랑이 머리
   // 머릿수건 쓴 할멈
-  const gran = (o = {}) => granny({ under: true, blush: true, brow: ['sad', 'cry'].includes(o.mood) ? undefined : 'soft', onHead: `<path d="M-25,3 C-32,-30 -10,-38 5,-36 C25,-34 33,-20 31,-7 C20,-15 4,-15 -9,-10 L-34,20 L-43,9Z" fill="${L}" stroke="${K}" stroke-width="3"/>${k.pen('M-20,-15 Q2,-27 27,-15', 2)}`, ...o });
+  const gran = (o = {}) => granny({ under: true, blush: o.mood !== 'cry', old: o.mood !== 'cry', hairC: 'white', brow: ['sad', 'cry'].includes(o.mood) ? undefined : 'soft', onHead: `<path d="M-25,3 C-32,-30 -10,-38 5,-36 C25,-34 33,-20 31,-7 C20,-15 4,-15 -9,-10 L-34,20 L-43,9Z" fill="${L}" stroke="${K}" stroke-width="3"/>${k.pen('M-20,-15 Q2,-27 27,-15', 2)}`, ...o });
   const eyes = (x, y, s = 1) => G(x, y, `<g fill="${L}"><circle cx="-9" r="5"/><circle cx="9" r="5"/></g><circle cx="-8" r="2.2"/><circle cx="10" r="2.2"/>${cut('M-7,10 q7,7 14,0', 3)}`, s);
   const poo = `<g fill="${K}">${P('M-50,0 C-60,-16 -40,-26 -28,-20 C-30,-38 -4,-42 4,-32 C10,-44 30,-36 26,-22 C44,-28 60,-10 48,0Z')}${eyes(-2, -19, 0.75)}</g>`;
   const cushion = `<g fill="${K}">${P('M-62,0 C-74,-8 -74,-22 -60,-26 H60 C74,-22 74,-8 62,0Z')}${cut('M-54,-13 H54', 2.5)}</g>`;
