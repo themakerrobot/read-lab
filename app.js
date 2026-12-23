@@ -954,17 +954,21 @@ function wordsOf(i) {
   }
   return out;
 }
+// 모래그림의 말풍선을 말하는 인물 머리 위로(그림을 그리는 중이면 다 그렸을 때 다시 부름)
+function placeSay(b, who) {
+  const at = sand.spot(who);
+  b.classList.toggle('free', !at);
+  b.style.left = at ? `${Math.max(8, Math.min(92, at[0] * 100))}%` : '';
+  b.style.top = at ? `${Math.max(2, at[1] * el.scene.clientHeight - b.offsetHeight - 6)}px` : '';
+}
 function bubble(who, fig) {
   const b = document.createElement('span');
   b.className = 'say';
   b.textContent = nameOf(who);
   b.style.setProperty('--c', colorOf(who) || 'var(--ink)');
   el.scene.append(b);
-  const at = sand.active ? sand.spot(who) : null;
-  if (at) {
-    b.style.left = `${Math.max(8, Math.min(92, at[0] * 100))}%`;
-    b.style.top = `${Math.max(2, at[1] * el.scene.clientHeight - b.offsetHeight - 6)}px`;
-  } else if (fig) {
+  if (sand.active) placeSay(b, who);
+  else if (fig) {
     fig.classList.add('talk');
     b.style.left = fig.style.left;
     const sr = el.scene.getBoundingClientRect();
@@ -992,7 +996,7 @@ function fxBegin(i, pcm, rate, t0) {
   const { who, text, ask } = seq[i];
   const talk = who !== NARRATOR && !ask && !story.image;
   const fig = talk ? figureOf(who) : null;
-  fxNow = { env, rate, t0, words, w: -1, fig, say: talk ? bubble(who, fig) : null, end: pcm.length / tts.sampleRate };
+  fxNow = { env, rate, t0, words, w: -1, fig, who, say: talk ? bubble(who, fig) : null, end: pcm.length / tts.sampleRate };
   // 효과음: 그 낱말을 읽는 때에(같은 효과음이 바로 앞 문장에도 났으면 건너뜀). 시는 효과음 없음
   if (sfx.enabled && !story.poem) {
     const m = sfxOf(text, story.lang === 'en' ? 'en' : 'ko');
@@ -1632,6 +1636,7 @@ function mountSand() {
   sand.mount(el.scene, {
     id: story.id, lang: story.lang === 'en' ? 'en' : 'ko', last: story.lines.length - 1,
     state: (i) => ({ line: bodyLine(i) }), calm: calmMotion,
+    ready: () => { if (fxNow?.say?.isConnected) placeSay(fxNow.say, fxNow.who); },
     sound: (kind) => { if (sfx.enabled && playing && audioCtx && !making) sfx.play(kind, audioCtx.currentTime); },
   });
 }
