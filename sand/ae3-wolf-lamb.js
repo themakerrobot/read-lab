@@ -32,7 +32,7 @@ ${puffs.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${L}" str
 ${P('M-8,-12 C-28,-14 -42,2 -38,16 C-28,16 -10,8 -4,-4Z', `fill="${K}" stroke="${L}" stroke-width="3.5"`)}${[[-6, -24, 11], [6, -29, 12], [17, -22, 10]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${L}" stroke="${K}" stroke-width="5"/>`).join('')}${horn ? line('M0,-22 C-34,-48 -58,-8 -34,8 C-16,14 -10,-10 -26,-10', 11) : ''}</g></g>`;
   };
   const ewe = (o) => G(0, 0, lamb({ bell: false, ...o }), 1.75);
-  const shepherd = (o = {}) => who({ body: 'belly', face: 'bulb', hair: 'curly', beard: 'short', beardC: 'mid', brow: 'bushy', hat: 'straw', hd: -8, wear: 'tunic', pattern: 'patch', cape: 'short', ...o });
+  const shepherd = (o = {}) => who({ body: 'belly', face: 'bulb', hair: 'curly', beard: 'full', brow: 'bushy', hat: 'straw', hd: -8, wear: 'tunic', pattern: 'dash', cape: 'short', ...o });
   const flow = (d, w = 5) => A(line(d, w, L), { t: [[0, 0], [16, 7]] }); // 물살
   const meadow = (d) => P(d, `fill="${K}"`);
   const cross = (r) => line(`M${-r},${-r} L${r},${r} M${r},${-r} L${-r},${r}`, 11, RED);
@@ -86,7 +86,7 @@ ${when(1, G(330, 470, wolfGaunt({ run: true, open: true }), 1.35) + when(2, fan(
     { ko: [18, 19], en: [14, 15], sky: 'dusk', light: [0.4, 0.3], draw: () => `${N('양치기', 850, 60)}${dim(0.35, G(120, 560, olive(5), 1.2))}${meadow('M-20,590 C300,570 800,600 1220,570 V700 H-20Z')}
 ${G(870, 596, shepherd({ walk: true, open: true, mouth: 'shout', brow: 'angry', arm: [96, -226], lean: 10, arm2: [-40, -120] }), 1.55, -1)}${A(G(711, 282, crook({ len: 60 }), 1.5, 1, -34), { r: [-12, 12], o: [711, 282] })}${G(1080, 592, lamb({ hd: 0, sad: true }), 0.9, -1)}
 ${G(270, 594, wolfGaunt({ open: true, hd: -8 }), 1.25)}${line('M80,596 q60,-18 120,-4', 7)}
-${when(1, G(560, 592, dogShag({ run: true, open: true }), 1.05, -1) + A(fan(452, 470, 14, 46, 150, 230, 4, 9, RED), { r: [-6, 6], o: [452, 470] }))}` },
+${when(1, G(630, 592, dogShag({ run: true, open: true }), 1.05, -1) + A(fan(516, 500, 14, 46, 150, 230, 4, 9, RED), { r: [-6, 6], o: [516, 500] }))}` },
     // 꼬리를 감추고 캄캄한 솔숲으로
     { ko: [20, 21], en: [16, 17], sky: 'dusk', light: [0.3, 0.35], draw: () => { const far = k.at.step > 0; return `${N('늑대', 560, 260)}${dim(0.4, G(700, 520, upine(420), 1) + G(900, 520, upine(460), 1.05) + G(1090, 520, upine(400), 1.1))}${meadow('M-20,560 C300,520 600,560 900,520 C1040,506 1140,520 1220,510 V700 H-20Z')}
 ${[790, 980, 1150].map((x, i) => G(x, 560 + i * 14, upine(520), 1 + i * 0.05)).join('')}${far ? G(872, 534, wolfGaunt({ run: true }), 0.46) + `${dim(0.8, line('M560,560 q40,-30 80,0 M660,552 q30,-26 60,0', 7))}` : G(480, 556, wolfGaunt({ run: true, open: true }), 1.25) + line('M250,470 h-70 M270,510 h-90 M250,550 h-60', 8)}
