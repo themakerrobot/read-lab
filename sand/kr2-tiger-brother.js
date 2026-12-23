@@ -4,7 +4,7 @@
 // 어머니 — 손주만 한 키, 허리가 푹 굽고 커다란 머릿수건을 씀
 import korea from './kit-korea.js';
 export default (k) => {
-  const { K, L, RED, A, when, N, G, P, limb, cut, thead, tigerWalk, tigerUp, lit, fist, pen, pine, house, jar, grass, hills, ground, cloud, star, moon, room, lamp } = k;
+  const { K, L, RED, A, when, N, G, P, limb, cut, thead, tigerWalk, tigerUp, lit, pen, pine, house, jar, grass, hills, ground, cloud, star, moon, room, lamp } = k;
   const ko = korea(k, { view: 'front' });
   const sun = (x, y, r = 58) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff"/>`;
   // 나무꾼: 키를 늘임. 작은 얼굴에 더벅머리, 뒤로 뻗친 꽁지
