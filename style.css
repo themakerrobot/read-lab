@@ -259,6 +259,24 @@ body.is-playing .scene::before { animation-play-state: running; }
 .scene .item { z-index: 2; transition: transform 0.08s linear, filter 1.6s ease; }
 .scene.tod-night .item { filter: brightness(0.8) drop-shadow(0 4px 3px rgba(0, 0, 0, 0.18)); }
 
+/* 모래그림: 16:9 그대로 보이게(가장자리를 자르지 않음). 제목 아래 단추로 3D와 바꿈 */
+.scene.sand { aspect-ratio: 16 / 9; max-height: none; max-width: min(520px, 56vh); background: #f3d9a2; }
+.scene.sand::before, .scene.sand::after { display: none; }
+.scene.sand .say { translate: none; }
+.scene .sandcv { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity 0.3s; }
+.scene.sand-ready .sandcv { opacity: 1; }
+.page.cover-page .scene.sand { flex: none; width: min(720px, 100%, calc(max(130px, min(46vh, 100vh - 500px)) * 16 / 9)); max-width: none; height: auto; max-height: none; aspect-ratio: 16 / 9; margin-inline: auto; }
+.page.compact .scene.sand { flex: 0 1 auto; width: min(100%, calc(34vh * 16 / 9)); height: auto; max-width: none; aspect-ratio: 16 / 9; margin-inline: auto; }
+body.spread .page.compact .scene.sand { width: 100%; max-height: none; }
+.theater .scene.sand { aspect-ratio: 16 / 9; max-width: none; }
+.th-stage:has(.scene.sand) { width: min(100%, calc((100dvh - 17rem) * 16 / 9)); }
+.head-tools { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 12px; }
+.head-tools .voices[open] { flex: 1 0 100%; }
+.art-btn { min-height: 40px; padding: 6px 10px; border: 0; background: none; color: var(--ink-soft); font: inherit; font-size: 0.9rem; text-decoration: underline; text-underline-offset: 4px; }
+.art-btn[hidden] { display: none; }
+.page.cover-page .art-btn { color: #fffdf8; opacity: 0.85; }
+.page.compact .art-btn { display: none; }
+
 /* 날씨: 그림 위에 흩날림(누르기는 그대로 통과) */
 .wx { position: absolute; inset: 0; z-index: 2; pointer-events: none; overflow: hidden; }
 .wx i { position: absolute; left: var(--x); top: -12%; display: block; font-style: normal; }
@@ -786,6 +804,7 @@ body.low .page.cover-page .title { font-size: clamp(1.6rem, 5vw, 2.6rem); }
   .top { padding-top: 6px; }
   .scene { max-height: 30vh; }
   .page.cover-page .scene { max-height: 34vh; }
+  .page.cover-page .scene.sand { width: min(100%, calc(34vh * 16 / 9)); }
   .page.cover-page .title { font-size: clamp(1.8rem, 5vh + 1rem, 2.6rem); }
   .page.cover-page .page-head { gap: 8px; }
   .transport { padding-top: 3px; padding-bottom: calc(3px + env(safe-area-inset-bottom, 0px)); }
