@@ -263,7 +263,8 @@ body.is-playing .scene::before { animation-play-state: running; }
 /* 모래그림: 16:9 그대로 보이게(가장자리를 자르지 않음). 제목 아래 단추로 3D와 바꿈 */
 .scene.sand { aspect-ratio: 16 / 9; max-height: none; max-width: min(520px, 56vh); background: #f3d9a2; }
 .scene.sand::before, .scene.sand::after { display: none; }
-.scene.sand .say { translate: none; }
+.scene.sand .say { translate: none; background: #ffeac8; }
+.scene.sand .say::after { border-top-color: #ffeac8; }
 .scene .sandcv { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity 0.3s; }
 .scene.sand-ready .sandcv { opacity: 1; }
 .page.cover-page .scene.sand { flex: none; width: min(720px, 100%, calc(max(130px, min(46vh, 100vh - 500px)) * 16 / 9)); max-width: none; height: auto; max-height: none; aspect-ratio: 16 / 9; margin-inline: auto; }
@@ -386,6 +387,20 @@ body.is-playing .th-sub b { display: none; }
   /* 듣는 동안은 두 줄까지만. 긴 문장은 읽는 줄을 따라 두 줄씩 넘어감(app.js followSub) */
   body.is-playing #thSubText { display: block; max-height: calc(1.34em * 2); overflow: hidden; }
 }
+/* 모래그림의 전체 화면: 바탕은 그림의 땅과 이어지는 어두운 모래, 글씨는 모래를 긁어낸 듯한 크림색 */
+.theater.sandy { background: #2b190e var(--tile, none); background-size: 256px; color: #ffe6bd; }
+.theater.sandy::before { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 70% 62% at 50% 40%, rgba(255, 190, 104, 0.17), transparent 72%), linear-gradient(transparent 70%, rgba(0, 0, 0, 0.28)); }
+.theater.sandy .th-stage, .theater.sandy .th-sub { position: relative; }
+.theater.sandy .scene.sand { background: none; -webkit-mask-image: linear-gradient(90deg, transparent, #000 1.6%, #000 98.4%, transparent); mask-image: linear-gradient(90deg, transparent, #000 1.6%, #000 98.4%, transparent); }
+.theater.sandy .th-sub { font-family: var(--font-title); font-weight: 400; letter-spacing: 0.01em; text-shadow: 0 1px 0 rgba(0, 0, 0, 0.55), 0 0 14px rgba(255, 196, 112, 0.22); }
+.theater.sandy #thSubText::highlight(rl-word) { color: #ffb743; }
+.theater.sandy .th-quiz li { background: rgba(255, 206, 140, 0.13); font-family: var(--font-title); }
+.theater.sandy .th-quiz li::before { background: #ffe6bd; color: #2b190e; }
+.theater.sandy .th-quiz li.cur { background: rgba(255, 183, 67, 0.25); border-color: #ffb743; }
+.theater.sandy .th-quiz li.right { background: #ffbf57; color: #2b190e; font-weight: 400; }
+.theater.sandy .th-quiz li.right::before { background: #2b190e; color: #ffbf57; }
+.theater.sandy .thq-q small, .theater.sandy .th-quiz.think .thq-q { color: #ffb743; }
+.theater-on:has(.theater.sandy) .transport { --sheet: rgba(38, 22, 13, 0.88); --line: rgba(255, 214, 150, 0.2); --ink: #ffe6bd; --ink-soft: #d9bd92; }
 /* 문제: 그림을 어둡게 하고 문제와 보기 넷을 한꺼번에 크게 */
 .theater.quiz-on .th-stage { opacity: 0.22; }
 .theater.quiz-on .th-sub { visibility: hidden; }
