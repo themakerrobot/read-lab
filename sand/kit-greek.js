@@ -23,6 +23,8 @@
 //   owl(크기, x, y) 아테나의 부엉이(앞모습, 발끝이 원점, 높이 84) · bloom(x, y, 반지름, 색) 다섯 잎 꽃
 //   key(y, x0, x1, 크기) 그리스 도자기의 네모 물결 띠(흰 선이라 짙은 바탕 위에)
 // ■ 그리기 도우미  line(길, 굵기, 색) 굵은 선 · dot(x, y, r, 색) 점 · ink(길, 테두리) 흰 테두리를 두른 짙은 덩어리 · who·bust·back·hand·spot·cast 는 kit-look 것 그대로
+//   맨살(살빛 SKIN 을 따라 저절로 바뀜): limbs(길, 테두리까지 굵기, 살 굵기) 맨팔 · skin(길, 테두리) 손·얼굴 덩어리 · fist(x, y, r) 둥근 주먹 · crease(길, 굵기) 손금·손가락 선
+//     손수 그리는 맨팔·맨손은 line·ink 가 아니라 이것으로 그려야 얼굴 색과 맞음
 import look from './kit-look.js';
 
 export default (k) => {
@@ -31,9 +33,15 @@ export default (k) => {
   const line = (d, w = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${w}" ${x}`);
   const dot = (x, y, r, c = K, x2 = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${x2}/>`;
   const ink = (d, w = 3) => P(d, `fill="${K}" stroke="${L}" stroke-width="${w}"`);
+  // 살빛에 맞춘 맨팔·맨손(화면 가득한 얼굴 곁에 손수 그릴 때). kit-look 의 SKIN 이 밝으면 저절로 밝은 살에 짙은 테두리
+  const lit = hand({ pose: 'fist' }) === hand({ pose: 'fist', skin: 'light' }), [SK, SL] = lit ? [L, K] : [K, L];
+  const limbs = (d, w1, w2, d2 = d) => line(d, w1, SL) + line(d2, w2, SK);
+  const skin = (d, w = 5) => P(d, `fill="${SK}" stroke="${SL}" stroke-width="${w}"`);
+  const fist = (x, y, r, w = 5) => dot(x, y, r, SK, `stroke="${SL}" stroke-width="${w}"`);
+  const crease = (d, w = 5) => line(d, w, SL);
   // 사람 + 머리에 얹는 그림(머리 가운데가 원점). f({ big: true }) 면 화면 가득 얼굴
   const make = (base, art = '') => (o = {}) => {
-    const p = { ...base, ...o };
+    const p = { ...Object.fromEntries(Object.entries(base).filter(([n]) => !(n in o))), ...o }; // 덮어쓴 눈·입이 mood 뒤에 오게(그래야 mood 를 이김)
     if (p.big) return `<g>${bust(p)}<g transform="scale(${p.zoom || 1}) translate(6,-300) scale(7.8) rotate(${p.hd || 0})">${art}</g></g>`;
     const q = spot(p), z = (q.tall + q.head[1]) / 27;
     return `<g>${who(p)}<g transform="translate(${q.head}) scale(${z.toFixed(2)}) rotate(${(p.hd || 0) + (p.lean || 0) * 0.38})">${art}</g></g>`;
@@ -70,7 +78,7 @@ export default (k) => {
   const cronus = make({ body: 'giant', girth: 1.18, face: 'lantern', hair: 'long', beard: 'fork', brow: 'one', wear: 'himation', pattern: 'zigzag', on: 'low' }, ink('M-25,-10 L-34,-46 L-18,-32 L-12,-60 L0,-36 L14,-60 L18,-32 L34,-46 L25,-9 C10,-17 -10,-18 -25,-10Z', 2.2));
   const rhea = make({ body: 'norm', face: 'gentle', hair: 'long', hat: 'veil', eyes: 'lash', wear: 'peplos', pattern: 'diamond', on: 'low' });
   return {
-    who, bust, back, hand, spot, cast, make, line, dot, ink, key,
+    who, bust, back, hand, spot, cast, make, line, dot, ink, key, limbs, skin, fist, crease,
     zeus, poseidon, hades, athena, hermes, apollo, demeter, persephone, eros,
     prometheus, epimetheus, pandora, heracles, cronus, rhea,
     trident, caduceus, bolt, petasos, erosWing, owl, bloom,
