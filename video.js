@@ -1,4 +1,4 @@
-// 영상(MP4) 만들기: 지금 연 이야기를 3D 장면 그대로(걷기·말할 때 들썩임·카메라 다가감) 자막·이름 말풍선·날씨와 함께
+// 영상(MP4) 만들기: 지금 연 이야기를 보고 있는 그림(모래그림 또는 3D: 걷기·말할 때 들썩임·카메라 다가감) 그대로 자막·이름 말풍선·날씨와 함께
 // 그리고, AI 목소리와 효과음을 섞어 이 기기 안에서 MP4로 만듦(서버로 보내지 않음).
 // - 그림: scene3d 를 1/24초씩 넘기며 1280×720 으로 그림 → 자막 등을 덧그림 → WebCodecs VideoEncoder(H.264, 안 되면 VP9·AV1)
 // - 소리: 문장 소리를 OfflineAudioContext 에 차례로 놓고(나이 음높이는 재생 속도로) 효과음을 그 낱말 자리에 더함,
@@ -150,7 +150,7 @@ function wrapWords(g, words, maxW) {
 /**
  * o: {
  *   title, sub(출처·지은이), lines: [{ text, title, name, color, fig, weather, tod, sfx:{name,frac}|null, gapMs, rate }],
- *   synth(i) → Promise<Float32Array>, srcRate, scene(scene3d), stars, reduce, makeSfx(getCtx)|null,
+ *   synth(i) → Promise<Float32Array>, srcRate, scene(scene3d 또는 sand), stars, reduce, makeSfx(getCtx)|null,
  *   onProgress(kind, n, total), isCancelled()
  * } → Promise<Blob>
  */
@@ -200,7 +200,7 @@ export async function makeVideo(o) {
   if (o.makeSfx) {
     try {
       const fx = o.makeSfx(() => oc);
-      plan.forEach((p, i) => { const s = L[i].sfx; if (s) fx.play(s.name, p.t0 + (p.s0 + s.frac * (p.s1 - p.s0)) / L[i].rate); });
+      plan.forEach((p, i) => { const s = L[i].sfx; if (s) fx.play(s.name, p.t0 + (p.s0 + s.frac * (p.s1 - p.s0)) / L[i].rate); if (L[i].sand) fx.play(L[i].sand, i ? p.t0 - 0.9 : 0.05); });
     } catch (e) { console.warn('[video] 효과음을 넣지 못했습니다', e); }
   }
   if (o.makeBgm) {
@@ -267,7 +267,9 @@ export async function makeVideo(o) {
         if (f === talkFig) { f.classList.add('talk'); f.style.setProperty('--amp', amp.toFixed(3)); }
         else { f.classList.remove('talk'); f.style.removeProperty('--amp'); }
       }
-      const pos = o.scene.step(base + tt * 1000) || [];
+      // 모래그림은 장면이 바뀌는 문장보다 조금 먼저 쓸기 시작하고, 새 그림을 올릴 때까지 기다림
+      const pi = li + 1 < L.length && L[li + 1].sand && tt >= plan[li + 1].t0 - 0.9 ? li + 1 : li;
+      const pos = (await o.scene.step(base + tt * 1000, pi)) || [];
       g.globalCompositeOperation = 'source-over';
       g.drawImage(gl, 0, 0, W, H);
       // 때: 밤·저녁 덧칠(앱의 CSS와 같은 색, 곱하기). 갑자기 어두워지지 않게 서서히
@@ -287,7 +289,7 @@ export async function makeVideo(o) {
       if (o.stars) weather(g, 'stars', tt);
       if (l.weather && !o.reduce) weather(g, l.weather, tt);
       // 이름 말풍선: 말하는 인물 머리 위
-      const fp = talkFig && pos.find((q) => q.el === talkFig);
+      const fp = talkFig ? pos.find((q) => q.el === talkFig) : speaking && l.who && pos.find((q) => q.name === l.who);
       if (fp && l.name) {
         g.font = `34px ${FONT_T}`;
         const tw = g.measureText(l.name).width, bw = tw + 36, bh = 52;

@@ -1,0 +1,44 @@
+// 모래그림 장면 검사: node tools/check-sand.mjs
+// - 장면마다 한국어·영어 시작 줄이 차례대로이고 본문 범위 안인지, 단계 수가 같은지
+// - 그림 조각에 undefined·NaN 이 없고 XML 짝이 맞는지, 말풍선 이름이 등장인물 표에 있는지
+import { INDEX } from '../stories/index.js';
+import { SAND } from '../sand/list.js';
+import { createKit } from '../sand/kit.js';
+
+let bad = 0;
+const fail = (id, msg) => { bad++; console.log(`${id}: ${msg}`); };
+for (const id of SAND) {
+  const meta = INDEX.find((s) => s.id === id);
+  if (!meta) { fail(id, '색인에 없는 이야기'); continue; }
+  const ko = (await import(`../stories/${meta.f}`)).default.find((s) => s.id === id);
+  const en = meta.en ? (await import(`../stories/${meta.en.f}`)).default[id] : null;
+  const kit = createKit();
+  let scenes;
+  try { scenes = (await import(`../sand/${id}.js`)).default(kit); } catch (e) { fail(id, e.message); continue; }
+  for (const [lang, st] of [['ko', ko], ['en', en]]) {
+    if (!st) continue;
+    let prev = 0;
+    if (scenes.find((s) => s[lang].length)?.[lang][0] !== 0) fail(id, `${lang}: 첫 장면이 0번 줄에서 시작하지 않음`);
+    for (const [k, s] of scenes.entries()) for (const n of s[lang]) {
+      if (n < prev || n >= st.lines.length) fail(id, `${lang} 장면 ${k + 1}: 줄 번호 ${n}`);
+      prev = n;
+    }
+  }
+  const names = new Set(Object.keys(ko.cast));
+  for (const [k, s] of scenes.entries()) {
+    if (s.en.length && s.en.length !== s.ko.length) fail(id, `장면 ${k + 1}: 한·영 단계 수가 다름`);
+    s.ko.forEach((line, step) => {
+      Object.assign(kit.at, { line, step, names: {} });
+      const d = s.draw();
+      if (/undefined|NaN/.test(d)) fail(id, `장면 ${k + 1}-${step + 1}: 빠진 값`);
+      const stack = [];
+      for (const [, close, tag, self] of d.matchAll(/<(\/?)([a-z]+)[^>]*?(\/?)>/gi)) {
+        if (close) { if (stack.pop() !== tag) { fail(id, `장면 ${k + 1}-${step + 1}: </${tag}> 짝이 안 맞음`); break; } } else if (!self) stack.push(tag);
+      }
+      if (stack.length) fail(id, `장면 ${k + 1}-${step + 1}: <${stack.at(-1)}> 가 닫히지 않음`);
+      for (const n of Object.keys(kit.at.names)) if (!names.has(n)) fail(id, `장면 ${k + 1}: 등장인물 표에 없는 이름 ${n}`);
+    });
+  }
+}
+console.log(bad ? `문제 ${bad}개` : `모래그림 ${SAND.size}편 통과`);
+process.exitCode = bad ? 1 : 0;

@@ -197,10 +197,13 @@
             <p id="storySource" class="source"></p>
             <h2 id="storyTitle" class="title"></h2>
             <p id="castLegend" class="legend" aria-label="등장인물" data-i18n-aria="cast"></p>
+            <div class="head-tools">
             <details id="voices" class="voices">
               <summary data-i18n="voices">목소리 바꾸기</summary>
               <div id="castList" class="cast-list"></div>
             </details>
+            <button type="button" id="artBtn" class="art-btn" hidden>3D로 보기</button>
+            </div>
           </div>
         </header>
 
@@ -279,6 +282,10 @@
       <div id="setLangRow" class="set-row">
         <span class="set-name" data-i18n="langName">언어</span>
         <div class="age-tabs lang-tabs" role="group" aria-label="언어" data-i18n-aria="langName"><button type="button" data-setlang="ko" lang="ko">한국어</button><button type="button" data-setlang="en" lang="en">English</button></div>
+      </div>
+      <div class="set-row">
+        <span class="set-name"><span data-i18n="artPick">그림</span><small data-i18n="artNote">모래그림이 아직 없는 이야기는 3D로 보여요.</small></span>
+        <div id="setArt" class="age-tabs lang-tabs" role="group" aria-label="그림" data-i18n-aria="artPick"><button data-art="sand" data-i18n="artSand" aria-pressed="true">모래</button><button data-art="3d" aria-pressed="false">3D</button></div>
       </div>
       <div id="set3dRow" class="set-row">
         <span class="set-name"><span data-i18n="scene3d">3D 장면</span><small data-i18n="scene3dNote">끄면 그림으로 보여요. 기기가 뜨거울 때 끄세요.</small></span>

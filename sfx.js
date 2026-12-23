@@ -116,6 +116,10 @@ export function createSFX(getCtx) {
 
   // ---- 효과음 ----
   const FX = {
+    // 모래그림: 솔솔 뿌리기(pour), 쓱 쓸기(sweep), 손가락으로 사르륵 그리기(trace)
+    pour(t, b) { for (let k = 0; k < 7; k++) burst(t + k * 0.12 + rnd(0, 0.05), 0.12, b, 0.1, { type: 'highpass', f: rnd(4200, 6500), attack: 0.03 }); },
+    sweep(t, b) { for (const [d, len, p] of [[0, 0.75, 0.3], [0.7, 0.8, 0.26], [1.5, 0.7, 0.18]]) burst(t + d, len, b, p, { f: 2300, f1: 4600, q: 0.7, attack: 0.18 }); },
+    trace(t, b) { for (let k = 0; k < 8; k++) burst(t + k * 0.5, 0.42, b, 0.17, { f: k % 2 ? 3800 : 2600, f1: k % 2 ? 2600 : 3800, q: 0.9, attack: 0.1 }); },
     knock(t, b) { for (let k = 0; k < 2; k++) { const tt = t + k * 0.2; burst(tt, 0.06, b, 0.9, { f: 900, q: 3 }); tone('sine', 190, 120, tt, 0.08, b, 0.7); } },
     thud(t, b) { tone('sine', 95, 42, t, 0.38, b, 1); burst(t, 0.12, b, 0.5, { type: 'lowpass', f: 400 }); },
     crash(t, b) {

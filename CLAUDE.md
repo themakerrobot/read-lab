@@ -30,6 +30,7 @@
 | 배경음악 `bgm.js` | Pages | 음원 파일 없음. Web Audio로 직접 연주(약 15KB 코드) |
 | 효과음·자연 소리 `sfx.js` | Pages | 음원 파일 없음. Web Audio로 직접 합성(약 13KB 코드) |
 | three.js 0.187.0 (3D 장면) | jsDelivr 먼저 → 실패 시 `vendor/three/` | 약 2.1MB. 이야기를 처음 열 때 받음(3D를 끄면 안 받음) |
+| 모래그림 `sand.js`, `sand/kit.js`, `sand/<id>.js` | Pages | 약 40KB + 연 이야기의 장면 5~10KB. 그림 파일 없음 |
 | 영상(MP4) 저장 `video.js`, `vendor/mp4-muxer/` | Pages | 약 20KB + 32KB. 상단 "영상 저장" 단추를 누를 때만 받음. 만든 영상은 기기에 내려받기(서버로 안 보냄) |
 | 3D 배경 `scene3d-worlds.js` | Pages | 약 80KB 코드. 이야기를 처음 열 때 받음(3D를 끄면 안 받음) |
 | onnxruntime-web 1.22.0 | jsDelivr 먼저 → 실패 시 `vendor/ort/` | wasm 약 21.9MB. 서비스 워커가 기기에 보관 |
@@ -51,6 +52,7 @@
 - `app.js` 실감 효과: 말하는 인물 이모지가 목소리 크기만큼 들썩이고 이름 말풍선, 읽는 낱말 밝히기(CSS Custom Highlight), 문장 따라 날씨(비·눈·낙엽·꽃잎·반딧불이)와 때(밤·저녁 덧칠), 깊이감(배경·인물 시차, 발밑 그림자, 비네팅), 말투(외침·속삭임), 극장 모드, 아주 넓은 가로 화면(책 칸 1050px 이상)과 낮은 가로 화면(휴대폰 가로)은 펼친 책, 재생 중 그림 천천히 움직이기
 - `art/bg/` — 배경 그림 SVG(`<bg>-01~10`). 책(연재는 연재 전체)과 배경으로 시작 그림을 정하고 쪽마다 다음 그림으로 넘어감(같은 책·같은 쪽이면 언제나 같은 그림). 그림마다 지역 표시(`app.js` `ART_TAGS`: k 한국·동아시아, w 서양, n 어디나)가 있고, 이야기 지역(`EAST_SRC`, `KR_RE`, `EA_RE`)에 맞는 그림만 씀
 - `art/emoji/` — 그림 장면의 인물 3D 그림(`<코드포인트, FE0F 뺌>.webp`). 출처·라이선스는 `art/emoji/LICENSE.md`. 그림이 없는 이모지는 글자 이모지로 나옴
+- `sand.js`, `sand/` — 모래그림(장면을 그려 둔 이야기에서 기본, 제목 아래 단추나 설정 창에서 3D와 바꿈). `sand/kit.js` 부품으로 `sand/<id>.js`가 장면을 만들고 `sand/list.js`에 id를 넣음. 이야기 본문 줄이 바뀌면 장면의 `ko`·`en` 줄 번호도 맞추고 `node tools/check-sand.mjs`
 - `scene3d.js` — 3D 장면(설정 창의 "3D 장면", 기본 켬, WebGL이 없으면 2D). 배경을 코드로 실시간 생성(모델 파일 없음), 인물 3D 그림을 윤곽대로 부풀린 입체로 세우고 머리만 있는 그림(👦👵, 🦊🐻🐸)에는 몸통·팔·다리, 상반신 그림(👨‍🌾🤴)에는 허리·다리를 코드로 붙여(옷·털 색은 그림에서 뽑음, 🐯🐰처럼 온몸 그림이 있으면 그것으로 바꿈) 걸을 때 팔다리를 흔들고 말할 때 손짓하게 함. 인물을 앞줄·뒷줄·가장 뒤에 원근 있게 세워 자기 자리 둘레를 걸어 다니게 함, 등장인물 표(`cast`)의 인물도 말 많은 차례로 세움(이름을 `FIGURES`로 찾고, 못 찾으면 목소리 성별·나이로 사람 얼굴, 물건·식물 이름은 뺌. 이야기에 `cast`의 `e`가 있으면 그 이모지가 먼저, 빈 글자면 세우지 않음), 배경마다 나비·새·오리·물고기·닭·부엉이 같은 생물(`CRITTERS`)
 - `scene3d-worlds.js` — 3D 배경 9종(들판·숲·하늘·강·집 안·마을·궁궐·밤·도시)을 코드로 만듦. 집 안·마을·궁궐은 이야기 지역(`regionOf`)이 한국이면 한옥·초가·전각, 아니면 서양식. 동아시아 숲은 반쯤 대나무 숲. 세계 도시 탐방은 `app.js` `worldOf`가 도시(시장·거리·광장·강변·밤거리)로 바꿈(집 안·들판·숲, 동아시아 궁궐, 성(🏰) 이야기는 그대로)
 - `video.js` — 영상(MP4) 저장(상단 "영상 저장" 단추, WebCodecs가 있는 브라우저만 보임, 3D 장면이 켜져 있어야 함). 문장마다 목소리를 합성하고, `scene3d.js`를 1/24초씩 넘기며(`record`·`step`·`stopRecord`) 1280×720으로 그려 걷기·들썩임·카메라 움직임을 그대로 담음. 자막(읽는 낱말 노랗게)·이름 말풍선·날씨·밤저녁 덧칠을 canvas에 덧그리고, 효과음은 `createSFX`를 OfflineAudioContext로 만들어 섞음. H.264(안 되면 VP9·AV1) + AAC(안 되면 Opus), `mp4-muxer` 5.2.1(MIT, `vendor/mp4-muxer/`)로 묶음. 배경음악은 앱 설정과 상관없이 넣음(`createBGM`의 `offline`: 처음에 끝까지 한꺼번에 예약, 목소리 나올 때 줄임). 배경 자연 소리는 넣지 않음
@@ -66,7 +68,7 @@
 
 - 이야기 추가: `stories/<파일>.js` 작성 → `stories/files.js`에 등록 → `node tools/build-index.mjs` → `node tools/check-stories.mjs`(색인 최신 여부까지 확인). 새 이모지를 쓰면 검사에서 "인물 3D 그림 없음" 경고가 나오니 `npm pack @lobehub/fluent-emoji-3d`로 받아 풀고 `node tools/build-emoji.mjs package/assets`. 영어 원고는 `node tools/check-en.mjs`.
 - 로컬 확인: 저장소 루트에서 `python3 -m http.server 8000` → http://localhost:8000
-- 기기 저장 키(`localStorage`)는 이름을 바꾸지 않습니다: `story-player:*`(`app.js`, 배경음악 켜기는 `story-player:bgm`, 효과음 끄기는 `story-player:sfx`, 3D 장면 끄기는 `story-player:3d`, 저장한 목록들은 `story-player:lists`, 지금 고른 목록의 옛 형식 사본은 `story-player:playlist`, 끝까지 들은 이야기는 `story-player:done`, 즐겨찾기는 `story-player:fav`, 최근 들은 이야기는 `story-player:recent`, 골라 보기·순서는 `story-player:view`. 목록·들음·즐겨찾기·최근·이어 듣기는 모드마다 `:teen`, `:en`, `:en:teen`이 붙음), `story-play:engine`(`tts-client.js`). 옛 이름이지만, 바꾸면 사용자의 이어 읽기·설정·직접 만든 이야기가 초기화됩니다.
+- 기기 저장 키(`localStorage`)는 이름을 바꾸지 않습니다: `story-player:*`(`app.js`, 배경음악 켜기는 `story-player:bgm`, 효과음 끄기는 `story-player:sfx`, 3D 장면 끄기는 `story-player:3d`, 그림 고르기(모래·3D)는 `story-player:art`, 저장한 목록들은 `story-player:lists`, 지금 고른 목록의 옛 형식 사본은 `story-player:playlist`, 끝까지 들은 이야기는 `story-player:done`, 즐겨찾기는 `story-player:fav`, 최근 들은 이야기는 `story-player:recent`, 골라 보기·순서는 `story-player:view`. 목록·들음·즐겨찾기·최근·이어 듣기는 모드마다 `:teen`, `:en`, `:en:teen`이 붙음), `story-play:engine`(`tts-client.js`). 옛 이름이지만, 바꾸면 사용자의 이어 읽기·설정·직접 만든 이야기가 초기화됩니다.
 - 커밋 메시지는 바꾼 기능의 카테고리만 짧게 씁니다(예: "이름 변경", "이야기 추가"). 작업 대화 내용이나 세션 링크는 커밋, 주석, 문서 어디에도 넣지 않습니다.
 - 답변은 한국어 존댓말로 합니다. 결론을 먼저 쓰고, 부품·라이브러리 이름은 영문 그대로 씁니다.
 

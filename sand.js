@@ -4,7 +4,7 @@
 import { SAND } from './sand/list.js';
 
 const W = 1200, H = 675;
-const POUR = 1100, SWEEP = 2600; // 같은 장면에서 다시 뿌리기 / 장면을 쓸고 새로 그리기(ms)
+const POUR = 1100, SWEEP = 2600, TRACE = 4200; // 같은 장면에서 다시 뿌리기 / 장면을 쓸고 새로 그리기 / 첫 장면을 훑어 가며 그리기(ms)
 const TONE = { dusk: [0.13, 0.36], late: [0.17, 0.44], night: [0.24, 0.6], day: [0.03, 0.22], dawn: [0.03, 0.26], winter: [0.2, 0.42] };
 
 const VS = 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
@@ -19,10 +19,13 @@ void main(){vec2 u=gl_FragCoord.xy/res;u.y=1.-u.y;vec2 q=u*vec2(16.,9.);
 vec2 w=(vec2(n(q*3.),n(q*3.+31.))-.5)*.0052+(vec2(n(q*11.),n(q*11.+7.))-.5)*.0026;
 vec2 a=den(A,u+w),b=den(B,u+w);float m=1.,ridge=0.;
 float g=h(floor(gl_FragCoord.xy/cell)+.5),g2=h(floor(gl_FragCoord.xy/(cell*2.2))+9.);
-if(t<1.){if(mode>.5){
+if(t<1.){if(mode>1.5){
+float cx=u.x*8.+(n(q*1.1)-.5)*.9,row=floor(cx),up=mod(row,2.);float f=(row+(up>.5?1.-u.y:u.y))/8.;float e=t*1.12-.05;m=smoothstep(f-.02,f+.03,e+(g-.5)*.035);ridge=.5*exp(-pow((f-e)/.02,2.))*(.4+.6*n(q*9.));}
+else if(mode>.5){
 float f=dot(u-.5,dir)+.5+(fbm(q*.55)-.5)*.42+.09*sin(dot(q,vec2(-dir.y,dir.x))*.9);float e=t*1.5-.25;m=smoothstep(f-.05,f+.05,e+(g-.5)*.06);
 float band=exp(-pow((f-e-.05)/.075,2.));float st=n(vec2(dot(q,dir)*1.2,dot(q,vec2(-dir.y,dir.x))*7.+fbm(q)*2.));ridge=band*(.35+.75*st);float tr=smoothstep(.36,0.,e-f)*step(f,e);m*=1.-tr*.5*st;}
-else{float k=fbm(q*1.3)*.45+g*.55;m=smoothstep(k-.12,k+.12,t*1.24-.12);}}
+else{float k=fbm(q*1.3)*.45+g*.55;m=smoothstep(k-.12,k+.12,t*1.24-.12);}
+float col=floor(u.x*620.),fy=u.y*1.4-t*(1.3+h(vec2(col,3.))*1.4)+h(vec2(col,7.))*9.;ridge+=step(.972,h(vec2(col,floor(fy*190.))))*.5*sin(3.14159*min(1.,t*1.05));}
 vec2 d2=mix(a,b,m);float d=clamp(d2.x+ridge,0.,1.);
 float sw=fbm(vec2(q.x*.5+fbm(q*.35)*2.6,q.y*2.4));d+=(1.-d)*(.17*smoothstep(.42,.72,sw)+.03);d-=d*.1*smoothstep(.5,.75,fbm(q*2.4));
 float k=.12+.95*sqrt(max(d*(1.-d),0.));float c=clamp(d+(g-.5)*k+(g2-.5)*k*.55,0.,1.);c=smoothstep(.04,.93,c);
@@ -146,6 +149,12 @@ export function createSand() {
     gl.uniform2f(U.dir, anim.dir[0], anim.dir[1]);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
   }
+  // 앞 그림을 빈 모래판으로
+  function blank() {
+    gl.activeTexture(gl.TEXTURE0);
+    gl.bindTexture(gl.TEXTURE_2D, tex[1 - on]);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array([225, 225, 225, 255]));
+  }
   const at = (ms) => Math.max(0, Math.min(1, (ms - anim.t0) / anim.dur));
   function tick() {
     raf = 0;
@@ -165,6 +174,7 @@ export function createSand() {
     catch (e) { console.warn('모래 장면을 그리지 못했습니다', e); return; }
     if (my !== job || cur !== c) return;
     const fresh = c.key == null;
+    const trace = fresh && !snap;
     const sweep = !fresh && pic.key !== c.key;
     c.names = pic.names;
     c.key = pic.key;
@@ -174,7 +184,9 @@ export function createSand() {
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, pic.cv);
     c.turn = (c.turn || 0) + (sweep ? 1 : 0);
     const a = [0.35, 2.8, 0.05, 3.5][c.turn % 4]; // 쓸어 가는 방향
-    anim = { t0: now ?? performance.now(), dur: snap || c.src.calm?.() ? 1 : sweep ? SWEEP : POUR, mode: sweep ? 1 : 0, dir: [Math.cos(a), Math.sin(a)] };
+    anim = { t0: now ?? performance.now(), dur: snap || c.src.calm?.() ? 1 : trace ? TRACE : sweep ? SWEEP : POUR, mode: trace ? 2 : sweep ? 1 : 0, dir: [Math.cos(a), Math.sin(a)] };
+    if (trace) blank();
+    if (!snap) c.src.sound?.(trace ? 'trace' : sweep ? 'sweep' : 'pour');
     if (c.rec) return;
     c.host.classList.add('sand-ready');
     if (!raf) raf = requestAnimationFrame(tick);
@@ -184,7 +196,7 @@ export function createSand() {
     available: () => init(),
     drawn: (id) => SAND.has(id),
     get active() { return !!cur; },
-    // host: #scene, src: { id, lang('ko'|'en'), last(마지막 본문 줄), state(문장 번호)→{ line }, calm() }
+    // host: #scene, src: { id, lang('ko'|'en'), last(마지막 본문 줄), state(문장 번호)→{ line }, calm(), sound(방식) }
     mount(host, src) {
       api.unmount();
       if (!SAND.has(src.id) || !init()) return false;
@@ -206,7 +218,11 @@ export function createSand() {
       cur = null;
     },
     // 지금 문장: { line(본문 줄 번호) }
-    show(st) { if (cur && !cur.rec && !same(cur.st, st)) show(st, cur.key == null); },
+    show(st) { if (cur && !cur.rec && !same(cur.st, st)) show(st, false); },
+    // 첫 장면부터 다시 그림(표지를 열 때)
+    redraw() { if (cur?.st && !cur.rec) { cur.key = null; show(cur.st, false); } },
+    // 본문 줄마다 새로 그리는 방식: 'sweep'(장면이 바뀜) 또는 null
+    kind(line) { return cur?.src.scenes?.some((s, k) => k && s[cur.src.lang][0] === line) ? 'sweep' : null; },
     // 말풍선 자리(0~1): [x, 머리 위 y]
     spot: (name) => cur?.names[name] || null,
 
@@ -225,7 +241,7 @@ export function createSand() {
     async step(ms, i) {
       if (!cur?.rec) return null;
       const st = cur.src.state(i);
-      if (!same(cur.st, st)) await show(st, cur.key == null, ms);
+      if (!same(cur.st, st)) await show(st, false, ms);
       draw(at(ms));
       return Object.entries(cur.names).map(([name, [x, y]]) => ({ name, x, top: 1 - y }));
     },

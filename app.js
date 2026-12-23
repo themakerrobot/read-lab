@@ -3,6 +3,7 @@ import { INDEX } from './stories/index.js';
 import { createBGM } from './bgm.js';
 import { createSFX, sfxOf } from './sfx.js';
 import { createScene3D } from './scene3d.js';
+import { createSand } from './sand.js';
 import { videoSupported, makeVideo } from './video.js';
 const HAS_EN = INDEX.some((s) => s.en);
 // 청소년 영어 원고가 하나라도 있으면 영문 모드에서도 어린이/청소년을 고를 수 있음
@@ -46,6 +47,7 @@ const LANG_KEY = 'story-player:lang'; // 'ko' | 'en' (영문 모드: 영어 학�
 const BGM_KEY = 'story-player:bgm'; // '1' = 배경음악 켬(기본 꺼짐)
 const SFX_KEY = 'story-player:sfx'; // '0' = 효과음·자연 소리 끔(기본 켬)
 const S3D_KEY = 'story-player:3d'; // '0' = 3D 장면 끔(기본 켬)
+const ART_KEY = 'story-player:art'; // 모래그림이 있는 이야기의 그림: 'sand'(기본) | '3d'
 // 전체 빠르기: 인물마다 정한 빠르기에 곱함(아이가 따라오기 쉽게 조금 천천히)
 const BASE_SPEED = 0.93;
 // 영문 모드는 영어를 처음 배우는 아이용이라 한 번 더 천천히
@@ -78,6 +80,7 @@ const LOOKAHEAD = 4; // 이야기를 고르면 첫 문장 + LOOKAHEAD 문장을 
 // 화면을 끄면 휴대폰이 계산을 거의 멈추는데(S24+ 확인), 그때까지 쌓아 둔 문장은 끝까지 들려줄 수 있음.
 const NARRATION_PER_PARA = 3; // 해설 문장을 한 문단에 몇 개까지 이어 붙일지
 const GAP_MS = 500; // 문장 사이 쉼
+const SAND_LEAD_MS = 900; // 모래 장면이 바뀔 때: 모래를 먼저 쓸고 나서 읽음(그동안 목소리를 만듦)
 const THINK_MS = 7000; // 질문 뒤 아이가 생각할 시간
 const STANZA_MS = 600; // 시에서 연이 바뀔 때 더 쉬는 시간
 const PARA_MS = 300; // 원문 산문에서 문단이 바뀔 때 더 쉬는 시간
@@ -88,7 +91,7 @@ const DEFAULT_OUTRO_EN = ['Did you like the story?', 'What part did you like bes
 // 화면 글자. 영문 모드에서는 모두 영어로(index.html 의 data-i18n* 속성 + 아래 t()).
 const UI = {
   ko: {
-    shelf: '이야기 목록', kids: '어린이', teens: '청소년', app: 'Read Lab', toCover: '처음 표지로', theater: '극장 모드', theaterExit: '극장 모드 끝내기', video: '영상(MP4)으로 저장', videoShort: '영상 저장', videoVoice: (n, m) => `목소리 만드는 중 ${n}/${m}`, videoSound: '소리 섞는 중', videoFrames: (p) => `영상 만드는 중 ${p}%`, videoCancel: '그만두기', videoDone: '영상을 저장했어요', videoNeed: '이야기를 열고 AI 목소리가 준비되면 만들 수 있어요', videoNeed3d: '3D 장면이 켜져 있어야 영상을 만들 수 있어요', videoFail: (m) => `영상을 만들지 못했어요 (${m})`, videoNote: '한 번 만들어 두면 볼 때는 목소리 합성이 없어요. 화면을 켜 둔 채 기다려 주세요.', scene3d: '3D 장면', scene3dNote: '끄면 그림으로 보여요. 기기가 뜨거울 때 끄세요.', ai: 'AI 목소리', aiTitle: '안내 보기', aiCover: '목소리는 AI가 만들어요',
+    shelf: '이야기 목록', kids: '어린이', teens: '청소년', app: 'Read Lab', toCover: '처음 표지로', theater: '극장 모드', theaterExit: '극장 모드 끝내기', video: '영상(MP4)으로 저장', videoShort: '영상 저장', videoVoice: (n, m) => `목소리 만드는 중 ${n}/${m}`, videoSound: '소리 섞는 중', videoFrames: (p) => `영상 만드는 중 ${p}%`, videoCancel: '그만두기', videoDone: '영상을 저장했어요', videoNeed: '이야기를 열고 AI 목소리가 준비되면 만들 수 있어요', videoNeed3d: '모래그림이나 3D 장면이 켜져 있어야 영상을 만들 수 있어요', videoFail: (m) => `영상을 만들지 못했어요 (${m})`, videoNote: '한 번 만들어 두면 볼 때는 목소리 합성이 없어요. 화면을 켜 둔 채 기다려 주세요.', scene3d: '3D 장면', artPick: '그림', artNote: '모래그림이 아직 없는 이야기는 3D로 보여요.', artSand: '모래', to3d: '3D로 보기', toFlat: '그림으로 보기', toSand: '모래그림으로 보기', scene3dNote: '끄면 그림으로 보여요. 기기가 뜨거울 때 끄세요.', ai: 'AI 목소리', aiTitle: '안내 보기', aiCover: '목소리는 AI가 만들어요',
     settings: '설정', langName: '언어', qualityNote: '좋게 할수록 만드는 데 오래 걸려요.', seek: '듣는 위치', srcPick: '이야기 모음 고르기', shelfPick: '모음에서 고르기',
     today: '오늘의 이야기', resumeLabel: '이어 듣기', libSearch: '책 찾기', none: (q) => `‘${q}’ 이야기를 찾지 못했어요.`, noneOther: (a, n) => `${a} 이야기에서 ${n}편 보기`,
     coverLang: 'English', tocPrev: '앞 모음', tocNext: '다음 모음',
@@ -119,7 +122,7 @@ const UI = {
     libMore: (n) => `모두 보기 · ${n}권`, libLess: '접기', libBooks: (n) => `${n}권`, libJump: '모음 바로 가기', bgm: '배경음악', sfx: '효과음·자연 소리',
   },
   en: {
-    shelf: 'Stories', kids: 'Kids', teens: 'Teens', app: 'Read Lab', toCover: 'Back to the cover', theater: 'Theater mode', theaterExit: 'Exit theater mode', video: 'Save as video (MP4)', videoShort: 'Save video', videoVoice: (n, m) => `Making voices ${n}/${m}`, videoSound: 'Mixing sound', videoFrames: (p) => `Making the video ${p}%`, videoCancel: 'Cancel', videoDone: 'Video saved', videoNeed: 'Open a story and wait for the AI voice to be ready', videoNeed3d: 'Turn on the 3D scene to make a video', videoFail: (m) => `Could not make the video (${m})`, videoNote: 'Once saved, watching it needs no voice making. Keep the screen on while it works.', scene3d: '3D scene', scene3dNote: 'Off shows a drawing instead. Turn it off if the device gets hot.', ai: 'AI voice', aiTitle: 'About', aiCover: 'The voices are made by AI',
+    shelf: 'Stories', kids: 'Kids', teens: 'Teens', app: 'Read Lab', toCover: 'Back to the cover', theater: 'Theater mode', theaterExit: 'Exit theater mode', video: 'Save as video (MP4)', videoShort: 'Save video', videoVoice: (n, m) => `Making voices ${n}/${m}`, videoSound: 'Mixing sound', videoFrames: (p) => `Making the video ${p}%`, videoCancel: 'Cancel', videoDone: 'Video saved', videoNeed: 'Open a story and wait for the AI voice to be ready', videoNeed3d: 'Turn on the sand picture or the 3D scene to make a video', videoFail: (m) => `Could not make the video (${m})`, videoNote: 'Once saved, watching it needs no voice making. Keep the screen on while it works.', scene3d: '3D scene', artPick: 'Picture', artNote: 'Stories without a sand picture yet are shown in 3D.', artSand: 'Sand', to3d: 'See it in 3D', toFlat: 'See the drawing', toSand: 'See it in sand', scene3dNote: 'Off shows a drawing instead. Turn it off if the device gets hot.', ai: 'AI voice', aiTitle: 'About', aiCover: 'The voices are made by AI',
     settings: 'Settings', langName: 'Language', qualityNote: 'Better quality takes longer to make.', seek: 'Position', srcPick: 'Choose a collection', shelfPick: 'Choose a collection',
     today: 'Story of the day', resumeLabel: 'Keep listening', libSearch: 'Find a book', none: (q) => `No story found for “${q}”.`, noneOther: (a, n) => `See ${n} in ${a}`,
     coverLang: '한국어', tocPrev: 'Earlier collections', tocNext: 'More collections',
@@ -957,7 +960,11 @@ function bubble(who, fig) {
   b.textContent = nameOf(who);
   b.style.setProperty('--c', colorOf(who) || 'var(--ink)');
   el.scene.append(b);
-  if (fig) {
+  const at = sand.active ? sand.spot(who) : null;
+  if (at) {
+    b.style.left = `${Math.max(8, Math.min(92, at[0] * 100))}%`;
+    b.style.top = `${Math.max(2, at[1] * el.scene.clientHeight - b.offsetHeight - 6)}px`;
+  } else if (fig) {
     fig.classList.add('talk');
     b.style.left = fig.style.left;
     const sr = el.scene.getBoundingClientRect();
@@ -1095,6 +1102,7 @@ function buildWeather() {
 function setWeather(i) {
   if (!story) return;
   const kind = (i >= 0 ? weatherAt[i] : weatherAt.base) || null;
+  if (sandOn()) { sfx.weather(kind); return; } // 날씨와 때는 모래 장면에 그려 둠
   const stars = story.scene?.bg === 'night';
   const tod = !stars && !story.image && i >= 0 ? timeAt[i] || null : null;
   el.scene.classList.toggle('tod-night', tod === 'night');
@@ -1167,7 +1175,7 @@ window.addEventListener('deviceorientation', (e) => {
   depthWake();
 });
 
-/* ---------- 영상(MP4)으로 저장: 3D 장면·자막·목소리를 이 기기 안에서 MP4로 ---------- */
+/* ---------- 영상(MP4)으로 저장: 보고 있는 그림(모래 또는 3D)·자막·목소리를 이 기기 안에서 MP4로 ---------- */
 let making = null;
 $('videoBtn').hidden = !videoSupported();
 $('videoBtn').onclick = () => saveVideo();
@@ -1176,7 +1184,8 @@ const fileName = (s) => s.replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').tr
 async function saveVideo() {
   if (making) return;
   if (!story || !ready) { el.hint.textContent = t('videoNeed'); return; }
-  if (!scene3d.active) { el.hint.textContent = t('videoNeed3d'); return; }
+  const view = sandOn() ? sand : scene3d; // 지금 보는 그림 그대로 저장
+  if (!view.active) { el.hint.textContent = t('videoNeed3d'); return; }
   const title = story.title;
   // PC 크롬·엣지: 누르자마자 저장할 곳을 고름(다 만든 뒤에는 누른 효력이 끝나 창을 못 띄움). 없으면 내려받기로
   let handle = null;
@@ -1209,16 +1218,17 @@ async function saveVideo() {
     }
     return {
       text: shown(l.text), title: !!l.title, name: l.who === NARRATOR || l.title ? '' : nameOf(l.who), color: colorOf(l.who) || '#6b5b45',
-      fig: talk ? figureOf(l.who) : null, weather: weatherAt[i] || null,
-      tod: !story.image && story.scene?.bg !== 'night' ? timeAt[i] || null : null, sfx: fx, rate: ageOf(castOf(l.who)).pitch,
-      gapMs: l.q ? THINK_MS : GAP_MS + (seq[i + 1]?.stanza ? (story.prose ? PARA_MS : STANZA_MS) : 0),
+      who: talk ? l.who : null, sand: view === sand ? (i ? sand.kind(bodyLine(i)) : 'trace') : null,
+      fig: talk && view !== sand ? figureOf(l.who) : null, weather: view === sand ? null : weatherAt[i] || null,
+      tod: view !== sand && !story.image && story.scene?.bg !== 'night' ? timeAt[i] || null : null, sfx: fx, rate: ageOf(castOf(l.who)).pitch,
+      gapMs: l.q ? THINK_MS : GAP_MS + (seq[i + 1]?.stanza ? (story.prose ? PARA_MS : STANZA_MS) : 0) + (view === sand && sand.kind(bodyLine(i + 1)) && seq[i + 1] && !seq[i + 1].ask ? SAND_LEAD_MS : 0),
     };
   });
   try {
     const blob = await makeVideo({
       title, sub: authorOf(story) ? `${srcLabel(story.source)} · ${authorOf(story)}` : srcLabel(story.source),
-      lines, synth: (i) => audioFor(i), srcRate: tts.sampleRate, scene: scene3d,
-      stars: story.scene?.bg === 'night', reduce: reduceMotion(),
+      lines, synth: (i) => audioFor(i), srcRate: tts.sampleRate, scene: view,
+      stars: view !== sand && story.scene?.bg === 'night', reduce: reduceMotion(),
       makeSfx: sfx.enabled ? (get) => createSFX(get) : null,
       makeBgm: (get, len) => createBGM(get, { offline: true, ahead: len }), mood: story.scene?.bg,
       isCancelled: () => job.cancel,
@@ -1344,6 +1354,9 @@ async function run(from) {
     if (my !== runId) return;
     const waited = performance.now() - t0;
     if (waited > 50) console.info(`[player] ${idx + 1}번째 문장 대기 ${(waited / 1000).toFixed(2)}s (끊김)`);
+    // 모래 장면이 바뀌는 문장은 모래가 쓸리기 시작한 뒤에 읽기 시작
+    const lead = sandOn() && idx > from && sand.kind(bodyLine(idx)) ? SAND_LEAD_MS - (performance.now() - t0) : 0;
+    if (lead > 0) { await wait(lead); if (my !== runId) return; }
     // 쉼: 질문 뒤 생각할 시간 / 시의 연이 바뀔 때는 조금 더
     const rate = ageOf(castOf(seq[idx].who)).pitch;
     // 두 쪽에 걸친 문장은 읽는 도중에 다음 쪽으로 넘김
@@ -1561,8 +1574,19 @@ function renderScene() {
     el.scene.style.removeProperty('--art');
     el.scene.replaceChildren(img);
     scene3d.unmount();
+    sand.unmount();
     return;
   }
+  if (sandOn()) {
+    scene3d.unmount();
+    el.scene.className = 'scene sand';
+    el.scene.style.removeProperty('--art');
+    el.scene.replaceChildren();
+    mountSand();
+    artButtons();
+    return;
+  }
+  sand.unmount();
   const sc = story.scene || { bg: 'field', items: [story.emoji || '📖'] };
   el.scene.className = `scene bg-${sc.bg}`;
   el.scene.style.setProperty('--art', `url("${artOf(sc, story.id)}")`);
@@ -1580,11 +1604,44 @@ function renderScene() {
   vig.className = 'vig';
   vig.setAttribute('aria-hidden', 'true');
   el.scene.replaceChildren(vig, ...figs);
+  artButtons();
   depthWake();
   mount3d();
 }
 // 3D 장면: 켜 두었고 그 배경을 3D로 만들 수 있으면 그림 자리에 실시간 3D를 깔고, 글자 인물은 숨겨 3D 인물 자리에 겹쳐 둠
 const scene3d = createScene3D();
+// 모래그림(sand.js): 장면을 그려 둔 이야기에서 기본. 그림 위 단추로 3D와 바꿈
+const sand = createSand();
+let artPick = 'sand';
+try { if (localStorage.getItem(ART_KEY) === '3d') artPick = '3d'; } catch (_) { /* ignore */ }
+const hasSand = () => !!story && sand.drawn(story.id) && sand.available();
+const sandOn = () => artPick === 'sand' && hasSand();
+const bodyLine = (i) => Math.max(0, i - 1); // 문장 번호(0 = 제목) → 본문 줄
+function mountSand() {
+  sand.mount(el.scene, {
+    id: story.id, lang: story.lang === 'en' ? 'en' : 'ko', last: story.lines.length - 1,
+    state: (i) => ({ line: bodyLine(i) }), calm: calmMotion,
+    sound: (kind) => { if (sfx.enabled && playing && audioCtx && !making) sfx.play(kind, audioCtx.currentTime); },
+  });
+}
+// 모래/3D 고르기: 제목 아래 "3D로 보기" 단추(모래그림이 있는 이야기만)와 설정 창
+function artButtons() {
+  $('artBtn').hidden = !hasSand();
+  $('artBtn').textContent = artPick === 'sand' ? t(use3d && scene3d.available() ? 'to3d' : 'toFlat') : t('toSand');
+  for (const b of document.querySelectorAll('#setArt [data-art]')) b.setAttribute('aria-pressed', String(b.dataset.art === artPick));
+}
+function setArt(k) {
+  if (k === artPick || making) return;
+  artPick = k;
+  try { localStorage.setItem(ART_KEY, k); } catch (_) { /* ignore */ }
+  if (!hasSand()) { artButtons(); return; }
+  renderScene();
+  wxNow = '';
+  setWeather(idx);
+  sand.show({ line: bodyLine(idx) });
+  if (theater) return;
+  repaginate();
+}
 let use3d = true;
 try { use3d = localStorage.getItem(S3D_KEY) !== '0'; } catch (_) { /* ignore */ }
 // 표에 없는 등장인물은 사람으로 세움(목소리 성별·나이로 얼굴을 고름). 물건·식물·유령처럼 사람이 아닌 이름은 빼고
@@ -1694,9 +1751,9 @@ function mount3d() {
 // WebGL이 없는 기기는 3D 단추를 숨김(눌러도 2D 그대로라서)
 function render3dBtn() { $('set3dRow').hidden = !scene3d.available(); $('s3dBtn').setAttribute('aria-pressed', String(use3d && scene3d.available())); }
 render3dBtn();
-// 처음 누르거나 키를 칠 때 3D 파일을 미리 받아 둠
+// 처음 누르거나 키를 칠 때 3D 파일을 미리 받아 둠(모래그림을 보는 중이면 받지 않음)
 if (use3d) {
-  const warm = () => { removeEventListener('pointerdown', warm, true); removeEventListener('keydown', warm, true); scene3d.warm(); };
+  const warm = () => { removeEventListener('pointerdown', warm, true); removeEventListener('keydown', warm, true); if (!sandOn()) scene3d.warm(); };
   addEventListener('pointerdown', warm, true);
   addEventListener('keydown', warm, true);
 }
@@ -1706,6 +1763,8 @@ $('s3dBtn').onclick = () => {
   render3dBtn();
   if (story) { renderScene(); highlight(idx); }
 };
+$('artBtn').onclick = () => setArt(artPick === 'sand' ? '3d' : 'sand');
+for (const b of document.querySelectorAll('#setArt [data-art]')) b.onclick = () => setArt(b.dataset.art);
 el.scene.addEventListener('pointermove', () => scene3d.poke());
 // 등장인물 이름을 글씨 색으로 보여 주는 한 줄
 function renderLegend() {
@@ -2012,10 +2071,12 @@ function showPage(n) {
   for (const [c, on] of [['quiz-page', 'quiz-pg'], ['quiz-tight', 'quiz-tight']]) el.page.classList.toggle(c, !!pages[curPage]?.classList.contains(on));
   el.scene.classList.toggle('kb-b', curPage % 2 === 1);
   // 쪽마다 그림: 표지는 정해진 그림, 본문 쪽은 같은 배경·같은 지역의 다른 그림을 차례로. 다음 쪽 그림은 미리 받아 둠
-  if (story && !story.image) {
+  if (story && !story.image && !sandOn()) {
     el.scene.style.setProperty('--art', `url("${artOf(story.scene, story.id, curPage)}")`);
     if (curPage + 1 < pages.length) new Image().src = artOf(story.scene, story.id, curPage + 1);
   }
+  // 손으로 쪽을 넘기면 그 쪽 첫 문장의 모래 장면으로(듣는 중에는 읽는 문장을 따름)
+  if (sandOn() && !playing) sand.show({ line: bodyLine(pageOf[idx] === curPage ? idx : firstOfPage(curPage)) });
   el.pgNum.textContent = curPage === 0 ? t('cover') : t('page', curPage, pages.length - 1);
   el.pgPrev.disabled = curPage === 0;
   el.pgNext.disabled = curPage === pages.length - 1;
@@ -2157,6 +2218,7 @@ function highlight(i) {
   });
   showProgress(i + 1);
   setWeather(i);
+  sand.show({ line: bodyLine(i) });
   theaterSub(i);
   if (i < 0) return;
   if (pageOf[i] !== curPage) {
@@ -2413,6 +2475,7 @@ async function openBook(id, at = 0) {
     warmup(at);
   }
   if (reduceMotion()) { cover.hidden = true; return; }
+  if (at === 0) sand.redraw(); // 책이 펼쳐질 때 첫 장면을 처음부터 그려 보임
   cover.classList.add('opening');
   setTimeout(() => { cover.hidden = true; cover.classList.remove('opening'); }, 900);
 }
