@@ -1,3 +1,55 @@
+// 모래그림 부품: 자주 나오는 동물·괴물의 서로 다른 생김새. 같은 호랑이라도 이야기마다 다른 호랑이를 씀.
+// 쓰는 법: const b = beasts(k); G(x, y, b.tigerOld({ up: true, arm: [60, -130], acc: 'gat' }), 1)
+// 모두 오른쪽을 보고(왼쪽은 G(…, 크기, -1)), 원점은 발끝 바닥. 견줄 키: 어른 약 265, 아이 약 115. ※ [몸] 은 몸 가운데가 원점.
+//
+// ■ 네발 동물(tiger~ lion~) 공통 옵션 — kit-animals.js 와 같은 이름
+//   (없음) 네 발로 섬(토끼는 앉음, stand 면 섬) · walk 걷기(발 두 자세) · run 달리기(땅에서 조금 뜸, 두 자세) · sit 앉음 · lie 엎드려 잠(shut:false 면 눈 뜸)
+//   up 두 발로 섬: arm·arm2 손끝 [x,y] 또는 [어깨,팔꿈치,손], null 이면 숨김 · walk · lean 기울기 · cloth 저고리 깃과 띠 · cane 앞손에 지팡이
+//   big 앞에서 본 얼굴을 화면 가득(아래) · open 입 벌림 · hd 고개(음수면 위로) · low 목 숙임 각도 · shut 눈 감음 · white 흰 동물 · rim 흰 테두리(어두운 것 앞에 설 때)
+//   acc 장신구 하나나 여럿(['bag', 'scarf']). 빨강이 드는 것은 한 장면에 한둘만
+//     머리: gat 갓 · straw 삿갓 · crown 붉은 관 · leaf 연잎 · flower 붉은 꽃 · kerchief 흰 머릿수건 · band 흰 머리띠 · specs 안경 · patch 안대
+//     목: scarf 붉은 목도리 · bell 방울 · ribbon 붉은 리본 · beads 구슬 · collar 붉은 목줄     등: bag 봇짐
+//
+// 이름          생김새                                                        네발 키×길이   up 키  up 손끝
+// tigerBrave    우람함: 떡 벌어진 어깨, 볼 갈기, 굵은 쐐기 줄, 송곳니, 매서운 눈     208×409     321   139,-165
+// tigerOld      늙음: 꺼진 등과 솟은 어깨뼈, 해진 귀, 흰 눈썹, 처진 긴 수염, 성긴 줄  131×374     282   78,-145
+// tigerFat      뚱뚱함: 공 같은 몸, 짧은 다리, 작은 귀, 겹턱, 웃는 눈, 흰 배         152×310     265   120,-133
+// tigerThin     마름: 껑충한 다리, 긴 목, 좁은 얼굴, 동그란 눈, 촘촘한 가는 줄        228×430     317   61,-211
+// tigerSilly    어수룩함: 큰 머리, 접힌 귀, 왕방울 눈, 내민 붉은 혀, 꺾인 꼬리        205×367     278   87,-117
+// tigerCub      새끼: 큰 머리와 큰 귀, 짧은 몸, 토막 꼬리                          128×200     174   62,-62
+// rabbitLop     귀가 축 늘어진 통통이          rabbitHare  껑충한 산토끼(아주 긴 귀, 매서운 눈)   rabbitTrick 한 귀 꺾인 꾀보(앞니, 흰 조끼)
+//               앉은 키 115·220·194          up 키 150·284·230                              up 손끝 60,-78 · 44,-136 · 52,-97
+// foxSly        날씬함, 아주 긴 주둥이와 큰 꼬리, 가는 눈 162   foxOld 늙은 여우(수염, 해진 귀) 107, tails: 9 면 구미호   foxPlump 귀가 아주 큰 통통한 새끼 134
+//               up 키 233·198·182            up 손끝 44,-130 · 45,-108 · 52,-63
+// wolfGaunt     비쩍 마르고 갈비뼈 149          wolfAlpha 우두머리(온몸 갈기, 흉터) 184         wolfShabby 어리숙함(접힌 귀, 기운 자리, 이 하나) 127
+//               up 키 267·278·217            up 손끝 52,-160 · 89,-139 · 70,-111
+// bearBig       반달가슴, 솟은 어깨 144          bearHoney 둥글둥글 순둥이(흰 주둥이와 배) 113    bearShag 털보(앞머리가 눈을 덮음) 143
+//               up 키 284·196·246            up 손끝 126,-143 · 99,-87 · 106,-118
+// dogShag       삽살개(긴 털이 눈을 가림) 105     dogSpry 쫑긋한 귀, 말린 꼬리 144                dogHound 긴 몸 짧은 다리, 긴 귀, 붉은 목줄 95(acc: [] 면 없음)
+//               up 키 172·207·182            up 손끝 67,-84 · 51,-115 · 56,-110
+// catFat        뚱보 줄무늬(심드렁한 눈) 97      catAlley 마른 떠돌이(찢긴 귀, 꺾인 꼬리, 흉터) 146   catFluff 긴 털(부푼 꼬리) 123
+//               up 키 165·192·175            up 손끝 71,-73 · 39,-116 · 58,-88
+// mouseRound    공 같은 몸, 아주 큰 귀 79        mouseLong 길쭉한 들쥐(앞니, 긴 꼬리) 71         mouseOld 굽은 등, 안경, 긴 수염 70
+//               up 키 135·144·140            up 손끝 46,-50 · 37,-87 · 42,-65
+// lionKing      온 어깨를 덮은 갈기 196          lionOld 성긴 갈기, 꺼진 등, 흰 눈썹 122           lionYoung 볏처럼 막 돋은 갈기 183
+//               up 키 289·246·264            up 손끝 94,-151 · 63,-140 · 63,-148
+//
+// ■ 까마귀: crowScruff 부스스, 큰 부리 110 · crowSleek 매끈, 긴 꼬리, 구슬 목걸이 112 · crowOld 구부정, 흰 눈썹, 턱 깃 71
+//   fly 날기[몸, 두 자세, 폭 약 170~210] · low 쪼기 · walk · open · hd · shut · carry 부리에 문 것 · acc · white · rim · big
+// ■ 개구리: frogFat 두꺼비꼴(사마귀, 턱주머니) 94 · frogSlim 가는 다리, 왕눈, 둥근 발가락 105 · frogLeaf 연잎 모자 130(acc: [] 면 없음)
+//   jump 뜀 · up 섬(152·172·182, 기본 손끝 64,-88 · 41,-120 · 51,-88) · open · hd · shut · acc · big
+// ■ 도깨비(키, 기본 손끝): goblinOne 외뿔 218 [56,-74] · goblinTwo 두 뿔, 떡 벌어진 어깨 255 [86,-87] · goblinEye 외눈 공 몸 154 [92,-52]
+//   goblinLeg 외다리, 삿갓 231 [50,-96] · goblinTall 키다리, 처진 코 341 [60,-172] · goblinShort 땅딸보, 왕귀 126 [50,-30]
+//   goblinFur 털북숭이 211 [78,-84] · goblinChief 대장: 뿔 셋, 쇠 박힌 큰 방망이 337(뿔 끝 312) [104,-166]
+//   옵션: arm·arm2(손끝, null 숨김) · walk · sit 바닥에 앉음 · hop 콩콩 뜀 · dance 춤(두 자세) · stick 방망이(대장은 기본, false 면 빈손) · tilt 방망이 기울기
+//         lean · hd · open · shut · acc(머리에 쓰는 것) · white · rim · big
+// ■ 거인(같은 옵션): giantBrute 털옷에 통나무 방망이 455(방망이 끝 532) [170,-270] · giantFeast 배불뚝이, 앞치마, 국자 426 [176,-276] · giantStone 바위 몸, 머리에 나무 496(arm·arm2·walk·sit·open·shut·hd)
+// ■ 용·이무기: dragonRise[몸] 하늘로 솟는 늙은 용 363×632(pearl 여의주, open:false) · dragonPot 배불뚝이 서양 용 384(open·fire 불·lie 잠 폭 410·arm·arm2)
+//   dragonBaby 새끼 용 166(egg 알껍데기, fly 떠 있음, fire, arm) · imugi 뿔 없는 큰 구렁이 292(crawl 기어감 폭 600, up 솟음 402, open) · 모두 hd·shut·big
+// ■ shade 하얀 그림자(귀신 대신, 무섭지 않게) 230: kind 'mist'·'sleeve' 긴 소매·'lamp' 등불·'small' 아이만 함, face:false 눈 없음, op, arm. 어두운 하늘(night·late)에서 잘 보임
+//
+// ■ big 얼굴(위 이름 모두, shade 빼고): 얼굴 가운데가 원점, 폭 260~580, 높이 330~560. G(600, 310, b.tigerSilly({ big: true }), 1.3) 이면 화면 가득
+//   mood 'happy' 웃는 눈 · 'mad' 노려봄 · 'sad' · 'wow' 놀람 / look [x, y] 눈동자 쏠림(-1~1) / open · shut · acc(머리 것) · white
 export default (k) => {
   const { K, L, RED, A, G, P, cut, at } = k;
   const INK = '#1a100b'; // 흰 동물에서도 뒤집히지 않는 검정
@@ -476,7 +528,7 @@ ${stick && h1 ? G(h1[0], h1[1], `<g ${halo4}>${t.prop || bat}</g>`, t.ps || 1, 1
     giantStone: { stone: 1 },
     // 먹보 거인: 산만 한 배, 앞치마, 국자, 작은 머리
     giantFeast: { hip: 122, sh: 306, r: [104, 134, 86], bx: 18, lw: 26, aw: 22, ft: 2, hs: 1.6, hy: -14, hx: 18, gap: 60, stick0: 1, prop: ladle, ps: 1.1, tilt: 10, arm: [176, -276], arm2: [-150, -176], head: (o) => `${tube([[-22, 0, 6], [-32, 0, 9]])}${blob([[-20, -14], [-4, -28], [14, -26], [24, -10], [34, 12], [26, 32], [-12, 34], [-30, 16]])}${dot(30, -2, 9)}${cut('M24,6 q8,3 12,-3', 3)}${tube([[2, -28, 4], [6, -42, 3.4], [16, -44, 1.6]])}${ey(10, -8, 4.6, 'dot', o)}${o.open ? P('M-6,12 Q14,16 32,10 Q30,34 12,34 Q-4,32 -6,12Z', `fill="${L}"`) + red('M2,30 Q14,18 24,28 Q14,36 2,30Z') : teeth('M-6,12 Q14,22 32,10 Q30,26 12,26 Q-2,26 -6,12Z', 1, 4, 24, 14, 26)}${cut('M-16,28 Q6,44 28,30', 3)}`,
-      garb: () => P('M40,-322 C120,-296 172,-216 150,-136 C138,-92 100,-72 40,-76 C-10,-82 -20,-132 -8,-192 C2,-252 10,-306 40,-322Z', `fill="${L}"`) + P('M20,-172 q50,20 116,4', `fill="none" stroke="${K}" stroke-width="5"`) + P('M34,-168 h64 v44 q-32,16 -64,0Z', `fill="none" stroke="${K}" stroke-width="5"`) + cut('M36,-322 L-30,-370 M-12,-172 L-112,-190', 7) },
+      garb: () => P('M40,-322 C120,-296 172,-216 150,-136 C138,-92 100,-72 40,-76 C-10,-82 -20,-132 -8,-192 C2,-252 10,-306 40,-322Z', `fill="${L}" stroke="${K}" stroke-width="4"`) + P('M20,-172 q50,20 116,4', `fill="none" stroke="${K}" stroke-width="5"`) + P('M34,-168 h64 v44 q-32,16 -64,0Z', `fill="none" stroke="${K}" stroke-width="5"`) + cut('M36,-322 L-30,-370 M-12,-172 L-112,-190', 7) },
   };
   for (const set of [GB, GI]) for (const [n, t] of Object.entries(set)) if (!t.stone) Q[n] = folk(t, (o) => faces[n](o));
   // 바위 거인
