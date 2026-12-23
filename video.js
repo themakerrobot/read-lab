@@ -252,6 +252,7 @@ export async function makeVideo(o) {
   const TINT_STEP = 1 / (1.6 * FPS);
   const frames = Math.ceil(total * FPS);
   let li = 0;
+  const above = []; // 문장마다: 이름표를 머리 위에 붙였는지(붙였으면 자막에는 이름을 넣지 않음)
   try {
     for (let k = 0; k < frames; k++) {
       if (encErr) throw encErr;
@@ -290,6 +291,8 @@ export async function makeVideo(o) {
       if (l.weather && !o.reduce) weather(g, l.weather, tt);
       // 이름 말풍선: 말하는 인물 머리 위
       const fp = talkFig ? pos.find((q) => q.el === talkFig) : speaking && l.who && pos.find((q) => q.name === l.who);
+      if (speaking && above[li] === undefined) above[li] = !!fp;
+      const subName = l.name && !above[li];
       if (fp && l.name) {
         g.font = `34px ${FONT_T}`;
         const tw = g.measureText(l.name).width, bw = tw + 36, bh = 52;
@@ -324,7 +327,7 @@ export async function makeVideo(o) {
         g.font = `500 ${fs}px ${FONT_B}`;
         let rows = wrapWords(g, p.words, W - 200);
         while (rows.length > 3 && fs > 28) { fs -= 3; g.font = `500 ${fs}px ${FONT_B}`; rows = wrapWords(g, p.words, W - 200); }
-        const lh = fs * 1.42, nameH = l.name ? 42 : 0;
+        const lh = fs * 1.42, nameH = subName ? 42 : 0;
         const boxH = rows.length * lh + nameH + 44;
         const gr = g.createLinearGradient(0, H - boxH - 60, 0, H);
         gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(0.5, 'rgba(0,0,0,0.3)'); gr.addColorStop(1, 'rgba(0,0,0,0.45)');
@@ -336,7 +339,7 @@ export async function makeVideo(o) {
         rrect(g, (W - bw) / 2, H - boxH - 4, bw, boxH - 10, 20); g.fill();
         let y = H - boxH + 14;
         g.textBaseline = 'top'; g.textAlign = 'center';
-        if (l.name) { g.font = `36px ${FONT_T}`; g.fillStyle = mixWhite(l.color, 0.42); g.fillText(l.name, W / 2, y); y += nameH; }
+        if (subName) { g.font = `36px ${FONT_T}`; g.fillStyle = mixWhite(l.color, 0.42); g.fillText(l.name, W / 2, y); y += nameH; }
         let cw = -1;
         if (speaking) for (let w = 0; w < p.words.length && p.words[w].t <= st; w++) cw = w;
         g.font = `500 ${fs}px ${FONT_B}`;
