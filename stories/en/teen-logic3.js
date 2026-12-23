@@ -45,11 +45,11 @@ export default {
     names: { 해설: 'Narrator', 유나: 'Yuna', 민재: 'Minjae', 선생님: 'Teacher' },
     outro: [
       'What three things were missing from Yuna’s first headline?',
-      'Yuna’s article told no lies, so why did she feel sorry?',
+      'The article itself told no lies, so why did Minjae get the wrong idea?',
       'How can we write a headline that is both honest and interesting?',
     ],
     quiz: [
-      { q: 'What does ‘exaggerate’ mean?', c: ['to make things sound bigger than they are', 'to write in short sentences', 'to ask other people questions', 'to test something again'], a: 0 },
+      { q: 'What does ‘exaggerate’ mean?', c: ['to ask other people questions', 'to write in short sentences', 'to make things sound bigger than they are', 'to test something again'], a: 2 },
       { q: 'The article says: one class tried it for a day and felt a little less sleepy. Which headline is honest?', c: ['Sleepiness Beaten Forever', 'Science Proves the Secret of Staying Awake', 'One Class, One Day: Slightly Less Sleepy', 'The Whole School Is Wide Awake'], a: 2 },
     ],
     lines: [
@@ -91,8 +91,8 @@ export default {
       'Where did the last story I passed on really begin?',
     ],
     quiz: [
-      { q: 'What does ‘independent’ mean in ‘independent sources’?', c: ['very old and famous', 'written by the same person', 'repeated many times', 'not copied from each other'], a: 3 },
-      { q: 'If five posts all copy one news article, how many original sources are there?', c: ['five', 'one', 'four', 'two'], a: 1 },
+      { q: 'What does ‘independent’ mean in ‘independent sources’?', c: ['very old and famous', 'not copied from each other', 'repeated many times', 'written by the same person'], a: 1 },
+      { q: 'If five posts all copy one news article, how many original sources are there?', c: ['five', 'two', 'four', 'one'], a: 3 },
     ],
     lines: [
       ['해설', 'In the yard of Pine Village School hangs an old bell covered with moss.'],
@@ -131,8 +131,8 @@ export default {
       'If I use a graph in a talk, what must I show clearly?',
     ],
     quiz: [
-      { q: 'What does ‘mislead’ mean?', c: ['to make someone believe something wrong', 'to guide someone to a safe place', 'to measure something carefully', 'to say sorry to someone'], a: 0 },
-      { q: 'A bar graph starts at ninety. How many times taller does ninety-six look than ninety-two?', c: ['the same height', 'two times', 'six times', 'three times'], a: 3 },
+      { q: 'What does ‘mislead’ mean?', c: ['to say sorry to someone', 'to guide someone to a safe place', 'to measure something carefully', 'to make someone believe something wrong'], a: 3 },
+      { q: 'A bar graph starts at ninety. How many times taller does ninety-six look than ninety-two?', c: ['the same height', 'three times', 'six times', 'two times'], a: 1 },
     ],
     lines: [
       ['해설', 'One day, a bar graph was called to the court of Number Land.'],
@@ -171,7 +171,7 @@ export default {
       'When I hear that something rose by fifty percent, what else should I ask?',
     ],
     quiz: [
-      { q: 'What does ‘voter turnout’ mean?', c: ['the number of people who want to be president', 'the share of voters who actually vote', 'the price of a voting paper', 'the time when voting ends'], a: 1 },
+      { q: 'What does ‘voter turnout’ mean?', c: ['the share of voters who actually vote', 'the number of people who want to be president', 'the price of a voting paper', 'the time when voting ends'], a: 0 },
       { q: 'Club membership goes from ten percent to fifteen percent. How many percentage points did it rise?', c: ['fifteen', 'fifty', 'five', 'ten'], a: 2 },
     ],
     lines: [
@@ -211,8 +211,8 @@ export default {
       'Think of an online poll I have seen. Who was missing from it?',
     ],
     quiz: [
-      { q: 'What does ‘sample’ mean in a survey?', c: ['a small part chosen to learn about the whole', 'the person who pays for the survey', 'the most popular answer', 'the paper with the results'], a: 0 },
-      { q: 'What is the best way to learn what the whole school thinks?', c: ['ask everyone on the soccer team', 'let only interested people answer', 'ask a hundred of my friends', 'draw names from a list of all students'], a: 3 },
+      { q: 'What does ‘sample’ mean in a survey?', c: ['the person who pays for the survey', 'a small part chosen to learn about the whole', 'the most popular answer', 'the paper with the results'], a: 1 },
+      { q: 'In a survey, what matches the cook’s idea of stirring the pot well?', c: ['asking as many people as possible', 'giving everyone the same chance to be picked', 'skipping people who did not answer', 'letting only interested people answer'], a: 1 },
     ],
     lines: [
       ['해설', 'It was lunchtime, and the red light came on in the school radio room.'],
@@ -251,7 +251,7 @@ export default {
       'Have I ever shaped a question to get the answer I wanted?',
     ],
     quiz: [
-      { q: 'What does ‘neutral’ mean?', c: ['not on either side', 'very easy to read', 'full of strong feelings', 'written long ago'], a: 0 },
+      { q: 'What does ‘neutral’ mean?', c: ['written long ago', 'very easy to read', 'full of strong feelings', 'not on either side'], a: 3 },
       { q: 'What is the problem with this question: Is your uniform comfortable and beautiful?', c: ['It uses a scary word.', 'It asks two things at once.', 'It gives too many choices.', 'It is far too long.'], a: 1 },
     ],
     lines: [
@@ -293,8 +293,8 @@ export default {
       'What arguments around me are really about the meaning of a word?',
     ],
     quiz: [
-      { q: 'What does ‘purpose’ mean?', c: ['a prize for the winner', 'the reason why something is done', 'a place to play sports', 'a very long argument'], a: 1 },
-      { q: 'Which argument is about the meaning of a word?', c: ['How heavy is this tomato?', 'Who brought this tomato?', 'Is the tomato in the fridge?', 'Should we call a tomato a fruit or a vegetable?'], a: 3 },
+      { q: 'What does ‘purpose’ mean?', c: ['the reason why something is done', 'a prize for the winner', 'a place to play sports', 'a very long argument'], a: 0 },
+      { q: 'Which argument is about the meaning of a word?', c: ['How heavy is this tomato?', 'Should we call a tomato a fruit or a vegetable?', 'Is the tomato in the fridge?', 'Who brought this tomato?'], a: 1 },
     ],
     lines: [
       ['해설', 'Sports Day was coming, and two loud voices filled the school field.'],
@@ -314,7 +314,7 @@ export default {
       ['할아버지', 'You put different meanings in the same word. You could shout all day and never finish.'],
       ['태오', 'Then a dictionary can tell us who is right!'],
       ['할아버지', 'A dictionary tells us how people use a word. That helps, but it does not make our school’s rules.'],
-      ['유진', 'The board game Go has been an event at the Asian Games, but it isn’t in our Sports Day.'],
+      ['유진', 'Go and computer games have both been events at the Asian Games, but Go isn’t in our Sports Day.'],
       ['할아버지', 'Each event chooses what fits its purpose. So change the question. What is Sports Day for?'],
       ['유진', 'The notice says it is a day for all students to move their bodies together.'],
       ['태오', 'Hmm, then games don’t fit so well. Only six would play, and the rest would watch.'],
@@ -334,8 +334,8 @@ export default {
       'Have I heard a comparison about school or family that bothered me?',
     ],
     quiz: [
-      { q: 'What does ‘analogy’ mean?', c: ['a comparison between two things', 'an order from a leader', 'a kind of river boat', 'a mistake in a number'], a: 0 },
-      { q: 'What reason did the captain give for his power on the ship?', c: ['He is the oldest person there.', 'The passengers voted for him.', 'He trained for it and takes responsibility.', 'He has the loudest voice.'], a: 2 },
+      { q: 'What does ‘analogy’ mean?', c: ['a mistake in a number', 'an order from a leader', 'a kind of river boat', 'a comparison between two things'], a: 3 },
+      { q: 'What reason did the captain give for his power on the ship?', c: ['He trained for it and takes responsibility.', 'The passengers voted for him.', 'He is the oldest person there.', 'He has the loudest voice.'], a: 0 },
     ],
     lines: [
       ['해설', 'On a school trip, a boat carried Class Three slowly down the river.'],
@@ -399,7 +399,7 @@ export default {
       ['해설', 'That night, Harin changed the plan. The whole-roof garden became four small boxes.'],
       ['하린', 'Dear Principal, I will start with your biggest worry. I do not know if the roof can hold the weight.'],
       ['하린', 'Please ask the building manager to check. We will not start before that.'],
-      ['해설', 'A week later, the last envelope came.'],
+      ['해설', 'A week later, the principal’s answer came.'],
       ['교장', 'Dear Harin, I smiled, because each question in my head was answered in your next line.'],
       ['교장', 'An expert checked, and four small boxes are fine. Let’s try it for one term.'],
       ['교장', 'But your letter did not mention where the water goes on rainy days. Let’s think about it together.'],
@@ -417,8 +417,8 @@ export default {
       'What is the strongest version of an opinion that I disagree with?',
     ],
     quiz: [
-      { q: 'What does ‘gap’ mean in this story?', c: ['a hole in a scarecrow', 'a short rest', 'a loud sound', 'a difference between people'], a: 3 },
-      { q: 'How did Sua check that she understood Jaemin’s argument?', c: ['She asked him if she had it right.', 'She counted the people in the room.', 'She asked the judge for points.', 'She spoke longer than he did.'], a: 0 },
+      { q: 'What does ‘gap’ mean in this story?', c: ['a difference between people', 'a short rest', 'a loud sound', 'a hole in a scarecrow'], a: 0 },
+      { q: 'How did Sua check that she understood Jaemin’s argument?', c: ['She spoke longer than he did.', 'She counted the people in the room.', 'She asked the judge for points.', 'She asked him if she had it right.'], a: 3 },
     ],
     lines: [
       ['해설', 'Tomorrow was the school debate: Let’s End Homework. Sua had to argue against it.'],
@@ -501,8 +501,8 @@ export default {
       'What question could I ask about something I take for granted?',
     ],
     quiz: [
-      { q: 'What does ‘soot’ mean?', c: ['a kind of rice cake', 'a crack in dry clay', 'an old family story', 'black powder left by fire'], a: 3 },
-      { q: 'Which question asks how we know something?', c: ['What color is this pot?', 'What evidence shows it was used for steaming?', 'How many holes does it have?', 'Do you like this pot?'], a: 1 },
+      { q: 'What does ‘soot’ mean?', c: ['a kind of rice cake', 'black powder left by fire', 'an old family story', 'a crack in dry clay'], a: 1 },
+      { q: 'Which question asks how we know something?', c: ['What color is this pot?', 'How many holes does it have?', 'What evidence shows it was used for steaming?', 'Do you like this pot?'], a: 2 },
     ],
     lines: [
       ['해설', 'It was almost closing time at a small village museum. Siu yawned in front of a glass case.'],
@@ -519,7 +519,7 @@ export default {
       ['해설사', 'That is soot. It was used over a fire. The two pots were found together.'],
       ['해설', 'Siu looked at one and then the other. They fit together perfectly.'],
       ['시우', 'The clay pot sat on top! Steam came up through the holes and cooked something!'],
-      ['할아버지', 'Now you see it. This is a siru, a Korean steamer. My mother made rice cakes in one.'],
+      ['할아버지', 'Now you see it. This is a siru, a Korean steamer. Your grandmother made rice cakes in one.'],
       ['할아버지', 'We closed the gap between the pots with dough, so the steam could not escape.'],
       ['해설사', 'There is a siru in a kitchen painting in an old Goguryeo tomb, too. People have used them for a very long time.'],
       ['시우', 'So every pot with holes is for rice cakes.'],
@@ -545,7 +545,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘burden’ mean in ‘the burden of proof’?', c: ['a heavy bag of stones', 'a gift from a customer', 'a duty that someone must carry', 'a price at the market'], a: 2 },
-      { q: 'Someone says, ‘This water makes you smarter.’ Who should give evidence first?', c: ['the person who heard it', 'the person who said it', 'the smartest person there', 'the person who sells cups'], a: 1 },
+      { q: 'Someone says, ‘This water makes you smarter.’ Who should give evidence first?', c: ['the person who heard it', 'the person who sells cups', 'the smartest person there', 'the person who said it'], a: 3 },
     ],
     lines: [
       ['해설', 'Under the lamps of an evening market, a seller was waving a blue stone.'],
@@ -587,8 +587,8 @@ export default {
       'When experts disagree, what can I check first?',
     ],
     quiz: [
-      { q: 'What does ‘prop’ mean in ‘put a prop under the branch’?', c: ['something that holds up a thing', 'a sharp tool for cutting', 'a small bird’s home', 'a sign with a warning'], a: 0 },
-      { q: 'What did both experts agree on?', c: ['The tree must be cut down today.', 'The tree has no problems at all.', 'Three big branches were weak.', 'No strong wind would ever come.'], a: 2 },
+      { q: 'What does ‘prop’ mean in ‘put a prop under the branch’?', c: ['a small bird’s home', 'a sharp tool for cutting', 'something that holds up a thing', 'a sign with a warning'], a: 2 },
+      { q: 'What did both experts agree on?', c: ['Three big branches were weak.', 'The tree has no problems at all.', 'The tree must be cut down today.', 'No strong wind would ever come.'], a: 0 },
     ],
     lines: [
       ['해설', 'One morning, a meeting began under the old zelkova tree at the village entrance.'],
@@ -630,7 +630,7 @@ export default {
       'If I could rewrite an angry message I once sent, how would I change it?',
     ],
     quiz: [
-      { q: 'What does ‘polite’ mean?', c: ['completely wrong', 'very hot', 'showing good manners', 'made of paper'], a: 2 },
+      { q: 'What does ‘polite’ mean?', c: ['completely wrong', 'very hot', 'made of paper', 'showing good manners'], a: 3 },
       { q: 'Someone shouts, ‘Hey, stupid, the door is open!’ The door really is open. What is true?', c: ['The words are rude, but the fact is right.', 'The words are rude, so the door is closed.', 'The shouting makes the fact more certain.', 'The fact is right, so the words are polite.'], a: 0 },
     ],
     lines: [
@@ -672,8 +672,8 @@ export default {
       'Have I ever felt upset because someone shortened my words unfairly?',
     ],
     quiz: [
-      { q: 'What does ‘condition’ mean in this story?', c: ['the health of a cat', 'a loud argument', 'the last page of a newspaper', 'something that must be done or true first'], a: 3 },
-      { q: 'She said, ‘We will have a picnic if it does not rain.’ Which summary is fair?', c: ['There will surely be a picnic.', 'No rain means a picnic.', 'There will be no picnic.', 'The picnic needs rain.'], a: 1 },
+      { q: 'What does ‘condition’ mean in this story?', c: ['the health of a cat', 'a loud argument', 'something that must be done or true first', 'the last page of a newspaper'], a: 2 },
+      { q: 'She said, ‘We will have a picnic if it does not rain.’ Which summary is fair?', c: ['There will surely be a picnic.', 'There will be no picnic.', 'No rain means a picnic.', 'The picnic needs rain.'], a: 2 },
     ],
     lines: [
       ['해설', 'On Saturday afternoon, two students stood at the door of an animal hospital.'],
@@ -715,7 +715,7 @@ export default {
       'What stories never appear on my screen?',
     ],
     quiz: [
-      { q: 'What does ‘creative’ mean?', c: ['always waking up early', 'good at making new things', 'easily angry', 'tired from staying up late'], a: 1 },
+      { q: 'What does ‘creative’ mean?', c: ['always waking up early', 'tired from staying up late', 'easily angry', 'good at making new things'], a: 3 },
       { q: 'Your screen shows only soccer videos. What can you conclude?', c: ['You may have watched many soccer videos.', 'Everyone in the world loves soccer.', 'All other sports have disappeared.', 'Soccer is the best sport of all.'], a: 0 },
     ],
     lines: [
@@ -738,7 +738,7 @@ export default {
       ['추천이', 'I only know that you stayed. Often I can’t tell love from anger.'],
       ['가람', 'So even if I see something a lot, it may not be common in the real world.'],
       ['추천이', 'Right. I am a window and a mirror. I show you the outside, but you are always in the glass.'],
-      ['해설', 'Researchers still disagree about how much algorithms divide people. People also make many choices by themselves.'],
+      ['해설', 'Researchers still disagree about how much algorithms divide people. They measure it differently, and people also choose for themselves.'],
       ['나린', 'Then let’s choose differently. Let’s search for ourselves this time.'],
       ['가람', 'Let’s read about sleep. Not about my side or yours, just about sleep.'],
       ['해설', 'They read health pages together. People have different sleep patterns, the pages said, but everyone needs enough sleep.'],
@@ -758,8 +758,8 @@ export default {
       'When I was very angry recently, what did I believe had happened?',
     ],
     quiz: [
-      { q: 'What does ‘ignored’ mean?', c: ['paid no attention to', 'read again and again', 'answered kindly', 'carried far away'], a: 0 },
-      { q: 'Why didn’t the queen punish the storekeeper?', c: ['All the rice came back.', 'He ran away at night.', 'Reason told her to forget it.', 'He had sent the rice to hungry people.'], a: 3 },
+      { q: 'What does ‘ignored’ mean?', c: ['carried far away', 'read again and again', 'answered kindly', 'paid no attention to'], a: 3 },
+      { q: 'Why didn’t the queen punish the storekeeper?', c: ['He had sent the rice to hungry people.', 'He ran away at night.', 'Reason told her to forget it.', 'All the rice came back.'], a: 0 },
     ],
     lines: [
       ['해설', 'Once there was a young queen with two helpers whom no one else could see.'],
@@ -792,20 +792,20 @@ export default {
   },
   'lh3-change': {
     title: 'Why I Changed My Mind',
-    names: { 해설: 'Narrator', 도윤: 'Doyun', 세아: 'Sea', 선생님: 'Teacher' },
+    names: { 해설: 'Narrator', 도윤: 'Doyun', 세아: 'Seah', 선생님: 'Teacher' },
     outro: [
       'What made Doyun change his mind?',
       'What limits of his own test did Doyun point out?',
       'When I last changed my mind, was it because of evidence or because of other people’s eyes?',
     ],
     quiz: [
-      { q: 'What does ‘take back’ mean in ‘I take back those words’?', c: ['repeat them loudly', 'write them down', 'teach them to others', 'say they were not right'], a: 3 },
+      { q: 'What does ‘take back’ mean in ‘I take back those words’?', c: ['repeat them loudly', 'write them down', 'say they were not right', 'teach them to others'], a: 2 },
       { q: 'Who changed their mind because of evidence?', c: ['A boy whose friends laughed at him.', 'A girl who measured it and got a new result.', 'A boy who was afraid of a loud person.', 'A girl who followed everyone else.'], a: 1 },
     ],
     lines: [
       ['해설', 'In Doyun’s desk is a green diary. This story comes from its pages for one spring.'],
       ['도윤', 'April first. I am now the leader of Music in the Study Room. My slogan is: Every Song Helps You Focus!'],
-      ['도윤', 'The next day. Sea asked if I had ever tested it. I said of course. In fact, I never had.'],
+      ['도윤', 'The next day. Seah asked if I had ever tested it. I said of course. In fact, I never had.'],
       ['세아', 'If you test it, your claim may become stronger. Why not try?'],
       ['해설', 'So he solved twenty similar math problems a day: four days in silence, and four with songs with words.'],
       ['도윤', 'Test day eight. Strange. I got fifteen right on quiet days, but only twelve with songs, on average.'],
@@ -823,7 +823,7 @@ export default {
       ['도윤', 'But this was only me, for twelve days. You may be different.'],
       ['선생님', 'And if the quiet days had been worse, would you have told us?'],
       ['도윤', 'Yes, happily. So it is only fair to tell you this, too.'],
-      ['해설', 'The whispering stopped, and Sea raised her hand.'],
+      ['해설', 'The whispering stopped, and Seah raised her hand.'],
       ['세아', 'I’ll change, too. I wanted to ban all music, but I see no reason to ban music without words.'],
       ['선생님', 'You both walked toward the middle. Not because people were watching, but because of the notebook.'],
       ['해설', 'The class decided: use earphones, choose for yourself, and meet again in a month with everyone’s records.'],

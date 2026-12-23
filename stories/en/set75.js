@@ -10,8 +10,8 @@ export default {
       'Did you ever make up with a friend?',
     ],
     quiz: [
-      { q: 'What does ‘flat’ mean?', c: ['very noisy', 'full of water', 'not tall or round', 'hot and red'], a: 2 },
-      { q: 'What made Harin most upset?', c: ['Doyun was late.', 'Doyun ate her lunch.', 'Doyun ran home.', 'Doyun laughed.'], a: 3 },
+      { q: 'What does ‘flat’ mean?', c: ['not tall or round', 'full of water', 'very noisy', 'hot and red'], a: 0 },
+      { q: 'What made Harin most upset?', c: ['Doyun was late.', 'Doyun laughed.', 'Doyun ran home.', 'Doyun ate her lunch.'], a: 1 },
     ],
     lines: [
       ['해설', 'Crunch! Doyun stepped on something.'],
@@ -48,7 +48,7 @@ export default {
       'What did you do alone for the first time?',
     ],
     quiz: [
-      { q: 'What does ‘forgot’ mean?', c: ['did not remember', 'ran very fast', 'sang a song', 'paid money'], a: 0 },
+      { q: 'What does ‘forgot’ mean?', c: ['paid money', 'ran very fast', 'sang a song', 'did not remember'], a: 3 },
       { q: 'What did Jiwoo think of to remember?', c: ['the cat', 'the bell', 'the window', 'the soup pot'], a: 3 },
     ],
     lines: [
@@ -86,8 +86,8 @@ export default {
       'When are you happiest with your family?',
     ],
     quiz: [
-      { q: 'What does ‘quietly’ mean?', c: ['with big jumps', 'with many toys', 'with a bad smell', 'with little noise'], a: 3 },
-      { q: 'What did Bomi hold?', c: ['a red ball', 'Seoa’s finger', 'Dad’s book', 'a milk cup'], a: 1 },
+      { q: 'What does ‘quietly’ mean?', c: ['with little noise', 'with many toys', 'with a bad smell', 'with big jumps'], a: 0 },
+      { q: 'What did Bomi hold?', c: ['Seoa’s finger', 'a red ball', 'Dad’s book', 'a milk cup'], a: 0 },
     ],
     lines: [
       ['해설', 'Today was a big day for Seoa.'],
@@ -124,8 +124,8 @@ export default {
       'What can you show a new friend?',
     ],
     quiz: [
-      { q: 'What does ‘lost’ mean here?', c: ['ready to eat', 'not sure where to go', 'good at singing', 'very sleepy'], a: 1 },
-      { q: 'What did Yuna give Eunchan?', c: ['a fish', 'a shoe', 'a map', 'a book'], a: 2 },
+      { q: 'What does ‘lost’ mean here?', c: ['ready to eat', 'very sleepy', 'good at singing', 'not sure where to go'], a: 3 },
+      { q: 'What did Yuna give Eunchan?', c: ['a fish', 'a map', 'a shoe', 'a book'], a: 1 },
     ],
     lines: [
       ['해설', 'Eunchan came from a small town by the sea.'],
@@ -163,7 +163,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘coat’ mean?', c: ['a night bird', 'warm clothes', 'a small light', 'a loud song'], a: 1 },
-      { q: 'What made the hum sound?', c: ['the fridge', 'the coat', 'the moon', 'the bed'], a: 0 },
+      { q: 'What made the hum sound?', c: ['the moon', 'the coat', 'the fridge', 'the bed'], a: 2 },
     ],
     lines: [
       ['해설', 'Click! The light went off.'],
@@ -200,8 +200,8 @@ export default {
       'What can you do now after many tries?',
     ],
     quiz: [
-      { q: 'What does ‘fell’ mean?', c: ['went up to the sky', 'ate a big lunch', 'went down to the ground', 'rang a small bell'], a: 2 },
-      { q: 'What did Naeun look at in the end?', c: ['the wheels', 'her shoes', 'the big tree', 'the water'], a: 2 },
+      { q: 'What does ‘fell’ mean?', c: ['went down to the ground', 'ate a big lunch', 'went up to the sky', 'rang a small bell'], a: 0 },
+      { q: 'What did Naeun look at in the end?', c: ['the big tree', 'her shoes', 'the wheels', 'the water'], a: 0 },
     ],
     lines: [
       ['해설', 'A red bike stood in the park.'],
@@ -238,7 +238,7 @@ export default {
       'What did you lose and find again?',
     ],
     quiz: [
-      { q: 'What does ‘folded’ mean?', c: ['closed up small', 'painted yellow', 'full of rain', 'very heavy'], a: 0 },
+      { q: 'What does ‘folded’ mean?', c: ['very heavy', 'painted yellow', 'full of rain', 'closed up small'], a: 3 },
       { q: 'What was on Hajun’s umbrella?', c: ['a big bell', 'a whale sticker', 'a cat picture', 'a red ribbon'], a: 1 },
     ],
     lines: [
@@ -276,7 +276,7 @@ export default {
       'Did you ever say something hard to say?',
     ],
     quiz: [
-      { q: 'What does ‘truth’ mean?', c: ['a small stone', 'a new flower pot', 'a sweet snack', 'what really happened'], a: 3 },
+      { q: 'What does ‘truth’ mean?', c: ['a small stone', 'a new flower pot', 'what really happened', 'a sweet snack'], a: 2 },
       { q: 'What broke the flower pot?', c: ['the cat’s tail', 'the wind', 'Grandma’s hand', 'Yujin’s ball'], a: 3 },
     ],
     lines: [
@@ -313,8 +313,8 @@ export default {
       'How do you feel in front of many people?',
     ],
     quiz: [
-      { q: 'What does ‘shook’ mean?', c: ['slept well', 'got wet', 'became small', 'moved a lot'], a: 3 },
-      { q: 'Where are a snail’s eyes?', c: ['on its shell', 'under its foot', 'on a leaf', 'on its long feelers'], a: 3 },
+      { q: 'What does ‘shook’ mean?', c: ['moved a lot', 'got wet', 'became small', 'slept well'], a: 0 },
+      { q: 'Where are a snail’s eyes?', c: ['on its shell', 'under its foot', 'on its long feelers', 'on a leaf'], a: 2 },
     ],
     lines: [
       ['해설', 'It was night. Taeo was in bed.'],
@@ -351,8 +351,8 @@ export default {
       'What do you do when you lose a game?',
     ],
     quiz: [
-      { q: 'What does ‘hid’ mean?', c: ['jumped very high', 'went where no one can see', 'laughed very loudly', 'won the game'], a: 1 },
-      { q: 'What did Soyul do after she lost again?', c: ['hid in bed', 'asked for one more game', 'broke the sticks', 'went home'], a: 1 },
+      { q: 'What does ‘hid’ mean?', c: ['went where no one can see', 'jumped very high', 'laughed very loudly', 'won the game'], a: 0 },
+      { q: 'What did Soyul do after she lost again?', c: ['hid in bed', 'broke the sticks', 'asked for one more game', 'went home'], a: 2 },
     ],
     lines: [
       ['해설', 'Soyul, Minjae, and Uncle played yut. They threw four sticks.'],
@@ -390,7 +390,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘slippery’ mean?', c: ['very hot', 'full of sugar', 'easy to slide on', 'hard to hear'], a: 2 },
-      { q: 'Why didn’t Grandma call on Sunday?', c: ['Her phone was broken.', 'She was angry.', 'She was sleeping.', 'She was at school.'], a: 0 },
+      { q: 'Why didn’t Grandma call on Sunday?', c: ['She was angry.', 'Her phone was broken.', 'She was sleeping.', 'She was at school.'], a: 1 },
     ],
     lines: [
       ['해설', 'It was seven o’clock on Sunday. The phone rang.'],
@@ -427,8 +427,8 @@ export default {
       'Who do you miss?',
     ],
     quiz: [
-      { q: 'What does ‘buried’ mean?', c: ['put in the ground', 'put in the water', 'gave some food', 'drew a picture'], a: 0 },
-      { q: 'What did Haena put next to the fish tank?', c: ['a new fish', 'a big flower', 'a picture of Bubble', 'a toy boat'], a: 2 },
+      { q: 'What does ‘buried’ mean?', c: ['drew a picture', 'put in the water', 'gave some food', 'put in the ground'], a: 3 },
+      { q: 'What did Haena put next to the fish tank?', c: ['a picture of Bubble', 'a big flower', 'a new fish', 'a toy boat'], a: 0 },
     ],
     lines: [
       ['해설', 'Haena had an orange fish. His name was Bubble.'],
@@ -464,7 +464,7 @@ export default {
       'What can you make for someone you love?',
     ],
     quiz: [
-      { q: 'What does ‘empty’ mean?', c: ['with nothing inside', 'very heavy', 'full of rice', 'hard to open'], a: 0 },
+      { q: 'What does ‘empty’ mean?', c: ['full of rice', 'very heavy', 'with nothing inside', 'hard to open'], a: 2 },
       { q: 'What is Mom’s job?', c: ['a cook', 'a teacher', 'a driver', 'a nurse'], a: 3 },
     ],
     lines: [
@@ -501,7 +501,7 @@ export default {
       'Who do you want to thank today?',
     ],
     quiz: [
-      { q: 'What does ‘shy’ mean?', c: ['very hungry', 'fast and strong', 'a little afraid to talk', 'angry at a friend'], a: 2 },
+      { q: 'What does ‘shy’ mean?', c: ['very hungry', 'a little afraid to talk', 'fast and strong', 'angry at a friend'], a: 1 },
       { q: 'What did the man do in the early morning?', c: ['He planted trees.', 'He swept the leaves.', 'He fixed the bell.', 'He cooked lunch.'], a: 1 },
     ],
     lines: [
@@ -539,7 +539,7 @@ export default {
       'What do you do when you are angry?',
     ],
     quiz: [
-      { q: 'What does ‘grew’ mean?', c: ['got colder', 'got bigger', 'got lost', 'got wet'], a: 1 },
+      { q: 'What does ‘grew’ mean?', c: ['got colder', 'got wet', 'got lost', 'got bigger'], a: 3 },
       { q: 'What were the blue lines in the picture?', c: ['rivers', 'rain', 'birds', 'roads'], a: 1 },
     ],
     lines: [
@@ -576,8 +576,8 @@ export default {
       'What would you change at your playground?',
     ],
     quiz: [
-      { q: 'What does ‘fell down’ mean here?', c: ['got very tall', 'turned blue', 'went to sleep', 'broke and came down'], a: 3 },
-      { q: 'Why couldn’t Suho go to the sand?', c: ['The sand was hot.', 'It was raining.', 'There was a high step.', 'He had no shoes.'], a: 2 },
+      { q: 'What does ‘fell down’ mean here?', c: ['got very tall', 'broke and came down', 'went to sleep', 'turned blue'], a: 1 },
+      { q: 'Why couldn’t Suho go to the sand?', c: ['There was a high step.', 'It was raining.', 'The sand was hot.', 'He had no shoes.'], a: 0 },
     ],
     lines: [
       ['해설', 'Bang, bang! The children’s meeting began.'],
@@ -615,7 +615,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘knock’ mean?', c: ['write a long letter', 'close a window', 'hit a door or wall softly', 'ride a train'], a: 2 },
-      { q: 'What does the new secret sign mean?', c: ['Let’s eat.', 'Go away.', 'Good night.', 'I miss you.'], a: 3 },
+      { q: 'What does the new secret sign mean?', c: ['Let’s eat.', 'Go away.', 'I miss you.', 'Good night.'], a: 2 },
     ],
     lines: [
       ['해설', 'Daon moved to a new town. Junseo wrote a letter.'],
@@ -652,8 +652,8 @@ export default {
       'What do you do when you are scared?',
     ],
     quiz: [
-      { q: 'What does ‘hole’ mean?', c: ['a loud sound', 'a small mirror', 'a warm drink', 'an empty space in something'], a: 3 },
-      { q: 'What happens when Yoona raises her hand?', c: ['The dentist sings.', 'The light goes off.', 'Dad comes in.', 'The dentist stops.'], a: 3 },
+      { q: 'What does ‘hole’ mean?', c: ['a loud sound from a machine', 'an empty space in something', 'a warm drink for your mouth', 'a small mirror for your teeth'], a: 1 },
+      { q: 'What happens when Yoona raises her hand?', c: ['The dentist stops.', 'The light goes off.', 'Dad comes in.', 'The dentist sings.'], a: 0 },
     ],
     lines: [
       ['해설', 'Yoona drank cold water. Her tooth hurt.'],
@@ -690,15 +690,15 @@ export default {
       'When is it hard for you to stop?',
     ],
     quiz: [
-      { q: 'What does ‘missed’ mean here?', c: ['liked it a lot', 'did not see it', 'broke it', 'drew it'], a: 1 },
-      { q: 'What did Hyunwoo draw on the paper?', c: ['three stars', 'three boxes', 'a gold key', 'a robot'], a: 1 },
+      { q: 'What does ‘missed’ mean here?', c: ['liked it a lot', 'broke it', 'did not see it', 'drew it'], a: 2 },
+      { q: 'What did Hyunwoo draw on the paper?', c: ['three stars', 'a robot', 'a gold key', 'three boxes'], a: 3 },
     ],
     lines: [
       ['해설', 'Hyunwoo was playing a game.'],
       ['네모로봇', 'You win! One more game?'],
       ['현우', 'Okay! Just one more!'],
-      ['해설', 'On Saturdays, he and his sister stay at Dad’s house.'],
-      ['누나', 'Hyunwoo, it is eight. Let’s go see the stars!'],
+      ['해설', 'On weekends, he and his sister stay at Dad’s house.'],
+      ['누나', 'Hyunwoo, it is eight. Let’s go see the stars with Dad!'],
       ['현우', 'Wait! Just one more game!'],
       ['해설', 'One game became two. Two games became five.'],
       ['해설', 'His eyes hurt. His neck hurt.'],
@@ -706,7 +706,7 @@ export default {
       ['현우', 'Why do you always say that?'],
       ['네모로봇', 'I am a robot. I never get tired. Only you can stop.'],
       ['해설', 'Hyunwoo looked at the clock. It was after nine.'],
-      ['누나', 'I saw a shooting star. You missed it.'],
+      ['누나', 'Dad and I saw a shooting star. You missed it.'],
       ['현우', 'I am sorry. I wanted to see it, too.'],
       ['해설', 'Hyunwoo drew three boxes on a paper.'],
       ['현우', 'One game, one box. Three boxes, and I stop!'],
@@ -728,7 +728,7 @@ export default {
       'What do you want to do slowly?',
     ],
     quiz: [
-      { q: 'What does ‘last’ mean here?', c: ['after everyone else', 'before everyone else', 'with a friend', 'very loudly'], a: 0 },
+      { q: 'What does ‘last’ mean here?', c: ['very loudly', 'before everyone else', 'with a friend', 'after everyone else'], a: 3 },
       { q: 'What did Sunwoo ask for?', c: ['new paper', 'a new partner', 'more time', 'a red pencil'], a: 2 },
     ],
     lines: [

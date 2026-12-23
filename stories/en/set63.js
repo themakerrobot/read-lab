@@ -10,8 +10,8 @@ export default {
       'Who helps you, and how do you help them?',
     ],
     quiz: [
-      { q: 'What does ‘sting’ mean in this story?', c: ['to sing softly', 'to hurt with a sharp point', 'to swim fast', 'to clean the house'], a: 1 },
-      { q: 'Who wanted to eat the anemone?', c: ['Father Fish', 'Little Fish', 'the eggs', 'the butterflyfish'], a: 3 },
+      { q: 'What does ‘sting’ mean in this story?', c: ['to sing softly', 'to clean the house', 'to swim fast', 'to hurt with a sharp point'], a: 3 },
+      { q: 'Who wanted to eat the anemone?', c: ['Father Fish', 'Little Fish', 'the butterflyfish', 'the eggs'], a: 2 },
     ],
     lines: [
       ['해설', 'The sea is warm. A little clownfish needs a home.'],
@@ -47,8 +47,8 @@ export default {
       'Who took care of you when you were a baby?',
     ],
     quiz: [
-      { q: '“The water moves fast. Dad ‘holds’ the grass.” What does ‘hold’ mean?', c: ['to eat it all', 'to look at it', 'to keep it tight', 'to throw it away'], a: 2 },
-      { q: 'Where does the mom put her eggs?', c: ['under a rock', 'in the dad’s pocket', 'on the sand', 'in a shell'], a: 1 },
+      { q: '“The water moves fast. Dad ‘holds’ the grass.” What does ‘hold’ mean?', c: ['to eat it all', 'to look at it', 'to throw it away', 'to keep it tight'], a: 3 },
+      { q: 'Where does the mom put her eggs?', c: ['under a rock', 'on the sand', 'in the dad’s pocket', 'in a shell'], a: 2 },
     ],
     lines: [
       ['해설', 'Dad Seahorse has a very big tummy.'],
@@ -84,8 +84,8 @@ export default {
       'What animals did you see at the beach?',
     ],
     quiz: [
-      { q: '‘Hundreds of tiny feet.’ What does ‘tiny’ mean?', c: ['very small', 'very old', 'very loud', 'very hot'], a: 0 },
-      { q: 'Why is one arm short?', c: ['The starfish is a baby.', 'The sun is too hot.', 'It is growing back.', 'Mina cut it.'], a: 2 },
+      { q: '‘Hundreds of tiny feet.’ What does ‘tiny’ mean?', c: ['very loud', 'very old', 'very small', 'very hot'], a: 2 },
+      { q: 'Why is one arm short?', c: ['It is growing back.', 'The sun is too hot.', 'The starfish is a baby.', 'Mina cut it.'], a: 0 },
     ],
     lines: [
       ['해설', 'Grandma and Mina walk to the rocks by the sea.'],
@@ -120,8 +120,8 @@ export default {
       'What can you do to keep the sea clean?',
     ],
     quiz: [
-      { q: 'What does ‘guess’ mean here?', c: ['to go to sleep', 'to swim away fast', 'to think of an answer', 'to eat a lot'], a: 2 },
-      { q: 'What looks like a jellyfish in the water?', c: ['a plastic bag', 'an old shoe', 'a green leaf', 'a small boat'], a: 0 },
+      { q: 'What does ‘guess’ mean here?', c: ['to go to sleep', 'to swim away fast', 'to eat a lot', 'to think of an answer'], a: 3 },
+      { q: 'What looks like a jellyfish in the water?', c: ['a green leaf', 'an old shoe', 'a plastic bag', 'a small boat'], a: 2 },
     ],
     lines: [
       ['해설', 'It is night. The moon is bright over the sea.'],
@@ -158,7 +158,7 @@ export default {
       'How can we help the coral reefs?',
     ],
     quiz: [
-      { q: 'What does ‘share’ mean?', c: ['to hide everything', 'to give some to others', 'to break a rock', 'to run away'], a: 1 },
+      { q: 'What does ‘share’ mean?', c: ['to hide everything', 'to break a rock', 'to give some to others', 'to run away'], a: 2 },
       { q: 'What comes out of the parrotfish?', c: ['green grass', 'small eggs', 'hot water', 'white sand'], a: 3 },
     ],
     lines: [
@@ -197,7 +197,7 @@ export default {
     ],
     quiz: [
       { q: '‘The skin is rough.’ What does ‘rough’ mean?', c: ['very wet', 'not smooth', 'very cold', 'not big'], a: 1 },
-      { q: 'What happens after a shark loses a tooth?', c: ['A new tooth moves up.', 'It eats only grass.', 'It stops swimming.', 'It goes to sleep.'], a: 0 },
+      { q: 'What happens after a shark loses a tooth?', c: ['It eats only grass.', 'A new tooth moves up.', 'It stops swimming.', 'It goes to sleep.'], a: 1 },
     ],
     lines: [
       ['해설', 'There is a cleaning shop in the sea.'],
@@ -233,8 +233,8 @@ export default {
       'Who calls your name every day?',
     ],
     quiz: [
-      { q: 'What does ‘above’ mean in ‘above the water’?', c: ['far from it', 'deep in it', 'higher than it', 'as cold as it'], a: 2 },
-      { q: 'What does the clicking sound help dolphins do?', c: ['sleep well', 'jump high', 'call the boat', 'find fish'], a: 3 },
+      { q: 'What does ‘above’ mean in ‘above the water’?', c: ['higher than it', 'deep in it', 'far from it', 'as cold as it'], a: 0 },
+      { q: 'What does the clicking sound help dolphins do?', c: ['sleep well', 'find fish', 'call the boat', 'jump high'], a: 1 },
     ],
     lines: [
       ['해설', 'A small boat stops on the sea.'],
@@ -270,8 +270,8 @@ export default {
       'What do you do with clothes that are too small?',
     ],
     quiz: [
-      { q: '“This house is too tight.” What does ‘tight’ mean?', c: ['too bright', 'too far', 'too small to fit', 'too new'], a: 2 },
-      { q: 'What is too heavy for Little Crab?', c: ['the bottle cap', 'the big empty shell', 'Fancy Crab’s old shell', 'the red flower'], a: 1 },
+      { q: '“This house is too tight.” What does ‘tight’ mean?', c: ['too bright', 'too small to fit', 'too far', 'too new'], a: 1 },
+      { q: 'What is too heavy for Little Crab?', c: ['the big empty shell', 'the bottle cap', 'Fancy Crab’s old shell', 'the red flower'], a: 0 },
     ],
     lines: [
       ['해설', 'Little Crab lives in a shell. But he is growing.'],
@@ -307,8 +307,8 @@ export default {
       'How do you say hello to a friend far away?',
     ],
     quiz: [
-      { q: 'What does ‘shadow’ mean here?', c: ['a dark shape', 'a loud song', 'a big wave', 'a red claw'], a: 0 },
-      { q: 'What does Dad Crab do with his big claw?', c: ['He eats with it.', 'He digs with it.', 'He sleeps on it.', 'He waves it.'], a: 3 },
+      { q: 'What does ‘shadow’ mean here?', c: ['a loud song', 'a dark shape', 'a big wave', 'a red claw'], a: 1 },
+      { q: 'What does Dad Crab do with his big claw?', c: ['He eats with it.', 'He digs with it.', 'He waves it.', 'He sleeps on it.'], a: 2 },
     ],
     lines: [
       ['해설', 'Morning comes. The sea water goes out.'],
@@ -345,8 +345,8 @@ export default {
       'What makes you feel strong?',
     ],
     quiz: [
-      { q: 'What does ‘swallow’ mean here?', c: ['to paint a picture', 'to look around', 'to take into the body', 'to fall down'], a: 2 },
-      { q: 'Why does Big Fish go away?', c: ['Little Puffer is big and has poison.', 'Crab bites him.', 'He is sleepy.', 'The sun comes up.'], a: 0 },
+      { q: 'What does ‘swallow’ mean here?', c: ['to take into the body', 'to look around', 'to paint a picture', 'to fall down'], a: 0 },
+      { q: 'Why does Big Fish go away?', c: ['He hears about poison.', 'Crab bites him.', 'He is sleepy.', 'The sun comes up.'], a: 0 },
     ],
     lines: [
       ['해설', 'Little Puffer swims very slowly.'],
@@ -382,8 +382,8 @@ export default {
       'How are you different from last year?',
     ],
     quiz: [
-      { q: 'What does ‘flat’ mean?', c: ['round like a ball', 'thin and not high', 'long like a rope', 'dark like night'], a: 1 },
-      { q: 'What do the fish put on their bodies to hide?', c: ['red flowers', 'green leaves', 'small shells', 'sand'], a: 3 },
+      { q: 'What does ‘flat’ mean?', c: ['round like a ball', 'dark like night', 'long like a rope', 'thin and not high'], a: 3 },
+      { q: 'What do the fish put on their bodies to hide?', c: ['red flowers', 'green leaves', 'sand', 'small shells'], a: 2 },
     ],
     lines: [
       ['해설', 'One morning, Little Flatfish wakes up.'],
@@ -420,8 +420,8 @@ export default {
       'What things at home use electricity?',
     ],
     quiz: [
-      { q: 'What does ‘weak’ mean?', c: ['not strong', 'not clean', 'very tall', 'very bright'], a: 0 },
-      { q: 'Why did the electric eel come up from the water?', c: ['to sing a song', 'to eat fruit', 'to breathe air', 'to sleep in a tree'], a: 2 },
+      { q: 'What does ‘weak’ mean?', c: ['very tall', 'not clean', 'not strong', 'very bright'], a: 2 },
+      { q: 'Why did the electric eel come up from the water?', c: ['to sing a song', 'to eat fruit', 'to sleep in a tree', 'to breathe air'], a: 3 },
     ],
     lines: [
       ['해설', 'Parrot is a reporter. She is by the Amazon River.'],
@@ -459,7 +459,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘clear’ mean in ‘a clear leaf’?', c: ['very heavy', 'easy to see through', 'full of holes', 'very old'], a: 1 },
-      { q: 'When will the eel lay her eggs?', c: ['on a snowy day', 'on a hot morning', 'on a rainy day', 'on a dark night'], a: 3 },
+      { q: 'When will the eel lay her eggs?', c: ['on a dark night', 'on a hot morning', 'on a rainy day', 'on a snowy day'], a: 0 },
     ],
     lines: [
       ['해설', 'Bird brings a letter to Carp in the river.'],
@@ -497,7 +497,7 @@ export default {
     ],
     quiz: [
       { q: '“A big shark ‘chased’ Squid.” What does ‘chased’ mean?', c: ['sang to him', 'ran after him', 'gave food to him', 'hid from him'], a: 1 },
-      { q: 'How many hearts does Squid have?', c: ['one', 'two', 'three', 'ten'], a: 2 },
+      { q: 'How many hearts does Squid have?', c: ['one', 'two', 'ten', 'three'], a: 3 },
     ],
     lines: [
       ['해설', 'Bang, bang! Judge Turtle starts the sea court.'],
@@ -572,8 +572,8 @@ export default {
       'What was scary at first, but fun later?',
     ],
     quiz: [
-      { q: 'What does ‘breathe’ mean?', c: ['to dive for fish', 'to cut the ice', 'to swim and play', 'to take air in and out'], a: 3 },
-      { q: 'What does Mom use to cut the ice?', c: ['her tail', 'her teeth', 'a stone', 'warm water'], a: 1 },
+      { q: 'What does ‘breathe’ mean?', c: ['to take air in and out', 'to cut the ice', 'to swim and play', 'to dive for fish'], a: 0 },
+      { q: 'What does Mom use to cut the ice?', c: ['her tail', 'warm water', 'a stone', 'her teeth'], a: 3 },
     ],
     lines: [
       ['해설', 'The sea is ice in Antarctica. Seals live here.'],
@@ -610,8 +610,8 @@ export default {
       'What makes you special?',
     ],
     quiz: [
-      { q: 'What does ‘gentle’ mean?', c: ['kind and not rough', 'hungry and angry', 'wet and cold', 'small and fast'], a: 0 },
-      { q: 'What does the diver take a picture of?', c: ['the white sand', 'his own boat', 'the manta’s spots', 'a big shark'], a: 2 },
+      { q: 'What does ‘gentle’ mean?', c: ['wet and cold', 'hungry and angry', 'kind and not rough', 'small and fast'], a: 2 },
+      { q: 'What does the diver take a picture of?', c: ['the white sand', 'the manta’s spots', 'his own boat', 'a big shark'], a: 1 },
     ],
     lines: [
       ['해설', 'A diver goes down into the warm sea.'],
@@ -647,8 +647,8 @@ export default {
       'Would you like to ride in a submarine?',
     ],
     quiz: [
-      { q: 'What does ‘deep’ mean?', c: ['full of light', 'warm and dry', 'near the beach', 'far down'], a: 3 },
-      { q: 'What is behind the little light?', c: ['a yellow star', 'a big mouth', 'an old ship', 'a warm house'], a: 1 },
+      { q: 'What does ‘deep’ mean?', c: ['full of light', 'far down', 'near the beach', 'warm and dry'], a: 1 },
+      { q: 'What is behind the little light?', c: ['a yellow star', 'a warm house', 'an old ship', 'a big mouth'], a: 3 },
     ],
     lines: [
       ['해설', 'A small submarine goes down into the sea.'],
@@ -684,8 +684,8 @@ export default {
       'Who takes care of you when you are sick?',
     ],
     quiz: [
-      { q: 'What does ‘nest’ mean in this story?', c: ['a long river', 'a home for eggs', 'a red flower', 'a sharp tooth'], a: 1 },
-      { q: 'How does Dad Fish bring the babies back?', c: ['in his mouth', 'on his back', 'with a rope', 'in a leaf'], a: 0 },
+      { q: 'What does ‘nest’ mean in this story?', c: ['a home for eggs', 'a long river', 'a red flower', 'a sharp tooth'], a: 0 },
+      { q: 'How does Dad Fish bring the babies back?', c: ['in a leaf', 'on his back', 'with a rope', 'in his mouth'], a: 3 },
     ],
     lines: [
       ['해설', 'It is spring. A little fish is busy in the river.'],
@@ -723,7 +723,7 @@ export default {
       'Why is every animal in the sea important?',
     ],
     quiz: [
-      { q: '“The kelp forest is gone!” What does ‘gone’ mean?', c: ['very green', 'too noisy', 'not here now', 'full of fish'], a: 2 },
+      { q: '“The kelp forest is gone!” What does ‘gone’ mean?', c: ['not here now', 'too noisy', 'very green', 'full of fish'], a: 0 },
       { q: 'What did the sea otter eat to help the forest?', c: ['sea urchins', 'little fish', 'tall kelp', 'the octopus'], a: 0 },
     ],
     lines: [

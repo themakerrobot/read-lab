@@ -10,7 +10,7 @@ export default {
       'If you had one lamp, where would you put it?',
     ],
     quiz: [
-      { q: 'What does ‘clean’ mean?', c: ['very noisy', 'far away', 'not dirty', 'not open'], a: 2 },
+      { q: 'What does ‘clean’ mean?', c: ['very noisy', 'far away', 'not open', 'not dirty'], a: 3 },
       { q: 'What did the neighbor share?', c: ['sweets', 'flowers', 'lamps', 'books'], a: 0 },
     ],
     lines: [
@@ -48,8 +48,8 @@ export default {
       'Who do you want to remember for a long time?',
     ],
     quiz: [
-      { q: 'What does ‘thirsty’ mean?', c: ['wanting to sleep', 'wanting to drink', 'wanting to run', 'wanting to sing'], a: 1 },
-      { q: 'What did Grandpa always do?', c: ['He danced.', 'He painted.', 'He cooked.', 'He whistled.'], a: 3 },
+      { q: 'What does ‘thirsty’ mean?', c: ['wanting to sleep', 'wanting to run', 'wanting to drink', 'wanting to sing'], a: 2 },
+      { q: 'What did Grandpa always do?', c: ['He danced.', 'He whistled.', 'He cooked.', 'He painted.'], a: 1 },
     ],
     lines: [
       ['해설', 'Luis and Rosa live in Mexico.'],
@@ -86,8 +86,8 @@ export default {
       'What do you want to give back to someone?',
     ],
     quiz: [
-      { q: 'What does ‘pour’ mean?', c: ['make water flow out', 'make water very hot', 'drink all the water', 'look for water'], a: 0 },
-      { q: 'What did the family bring to the temple?', c: ['a big fish', 'a new drum', 'a basket of sand', 'a bag of rice'], a: 2 },
+      { q: 'What does ‘pour’ mean?', c: ['drink all the water', 'make water very hot', 'make water flow out', 'look for water'], a: 2 },
+      { q: 'What did the family bring to the temple?', c: ['a basket of sand', 'a new drum', 'a big fish', 'a bag of rice'], a: 0 },
     ],
     lines: [
       ['해설', 'It is April in Thailand. It is very hot.'],
@@ -124,8 +124,8 @@ export default {
       'How do you move when you hear happy music?',
     ],
     quiz: [
-      { q: 'What does ‘giant’ mean?', c: ['very quiet', 'very cold', 'very old', 'very big'], a: 3 },
-      { q: 'What happened to Bia’s umbrella?', c: ['She lost it.', 'It turned inside out.', 'Her uncle sold it.', 'It fell in water.'], a: 1 },
+      { q: 'What does ‘giant’ mean?', c: ['very big', 'very cold', 'very old', 'very quiet'], a: 0 },
+      { q: 'What happened to Bia’s umbrella?', c: ['She lost it.', 'Her uncle sold it.', 'It turned inside out.', 'It fell in water.'], a: 2 },
     ],
     lines: [
       ['해설', 'Bia lives by the sea in Brazil.'],
@@ -162,8 +162,8 @@ export default {
       'Who do you want to give good luck to?',
     ],
     quiz: [
-      { q: 'What does ‘cousin’ mean?', c: ['a teacher at school', 'a friend next door', 'your aunt’s or uncle’s child', 'a small baby animal'], a: 2 },
-      { q: 'What was in the special dumpling?', c: ['a coin', 'a fish', 'a flower', 'a letter'], a: 0 },
+      { q: 'What does ‘cousin’ mean?', c: ['a teacher at school', 'your aunt’s or uncle’s child', 'a friend next door', 'a small baby animal'], a: 1 },
+      { q: 'What was in the special dumpling?', c: ['a flower', 'a fish', 'a coin', 'a letter'], a: 2 },
     ],
     lines: [
       ['해설', 'It is snowy in the north of China.'],
@@ -200,8 +200,8 @@ export default {
       'What old thing do you love?',
     ],
     quiz: [
-      { q: 'What is a ‘waterfall’?', c: ['a cup of water', 'a boat on a lake', 'water falling from high up', 'a fish that can fly'], a: 2 },
-      { q: 'What did Grandpa do with the hole?', c: ['He made it bigger.', 'He sewed it.', 'He painted it black.', 'He did not see it.'], a: 1 },
+      { q: 'What is a ‘waterfall’?', c: ['a cup of water', 'water falling from high up', 'a boat on a lake', 'a fish that can fly'], a: 1 },
+      { q: 'What did Grandpa do with the hole?', c: ['He made it bigger.', 'He did not see it.', 'He painted it black.', 'He sewed it.'], a: 3 },
     ],
     lines: [
       ['해설', 'It is May fifth, Children’s Day in Japan.'],
@@ -237,8 +237,8 @@ export default {
       'Who do you want to be with on a happy day?',
     ],
     quiz: [
-      { q: 'What does ‘thin’ mean?', c: ['not thick', 'not cold', 'not new', 'not loud'], a: 0 },
-      { q: 'What did Ali take to the neighbor?', c: ['a new shirt', 'a red kite', 'a small lamp', 'a bag of grain'], a: 3 },
+      { q: 'What does ‘thin’ mean?', c: ['not cold', 'not thick', 'not new', 'not loud'], a: 1 },
+      { q: 'What did Ali take to the neighbor?', c: ['a bag of grain', 'a red kite', 'a small lamp', 'a new shirt'], a: 0 },
     ],
     lines: [
       ['해설', 'Ali and Amina live in Pakistan.'],
@@ -275,8 +275,8 @@ export default {
       'What would you write in your letter?',
     ],
     quiz: [
-      { q: 'What does ‘knock’ mean?', c: ['close a window', 'hit a door softly', 'write a letter', 'light a candle'], a: 1 },
-      { q: 'What fell out of Ruby’s letter?', c: ['snow', 'candy', 'sand', 'a star'], a: 2 },
+      { q: 'What does ‘knock’ mean?', c: ['close a window', 'light a candle', 'write a letter', 'hit a door softly'], a: 3 },
+      { q: 'What fell out of Ruby’s letter?', c: ['snow', 'candy', 'a star', 'sand'], a: 3 },
     ],
     lines: [
       ['해설', 'Five letters came to our classroom.'],
@@ -313,8 +313,8 @@ export default {
       'What three things are you thankful for today?',
     ],
     quiz: [
-      { q: 'What does ‘share’ mean?', c: ['hide something away', 'break something', 'forget a friend', 'have something together'], a: 3 },
-      { q: 'What did the Wampanoag people bring in 1621?', c: ['five deer', 'five pies', 'ninety boats', 'ninety books'], a: 0 },
+      { q: 'What does ‘share’ mean?', c: ['hide something away', 'break something', 'have something together', 'forget a friend'], a: 2 },
+      { q: 'What did the Wampanoag people bring in 1621?', c: ['five pies', 'five deer', 'ninety boats', 'ninety books'], a: 1 },
     ],
     lines: [
       ['해설', 'It is November in a classroom in the United States.'],
@@ -330,7 +330,7 @@ export default {
       ['선생님', 'That fall, the two groups ate together for three days.'],
       ['노아', 'About ninety Wampanoag men came. They brought five deer.'],
       ['에마', 'Were they good friends after that?'],
-      ['노아', 'No. Later, my people lost much of their land.'],
+      ['노아', 'For some years. But later, my people lost much of their land.'],
       ['노아', 'So for some people, this is a sad day.'],
       ['에마', 'I did not know. Thank you for telling me.'],
       ['노아', 'My grandma says thank you all year.'],
@@ -351,7 +351,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘afraid’ mean?', c: ['hungry', 'sleepy', 'scared', 'proud'], a: 2 },
-      { q: 'Where did the tomato’s family come from?', c: ['Africa', 'the Americas', 'the moon', 'Korea'], a: 1 },
+      { q: 'Where did the tomato’s family come from?', c: ['Africa', 'Korea', 'the moon', 'the Americas'], a: 3 },
     ],
     lines: [
       ['해설', 'We are in a pizza shop in Naples, Italy.'],
@@ -387,7 +387,7 @@ export default {
       'What food do you want to know more about?',
     ],
     quiz: [
-      { q: 'What does ‘sour’ taste like?', c: ['like sugar', 'like a lemon', 'like water', 'like bread'], a: 1 },
+      { q: 'What does ‘sour’ taste like?', c: ['like sugar', 'like water', 'like a lemon', 'like bread'], a: 2 },
       { q: 'What happened to the rice a long time ago?', c: ['People sold it.', 'People painted it.', 'People did not eat it.', 'People gave it to birds.'], a: 2 },
     ],
     lines: [
@@ -425,8 +425,8 @@ export default {
       'What did you learn after many tries?',
     ],
     quiz: [
-      { q: 'What does ‘flip’ mean?', c: ['wash with water', 'cut with a knife', 'eat quickly', 'turn over'], a: 3 },
-      { q: 'What happened to the second tortilla?', c: ['It folded.', 'It puffed up.', 'It turned blue.', 'It flew away.'], a: 0 },
+      { q: 'What does ‘flip’ mean?', c: ['turn over', 'cut with a knife', 'eat quickly', 'wash with water'], a: 0 },
+      { q: 'What happened to the second tortilla?', c: ['It flew away.', 'It puffed up.', 'It turned blue.', 'It folded.'], a: 3 },
     ],
     lines: [
       ['해설', 'It is morning in Mexico. Clap, clap, clap!'],
@@ -463,7 +463,7 @@ export default {
       'What do you share with your neighbors?',
     ],
     quiz: [
-      { q: 'What does ‘guests’ mean?', c: ['people who visit', 'people who sleep', 'very small seeds', 'big round plates'], a: 0 },
+      { q: 'What does ‘guests’ mean?', c: ['people who sleep', 'people who visit', 'very small seeds', 'big round plates'], a: 1 },
       { q: 'How long did the batter wait?', c: ['one hour', 'one month', 'three days', 'one year'], a: 2 },
     ],
     lines: [
@@ -501,7 +501,7 @@ export default {
       'What food is hard for you to wait for?',
     ],
     quiz: [
-      { q: 'What does a ‘detective’ do?', c: ['bakes bread', 'sings songs', 'finds answers to a mystery', 'drives a train'], a: 2 },
+      { q: 'What does a ‘detective’ do?', c: ['bakes bread for a shop', 'sings songs for people', 'drives a train to the city', 'finds answers to a mystery'], a: 3 },
       { q: 'What does the word baguette mean?', c: ['moon', 'stick', 'bird', 'wind'], a: 1 },
     ],
     lines: [
@@ -539,8 +539,8 @@ export default {
       'If your house could move, where would it go?',
     ],
     quiz: [
-      { q: 'What is a ‘roof’?', c: ['the floor of a house', 'the top of a house', 'the door of a house', 'the garden of a house'], a: 1 },
-      { q: 'What did Temur do with the stick?', c: ['He threw it in a river.', 'He made a fire.', 'He gave it to a sheep.', 'He rode it like a horse.'], a: 3 },
+      { q: 'What is a ‘roof’?', c: ['the top of a house', 'the floor of a house', 'the door of a house', 'the garden of a house'], a: 0 },
+      { q: 'What did Temur do with the stick?', c: ['He threw it in a river.', 'He rode it like a horse.', 'He gave it to a sheep.', 'He made a fire.'], a: 1 },
     ],
     lines: [
       ['해설', 'Oyun’s family moved today. They live in Mongolia.'],
@@ -577,8 +577,8 @@ export default {
       'What do you want to learn from your grandparents?',
     ],
     quiz: [
-      { q: 'What does ‘melt’ mean?', c: ['become very hard', 'grow taller', 'turn into water', 'make a loud sound'], a: 2 },
-      { q: 'What does iglu mean?', c: ['house', 'snow', 'knife', 'winter'], a: 0 },
+      { q: 'What does ‘melt’ mean?', c: ['become very hard', 'grow taller', 'make a loud sound', 'turn into water'], a: 3 },
+      { q: 'What does iglu mean?', c: ['winter', 'snow', 'knife', 'house'], a: 3 },
     ],
     lines: [
       ['해설', 'Sila is an Inuit girl in the north of Canada.'],
@@ -615,8 +615,8 @@ export default {
       'What would you do in a house on the water?',
     ],
     quiz: [
-      { q: 'What does ‘float’ mean?', c: ['fall to the ground', 'stay on top of water', 'burn like fire', 'hide under a bed'], a: 1 },
-      { q: 'Who moved with Dara’s family?', c: ['nobody', 'only the cat', 'only Grandpa', 'the whole village'], a: 3 },
+      { q: 'What does ‘float’ mean?', c: ['stay on top of water', 'fall to the ground', 'burn like fire', 'hide under a bed'], a: 0 },
+      { q: 'Who moved with Dara’s family?', c: ['nobody', 'the whole village', 'only Grandpa', 'only the cat'], a: 1 },
     ],
     lines: [
       ['해설', 'Dara lives on a big lake in Cambodia.'],
@@ -653,8 +653,8 @@ export default {
       'What would you show people about your home?',
     ],
     quiz: [
-      { q: 'What does ‘climb’ mean?', c: ['go up', 'fall asleep', 'look back', 'sit down'], a: 0 },
-      { q: 'What did the film maker want at first?', c: ['a small boat', 'a new camera', 'a very high house', 'a pet bird'], a: 2 },
+      { q: 'What does ‘climb’ mean?', c: ['sit down', 'fall asleep', 'look back', 'go up'], a: 3 },
+      { q: 'What did the film maker want at first?', c: ['a very high house', 'a new camera', 'a small boat', 'a pet bird'], a: 0 },
     ],
     lines: [
       ['해설', 'The Korowai people live in a deep forest in Papua.'],
@@ -689,7 +689,7 @@ export default {
       'Which hello do you want to try tomorrow?',
     ],
     quiz: [
-      { q: 'What does ‘peace’ mean?', c: ['a time for lunch', 'a new school', 'a loud party', 'no fighting'], a: 3 },
+      { q: 'What does ‘peace’ mean?', c: ['no fighting', 'a new school', 'a loud party', 'a time for lunch'], a: 0 },
       { q: 'Where did Aroha come from?', c: ['India', 'New Zealand', 'France', 'Nepal'], a: 1 },
     ],
     lines: [
@@ -727,7 +727,7 @@ export default {
       'What new game can you make?',
     ],
     quiz: [
-      { q: 'What does ‘catch’ mean?', c: ['draw a line', 'take with your hand', 'sing a song', 'run far away'], a: 1 },
+      { q: 'What does ‘catch’ mean?', c: ['draw a line', 'sing a song', 'take with your hand', 'run far away'], a: 2 },
       { q: 'What is in Wei’s small bags?', c: ['rice', 'water', 'candy', 'coins'], a: 0 },
     ],
     lines: [

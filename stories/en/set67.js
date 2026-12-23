@@ -10,7 +10,7 @@ export default {
       'How does your family use heat at home?',
     ],
     quiz: [
-      { q: 'What does ‘dark’ mean?', c: ['with no light', 'with no food', 'very hot', 'very soft'], a: 0 },
+      { q: 'What does ‘dark’ mean?', c: ['very soft', 'with no food', 'very hot', 'with no light'], a: 3 },
       { q: 'Why did the wild animals stay away?', c: ['They were asleep.', 'It was raining.', 'They were full.', 'They were afraid of fire.'], a: 3 },
     ],
     lines: [
@@ -49,7 +49,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘ceiling’ mean?', c: ['the floor of a room', 'the top of a room', 'a small door', 'a big window'], a: 1 },
-      { q: 'What did people use to make the colors?', c: ['milk and honey', 'grass and rain', 'red earth and black charcoal', 'flowers and snow'], a: 2 },
+      { q: 'What did people use to make the colors?', c: ['red earth and black charcoal', 'grass and rain', 'milk and honey', 'flowers and snow'], a: 0 },
     ],
     lines: [
       ['해설', 'It was 1879 in the north of Spain.'],
@@ -86,8 +86,8 @@ export default {
       'What plant do you want to grow?',
     ],
     quiz: [
-      { q: 'What does ‘village’ mean?', c: ['a very big river', 'a kind of bread', 'a small seed', 'a small group of homes'], a: 3 },
-      { q: 'What happened to the seeds that fell?', c: ['They grew into wheat.', 'A goat ate them.', 'They turned to stone.', 'The river took them.'], a: 0 },
+      { q: 'What does ‘village’ mean?', c: ['a very big river', 'a kind of bread', 'a small group of homes', 'a small seed'], a: 2 },
+      { q: 'What happened to the seeds that fell?', c: ['A goat ate them.', 'They grew into wheat.', 'They turned to stone.', 'The river took them.'], a: 1 },
     ],
     lines: [
       ['해설', 'This story began about ten thousand years ago.'],
@@ -124,8 +124,8 @@ export default {
       'What things with wheels did you see today?',
     ],
     quiz: [
-      { q: 'What does ‘heavy’ mean?', c: ['easy to eat', 'very quiet', 'hard to lift', 'full of color'], a: 2 },
-      { q: 'What does the potter’s wheel help to make?', c: ['shoes', 'round pots', 'bicycles', 'books'], a: 1 },
+      { q: 'What does ‘heavy’ mean?', c: ['hard to lift', 'very quiet', 'easy to eat', 'full of color'], a: 0 },
+      { q: 'What does the potter’s wheel help to make?', c: ['round pots', 'shoes', 'bicycles', 'books'], a: 0 },
     ],
     lines: [
       ['해설', 'It was night at the museum.'],
@@ -162,8 +162,8 @@ export default {
       'What is hard to do without writing?',
     ],
     quiz: [
-      { q: 'What does ‘count’ mean?', c: ['find how many', 'run very fast', 'sing a song', 'wash with water'], a: 0 },
-      { q: 'What did students press into the clay?', c: ['a feather', 'a sheep bone', 'a gold ring', 'a cut reed'], a: 3 },
+      { q: 'What does ‘count’ mean?', c: ['sing a song', 'run very fast', 'find how many', 'wash with water'], a: 2 },
+      { q: 'What did students press into the clay?', c: ['a feather', 'a cut reed', 'a gold ring', 'a sheep bone'], a: 1 },
     ],
     lines: [
       ['해설', 'This is Mesopotamia, over five thousand years ago.'],
@@ -199,7 +199,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘strong’ mean?', c: ['easy to break', 'easy to lose', 'hard to break', 'hard to see'], a: 2 },
-      { q: 'Where were the king’s laws written?', c: ['on a big stone', 'on a small leaf', 'on a wooden door', 'on a sheep skin'], a: 0 },
+      { q: 'Where were the king’s laws written?', c: ['on a sheep skin', 'on a small leaf', 'on a wooden door', 'on a big stone'], a: 3 },
     ],
     lines: [
       ['해설', 'We are in Babylon, almost four thousand years ago.'],
@@ -236,8 +236,8 @@ export default {
       'Is there a river near your home?',
     ],
     quiz: [
-      { q: 'What does ‘flood’ mean?', c: ['a long dry road', 'too much water on land', 'a small boat', 'a cold wind'], a: 1 },
-      { q: 'What gift did the river leave?', c: ['gold rings', 'white snow', 'big fish', 'rich black soil'], a: 3 },
+      { q: 'What does ‘flood’ mean?', c: ['too much water on land', 'a long dry road', 'a small boat', 'a cold wind'], a: 0 },
+      { q: 'What gift did the river leave?', c: ['gold rings', 'rich black soil', 'big fish', 'white snow'], a: 1 },
     ],
     lines: [
       ['해설', 'Listen! A long river is talking.'],
@@ -274,8 +274,8 @@ export default {
       'Do you keep a diary?',
     ],
     quiz: [
-      { q: 'What does ‘thin’ mean?', c: ['not thick', 'not clean', 'not old', 'not cold'], a: 0 },
-      { q: 'Why did papyrus last so long in Egypt?', c: ['It was made of gold.', 'It was under the sea.', 'The land is very dry.', 'The land is very cold.'], a: 2 },
+      { q: 'What does ‘thin’ mean?', c: ['not old', 'not clean', 'not thick', 'not cold'], a: 2 },
+      { q: 'Why did papyrus last so long in Egypt?', c: ['It was made of gold.', 'It was under the sea.', 'The land is very cold.', 'The land is very dry.'], a: 3 },
     ],
     lines: [
       ['해설', 'A tall plant grew by the Nile River.'],
@@ -312,8 +312,8 @@ export default {
       'What did you wait a long time for?',
     ],
     quiz: [
-      { q: 'What does ‘careful’ mean?', c: ['very noisy', 'going very fast', 'very hungry', 'trying not to break things'], a: 3 },
-      { q: 'What did Carter use to look into the room?', c: ['a mirror', 'a candle', 'a mask', 'a map'], a: 1 },
+      { q: 'What does ‘careful’ mean?', c: ['very noisy', 'trying not to break things', 'very hungry', 'going very fast'], a: 1 },
+      { q: 'What did Carter use to look into the room?', c: ['a mirror', 'a map', 'a mask', 'a candle'], a: 3 },
     ],
     lines: [
       ['해설', 'It was November 1922 in Egypt.'],
@@ -350,8 +350,8 @@ export default {
       'How can we keep our town clean?',
     ],
     quiz: [
-      { q: 'What does ‘straight’ mean?', c: ['without a turn', 'without a light', 'full of water', 'full of holes'], a: 0 },
-      { q: 'What was the child’s toy cart made of?', c: ['gold', 'wood', 'clay', 'paper'], a: 2 },
+      { q: 'What does ‘straight’ mean?', c: ['full of holes', 'without a light', 'full of water', 'without a turn'], a: 3 },
+      { q: 'What was the child’s toy cart made of?', c: ['gold', 'clay', 'wood', 'paper'], a: 1 },
     ],
     lines: [
       ['해설', 'Captain and Robot took a trip in their minds.'],
@@ -388,8 +388,8 @@ export default {
       'Can you draw a word like a picture?',
     ],
     quiz: [
-      { q: 'What does ‘medicine’ mean?', c: ['something to play with', 'something to wear', 'something to sit on', 'something to help sick people'], a: 3 },
-      { q: 'What did Wang Yirong find on the bones?', c: ['old writing', 'gold and silver', 'a small map', 'red flowers'], a: 0 },
+      { q: 'What does ‘medicine’ mean?', c: ['something to help sick people', 'something to wear', 'something to sit on', 'something to play with'], a: 0 },
+      { q: 'What did the scholar find on the bones?', c: ['a small map', 'gold and silver', 'old writing', 'red flowers'], a: 2 },
     ],
     lines: [
       ['해설', 'This is China, over three thousand years ago.'],
@@ -425,7 +425,7 @@ export default {
       'Which letter do you like best?',
     ],
     quiz: [
-      { q: 'What does ‘borrowed’ mean?', c: ['threw away', 'took and used', 'forgot quickly', 'painted red'], a: 1 },
+      { q: 'What does ‘borrowed’ mean?', c: ['took and used', 'threw away', 'forgot quickly', 'painted red'], a: 0 },
       { q: 'What did the purple color come from?', c: ['grapes', 'flowers', 'sea snails', 'old wood'], a: 2 },
     ],
     lines: [
@@ -464,7 +464,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘maze’ mean?', c: ['a place to get lost in', 'a place to buy food', 'a ship for kings', 'a jar for oil'], a: 0 },
-      { q: 'What blue animals were on the wall?', c: ['birds', 'horses', 'cats', 'dolphins'], a: 3 },
+      { q: 'What blue animals were on the wall?', c: ['birds', 'dolphins', 'cats', 'horses'], a: 1 },
     ],
     lines: [
       ['해설', 'A girl and her grandpa are on Crete, in Greece.'],
@@ -500,7 +500,7 @@ export default {
       'What sport do you like to practice?',
     ],
     quiz: [
-      { q: 'What does ‘winner’ mean?', c: ['the person who is last', 'the person who cooks', 'the person who is first', 'the person who watches'], a: 2 },
+      { q: 'What does ‘winner’ mean?', c: ['the person who is first', 'the person who cooks', 'the person who is last', 'the person who watches'], a: 0 },
       { q: 'What was Koroibos’s job?', c: ['a teacher', 'a baker', 'a sailor', 'a king'], a: 1 },
     ],
     lines: [
@@ -537,8 +537,8 @@ export default {
       'What hard thing did you finish?',
     ],
     quiz: [
-      { q: 'What does ‘messenger’ mean?', c: ['a person who carries news', 'a person who sells bread', 'a person who paints', 'a person who grows wheat'], a: 0 },
-      { q: 'What was Marathon first?', c: ['a food', 'a king’s name', 'a song', 'the name of a place'], a: 3 },
+      { q: 'What does ‘messenger’ mean?', c: ['a person who paints', 'a person who sells bread', 'a person who carries news', 'a person who grows wheat'], a: 2 },
+      { q: 'What was Marathon first?', c: ['a food', 'a king’s name', 'the name of a place', 'a song'], a: 2 },
     ],
     lines: [
       ['해설', 'A detective and a helper had a new question.'],
@@ -575,7 +575,7 @@ export default {
       'How can you help a friend who is afraid?',
     ],
     quiz: [
-      { q: 'What does ‘shadow’ mean?', c: ['a loud sound', 'a dark shape made by light', 'a long horse ride', 'a bag of gold'], a: 1 },
+      { q: 'What does ‘shadow’ mean?', c: ['a loud sound', 'a bag of gold', 'a long horse ride', 'a dark shape made by light'], a: 3 },
       { q: 'What did the prince do for the horse?', c: ['He gave it a crown.', 'He cut its hair.', 'He sold it.', 'He turned it to the sun.'], a: 3 },
     ],
     lines: [
@@ -614,8 +614,8 @@ export default {
       'What is your favorite book?',
     ],
     quiz: [
-      { q: 'What does ‘copy’ mean?', c: ['make another one the same', 'throw it into water', 'hide it under a bed', 'sell it for gold'], a: 0 },
-      { q: 'What did Eratosthenes use to measure the Earth?', c: ['ships', 'songs', 'shadows', 'horses'], a: 2 },
+      { q: 'What does ‘copy’ mean?', c: ['hide it under a bed', 'throw it into water', 'make another one the same', 'sell it for gold'], a: 2 },
+      { q: 'What did Eratosthenes use to measure the Earth?', c: ['shadows', 'songs', 'ships', 'horses'], a: 0 },
     ],
     lines: [
       ['해설', 'This story is about a very old library.'],
@@ -652,8 +652,8 @@ export default {
       'Who would you make with clay?',
     ],
     quiz: [
-      { q: 'What does ‘pieces’ mean?', c: ['long songs', 'cold winds', 'small parts', 'new roads'], a: 2 },
-      { q: 'What did the farmer see on the soldiers?', c: ['different faces', 'gold crowns', 'long letters', 'bird wings'], a: 0 },
+      { q: 'What does ‘pieces’ mean?', c: ['long songs', 'cold winds', 'new roads', 'small parts'], a: 3 },
+      { q: 'What did the farmer see on the soldiers?', c: ['long letters', 'gold crowns', 'different faces', 'bird wings'], a: 2 },
     ],
     lines: [
       ['해설', 'A clay soldier stood under the ground in China.'],
@@ -690,7 +690,7 @@ export default {
       'Who do you want to send a letter to?',
     ],
     quiz: [
-      { q: 'What does ‘guards’ mean?', c: ['paints with a brush', 'breaks into parts', 'sells for money', 'watches and keeps safe'], a: 3 },
+      { q: 'What does ‘guards’ mean?', c: ['watches and keeps safe', 'breaks into parts', 'sells for money', 'paints with a brush'], a: 0 },
       { q: 'How did soldiers send news in the day?', c: ['with birds', 'with smoke', 'with songs', 'with flags'], a: 1 },
     ],
     lines: [
@@ -728,8 +728,8 @@ export default {
       'Did you ever say sorry and change?',
     ],
     quiz: [
-      { q: 'What does ‘kind’ mean?', c: ['tall and strong', 'nice to others', 'fast and loud', 'rich and famous'], a: 1 },
-      { q: 'Why was King Ashoka sad after the war?', c: ['He lost his crown.', 'He lost the war.', 'His lion ran away.', 'Many people died.'], a: 3 },
+      { q: 'What does ‘kind’ mean?', c: ['tall and strong', 'rich and famous', 'fast and loud', 'nice to others'], a: 3 },
+      { q: 'Why was King Ashoka sad after the war?', c: ['He lost his crown.', 'Many people died.', 'His lion ran away.', 'He lost the war.'], a: 1 },
     ],
     lines: [
       ['해설', 'Let’s imagine a road in India, long ago.'],

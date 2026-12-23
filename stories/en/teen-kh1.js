@@ -10,8 +10,8 @@ export default {
       'If someone found one of your things six thousand years from now, what might they guess about you?',
     ],
     quiz: [
-      { q: 'What is a ‘hearth’?', c: ['a net for fishing', 'a sharp tool', 'a place for a fire', 'a pit for nuts'], a: 2 },
-      { q: 'What brought the Amsa-dong site to light in 1925?', c: ['a great flood', 'a king’s order', 'an old map', 'a road project'], a: 0 },
+      { q: 'What is a ‘hearth’?', c: ['a place for a fire', 'a sharp tool', 'a net for fishing', 'a pit for nuts'], a: 0 },
+      { q: 'What brought the Amsa-dong site to light in 1925?', c: ['an old map', 'a king’s order', 'a great flood', 'a road project'], a: 2 },
     ],
     lines: [
       ['해설', 'About six thousand years ago, people lived by the Han River in what is now Amsa-dong, Seoul.'],
@@ -48,8 +48,8 @@ export default {
       'Have you ever done something that was possible only because many people joined in?',
     ],
     quiz: [
-      { q: 'What does ‘swells’ mean?', c: ['breaks', 'burns', 'sinks', 'gets bigger'], a: 3 },
-      { q: 'Why does the mother not pull the rope?', c: ['She is afraid of the stone.', 'She is cooking for the workers.', 'She is cutting wood.', 'She is from another village.'], a: 1 },
+      { q: 'What does ‘swells’ mean?', c: ['breaks', 'gets bigger', 'sinks', 'burns'], a: 1 },
+      { q: 'Why does the mother not pull the rope?', c: ['She is cooking for the workers.', 'She is afraid of the stone.', 'She is cutting wood.', 'She is from another village.'], a: 0 },
     ],
     lines: [
       ['해설', 'It was late autumn in the Bronze Age, and people gathered in the harvested fields.'],
@@ -87,8 +87,8 @@ export default {
       'Do more laws make a society safer, or is something else needed?',
     ],
     quiz: [
-      { q: 'What does ‘ashamed’ mean here?', c: ['feeling loss of respect', 'feeling very hungry', 'feeling proud', 'feeling sleepy'], a: 0 },
-      { q: 'Why do some scholars doubt the part about five hundred thousand coins?', c: ['The book was lost.', 'Nobody stole anything.', 'It matches a payment in Han law.', 'Grain was not used.'], a: 2 },
+      { q: 'What does ‘ashamed’ mean here?', c: ['feeling sleepy', 'feeling very hungry', 'feeling proud', 'feeling loss of respect'], a: 3 },
+      { q: 'Why do some scholars doubt the part about five hundred thousand coins?', c: ['The book was lost.', 'It matches a payment in Han law.', 'Nobody stole anything.', 'Grain was not used.'], a: 1 },
     ],
     lines: [
       ['해설', 'In the history club room, eight boxes were drawn on the board. Only three were filled.'],
@@ -105,7 +105,7 @@ export default {
       ['선생님', 'So the money part may have been added after Han China conquered Gojoseon.'],
       ['도윤', 'One record may hold layers from different times.'],
       ['재연', 'It also says that freed thieves were still ashamed and could hardly find anyone to marry.'],
-      ['선생님', 'And it says that people lived without closing their doors at night.'],
+      ['선생님', 'And it says that people lived without closing their doors.'],
       ['재연', 'That sounds too beautiful. Maybe the writer wanted to praise the old days.'],
       ['선생님', 'A wonderful doubt! We must also ask why a writer wrote something.'],
       ['해설', 'The book adds that after Han officials and merchants came, thieves appeared at night.'],
@@ -126,8 +126,8 @@ export default {
       'What resources or technologies connect countries today, as iron once did?',
     ],
     quiz: [
-      { q: 'What does ‘rust’ mean in this story?', c: ['a kind of boat', 'the reddish coating on old iron', 'a small hammer', 'a bright flame'], a: 1 },
-      { q: 'What was found in Haman in 1992?', c: ['a stone monument', 'a wooden ship', 'a gold crown', 'armor for a horse'], a: 3 },
+      { q: 'What does ‘rust’ mean in this story?', c: ['the reddish coating on old iron', 'a kind of boat made of iron', 'a small hammer used by a smith', 'a bright flame in a hot furnace'], a: 0 },
+      { q: 'What was found in Haman in 1992?', c: ['armor for a horse', 'a wooden ship', 'a gold crown', 'a stone monument'], a: 0 },
     ],
     lines: [
       ['해설', 'This is a story told by a piece of iron. Iron cannot speak, so it is imagined.'],
@@ -163,8 +163,8 @@ export default {
       'When two records describe one event differently, how do you decide what to believe?',
     ],
     quiz: [
-      { q: 'What does ‘exaggerated’ mean?', c: ['forgotten quickly', 'written in secret', 'made to seem bigger than the truth', 'copied by hand'], a: 2 },
-      { q: 'Who raised the stele in 414?', c: ['King Jangsu', 'A Chinese scholar', 'King Chumo', 'A Japanese officer'], a: 0 },
+      { q: 'What does ‘exaggerated’ mean?', c: ['forgotten quickly by the people', 'written in a secret language', 'copied by hand onto a sheet of paper', 'made to seem bigger than the truth'], a: 3 },
+      { q: 'Who raised the stele in 414?', c: ['King Chumo', 'A Chinese scholar', 'King Jangsu', 'A Japanese officer'], a: 2 },
     ],
     lines: [
       ['해설', 'In Ji’an, China, once a capital of Goguryeo, a reporter stood before a giant stone.'],
@@ -202,7 +202,7 @@ export default {
       'Have you ever had to choose between doing something fast and doing it well?',
     ],
     quiz: [
-      { q: 'What does ‘robbed’ mean?', c: ['painted again', 'filled with water', 'covered with bricks', 'had things stolen from it'], a: 3 },
+      { q: 'What does ‘robbed’ mean?', c: ['had things stolen from it', 'filled with water', 'covered with bricks', 'painted again'], a: 0 },
       { q: 'How was the tomb found?', c: ['A king’s map showed it.', 'Workers were digging a drain.', 'A farmer lost a cow.', 'A flood broke the wall.'], a: 1 },
     ],
     lines: [
@@ -221,8 +221,8 @@ export default {
       ['해설', 'The stone said that he died in 523 at sixty-two and was laid here two years later.'],
       ['해설', 'The other stone said that land for the tomb was bought from the gods of the earth.'],
       ['손녀', 'Even a king had to buy land!'],
-      ['해설', 'There were gold crown ornaments, earrings, and mirrors, over four thousand six hundred objects in all.'],
-      ['해설', 'The brick tomb followed a Chinese style, and the coffins were made of Japanese pine.'],
+      ['해설', 'There were gold crown ornaments, earrings, and mirrors, over five thousand two hundred objects by a later count.'],
+      ['해설', 'The brick tomb followed a Chinese style, and the coffins were made of umbrella pine from Japan.'],
       ['손녀', 'You must be very proud.'],
       ['할아버지', 'I am. But I am ashamed, too.'],
       ['할아버지', 'Reporters and crowds rushed in. We panicked and removed everything in a single night.'],
@@ -241,8 +241,8 @@ export default {
       'When an explanation flatters your own country, how can you stay fair?',
     ],
     quiz: [
-      { q: 'What does ‘equals’ mean here?', c: ['sides of the same rank', 'enemies in a war', 'members of one family', 'makers of swords'], a: 0 },
-      { q: 'What do both scholars agree on?', c: ['The sword was made in 408.', 'The sword was used in battle.', 'Baekje and Wa had close ties.', 'The sword was made in China.'], a: 2 },
+      { q: 'What does ‘equals’ mean here?', c: ['members of one family', 'enemies in a war', 'sides of the same rank', 'makers of swords'], a: 2 },
+      { q: 'What does Professor Yun say near the end?', c: ['The sword was made in 408.', 'The sword was used in battle.', 'Baekje and Wa had close ties.', 'The sword was made in China.'], a: 2 },
     ],
     lines: [
       ['해설', 'An old shrine in Nara, Japan, keeps a strange sword that was made in Baekje.'],
@@ -280,11 +280,11 @@ export default {
       'Are there walls today that people are born behind?',
     ],
     quiz: [
-      { q: 'What does ‘talent’ mean?', c: ['a family name', 'natural skill', 'a long journey', 'a royal order'], a: 1 },
-      { q: 'What happened after Seol Gyedu died in battle?', c: ['Silla made him a king.', 'His friends sailed to Tang.', 'His name was removed.', 'The Tang emperor honored him.'], a: 3 },
+      { q: 'What does ‘talent’ mean?', c: ['a family name', 'a royal order', 'a long journey', 'natural skill'], a: 3 },
+      { q: 'What happened after Seol Gyedu died in battle?', c: ['Silla made him a king.', 'The Tang emperor honored him.', 'His name was removed.', 'His friends sailed to Tang.'], a: 1 },
     ],
     lines: [
-      ['해설', 'In the early seventh century, four young men sat drinking in the capital of Silla.'],
+      ['해설', 'In the early seventh century, a few young men sat drinking in the capital of Silla.'],
       ['친구', 'Let us share our dreams. I hope to rise to the rank of Achan.'],
       ['설계두', 'Achan? Even in your dreams, you stop where the law tells you to stop.'],
       ['해설', 'Silla had seventeen official ranks, but not everyone could climb to the top.'],
@@ -320,7 +320,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘collapsed’ mean?', c: ['grew taller', 'caught fire', 'fell down suddenly', 'turned to ice'], a: 2 },
-      { q: 'Why did the Tang army finally leave?', c: ['Cold came and food ran low.', 'A new army arrived.', 'The fortress surrendered.', 'The emperor was captured.'], a: 0 },
+      { q: 'Why did the Tang army finally leave?', c: ['A new army arrived.', 'Cold came and food ran low.', 'The fortress surrendered.', 'The emperor was captured.'], a: 1 },
     ],
     lines: [
       ['해설', 'It was the summer of 645 at Ansi Fortress in Goguryeo. We imagine it through a girl’s eyes.'],
@@ -358,8 +358,8 @@ export default {
       'How could several countries study a shared ancient land together?',
     ],
     quiz: [
-      { q: 'What does ‘scattered’ mean?', c: ['written in gold', 'hidden on purpose', 'told as a joke', 'spread over many places'], a: 3 },
-      { q: 'What was found in 1980?', c: ['a letter to Japan', 'the tomb of a princess', 'the house of Yu Deukgong', 'a Goryeo history book'], a: 1 },
+      { q: 'What does ‘scattered’ mean?', c: ['spread over many places', 'hidden on purpose', 'told as a joke', 'written in gold'], a: 0 },
+      { q: 'What was found in 1980?', c: ['a letter to Japan', 'the house of Yu Deukgong', 'the tomb of a princess', 'a Goryeo history book'], a: 2 },
     ],
     lines: [
       ['해설', 'Around 1784, in Joseon’s capital, a candle burned late in the room of the scholar Yu Deukgong.'],
@@ -397,8 +397,8 @@ export default {
       'Why might a group be strong when it welcomes people of any background?',
     ],
     quiz: [
-      { q: 'What does ‘pirates’ mean?', c: ['robbers at sea', 'monks in a temple', 'royal guards', 'ship builders'], a: 0 },
-      { q: 'Why did the nobles oppose the marriage?', c: ['The girl was too young.', 'The king wanted a Tang princess.', 'Jang’s family was not noble.', 'Jang had lost his ships.'], a: 2 },
+      { q: 'What does ‘pirates’ mean?', c: ['ship builders', 'monks in a temple', 'royal guards', 'robbers at sea'], a: 3 },
+      { q: 'Why did the nobles oppose the marriage?', c: ['The girl was too young.', 'The king wanted a Tang princess.', 'Jang had lost his ships.', 'Jang’s family was not noble.'], a: 3 },
     ],
     lines: [
       ['해설', 'In 839, the Japanese monk Ennin was staying at a Silla temple on the coast of Tang China.'],
@@ -418,7 +418,7 @@ export default {
       ['해설', 'In 840, Ennin wrote a letter to Jang, whom he had never met, asking for help.'],
       ['엔닌', 'I wrote that I had long heard his great name and deeply respected him.'],
       ['선원', 'He is more than a merchant now. He has helped to make a king.'],
-      ['통역', 'The next king wished to marry Jang’s daughter, but the nobles were furious.'],
+      ['통역', 'That king soon died. His son wished to marry Jang’s daughter, but the nobles were furious.'],
       ['선원', 'They did not ask about his birth when they needed his soldiers.'],
       ['해설', 'Then a man who had once served Jang came as a false friend and killed him.'],
       ['해설', 'One Korean history says 846, but many scholars prefer 841, based on Japanese records.'],
@@ -454,7 +454,7 @@ export default {
       ['해설', 'People later said that Huang Chao fell from his seat when he read it.'],
       ['동자승', 'You were famous there. Why did you come back?'],
       ['최치원', 'I missed my parents, and I wanted to use my learning for my own country.'],
-      ['해설', 'He returned in 885, but Silla was breaking apart. Hungry farmers were rising everywhere.'],
+      ['해설', 'He returned in 885, but Silla was growing weak. In 889, farmers crushed by taxes rose up in many places.'],
       ['해설', 'The third letter. Father, in 894 I gave Queen Jinseong more than ten ideas for reform.'],
       ['해설', 'She was pleased and made me an Achan, the last step that we can climb.'],
       ['해설', 'But nothing was carried out. The nobles did not read my plan. They read my birth.'],
@@ -475,7 +475,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘armor’ mean?', c: ['a ripe fruit', 'a secret letter', 'metal clothes for battle', 'a wedding gift'], a: 2 },
-      { q: 'How many wives did Wang Geon have in all?', c: ['twenty-nine', 'four', 'nine', 'ninety'], a: 0 },
+      { q: 'How many wives did Wang Geon have in all?', c: ['ninety', 'four', 'nine', 'twenty-nine'], a: 3 },
     ],
     lines: [
       ['해설', 'Silla was falling, and all over the land, strong men called themselves generals.'],
@@ -514,7 +514,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘recommended’ mean here?', c: ['punished in public', 'paid a large sum', 'forgot completely', 'said that someone was suitable'], a: 3 },
-      { q: 'How did the hero’s son finally get an office?', c: ['He passed the exam.', 'His family’s rank gave it to him.', 'He won a battle.', 'He bought it from a merchant.'], a: 1 },
+      { q: 'How did the young man from Gaegyeong finally get an office?', c: ['He passed the exam.', 'He won a battle.', 'His family’s rank gave it to him.', 'He bought it from a merchant.'], a: 2 },
     ],
     lines: [
       ['해설', 'It was 958 in Gaegyeong, the capital of Goryeo. The country’s first state exam was about to begin.'],
@@ -535,7 +535,7 @@ export default {
       ['해설', 'The exam became part of the system. Over six thousand people passed its main literary exam in Goryeo.'],
       ['해설', 'There were also exams for doctors and legal experts, but almost none for soldiers.'],
       ['공신아들', 'In the end, I got an office through my family’s rank.'],
-      ['해설', 'Sons of high officials could enter without an exam. There were two doors, and one was much wider.'],
+      ['해설', 'Sons of high officials could enter without an exam. There were two doors, and one opened only by birth.'],
       ['해설', 'Some people disliked the exam and said that the king favored men of letters too much.'],
       ['고을선비', 'Now I teach children in my hometown. Two years later, a young man named Seo Hui passed.'],
       ['해설', 'He later won land for Goryeo by talking with the Khitan.'],
@@ -551,8 +551,8 @@ export default {
       'How should we remember people who did both good and bad things?',
     ],
     quiz: [
-      { q: 'What does ‘excuse’ mean here?', c: ['a reason given to hide the real one', 'a promise of peace', 'a weapon with blades', 'a letter of thanks'], a: 0 },
-      { q: 'What did Gang Jo say when the Khitan emperor wanted his service?', c: ['He asked for time.', 'He offered land.', 'He said he was a man of Goryeo.', 'He agreed at once.'], a: 2 },
+      { q: 'What does ‘excuse’ mean here?', c: ['a promise of peace', 'a reason given to hide the real one', 'a weapon with blades', 'a letter of thanks'], a: 1 },
+      { q: 'What did Gang Jo say when the Khitan emperor wanted his service?', c: ['He asked for time.', 'He offered land.', 'He agreed at once.', 'He said he was a man of Goryeo.'], a: 3 },
     ],
     lines: [
       ['해설', 'A court of history opened in the school hall. The accused was Gang Jo, a general of Goryeo.'],
@@ -590,7 +590,7 @@ export default {
       'How would you share your feelings with someone whose language you do not know?',
     ],
     quiz: [
-      { q: 'What does ‘current’ mean here?', c: ['a small coin', 'today’s news', 'a wooden dock', 'the flow of water'], a: 3 },
+      { q: 'What does ‘current’ mean here?', c: ['the flow of water', 'today’s news', 'a wooden dock', 'a small coin'], a: 0 },
       { q: 'What happened to the wife in the song’s story?', c: ['She became a merchant.', 'She was sent back home.', 'She stayed in China.', 'She won the game.'], a: 1 },
     ],
     lines: [
@@ -607,7 +607,7 @@ export default {
       ['뱃소년', 'The Yeseong. And this port is named after that guesthouse on the hill, Byeokranjeong.'],
       ['대식상인', 'This is incense, the dried tears of a tree. Smell it.'],
       ['뱃소년', 'It smells like a temple, but warmer, like sunshine!'],
-      ['해설', 'Arab merchants came again the next year. In 1040, they brought mercury and perfumes to the king.'],
+      ['해설', 'Arab merchants came again the next year. In 1040, they brought mercury and incense to the king.'],
       ['송상인', 'Not only goods travel by ship. Rumors, diseases, and songs do, too.'],
       ['뱃소년', 'I know a song like that. My grandmother told me its story.'],
       ['해설', 'A Chinese merchant who was good at board games saw a beautiful wife by this river.'],
@@ -629,8 +629,8 @@ export default {
       'What does a society need so that birth does not decide a person’s life?',
     ],
     quiz: [
-      { q: 'What does ‘whip’ refer to in this story?', c: ['something used to beat people', 'a warm coat', 'a kind of drum', 'a secret letter'], a: 0 },
-      { q: 'What did Sunjeong receive for reporting the plan?', c: ['a high office', 'a piece of land', 'silver and his freedom', 'a yellow paper'], a: 2 },
+      { q: 'What does ‘whip’ refer to in this story?', c: ['a drum played at a temple', 'a thick coat worn in winter', 'something used to beat people', 'a secret letter on yellow paper'], a: 2 },
+      { q: 'What did Sunjeong receive for reporting the plan?', c: ['a high office', 'silver and his freedom', 'a piece of land', 'a yellow paper'], a: 1 },
     ],
     lines: [
       ['해설', 'It was 1198, on a hill north of Gaegyeong, the capital of Goryeo. The sound of axes stopped.'],
@@ -647,7 +647,7 @@ export default {
       ['만적', 'We will meet at a temple, beat drums, and rise against our masters.'],
       ['만적', 'We will burn the slave records. Then no one in this land will be a slave.'],
       ['젊은노비', 'They were frightening words. My hand was sweating, but I could not let go of the paper.'],
-      ['해설', 'When the day came, only a few hundred people appeared.'],
+      ['해설', 'When the day came, not even a few hundred people appeared.'],
       ['만적', 'We are too few. We will meet again in four days. Tell no one, or we all die.'],
       ['순정', 'What if we fail? Will my family die because of me?'],
       ['해설', 'No record tells us his thoughts. It says only that Sunjeong told his master everything.'],
@@ -669,8 +669,8 @@ export default {
       'How can we judge whether to make peace or to fight to the end?',
     ],
     quiz: [
-      { q: 'What does ‘puzzled’ mean?', c: ['proud and happy', 'confused', 'badly hurt', 'very sleepy'], a: 1 },
-      { q: 'Who sent the second letter?', c: ['King Wonjong', 'the Mongol emperor', 'a Japanese monk', 'the government on Jindo'], a: 3 },
+      { q: 'What does ‘puzzled’ mean?', c: ['confused', 'proud and happy', 'badly hurt', 'very sleepy'], a: 0 },
+      { q: 'Who sent the second letter?', c: ['the government on Jindo', 'the Mongol emperor', 'a Japanese monk', 'King Wonjong'], a: 0 },
     ],
     lines: [
       ['해설', 'In the autumn of 1271, a letter from across the sea puzzled officials in Japan.'],
@@ -708,8 +708,8 @@ export default {
       'What kind of work is worth finishing, even if it takes many years?',
     ],
     quiz: [
-      { q: 'What does ‘carve’ mean?', c: ['to wash with salt', 'to carry by ship', 'to cut letters into wood', 'to read aloud'], a: 2 },
-      { q: 'What did the master tell the apprentice to do with a wrong letter?', c: ['Cut it out and carve it again.', 'Leave it as it was.', 'Burn the whole block.', 'Paint over it.'], a: 0 },
+      { q: 'What does ‘carve’ mean?', c: ['to wash with salt', 'to carry by ship', 'to read aloud', 'to cut letters into wood'], a: 3 },
+      { q: 'What did the master tell the apprentice to do with a wrong letter?', c: ['Burn the whole block.', 'Leave it as it was.', 'Cut it out and carve it again.', 'Paint over it.'], a: 2 },
     ],
     lines: [
       ['해설', 'In the 1240s, in a village by the sea in Namhae, the sound of chisels never stopped.'],
@@ -746,7 +746,7 @@ export default {
       'What do reformers need when they face strong opposition?',
     ],
     quiz: [
-      { q: 'What does ‘hostage’ mean here?', c: ['a skilled painter', 'a farm worker', 'a foreign merchant', 'someone kept to control others'], a: 3 },
+      { q: 'What does ‘hostage’ mean here?', c: ['someone kept to control others', 'a farm worker', 'a foreign merchant', 'a skilled painter'], a: 0 },
       { q: 'What did the new office do?', c: ['It collected horses for Yuan.', 'It returned stolen land and freed people.', 'It built a large ship.', 'It taught monks to read.'], a: 1 },
     ],
     lines: [

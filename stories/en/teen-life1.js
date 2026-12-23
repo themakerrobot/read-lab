@@ -10,7 +10,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘scandal’ mean?', c: ['a prize for good research', 'a shocking story that people gossip about', 'a secret experiment', 'a trip to another country'], a: 1 },
-      { q: 'Why did Marie decide to go to Stockholm?', c: ['She wanted to meet reporters.', 'Pierre asked her to go.', 'She needed a new laboratory.', 'She believed the prize was for her research.'], a: 3 },
+      { q: 'Why did Marie decide to go to Stockholm?', c: ['She wanted to meet reporters.', 'Pierre asked her to go.', 'She believed the prize was for her research.', 'She needed a new laboratory.'], a: 2 },
     ],
     lines: [
       ['해설', 'In the winter of 1911, an angry crowd gathered outside a house near Paris.'],
@@ -48,7 +48,7 @@ export default {
     ],
     quiz: [
       { q: 'In this story, what are ‘royalties’?', c: ['money paid for using a patent', 'kings and queens', 'parts of a tall tower', 'prizes for young inventors'], a: 0 },
-      { q: 'Why did work on the Wardenclyffe tower stop?', c: ['Edison bought the tower.', 'Lightning destroyed it.', 'The investor would not give more money.', 'Tesla returned to his hometown.'], a: 2 },
+      { q: 'Why did work on the Wardenclyffe tower stop?', c: ['Edison bought the tower.', 'The investor would not give more money.', 'Lightning destroyed it.', 'Tesla returned to his hometown.'], a: 1 },
     ],
     lines: [
       ['해설', 'It is midnight, and a radio show about famous legends goes on the air.'],
@@ -86,7 +86,7 @@ export default {
       'When a nation says sorry to someone who has died, whom is it for?',
     ],
     quiz: [
-      { q: 'What is a ‘pardon’?', c: ['a machine that breaks codes', 'a promise to keep a secret', 'official forgiveness for a crime', 'a medal for soldiers'], a: 2 },
+      { q: 'What is a ‘pardon’?', c: ['official forgiveness for a crime', 'a promise to keep a secret', 'a machine that breaks codes', 'a medal for soldiers'], a: 0 },
       { q: 'Why did the grandmother say Turing did not work alone?', c: ['Turing disliked secret codes.', 'Polish experts and many workers also helped.', 'She had designed the machine herself.', 'The code was easy from the start.'], a: 1 },
     ],
     lines: [
@@ -126,7 +126,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘cautious’ mean?', c: ['quick and noisy', 'famous for a prize', 'angry with everyone', 'careful to avoid mistakes'], a: 3 },
-      { q: 'Why could Franklin not be given the Nobel Prize in 1962?', c: ['She had already died.', 'She had refused the prize.', 'She never published her data.', 'Her photo was too dark.'], a: 0 },
+      { q: 'Why could Franklin not be given the Nobel Prize in 1962?', c: ['She never published her data.', 'She had refused the prize.', 'She had already died.', 'Her photo was too dark.'], a: 2 },
     ],
     lines: [
       ['해설', 'In a science museum, two students argued over the title of a special exhibition.'],
@@ -165,7 +165,7 @@ export default {
       'Who should solve the problems that were put off for the sake of peace?',
     ],
     quiz: [
-      { q: 'What does ‘sabotage’ mean here?', c: ['voting in an election', 'learning a new language', 'forgiving a crime', 'damaging things on purpose to fight an enemy'], a: 3 },
+      { q: 'What does ‘sabotage’ mean here?', c: ['voting in an election for the first time', 'learning a new language in prison', 'forgiving people for a serious crime', 'damaging things on purpose to fight an enemy'], a: 3 },
       { q: 'Why did Mandela refuse the offer of freedom in 1985?', c: ['It did not make him president.', 'It asked him to give up armed struggle first.', 'He wanted to write more books.', 'He liked life on the island.'], a: 1 },
     ],
     lines: [
@@ -205,8 +205,8 @@ export default {
       'How should we treat a person we admire when we learn about darker records?',
     ],
     quiz: [
-      { q: 'What does ‘fast’ mean in this story?', c: ['a very quick walk', 'a tax on food', 'a time of not eating on purpose', 'a long film'], a: 2 },
-      { q: 'What did Ambedkar want for the people called untouchables?', c: ['elections to choose their own leaders', 'a higher tax on salt', 'a film about their villages', 'new ships from Britain'], a: 0 },
+      { q: 'What does ‘fast’ mean in this story?', c: ['a time of not eating on purpose', 'a tax that people pay on their food', 'a very quick walk to the sea', 'a long film about a famous person'], a: 0 },
+      { q: 'What did Ambedkar want for the people called untouchables?', c: ['new ships from Britain', 'a higher tax on salt', 'a film about their villages', 'elections to choose their own leaders'], a: 3 },
     ],
     lines: [
       ['해설', 'After midnight, on a screen in an editing room, an old man walks toward the sea.'],
@@ -245,8 +245,8 @@ export default {
       'When did I stop thinking because I was just following others?',
     ],
     quiz: [
-      { q: 'What does ‘stateless’ mean?', c: ['not a citizen of any country', 'free from any crime', 'very rich and powerful', 'able to speak many languages'], a: 0 },
-      { q: 'Why were many readers angry about Arendt’s report?', c: ['She said Eichmann was innocent.', 'She never went to the trial.', 'She wrote coldly about Jewish leaders who cooperated.', 'She wrote only in German.'], a: 2 },
+      { q: 'What does ‘stateless’ mean?', c: ['able to speak many languages', 'free from any crime', 'very rich and powerful', 'not a citizen of any country'], a: 3 },
+      { q: 'Why were many readers angry about Arendt’s report?', c: ['She said Eichmann was innocent.', 'She wrote coldly about Jewish leaders who cooperated.', 'She never went to the trial.', 'She wrote only in German.'], a: 1 },
     ],
     lines: [
       ['해설', 'Late one night in 1963, angry letters covered a table in Hannah Arendt’s home in New York.'],
@@ -285,8 +285,8 @@ export default {
       'Who is working behind the scenes while I study or rest?',
     ],
     quiz: [
-      { q: 'What does ‘talented’ mean?', c: ['having a lot of money', 'having a natural skill', 'being very tired', 'being late for school'], a: 1 },
-      { q: 'What did the kitchen maid ask about the writer’s room?', c: ['how large it was', 'where it was sold', 'who painted the walls', 'who cleaned it'], a: 3 },
+      { q: 'What does ‘talented’ mean?', c: ['having a lot of money', 'being very tired', 'having a natural skill', 'being late for school'], a: 2 },
+      { q: 'What did the maid ask about the writer’s room?', c: ['how large it was', 'who cleaned it', 'who painted the walls', 'where it was sold'], a: 1 },
     ],
     lines: [
       ['해설', 'One rainy evening in Cambridge in 1929, a student ran into the kitchen of her lodging house.'],
@@ -325,7 +325,7 @@ export default {
       'Why is it dangerous to turn an artist’s pain into a beautiful legend?',
     ],
     quiz: [
-      { q: 'What does a ‘legend’ mean in this story?', c: ['a map of a city', 'a popular story that may not be fully true', 'a painting of flowers', 'a list of prices'], a: 1 },
+      { q: 'What does a ‘legend’ mean in this story?', c: ['a map that shows the streets of a city', 'a list of the prices of famous paintings', 'a painting of flowers in a vase', 'a popular story that may not be fully true'], a: 3 },
       { q: 'How did Jo help the world learn about Van Gogh?', c: ['She held exhibitions and published his letters.', 'She repainted his pictures.', 'She gave every picture to one dealer.', 'She painted under his name.'], a: 0 },
     ],
     lines: [
@@ -365,8 +365,8 @@ export default {
       'When love makes someone suffer, what has gone wrong?',
     ],
     quiz: [
-      { q: 'What is a ‘guardian’?', c: ['a person who sells tickets', 'a singer in a choir', 'a doctor for the ears', 'a person legally responsible for a child'], a: 3 },
-      { q: 'What had the conductor Umlauf told the musicians to do?', c: ['to play without any music sheets', 'to leave out the singers', 'to follow him instead of Beethoven', 'to stop when people clapped'], a: 2 },
+      { q: 'What is a ‘guardian’?', c: ['a person who sells tickets', 'a singer in a choir', 'a person legally responsible for a child', 'a doctor for the ears'], a: 2 },
+      { q: 'What had the conductor Umlauf told the musicians to do?', c: ['to play without any music sheets', 'to follow him instead of Beethoven', 'to leave out the singers', 'to stop when people clapped'], a: 1 },
     ],
     lines: [
       ['해설', 'On the evening of May 7, 1824, a boy was writing in a notebook behind a stage in Vienna.'],
@@ -405,8 +405,8 @@ export default {
       'How might a busy parent and a lonely child each feel?',
     ],
     quiz: [
-      { q: 'What does ‘reputation’ mean?', c: ['a long concert trip', 'a piece for the cello', 'what people think of someone', 'a legal marriage'], a: 2 },
-      { q: 'Why did Clara travel so much after Robert’s death?', c: ['to look for a new home', 'to hide from her father', 'to learn to compose', 'to earn money for her family'], a: 3 },
+      { q: 'What does ‘reputation’ mean?', c: ['a long concert trip', 'what people think of someone', 'a piece for the cello', 'a legal marriage'], a: 1 },
+      { q: 'Why did Clara travel so much after Robert’s death?', c: ['to look for a new home', 'to hide from her father', 'to earn money for her family', 'to learn to compose'], a: 2 },
     ],
     lines: [
       ['해설', 'In Frankfurt in 1893, an old pianist sat by the fire with some sheets of music.'],
@@ -421,7 +421,7 @@ export default {
       ['마리', 'You couldn’t practice while Father was composing, could you?'],
       ['클라라', 'The walls were thin, so I had to close the piano. But I could not give up concerts.'],
       ['마리', 'I remember Dresden in 1849, when there was fighting in the streets.'],
-      ['클라라', 'We escaped with you, and the next day I went back for the little ones.'],
+      ['클라라', 'We escaped with you, and two days later I went back for the little ones.'],
       ['해설', 'She was pregnant then, and armed men stood along the way.'],
       ['해설', 'Robert entered a mental hospital in 1854 and died two years later.'],
       ['해설', 'Clara, thirty-six, now had seven children to support, so she went on tour again and again.'],
@@ -445,7 +445,7 @@ export default {
       'What do we miss when a person’s pain becomes a fashion or a product?',
     ],
     quiz: [
-      { q: 'What does ‘pride’ mean here?', c: ['a good feeling about who you are', 'a feeling of great fear', 'a colorful skirt', 'a pain in the back'], a: 0 },
+      { q: 'What does ‘pride’ mean here?', c: ['a pain in the back', 'a feeling of great fear', 'a colorful skirt', 'a good feeling about who you are'], a: 3 },
       { q: 'Why did Kahlo probably say she was born in 1910?', c: ['It was the year she met Rivera.', 'It was the year the Mexican Revolution began.', 'She wanted to go to medical school.', 'It was the year of her accident.'], a: 1 },
     ],
     lines: [
@@ -484,7 +484,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘barefoot’ mean?', c: ['without any music', 'on the tips of the toes', 'in heavy boots', 'without shoes or socks'], a: 3 },
-      { q: 'Why did the pupils argue with Isadora?', c: ['They wanted to wear ballet shoes.', 'They did not want to travel to Moscow.', 'They wanted to dance under their own names.', 'They hated dancing in the forest.'], a: 2 },
+      { q: 'Why did the pupils argue with Isadora?', c: ['They wanted to dance under their own names.', 'They did not want to travel to Moscow.', 'They wanted to wear ballet shoes.', 'They hated dancing in the forest.'], a: 0 },
     ],
     lines: [
       ['해설', 'By the sea, an old dancer takes off her shoes and steps on the sand.'],
@@ -523,8 +523,8 @@ export default {
       'How can we find the people whose names are missing from famous success stories?',
     ],
     quiz: [
-      { q: 'What does ‘reckless’ mean?', c: ['very kind to others', 'taking foolish risks without enough care', 'afraid of the sea', 'tired after a trip'], a: 1 },
-      { q: 'Why was it wrong to say that nobody was lost?', c: ['Three men of the Ross Sea party died.', 'The small boat sank on the way.', 'The men on the island were never found.', 'The carpenter was left behind.'], a: 0 },
+      { q: 'What does ‘reckless’ mean?', c: ['being very kind to people you do not know', 'being afraid of the sea and its storms', 'taking foolish risks without enough care', 'feeling tired after a long trip'], a: 2 },
+      { q: 'Why was it wrong to say that nobody was lost?', c: ['The carpenter was left behind.', 'The small boat sank on the way.', 'The men on the island were never found.', 'Three men of the Ross Sea party died.'], a: 3 },
     ],
     lines: [
       ['해설', 'In a classroom that has become a courtroom, everyone stands up.'],
@@ -565,7 +565,7 @@ export default {
     ],
     quiz: [
       { q: 'What is a ‘dynasty’?', c: ['a wall around a city', 'a line of rulers from one family', 'a book about travel', 'a desert road'], a: 1 },
-      { q: 'In his theory, why do ruling families grow weak?', c: ['They read too many history books.', 'The weather becomes too cold.', 'They have too few camels.', 'They get used to comfort and lose their unity.'], a: 3 },
+      { q: 'In his theory, why do ruling families grow weak?', c: ['They get used to comfort and lose their unity.', 'The weather becomes too cold.', 'They have too few camels.', 'They read too many history books.'], a: 0 },
     ],
     lines: [
       ['해설', 'In the winter of 1401, an old scholar was lowered by rope from the walls of Damascus.'],
@@ -603,8 +603,8 @@ export default {
       'What should we listen to first, so that change does not need a sacrifice?',
     ],
     quiz: [
-      { q: 'What is a ‘petition’?', c: ['a letter to a friend', 'a list of clothing sizes', 'a written request to solve a problem', 'a school exam'], a: 2 },
-      { q: 'What surprised Tae-il about the labor law?', c: ['It already existed, but nobody followed it.', 'It said helpers should not be paid.', 'It was written only in English.', 'It closed all the markets.'], a: 0 },
+      { q: 'What is a ‘petition’?', c: ['a written request to solve a problem', 'a list of clothing sizes', 'a letter to a friend', 'a school exam'], a: 0 },
+      { q: 'What surprised Tae-il about the labor law?', c: ['It closed all the markets.', 'It said helpers should not be paid.', 'It was written only in English.', 'It already existed, but nobody followed it.'], a: 3 },
     ],
     lines: [
       ['해설', 'In the late 1960s, thread and dust flew like snow in the workshops of Seoul’s Pyeonghwa Market.'],
@@ -642,11 +642,11 @@ export default {
       'Can writing poetry, without a weapon, be called resistance?',
     ],
     quiz: [
-      { q: 'What does ‘ashamed’ mean?', c: ['feeling bad about something you did or are', 'feeling proud and strong', 'feeling sleepy', 'feeling very hungry'], a: 0 },
+      { q: 'What does ‘ashamed’ mean?', c: ['feeling sleepy', 'feeling proud and strong', 'feeling bad about something you did or are', 'feeling very hungry'], a: 2 },
       { q: 'Which copy of the handwritten book survived?', c: ['the one given to the teacher', 'the one the poet kept', 'the one given to Byeong-uk', 'the one given to his cousin'], a: 2 },
     ],
     lines: [
-      ['해설', 'Early in 1944, a young man handed his mother a bundle in a seaside village in Korea.'],
+      ['해설', 'In the winter of 1943, a young man handed his mother a bundle in a Korean seaside village.'],
       ['해설', 'Jeong Byeong-uk really gave her these papers, but the words here are imagined.'],
       ['병욱', 'Mother, the Japanese army is taking me. Please hide this while I am gone.'],
       ['어머니', 'What is it? Secret papers?'],
@@ -681,8 +681,8 @@ export default {
       'When someone was ahead of her time, how should we also deal with her faults?',
     ],
     quiz: [
-      { q: 'What is a ‘double standard’?', c: ['a painting with two colors', 'a law about magazines', 'a trip with two people', 'a rule used differently for different people'], a: 3 },
-      { q: 'What did Na question in her magazine article?', c: ['why women could not learn to paint', 'why only women were told to be faithful', 'why magazines cost so much', 'why travelers went to Paris'], a: 1 },
+      { q: 'What is a ‘double standard’?', c: ['a rule used differently for different people', 'a law about magazines', 'a trip with two people', 'a painting with two colors'], a: 0 },
+      { q: 'What did Na question in her magazine article?', c: ['why only women were told to be faithful', 'why women could not learn to paint', 'why magazines cost so much', 'why travelers went to Paris'], a: 0 },
     ],
     lines: [
       ['해설', 'In the summer of 1934, people in a Seoul café argued over a magazine.'],
@@ -693,7 +693,7 @@ export default {
       ['주인', 'I saw her paintings in 1921. Crowds came to that exhibition.'],
       ['해설', 'Na had studied oil painting in Japan and was also a writer.'],
       ['해설', 'In her 1918 story Kyeonghui, an educated woman decides to live as a full human being.'],
-      ['해설', 'She was jailed for helping the independence protests, and in 1920 she married her lawyer.'],
+      ['해설', 'She was jailed for months over the independence protests, and in 1920 she married her lawyer.'],
       ['주인', 'They say she made him promise never to stop her painting.'],
       ['신사', 'Then she met Choe Rin in Paris. She got what she deserved.'],
       ['여학생', 'And Choe Rin? He was married too, but he kept his position and his good name.'],
@@ -721,8 +721,8 @@ export default {
       'What strength can poetry and action give to each other?',
     ],
     quiz: [
-      { q: 'What does ‘liberation’ mean?', c: ['a prison number', 'a school for soldiers', 'a kind of grape', 'the time when a country becomes free'], a: 3 },
-      { q: 'Where did the name Yuksa most likely come from?', c: ['the address of his home', 'a number he had in prison', 'his rank at school', 'the title of his first poem'], a: 1 },
+      { q: 'What does ‘liberation’ mean?', c: ['a prison number', 'a school for soldiers', 'the time when a country becomes free', 'a kind of grape'], a: 2 },
+      { q: 'Where did the name Yuksa most likely come from?', c: ['the address of his home', 'the title of his first poem', 'his rank at school', 'a number he had in prison'], a: 3 },
     ],
     lines: [
       ['해설', 'Late at night in a radio studio, a producer presses the record button.'],
@@ -761,8 +761,8 @@ export default {
       'What meaning can remain in an effort that failed?',
     ],
     quiz: [
-      { q: 'What is an ‘autobiography’?', c: ['a book about your own life written by you', 'a collection of laws', 'a made-up adventure story', 'a report from a trial'], a: 0 },
-      { q: 'What is unclear about the man who died in 1896?', c: ['whether he was Japanese', 'whether he had a family in Shanghai', 'whether he was a soldier or a merchant', 'whether he knew Yun Bong-gil'], a: 2 },
+      { q: 'What is an ‘autobiography’?', c: ['a made-up adventure story', 'a collection of laws', 'a book about your own life written by you', 'a report from a trial'], a: 2 },
+      { q: 'What is unclear about the man who died in 1896?', c: ['whether he was a soldier or a merchant', 'whether he had a family in Shanghai', 'whether he was Japanese', 'whether he knew Yun Bong-gil'], a: 0 },
     ],
     lines: [
       ['해설', 'In a history club, an old book and copies of newspapers lie open on a desk.'],
@@ -774,7 +774,7 @@ export default {
       ['서윤', 'They call him a merchant, and many researchers now agree.'],
       ['지호', 'So he is not a hero?'],
       ['선생님', 'Don’t put him in one box. He went to prison, escaped, and lived a long life after that.'],
-      ['해설', 'In Shanghai, Kim Gu joined the Korean Provisional Government and first worked as head of its guards.'],
+      ['해설', 'In Shanghai, Kim Gu asked to guard the Korean Provisional Government’s door, but he was made its police chief.'],
       ['해설', 'In 1931 he formed a secret group and planned the attacks by Lee Bong-chang and Yun Bong-gil.'],
       ['지호', 'After Yun’s attack, many Chinese people respected the government again.'],
       ['서윤', 'But young men gave their lives. How did it feel to send them?'],

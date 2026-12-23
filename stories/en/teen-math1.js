@@ -9,7 +9,7 @@ export default {
       'Where else is it useful to have a sign for nothing?',
     ],
     quiz: [
-      { q: 'What does ‘on their own’ mean?', c: ['with a teacher’s help', 'without help from others', 'by copying a neighbor', 'in a great hurry'], a: 1 },
+      { q: 'What does ‘on their own’ mean?', c: ['with a teacher’s help', 'by copying a neighbor', 'without help from others', 'in a great hurry'], a: 2 },
       { q: 'Why is there no answer to six divided by zero?', c: ['The answer is too small.', 'Zero is an even number.', 'Brahmagupta kept it secret.', 'No number times zero makes six.'], a: 3 },
     ],
     lines: [
@@ -52,8 +52,8 @@ export default {
       'When a discovery has a famous name on it, what else should we check?',
     ],
     quiz: [
-      { q: 'What is a ‘legend’?', c: ['a law of geometry', 'a kind of clay', 'an old story that may not be true', 'a list of exact dates'], a: 2 },
-      { q: 'What does the clay tablet show?', c: ['The rule was known before Pythagoras.', 'Pythagoras wrote on clay.', 'Hippasus was a sailor.', 'Every length is a fraction.'], a: 0 },
+      { q: 'What is a ‘legend’?', c: ['an old story that may not be true', 'a kind of clay', 'a law of geometry', 'a list of exact dates'], a: 0 },
+      { q: 'What does the clay tablet show?', c: ['Pythagoras wrote on clay.', 'The rule was known before Pythagoras.', 'Hippasus was a sailor.', 'Every length is a fraction.'], a: 1 },
     ],
     lines: [
       ['해설', 'One rainy Saturday, a grandmother and her granddaughter visited a math museum.'],
@@ -95,8 +95,8 @@ export default {
       'When intuition and logic give different answers, which one do you trust?',
     ],
     quiz: [
-      { q: 'What does ‘infinite’ mean here?', c: ['very old', 'badly built', 'hard to find', 'without an end'], a: 3 },
-      { q: 'Which rooms became empty for the people on the bus?', c: ['the even rooms', 'the odd rooms', 'only room one', 'the last ten rooms'], a: 1 },
+      { q: 'What does ‘infinite’ mean here?', c: ['very old', 'badly built', 'without an end', 'hard to find'], a: 2 },
+      { q: 'Which rooms became empty for the people on the bus?', c: ['the odd rooms', 'the even rooms', 'only room one', 'the last ten rooms'], a: 0 },
     ],
     lines: [
       ['해설', 'Imagine an infinite hotel. Its rooms start at number one and never end.'],
@@ -138,8 +138,8 @@ export default {
       'When is a simple model of real life useful, and when must we be careful?',
     ],
     quiz: [
-      { q: 'What is an ‘assumption’?', c: ['something we take as true to start with', 'a result proved by many people', 'a fence for small animals', 'a mistake in counting'], a: 0 },
-      { q: 'How many pairs are there after twelve months?', c: ['one hundred forty-four', 'two hundred thirty-three', 'three hundred seventy-seven', 'eighty-nine'], a: 2 },
+      { q: 'What is an ‘assumption’?', c: ['a result proved by many people', 'something we take as true to start with', 'a fence for small animals', 'a mistake in counting'], a: 1 },
+      { q: 'How many pairs are there after twelve months?', c: ['one hundred forty-four', 'two hundred thirty-three', 'eighty-nine', 'three hundred seventy-seven'], a: 3 },
     ],
     lines: [
       ['해설', 'In 1202, Leonardo of Pisa in Italy wrote a book called Liber Abaci.'],
@@ -182,8 +182,8 @@ export default {
       'If you found a mistake in your own long work, what would you want to do?',
     ],
     quiz: [
-      { q: 'What does ‘irrational’ mean for a number like pi?', c: ['It is smaller than zero.', 'It cannot be written as a fraction.', 'It is always even.', 'It was found by accident.'], a: 1 },
-      { q: 'How many of Shanks’s digits were right?', c: ['all seven hundred seven', 'only thirty-five', 'none of them', 'only the first five hundred twenty-seven'], a: 3 },
+      { q: 'What does ‘irrational’ mean for a number like pi?', c: ['It is smaller than zero.', 'It is always even.', 'It cannot be written as a fraction.', 'It was found by accident.'], a: 2 },
+      { q: 'How many of Shanks’s digits were right?', c: ['all seven hundred seven', 'only the first five hundred twenty-seven', 'none of them', 'only thirty-five'], a: 1 },
     ],
     lines: [
       ['해설', 'Divide the distance around a circle by its width. You always get the same number.'],
@@ -223,8 +223,8 @@ export default {
       'When you share a fun story about a famous person, what should you add?',
     ],
     quiz: [
-      { q: 'What is a ‘biography’?', c: ['a book of sums', 'a school report card', 'the story of a person’s life', 'a list of clues'], a: 2 },
-      { q: 'What was missing from the old book about Gauss?', c: ['the numbers one to a hundred', 'the name of Gauss', 'any scene in a classroom', 'the word mathematics'], a: 0 },
+      { q: 'What is a ‘biography’?', c: ['a book of sums', 'a school report card', 'a list of clues', 'the story of a person’s life'], a: 3 },
+      { q: 'What was missing from the old book about Gauss?', c: ['the name of Gauss', 'the numbers one to a hundred', 'any scene in a classroom', 'the word mathematics'], a: 1 },
     ],
     lines: [
       ['해설', 'One morning, an unusual request came to a detective’s office.'],
@@ -267,8 +267,8 @@ export default {
       'Why is it valuable to show that something is impossible?',
     ],
     quiz: [
-      { q: 'What does ‘exceptions’ mean?', c: ['the longest bridges', 'the maps of a city', 'the rules for everyone', 'the cases that do not follow the rule'], a: 3 },
-      { q: 'How many bridges touched the island?', c: ['two', 'five', 'seven', 'three'], a: 1 },
+      { q: 'What does ‘exceptions’ mean?', c: ['the cases that do not follow the rule', 'the maps of a city', 'the rules for everyone', 'the longest bridges'], a: 0 },
+      { q: 'How many bridges touched the island?', c: ['two', 'three', 'seven', 'five'], a: 3 },
     ],
     lines: [
       ['해설', 'In the eighteenth century, a river divided the city of Königsberg into four pieces of land.'],
@@ -311,8 +311,8 @@ export default {
       'What other questions are easy to ask but hard to answer?',
     ],
     quiz: [
-      { q: 'What is the ‘margin’ of a page?', c: ['the empty space beside the words', 'the number at the bottom', 'the picture on the cover', 'the last sentence'], a: 0 },
-      { q: 'What do many mathematicians guess about Fermat’s own proof?', c: ['It was hidden in a library.', 'It was the same as the modern one.', 'It probably had a mistake.', 'His son threw it away.'], a: 2 },
+      { q: 'What is the ‘margin’ of a page?', c: ['the last sentence', 'the number at the bottom', 'the picture on the cover', 'the empty space beside the words'], a: 3 },
+      { q: 'What do many mathematicians guess about Fermat’s own proof?', c: ['It was hidden in a library.', 'It probably had a mistake.', 'It was the same as the modern one.', 'His son threw it away.'], a: 1 },
     ],
     lines: [
       ['해설', 'Tonight, an unusual narrator will speak: a piece of empty paper.'],
@@ -355,8 +355,8 @@ export default {
       'What else can we learn about a place without going there?',
     ],
     quiz: [
-      { q: 'What does ‘parallel’ mean?', c: ['bent into a circle', 'side by side and never meeting', 'bright and very hot', 'crossing at one point'], a: 1 },
-      { q: 'Why are we not sure how exact his answer was?', c: ['He forgot to multiply.', 'He never looked at a shadow.', 'The camels got lost.', 'Scholars disagree on the length of a stadion.'], a: 3 },
+      { q: 'What does ‘parallel’ mean?', c: ['bent into a circle', 'bright and very hot', 'side by side and never meeting', 'crossing at one point'], a: 2 },
+      { q: 'Why are we not sure how exact his answer was?', c: ['He forgot to multiply.', 'Scholars disagree on the length of a stadion.', 'The camels got lost.', 'He never looked at a shadow.'], a: 1 },
     ],
     lines: [
       ['해설', 'It is the third century BC in Alexandria, Egypt. Eratosthenes is head of the library.'],
@@ -381,7 +381,7 @@ export default {
       ['몰이꾼', 'You measured the world with one stick and a camel road!'],
       ['해설', 'How exact was it? Here we must be careful.'],
       ['해설', 'Scholars disagree about how long his stadion was in meters.'],
-      ['해설', 'A short one gives about thirty-nine thousand five hundred kilometers. A long one gives over forty-six thousand.'],
+      ['해설', 'A short one gives about thirty-nine thousand four hundred kilometers. A long one gives over forty-six thousand.'],
       ['해설', 'The real distance is about forty thousand. Either way, it was an amazing result.'],
       ['해설', 'His own book is lost. Later writers passed his method down to us.'],
       ['몰이꾼', 'Sir, how much food would my camel need to go all the way around?'],
@@ -398,7 +398,7 @@ export default {
     ],
     quiz: [
       { q: 'What is a ‘paradox’ in this story?', c: ['a bet that breaks the rules', 'a party for two people', 'something true that seems wrong', 'a kind of calendar'], a: 2 },
-      { q: 'With twenty-three people, how many different pairs are there?', c: ['two hundred fifty-three', 'three hundred sixty-five', 'forty-six', 'twenty-two'], a: 0 },
+      { q: 'With twenty-three people, how many different pairs are there?', c: ['twenty-two', 'three hundred sixty-five', 'forty-six', 'two hundred fifty-three'], a: 3 },
     ],
     lines: [
       ['해설', 'One day in math class, the teacher made a strange bet.'],
@@ -442,8 +442,8 @@ export default {
       'If many people told you that you were wrong, how would you check your idea?',
     ],
     quiz: [
-      { q: 'What does ‘switch’ mean here?', c: ['turn on a light', 'open every door', 'stay where you are', 'change to the other one'], a: 3 },
-      { q: 'If you keep your first door, what is the chance of winning the car?', c: ['two thirds', 'one third', 'one half', 'one in a hundred'], a: 1 },
+      { q: 'What does ‘switch’ mean here?', c: ['change to the other one', 'open every door', 'stay where you are', 'turn on a light'], a: 0 },
+      { q: 'If you keep your first door, what is the chance of winning the car?', c: ['two thirds', 'one in a hundred', 'one half', 'one third'], a: 3 },
     ],
     lines: [
       ['해설', 'Tonight we visit a game show with a very unusual guest.'],
@@ -487,8 +487,8 @@ export default {
       'Have you ever thought there were two things, and then found there was only one?',
     ],
     quiz: [
-      { q: 'What does ‘explore’ mean?', c: ['travel around a place to learn about it', 'cut something into pieces', 'fall asleep on a table', 'paint something blue'], a: 0 },
-      { q: 'How many edges does the strip have?', c: ['none', 'two', 'one', 'four'], a: 2 },
+      { q: 'What does ‘explore’ mean?', c: ['paint something blue', 'cut something into pieces', 'fall asleep on a table', 'travel around a place to learn about it'], a: 3 },
+      { q: 'How many edges does the strip have?', c: ['one', 'two', 'none', 'four'], a: 0 },
     ],
     lines: [
       ['해설', 'On a table near the forest, someone had left a ring made of paper.'],
@@ -532,7 +532,7 @@ export default {
     ],
     quiz: [
       { q: 'What is ‘evidence’?', c: ['a punishment from a judge', 'facts that help show what is true', 'a beautiful building', 'a loud argument'], a: 1 },
-      { q: 'What did the judge decide?', c: ['The golden ratio is not real.', 'Sunflowers told a lie.', 'The Parthenon must be measured again.', 'The math is true, but the rumor went too far.'], a: 3 },
+      { q: 'What did the judge decide?', c: ['The golden ratio is not real.', 'Sunflowers told a lie.', 'The math is true, but the rumor went too far.', 'The Parthenon must be measured again.'], a: 2 },
     ],
     lines: [
       ['해설', 'In an imaginary courtroom, everyone stood up as the judge came in.'],
@@ -575,8 +575,8 @@ export default {
       'Could you trust a computer proof that no person can read in full?',
     ],
     quiz: [
-      { q: 'What does ‘complicated’ mean?', c: ['brightly colored', 'easy to finish', 'having many parts and hard to understand', 'drawn a long time ago'], a: 2 },
-      { q: 'What did Heawood find in 1890?', c: ['a mistake in Kempe’s proof', 'a map that needs six colors', 'a faster computer', 'the first map of England'], a: 0 },
+      { q: 'What does ‘complicated’ mean?', c: ['having many parts and hard to understand', 'quick and easy to finish', 'painted in many bright colors', 'drawn by hand a very long time ago'], a: 0 },
+      { q: 'What did Heawood find in 1890?', c: ['a map that needs six colors', 'a mistake in Kempe’s proof', 'a faster computer', 'the first map of England'], a: 1 },
     ],
     lines: [
       ['해설', 'In a field, a brother and sister drew a map of imaginary countries.'],
@@ -618,8 +618,8 @@ export default {
       'What do you think of research that finds a use only many years later?',
     ],
     quiz: [
-      { q: 'What does ‘run out’ mean?', c: ['leave a building fast', 'grow bigger and bigger', 'win a long race', 'be used up until none are left'], a: 3 },
-      { q: 'Why was the number on Cole’s board not a prime?', c: ['It was an even number.', 'It was two numbers multiplied together.', 'It was smaller than one.', 'Mersenne never wrote it down.'], a: 1 },
+      { q: 'What does ‘run out’ mean?', c: ['be used up until none are left', 'grow bigger and bigger', 'win a long race', 'leave a building fast'], a: 0 },
+      { q: 'Why was the number on Cole’s board not a prime?', c: ['It was an even number.', 'It was smaller than one.', 'It was two numbers multiplied together.', 'Mersenne never wrote it down.'], a: 2 },
     ],
     lines: [
       ['해설', 'At the edge of the forest of numbers stood an old hunter and a new apprentice.'],
@@ -663,8 +663,8 @@ export default {
       'What things around us grow quickly by doubling?',
     ],
     quiz: [
-      { q: 'What does ‘modest’ mean?', c: ['not asking for much', 'very angry', 'hard to count', 'dressed in gold'], a: 0 },
-      { q: 'What did the king learn at the halfway point?', c: ['The job was half done.', 'The rice had gone bad.', 'The next square needs more than all before it.', 'The board had too few squares.'], a: 2 },
+      { q: 'What does ‘modest’ mean?', c: ['hard to count', 'very angry', 'not asking for much', 'dressed in gold'], a: 2 },
+      { q: 'What did the king learn at the halfway point?', c: ['The next square needs more than all before it.', 'The rice had gone bad.', 'The job was half done.', 'The board had too few squares.'], a: 0 },
     ],
     lines: [
       ['해설', 'There is an old legend about how chess began.'],
@@ -706,7 +706,7 @@ export default {
       'When you hear the word average in the news, what else should you ask?',
     ],
     quiz: [
-      { q: 'What is the ‘median’?', c: ['the largest value', 'the middle value in order', 'the sum of all values', 'the most common mistake'], a: 1 },
+      { q: 'What is the ‘median’?', c: ['the largest value', 'the sum of all values', 'the middle value in order', 'the most common mistake'], a: 2 },
       { q: 'How many people were near average in all ten measurements?', c: ['four thousand', 'about half', 'ten', 'nobody'], a: 3 },
     ],
     lines: [
@@ -793,7 +793,7 @@ export default {
       'What other things are misunderstood because of their names?',
     ],
     quiz: [
-      { q: 'What does ‘ordinary’ mean?', c: ['very large', 'below zero', 'full of mistakes', 'normal, not special'], a: 3 },
+      { q: 'What does ‘ordinary’ mean?', c: ['normal, not special', 'below zero', 'full of mistakes', 'very large'], a: 0 },
       { q: 'What happened to the imaginary parts in Bombelli’s calculation?', c: ['They became larger.', 'They canceled each other.', 'They were left in the answer.', 'They broke the rules.'], a: 1 },
     ],
     lines: [
@@ -836,8 +836,8 @@ export default {
       'What makes a person try to save ideas that others do not yet understand?',
     ],
     quiz: [
-      { q: 'What does ‘symmetry’ mean here?', c: ['a pattern that stays the same after changes', 'a sad piece of music', 'a fight between two men', 'a very long letter'], a: 0 },
-      { q: 'What will the director show in the new scene?', c: ['one flash of genius', 'the winner of the duel', 'years of work in old papers', 'Liouville in prison'], a: 2 },
+      { q: 'What does ‘symmetry’ mean here?', c: ['a sad piece of music played at a funeral', 'a pattern that stays the same after changes', 'a fight between two men over a woman', 'a very long letter written in one night'], a: 1 },
+      { q: 'What will the director show in the new scene?', c: ['one flash of genius', 'the winner of the duel', 'Liouville in prison', 'years of work in old papers'], a: 3 },
     ],
     lines: [
       ['해설', 'On a film set, they are shooting the last night of the French mathematician Galois.'],

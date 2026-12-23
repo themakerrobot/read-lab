@@ -10,7 +10,7 @@ export default {
       'What do you think about when you see the stars?',
     ],
     quiz: [
-      { q: 'What does ‘empty’ mean?', c: ['full of water', 'with nothing inside', 'very hot', 'with many people'], a: 1 },
+      { q: 'What does ‘empty’ mean?', c: ['with nothing inside', 'full of water', 'very hot', 'with many people'], a: 0 },
       { q: 'Who is Uranus?', c: ['the sea', 'a mountain', 'the sky', 'the girl'], a: 2 },
     ],
     lines: [
@@ -48,8 +48,8 @@ export default {
       'When did you work together with your family?',
     ],
     quiz: [
-      { q: 'What does ‘swallowed’ mean?', c: ['drew a picture', 'washed with water', 'ran away', 'ate without chewing'], a: 3 },
-      { q: 'What did Zeus get to rule?', c: ['the sky', 'the sea', 'the land of the dead', 'a small cave'], a: 0 },
+      { q: 'What does ‘swallowed’ mean?', c: ['drew a picture', 'ate without chewing', 'ran away', 'washed with water'], a: 1 },
+      { q: 'What did Zeus get to rule?', c: ['the sea', 'the sky', 'the land of the dead', 'a small cave'], a: 1 },
     ],
     lines: [
       ['해설', 'King Cronus was afraid of his own children.'],
@@ -87,8 +87,8 @@ export default {
       'What useful gift can you give a friend?',
     ],
     quiz: [
-      { q: 'What does ‘contest’ mean?', c: ['a long sleep', 'a kind of tree', 'a game to see who wins', 'a warm meal'], a: 2 },
-      { q: 'Why did the people like the olive tree?', c: ['It was very loud.', 'It was useful.', 'It was salty.', 'It could talk.'], a: 1 },
+      { q: 'What does ‘contest’ mean?', c: ['a game to see who wins', 'a kind of tree', 'a long sleep', 'a warm meal'], a: 0 },
+      { q: 'Why did the people like the olive tree?', c: ['It was very loud.', 'It was salty.', 'It was useful.', 'It could talk.'], a: 2 },
     ],
     lines: [
       ['해설', 'Two gods wanted the same city.'],
@@ -127,7 +127,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘stem’ mean?', c: ['the long part of a plant', 'a big bird', 'a cold night', 'a high mountain'], a: 0 },
-      { q: 'Who helped Prometheus at the end?', c: ['Zeus', 'the eagle', 'the child', 'Heracles'], a: 3 },
+      { q: 'Who helped Prometheus at the end?', c: ['Zeus', 'Heracles', 'the child', 'the eagle'], a: 1 },
     ],
     lines: [
       ['해설', 'Prometheus made people from clay.'],
@@ -165,8 +165,8 @@ export default {
       'What gives you hope on a bad day?',
     ],
     quiz: [
-      { q: 'What is a ‘lid’?', c: ['a small insect', 'a new dress', 'the top that closes a jar', 'a happy song'], a: 2 },
-      { q: 'What did Pandora want to do every day?', c: ['look inside the jar', 'break the window', 'go back to the gods', 'sell the jar'], a: 0 },
+      { q: 'What is a ‘lid’?', c: ['a small insect', 'a new dress', 'a happy song', 'the top that closes a jar'], a: 3 },
+      { q: 'What did Pandora want to do every day?', c: ['go back to the gods', 'break the window', 'look inside the jar', 'sell the jar'], a: 2 },
     ],
     lines: [
       ['해설', 'The gods made a woman from clay.'],
@@ -204,8 +204,8 @@ export default {
       'What do you do when spring comes?',
     ],
     quiz: [
-      { q: 'What does ‘miss’ mean in this story?', c: ['hit a ball', 'win a game', 'cook a meal', 'feel sad without someone'], a: 3 },
-      { q: 'What did Persephone eat under the ground?', c: ['a white flower', 'pomegranate seeds', 'bread and milk', 'cold snow'], a: 1 },
+      { q: 'What does ‘miss’ mean in this story?', c: ['hit a ball too hard', 'win a game with friends', 'cook a meal for someone', 'feel sad without someone'], a: 3 },
+      { q: 'What did Persephone eat under the ground?', c: ['a white flower', 'bread and milk', 'pomegranate seeds', 'cold snow'], a: 2 },
     ],
     lines: [
       ['해설', 'Demeter was the goddess of plants and food.'],
@@ -242,7 +242,7 @@ export default {
       'When did you say sorry to someone?',
     ],
     quiz: [
-      { q: 'What does ‘backward’ mean?', c: ['very quickly', 'with the back going first', 'up to the sky', 'with a loud song'], a: 1 },
+      { q: 'What does ‘backward’ mean?', c: ['very quickly', 'up to the sky', 'with the back going first', 'with a loud song'], a: 2 },
       { q: 'What did Hermes give to Apollo?', c: ['a pair of shoes', 'a new cave', 'a golden arrow', 'the lyre'], a: 3 },
     ],
     lines: [
@@ -280,8 +280,8 @@ export default {
       'What do you do when a friend says no?',
     ],
     quiz: [
-      { q: 'What does ‘leaves’ mean here?', c: ['green parts of a tree', 'feet of a bird', 'stones in a river', 'toys for a child'], a: 0 },
-      { q: 'What did Daphne become?', c: ['a river', 'an arrow', 'a tree', 'a deer'], a: 2 },
+      { q: 'What does ‘leaves’ mean here?', c: ['stones in a river', 'feet of a bird', 'green parts of a tree', 'toys for a child'], a: 2 },
+      { q: 'What did Daphne become?', c: ['a river', 'a tree', 'an arrow', 'a deer'], a: 1 },
     ],
     lines: [
       ['해설', 'A green tree in the forest began to talk.'],
@@ -319,8 +319,8 @@ export default {
       'What can you do very well?',
     ],
     quiz: [
-      { q: 'What does a ‘weaver’ do?', c: ['sells fresh fish', 'makes cloth from thread', 'grows tall trees', 'sings at night'], a: 1 },
-      { q: 'What did Athena do to Arachne’s cloth?', c: ['She bought it.', 'She washed it.', 'She tore it.', 'She wore it.'], a: 2 },
+      { q: 'What does a ‘weaver’ do?', c: ['sells fresh fish', 'grows tall trees', 'makes cloth from thread', 'sings at night'], a: 2 },
+      { q: 'What did Athena do to Arachne’s cloth?', c: ['She tore it.', 'She washed it.', 'She bought it.', 'She wore it.'], a: 0 },
     ],
     lines: [
       ['해설', 'A butterfly saw a beautiful web.'],
@@ -358,7 +358,7 @@ export default {
     ],
     quiz: [
       { q: 'What are ‘ropes’ for?', c: ['eating soup', 'seeing far away', 'making light', 'tying things'], a: 3 },
-      { q: 'Who told the captain to let the young man go?', c: ['the helmsman', 'a dolphin', 'a lion', 'the king'], a: 0 },
+      { q: 'Who told the captain to let the young man go?', c: ['a dolphin', 'the helmsman', 'a lion', 'the king'], a: 1 },
     ],
     lines: [
       ['해설', 'An old helmsman told a story.'],
@@ -396,8 +396,8 @@ export default {
       'What did you make with your own hands?',
     ],
     quiz: [
-      { q: 'What is a ‘shield’?', c: ['a sweet cake', 'a fast horse', 'something to keep you safe', 'a musical show'], a: 2 },
-      { q: 'Where did Thetis take care of young Hephaestus?', c: ['on the moon', 'in the sea', 'in a desert', 'in a forest'], a: 1 },
+      { q: 'What is a ‘shield’?', c: ['something sweet to eat', 'something to keep you safe', 'something fast to ride', 'something fun to listen to'], a: 1 },
+      { q: 'Where did Thetis take care of young Hephaestus?', c: ['in the sea', 'on the moon', 'in a desert', 'in a forest'], a: 0 },
     ],
     lines: [
       ['해설', 'Bang, bang! Hephaestus worked in his workshop.'],
@@ -433,8 +433,8 @@ export default {
       'Who helped you with a hard job?',
     ],
     quiz: [
-      { q: 'What does ‘trust’ mean?', c: ['believe in someone', 'run after someone', 'laugh at someone', 'look for food'], a: 0 },
-      { q: 'Who helped Psyche with the seeds?', c: ['the eagle', 'her sister', 'Aphrodite', 'the ants'], a: 3 },
+      { q: 'What does ‘trust’ mean?', c: ['look for food', 'run after someone', 'laugh at someone', 'believe in someone'], a: 3 },
+      { q: 'Who helped Psyche with the seeds?', c: ['the eagle', 'the ants', 'Aphrodite', 'her sister'], a: 1 },
     ],
     lines: [
       ['해설', 'Princess Psyche came to a beautiful palace.'],
@@ -472,7 +472,7 @@ export default {
       'What kind words can you call out on a mountain?',
     ],
     quiz: [
-      { q: 'What does ‘repeat’ mean?', c: ['say it first', 'forget it', 'say it again', 'write it down'], a: 2 },
+      { q: 'What does ‘repeat’ mean?', c: ['say it first', 'say it again', 'forget it', 'write it down'], a: 1 },
       { q: 'What did Narcissus see in the water?', c: ['his own face', 'a big fish', 'Echo’s face', 'a yellow bird'], a: 0 },
     ],
     lines: [
@@ -513,7 +513,7 @@ export default {
     ],
     quiz: [
       { q: 'What is a ‘wish’?', c: ['a kind of bread', 'a deep river', 'a tall king', 'something you want'], a: 3 },
-      { q: 'What happened when Midas touched his bread?', c: ['It became hot.', 'It became gold.', 'It flew away.', 'It became bigger.'], a: 1 },
+      { q: 'What happened when Midas touched his bread?', c: ['It became hot.', 'It flew away.', 'It became gold.', 'It became bigger.'], a: 2 },
     ],
     lines: [
       ['해설', 'King Midas helped a lost old man.'],
@@ -550,8 +550,8 @@ export default {
       'Is it hard for you to keep a secret?',
     ],
     quiz: [
-      { q: 'What is a ‘secret’?', c: ['a loud song', 'something you do not tell', 'a long ear', 'a green plant'], a: 1 },
-      { q: 'Why did Midas get donkey ears?', c: ['He rode a donkey.', 'He lost his hat.', 'He played the lyre.', 'He said Pan was better.'], a: 3 },
+      { q: 'What is a ‘secret’?', c: ['something you do not tell', 'something you sing very loudly', 'something you wear on your head', 'something you plant in a garden'], a: 0 },
+      { q: 'Why did Midas get donkey ears?', c: ['He said Pan was better.', 'He lost his hat.', 'He played the lyre.', 'He rode a donkey.'], a: 0 },
     ],
     lines: [
       ['해설', 'One day, two gods had a music contest.'],
@@ -589,8 +589,8 @@ export default {
       'Who helps you with hard questions?',
     ],
     quiz: [
-      { q: 'What is a ‘flood’?', c: ['too much water on the land', 'a very hot day', 'a big bright star', 'a small wooden boat'], a: 0 },
-      { q: 'What did they throw behind them?', c: ['bones', 'shoes', 'stones', 'apples'], a: 2 },
+      { q: 'What is a ‘flood’?', c: ['a big bright star', 'a very hot day', 'too much water on the land', 'a small wooden boat'], a: 2 },
+      { q: 'What did they throw behind them?', c: ['stones', 'shoes', 'bones', 'apples'], a: 0 },
     ],
     lines: [
       ['해설', 'It rained for nine days and nights.'],
@@ -627,8 +627,8 @@ export default {
       'What do you want to do when you are older?',
     ],
     quiz: [
-      { q: 'What does ‘promise’ mean?', c: ['a bright color', 'words you must keep', 'a wild horse', 'a long road'], a: 1 },
-      { q: 'Why did Phaethon let go of the horses?', c: ['He was sleepy.', 'He was hungry.', 'He was afraid.', 'He was bored.'], a: 2 },
+      { q: 'What does ‘promise’ mean?', c: ['a bright color', 'a long road', 'a wild horse', 'words you must keep'], a: 3 },
+      { q: 'Why did Phaethon let go of the horses?', c: ['He was sleepy.', 'He was hungry.', 'He was bored.', 'He was afraid.'], a: 3 },
     ],
     lines: [
       ['해설', 'Phaethon’s friend did not believe him.'],
@@ -666,8 +666,8 @@ export default {
       'When did you forget to be careful?',
     ],
     quiz: [
-      { q: 'What does ‘melt’ mean?', c: ['become very cold', 'grow like a tree', 'shine like a star', 'become soft from heat'], a: 3 },
-      { q: 'What did Daedalus use to make the wings?', c: ['feathers and wax', 'wood and gold', 'paper and stones', 'leaves and mud'], a: 0 },
+      { q: 'What does ‘melt’ mean?', c: ['become very cold', 'become soft from heat', 'shine like a star', 'grow like a tree'], a: 1 },
+      { q: 'What did Daedalus use to make the wings?', c: ['leaves and mud', 'wood and gold', 'paper and stones', 'feathers and wax'], a: 3 },
     ],
     lines: [
       ['해설', 'A fisherman looked at the blue sea.'],
@@ -704,8 +704,8 @@ export default {
       'What did you make with all your heart?',
     ],
     quiz: [
-      { q: 'What is a ‘statue’?', c: ['a song about love', 'a house by the sea', 'a person made of stone or wood', 'a big party'], a: 2 },
-      { q: 'What happened to the statue?', c: ['She fell and broke.', 'She became a real person.', 'She went to the king.', 'She became a goddess.'], a: 1 },
+      { q: 'What is a ‘statue’?', c: ['a song about love', 'a person made of stone or wood', 'a house by the sea', 'a big party'], a: 1 },
+      { q: 'What happened to the statue?', c: ['She became a real person.', 'She fell and broke.', 'She went to the king.', 'She became a goddess.'], a: 0 },
     ],
     lines: [
       ['해설', 'Pygmalion lived on an island. He made statues.'],
@@ -742,7 +742,7 @@ export default {
       'What picture do you want to make with stars?',
     ],
     quiz: [
-      { q: 'What is a ‘hunter’?', c: ['a person who catches animals', 'a person who bakes bread', 'a person who sells stars', 'a person who sings songs'], a: 0 },
+      { q: 'What is a ‘hunter’?', c: ['a person who sells stars', 'a person who bakes bread', 'a person who catches animals', 'a person who sings songs'], a: 2 },
       { q: 'Who changed Callisto into a bear?', c: ['Zeus', 'Arcas', 'Dad', 'Hera'], a: 3 },
     ],
     lines: [

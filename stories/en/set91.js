@@ -10,8 +10,8 @@ export default {
       'Where do you want to go by train?',
     ],
     quiz: [
-      { q: 'What does ‘giant’ mean?', c: ['a small sheep', 'a very big person', 'a fast train', 'a kind of nut'], a: 1 },
-      { q: 'How did Finn’s wife trick the big giant?', c: ['She gave him a pie.', 'She hid the boat.', 'She played with nuts.', 'She dressed Finn as a baby.'], a: 3 },
+      { q: 'What does ‘giant’ mean?', c: ['a small sheep', 'a fast train', 'a very big person', 'a kind of nut'], a: 2 },
+      { q: 'How did Finn’s wife trick the big giant?', c: ['She gave him a pie.', 'She hid the boat.', 'She dressed Finn as a baby.', 'She played with nuts.'], a: 2 },
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide got on a train.'],
@@ -49,8 +49,8 @@ export default {
       'What food from your town do you want to share?',
     ],
     quiz: [
-      { q: '“This cheese smells bad!” What does ‘smells’ mean?', c: ['You hear it with your ears.', 'You see it with your eyes.', 'You hold it in your hand.', 'You notice it with your nose.'], a: 3 },
-      { q: 'What do we know about the big stones?', c: ['They came from Rome.', 'They are made of cheese.', 'They are very, very old.', 'The farmers sell them.'], a: 2 },
+      { q: '“This cheese smells bad!” What does ‘smells’ mean?', c: ['You notice it with your nose.', 'You see it with your eyes.', 'You hold it in your hand.', 'You hear it with your ears.'], a: 0 },
+      { q: 'What do we know about the big stones?', c: ['They came from Rome.', 'They are made of cheese.', 'The farmers sell them.', 'They are very, very old.'], a: 3 },
     ],
     lines: [
       ['해설', 'It was market day in a small French town.'],
@@ -88,8 +88,8 @@ export default {
       'How did you feel on your first school day?',
     ],
     quiz: [
-      { q: 'What does ‘nervous’ mean?', c: ['a little afraid', 'very hungry', 'very tired', 'a little cold'], a: 0 },
-      { q: 'When can Paul open his big paper cone?', c: ['before breakfast', 'after school', 'in the classroom', 'on the train'], a: 1 },
+      { q: 'What does ‘nervous’ mean?', c: ['very tired', 'very hungry', 'a little afraid', 'a little cold'], a: 2 },
+      { q: 'When can Paul open his big paper cone?', c: ['before breakfast', 'on the train', 'in the classroom', 'after school'], a: 3 },
     ],
     lines: [
       ['해설', 'Today is Paul’s first day of school in Germany.'],
@@ -127,8 +127,8 @@ export default {
       'What does your family cook together?',
     ],
     quiz: [
-      { q: 'What does ‘boot’ mean?', c: ['a round ball', 'a big spoon', 'a tall shoe', 'a small ear'], a: 2 },
-      { q: 'Where did tomatoes come from?', c: ['America', 'old Rome', 'Sicily', 'the Alps'], a: 0 },
+      { q: 'What does ‘boot’ mean?', c: ['a round ball', 'a tall shoe', 'a big spoon', 'a small ear'], a: 1 },
+      { q: 'Where did tomatoes come from?', c: ['old Rome', 'America', 'Sicily', 'the Alps'], a: 1 },
     ],
     lines: [
       ['해설', 'Something smelled good in a kitchen in Italy.'],
@@ -166,8 +166,8 @@ export default {
       'Did you ever walk for a long time?',
     ],
     quiz: [
-      { q: 'What does ‘follow’ mean?', c: ['run away', 'go after something', 'sit down', 'eat fast'], a: 1 },
-      { q: 'What does Buen Camino mean?', c: ['good night', 'happy new year', 'have a good trip', 'I am hungry'], a: 2 },
+      { q: 'What does ‘follow’ mean?', c: ['run far away', 'eat very fast', 'sit down and rest', 'go after something'], a: 3 },
+      { q: 'What does Buen Camino mean?', c: ['good night', 'have a good trip', 'happy new year', 'I am hungry'], a: 1 },
     ],
     lines: [
       ['해설', 'Jungwoo walked and walked. His feet were hot.'],
@@ -245,8 +245,8 @@ export default {
       'Where do you want to ride a bike?',
     ],
     quiz: [
-      { q: 'What does ‘flat’ mean?', c: ['very cold', 'full of trees', 'with no hills', 'very noisy'], a: 2 },
-      { q: 'In the old story, what helped the baby?', c: ['a dog', 'a cat', 'a duck', 'a boy'], a: 1 },
+      { q: 'What does ‘flat’ mean?', c: ['very cold', 'with no hills', 'full of trees', 'very noisy'], a: 1 },
+      { q: 'In the old story, what helped the baby?', c: ['a dog', 'a duck', 'a cat', 'a boy'], a: 2 },
     ],
     lines: [
       ['해설', 'Ring, ring! Jungwoo rode a bike by the river.'],
@@ -284,8 +284,8 @@ export default {
       'Did you ever want to open a secret box?',
     ],
     quiz: [
-      { q: 'What does ‘secretly’ mean?', c: ['very loudly', 'with a friend', 'very slowly', 'so nobody knows'], a: 3 },
-      { q: 'What was really in the bag?', c: ['strong winds', 'gold and silver', 'stones', 'cats'], a: 0 },
+      { q: 'What does ‘secretly’ mean?', c: ['so nobody knows', 'with a friend', 'very slowly', 'very loudly'], a: 0 },
+      { q: 'What was really in the bag?', c: ['cats', 'gold and silver', 'stones', 'strong winds'], a: 3 },
     ],
     lines: [
       ['해설', 'A white boat went out on the blue sea.'],
@@ -324,8 +324,8 @@ export default {
       'What would you play on a bright night?',
     ],
     quiz: [
-      { q: 'What does ‘thin’ mean?', c: ['not sweet', 'not thick', 'not cold', 'not old'], a: 1 },
-      { q: 'What happens to trolls in the sun?', c: ['They fall asleep.', 'They run fast.', 'They eat cheese.', 'They turn into stone.'], a: 3 },
+      { q: 'What does ‘thin’ mean?', c: ['not sweet', 'not cold', 'not thick', 'not old'], a: 2 },
+      { q: 'What happens to trolls in the sun?', c: ['They fall asleep.', 'They run fast.', 'They turn into stone.', 'They eat cheese.'], a: 2 },
     ],
     lines: [
       ['해설', 'It was midnight, but Jungwoo could not sleep.'],
@@ -364,7 +364,7 @@ export default {
     ],
     quiz: [
       { q: 'What are ‘puddles’?', c: ['big green trees', 'warm rain boots', 'wild berries', 'small pools of rain water'], a: 3 },
-      { q: 'In the old story, what was the kantele made from?', c: ['a tall tree', 'a small boat', 'a big fish’s bone', 'a bear’s foot'], a: 2 },
+      { q: 'In the old story, what was the kantele made from?', c: ['a tall tree', 'a small boat', 'a bear’s foot', 'a big fish’s bone'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo went to a school in Finland for one day.'],
@@ -402,8 +402,8 @@ export default {
       'Did you ever help a small animal?',
     ],
     quiz: [
-      { q: '“The baby bird is lost.” What does ‘lost’ mean?', c: ['It does not know the way.', 'It is very hungry.', 'It is too big.', 'It can swim well.'], a: 0 },
-      { q: 'How did people stop the hot lava?', c: ['with big rocks', 'with sea water', 'with snow', 'with boats'], a: 1 },
+      { q: '“The baby bird is lost.” What does ‘lost’ mean?', c: ['It is too big.', 'It is very hungry.', 'It does not know the way.', 'It can swim well.'], a: 2 },
+      { q: 'How did people stop the hot lava?', c: ['with big rocks', 'with boats', 'with snow', 'with sea water'], a: 3 },
     ],
     lines: [
       ['해설', 'It was night. Two lights moved on the street.'],
@@ -419,7 +419,7 @@ export default {
       ['할아버지', 'Halló! Come in and eat something warm.'],
       ['정우', 'Grandpa, what is that black mountain?'],
       ['할아버지', 'It is a volcano. It came up one night in 1973.'],
-      ['할아버지', 'We all left the island on fishing boats.'],
+      ['할아버지', 'We all left the island. Most of us went on fishing boats.'],
       ['할아버지', 'People put sea water on the hot lava. It stopped!'],
       ['안내인', 'Iceland is an island in the cold north sea.'],
       ['안내인', 'It has fire under the ground and ice on top.'],
@@ -440,8 +440,8 @@ export default {
       'When do you want to have a water day?',
     ],
     quiz: [
-      { q: 'What does ‘wet’ mean?', c: ['with a warm coat on', 'very sleepy', 'with water on you', 'very tall'], a: 2 },
-      { q: 'What did Lech see in the big tree?', c: ['a white eagle', 'a green egg', 'a black cat', 'a big bell'], a: 0 },
+      { q: 'What does ‘wet’ mean?', c: ['with water on you', 'very sleepy', 'with a warm coat on', 'very tall'], a: 0 },
+      { q: 'What did Lech see in the big tree?', c: ['a green egg', 'a white eagle', 'a black cat', 'a big bell'], a: 1 },
     ],
     lines: [
       ['해설', 'Jungwoo opened the door. Splash!'],
@@ -479,8 +479,8 @@ export default {
       'Who do you want to send a postcard to?',
     ],
     quiz: [
-      { q: '“The valley is so deep.” What does ‘deep’ mean?', c: ['very small', 'going far down', 'full of corn', 'easy to jump over'], a: 1 },
-      { q: 'What does each star on the flag stand for?', c: ['a river', 'a park', 'a state', 'a family'], a: 2 },
+      { q: '“The valley is so deep.” What does ‘deep’ mean?', c: ['very small', 'full of corn', 'going far down', 'easy to jump over'], a: 2 },
+      { q: 'What does each star on the flag stand for?', c: ['a river', 'a park', 'a family', 'a state'], a: 3 },
     ],
     lines: [
       ['해설', 'Four postcards came to Jungwoo’s home.'],
@@ -519,7 +519,7 @@ export default {
     ],
     quiz: [
       { q: '“We boil the water.” What does ‘boil’ mean?', c: ['make it very hot', 'put it in snow', 'throw it away', 'drink it fast'], a: 0 },
-      { q: 'In the old story, why did people lie under the trees?', c: ['to see the stars', 'to hide from bears', 'to play hockey', 'to drink sweet syrup'], a: 3 },
+      { q: 'In the old story, why did people lie under the trees?', c: ['to see the stars', 'to drink sweet syrup', 'to play hockey', 'to hide from bears'], a: 1 },
     ],
     lines: [
       ['해설', 'Drip, drip, drip! Water came out of a tree.'],
@@ -557,8 +557,8 @@ export default {
       'What do you do when you miss someone?',
     ],
     quiz: [
-      { q: 'What does ‘quiet’ mean?', c: ['with bright light', 'very high', 'with little sound', 'very hot'], a: 2 },
-      { q: 'Why do the butterflies come to this forest?', c: ['to eat corn', 'to stay for the winter', 'to see the candles', 'to hear music'], a: 1 },
+      { q: 'What does ‘quiet’ mean?', c: ['with bright light', 'with little sound', 'very high', 'very hot'], a: 1 },
+      { q: 'Why do the butterflies come to this forest?', c: ['to stay for the winter', 'to eat corn', 'to see the candles', 'to hear music'], a: 0 },
     ],
     lines: [
       ['해설', 'In November, Jungwoo went up a high mountain in Mexico.'],
@@ -579,7 +579,7 @@ export default {
       ['해설', 'There were candles, orange flowers, and photos at home.'],
       ['시트랄리', 'This is my great-grandmother. She liked this bread.'],
       ['해설', 'They made tortillas from corn.'],
-      ['시트랄리', 'Chocolate and tomato are words from Nahuatl, too!'],
+      ['시트랄리', 'Tomato and avocado are words from Nahuatl, too!'],
       ['정우', 'So I speak Nahuatl every day!'],
       ['시트랄리', 'It is my brother’s birthday. Hit the piñata!'],
       ['정우', 'Pop! It is raining candy!'],
@@ -596,8 +596,8 @@ export default {
       'What can you teach a friend?',
     ],
     quiz: [
-      { q: 'What does ‘street’ mean?', c: ['a kind of ball', 'a big farm', 'a small bird', 'a road in a town'], a: 3 },
-      { q: 'What did Grandma do when she was twelve?', c: ['She taught people to read.', 'She played baseball.', 'She made a boat.', 'She sold bananas.'], a: 0 },
+      { q: 'What does ‘street’ mean?', c: ['a road in a town', 'a big farm', 'a small bird', 'a kind of ball'], a: 0 },
+      { q: 'What did Grandma do when she was twelve?', c: ['She played baseball.', 'She taught people to read.', 'She made a boat.', 'She sold bananas.'], a: 1 },
     ],
     lines: [
       ['해설', 'Crack! The ball flew over a yellow house.'],
@@ -636,7 +636,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘forest’ mean?', c: ['a place with many cars', 'a place with many trees', 'a big blue sea', 'a small boat'], a: 1 },
-      { q: 'Who found the ball?', c: ['Curupira', 'the dolphin', 'the Guide', 'Uncle'], a: 3 },
+      { q: 'Who found the ball?', c: ['Uncle', 'the dolphin', 'the Guide', 'Curupira'], a: 0 },
     ],
     lines: [
       ['해설', 'Jungwoo kicked the ball. It went into the forest!'],
@@ -674,7 +674,7 @@ export default {
       'What did you make together with your friends?',
     ],
     quiz: [
-      { q: 'What does ‘rope’ mean?', c: ['a hot potato', 'a deep river', 'a tall mountain', 'a thick, strong string'], a: 3 },
+      { q: 'What does ‘rope’ mean?', c: ['a hot potato', 'a deep river', 'a thick, strong string', 'a tall mountain'], a: 2 },
       { q: 'What is the bridge made of?', c: ['iron', 'glass', 'grass', 'stone'], a: 2 },
     ],
     lines: [
@@ -687,7 +687,7 @@ export default {
       ['정우', 'But it is thin. Will it break?'],
       ['할머니', 'One string is weak. Many strings make a strong rope.'],
       ['해설', 'The next day, big ropes went over the river.'],
-      ['할머니', 'Pull! Pull! Let’s pull together!'],
+      ['해설', 'Pull! Pull! The men pulled the ropes together.'],
       ['안내인', 'Four towns make this bridge every June.'],
       ['정우', 'But there is an iron bridge over there.'],
       ['와이라', 'We want to remember our old ways.'],
@@ -752,14 +752,14 @@ export default {
       'What sound do you want to hear at night?',
     ],
     quiz: [
-      { q: '“The forest is dark.” What does ‘dark’ mean?', c: ['with no trees', 'with many birds', 'with no light', 'very dry'], a: 2 },
+      { q: '“The forest is dark.” What does ‘dark’ mean?', c: ['with no trees', 'with many birds', 'very dry', 'with no light'], a: 3 },
       { q: 'What did Maui’s big fish become?', c: ['an island', 'a boat', 'the moon', 'a bird'], a: 0 },
     ],
     lines: [
       ['해설', 'Jungwoo walked in the forest at night. It was dark.'],
       ['키리', 'Shh! Walk softly. Kiwis can hear well.'],
       ['정우', 'Is a kiwi a fruit?'],
-      ['키리', 'It is a bird! The fruit got its name from the bird.'],
+      ['키리', 'It is a bird! The fruit got its name much later.'],
       ['안내인', 'Kiwis can’t fly. They sleep in the day.'],
       ['할아버지', 'Let’s sit down and wait. I will tell you a story.'],
       ['해설', 'First, Grandpa touched Jungwoo’s nose with his nose.'],

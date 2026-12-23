@@ -10,8 +10,8 @@ export default {
       'When you feel lost, which person or book is your guide?',
     ],
     quiz: [
-      { q: '“Whirlwind” is a word in Ulysses’ story. What does ‘whirlwind’ mean?', c: ['a calm sea', 'a tall mountain', 'a heavy stone', 'a strong spinning wind'], a: 3 },
-      { q: 'What did Dante find at the very bottom of Hell?', c: ['fire', 'ice', 'a forest', 'a golden gate'], a: 1 },
+      { q: '“Whirlwind” is a word in Ulysses’ story. What does ‘whirlwind’ mean?', c: ['a calm sea', 'a tall mountain', 'a strong spinning wind', 'a heavy stone'], a: 2 },
+      { q: 'What did Dante find at the very bottom of Hell?', c: ['ice', 'fire', 'a forest', 'a golden gate'], a: 0 },
     ],
     lines: [
       ['해설', 'In the middle of his life, Dante found himself alone in a dark forest.'],
@@ -24,7 +24,7 @@ export default {
       ['해설', 'Dante had loved Beatrice since he was a child, but she had died young.'],
       ['해설', 'Over the gate of Hell were words like these: Give up all hope, you who enter here.'],
       ['해설', 'Deep below, countless flames floated like fireflies. Each flame held one soul.'],
-      ['오디세우스', 'I am Ulysses. Neither my home nor my family could stop my wish to know the world.'],
+      ['오디세우스', 'I am Ulysses. Neither my son, nor my old father, nor my wife could stop my wish to know the world.'],
       ['오디세우스', 'I told my old crew: We were not born to live like animals! Follow virtue and knowledge!'],
       ['오디세우스', 'We sailed where no one had gone. Then a whirlwind came, and the sea closed over us.'],
       ['해설', 'He was punished for his clever lies. Even so, Dante could not forget his story.'],
@@ -49,7 +49,7 @@ export default {
       'When people choose a partner today, do they look at money or at character?',
     ],
     quiz: [
-      { q: 'Federigo lived in a small ‘cottage’. What is a ‘cottage’?', c: ['a simple little house', 'a large castle', 'a boat for fishing', 'a public market'], a: 0 },
+      { q: 'Federigo lived in a small ‘cottage’. What is a ‘cottage’?', c: ['a large castle', 'a simple little house', 'a boat for fishing', 'a public market'], a: 1 },
       { q: 'Why did Giovanna visit Federigo?', c: ['to buy his farm', 'to say goodbye', 'to ask for his falcon', 'to return a gift'], a: 2 },
     ],
     lines: [
@@ -88,7 +88,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘greed’ mean?', c: ['fear of the dark', 'the wish to have too much', 'love for old friends', 'respect for the dead'], a: 1 },
-      { q: 'What did the youngest do with the wine?', c: ['He drank it all.', 'He sold it.', 'He gave it to the old man.', 'He put poison in two bottles.'], a: 3 },
+      { q: 'What did the youngest do with the wine?', c: ['He put poison in two bottles.', 'He sold it.', 'He gave it to the old man.', 'He drank it all.'], a: 0 },
     ],
     lines: [
       ['해설', 'On the road to Canterbury, pilgrims of every kind rode together. Each one had to tell a story.'],
@@ -127,7 +127,7 @@ export default {
     ],
     quiz: [
       { q: 'What is a ‘truce’?', c: ['a secret weapon', 'a royal wedding', 'an agreement to stop fighting', 'a song of victory'], a: 2 },
-      { q: 'What did Bedivere see when he finally threw the sword?', c: ['An arm rose and caught it.', 'It broke on a rock.', 'A snake swam away with it.', 'Only wind and waves.'], a: 0 },
+      { q: 'What did Bedivere see when he finally threw the sword?', c: ['It broke on a rock.', 'An arm rose and caught it.', 'A snake swam away with it.', 'Only wind and waves.'], a: 1 },
     ],
     lines: [
       ['해설', 'A tired knight walked into a small chapel. He was Sir Bedivere of the Round Table.'],
@@ -206,8 +206,8 @@ export default {
       'How is justice in a court different from revenge?',
     ],
     quiz: [
-      { q: 'What does it mean to ‘forgive’ someone?', c: ['to stop being angry at them', 'to send them a gift', 'to forget their name', 'to fight them again'], a: 0 },
-      { q: 'What did the two brothers do when the lion got out?', c: ['They fought it.', 'They fed it.', 'They hid.', 'They sang to it.'], a: 2 },
+      { q: 'What does it mean to ‘forgive’ someone?', c: ['to forget their name', 'to send them a gift', 'to stop being angry at them', 'to fight them again'], a: 2 },
+      { q: 'What did the two brothers do when the lion got out?', c: ['They fought it.', 'They fed it.', 'They sang to it.', 'They hid.'], a: 3 },
     ],
     lines: [
       ['해설', 'King Alfonso opened a great court in Toledo. A knight with a long beard walked in, and people stood up.'],
@@ -245,8 +245,8 @@ export default {
       'Why is it important to write down songs that people have passed on by voice?',
     ],
     quiz: [
-      { q: 'Ilmarinen was a ‘blacksmith’. What does a ‘blacksmith’ do?', c: ['sails big ships', 'makes things from hot metal', 'sings at weddings', 'grows barley'], a: 1 },
-      { q: 'What did Väinämöinen do with the small pieces of the Sampo?', c: ['He sold them.', 'He threw them back.', 'He gave them to Louhi.', 'He planted them.'], a: 3 },
+      { q: 'Ilmarinen was a ‘blacksmith’. What does a ‘blacksmith’ do?', c: ['makes things from hot metal', 'sails big ships', 'sings at weddings', 'grows barley'], a: 0 },
+      { q: 'What did Väinämöinen do with the small pieces of the Sampo?', c: ['He planted them.', 'He threw them back.', 'He gave them to Louhi.', 'He sold them.'], a: 0 },
     ],
     lines: [
       ['해설', 'In the early 1800s, a doctor named Elias Lönnrot walked through villages and wrote down old songs.'],
@@ -286,7 +286,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘weep’ mean?', c: ['to laugh loudly', 'to hide', 'to cry', 'to run away'], a: 2 },
-      { q: 'Why did Frigg not ask the mistletoe for a promise?', c: ['It seemed too young.', 'It was already dead.', 'It refused to speak.', 'Loki had hidden it.'], a: 0 },
+      { q: 'Why did Frigg not ask the mistletoe for a promise?', c: ['Loki had hidden it.', 'It was already dead.', 'It refused to speak.', 'It seemed too young.'], a: 3 },
     ],
     lines: [
       ['해설', 'Snorri Sturluson of Iceland wrote this story in the thirteenth century.'],
@@ -323,15 +323,15 @@ export default {
       'Could a place with only one rule work well today?',
     ],
     quiz: [
-      { q: 'What does ‘politely’ mean?', c: ['in an angry way', 'in a very slow way', 'in a secret way', 'in a kind and respectful way'], a: 3 },
-      { q: 'What did Gargantua do with the prisoners after the war?', c: ['He made them bake cakes.', 'He set them free.', 'He sent them to Paris.', 'He kept their money.'], a: 1 },
+      { q: 'What does ‘politely’ mean?', c: ['in an angry way', 'in a very slow way', 'in a kind and respectful way', 'in a secret way'], a: 2 },
+      { q: 'What did Gargantua do with the prisoners after the war?', c: ['He set them free.', 'He made them bake cakes.', 'He sent them to Paris.', 'He kept their money.'], a: 0 },
     ],
     lines: [
       ['해설', 'In this French book from the sixteenth century, Prince Gargantua is a giant. Everything about him is huge.'],
       ['해설', 'One autumn, while he studied in Paris, some bakers passed the vineyards of his homeland.'],
       ['해설', 'The shepherds politely asked to buy a few cakes. Fresh cakes and grapes make the best breakfast.'],
       ['해설', 'The bakers insulted them, and one used his whip. A fight began.'],
-      ['해설', 'The shepherds took some cakes, but they paid for them. They even added a hundred eggs.'],
+      ['해설', 'The shepherds took some cakes, but they paid for them. They even added a hundred walnuts.'],
       ['해설', 'Still, the bakers ran crying to their king, Picrochole.'],
       ['피크로콜', 'What? My cakes? I need no reasons! Army, attack!'],
       ['해설', 'His soldiers stepped on the fields and stole the animals. Then they entered the vineyard of an abbey.'],
@@ -363,8 +363,8 @@ export default {
       'After a mistake, how can people stop blaming each other and start again?',
     ],
     quiz: [
-      { q: 'What does ‘serve’ mean in Satan’s words, ‘reign in Hell than serve in Heaven’?', c: ['obey and work for someone', 'fight against someone', 'sing for someone', 'run away from someone'], a: 0 },
-      { q: 'How do Adam and Eve leave Eden at the end?', c: ['running from the snake', 'on the wings of an angel', 'hand in hand', 'one by one'], a: 2 },
+      { q: 'What does ‘serve’ mean in Satan’s words, ‘reign in Hell than serve in Heaven’?', c: ['run away from someone', 'fight against someone', 'sing for someone', 'obey and work for someone'], a: 3 },
+      { q: 'How do Adam and Eve leave Eden at the end?', c: ['running from the snake', 'on the wings of an angel', 'one by one', 'hand in hand'], a: 3 },
     ],
     lines: [
       ['해설', 'It was early morning in London in the seventeenth century. The blind poet John Milton was waiting for his helper.'],
@@ -373,9 +373,9 @@ export default {
       ['밀턴', 'We begin with Satan, an angel who fought against Heaven and fell into a lake of fire.'],
       ['사탄', 'The mind can make a Heaven of Hell, or a Hell of Heaven.'],
       ['사탄', 'Better to reign in Hell than serve in Heaven!'],
-      ['해설', 'Satan decided to ruin God’s new world. He crossed the dark and slipped into the Garden of Eden.'],
-      ['해설', 'There he saw two people walking hand in hand. For a moment his heart was shaken.'],
-      ['사탄', 'They are so happy. I cannot escape. Wherever I go, I myself am Hell.'],
+      ['해설', 'Satan decided to ruin God’s new world. He crossed the dark to Eden, and for a moment his heart was shaken.'],
+      ['사탄', 'I cannot escape. Wherever I go, I myself am Hell.'],
+      ['해설', 'In the garden he saw two people walking hand in hand. He turned away in envy.'],
       ['이브', 'Adam, let us work apart today. When we are together, we talk and the work is slow.'],
       ['아담', 'We have an enemy. We are safer together.'],
       ['이브', 'If my heart is good only when someone guards it, is it really mine?'],
@@ -403,8 +403,8 @@ export default {
       'How can a friend help when you go through a hard time?',
     ],
     quiz: [
-      { q: 'What is a ‘burden’?', c: ['a bright light', 'a wrong answer', 'an old friend', 'a heavy load'], a: 3 },
-      { q: 'What did Christian want to buy at Vanity Fair?', c: ['a house', 'the truth', 'a golden crown', 'a key'], a: 1 },
+      { q: 'What is a ‘burden’?', c: ['a heavy load', 'a wrong answer', 'an old friend', 'a bright light'], a: 0 },
+      { q: 'What did Christian want to buy at Vanity Fair?', c: ['a house', 'a key', 'a golden crown', 'the truth'], a: 3 },
     ],
     lines: [
       ['해설', 'As I walked through the wild world, I slept in a den and had a dream. So John Bunyan begins.'],
@@ -444,8 +444,8 @@ export default {
       'Is it right to push people out of a small house for the sake of a great project?',
     ],
     quiz: [
-      { q: 'What is a ‘scholar’?', c: ['a farmer', 'a soldier', 'a person who studies deeply', 'a person who sells books'], a: 2 },
-      { q: 'What was the digging sound that Faust heard near the end?', c: ['His grave was being dug.', 'Farmers were planting trees.', 'Workers were building a church.', 'Children were playing.'], a: 0 },
+      { q: 'What is a ‘scholar’?', c: ['a farmer', 'a person who studies deeply', 'a soldier', 'a person who sells books'], a: 1 },
+      { q: 'What was the digging sound that Faust heard near the end?', c: ['Children were playing.', 'Farmers were planting trees.', 'Workers were building a church.', 'His grave was being dug.'], a: 3 },
     ],
     lines: [
       ['해설', 'Late at night, the old scholar Faust looked angrily at his piles of books.'],
@@ -485,8 +485,8 @@ export default {
       'On a day when your heart is heavy, who can you talk to?',
     ],
     quiz: [
-      { q: 'Lotte was ‘engaged’ to Albert. What does ‘engaged’ mean here?', c: ['angry with him', 'going to marry him', 'working for him', 'related to him'], a: 1 },
-      { q: 'What does Harin decide to do at the end?', c: ['read the book again', 'write to the author', 'stay home alone', 'go and meet her friend'], a: 3 },
+      { q: 'Lotte was ‘engaged’ to Albert. What does ‘engaged’ mean here?', c: ['angry with him', 'related to him', 'working for him', 'going to marry him'], a: 3 },
+      { q: 'What does Harin decide to do at the end?', c: ['read the book again', 'go and meet her friend', 'stay home alone', 'write to the author'], a: 1 },
     ],
     lines: [
       ['해설', 'It was a rainy Saturday at the library. Only one student, Harin, came to the book club.'],
@@ -500,10 +500,10 @@ export default {
       ['베르테르', 'Albert is a good man. I cannot hate him, and that makes it harder.'],
       ['해설', 'Werther left and took a job, but he was hurt by proud people there. Then he returned.'],
       ['해설', 'By that time, Lotte and Albert were married.'],
-      ['베르테르', 'Nature once made me happy. Now it looks like a monster that eats everything.'],
+      ['베르테르', 'I look out at the shining valley, but I feel no joy. It is only a stiff little picture.'],
       ['하린', 'The valley did not change. His heart did. I think he was in great pain.'],
       ['사서', 'Yes. Wilhelm was worried and offered to come and take him home. Werther asked him to wait.'],
-      ['해설', 'Werther never told anyone how bad his pain was, and he took his own life.'],
+      ['해설', 'Werther never found a way to ask for help, and he took his own life.'],
       ['해설', 'The novel ends with the people left behind. Their sorrow is deep.'],
       ['하린', 'Someone told me it had to happen because his love was so great.'],
       ['사서', 'I don’t read it that way. Goethe later added a line that tells readers not to follow Werther.'],
@@ -512,8 +512,8 @@ export default {
       ['사서', 'Goethe suffered from love, too. He wrote about it, and he lived to be eighty-two.'],
       ['하린', 'I have a friend who has become very quiet. I only asked if everything was okay.'],
       ['사서', 'Listen to your friend. And don’t carry it alone. Go together to an adult you trust or a counselor.'],
-      ['사서', 'There are also helplines for young people, even at night.'],
-      ['해설', 'Harin took out her phone and wrote: Can we meet now? I will come to you.'],
+      ['사서', 'There are helplines, even at night. In Korea, call 1388 for young people, or 109, the suicide prevention line.'],
+      ['해설', 'Harin took out her phone and wrote: Can we meet now? Let us talk to a counselor together, too.'],
       ['해설', 'The answer came quickly. Harin took two umbrellas and went out into the rain.'],
     ],
   },
@@ -526,8 +526,8 @@ export default {
       'What can people do when they are given an unfair order?',
     ],
     quiz: [
-      { q: 'What does ‘cruel’ mean?', c: ['very unkind and causing pain', 'very old and weak', 'very rich and famous', 'very quiet and shy'], a: 0 },
-      { q: 'How did Tell get free from the boat?', c: ['His son untied him.', 'Gessler let him go.', 'He jumped onto a rock.', 'He swam all night.'], a: 2 },
+      { q: 'What does ‘cruel’ mean?', c: ['very quiet and shy', 'very old and weak', 'very rich and famous', 'very unkind and causing pain'], a: 3 },
+      { q: 'How did Tell get free from the boat?', c: ['His son untied him.', 'He jumped onto a rock.', 'Gessler let him go.', 'He swam all night.'], a: 1 },
     ],
     lines: [
       ['해설', 'This is the legend of William Tell, as his son Walter might remember it.'],
@@ -567,8 +567,8 @@ export default {
       'How can we tell good words from truly good actions?',
     ],
     quiz: [
-      { q: 'What is a ‘hypocrite’?', c: ['someone who loves food', 'someone who only pretends to be good', 'someone who works in a church', 'someone who tells jokes'], a: 1 },
-      { q: 'Who was arrested at the end?', c: ['Orgon', 'Damis', 'Dorine', 'Tartuffe'], a: 3 },
+      { q: 'What is a ‘hypocrite’?', c: ['someone who loves food', 'someone who works in a church', 'someone who only pretends to be good', 'someone who tells jokes'], a: 2 },
+      { q: 'Who was arrested at the end?', c: ['Tartuffe', 'Damis', 'Dorine', 'Orgon'], a: 0 },
     ],
     lines: [
       ['해설', 'Our story takes place in the house of Orgon, a rich man in Paris. His maid, Dorine, will explain.'],
@@ -577,7 +577,7 @@ export default {
       ['오르공', 'I am back after two days. Is everyone well?'],
       ['도린', 'My lady had a high fever and a terrible headache.'],
       ['오르공', 'And Tartuffe?'],
-      ['도린', 'Tartuffe? Fat and rosy! He ate two birds and half a leg of lamb.'],
+      ['도린', 'Tartuffe? Fat and rosy! He ate two partridges and half a leg of lamb.'],
       ['오르공', 'Poor man!'],
       ['도린', 'My lady could not sleep all night. He slept in his warm bed until morning.'],
       ['오르공', 'Oh, the poor man!'],
@@ -593,7 +593,7 @@ export default {
       ['해설', 'Elmire coughed and coughed. At last Orgon crawled out with a bright red face.'],
       ['오르공', 'You shameless liar! Get out of my house!'],
       ['타르튀프', 'You are the one who must get out. This house is mine now.'],
-      ['해설', 'Tartuffe also had a box of secret papers. The next day he came back with an officer to arrest Orgon.'],
+      ['해설', 'Tartuffe also had a box of secret papers. Soon he came back with an officer to arrest Orgon.'],
       ['해설', 'But the officer arrested Tartuffe instead. The king knew he was a famous criminal with a false name.'],
       ['도린', 'So we kept the house, and Mariane could marry Valère. Damis came home, too.'],
       ['해설', 'The play was banned for years. Perhaps many people saw their own faces in this mirror.'],
@@ -608,8 +608,8 @@ export default {
       'What is the difference between saving money and being a miser?',
     ],
     quiz: [
-      { q: 'What is a ‘miser’?', c: ['a person who tells lies', 'a person who hates spending money', 'a person who gives gifts', 'a person who works at night'], a: 1 },
-      { q: 'Who was the secret moneylender?', c: ['Valère', 'Anselme', 'The cook', 'Harpagon'], a: 3 },
+      { q: 'What is a ‘miser’?', c: ['a person who hates spending money', 'a person who tells lies', 'a person who gives gifts', 'a person who works at night'], a: 0 },
+      { q: 'Who was the secret moneylender?', c: ['Valère', 'Harpagon', 'The cook', 'Anselme'], a: 1 },
     ],
     lines: [
       ['해설', 'Harpagon was the richest and meanest miser in his part of Paris. He even checked his servants’ pockets.'],
@@ -627,7 +627,7 @@ export default {
       ['해설', 'That evening, Cléante’s servant found the buried box in the garden and ran off with it.'],
       ['아르파공', 'Thief! I am dead! My poor money, my dear friend, who took you from me?'],
       ['아르파공', 'I have caught him! Oh, this is my own arm. You people watching, you look guilty, too!'],
-      ['해설', 'The angry cook lied and said that Valère had done it.'],
+      ['해설', 'The cook, whom Valère had once beaten, lied and said that Valère had done it.'],
       ['아르파공', 'Traitor! Tell me what you did!'],
       ['발레르', 'So you know. Forgive me, sir. I did it all for love.'],
       ['아르파공', 'Love? Love for my gold? You haven’t touched it, have you?'],
@@ -649,8 +649,8 @@ export default {
       'Have you ever failed to say something because of how you look?',
     ],
     quiz: [
-      { q: 'What does ‘pale’ mean?', c: ['having little color in the face', 'laughing too much', 'dressed in black', 'walking very fast'], a: 0 },
-      { q: 'What did Roxane come to love most about Christian?', c: ['his face', 'his money', 'the soul in his letters', 'his skill with a sword'], a: 2 },
+      { q: 'What does ‘pale’ mean?', c: ['having little color in the face', 'laughing too much at a joke', 'dressed in black from head to toe', 'walking very fast without looking'], a: 0 },
+      { q: 'What did Roxane come to love most about Christian?', c: ['the soul in his letters', 'his money', 'his face', 'his skill with a sword'], a: 0 },
     ],
     lines: [
       ['해설', 'Autumn, 1655. Leaves were falling in the garden of a convent in Paris. Roxane, in black, was waiting.'],
@@ -690,7 +690,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘majority’ mean?', c: ['the town’s leader', 'the smaller part', 'a secret group', 'more than half of the people'], a: 3 },
-      { q: 'What did Dr. Stockmann decide to do at the end?', c: ['move to America', 'stay and open a school', 'say he was wrong', 'buy the baths'], a: 1 },
+      { q: 'What did Dr. Stockmann decide to do at the end?', c: ['move to America', 'say he was wrong', 'stay and open a school', 'buy the baths'], a: 2 },
     ],
     lines: [
       ['해설', 'In a small Norwegian town by the sea, new baths brought many visitors. Everyone was getting richer.'],
@@ -730,7 +730,7 @@ export default {
     ],
     quiz: [
       { q: 'What is an ‘orchard’?', c: ['a house near the sea', 'a room for dancing', 'a place where fruit trees grow', 'a road through a forest'], a: 2 },
-      { q: 'Why was the estate sold?', c: ['The family had debts.', 'The trees had died.', 'Anya wanted to move.', 'The house had burned down.'], a: 0 },
+      { q: 'Why was the estate sold?', c: ['The trees had died.', 'The family had debts.', 'Anya wanted to move.', 'The house had burned down.'], a: 1 },
     ],
     lines: [
       ['해설', 'It was May, but the dawn was cold. Outside the window, the cherry trees were white with flowers.'],
@@ -768,8 +768,8 @@ export default {
       'Have you ever done something you regretted because you worried about what others would say?',
     ],
     quiz: [
-      { q: 'What is a ‘duel’?', c: ['a kind of dance', 'a formal fight between two people', 'a letter of love', 'a birthday dinner'], a: 1 },
-      { q: 'What did Tatyana tell Onegin at the end?', c: ['She had never loved him.', 'She would leave with him.', 'She had burned his letter.', 'She would stay true to her husband.'], a: 3 },
+      { q: 'What is a ‘duel’?', c: ['a slow dance for two partners', 'a formal fight between two people', 'a love letter that is never answered', 'a birthday dinner with many guests'], a: 1 },
+      { q: 'What did Tatyana tell Onegin at the end?', c: ['She had never loved him.', 'She would leave with him.', 'She would stay true to her husband.', 'She had burned his letter.'], a: 2 },
     ],
     lines: [
       ['해설', 'Pushkin’s novel in verse has two important letters. Several years pass between them.'],

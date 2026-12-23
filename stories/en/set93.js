@@ -10,8 +10,8 @@ export default {
       'What do you want to finish, even if it takes long?',
     ],
     quiz: [
-      { q: '“It is a grand cathedral.” What does ‘grand’ mean?', c: ['small and dark', 'old and broken', 'soft and warm', 'big and beautiful'], a: 3 },
-      { q: 'How did the marble come to Milan?', c: ['by train', 'by boat', 'by horse', 'by bus'], a: 1 },
+      { q: '“It is a grand cathedral.” What does ‘grand’ mean?', c: ['small and dark', 'old and broken', 'big and beautiful', 'soft and warm'], a: 2 },
+      { q: 'How did the marble come to Milan?', c: ['by train', 'by horse', 'by boat', 'by bus'], a: 2 },
     ],
     lines: [
       ['해설', 'Jungwoo looked up at a white building in Milan.'],
@@ -47,7 +47,7 @@ export default {
       'What do you want on your pizza?',
     ],
     quiz: [
-      { q: '“Let’s tiptoe!” What does ‘tiptoe’ mean?', c: ['jump very high', 'sing very loudly', 'walk very quietly', 'run very fast'], a: 2 },
+      { q: '“Let’s tiptoe!” What does ‘tiptoe’ mean?', c: ['jump very high', 'walk very quietly', 'sing very loudly', 'run very fast'], a: 1 },
       { q: 'What does the name Naples mean?', c: ['new city', 'egg castle', 'hot pizza', 'big mountain'], a: 0 },
     ],
     lines: [
@@ -84,8 +84,8 @@ export default {
       'What story would you put in a clock?',
     ],
     quiz: [
-      { q: 'Who are ‘barrel makers’?', c: ['people who bake bread', 'people who make wooden tubs', 'people who fix clocks', 'people who ride horses'], a: 1 },
-      { q: 'What do people do on the water in the park?', c: ['They fish.', 'They skate.', 'They sail big ships.', 'They surf.'], a: 3 },
+      { q: 'Who are ‘barrel makers’?', c: ['people who bake bread', 'people who fix clocks', 'people who make wooden tubs', 'people who ride horses'], a: 2 },
+      { q: 'What do people do on the water in the park?', c: ['They fish.', 'They surf.', 'They sail big ships.', 'They skate.'], a: 1 },
     ],
     lines: [
       ['해설', 'Many people looked up at a tall tower.'],
@@ -122,7 +122,7 @@ export default {
     ],
     quiz: [
       { q: '‘Salt’ was very important long ago. What is ‘salt’?', c: ['It makes food salty.', 'It makes food sweet.', 'It makes food cold.', 'It makes food blue.'], a: 0 },
-      { q: 'What came out of the stone chair?', c: ['music', 'salt', 'water', 'snow'], a: 2 },
+      { q: 'What came out of the stone chair?', c: ['music', 'salt', 'snow', 'water'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo sat on a stone chair in a garden.'],
@@ -165,7 +165,7 @@ export default {
       ['해설', 'Jungwoo climbed up a tall tower.'],
       ['정우', 'I am tired! Where are the stairs?'],
       ['안내인', 'This tower has no stairs. It has thirty-five ramps.'],
-      ['카르멘', 'Hola! I am Carmen. People rode horses up here!'],
+      ['카르멘', 'Hola! I am Carmen. People say men rode horses up here!'],
       ['정우', 'I am a horse! Neigh!'],
       ['해설', 'At the top, they saw white houses and a river.'],
       ['안내인', 'This is Seville, in the south of Spain.'],
@@ -196,8 +196,8 @@ export default {
       'Who would you send a card to?',
     ],
     quiz: [
-      { q: '“The wall is full of blue tiles.” What are ‘tiles’?', c: ['long wooden boats', 'flat pieces on a wall', 'small paper cards', 'big glass windows'], a: 1 },
-      { q: 'What do people do with toy hammers at the festival?', c: ['They build a bridge.', 'They fix the boats.', 'They tap heads softly.', 'They break the tiles.'], a: 2 },
+      { q: '“The wall is full of blue tiles.” What are ‘tiles’?', c: ['long wooden boats', 'small paper cards', 'flat pieces on a wall', 'big glass windows'], a: 2 },
+      { q: 'What do people do with toy hammers at the festival?', c: ['They build a bridge.', 'They fix the boats.', 'They break the tiles.', 'They tap heads softly.'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo sat by the river and wrote a card.'],
@@ -232,8 +232,8 @@ export default {
       'Where do you like to play hide-and-seek?',
     ],
     quiz: [
-      { q: '“They carried silk.” What is ‘silk’?', c: ['sweet pink candy', 'a hard gray stone', 'soft and shiny cloth', 'a long wooden box'], a: 2 },
-      { q: 'What do people put in their windows on December 8?', c: ['puppets', 'flags', 'cakes', 'candles'], a: 3 },
+      { q: '“They carried silk.” What is ‘silk’?', c: ['sweet pink candy', 'soft and shiny cloth', 'a hard gray stone', 'a long wooden box'], a: 1 },
+      { q: 'What do people put in their windows on December 8?', c: ['candles', 'flags', 'cakes', 'puppets'], a: 0 },
     ],
     lines: [
       ['해설', 'Jungwoo and Chloe were playing hide-and-seek.'],
@@ -305,8 +305,8 @@ export default {
       'When did you use a clever idea?',
     ],
     quiz: [
-      { q: 'What does a ‘shoemaker’ do?', c: ['makes salt', 'plays music', 'rides a horse', 'makes shoes'], a: 3 },
-      { q: 'Why does the trumpet song stop suddenly?', c: ['because it is lunchtime', 'because the trumpet is broken', 'to remember a man long ago', 'to call the dragon'], a: 2 },
+      { q: 'What does a ‘shoemaker’ do?', c: ['makes salt', 'plays music', 'makes shoes', 'rides a horse'], a: 2 },
+      { q: 'Why does the trumpet song stop suddenly?', c: ['because it is lunchtime', 'to remember a man long ago', 'because the trumpet is broken', 'to call the dragon'], a: 1 },
     ],
     lines: [
       ['해설', 'Fire came out of a dragon’s mouth!'],
@@ -341,8 +341,8 @@ export default {
       'What song do you like to sing with friends?',
     ],
     quiz: [
-      { q: '“They sang for freedom.” What is ‘freedom’ like?', c: ['You must stay in one room.', 'You can choose for yourself.', 'You have a lot of money.', 'You feel very sleepy.'], a: 1 },
-      { q: 'What is very old and still open in Tallinn?', c: ['a drugstore', 'a bakery', 'a school', 'a toy shop'], a: 0 },
+      { q: '“They sang for freedom.” What is ‘freedom’ like?', c: ['You must stay in one room.', 'You have a lot of money.', 'You can choose for yourself.', 'You feel very sleepy.'], a: 2 },
+      { q: 'What is very old and still open in Tallinn?', c: ['a school', 'a bakery', 'a drugstore', 'a toy shop'], a: 2 },
     ],
     lines: [
       ['해설', 'Liis asked Jungwoo a riddle.'],
@@ -378,14 +378,14 @@ export default {
       'When did you wait to keep others safe?',
     ],
     quiz: [
-      { q: '“The street is smooth like a mirror.” What does ‘smooth’ mean?', c: ['not clean', 'very noisy', 'not rough', 'very dark'], a: 2 },
+      { q: '“The street is smooth like a mirror.” What does ‘smooth’ mean?', c: ['not rough', 'very noisy', 'not clean', 'very dark'], a: 0 },
       { q: 'Where did people from sick places wait?', c: ['on the wall', 'on an island', 'in the fountain', 'in a church'], a: 1 },
     ],
     lines: [
       ['해설', 'Jungwoo was walking on the wall of Dubrovnik.'],
       ['정우', 'The roofs are all orange!'],
       ['안내인', 'This city is in Croatia, by the blue sea.'],
-      ['이반', 'Bok! I am Ivan. The wall is about two kilometers long.'],
+      ['이반', 'Dobar dan! I am Ivan. The wall is about two kilometers long.'],
       ['정우', 'Who built this thick wall?'],
       ['안내인', 'Long ago, this was a small country called Ragusa.'],
       ['안내인', 'Its people sailed far and traded with many lands.'],
@@ -415,8 +415,8 @@ export default {
       'What small gift can you give in spring?',
     ],
     quiz: [
-      { q: 'What does a ‘shepherd’ take care of?', c: ['sheep', 'flowers', 'houses', 'trains'], a: 0 },
-      { q: 'What colors are the spring threads?', c: ['blue and yellow', 'green and black', 'pink and gray', 'red and white'], a: 3 },
+      { q: 'What does a ‘shepherd’ take care of?', c: ['houses', 'flowers', 'sheep', 'trains'], a: 2 },
+      { q: 'What colors are the spring threads?', c: ['red and white', 'green and black', 'pink and gray', 'blue and yellow'], a: 0 },
     ],
     lines: [
       ['해설', 'On March 1, a girl tied threads on Jungwoo’s wrist.'],
@@ -452,8 +452,8 @@ export default {
       'What movie do you want to make?',
     ],
     quiz: [
-      { q: '“The black stuff is sticky.” What do ‘sticky’ things do?', c: ['They fly in the sky.', 'They stay on your hand.', 'They run very fast.', 'They turn into ice.'], a: 1 },
-      { q: 'When did the observatory open?', c: ['in 1781', 'in 1923', 'in 1935', 'in 1984'], a: 2 },
+      { q: '“The black stuff is sticky.” What do ‘sticky’ things do?', c: ['They fly in the sky.', 'They turn into ice.', 'They run very fast.', 'They stay on your hand.'], a: 3 },
+      { q: 'When did the observatory open?', c: ['in 1781', 'in 1935', 'in 1923', 'in 1984'], a: 1 },
     ],
     lines: [
       ['해설', 'Maya made a camera with her hands.'],
@@ -527,8 +527,8 @@ export default {
       'What song makes you feel strong?',
     ],
     quiz: [
-      { q: '‘Jazz’ was born in this city. What is ‘jazz’?', c: ['a kind of cake', 'a kind of train', 'a kind of music', 'a kind of storm'], a: 2 },
-      { q: 'What was inside Jungwoo’s cake?', c: ['a gold ring', 'a small baby doll', 'a green bead', 'a silver bell'], a: 1 },
+      { q: '‘Jazz’ was born in this city. What is ‘jazz’?', c: ['a kind of cake', 'a kind of music', 'a kind of train', 'a kind of storm'], a: 1 },
+      { q: 'What was inside Jungwoo’s cake?', c: ['a gold ring', 'a silver bell', 'a green bead', 'a small baby doll'], a: 3 },
     ],
     lines: [
       ['해설', 'Boom! Boom! A band came down the street.'],
@@ -564,8 +564,8 @@ export default {
       'What would you do on a street with no cars?',
     ],
     quiz: [
-      { q: '“We go up by cable car.” What does a ‘cable car’ do?', c: ['carries people up a hill', 'cooks hot soup', 'cleans the streets', 'swims in a lake'], a: 0 },
-      { q: 'Why did Jungwoo get tired so fast?', c: ['The city is very hot.', 'His bike was broken.', 'He ate too much.', 'The city is very high.'], a: 3 },
+      { q: '“We go up by cable car.” What does a ‘cable car’ do?', c: ['swims in a lake', 'cooks hot soup', 'cleans the streets', 'carries people up a hill'], a: 3 },
+      { q: 'Why did Jungwoo get tired so fast?', c: ['The city is very hot.', 'The city is very high.', 'He ate too much.', 'His bike was broken.'], a: 1 },
     ],
     lines: [
       ['해설', 'Ring, ring! Jungwoo rode a bike on a big street.'],
@@ -602,8 +602,8 @@ export default {
       'What would you do on the equator?',
     ],
     quiz: [
-      { q: 'What is the ‘equator’?', c: ['a mountain near the sea', 'a church on a hill', 'a town in France', 'a line around the Earth'], a: 3 },
-      { q: 'What animals are on the church walls?', c: ['tigers and pandas', 'turtles and iguanas', 'penguins and bears', 'rabbits and horses'], a: 1 },
+      { q: 'What is the ‘equator’?', c: ['a line around the Earth', 'a church on a hill', 'a town in France', 'a mountain near the sea'], a: 0 },
+      { q: 'What animals are on the church walls?', c: ['tigers and pandas', 'penguins and bears', 'turtles and iguanas', 'rabbits and horses'], a: 2 },
     ],
     lines: [
       ['해설', 'Jungwoo stood on a yellow line.'],
@@ -640,7 +640,7 @@ export default {
     ],
     quiz: [
       { q: '“They buy tiny things.” What does ‘tiny’ mean?', c: ['very big', 'very old', 'very small', 'very loud'], a: 2 },
-      { q: 'What do the zebras in La Paz do?', c: ['help people cross the street', 'drive the cable cars', 'sell hot food', 'climb snowy mountains'], a: 0 },
+      { q: 'What do the zebras in La Paz do?', c: ['climb snowy mountains', 'drive the cable cars', 'sell hot food', 'help people cross the street'], a: 3 },
     ],
     lines: [
       ['해설', 'The cars stopped, and a zebra began to dance.'],
@@ -715,7 +715,7 @@ export default {
     ],
     quiz: [
       { q: '“They watched the sunrise.” When is ‘sunrise’?', c: ['early in the morning', 'in the afternoon', 'late at night', 'after dinner'], a: 0 },
-      { q: 'What did Admiral Yi get ready in Yeosu?', c: ['cable cars', 'red flowers', 'turtle ships', 'a big restaurant'], a: 2 },
+      { q: 'What did Admiral Yi get ready in Yeosu?', c: ['cable cars', 'red flowers', 'a big restaurant', 'turtle ships'], a: 3 },
     ],
     lines: [
       ['해설', 'It was dark and early in Yeosu.'],

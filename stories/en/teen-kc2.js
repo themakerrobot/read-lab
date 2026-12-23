@@ -10,8 +10,8 @@ export default {
       'What can we do to keep people from being hurt by rumors no one has checked?',
     ],
     quiz: [
-      { q: '“She framed Sukyeong.” What does ‘framed’ mean here?', c: ['drew a picture of', 'gave a gift to', 'asked for help from', 'made someone look guilty'], a: 3 },
-      { q: 'Why had Seongun come back home at night?', c: ['He had failed the exam.', 'He missed his wife.', 'His father had called him.', 'He wanted to catch a thief.'], a: 1 },
+      { q: '“She framed Sukyeong.” What does ‘framed’ mean here?', c: ['drew a picture of', 'made someone look guilty', 'asked for help from', 'gave a gift to'], a: 1 },
+      { q: 'Why had Seongun come back home at night?', c: ['He had failed the exam.', 'He wanted to catch a thief.', 'His father had called him.', 'He missed his wife.'], a: 3 },
     ],
     lines: [
       ['해설', 'In the days of King Sejong, a strange sound came from Lord Baek’s house in Andong each night.'],
@@ -48,7 +48,7 @@ export default {
       'When your wishes differ from your parents’ wishes, how can you talk about it?',
     ],
     quiz: [
-      { q: '“The governor paid her ransom.” What does ‘ransom’ mean here?', c: ['money paid to set someone free', 'a tax on land', 'a prize for a poem', 'a wedding gift'], a: 0 },
+      { q: '“The governor paid her ransom.” What does ‘ransom’ mean here?', c: ['a prize for a poem', 'a tax on land', 'money paid to set someone free', 'a wedding gift'], a: 2 },
       { q: 'How did Pilseong recognize Songi as Chaebong?', c: ['by her voice', 'by a ring she wore', 'by a poem only they knew', 'by a letter from her mother'], a: 2 },
     ],
     lines: [
@@ -87,8 +87,8 @@ export default {
       'Why did powerless people love stories about a child from a fallen family who saves the country?',
     ],
     quiz: [
-      { q: '“He was sent into exile.” What does ‘exile’ mean?', c: ['a high post at court', 'a secret school', 'being forced to live far away', 'a long holiday'], a: 2 },
-      { q: 'What did Jeong Handam do when he went out to fight the enemy?', c: ['He surrendered and joined them.', 'He won a great victory.', 'He hid in a temple.', 'He rescued the prince.'], a: 0 },
+      { q: '“He was sent into exile.” What does ‘exile’ mean?', c: ['a high post at court', 'being forced to live far away', 'a secret school', 'a long holiday'], a: 1 },
+      { q: 'What did Jeong Handam do when he went out to fight the enemy?', c: ['He rescued the prince.', 'He won a great victory.', 'He hid in a temple.', 'He surrendered and joined them.'], a: 3 },
     ],
     lines: [
       ['해설', 'A market in late Joseon Korea. People gather around a man sitting on a straw mat.'],
@@ -126,8 +126,8 @@ export default {
       'Who has reached out a hand to you when life was hard?',
     ],
     quiz: [
-      { q: '“A traitor sits on the throne.” What is a ‘traitor’?', c: ['a wise teacher', 'someone who betrays his country', 'a brave soldier', 'someone who has lost his way'], a: 1 },
-      { q: 'What did Jo Ung do before he ran away with his mother?', c: ['He stole a sword.', 'He freed the prince.', 'He set fire to the palace.', 'He posted a message against the ruler.'], a: 3 },
+      { q: '“A traitor sits on the throne.” What is a ‘traitor’?', c: ['someone who betrays his country', 'a wise teacher', 'a brave soldier', 'someone who has lost his way'], a: 0 },
+      { q: 'What did Jo Ung do before he ran away with his mother?', c: ['He posted a message against the ruler.', 'He freed the prince.', 'He set fire to the palace.', 'He stole a sword.'], a: 0 },
     ],
     lines: [
       ['해설', 'Early one morning, a crowd gathered on a main street in the capital of Song China.'],
@@ -165,8 +165,8 @@ export default {
       'Have you ever judged someone by appearance and later changed your mind?',
     ],
     quiz: [
-      { q: '“They hired an assassin.” What is an ‘assassin’?', c: ['a cook', 'a doctor', 'a paid killer', 'a private teacher'], a: 2 },
-      { q: 'What did Daeseong leave behind in the study?', c: ['a sword', 'some writing on the wall', 'a bag of coins', 'his old clothes'], a: 1 },
+      { q: '“They hired an assassin.” What is an ‘assassin’?', c: ['a cook', 'a paid killer', 'a doctor', 'a private teacher'], a: 1 },
+      { q: 'What did Daeseong leave behind in the study?', c: ['a sword', 'his old clothes', 'a bag of coins', 'some writing on the wall'], a: 3 },
     ],
     lines: [
       ['해설', 'This is the story of So Daeseong, as his fiancée Chaebong might tell it.'],
@@ -205,8 +205,8 @@ export default {
       'Do people around us still look at gender or age before ability?',
     ],
     quiz: [
-      { q: 'What does ‘commander’ mean?', c: ['a person in charge of soldiers', 'a doctor at court', 'a writer of letters', 'a maker of armor'], a: 0 },
-      { q: 'What did the emperor do when he learned that Gyewol was a woman?', c: ['He sent her into exile.', 'He took away her army.', 'He gave her post to Boguk.', 'He let her keep her post.'], a: 3 },
+      { q: 'What does ‘commander’ mean?', c: ['a doctor at court', 'a person in charge of soldiers', 'a writer of letters', 'a maker of armor'], a: 1 },
+      { q: 'What did the emperor do when he learned that Gyewol was a woman?', c: ['He sent her into exile.', 'He let her keep her post.', 'He gave her post to Boguk.', 'He took away her army.'], a: 1 },
     ],
     lines: [
       ['해설', 'Here is the tale of Hong Gyewol, told as the diary of her husband, Yeo Boguk.'],
@@ -245,8 +245,8 @@ export default {
       'When society’s role for you and the life you want are different, what choices are there?',
     ],
     quiz: [
-      { q: '“They kept the secret for life.” What does ‘secret’ mean?', c: ['a large house', 'something hidden from others', 'a family name', 'a promise to a king'], a: 1 },
-      { q: 'What did Hyebing notice before the wedding?', c: ['Gwanju was very ill.', 'Gwanju already had a son.', 'Gwanju was a woman.', 'Gwanju could not read.'], a: 2 },
+      { q: '“They kept the secret for life.” What does ‘secret’ mean?', c: ['a large house', 'a family name', 'something hidden from others', 'a promise to a king'], a: 2 },
+      { q: 'What did Hyebing notice before the wedding?', c: ['Gwanju was very ill.', 'Gwanju already had a son.', 'Gwanju could not read.', 'Gwanju was a woman.'], a: 3 },
     ],
     lines: [
       ['해설', 'Nakseong stands before his parents’ memorial table and remembers. We tell the old novel through his eyes.'],
@@ -283,8 +283,8 @@ export default {
       'Even with its hard days, do you think life on earth is worth living?',
     ],
     quiz: [
-      { q: '“He was longing for the world below.” What does ‘longing for’ mean?', c: ['laughing at', 'forgetting about', 'being afraid of', 'wanting very much'], a: 3 },
-      { q: 'Who arranged to have Gang Namhong saved from the river?', c: ['Miss Yun', 'Yang Changgok', 'the governor of Suzhou', 'the Jade Emperor'], a: 0 },
+      { q: '“He was longing for the world below.” What does ‘longing for’ mean?', c: ['wanting very much', 'forgetting about', 'being afraid of', 'laughing at'], a: 0 },
+      { q: 'Who arranged to have Gang Namhong saved from the river?', c: ['the governor of Suzhou', 'Yang Changgok', 'Miss Yun', 'the Jade Emperor'], a: 2 },
     ],
     lines: [
       ['해설', 'A new jade tower was finished in heaven, and the Jade Emperor invited the immortals to a feast.'],
@@ -323,8 +323,8 @@ export default {
       'When something unfair happens in a family, how should people talk about it?',
     ],
     quiz: [
-      { q: '“Hwa Chun was jealous of his brother.” What does ‘jealous’ mean?', c: ['proud of someone', 'worried about someone', 'unhappy because someone has more', 'thankful to someone'], a: 2 },
-      { q: 'What does Hwa Jin do when he returns as a great general?', c: ['He forgives his family.', 'He sends his brother to prison.', 'He leaves home forever.', 'He asks the emperor for revenge.'], a: 0 },
+      { q: '“Hwa Chun was jealous of his brother.” What does ‘jealous’ mean?', c: ['proud of someone', 'unhappy because someone has more', 'worried about someone', 'thankful to someone'], a: 1 },
+      { q: 'What does Hwa Jin do when he returns as a great general?', c: ['He leaves home forever.', 'He sends his brother to prison.', 'He forgives his family.', 'He asks the emperor for revenge.'], a: 2 },
     ],
     lines: [
       ['해설', 'A middle school student is lying on her desk. Her reading homework is an old Korean novel.'],
@@ -362,8 +362,8 @@ export default {
       'Have you ever laughed at a boastful character and then felt a little guilty yourself?',
     ],
     quiz: [
-      { q: '“He wasted all the money.” What does ‘wasted’ mean?', c: ['saved with care', 'counted twice', 'used badly and lost', 'found by luck'], a: 2 },
-      { q: 'How did Lady Kim get to Pyongyang?', c: ['She went as a trader.', 'She went as the governor’s officer.', 'She went as Chuwol’s servant.', 'She went as a traveling singer.'], a: 1 },
+      { q: '“He wasted all the money.” What does ‘wasted’ mean?', c: ['saved with care', 'used badly and lost', 'counted twice', 'found by luck'], a: 1 },
+      { q: 'How did Lady Kim get to Pyongyang?', c: ['She went as a trader.', 'She went as Chuwol’s servant.', 'She went as the governor’s officer.', 'She went as a traveling singer.'], a: 2 },
     ],
     lines: [
       ['해설', 'Act one. Seoul, in the days of King Sukjong. The rice jar is empty, and the husband is just home.'],
@@ -404,8 +404,8 @@ export default {
       'When a group plays a trick on one person, where does the fun end and the harm begin?',
     ],
     quiz: [
-      { q: '“We laughed at his hypocrisy.” What is ‘hypocrisy’?', c: ['pretending to be better than you are', 'being afraid of the sea', 'loving someone too much', 'spending too little money'], a: 0 },
-      { q: 'Who was the angry husband at the door?', c: ['the magistrate', 'Officer Jeong', 'a fisherman', 'Bangja himself'], a: 3 },
+      { q: '“We laughed at his hypocrisy.” What is ‘hypocrisy’?', c: ['loving someone too much', 'being afraid of the sea', 'pretending to be better than you are', 'spending too little money'], a: 2 },
+      { q: 'Who was the angry husband at the door?', c: ['Bangja himself', 'Officer Jeong', 'a fisherman', 'the magistrate'], a: 0 },
     ],
     lines: [
       ['해설', 'This comic tale was once sung as a pansori. Let the servant Bangja tell it.'],
@@ -445,7 +445,7 @@ export default {
       'What could you say to a friend, or to yourself, after an embarrassing mistake?',
     ],
     quiz: [
-      { q: '“I acted like a noble scholar above such pleasures.” What are ‘pleasures’?', c: ['hard exams', 'old rules', 'things people enjoy', 'secret letters'], a: 2 },
+      { q: '“I acted like a noble scholar above such pleasures.” What are ‘pleasures’?', c: ['hard exams', 'old rules', 'secret letters', 'things people enjoy'], a: 3 },
       { q: 'Why did no one in town greet Yi?', c: ['They did not know him.', 'The governor had told them not to.', 'They were afraid of ghosts.', 'They were angry with him.'], a: 1 },
     ],
     lines: [
@@ -487,11 +487,11 @@ export default {
       'What must always be protected if a trial is to be fair?',
     ],
     quiz: [
-      { q: '“He gave the officer a bribe.” What is a ‘bribe’?', c: ['a warm coat', 'a written report', 'a strong rope', 'money given for unfair help'], a: 3 },
+      { q: '“He gave the officer a bribe.” What is a ‘bribe’?', c: ['money given for unfair help', 'a written report', 'a strong rope', 'a warm coat'], a: 0 },
       { q: 'What punishment did the squirrel receive?', c: ['He was sent far away.', 'He had to pay fifty coins.', 'He was locked in the rat’s cave.', 'He had to work for the judge.'], a: 0 },
     ],
     lines: [
-      ['해설', 'Here is a bundle of old court papers. The accuser is a squirrel, and the accused is a rat.'],
+      ['해설', 'We retell this old tale as a bundle of court papers. The accuser is a squirrel, and the accused is a rat.'],
       ['해설', 'Paper one. The complaint of Tanamju, a squirrel of South Mountain.'],
       ['타남주', 'We worked all autumn and gathered fifty sacks of chestnuts for the winter.'],
       ['타남주', 'We had a feast and fell asleep. When we woke, everything was gone, even our clothes.'],
@@ -527,8 +527,8 @@ export default {
       'What does it take to stay friends when your lives become very different?',
     ],
     quiz: [
-      { q: '“They made a vow to help each other.” What is a ‘vow’?', c: ['a serious promise', 'a funny story', 'a large meal', 'a written test'], a: 0 },
-      { q: 'What did the scholar show at the second party?', c: ['a letter from his mother', 'a bag of rice', 'the badge of a royal inspector', 'the boatman’s oar'], a: 2 },
+      { q: '“They made a vow to help each other.” What is a ‘vow’?', c: ['a written test', 'a funny story', 'a large meal', 'a serious promise'], a: 3 },
+      { q: 'What did the scholar show at the second party?', c: ['the badge of a royal inspector', 'a bag of rice', 'a letter from his mother', 'the boatman’s oar'], a: 0 },
     ],
     lines: [
       ['해설', 'In the old novel, the boatman has no name. Let us hear the story in his voice.'],
@@ -566,11 +566,11 @@ export default {
       'What do neighbors and society need in order to notice violence inside a home?',
     ],
     quiz: [
-      { q: '“She showed me false evidence.” What does ‘evidence’ mean?', c: ['a sad song', 'something that shows what is true', 'a place to hide', 'a punishment'], a: 1 },
-      { q: 'What did the magistrate do differently from those before him?', c: ['He brought many guards.', 'He left the town at night.', 'He closed the pond.', 'He listened to the sisters.'], a: 3 },
+      { q: '“She showed me false evidence.” What does ‘evidence’ mean?', c: ['a sad song about a lost family', 'a punishment given by a judge', 'a place where people can hide', 'something that shows what is true'], a: 3 },
+      { q: 'What did the magistrate do differently from those before him?', c: ['He brought many guards.', 'He left the town at night.', 'He listened to the sisters.', 'He closed the pond.'], a: 2 },
     ],
     lines: [
-      ['해설', 'These are the case notes of a new magistrate. The place is Cheolsan, in the northwest of Korea.'],
+      ['해설', 'What if the new magistrate of Cheolsan had kept case notes? We retell the old novel that way.'],
       ['부사', 'Day one. Every magistrate before me died on his first night here. No one would come, so I offered.'],
       ['부사', 'At night the candle shook, and two young women appeared. I was afraid, but I stayed in my seat.'],
       ['부사', 'Are you people or ghosts? If you came to speak, I will listen to the end.'],
@@ -604,8 +604,8 @@ export default {
       'What should a loyal person do when an order is wrong?',
     ],
     quiz: [
-      { q: '“I was loyal to my king.” What does ‘loyal’ mean?', c: ['tired of', 'better than', 'faithful to', 'afraid of'], a: 2 },
-      { q: 'What happens to the king’s illness in the pansori version?', c: ['He gets well.', 'He dies at sea.', 'He eats the liver.', 'The rabbit becomes his doctor.'], a: 0 },
+      { q: '“I was loyal to my king.” What does ‘loyal’ mean?', c: ['tired of', 'better than', 'afraid of', 'faithful to'], a: 3 },
+      { q: 'What happens to the king’s illness in the pansori version?', c: ['He eats the liver.', 'He dies at sea.', 'He gets well.', 'The rabbit becomes his doctor.'], a: 2 },
     ],
     lines: [
       ['해설', 'At night, voices come from an old library. Tonight the shelf with The Tale of the Rabbit is noisy.'],
@@ -643,7 +643,7 @@ export default {
       'What can society do for people who work hard and still cannot escape poverty?',
     ],
     quiz: [
-      { q: '“We worked for low wages.” What are ‘wages’?', c: ['heavy boxes', 'money paid for work', 'days of rest', 'rules of a house'], a: 1 },
+      { q: '“We worked for low wages.” What are ‘wages’?', c: ['heavy boxes', 'rules of a house', 'days of rest', 'money paid for work'], a: 3 },
       { q: 'What did the old man from the gourd want from Nolbu?', c: ['a place to sleep', 'a pair of swallows', 'news about Heungbu', 'money for a runaway family'], a: 3 },
     ],
     lines: [
@@ -683,7 +683,7 @@ export default {
     ],
     quiz: [
       { q: '“Enemy soldiers were hidden in an ambush.” What is an ‘ambush’?', c: ['a surprise attack from hiding', 'a peace meeting', 'a boat full of food', 'a song before a battle'], a: 0 },
-      { q: 'What did the souls of the dead soldiers become?', c: ['stars', 'birds', 'trees', 'waves'], a: 1 },
+      { q: 'What did the souls of the dead soldiers become?', c: ['stars', 'trees', 'birds', 'waves'], a: 2 },
     ],
     lines: [
       ['해설', 'This story comes from a pansori, a Korean form of sung storytelling, about the Battle of Red Cliff.'],
@@ -722,8 +722,8 @@ export default {
       'What should adults do so that a young person in trouble does not have to face it alone?',
     ],
     quiz: [
-      { q: '“I wanted to adopt her.” What does ‘adopt’ mean?', c: ['send someone away', 'pay someone for work', 'teach someone to sing', 'take someone as your own child'], a: 3 },
-      { q: 'What did Lady Jang offer when she heard the news?', c: ['a boat to escape in', 'a doctor for the father', 'three hundred sacks of rice', 'a letter to the king'], a: 2 },
+      { q: '“I wanted to adopt her.” What does ‘adopt’ mean?', c: ['take someone as your own child', 'pay someone for work', 'teach someone to sing', 'send someone away'], a: 0 },
+      { q: 'What did Lady Jang offer when she heard the news?', c: ['a boat to escape in', 'three hundred sacks of rice', 'a doctor for the father', 'a letter to the king'], a: 1 },
     ],
     lines: [
       ['해설', 'Here is a famous tale, told by a woman whom some versions printed in Seoul leave out.'],
@@ -761,7 +761,7 @@ export default {
       'How can stories help people who have lived through great pain?',
     ],
     quiz: [
-      { q: '“They took many captives.” What are ‘captives’?', c: ['gold coins', 'war horses', 'people held as prisoners', 'secret maps'], a: 2 },
+      { q: '“They took many captives.” What are ‘captives’?', c: ['gold coins paid as tax', 'people held as prisoners', 'horses trained for war', 'secret maps of a fortress'], a: 1 },
       { q: 'Why did Lady Park plant trees around her house?', c: ['to protect people later', 'to sell the fruit', 'to hide her face', 'to please her husband'], a: 0 },
     ],
     lines: [

@@ -10,7 +10,7 @@ export default {
       'If a trial depends on a witness’s memory, what rules should there be for asking questions?',
     ],
     quiz: [
-      { q: 'What does ‘vivid’ mean?', c: ['very old and dusty', 'easy to forget', 'clear and full of detail', 'told by someone else'], a: 2 },
+      { q: 'What does ‘vivid’ mean?', c: ['clear and full of detail', 'easy to forget', 'very old and dusty', 'told by someone else'], a: 0 },
       { q: 'What was true about broken glass in the 1974 film?', c: ['There was none in the film.', 'It covered the whole road.', 'Only the police saw it.', 'It appeared at the end.'], a: 0 },
     ],
     lines: [
@@ -50,8 +50,8 @@ export default {
       'Choose one thing you strongly believe. What evidence would show that you are wrong?',
     ],
     quiz: [
-      { q: 'What does ‘on purpose’ mean?', c: ['by accident', 'in a hurry', 'with a clear intention', 'without any help'], a: 2 },
-      { q: 'Which three numbers helped Seoa test the idea that Doyun might be wrong?', c: ['eight, ten, twelve', 'one, two, a hundred', 'two, four, six', 'twenty, twenty-two, twenty-four'], a: 1 },
+      { q: 'What does ‘on purpose’ mean?', c: ['by accident', 'in a hurry', 'without any help', 'with a clear intention'], a: 3 },
+      { q: 'Which three numbers helped Seoa test the idea that Doyun might be wrong?', c: ['eight, ten, twelve', 'twenty, twenty-two, twenty-four', 'two, four, six', 'one, two, a hundred'], a: 3 },
     ],
     lines: [
       ['해설', 'On a rainy afternoon, a teacher wrote three numbers on the board: two, four, six.'],
@@ -92,8 +92,8 @@ export default {
       'Is it the job of children, or of adults and society, to make waiting possible?',
     ],
     quiz: [
-      { q: 'What does ‘reliable’ mean?', c: ['able to be trusted', 'very strict', 'quick to anger', 'full of sugar'], a: 0 },
-      { q: 'What did the 2018 study find about waiting time and later grades?', c: ['The link was stronger than before.', 'The link was much weaker than before.', 'Only sweets changed the grades.', 'No child waited at all.'], a: 1 },
+      { q: 'What does ‘reliable’ mean?', c: ['quick to anger', 'very strict', 'able to be trusted', 'full of sugar'], a: 2 },
+      { q: 'What did the 2018 study find about waiting time and later grades?', c: ['The link was much weaker than before.', 'The link was stronger than before.', 'Only sweets changed the grades.', 'No child waited at all.'], a: 0 },
     ],
     lines: [
       ['해설', 'This is an imagined story, told by a marshmallow that once sat on a plate.'],
@@ -154,7 +154,7 @@ export default {
       ['재판장', 'Defender, does the result appear again when others try?'],
       ['변호인', 'In 2009, Jerry Burger published a safer version that stopped at 150 volts.'],
       ['변호인', 'Seven in ten were ready to go past that point, not very different from the old result.'],
-      ['변호인', 'In a Polish study published in 2017, about ninety percent of eighty people followed the orders.'],
+      ['변호인', 'In a Polish study published in 2017, ninety percent of eighty people pressed the tenth and last button.'],
       ['검사', 'But scholars still argue about why. Was it blind obedience, or a belief in helping science?'],
       ['변호인', 'Please remember that the situation mattered. When others nearby refused, far fewer people went to the end.'],
       ['해설', 'The judge thought for a long time and then read the decision.'],
@@ -174,8 +174,8 @@ export default {
       'What would make it easier to share a different opinion in your class or club?',
     ],
     quiz: [
-      { q: 'What does ‘hesitating’ mean?', c: ['speaking very loudly', 'leaving early', 'repeating a joke', 'pausing because you are unsure'], a: 3 },
-      { q: 'Who were the other people in the room?', c: ['new students who could not see well', 'helpers who had agreed to answer wrongly', 'teachers who were giving grades', 'friends of the student'], a: 1 },
+      { q: 'What does ‘hesitating’ mean?', c: ['speaking very loudly', 'pausing because you are unsure', 'repeating a joke', 'leaving early'], a: 1 },
+      { q: 'Who were the other people in the room?', c: ['new students who could not see well', 'teachers who were giving grades', 'helpers who had agreed to answer wrongly', 'friends of the student'], a: 2 },
     ],
     lines: [
       ['해설', 'A college in 1950s America. Based on a real experiment, we imagine one student’s day.'],
@@ -215,8 +215,8 @@ export default {
       'When a famous story turns out to be wrong, what should newspapers and textbooks do?',
     ],
     quiz: [
-      { q: 'What does ‘hesitate’ mean?', c: ['stop and wait before acting', 'run away in fear', 'shout for help', 'write something down'], a: 0 },
-      { q: 'What did the researchers find in court records about the thirty-eight witnesses?', c: ['They were all police officers.', 'They had all called for help.', 'No evidence that they just watched.', 'They all lived in one house.'], a: 2 },
+      { q: 'What does ‘hesitate’ mean?', c: ['shout for help', 'run away in fear', 'stop and wait before acting', 'write something down'], a: 2 },
+      { q: 'What did the researchers find in court records about the thirty-eight witnesses?', c: ['They were all police officers.', 'They had all called for help.', 'They all lived in one house.', 'No evidence that they just watched.'], a: 3 },
     ],
     lines: [
       ['해설', 'Late at night, a young reporter put a story about the bystander effect on the editor’s desk.'],
@@ -256,7 +256,7 @@ export default {
       'What limits must researchers respect when they study people or animals?',
     ],
     quiz: [
-      { q: 'What is a ‘signal’?', c: ['a kind of dog food', 'a small glass tube', 'a sign that tells you something', 'a prize for science'], a: 2 },
+      { q: 'What is a ‘signal’?', c: ['a sign that tells you something', 'a small glass tube', 'a kind of dog food', 'a prize for science'], a: 0 },
       { q: 'What did the laboratory often use instead of a bell?', c: ['a metronome', 'a guitar', 'a whistle', 'a drum'], a: 0 },
     ],
     lines: [
@@ -297,8 +297,8 @@ export default {
       'Which tricks in apps or games remind you of Skinner’s box?',
     ],
     quiz: [
-      { q: 'What does ‘instinct’ mean?', c: ['a natural way of acting, not learned', 'a prize for good work', 'a box for training', 'a rule made by people'], a: 0 },
-      { q: 'When did the rat press the lever hardest?', c: ['when food came every time', 'when no food ever came', 'when it could not guess when food would come', 'when the pigeon was watching'], a: 2 },
+      { q: 'What does ‘instinct’ mean?', c: ['a prize for good work', 'a natural way of acting, not learned', 'a box for training', 'a rule made by people'], a: 1 },
+      { q: 'When did the rat press the lever hardest?', c: ['when it could not guess when food would come', 'when no food ever came', 'when food came every time', 'when the pigeon was watching'], a: 0 },
     ],
     lines: [
       ['해설', 'In a dark science museum, stuffed animals began to whisper beside an old box. This is imagined.'],
@@ -339,8 +339,8 @@ export default {
       'What can we change to protect our attention when driving, walking, or doing surgery?',
     ],
     quiz: [
-      { q: 'What does ‘attention’ mean here?', c: ['clear eyesight', 'focusing your mind on something', 'good manners', 'a loud noise'], a: 1 },
-      { q: 'What were people asked to do while watching the 1999 video?', c: ['draw a gorilla', 'find a small lump', 'remember the music', 'count the passes'], a: 3 },
+      { q: 'What does ‘attention’ mean here?', c: ['focusing your mind on something', 'having clear eyesight from birth', 'showing good manners to others', 'making a loud noise in a room'], a: 0 },
+      { q: 'What were people asked to do while watching the 1999 video?', c: ['draw a gorilla', 'find a small lump', 'count the passes', 'remember the music'], a: 2 },
     ],
     lines: [
       ['해설', 'A radio show begins, and the host leans toward the microphone.'],
@@ -382,7 +382,7 @@ export default {
       'How could a hospital use trust and care without lying to its patients?',
     ],
     quiz: [
-      { q: 'What does ‘critics’ mean?', c: ['people who point out problems', 'people who sell medicine', 'sick people in a hospital', 'people who cook for others'], a: 0 },
+      { q: 'What does ‘critics’ mean?', c: ['people who sell medicine', 'people who point out problems', 'sick people in a hospital', 'people who cook for others'], a: 1 },
       { q: 'What was special about the 2010 study?', c: ['Only doctors took part.', 'The pills were very bitter.', 'Patients knew the pills were fake.', 'Everyone was cured in a day.'], a: 2 },
     ],
     lines: [
@@ -424,7 +424,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘librarian’ mean?', c: ['a person who drives a train', 'a person who takes care of books', 'a person who studies the sea', 'a person who never sleeps'], a: 1 },
-      { q: 'Why did Jiu question the 1924 study?', c: ['It was done with rats.', 'It had no words in it.', 'It lasted only one minute.', 'It had only two people in it.'], a: 3 },
+      { q: 'Why did Jiu question the 1924 study?', c: ['It was done with rats.', 'It had no words in it.', 'It had only two people in it.', 'It lasted only one minute.'], a: 2 },
     ],
     lines: [
       ['해설', 'At one in the morning before a test, Jiu fell asleep at her desk and had a strange dream.'],
@@ -467,7 +467,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘cue’ mean?', c: ['a long line of people', 'a prize at the end', 'a kind of running shoe', 'a sign that starts an action'], a: 3 },
-      { q: 'What did future Hajun say about missing one day?', c: ['It makes little difference.', 'It ruins the habit forever.', 'It means you must start from zero.', 'It happens only to beginners.'], a: 0 },
+      { q: 'What did future Hajun say about missing one day?', c: ['It ruins the habit forever.', 'It makes little difference.', 'It means you must start from zero.', 'It happens only to beginners.'], a: 1 },
     ],
     lines: [
       ['해설', 'Hajun opened a box and found letters. In this made-up story, they came from himself, three months later.'],
@@ -508,8 +508,8 @@ export default {
       'If empathy comes easily only for people close to us, how can we understand people far away?',
     ],
     quiz: [
-      { q: 'What does ‘exaggerated’ mean?', c: ['made to sound bigger than it is', 'kept secret for years', 'proved by many studies', 'written in another language'], a: 0 },
-      { q: 'What did critics say about the rats that opened the door?', c: ['They were trained to steal.', 'They hated chocolate.', 'They were afraid of the light.', 'They may have wanted company.'], a: 3 },
+      { q: 'What does ‘exaggerated’ mean?', c: ['written in another language', 'kept secret for years', 'proved by many studies', 'made to sound bigger than it is'], a: 3 },
+      { q: 'What did critics say about the rats that opened the door?', c: ['They may have wanted company.', 'They hated chocolate.', 'They were afraid of the light.', 'They were trained to steal.'], a: 0 },
     ],
     lines: [
       ['해설', 'On a stage sat two doctors, both imagined. The studies they talk about are all real.'],
@@ -551,7 +551,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘rehearsal’ mean?', c: ['a letter to an actor', 'practice before a show', 'a seat in a theater', 'a famous theory'], a: 1 },
-      { q: 'What did the physiologist Cannon point out?', c: ['Bears are not really scary.', 'Actors never feel afraid.', 'Smiling always makes people happy.', 'The heart also beats fast in anger or fever.'], a: 3 },
+      { q: 'What did the physiologist Cannon point out?', c: ['Bears are not really scary.', 'The heart also beats fast in anger or fever.', 'Smiling always makes people happy.', 'Actors never feel afraid.'], a: 1 },
     ],
     lines: [
       ['해설', 'At a rehearsal one week before the show, an actor shook his head in the middle of the stage.'],
@@ -572,7 +572,7 @@ export default {
       ['연출가', 'That experiment is from 1988. In 2016, seventeen labs tried it again and found almost no effect.'],
       ['조명', 'Oh. So this is just a wet pencil.'],
       ['연출가', 'The story isn’t over. In 2022, a study with nearly four thousand people in nineteen countries came out.'],
-      ['연출가', 'Making a smile on purpose lifted people’s mood a little. The evidence for the pen trick was weak.'],
+      ['연출가', 'Making a smile on purpose lifted people’s mood a little. The evidence for the pencil trick was weak.'],
       ['배우', 'Only a little. So we shouldn’t tell sad people to just smile.'],
       ['연출가', 'Right. Never sell a small effect as a cure for everything.'],
       ['배우', 'And what does a frightened face look like?'],
@@ -593,7 +593,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘syllables’ mean?', c: ['clocks used in a laboratory', 'graphs with a falling line', 'small sound parts of words', 'students in a test'], a: 2 },
-      { q: 'After one week, which students remembered more in the 2006 study?', c: ['the ones who tried to recall', 'the ones who only read', 'the ones who slept in class', 'the ones who sang songs'], a: 0 },
+      { q: 'After one week, which students remembered more in the 2006 study?', c: ['the ones who only read', 'the ones who tried to recall', 'the ones who slept in class', 'the ones who sang songs'], a: 1 },
     ],
     lines: [
       ['해설', 'Yuna fell asleep in a library and woke in a strange study. It was an imagined Germany in 1885.'],
@@ -617,7 +617,7 @@ export default {
       ['유나', 'So how should I study? Should I read my textbook ten times?'],
       ['에빙하우스', 'Spreading the work over several days is better than doing it all at once.'],
       ['유나', 'And in a 2006 study, some students only read, while others tried to recall the text.'],
-      ['유나', 'After five minutes, the readers were a little ahead. After a week, it was the opposite.'],
+      ['유나', 'After five minutes, the readers were ahead. After a week, it was the opposite.'],
       ['유나', 'The recall group remembered sixty-one percent, and the reading group forty percent.'],
       ['에빙하우스', 'So a test can be a way of learning too! But don’t use my curve for every kind of memory.'],
       ['해설', 'A clock rang. Yuna opened her eyes in the library, with her closed textbook before her.'],
@@ -634,8 +634,8 @@ export default {
       'Can people we know only online be real friends? What is your standard?',
     ],
     quiz: [
-      { q: 'What does ‘primates’ mean?', c: ['birds that live near water', 'the animal group with monkeys and apes', 'the leaders of small villages', 'insects that live together'], a: 1 },
-      { q: 'What was written on the last page of the notebook?', c: ['prices of cows', 'a list of 612 people', 'the names of five close people', 'a map of the village'], a: 2 },
+      { q: 'What does ‘primates’ mean?', c: ['birds that live near water', 'the leaders of small villages', 'the animal group with monkeys and apes', 'insects that live together'], a: 2 },
+      { q: 'What was written on the last page of the notebook?', c: ['prices of cows', 'a list of 612 people', 'a map of the village', 'the names of five close people'], a: 3 },
     ],
     lines: [
       ['해설', 'On summer vacation, Sua lay outside her grandfather’s country house and looked at her phone.'],
@@ -676,8 +676,8 @@ export default {
       'What is handy and what is risky about calling a friend by one personality type?',
     ],
     quiz: [
-      { q: 'What does ‘strict’ mean?', c: ['demanding that rules be followed closely', 'full of jokes', 'easily lost', 'good at drawing pictures'], a: 0 },
-      { q: 'How do the five big traits differ from a type test?', c: ['They use only four letters.', 'They tell the future.', 'They were made from star signs.', 'They measure people on scales.'], a: 3 },
+      { q: 'What does ‘strict’ mean?', c: ['full of jokes', 'demanding that rules be followed closely', 'easily lost', 'good at drawing pictures'], a: 1 },
+      { q: 'How do the five big traits differ from a type test?', c: ['They measure people on scales.', 'They tell the future.', 'They were made from star signs.', 'They use only four letters.'], a: 0 },
     ],
     lines: [
       ['해설', 'On the night of the school festival, a long line stood before a purple tent.'],
@@ -718,7 +718,7 @@ export default {
       'Why is it important to say who paid for a study?',
     ],
     quiz: [
-      { q: 'What does ‘emergency’ mean?', c: ['a serious and sudden situation', 'a quiet holiday', 'a weekly meeting', 'a kind of medicine'], a: 0 },
+      { q: 'What does ‘emergency’ mean?', c: ['a kind of medicine', 'a quiet holiday', 'a weekly meeting', 'a serious and sudden situation'], a: 3 },
       { q: 'What did a 2011 paper reveal about Selye?', c: ['He never studied rats.', 'He invented the telephone.', 'He was linked to tobacco companies.', 'He disliked the word stress.'], a: 2 },
     ],
     lines: [
@@ -762,8 +762,8 @@ export default {
       'Is being lost in games or videos the same kind of flow as being lost in music practice?',
     ],
     quiz: [
-      { q: 'What does ‘anxious’ mean?', c: ['very sleepy', 'worried and nervous', 'proud of oneself', 'tired of music'], a: 1 },
-      { q: 'What did people do when the pager beeped?', c: ['They stopped working for the day.', 'They called a doctor.', 'They played a song.', 'They wrote down what they were doing and feeling.'], a: 3 },
+      { q: 'What does ‘anxious’ mean?', c: ['worried and nervous', 'very sleepy', 'proud of oneself', 'tired of music'], a: 0 },
+      { q: 'What did people do when the pager beeped?', c: ['They stopped working for the day.', 'They called a doctor.', 'They wrote down what they were doing and feeling.', 'They played a song.'], a: 2 },
     ],
     lines: [
       ['해설', 'At seven in the evening, Gaon picked up a guitar to try eight difficult bars just once.'],
@@ -804,8 +804,8 @@ export default {
       'What does society miss when it blames people with addiction for having a weak will?',
     ],
     quiz: [
-      { q: 'What does ‘craving’ mean?', c: ['a fear of animals', 'a strong desire for something', 'a plan for the future', 'a feeling of being full'], a: 1 },
-      { q: 'What did rats with almost no dopamine do?', c: ['They pressed the lever all day.', 'They refused to live with friends.', 'They liked sweets but did not look for them.', 'They became much stronger.'], a: 2 },
+      { q: 'What does ‘craving’ mean?', c: ['a fear of animals', 'a feeling of being full', 'a plan for the future', 'a strong desire for something'], a: 3 },
+      { q: 'What did rats with almost no dopamine do?', c: ['They pressed the lever all day.', 'They refused to live with friends.', 'They became much stronger.', 'They liked sweets but did not look for them.'], a: 3 },
     ],
     lines: [
       ['해설', 'In the school counseling room, Siwoo turned his phone face down, and soon turned it over again.'],

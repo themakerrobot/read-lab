@@ -10,8 +10,8 @@ export default {
       'When we see a great building, what should we ask about the people who built it?',
     ],
     quiz: [
-      { q: 'What does ‘ashes’ mean?', c: ['stones used for walls', 'what is left after a fire', 'clothes for a king', 'songs for a race'], a: 1 },
-      { q: 'Why did the crowds turn against the emperor?', c: ['They disliked the new church.', 'They were tired of heavy taxes.', 'Their chariots were stolen.', 'They wanted a new language.'], a: 1 },
+      { q: 'What does ‘ashes’ mean?', c: ['stones used for walls', 'songs for a race', 'clothes for a king', 'what is left after a fire'], a: 3 },
+      { q: 'Why did the crowds turn against the emperor?', c: ['They were tired of heavy taxes.', 'They disliked the new church.', 'Their chariots were stolen.', 'They wanted a new language.'], a: 0 },
     ],
     lines: [
       ['해설', 'This story adds an imagined mason and his apprentice to real history.'],
@@ -37,7 +37,7 @@ export default {
       ['견습생', 'Then I should learn both how to lay stones and how to tell the story.'],
       ['석공', 'Good. But first, pick up that broom. There is dust everywhere.'],
       ['해설', 'About twenty years later, part of the dome fell after earthquakes and had to be rebuilt.'],
-      ['해설', 'That repaired dome still stands in Istanbul today.'],
+      ['해설', 'With later repairs, that dome still stands in Istanbul today.'],
     ],
   },
 
@@ -50,7 +50,7 @@ export default {
       'What knowledge do you use that traveled through other languages and cultures?',
     ],
     quiz: [
-      { q: 'What does ‘compare’ mean?', c: ['write a new ending', 'sell books at a market', 'hide something carefully', 'look at things to find differences'], a: 3 },
+      { q: 'What does ‘compare’ mean?', c: ['write a new ending', 'look at things to find differences', 'hide something carefully', 'sell books at a market'], a: 1 },
       { q: 'Where did Hunayn find about half of the book?', c: ['in Damascus', 'in Alexandria', 'in Athens', 'in Baghdad'], a: 0 },
     ],
     lines: [
@@ -92,8 +92,8 @@ export default {
       'What does a city need so that people from many countries can live together well?',
     ],
     quiz: [
-      { q: 'What does ‘curfew’ mean?', c: ['a tax on foreign goods', 'a party for travelers', 'a rule to stay inside at night', 'a road across the desert'], a: 2 },
-      { q: 'When could people in Chang’an enjoy the streets at night?', c: ['every market day', 'when camels arrived', 'around the Lantern Festival', 'after three hundred drumbeats'], a: 2 },
+      { q: 'What does ‘curfew’ mean?', c: ['a tax on foreign goods', 'a rule to stay inside at night', 'a party for travelers', 'a road across the desert'], a: 1 },
+      { q: 'When could people in Chang’an enjoy the streets at night?', c: ['every market day', 'around the Lantern Festival', 'when camels arrived', 'after three hundred drumbeats'], a: 1 },
     ],
     lines: [
       ['해설', 'Boom, boom, boom. The morning drums begin a day in Chang’an. Let us imagine the eighth century.'],
@@ -131,8 +131,8 @@ export default {
       'What is hard, and what is joyful, about starting to learn something late?',
     ],
     quiz: [
-      { q: 'What does ‘ancestor’ mean?', c: ['an earlier form that others came from', 'a teacher at a palace', 'a letter from a friend', 'a mistake in writing'], a: 0 },
-      { q: 'What did the ruler of Baghdad send to Charlemagne?', c: ['a golden crown', 'a writing tablet', 'a team of monks', 'an elephant'], a: 3 },
+      { q: 'What does ‘ancestor’ mean?', c: ['a mistake in writing', 'a teacher at a palace', 'a letter from a friend', 'an earlier form that others came from'], a: 3 },
+      { q: 'What did the ruler of Baghdad send to Charlemagne?', c: ['a golden crown', 'an elephant', 'a team of monks', 'a writing tablet'], a: 1 },
     ],
     lines: [
       ['해설', 'It is midnight in the palace at Aachen. By candlelight, a large hand keeps spoiling its letters.'],
@@ -170,8 +170,8 @@ export default {
       'Does the family we are born into still limit our choices today?',
     ],
     quiz: [
-      { q: 'What does ‘custom’ mean here?', c: ['a tax on city people', 'the way things have long been done', 'a special holiday meal', 'a new order from a king'], a: 1 },
-      { q: 'What happened to the steward’s demand for four hens?', c: ['The family paid all four.', 'The old number, two, was kept.', 'The lord asked for a cow.', 'The neighbors paid instead.'], a: 1 },
+      { q: 'What does ‘custom’ mean here?', c: ['a tax on city people', 'a new order from a king', 'a special holiday meal', 'the way things have long been done'], a: 3 },
+      { q: 'What happened to the steward’s demand for four hens?', c: ['The family paid all four.', 'The lord asked for a cow.', 'The old number, two, was kept.', 'The neighbors paid instead.'], a: 2 },
     ],
     lines: [
       ['해설', 'Spring. Marta breaks lumps of earth beside the ox. Imagine a village in western Europe around the twelfth century.'],
@@ -211,8 +211,8 @@ export default {
       'How can we find the truth when only one side left written records?',
     ],
     quiz: [
-      { q: 'What does ‘admit’ mean?', c: ['send someone away', 'forget a promise', 'draw a picture', 'agree that something is true'], a: 3 },
-      { q: 'What does the wood cut in 1021 show?', c: ['Vikings reached North America.', 'Vikings built the first opera house.', 'Vikings never left Sweden.', 'Vikings gave up sailing.'], a: 0 },
+      { q: 'What does ‘admit’ mean?', c: ['agree that something is true', 'forget a promise', 'draw a picture', 'send someone away'], a: 0 },
+      { q: 'What does the wood cut in 1021 show?', c: ['Vikings never left Sweden.', 'Vikings built the first opera house.', 'Vikings reached North America.', 'Vikings gave up sailing.'], a: 2 },
     ],
     lines: [
       ['해설', 'This is a school hall. Students are holding a pretend trial to ask who the Vikings really were.'],
@@ -252,8 +252,8 @@ export default {
       'How are the numbers on our screens today similar to these old paper notes?',
     ],
     quiz: [
-      { q: 'What does ‘trust’ mean?', c: ['carry something heavy', 'make a copy of a book', 'believe that someone will keep a promise', 'refuse to pay'], a: 2 },
-      { q: 'Why was trade hard for merchants in Sichuan?', c: ['They had no silk to sell.', 'The night markets were closed.', 'Their iron coins were too heavy.', 'Nobody could read.'], a: 2 },
+      { q: 'What does ‘trust’ mean?', c: ['carry something heavy for someone', 'make an exact copy of a book', 'believe someone will keep a promise', 'refuse to pay for something you bought'], a: 2 },
+      { q: 'Why was trade hard for merchants in Sichuan?', c: ['They had no silk to sell.', 'Their iron coins were too heavy.', 'The night markets were closed.', 'Nobody could read.'], a: 1 },
     ],
     lines: [
       ['해설', 'Our time-travel reporter is in Chengdu, Sichuan, in Song China, about a thousand years ago.'],
@@ -293,8 +293,8 @@ export default {
       'What do people of different faiths need in order to become friends?',
     ],
     quiz: [
-      { q: 'What does ‘apologized’ mean?', c: ['said sorry', 'ran away', 'asked for money', 'told a joke'], a: 0 },
-      { q: 'What did the Fourth Crusade do in 1204?', c: ['It reached Jerusalem.', 'It rebuilt Acre.', 'It opened a museum.', 'It robbed Constantinople.'], a: 3 },
+      { q: 'What does ‘apologized’ mean?', c: ['asked for money', 'ran away', 'said sorry', 'told a joke'], a: 2 },
+      { q: 'What did the Fourth Crusade do in 1204?', c: ['It reached Jerusalem.', 'It rebuilt Acre.', 'It robbed Constantinople.', 'It opened a museum.'], a: 2 },
     ],
     lines: [
       ['해설', 'In a small museum room, two students, Sua and Junho, are planning a show about the Crusades.'],
@@ -333,8 +333,8 @@ export default {
       'What other facts should stand beside the words generous leader?',
     ],
     quiz: [
-      { q: 'What does ‘ransom’ mean?', c: ['a wall around a city', 'money paid to set someone free', 'a letter to a king', 'a prayer for peace'], a: 1 },
-      { q: 'What did the agreement of 1192 allow?', c: ['Richard could rule Jerusalem.', 'Unarmed pilgrims could visit Jerusalem.', 'Soldiers could rob the city.', 'Balian could become sultan.'], a: 1 },
+      { q: 'What does ‘ransom’ mean?', c: ['a wall around a city', 'a prayer for peace', 'a letter to a king', 'money paid to set someone free'], a: 3 },
+      { q: 'What did the agreement of 1192 allow?', c: ['Richard could rule Jerusalem.', 'Balian could become sultan.', 'Soldiers could rob the city.', 'Unarmed pilgrims could visit Jerusalem.'], a: 3 },
     ],
     lines: [
       ['해설', 'It is early October 1187. The wall of Jerusalem is broken, and the city is full of refugees.'],
@@ -372,7 +372,7 @@ export default {
       'When we honor a historical figure, what should we do with the memories of the victims?',
     ],
     quiz: [
-      { q: 'What does ‘hesitated’ mean?', c: ['finished quickly', 'laughed at others', 'copied by hand', 'waited because he was unsure'], a: 3 },
+      { q: 'What does ‘hesitated’ mean?', c: ['waited because he was unsure', 'laughed at others', 'copied by hand', 'finished quickly'], a: 0 },
       { q: 'How did Genghis Khan organize his army?', c: ['He mixed the old tribes into units.', 'He kept every tribe apart.', 'He used only foreign soldiers.', 'He gave every soldier a book.'], a: 0 },
     ],
     lines: [
@@ -413,7 +413,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘captured’ mean?', c: ['invited to dinner', 'paid very well', 'caught and taken away', 'taught a language'], a: 2 },
-      { q: 'How did the angel’s trumpet make a sound?', c: ['The wind blew through it.', 'A lion pushed it.', 'A hidden man blew into it.', 'Rubruck played it.'], a: 2 },
+      { q: 'How did the angel’s trumpet make a sound?', c: ['The wind blew through it.', 'A hidden man blew into it.', 'A lion pushed it.', 'Rubruck played it.'], a: 1 },
     ],
     lines: [
       ['해설', 'In spring 1254 a tired friar entered Karakorum, the capital of the Mongol Empire.'],
@@ -428,7 +428,7 @@ export default {
       ['뤼브룩', 'What is the tree for?'],
       ['부셰', 'Drinks. Wine, mare’s milk, honey drink, and rice wine run down from the branches.'],
       ['부셰', 'When we need more, the angel blows the trumpet. I wanted a machine to do it, but the air was too weak.'],
-      ['부셰', 'So a man hides inside and blows.'],
+      ['부셰', 'So a man hides under the tree and blows into a pipe.'],
       ['뤼브룩', 'Then the angel’s breath is a human breath.'],
       ['해설', 'They laughed. Then Boucher touched the tree quietly. The road home was not open to him.'],
       ['해설', 'In the city Rubruck counted twelve temples, two mosques, and one church.'],
@@ -452,8 +452,8 @@ export default {
       'When freedom is limited for everyone’s safety, what must still be protected?',
     ],
     quiz: [
-      { q: 'What does ‘rumor’ mean here?', c: ['a story that may not be true', 'a kind of medicine', 'a law about ships', 'a loud church bell'], a: 0 },
-      { q: 'What new law did Ragusa make in 1377?', c: ['Captains paid thirty coins.', 'Fruit could not be sold.', 'Every sailor had to see a priest.', 'Ships from sick places waited thirty days.'], a: 3 },
+      { q: 'What does ‘rumor’ mean here?', c: ['a loud church bell', 'a kind of medicine', 'a law about ships', 'a story that may not be true'], a: 3 },
+      { q: 'What new law did Ragusa make in 1377?', c: ['Captains paid thirty coins.', 'Ships from sick places waited thirty days.', 'Every sailor had to see a priest.', 'Fruit could not be sold.'], a: 1 },
     ],
     lines: [
       ['해설', 'It is summer 1377. Near the port city of Ragusa, a ship must wait beside a small island.'],
@@ -491,8 +491,8 @@ export default {
       'Can one person’s generous spending still cause surprising results for others today?',
     ],
     quiz: [
-      { q: 'What does ‘pilgrimage’ mean?', c: ['a market for gold', 'a journey to a holy place', 'a war in the desert', 'a school for scholars'], a: 1 },
-      { q: 'Why did the price of gold fall in Cairo?', c: ['The gold was not real.', 'Too much gold came at once.', 'The sultan hid all the gold.', 'A ship full of gold sank.'], a: 1 },
+      { q: 'What does ‘pilgrimage’ mean?', c: ['a market for gold', 'a school for scholars', 'a war in the desert', 'a journey to a holy place'], a: 3 },
+      { q: 'Why did the price of gold fall in Cairo?', c: ['Too much gold came at once.', 'The gold was not real.', 'The sultan hid all the gold.', 'A ship full of gold sank.'], a: 0 },
     ],
     lines: [
       ['해설', 'In a street of money changers in Cairo, a scholar sits down with paper and a pen.'],
@@ -530,7 +530,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘fine’ mean in this story?', c: ['a sunny day', 'a very good book', 'a prize for students', 'money paid for breaking a rule'], a: 3 },
-      { q: 'What did the word universitas first mean?', c: ['a guild, or group of people', 'a large stone building', 'a book of Roman law', 'a bell in a tower'], a: 0 },
+      { q: 'What did the word universitas first mean?', c: ['a bell in a tower', 'a large stone building', 'a book of Roman law', 'a guild, or group of people'], a: 3 },
     ],
     lines: [
       ['해설', 'It is morning in Bologna in the thirteenth century. A law professor runs down a narrow street with his books.'],
@@ -607,8 +607,8 @@ export default {
       'Why does it take courage to ask for fair treatment?',
     ],
     quiz: [
-      { q: 'What does ‘loyalty’ mean?', c: ['staying faithful to someone', 'being afraid of battle', 'paying money for land', 'riding very fast'], a: 0 },
-      { q: 'Why was it hard to reward the warriors after the Mongol attacks?', c: ['All the horses were lost.', 'Nobody had fought well.', 'The emperor took the gold.', 'There was no new land to give.'], a: 3 },
+      { q: 'What does ‘loyalty’ mean?', c: ['being afraid of battle', 'staying faithful to someone', 'paying money for land', 'riding very fast'], a: 1 },
+      { q: 'Why was it hard to reward the warriors after the Mongol attacks?', c: ['There was no new land to give.', 'Nobody had fought well.', 'The emperor took the gold.', 'All the horses were lost.'], a: 0 },
     ],
     lines: [
       ['해설', 'It is summer 1275 in Kyushu, Japan. A warrior is walking along a country road without a horse.'],
@@ -648,7 +648,7 @@ export default {
       'What important systems in our own city do we usually fail to notice?',
     ],
     quiz: [
-      { q: 'What does ‘drought’ mean?', c: ['a sudden attack', 'a long time without rain', 'a deep river', 'a market by the sea'], a: 1 },
+      { q: 'What does ‘drought’ mean?', c: ['a long time without rain', 'a sudden attack', 'a deep river', 'a market by the sea'], a: 0 },
       { q: 'Who did most of the trading in the market at Angkor?', c: ['soldiers', 'women', 'monks', 'foreign envoys'], a: 1 },
     ],
     lines: [
@@ -690,8 +690,8 @@ export default {
       'What promises must be kept to prevent an unfair trial?',
     ],
     quiz: [
-      { q: 'What does ‘trap’ mean in this story?', c: ['a gift for a friend', 'a tool for making thread', 'a prayer in the morning', 'a question made to catch someone'], a: 3 },
-      { q: 'What did the court decide in 1456?', c: ['The first trial was not valid.', 'Joan should be queen.', 'The war must continue.', 'Isabelle had broken the law.'], a: 0 },
+      { q: 'What does ‘trap’ mean in this story?', c: ['a question made to catch someone', 'a tool for making thread', 'a prayer in the morning', 'a gift for a friend'], a: 0 },
+      { q: 'What did the court decide in 1456?', c: ['Joan should be queen.', 'The first trial was not valid.', 'The war must continue.', 'Isabelle had broken the law.'], a: 1 },
     ],
     lines: [
       ['해설', 'It is autumn 1455 in Notre-Dame in Paris. An old country woman walks forward with someone’s help.'],
@@ -732,7 +732,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘conquest’ mean?', c: ['building a new wall', 'writing in a diary', 'taking a place by force', 'selling ships'], a: 2 },
-      { q: 'How did the Ottoman ships get past the chain?', c: ['They melted the chain.', 'They waited for ice.', 'They were pulled over land.', 'They sailed under it.'], a: 2 },
+      { q: 'How did the Ottoman ships get past the chain?', c: ['They melted the chain.', 'They waited for ice.', 'They sailed under it.', 'They were pulled over land.'], a: 3 },
     ],
     lines: [
       ['해설', 'It is spring 1453. Two soldiers write diaries on two sides of one wall. They are imagined, but the events are real.'],
@@ -770,8 +770,8 @@ export default {
       'How should we judge a country that could travel far but decided to stop?',
     ],
     quiz: [
-      { q: 'What does ‘interpreter’ mean?', c: ['a person who changes one language into another', 'a person who builds ships', 'a person who paints animals', 'a person who guards a border'], a: 0 },
-      { q: 'What is special about the stone found at Galle?', c: ['It shows a picture of a giraffe.', 'It gives the size of the ships.', 'It tells people not to sail.', 'It has writing in three languages.'], a: 3 },
+      { q: 'What does ‘interpreter’ mean?', c: ['a person who paints animals', 'a person who builds ships', 'a person who changes one language into another', 'a person who guards a border'], a: 2 },
+      { q: 'What is special about the stone found at Galle?', c: ['It has writing in three languages.', 'It gives the size of the ships.', 'It tells people not to sail.', 'It shows a picture of a giraffe.'], a: 0 },
     ],
     lines: [
       ['해설', 'In 1414 there was great excitement at the Ming court. An animal with a very long neck walked in on a silk rope.'],

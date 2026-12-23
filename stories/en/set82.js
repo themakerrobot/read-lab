@@ -10,8 +10,8 @@ export default {
       'What is the prettiest thing you saw today?',
     ],
     quiz: [
-      { q: 'What does ‘dark’ mean?', c: ['very loud', 'with little light', 'very warm', 'full of water'], a: 1 },
-      { q: 'What is the black dot in the eye?', c: ['a small stone', 'a hair', 'a hole for light', 'a drop of ink'], a: 2 },
+      { q: 'What does ‘dark’ mean?', c: ['very loud', 'very warm', 'with little light', 'full of water'], a: 2 },
+      { q: 'What is the black dot in the eye?', c: ['a hole for light', 'a hair', 'a small stone', 'a drop of ink'], a: 0 },
     ],
     lines: [
       ['해설', 'After dinner, Harin looked in the mirror.'],
@@ -48,8 +48,8 @@ export default {
       'Be quiet for a moment. What can you hear?',
     ],
     quiz: [
-      { q: 'What does ‘tiny’ mean?', c: ['very hot', 'very old', 'very noisy', 'very small'], a: 3 },
-      { q: 'What does the cochlea look like?', c: ['a snail shell', 'a big drum', 'a long bridge', 'a yellow door'], a: 0 },
+      { q: 'What does ‘tiny’ mean?', c: ['very small', 'very old', 'very noisy', 'very hot'], a: 0 },
+      { q: 'What does the cochlea look like?', c: ['a long bridge', 'a big drum', 'a snail shell', 'a yellow door'], a: 2 },
     ],
     lines: [
       ['해설', 'This is a make-believe trip into the ear.'],
@@ -86,8 +86,8 @@ export default {
       'What smell do you know with your eyes closed?',
     ],
     quiz: [
-      { q: 'What does ‘bakery’ mean?', c: ['a place for sick dogs', 'a kind of flower', 'a shop that sells bread', 'a very long nose'], a: 2 },
-      { q: 'Why does Mung sniff?', c: ['to make a loud noise', 'to pull in more smell', 'to clean his nose', 'to call his friends'], a: 1 },
+      { q: 'What does ‘bakery’ mean?', c: ['a place for sick dogs', 'a shop that sells bread', 'a kind of flower', 'a very long nose'], a: 1 },
+      { q: 'Why does Mung sniff?', c: ['to make a loud noise', 'to clean his nose', 'to pull in more smell', 'to call his friends'], a: 2 },
     ],
     lines: [
       ['해설', 'A reporter met a dog in front of a bakery.'],
@@ -124,8 +124,8 @@ export default {
       'Which of the five tastes do you like best?',
     ],
     quiz: [
-      { q: 'What does ‘sour’ taste like?', c: ['honey', 'bread', 'water', 'a lemon'], a: 3 },
-      { q: 'Who was wrong in the story?', c: ['the judge', 'the honey', 'the old map', 'the tongue'], a: 2 },
+      { q: 'What does ‘sour’ taste like?', c: ['honey', 'a lemon', 'water', 'bread'], a: 1 },
+      { q: 'Who was wrong in the story?', c: ['the old map', 'the honey', 'the judge', 'the tongue'], a: 0 },
     ],
     lines: [
       ['해설', 'There was a trial in Taste Land.'],
@@ -162,8 +162,8 @@ export default {
       'When do you sneeze?',
     ],
     quiz: [
-      { q: 'What does ‘cover’ mean in “Cover your mouth”?', c: ['put something over it', 'open it wide', 'wash it with soap', 'draw a picture of it'], a: 0 },
-      { q: 'What made the girl sneeze?', c: ['cold snow', 'a loud song', 'a hot soup', 'flower pollen'], a: 3 },
+      { q: 'What does ‘cover’ mean in “Cover your mouth”?', c: ['draw a picture of it', 'open it wide', 'wash it with soap', 'put something over it'], a: 3 },
+      { q: 'What made the girl sneeze?', c: ['cold snow', 'flower pollen', 'a hot soup', 'a loud song'], a: 1 },
     ],
     lines: [
       ['해설', 'Grandpa and his granddaughter walked in a spring field.'],
@@ -200,7 +200,7 @@ export default {
       'Are your nails long or short today?',
     ],
     quiz: [
-      { q: 'What does a ‘shield’ do?', c: ['It makes music.', 'It tells the time.', 'It keeps you safe.', 'It cooks food.'], a: 2 },
+      { q: 'What does a ‘shield’ do?', c: ['It makes music.', 'It tells the time.', 'It cooks food.', 'It keeps you safe.'], a: 3 },
       { q: 'Where does a new nail start to grow?', c: ['at the white tip', 'under the skin', 'in the palm', 'inside the bone'], a: 1 },
     ],
     lines: [
@@ -237,8 +237,8 @@ export default {
       'Who helped you when you had a cut?',
     ],
     quiz: [
-      { q: 'What does ‘carry’ mean?', c: ['to eat something fast', 'to take something to a place', 'to lose something', 'to paint something'], a: 1 },
-      { q: 'What color is blood in the body?', c: ['It is always blue.', 'It is green in the feet.', 'It is white at night.', 'It is always red.'], a: 3 },
+      { q: 'What does ‘carry’ mean?', c: ['to take something to a place', 'to eat something fast', 'to lose something', 'to paint something'], a: 0 },
+      { q: 'What color is blood in the body?', c: ['It is always blue.', 'It is green in the feet.', 'It is always red.', 'It is white at night.'], a: 2 },
     ],
     lines: [
       ['해설', 'Come into the body. The blood flows like a red river.'],
@@ -275,7 +275,7 @@ export default {
       'Do you yawn when your friends yawn?',
     ],
     quiz: [
-      { q: 'What does ‘clue’ mean?', c: ['something that helps you find an answer', 'something that makes you sleepy', 'something you eat at night', 'something you wear on your head'], a: 0 },
+      { q: 'What does ‘clue’ mean?', c: ['something you eat at night', 'something that makes you sleepy', 'something that helps you find an answer', 'something you wear on your head'], a: 2 },
       { q: 'Why do we yawn?', c: ['We need more food.', 'We are too hot.', 'We want a dog.', 'No one knows for sure yet.'], a: 3 },
     ],
     lines: [
@@ -314,7 +314,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘float’ mean?', c: ['go down in water', 'stay on top of water', 'break into pieces', 'become very hot'], a: 1 },
-      { q: 'What happens when water freezes?', c: ['It gets smaller.', 'It goes away.', 'It turns green.', 'It takes up more room.'], a: 3 },
+      { q: 'What happens when water freezes?', c: ['It gets smaller.', 'It takes up more room.', 'It turns green.', 'It goes away.'], a: 1 },
     ],
     lines: [
       ['해설', 'It was a cold winter day at the pond.'],
@@ -350,8 +350,8 @@ export default {
       'What sounds do you hear in your kitchen?',
     ],
     quiz: [
-      { q: 'What are ‘bubbles’?', c: ['long, thin noodles', 'big metal pots', 'little balls of gas in water', 'cold drops of rain'], a: 2 },
-      { q: 'What is inside the big bubbles in boiling water?', c: ['water vapor', 'soap', 'sugar', 'rain'], a: 0 },
+      { q: 'What are ‘bubbles’?', c: ['long, thin noodles', 'big metal pots', 'cold drops of rain', 'little balls of gas in water'], a: 3 },
+      { q: 'What is inside the big bubbles in boiling water?', c: ['rain', 'soap', 'sugar', 'water vapor'], a: 3 },
     ],
     lines: [
       ['해설', 'On a rainy day, two children came to a noodle shop.'],
@@ -389,7 +389,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘rinse’ mean?', c: ['wash with water', 'dry in the sun', 'cover with paint', 'hold very still'], a: 0 },
-      { q: 'What does soap like?', c: ['only water', 'only oil', 'both water and oil', 'sand and stones'], a: 2 },
+      { q: 'What does soap like?', c: ['only water', 'both water and oil', 'only oil', 'sand and stones'], a: 1 },
     ],
     lines: [
       ['해설', 'Jun ate chicken. His hands were greasy.'],
@@ -426,8 +426,8 @@ export default {
       'What games do you play with balloons?',
     ],
     quiz: [
-      { q: 'What does ‘light’ mean in “Helium is very light”?', c: ['bright like the sun', 'good to eat', 'not heavy', 'very old'], a: 2 },
-      { q: 'Why did the brother’s balloon come down?', c: ['It had his breath in it.', 'It was red.', 'It was too small.', 'A bird took it.'], a: 0 },
+      { q: 'What does ‘light’ mean in “Helium is very light”?', c: ['not heavy', 'good to eat', 'bright like the sun', 'very old'], a: 0 },
+      { q: 'Why did the brother’s balloon come down?', c: ['A bird took it.', 'It was red.', 'It was too small.', 'It had his breath in it.'], a: 3 },
     ],
     lines: [
       ['해설', 'It was a village fair. Balloons were up in the air.'],
@@ -486,7 +486,7 @@ export default {
       ['소담', 'The ship is like a big bowl full of air!'],
       ['민재', 'Now I will put acorns in my boat.'],
       ['해설', 'One, two, three. At seven, water came in!'],
-      ['민재', 'Oh, no! Too many people on my boat!'],
+      ['민재', 'Oh, no! Too many acorns on my boat!'],
       ['선생님', 'Real ships have a limit, too.'],
       ['해설', 'The big ship on the river said, toot!'],
     ],
@@ -502,7 +502,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘heavy’ mean?', c: ['full of light', 'easy to carry', 'very quiet', 'hard to lift'], a: 3 },
-      { q: 'What does the wing push down?', c: ['air', 'water', 'clouds', 'birds'], a: 0 },
+      { q: 'What does the wing push down?', c: ['clouds', 'water', 'air', 'birds'], a: 2 },
     ],
     lines: [
       ['해설', 'Grandma was on a plane for the first time.'],
@@ -579,7 +579,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘bend’ mean in “The glass bends light”?', c: ['make it louder', 'make it colder', 'make it turn a little', 'make it stop'], a: 2 },
-      { q: 'What did the far mountain look like?', c: ['very hot', 'upside down', 'very green', 'full of ants'], a: 1 },
+      { q: 'What did the far mountain look like?', c: ['very hot', 'full of ants', 'very green', 'upside down'], a: 3 },
     ],
     lines: [
       ['해설', 'Teo found a round glass in Grandpa’s house.'],
@@ -616,8 +616,8 @@ export default {
       'When did you feel static electricity?',
     ],
     quiz: [
-      { q: 'What does ‘rub’ mean?', c: ['look at the sky', 'cut with scissors', 'fill with water', 'move one thing against another'], a: 3 },
-      { q: 'When do we feel more static electricity?', c: ['on rainy days', 'on dry winter days', 'in the bath', 'on wet summer days'], a: 1 },
+      { q: 'What does ‘rub’ mean?', c: ['move one thing against another', 'cut with scissors', 'fill with water', 'look at the sky'], a: 0 },
+      { q: 'When do we feel more static electricity?', c: ['on rainy days', 'on wet summer days', 'in the bath', 'on dry winter days'], a: 3 },
     ],
     lines: [
       ['해설', 'On a cold winter night, Yeonu took off her sweater.'],
@@ -692,8 +692,8 @@ export default {
       'What bread do you like? Does it have holes?',
     ],
     quiz: [
-      { q: 'What does ‘bake’ mean?', c: ['wash in cold water', 'cook in an oven', 'cut with a knife', 'sleep in a bed'], a: 1 },
-      { q: 'What made the little holes in the bread?', c: ['a mouse', 'a spoon', 'cold water', 'gas from the yeast'], a: 3 },
+      { q: 'What does ‘bake’ mean?', c: ['wash in cold water', 'cut with a knife', 'cook in an oven', 'sleep in a bed'], a: 2 },
+      { q: 'What made the little holes in the bread?', c: ['a mouse in the bakery', 'gas from the yeast', 'cold water from the baker', 'a spoon with holes'], a: 1 },
     ],
     lines: [
       ['해설', 'It was very early. One bakery had its light on.'],
@@ -729,8 +729,8 @@ export default {
       'Do you like fresh kimchi or sour kimchi?',
     ],
     quiz: [
-      { q: 'What does ‘lid’ mean in “Close the lid”?', c: ['the top cover of a pot', 'a kind of salt', 'a small garden', 'a red pepper'], a: 0 },
-      { q: 'What does Lacto eat?', c: ['salt', 'sugar in the vegetables', 'garlic', 'bubbles in the water'], a: 1 },
+      { q: 'What does ‘lid’ mean in “Close the lid”?', c: ['a kind of salt', 'the top cover of a pot', 'a small garden', 'a red pepper'], a: 1 },
+      { q: 'What does Lacto eat?', c: ['sugar in the vegetables', 'salt', 'garlic', 'bubbles in the water'], a: 0 },
     ],
     lines: [
       ['해설', 'It was late fall. Grandma picked a big cabbage.'],

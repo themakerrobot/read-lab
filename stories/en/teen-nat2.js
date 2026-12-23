@@ -10,8 +10,8 @@ export default {
       'If city lights hide the stars, what could we change for migrating birds?',
     ],
     quiz: [
-      { q: 'What does ‘tilt’ mean?', c: ['a loud sound', 'a slope or angle', 'a bright color', 'a cold wind'], a: 1 },
-      { q: 'What did Kramer use to test his starlings?', c: ['mirrors that moved the sunlight', 'a planetarium with false stars', 'magnets tied to their wings', 'a clock hung in the cage'], a: 0 },
+      { q: 'What does ‘tilt’ mean?', c: ['a slope or angle', 'a loud sound', 'a bright color', 'a cold wind'], a: 0 },
+      { q: 'What did Kramer use to test his starlings?', c: ['a clock hung in the cage', 'a planetarium with false stars', 'magnets tied to their wings', 'mirrors that moved the sunlight'], a: 3 },
     ],
     lines: [
       ['해설', 'In a dark planetarium, thousands of false stars rose across the round ceiling.'],
@@ -50,7 +50,7 @@ export default {
       'Which rule of the bees would you like to borrow for your own class meetings?',
     ],
     quiz: [
-      { q: 'In this story, what is a ‘scout’?', c: ['a bee that lays eggs', 'a bee that guards honey', 'a bee that searches for a place', 'a bee that feeds the young'], a: 2 },
+      { q: 'In this story, what is a ‘scout’?', c: ['a bee that lays eggs', 'a bee that searches for a place', 'a bee that guards honey', 'a bee that feeds the young'], a: 1 },
       { q: 'When did the swarm make its decision?', c: ['when every bee agreed', 'when the queen gave an order', 'when the sun went down', 'when enough scouts gathered at one site'], a: 3 },
     ],
     lines: [
@@ -91,7 +91,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘digest’ mean?', c: ['break down food in the body', 'cut into small pieces', 'carry on the back', 'hide under the ground'], a: 0 },
-      { q: 'What did the queen bring from her mother’s nest?', c: ['a green leaf', 'a group of workers', 'a jar of honey', 'a piece of the fungus'], a: 3 },
+      { q: 'What did the queen bring from her mother’s nest?', c: ['a green leaf', 'a piece of the fungus', 'a jar of honey', 'a group of workers'], a: 1 },
     ],
     lines: [
       ['해설', 'A reporter from Underground Farming magazine met a special farmer in a Latin American forest.'],
@@ -130,8 +130,8 @@ export default {
       'What duties do we have when we keep clever animals in tanks?',
     ],
     quiz: [
-      { q: 'What does ‘curious’ mean?', c: ['wanting to know or explore', 'very tired', 'afraid of the light', 'slow to move'], a: 0 },
-      { q: 'What did some octopuses in Indonesia carry with them?', c: ['pieces of glass', 'coconut shells', 'small stones', 'fishing nets'], a: 1 },
+      { q: 'What does ‘curious’ mean?', c: ['afraid of the light', 'very tired', 'wanting to know or explore', 'slow to move'], a: 2 },
+      { q: 'What did some octopuses in Indonesia carry with them?', c: ['pieces of glass', 'small stones', 'coconut shells', 'fishing nets'], a: 2 },
     ],
     lines: [
       ['해설', 'One morning a keeper stopped in front of a tank. The octopus was gone.'],
@@ -169,8 +169,8 @@ export default {
       'What can we learn when later research changes the meaning of an amazing event?',
     ],
     quiz: [
-      { q: 'What does ‘evidence’ mean?', c: ['a prize for a winner', 'a rule in a court', 'facts that help prove something', 'a story made for fun'], a: 2 },
-      { q: 'What did Betty do with the straight wire?', c: ['She gave it to Abel.', 'She hid it in a tree.', 'She broke it in two.', 'She bent it into a hook.'], a: 3 },
+      { q: 'What does ‘evidence’ mean?', c: ['a prize for a winner', 'facts that help prove something', 'a rule in a court', 'a story made for fun'], a: 1 },
+      { q: 'What did Betty do with the straight wire?', c: ['She gave it to Abel.', 'She hid it in a tree.', 'She bent it into a hook.', 'She broke it in two.'], a: 2 },
     ],
     lines: [
       ['해설', 'In an imaginary animal court, a black bird named Betty stood before the judge.'],
@@ -208,8 +208,8 @@ export default {
       'How should we react when we learn that someone we admire made mistakes?',
     ],
     quiz: [
-      { q: 'What does ‘admire’ mean?', c: ['be afraid of', 'respect and like', 'forget quickly', 'argue with'], a: 1 },
-      { q: 'What did David Greybeard use to catch termites?', c: ['a banana skin', 'a flat stone', 'a grass stem', 'a pair of binoculars'], a: 2 },
+      { q: 'What does ‘admire’ mean?', c: ['respect and like', 'be afraid of', 'forget quickly', 'argue with'], a: 0 },
+      { q: 'What did David Greybeard use to catch termites?', c: ['a banana skin', 'a flat stone', 'a pair of binoculars', 'a grass stem'], a: 3 },
     ],
     lines: [
       ['해설', 'In October 2025, the kitchen radio said that Jane Goodall had died at ninety-one.'],
@@ -250,7 +250,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘canceled’ mean in this story?', c: ['officially ended or took away', 'printed again', 'gave as a present', 'kept as a secret'], a: 0 },
-      { q: 'Why did the goslings follow Lorenz?', c: ['He gave them the best food.', 'He could call like a goose.', 'They had lost a race.', 'He was what they first saw.'], a: 3 },
+      { q: 'Why did the goslings follow Lorenz?', c: ['He gave them the best food.', 'He could call like a goose.', 'He was what they first saw.', 'They had lost a race.'], a: 2 },
     ],
     lines: [
       ['해설', 'On the evening before their presentation, only Seoa and Doyun were left in the science room.'],
@@ -289,8 +289,8 @@ export default {
       'When a group of animals disappears, what else may be lost besides their lives?',
     ],
     quiz: [
-      { q: 'What does ‘spread’ mean in this story?', c: ['became silent', 'was sold for money', 'moved out to more places', 'broke into pieces'], a: 2 },
-      { q: 'What did some humpbacks learn from others near America?', c: ['a way of hunting with their tails', 'a way of sleeping in groups', 'a way of hiding from ships', 'a way of jumping over nets'], a: 0 },
+      { q: 'What does ‘spread’ mean in this story?', c: ['became silent', 'was sold for money', 'broke into pieces', 'moved out to more places'], a: 3 },
+      { q: 'What did some humpbacks learn from others near America?', c: ['a way of sleeping in groups', 'a way of hunting with their tails', 'a way of hiding from ships', 'a way of jumping over nets'], a: 1 },
     ],
     lines: [
       ['해설', 'A sister at sea and a brother who wants to give up music are writing letters.'],
@@ -328,7 +328,7 @@ export default {
       'What else might exist around us that our senses cannot notice?',
     ],
     quiz: [
-      { q: 'What is an ‘echo’?', c: ['a kind of insect', 'a sound that bounces back', 'a light in the dark', 'a wind from wings'], a: 1 },
+      { q: 'What is an ‘echo’?', c: ['a kind of insect', 'a wind from wings', 'a light in the dark', 'a sound that bounces back'], a: 3 },
       { q: 'What happens to a bat’s calls just before it attacks?', c: ['They stop completely.', 'They become low enough for us to hear.', 'They become much more frequent.', 'They turn into clicks of warning.'], a: 2 },
     ],
     lines: [
@@ -369,8 +369,8 @@ export default {
       'If people could use the secrets of hibernation, what should we use them for?',
     ],
     quiz: [
-      { q: 'What does ‘shiver’ mean?', c: ['shake because of cold', 'eat very quickly', 'dig a deep hole', 'breathe slowly'], a: 0 },
-      { q: 'What was special about the bear’s winter?', c: ['Its body became colder than ice.', 'It woke up every two or three weeks.', 'It used little energy but stayed fairly warm.', 'It lost most of its muscles.'], a: 2 },
+      { q: 'What does ‘shiver’ mean?', c: ['dig a deep hole', 'eat very quickly', 'shake because of cold', 'breathe slowly'], a: 2 },
+      { q: 'What was special about the bear’s winter?', c: ['Its body dropped below freezing.', 'It woke up every two or three weeks.', 'It lost most of its muscles.', 'It used little energy but stayed fairly warm.'], a: 3 },
     ],
     lines: [
       ['해설', 'Under a snowy hill in Alaska, the lights came on in an imaginary clinic.'],
@@ -378,7 +378,7 @@ export default {
       ['땅다람쥐', 'Yes. I’m here for my spring checkup. This is the record of my winter.'],
       ['의사', 'Your body was at minus two point nine degrees Celsius? Is the machine broken?'],
       ['땅다람쥐', 'No, that is normal for us. And my blood didn’t freeze.'],
-      ['의사', 'Colder than ice, but still liquid. That is called supercooling.'],
+      ['의사', 'Below the freezing point, but still liquid. That is called supercooling.'],
       ['의사', 'Your heart was beating very slowly, too. You used almost no energy.'],
       ['땅다람쥐', 'I have to live on my autumn fat until spring.'],
       ['의사', 'What are these high points? Every two or three weeks, your temperature jumped.'],
@@ -394,7 +394,7 @@ export default {
       ['의사', 'Let me see. You stayed between thirty and thirty-six degrees.'],
       ['의사', 'But you used only a quarter of your usual resting energy. That’s amazing!'],
       ['흑곰', 'I’m big and furry, so I cool down slowly.'],
-      ['의사', 'You lay down for months, but your muscles and bones are still strong.'],
+      ['의사', 'You lay down for months, but your muscles and bones are still quite strong.'],
       ['해설', 'Researchers hope this secret may help patients in bed or people on long space trips.'],
       ['의사', 'You are both healthy. My advice is simple. Eat a lot.'],
       ['땅다람쥐', 'That is what I do best!'],
@@ -411,7 +411,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘rotting’ mean?', c: ['growing fast', 'going bad and breaking down', 'smelling sweet', 'turning in circles'], a: 1 },
-      { q: 'What happens when the stay-young hormone falls?', c: ['The caterpillar eats more leaves.', 'The butterfly lays its eggs.', 'The wings lose their color.', 'The caterpillar can become a pupa.'], a: 3 },
+      { q: 'What happens when the stay-young hormone falls?', c: ['The caterpillar eats more leaves.', 'The butterfly lays its eggs.', 'The caterpillar can become a pupa.', 'The wings lose their color.'], a: 2 },
     ],
     lines: [
       ['해설', 'Around 1700, in a hot room in Suriname, South America, boxes stood in a row on a table.'],
@@ -450,8 +450,8 @@ export default {
       'What attitude do we need to notice things that move very slowly?',
     ],
     quiz: [
-      { q: 'What does ‘shoot’ mean in this story?', c: ['a young plant', 'a small lamp', 'a glass hat', 'a sharp knife'], a: 0 },
-      { q: 'Where does more auxin gather when light comes from one side?', c: ['on the bright side', 'only in the roots', 'on the darker side', 'in the soil below'], a: 2 },
+      { q: 'What does ‘shoot’ mean in this story?', c: ['a sharp knife', 'a small lamp', 'a glass hat', 'a young plant'], a: 3 },
+      { q: 'Where does more auxin gather when light comes from one side?', c: ['on the bright side', 'on the darker side', 'only in the roots', 'in the soil below'], a: 1 },
     ],
     lines: [
       ['해설', 'In the late 1870s, in an English country house, Charles Darwin entered a room with a candle.'],
@@ -491,7 +491,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘split’ mean?', c: ['freeze hard', 'drink slowly', 'break into parts', 'mix together'], a: 2 },
-      { q: 'When does a cactus open its gates?', c: ['at night', 'at noon', 'only in the rain', 'never'], a: 0 },
+      { q: 'When does a cactus open its gates?', c: ['never', 'at noon', 'only in the rain', 'at night'], a: 3 },
     ],
     lines: [
       ['해설', 'It is half past five in the morning, inside a single leaf. The factory is still dark.'],
@@ -530,8 +530,8 @@ export default {
       'How do you feel knowing that many spices and medicines began as plant weapons?',
     ],
     quiz: [
-      { q: 'What does ‘weapon’ mean?', c: ['a place to hide', 'a kind of seed', 'a sweet smell', 'a thing used to fight'], a: 3 },
-      { q: 'Which insects come when corn is eaten by caterpillars?', c: ['bees looking for honey', 'wasps that attack caterpillars', 'ants that carry seeds', 'moths that drink water'], a: 1 },
+      { q: 'What does ‘weapon’ mean?', c: ['a thing used to fight', 'a kind of seed', 'a sweet smell', 'a place to hide'], a: 0 },
+      { q: 'Which insects come when corn is eaten by caterpillars?', c: ['wasps that attack caterpillars', 'bees looking for honey', 'ants that carry seeds', 'moths that drink water'], a: 0 },
     ],
     lines: [
       ['해설', 'On the first day of summer vacation, Minjae picked peppers on his uncle’s farm and rubbed his eye.'],
@@ -570,7 +570,7 @@ export default {
       'How can we check a science story that sounds too good to be true?',
     ],
     quiz: [
-      { q: 'What does ‘rumor’ mean?', c: ['a story that may not be true', 'a rule everyone must follow', 'a question in an interview', 'a prize for hard work'], a: 0 },
+      { q: 'What does ‘rumor’ mean?', c: ['a rule everyone must follow', 'a story that may not be true', 'a question in an interview', 'a prize for hard work'], a: 1 },
       { q: 'When is a water bear weak against heat?', c: ['when it is dried up', 'when it is frozen in moss', 'when it is awake and active', 'when it is in space'], a: 2 },
     ],
     lines: [
@@ -610,7 +610,7 @@ export default {
       'What other things in the world are hard to divide with a clear line?',
     ],
     quiz: [
-      { q: 'What does ‘host’ mean when we talk about a virus?', c: ['a machine that finds germs', 'a living thing it enters', 'a medicine that stops it', 'a crystal it can form'], a: 1 },
+      { q: 'What does ‘host’ mean when we talk about a virus?', c: ['a living thing it enters', 'a machine that finds germs', 'a medicine that stops it', 'a crystal it can form'], a: 0 },
       { q: 'Why did a weaker rabbit virus spread better at first?', c: ['It was easier to see.', 'It could live without rabbits.', 'It only attacked young rabbits.', 'Its hosts lived longer and passed it on.'], a: 3 },
     ],
     lines: [
@@ -650,8 +650,8 @@ export default {
       'What would the world look like if nothing ever rotted?',
     ],
     quiz: [
-      { q: 'What does ‘relative’ mean in this story?', c: ['a dangerous enemy', 'a kind of food', 'a member of the same family', 'a tiny seed'], a: 2 },
-      { q: 'How does a fungus eat bread?', c: ['It bites off small pieces.', 'It uses sunlight to melt it.', 'It waits for insects to help.', 'It breaks it down outside its body.'], a: 3 },
+      { q: 'What does ‘relative’ mean in this story?', c: ['a member of the same family', 'a kind of food', 'a dangerous enemy', 'a tiny seed'], a: 0 },
+      { q: 'How does a fungus eat bread?', c: ['It breaks it down outside its body.', 'It uses sunlight to melt it.', 'It waits for insects to help.', 'It bites off small pieces.'], a: 0 },
     ],
     lines: [
       ['해설', 'On Saturday morning, Jiho picked up a bag of bread and screamed.'],
@@ -689,8 +689,8 @@ export default {
       'What things in our lives became more important in a new use than in the old one?',
     ],
     quiz: [
-      { q: 'What is a ‘fossil’?', c: ['a guard who works at night', 'a feather used for flying', 'a glass box in a museum', 'remains of ancient life in rock'], a: 3 },
-      { q: 'What did Sinosauropteryx do all its life?', c: ['It ran on the ground.', 'It flew with four wings.', 'It swam in the sea.', 'It lived alone in caves.'], a: 0 },
+      { q: 'What is a ‘fossil’?', c: ['a guard who works at night', 'remains of ancient life in rock', 'a glass box in a museum', 'a feather used for flying'], a: 1 },
+      { q: 'What did Sinosauropteryx do all its life?', c: ['It swam in the sea.', 'It flew with four wings.', 'It ran on the ground.', 'It lived alone in caves.'], a: 2 },
     ],
     lines: [
       ['해설', 'It was midnight in the natural history museum. When the guard had gone, the glass boxes began to whisper.'],
@@ -729,7 +729,7 @@ export default {
       'What imperfect but useful things have changed the world around us?',
     ],
     quiz: [
-      { q: 'What does ‘blurry’ mean?', c: ['not clear', 'very bright', 'full of color', 'far too small'], a: 0 },
+      { q: 'What does ‘blurry’ mean?', c: ['far too small', 'very bright', 'full of color', 'not clear'], a: 3 },
       { q: 'Why does the octopus have no blind spot?', c: ['It has more than two eyes.', 'Its nerves run behind the retina.', 'Its lens is made of water.', 'It never closes its eyes.'], a: 1 },
     ],
     lines: [
@@ -751,7 +751,7 @@ export default {
       ['해설', 'Then he explained that it could happen if every small step was useful.'],
       ['해설', 'In 1994, two scientists calculated the path from a flat patch of cells to a camera eye.'],
       ['해설', 'Their answer was about 364,000 generations, which is short in the history of Earth.'],
-      ['문어', 'Human friend, close one eye, look straight ahead, and slowly move your fingertip to the side. Does it disappear?'],
+      ['문어', 'Human friend, close your left eye, look straight ahead, and slowly move your fingertip to the right. Does it disappear?'],
       ['사람', 'It does! Why?'],
       ['문어', 'That is your blind spot. Your nerves pass through the retina there. Ours run behind it.'],
       ['사람', 'So my eye is a repaired tool, not a perfect one. I still like it.'],
@@ -770,7 +770,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘exam’ mean?', c: ['a long trip', 'an important test', 'a radio show', 'a short nap'], a: 1 },
-      { q: 'How does the frigatebird sleep on long flights?', c: ['floating on the waves', 'standing on a ship', 'circling up on the wind', 'hiding inside a cloud'], a: 2 },
+      { q: 'How does the frigatebird sleep on long flights?', c: ['circling up on the wind', 'standing on a ship', 'floating on the waves', 'hiding inside a cloud'], a: 0 },
     ],
     lines: [
       ['해설', 'It was one in the morning before a big exam. An old radio on Jian’s desk came on.'],

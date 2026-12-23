@@ -86,8 +86,8 @@ export default {
       'How would you send a message without letters?',
     ],
     quiz: [
-      { q: 'What does ‘heavy’ mean?', c: ['easy to see', 'good to eat', 'full of holes', 'hard to lift'], a: 3 },
-      { q: 'What did the Inca use to keep numbers?', c: ['marks on shells', 'knots on strings', 'stones in a river', 'songs and dances'], a: 1 },
+      { q: 'What does ‘heavy’ mean?', c: ['hard to lift', 'good to eat', 'full of holes', 'easy to see'], a: 0 },
+      { q: 'What did the Inca use to keep numbers?', c: ['marks on shells', 'songs and dances', 'stones in a river', 'knots on strings'], a: 3 },
     ],
     lines: [
       ['해설', 'Toot! A shell horn sounded in the high mountains.'],
@@ -124,7 +124,7 @@ export default {
       'What would you take on a long trip?',
     ],
     quiz: [
-      { q: 'The sea was ‘calm’. What does ‘calm’ mean?', c: ['dark and cold', 'full of ice', 'quiet and not rough', 'loud and angry'], a: 2 },
+      { q: 'The sea was ‘calm’. What does ‘calm’ mean?', c: ['dark and cold', 'quiet and not rough', 'full of ice', 'loud and angry'], a: 1 },
       { q: 'How many ships came back to Spain in 1522?', c: ['one', 'two', 'four', 'five'], a: 0 },
     ],
     lines: [
@@ -163,7 +163,7 @@ export default {
     ],
     quiz: [
       { q: 'What does a ‘guard’ do?', c: ['cooks food for the king', 'sells vegetables', 'watches and keeps things safe', 'draws maps of the sea'], a: 2 },
-      { q: 'Where did the potato first come from?', c: ['France', 'Ireland', 'South America', 'Korea'], a: 2 },
+      { q: 'Where did the potato first come from?', c: ['France', 'South America', 'Ireland', 'Korea'], a: 1 },
     ],
     lines: [
       ['해설', 'Here is a small brown potato with a big story.'],
@@ -200,8 +200,8 @@ export default {
       'What would you put in your own chocolate?',
     ],
     quiz: [
-      { q: 'What does ‘bitter’ mean?', c: ['not sweet', 'very cold', 'very soft', 'not heavy'], a: 0 },
-      { q: 'What did a man in Switzerland put in chocolate?', c: ['hot pepper', 'milk', 'salt', 'lemon'], a: 1 },
+      { q: 'What does ‘bitter’ mean?', c: ['not heavy', 'very cold', 'very soft', 'not sweet'], a: 3 },
+      { q: 'What did a man in Switzerland put in chocolate?', c: ['milk', 'hot pepper', 'salt', 'lemon'], a: 0 },
     ],
     lines: [
       ['해설', 'A boy visited his grandmother’s chocolate shop.'],
@@ -238,7 +238,7 @@ export default {
       'Did you ever want something because your friends had it?',
     ],
     quiz: [
-      { q: 'What does ‘price’ mean?', c: ['how much money something costs', 'how good a flower smells', 'how tall a plant is', 'how old a house is'], a: 0 },
+      { q: 'What does ‘price’ mean?', c: ['how tall a plant is', 'how good a flower smells', 'how much money something costs', 'how old a house is'], a: 2 },
       { q: 'What happened in February 1637?', c: ['The baker lost his shop.', 'All the tulips turned blue.', 'The king came to town.', 'No one wanted to buy tulips.'], a: 3 },
     ],
     lines: [
@@ -276,8 +276,8 @@ export default {
       'How do you remember a person you love?',
     ],
     quiz: [
-      { q: 'What is a ‘tower’?', c: ['a small garden', 'a long river', 'a white stone', 'a tall, narrow building'], a: 3 },
-      { q: 'How long did it take to build the Taj Mahal?', c: ['about two years', 'about twenty years', 'about ten days', 'about one hundred years'], a: 1 },
+      { q: 'What is a ‘tower’?', c: ['a tall, narrow building', 'a long river', 'a white stone', 'a small garden'], a: 0 },
+      { q: 'How long did it take to build the Taj Mahal?', c: ['about two years', 'about one hundred years', 'about ten days', 'about twenty years'], a: 3 },
     ],
     lines: [
       ['해설', 'Tap, tap, tap. People cut stone by the river.'],
@@ -315,7 +315,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘hunting’ mean?', c: ['cleaning a big room', 'looking for animals to catch', 'dancing at a party', 'making glass'], a: 1 },
-      { q: 'How did poor people pay for the palace?', c: ['with candles', 'with mirrors', 'with flowers', 'with taxes'], a: 3 },
+      { q: 'How did poor people pay for the palace?', c: ['with candles', 'with taxes', 'with flowers', 'with mirrors'], a: 1 },
     ],
     lines: [
       ['해설', 'A young reporter is in a palace in France.'],
@@ -352,8 +352,8 @@ export default {
       'What do adults talk about when they drink coffee?',
     ],
     quiz: [
-      { q: 'What does ‘sleepy’ mean?', c: ['wanting to sleep', 'wanting to eat', 'ready to dance', 'very angry'], a: 0 },
-      { q: 'What did the judge say at the end?', c: ['Coffee must leave the city.', 'Goats must not dance.', 'Coffee did nothing wrong.', 'Children should drink coffee.'], a: 2 },
+      { q: 'What does ‘sleepy’ mean?', c: ['very angry', 'wanting to eat', 'ready to dance', 'wanting to sleep'], a: 3 },
+      { q: 'What did the judge say at the end?', c: ['Coffee must leave the city.', 'Goats must not dance.', 'Children should drink coffee.', 'Coffee did nothing wrong.'], a: 3 },
     ],
     lines: [
       ['해설', 'Bang, bang! This is a court in our imagination.'],
@@ -390,8 +390,8 @@ export default {
       'What would you put on a map of your town?',
     ],
     quiz: [
-      { q: 'What does ‘deep’ mean?', c: ['full of small fish', 'warm and blue', 'near the land', 'far down to the bottom'], a: 3 },
-      { q: 'What did Tupaia use to find his way at night?', c: ['a lamp', 'the stars', 'a big book', 'a bell'], a: 1 },
+      { q: 'What does ‘deep’ mean?', c: ['full of small fish', 'warm and blue', 'far down to the bottom', 'near the land'], a: 2 },
+      { q: 'What did Tupaia use to find his way at night?', c: ['a lamp', 'a bell', 'a big book', 'the stars'], a: 3 },
     ],
     lines: [
       ['해설', 'In 1769, a British ship sailed on the Pacific.'],
@@ -430,7 +430,7 @@ export default {
       'What should be fair for everyone in your class?',
     ],
     quiz: [
-      { q: 'What does ‘equal’ mean?', c: ['only for kings', 'very expensive', 'the same for everyone', 'high and strong'], a: 2 },
+      { q: 'What does ‘equal’ mean?', c: ['only for kings', 'the same for everyone', 'very expensive', 'high and strong'], a: 1 },
       { q: 'How many people were in the prison that day?', c: ['seven', 'seventy', 'one hundred', 'none'], a: 0 },
     ],
     lines: [
@@ -469,8 +469,8 @@ export default {
       'Where would you like to go in a balloon?',
     ],
     quiz: [
-      { q: 'What does ‘light’ mean in “Hot air is light”?', c: ['not dark', 'not hot', 'not heavy', 'not fast'], a: 2 },
-      { q: 'Who flew in the basket first?', c: ['the king and queen', 'two brothers', 'three animals', 'a cook'], a: 2 },
+      { q: 'What does ‘light’ mean in “Hot air is light”?', c: ['not dark', 'not hot', 'not fast', 'not heavy'], a: 3 },
+      { q: 'Who flew in the basket first?', c: ['the king and queen', 'two brothers', 'a cook', 'three animals'], a: 3 },
     ],
     lines: [
       ['해설', 'It was 1783 at a palace in France.'],
@@ -508,7 +508,7 @@ export default {
     ],
     quiz: [
       { q: 'What is a ‘secret’?', c: ['something people do not know', 'something very heavy', 'something to eat', 'something that is broken'], a: 0 },
-      { q: 'How many kinds of writing were on the stone?', c: ['one', 'three', 'five', 'ten'], a: 1 },
+      { q: 'How many kinds of writing were on the stone?', c: ['three', 'one', 'five', 'ten'], a: 0 },
     ],
     lines: [
       ['해설', 'A bird, an eye, a lion. Are they pictures or letters?'],
@@ -545,8 +545,8 @@ export default {
       'What would you like to fix or make better at home?',
     ],
     quiz: [
-      { q: 'What does ‘waste’ mean?', c: ['use too much for nothing', 'keep in a safe place', 'wash with water', 'share with friends'], a: 0 },
-      { q: 'Where was Watt when he got his great idea?', c: ['in a mine', 'on a ship', 'in his bed', 'in a park'], a: 3 },
+      { q: 'What does ‘waste’ mean?', c: ['keep in a safe place', 'use too much for nothing', 'wash with water', 'share with friends'], a: 1 },
+      { q: 'Where was Watt when he got his great idea?', c: ['in a park', 'on a ship', 'in his bed', 'in a mine'], a: 0 },
     ],
     lines: [
       ['해설', 'Let’s imagine a child asks Mr. Watt a question.'],
@@ -583,8 +583,8 @@ export default {
       'Where would you like to go by train?',
     ],
     quiz: [
-      { q: 'What does ‘prize’ mean?', c: ['a very long road', 'a loud sound', 'a broken wheel', 'something you get when you win'], a: 3 },
-      { q: 'Why did the Rocket win?', c: ['It had a real horse.', 'It ran to the end.', 'It was the smallest.', 'It started first.'], a: 1 },
+      { q: 'What does ‘prize’ mean?', c: ['a long road that goes to the sea', 'a loud sound that a train makes', 'something you get when you win', 'a wheel that does not turn'], a: 2 },
+      { q: 'Why did the Rocket win?', c: ['It had a real horse.', 'It was the smallest.', 'It ran to the end.', 'It started first.'], a: 2 },
     ],
     lines: [
       ['해설', 'In October 1829, there was a contest in Rainhill, England.'],
@@ -623,7 +623,7 @@ export default {
     ],
     quiz: [
       { q: 'What is a ‘painter’?', c: ['a person who fixes ships', 'a person who makes pictures', 'a person who sells lamps', 'a person who rides horses'], a: 1 },
-      { q: 'What did Morse use to send messages?', c: ['birds', 'boats', 'smoke', 'electricity'], a: 3 },
+      { q: 'What did Morse use to send messages?', c: ['birds', 'boats', 'electricity', 'smoke'], a: 2 },
     ],
     lines: [
       ['해설', 'It was a dark night. A small light went on and off.'],
@@ -660,8 +660,8 @@ export default {
       'When were you brave for another person?',
     ],
     quiz: [
-      { q: 'What does ‘free’ mean in this story?', c: ['not owned by anyone', 'very tired', 'lost in the woods', 'good at walking'], a: 0 },
-      { q: 'What showed Harriet the way at night?', c: ['a train light', 'a big map', 'the North Star', 'a white bird'], a: 2 },
+      { q: 'What does ‘free’ mean in this story?', c: ['lost in the woods', 'very tired', 'not owned by anyone', 'good at walking'], a: 2 },
+      { q: 'What showed Harriet the way at night?', c: ['the North Star', 'a big map', 'a train light', 'a white bird'], a: 0 },
     ],
     lines: [
       ['해설', 'Some people walked in the dark woods at night.'],
@@ -698,8 +698,8 @@ export default {
       'What can you do when a friend is hurt?',
     ],
     quiz: [
-      { q: 'What does ‘enemies’ mean?', c: ['people in one family', 'people who help the sick', 'people who write books', 'people who fight each other'], a: 3 },
-      { q: 'What did Dunant do after he went home?', c: ['He built a church.', 'He wrote a book.', 'He became a soldier.', 'He opened a bakery.'], a: 1 },
+      { q: 'What does ‘enemies’ mean?', c: ['people in one family', 'people who help the sick', 'people who fight each other', 'people who write books'], a: 2 },
+      { q: 'What did Dunant do after he went home?', c: ['He built a church.', 'He became a soldier.', 'He wrote a book.', 'He opened a bakery.'], a: 2 },
     ],
     lines: [
       ['해설', 'In 1895, a reporter came to a small Swiss village.'],
@@ -737,8 +737,8 @@ export default {
       'What gift would you send to another country?',
     ],
     quiz: [
-      { q: 'What does ‘thin’ mean?', c: ['not clean', 'not old', 'not thick', 'not cold'], a: 2 },
-      { q: 'What did the statue need in New York?', c: ['a base to stand on', 'a new torch', 'a green coat', 'a bigger ship'], a: 0 },
+      { q: 'What does ‘thin’ mean?', c: ['not clean', 'not thick', 'not old', 'not cold'], a: 1 },
+      { q: 'What did the statue need in New York?', c: ['a new torch', 'a base to stand on', 'a green coat', 'a bigger ship'], a: 1 },
     ],
     lines: [
       ['해설', 'A very tall lady stands in New York Harbor.'],

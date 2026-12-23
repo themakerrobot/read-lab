@@ -10,8 +10,8 @@ export default {
       'How should we feel today when a very rich person pays for art?',
     ],
     quiz: [
-      { q: 'What does ‘rival’ mean?', c: ['a teacher', 'a competitor', 'a close relative', 'a customer'], a: 1 },
-      { q: 'What happened in 1494?', c: ['The Medici opened their first bank.', 'Cosimo returned from exile.', 'The Pazzi family ruled the city.', 'The Medici were driven out of Florence.'], a: 3 },
+      { q: 'What does ‘rival’ mean?', c: ['a teacher', 'a close relative', 'a competitor', 'a customer'], a: 2 },
+      { q: 'What happened in 1494?', c: ['The Medici opened their first bank.', 'The Medici were driven out of Florence.', 'The Pazzi family ruled the city.', 'Cosimo returned from exile.'], a: 1 },
     ],
     lines: [
       ['해설', 'It is the spring of 1478. A new apprentice carries heavy account books in the Medici bank in Florence.'],
@@ -50,7 +50,7 @@ export default {
       'How is the way ideas spread today similar to or different from Luther’s time?',
     ],
     quiz: [
-      { q: 'What does ‘spread’ mean in this story?', c: ['became hard to read', 'was locked away', 'reached more and more people', 'lost its meaning'], a: 2 },
+      { q: 'What does ‘spread’ mean in this story?', c: ['became hard to read', 'reached more and more people', 'was locked away', 'lost its meaning'], a: 1 },
       { q: 'What is uncertain, according to the story?', c: ['whether Luther nailed the theses to the door', 'whether Luther wrote the theses', 'whether Luther translated the New Testament', 'whether Luther went to Worms'], a: 0 },
     ],
     lines: [
@@ -90,7 +90,7 @@ export default {
       'If only the winners’ records remain, how can we get closer to the truth?',
     ],
     quiz: [
-      { q: 'What does ‘allies’ mean in this story?', c: ['people who fight on the same side', 'people who sell food', 'people who write books', 'people who rule alone'], a: 0 },
+      { q: 'What does ‘allies’ mean in this story?', c: ['people who write books', 'people who sell food', 'people who fight on the same side', 'people who rule alone'], a: 2 },
       { q: 'What disease struck the city in 1520?', c: ['malaria', 'the plague', 'smallpox', 'cholera'], a: 2 },
     ],
     lines: [
@@ -131,7 +131,7 @@ export default {
       'What can we learn from the fact that some records still cannot be read?',
     ],
     quiz: [
-      { q: 'What does ‘ransom’ mean?', c: ['a road in the mountains', 'a gift for a wedding', 'a message sent by runners', 'money paid to free a prisoner'], a: 3 },
+      { q: 'What does ‘ransom’ mean?', c: ['money paid to free a prisoner', 'a gift for a wedding', 'a message sent by runners', 'a road in the mountains'], a: 0 },
       { q: 'What did the Inca use quipus for?', c: ['making clothes', 'recording information', 'crossing valleys', 'catching animals'], a: 1 },
     ],
     lines: [
@@ -172,8 +172,8 @@ export default {
       'Which foods that I ate today first came from a faraway continent?',
     ],
     quiz: [
-      { q: 'What does ‘immunity’ mean?', c: ['a long trip by sea', 'the body’s protection against a disease', 'a law about farming', 'a large field of sugar'], a: 1 },
-      { q: 'Who named this event the Columbian Exchange?', c: ['a historian named Alfred Crosby', 'Christopher Columbus himself', 'a Korean envoy', 'the farmers of the Andes'], a: 0 },
+      { q: 'What does ‘immunity’ mean?', c: ['the body’s protection against a disease', 'a long trip by sea', 'a law about farming', 'a large field of sugar'], a: 0 },
+      { q: 'Who named this event the Columbian Exchange?', c: ['Christopher Columbus himself', 'a historian named Alfred Crosby', 'a Korean envoy', 'the farmers of the Andes'], a: 1 },
     ],
     lines: [
       ['해설', 'Late at night, a small meeting begins on a kitchen table. Of course, it is an imaginary one.'],
@@ -212,8 +212,8 @@ export default {
       'Whose unseen work is behind the things I use every day?',
     ],
     quiz: [
-      { q: 'What does ‘shortage’ mean?', c: ['not having enough of something', 'a long journey by ship', 'a heavy metal box', 'a tax on foreigners'], a: 0 },
-      { q: 'Which two places did the Pacific silver ships connect?', c: ['Potosí and Madrid', 'Lisbon and Japan', 'Fujian and London', 'Acapulco and Manila'], a: 3 },
+      { q: 'What does ‘shortage’ mean?', c: ['a heavy metal box', 'a long journey by ship', 'not having enough of something', 'a tax on foreigners'], a: 2 },
+      { q: 'Which two places did the Pacific silver ships connect?', c: ['Acapulco and Manila', 'Lisbon and Japan', 'Fujian and London', 'Potosí and Madrid'], a: 0 },
     ],
     lines: [
       ['해설', 'I am a silver coin, old and worn at the edges. Today, let me tell my story.'],
@@ -252,11 +252,11 @@ export default {
       'What do people of different religions and languages need in order to live in one country?',
     ],
     quiz: [
-      { q: 'What does ‘retreat’ mean in this story?', c: ['to build a tall dome', 'to change one’s name', 'to move back from a battle', 'to write new laws'], a: 2 },
-      { q: 'Who designed the Süleymaniye Mosque?', c: ['Suleiman', 'Sinan', 'the old soldier', 'the king of Hungary'], a: 1 },
+      { q: 'What does ‘retreat’ mean in this story?', c: ['to build a tall dome', 'to change one’s name', 'to write new laws', 'to move back from a battle'], a: 3 },
+      { q: 'Who designed the Süleymaniye Mosque?', c: ['Suleiman', 'the king of Hungary', 'the old soldier', 'Sinan'], a: 3 },
     ],
     lines: [
-      ['해설', 'Istanbul, in the 1550s. Hammers ring on a hill all day. These two workers are imagined.'],
+      ['해설', 'Istanbul, in the 1550s. Hammers ring on a hill all day. The two workers and all the talk here are imagined.'],
       ['견습석공', 'Grandfather, this mosque will touch the sky!'],
       ['늙은병사', 'Master Sinan is building it, so I believe it. It will carry the name of Sultan Suleiman.'],
       ['견습석공', 'Is it true that you were a soldier before you carried stones?'],
@@ -270,8 +270,8 @@ export default {
       ['늙은병사', 'In 1526 the king of Hungary was defeated at Mohács. Many people never came home.'],
       ['견습석공', 'And after that, Vienna?'],
       ['늙은병사', 'That was in 1529. Heavy rain slowed our big guns, winter was near, and we had to retreat.'],
-      ['해설', 'Europeans called him Suleiman the Magnificent. His own people used another name, Kanuni.'],
-      ['늙은병사', 'It means the lawgiver. He put the laws in order, so taxes and punishments followed clear rules.'],
+      ['해설', 'Europeans called him Suleiman the Magnificent. Later, the Ottomans gave him another name, Kanuni, the lawgiver.'],
+      ['늙은병사', 'He put the laws in order, so taxes and punishments followed clear rules.'],
       ['해설', 'Just then, the architect Sinan walked over with his plans.'],
       ['시난', 'You two talk a lot! I also came from a Christian village, and I learned building in the army.'],
       ['시난', 'Look around. Muslims and Christians work here together. A stone does not ask where you were born.'],
@@ -292,11 +292,11 @@ export default {
       'What rules should we keep when we debate with someone who strongly disagrees with us?',
     ],
     quiz: [
-      { q: 'What does ‘restored’ mean in this story?', c: ['made smaller', 'wrote down', 'forgot about', 'brought back'], a: 3 },
-      { q: 'Why did Akbar listen to books every day?', c: ['He wanted to become a singer.', 'His library had only one book.', 'He is said to have been unable to read.', 'He was too busy to sleep.'], a: 2 },
+      { q: 'What does ‘restored’ mean in this story?', c: ['made smaller', 'wrote down', 'brought back', 'forgot about'], a: 2 },
+      { q: 'Why did Akbar listen to books every day?', c: ['He wanted to become a singer.', 'His library had only one book.', 'He was too busy to sleep.', 'He is said to have been unable to read.'], a: 3 },
     ],
     lines: [
-      ['해설', 'I read books aloud to the emperor. No record gives my name, so you may think of me as imagined.'],
+      ['해설', 'I read books aloud to the emperor. No record gives my name. I am imagined, and so is this talk.'],
       ['낭독시종', 'Your Majesty, we stopped here yesterday. This is your mark.'],
       ['아크바르', 'Good. Start from there. I am happy to hear old books again, too.'],
       ['해설', 'Akbar, the Mughal emperor of India, is said to have been unable to read.'],
@@ -332,7 +332,7 @@ export default {
       'If a long peace comes with less freedom, how should we judge it?',
     ],
     quiz: [
-      { q: 'What does ‘procession’ mean?', c: ['a small inn by the road', 'a long line of people moving together', 'a strict family rule', 'a book of numbers'], a: 1 },
+      { q: 'What does ‘procession’ mean?', c: ['a long line of people moving together', 'a small inn by the road', 'a strict family rule', 'a book of numbers'], a: 0 },
       { q: 'Where did the lord’s wife and heir have to stay?', c: ['in Nagasaki', 'at the roadside inn', 'in Korea', 'in Edo'], a: 3 },
     ],
     lines: [
@@ -372,8 +372,8 @@ export default {
       'If I named the exhibition, would I keep the words Golden Age or change them?',
     ],
     quiz: [
-      { q: 'What does ‘invested’ mean?', c: ['put money into a business', 'painted a large picture', 'closed a city gate', 'prayed in secret'], a: 0 },
-      { q: 'Who ordered Rembrandt’s The Night Watch?', c: ['the king of Spain', 'the pope', 'a citizens’ militia', 'the East India Company'], a: 2 },
+      { q: 'What does ‘invested’ mean?', c: ['closed a city gate', 'painted a large picture', 'put money into a business', 'prayed in secret'], a: 2 },
+      { q: 'Who ordered Rembrandt’s The Night Watch?', c: ['the king of Spain', 'a citizens’ militia', 'the pope', 'the East India Company'], a: 1 },
     ],
     lines: [
       ['해설', 'In a museum, two people have argued for an hour about the title of a new exhibition.'],
@@ -413,8 +413,8 @@ export default {
       'What should I check when everyone says the price of something will keep rising?',
     ],
     quiz: [
-      { q: 'What does ‘bankrupt’ mean?', c: ['famous for flowers', 'sure to win in court', 'unable to pay one’s debts', 'new to a country'], a: 2 },
-      { q: 'What did Anne Goldgar find in the old documents?', c: ['Every family in the country lost its house.', 'Tulip prices never fell.', 'The government sold all the bulbs.', 'About 350 people took part in the expensive trade.'], a: 3 },
+      { q: 'What does ‘bankrupt’ mean?', c: ['famous for flowers', 'sure to win in court', 'new to a country', 'unable to pay one’s debts'], a: 3 },
+      { q: 'What did Anne Goldgar find in the old documents?', c: ['Every family in the country lost its house.', 'Tulip prices never fell.', 'She could identify only about 350 people in the trade.', 'The government sold all the bulbs.'], a: 2 },
     ],
     lines: [
       ['해설', 'At a high school mock trial, a flowerpot sits in the defendant’s seat. Its name is Tulip.'],
@@ -432,7 +432,7 @@ export default {
       ['변호인', 'Objection. There is no evidence for that last sentence.'],
       ['변호인', 'That story became famous through a book by Charles Mackay in 1841.'],
       ['변호인', 'Many of its old sources were satires, written to make fun of the traders.'],
-      ['변호인', 'The historian Anne Goldgar searched the documents. About 350 people took part in the expensive trade.'],
+      ['변호인', 'The historian Anne Goldgar searched the documents. She could identify only about 350 people in the trade.'],
       ['변호인', 'Most were well-off merchants and craftsmen. She found no one who went bankrupt because of tulips.'],
       ['검사', 'But people did fight over broken contracts and unpaid money. Do you deny that?'],
       ['변호인', 'No. Trust was damaged. But the economy did not collapse, and the country stayed rich.'],
@@ -453,8 +453,8 @@ export default {
       'What must people who do not trust each other agree on first?',
     ],
     quiz: [
-      { q: 'What does ‘treaty’ mean?', c: ['a bag for letters', 'a prayer for rain', 'a list of soldiers', 'a written agreement between states'], a: 3 },
-      { q: 'Why did Catholic France join hands with Protestant Sweden?', c: ['to stop the Habsburgs from becoming too strong', 'to win back the city of Prague', 'to spread the Protestant faith', 'to help the farmers plant seeds'], a: 0 },
+      { q: 'What does ‘treaty’ mean?', c: ['a bag for carrying letters between cities', 'a prayer asking for rain', 'a written agreement between states', 'a list of the soldiers in an army'], a: 2 },
+      { q: 'Why did Catholic France join hands with Protestant Sweden?', c: ['to win back the city of Prague', 'to stop the Habsburgs from becoming too strong', 'to spread the Protestant faith', 'to help the farmers plant seeds'], a: 1 },
     ],
     lines: [
       ['해설', 'It is the autumn of 1648, on a muddy road in western Germany. A courier stops at a lonely farm.'],
@@ -494,8 +494,8 @@ export default {
       'Why do rulers sometimes try to control people’s hair or clothes?',
     ],
     quiz: [
-      { q: 'What does ‘drought’ mean?', c: ['a sudden attack', 'a long time without rain', 'a very strict law', 'a heavy tax on salt'], a: 1 },
-      { q: 'Who opened Shanhai Pass to the Qing army?', c: ['the rebel Li Zicheng', 'the last Ming emperor', 'General Wu Sangui', 'the younger brother'], a: 2 },
+      { q: 'What does ‘drought’ mean?', c: ['a long time without rain', 'a sudden attack', 'a very strict law', 'a heavy tax on salt'], a: 0 },
+      { q: 'Who opened Shanhai Pass to the Qing army?', c: ['the rebel Li Zicheng', 'the last Ming emperor', 'the younger brother', 'General Wu Sangui'], a: 3 },
     ],
     lines: [
       ['해설', 'Imagine letters between two brothers in 1644. One lived in Beijing, the other south of the Yangzi River.'],
@@ -534,7 +534,7 @@ export default {
       'What can happen when a splendid court and the lives of the people are far apart?',
     ],
     quiz: [
-      { q: 'What does ‘debt’ mean?', c: ['money that must be paid back', 'a room full of mirrors', 'a royal ceremony', 'a promise to be silent'], a: 0 },
+      { q: 'What does ‘debt’ mean?', c: ['a promise to be silent', 'a room full of mirrors', 'a royal ceremony', 'money that must be paid back'], a: 3 },
       { q: 'Why did Louis want the nobles near him at Versailles?', c: ['so they could learn to cook', 'so they could not easily plan a revolt', 'so they could pay for his candles', 'so they could build new factories'], a: 1 },
     ],
     lines: [
@@ -575,7 +575,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘consent’ mean?', c: ['a secret letter', 'a large fleet', 'a public speech', 'agreement or permission'], a: 3 },
-      { q: 'Who was left out of the Toleration Act of 1689?', c: ['Protestant minorities', 'members of Parliament', 'Catholics', 'the new king and queen'], a: 2 },
+      { q: 'Who was left out of the Toleration Act of 1689?', c: ['Catholics', 'members of Parliament', 'Protestant minorities', 'the new king and queen'], a: 0 },
     ],
     lines: [
       ['해설', 'In history class, one question is on the board. Was the Glorious Revolution really glorious?'],
@@ -614,8 +614,8 @@ export default {
       'Why should we remember an injustice that happened long ago?',
     ],
     quiz: [
-      { q: 'What does ‘resisted’ mean?', c: ['agreed with something', 'forgot something', 'fought against something', 'paid for something'], a: 2 },
-      { q: 'When did Britain ban the slave trade?', c: ['in 1807', 'in 1789', 'in 1804', 'in 1888'], a: 0 },
+      { q: 'What does ‘resisted’ mean?', c: ['fought against something', 'forgot something', 'agreed with something', 'paid for something'], a: 0 },
+      { q: 'When did Britain ban the slave trade?', c: ['in 1804', 'in 1789', 'in 1807', 'in 1888'], a: 2 },
     ],
     lines: [
       ['해설', 'In the old records room of a library, a student stops in front of a drawing of a ship.'],
@@ -659,7 +659,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘rumors’ mean?', c: ['drinks made from beans', 'stories that may not be true', 'laws made by a king', 'ships that carry sugar'], a: 1 },
-      { q: 'How much did a customer pay to enter and drink coffee?', c: ['one gold coin', 'ten pounds', 'nothing at all', 'one penny'], a: 3 },
+      { q: 'How much did a customer pay to enter and drink coffee?', c: ['one gold coin', 'ten pounds', 'one penny', 'nothing at all'], a: 2 },
     ],
     lines: [
       ['해설', 'January 1676, in a London coffeehouse. Steam, smoke, and voices fill the room.'],
@@ -700,12 +700,12 @@ export default {
       'Is it right to force people to change if the change may be good?',
     ],
     quiz: [
-      { q: 'What does ‘token’ mean in this story?', c: ['a small piece that proves payment', 'a wooden warship', 'a pair of scissors', 'a letter from abroad'], a: 0 },
+      { q: 'What does ‘token’ mean in this story?', c: ['a letter from abroad', 'a wooden warship', 'a pair of scissors', 'a small piece that proves payment'], a: 3 },
       { q: 'What city did Peter begin building in 1703?', c: ['Moscow', 'Saint Petersburg', 'Amsterdam', 'Poltava'], a: 1 },
     ],
     lines: [
       ['해설', 'Autumn 1698, in a noble house in Moscow. A father holds his beard with shaking hands.'],
-      ['해설', 'This father and son are invented, but what happened to Russian beards that year is true.'],
+      ['해설', 'This father, this son, and their talks are invented, but what happened to Russian beards that year is true.'],
       ['아버지', 'The tsar took the scissors himself! He cut off the nobles’ beards right there.'],
       ['아들', 'It will grow again, Father. In Europe, men shave.'],
       ['아버지', 'Foolish boy. A beard is part of the face God gave us.'],
@@ -742,8 +742,8 @@ export default {
       'If a disaster happened in my town, what should we record for the next generation?',
     ],
     quiz: [
-      { q: 'What does ‘aftershocks’ mean?', c: ['waves from the sea', 'fires in a church', 'frames inside a wall', 'smaller earthquakes after a big one'], a: 3 },
-      { q: 'Why were wooden frames put inside the new walls?', c: ['to help buildings move without breaking', 'to make the houses look taller', 'to keep the rooms warm', 'to hide the damage'], a: 0 },
+      { q: 'What does ‘aftershocks’ mean?', c: ['smaller earthquakes after a big one', 'fires in a church', 'frames inside a wall', 'waves from the sea'], a: 0 },
+      { q: 'Why were wooden frames put inside the new walls?', c: ['to make the houses look taller', 'to help buildings move without breaking', 'to keep the rooms warm', 'to hide the damage'], a: 1 },
     ],
     lines: [
       ['해설', 'In a small country church in Portugal, an old priest and his young assistant look at a paper.'],
@@ -753,15 +753,15 @@ export default {
       ['조수', 'First, how long did the ground shake?'],
       ['신부', 'It was November 1, 1755, All Saints’ Day. The churches were full, and candles were burning.'],
       ['신부', 'I was visiting my brother in Lisbon. The earth groaned, and the pillars began to move.'],
-      ['조수', 'Second, what happened to the sea?'],
+      ['조수', 'Next, what happened to the sea?'],
       ['신부', 'People ran to the river to escape the falling buildings. The water went out, then came back like a wall.'],
       ['해설', 'About an hour after the earthquake, a huge tsunami struck the city.'],
-      ['조수', 'Third, was there a fire?'],
+      ['조수', 'It also asks, was there a fire?'],
       ['신부', 'Yes. It burned for days. Libraries and palaces were lost.'],
       ['해설', 'Tens of thousands of people are thought to have died, but no one knows the exact number.'],
       ['조수', 'People say God was punishing us. Should I write that, too?'],
       ['신부', 'Does the paper ask that?'],
-      ['조수', 'No. It asks about aftershocks, cracks in the ground, and strange behavior in animals.'],
+      ['조수', 'No. It asks about aftershocks, cracks in the ground, and changes in springs and rivers.'],
       ['해설', 'The paper did not ask who was being punished. It asked what had happened.'],
       ['신부', 'People died while they were praying. I cannot call that a punishment.'],
       ['신부', 'Write what we saw. Where we do not know, write that we do not know.'],
@@ -785,8 +785,8 @@ export default {
       'When people resist an unfair law, which lines should they not cross?',
     ],
     quiz: [
-      { q: 'What does ‘property’ mean in this story?', c: ['a speech in Parliament', 'a kind of cheap tea', 'things that someone owns', 'a group of soldiers'], a: 2 },
-      { q: 'How did other colonies react when Boston’s port was closed?', c: ['They stopped talking to Boston.', 'They sent food to Boston.', 'They paid for the tea at once.', 'They asked for more British soldiers.'], a: 1 },
+      { q: 'What does ‘property’ mean in this story?', c: ['a speech in Parliament', 'a kind of cheap tea', 'a group of soldiers', 'things that someone owns'], a: 3 },
+      { q: 'How did other colonies react when Boston’s port was closed?', c: ['They sent food to Boston.', 'They stopped talking to Boston.', 'They paid for the tea at once.', 'They asked for more British soldiers.'], a: 0 },
     ],
     lines: [
       ['해설', 'We ask three people about the night of December 16, 1773, in Boston. These witnesses are imagined.'],
@@ -794,7 +794,7 @@ export default {
       ['견습공', 'I covered my face with coal dust. Many men dressed like Mohawks to hide who they were.'],
       ['견습공', 'Thousands met in the hall. Then we heard the governor would not let the tea ships leave.'],
       ['견습공', 'We climbed onto three ships and broke the chests open. Splash! The harbor turned into tea.'],
-      ['해설', 'They threw 342 chests of tea into the water, but they tried not to damage anything else.'],
+      ['해설', 'They threw 342 chests of tea, by the usual count, into the water. They tried not to damage anything else.'],
       ['견습공', 'One man put tea in his pockets, and he was punished. We were not thieves.'],
       ['해설', 'The second witness is a tea merchant.'],
       ['차상인', 'Many people think tea had become more expensive. In fact, it had become cheaper.'],

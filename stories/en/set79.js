@@ -10,7 +10,7 @@ export default {
       'Did a friend ever feel sad because of you?',
     ],
     quiz: [
-      { q: 'What does ‘forgot’ mean?', c: ['did not remember', 'ate quickly', 'ran away', 'sang loudly'], a: 0 },
+      { q: 'What does ‘forgot’ mean?', c: ['sang loudly', 'ate quickly', 'ran away', 'did not remember'], a: 3 },
       { q: 'What did the goblin put in the field first?', c: ['rice', 'jelly', 'money', 'stones'], a: 3 },
     ],
     lines: [
@@ -47,8 +47,8 @@ export default {
       'Did you ever help a friend who made a mistake?',
     ],
     quiz: [
-      { q: 'What is a ‘roof’?', c: ['a big door', 'the top of a house', 'a kind of soup', 'a small garden'], a: 1 },
-      { q: 'Why did the groom ask about pumpkins?', c: ['He was hungry.', 'He wanted to sell them.', 'He wanted to help his bride.', 'His mother asked for one.'], a: 2 },
+      { q: 'What is a ‘roof’?', c: ['the top of a house', 'a big door', 'a kind of soup', 'a small garden'], a: 0 },
+      { q: 'Why did the groom ask about pumpkins?', c: ['He wanted to help his bride.', 'He wanted to sell them.', 'He was hungry.', 'His mother asked for one.'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, some boys got married very young.'],
@@ -84,7 +84,7 @@ export default {
       'How do you share food with your friends?',
     ],
     quiz: [
-      { q: 'What does ‘share’ mean?', c: ['eat alone', 'throw away', 'give some to others', 'hide in a hole'], a: 2 },
+      { q: 'What does ‘share’ mean?', c: ['eat alone', 'throw away', 'hide in a hole', 'give some to others'], a: 3 },
       { q: 'Why could the crab not get the cake at first?', c: ['The monkey was up in a tree.', 'The cake was too hot.', 'The crab was asleep.', 'The cake fell in the sea.'], a: 0 },
     ],
     lines: [
@@ -122,7 +122,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘wet’ mean?', c: ['very tired', 'full of water', 'very fast', 'dark brown'], a: 1 },
-      { q: 'What grew into a big tree?', c: ['a flower', 'a seed', 'a stone', 'a walking stick'], a: 3 },
+      { q: 'What grew into a big tree?', c: ['a flower', 'a seed', 'a walking stick', 'a stone'], a: 2 },
     ],
     lines: [
       ['해설', 'There is a town called Osu in Imsil, Korea.'],
@@ -157,8 +157,8 @@ export default {
       'What did you practice again and again?',
     ],
     quiz: [
-      { q: 'What does ‘practice’ mean?', c: ['do it again and again', 'stop doing it', 'tell a story', 'look for food'], a: 0 },
-      { q: 'Who was inside the tiger?', c: ['his mother', 'the old woman', 'his father and a girl', 'a little tiger'], a: 2 },
+      { q: 'What does ‘practice’ mean?', c: ['tell a story', 'stop doing it', 'do it again and again', 'look for food'], a: 2 },
+      { q: 'Who was inside the tiger?', c: ['his father and a girl', 'the old woman', 'his mother', 'a little tiger'], a: 0 },
     ],
     lines: [
       ['해설', 'A great hunter lived near Mount Kumgang.'],
@@ -183,7 +183,7 @@ export default {
       ['아들', 'Father! I am your son!'],
       ['해설', 'They all walked out into the light.'],
       ['어머니', 'My husband! My son! You are home!'],
-      ['해설', 'He never gave up. That was his great power.'],
+      ['해설', 'People tell different endings, but the son never gives up.'],
     ],
   },
   'kr5-uturi': {
@@ -232,8 +232,8 @@ export default {
       'Did you ever help someone who was hungry or sad?',
     ],
     quiz: [
-      { q: 'What does ‘hungry’ mean?', c: ['wanting to sleep', 'wanting to play', 'wanting to run', 'wanting to eat'], a: 3 },
-      { q: 'What do the white spots on the flower look like?', c: ['grains of rice', 'drops of rain', 'little stars', 'white birds'], a: 0 },
+      { q: 'What does ‘hungry’ mean?', c: ['wanting to eat', 'wanting to play', 'wanting to run', 'wanting to sleep'], a: 0 },
+      { q: 'What do the white spots on the flower look like?', c: ['drops of rain', 'grains of rice', 'little stars', 'white birds'], a: 1 },
     ],
     lines: [
       ['해설', 'A girl and her mom walked in the mountains.'],
@@ -269,8 +269,8 @@ export default {
       'What do you want to say to your grandparents today?',
     ],
     quiz: [
-      { q: 'What does ‘weak’ mean?', c: ['not strong', 'not cold', 'not old', 'not kind'], a: 0 },
-      { q: 'Why did the youngest girl not see her grandmother?', c: ['She was angry.', 'She moved away.', 'She could not hear her.', 'She was asleep.'], a: 2 },
+      { q: 'What does ‘weak’ mean?', c: ['not old', 'not cold', 'not strong', 'not kind'], a: 2 },
+      { q: 'Why did the youngest girl not see her grandmother?', c: ['She could not hear her.', 'She moved away.', 'She was angry.', 'She was asleep.'], a: 0 },
     ],
     lines: [
       ['해설', 'In spring, a small flower bends its head. Why?'],
@@ -306,7 +306,7 @@ export default {
       'Were you ever sad because of a mistake?',
     ],
     quiz: [
-      { q: 'What does ‘hundred’ mean?', c: ['ten', 'fifty', 'one thousand', 'ten times ten'], a: 3 },
+      { q: 'What does ‘hundred’ mean?', c: ['ten', 'fifty', 'ten times ten', 'one thousand'], a: 2 },
       { q: 'What did a white flag mean?', c: ['The hero won.', 'The hero was lost.', 'The sea was rough.', 'The monster was near.'], a: 0 },
     ],
     lines: [
@@ -343,7 +343,7 @@ export default {
       'What new thing surprised you?',
     ],
     quiz: [
-      { q: 'What does ‘round’ mean?', c: ['shaped like a box', 'shaped like a ball', 'very long', 'very small'], a: 1 },
+      { q: 'What does ‘round’ mean?', c: ['shaped like a box', 'very small', 'very long', 'shaped like a circle'], a: 3 },
       { q: 'Who did the judge see in the mirror?', c: ['the wife', 'a soldier', 'the little kid', 'himself'], a: 3 },
     ],
     lines: [
@@ -380,8 +380,8 @@ export default {
       'Did you ever blame someone for a mistake?',
     ],
     quiz: [
-      { q: 'What does ‘dark’ mean?', c: ['with no light', 'with no water', 'with no people', 'with no sound'], a: 0 },
-      { q: 'Why did the mountains stop?', c: ['It rained hard.', 'They were tired.', 'A woman saw them.', 'The babies cried.'], a: 2 },
+      { q: 'What does ‘dark’ mean?', c: ['with no water', 'with no light', 'with no people', 'with no sound'], a: 1 },
+      { q: 'Why did the mountains stop?', c: ['It rained hard.', 'They were tired.', 'The babies cried.', 'A woman saw them.'], a: 3 },
     ],
     lines: [
       ['해설', 'In Jinan, two tall rocks stand side by side.'],
@@ -455,8 +455,8 @@ export default {
       'What sound makes you feel calm?',
     ],
     quiz: [
-      { q: 'What is a ‘legend’?', c: ['a big bell', 'a kind of metal', 'a museum room', 'a very old story'], a: 3 },
-      { q: 'What did scientists find out?', c: ['There was no sign of a child.', 'The bell was made of gold.', 'The bell was new.', 'The bell had no sound.'], a: 0 },
+      { q: 'What is a ‘legend’?', c: ['a big bell', 'a very old story', 'a museum room', 'a kind of metal'], a: 1 },
+      { q: 'What did scientists find out?', c: ['The bell had no sound.', 'The bell was made of gold.', 'The bell was new.', 'There was no sign of a child.'], a: 3 },
     ],
     lines: [
       ['해설', 'Minjun went to a museum in Gyeongju with his mom.'],
@@ -493,7 +493,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘followed’ mean?', c: ['cut into pieces', 'went after', 'threw away', 'washed well'], a: 1 },
-      { q: 'What color were the visitor’s clothes?', c: ['white', 'green', 'yellow', 'purple'], a: 3 },
+      { q: 'What color were the visitor’s clothes?', c: ['white', 'green', 'purple', 'yellow'], a: 2 },
     ],
     lines: [
       ['해설', 'Over a thousand years ago, a rich man had a daughter.'],
@@ -528,8 +528,8 @@ export default {
       'Do you remember a very windy day?',
     ],
     quiz: [
-      { q: 'What does ‘empty’ mean?', c: ['very heavy', 'very pretty', 'with nothing inside', 'with many colors'], a: 2 },
-      { q: 'What does Yeongdeung do for the sea?', c: ['She plants seeds.', 'She cleans the sand.', 'She builds boats.', 'She catches fish.'], a: 0 },
+      { q: 'What does ‘empty’ mean?', c: ['with nothing inside', 'very pretty', 'very heavy', 'with many colors'], a: 0 },
+      { q: 'What does Yeongdeung do for the sea?', c: ['She builds boats.', 'She cleans the sand.', 'She plants seeds.', 'She catches fish.'], a: 2 },
     ],
     lines: [
       ['해설', 'Whoosh! A cold wind blows on Jeju Island.'],
@@ -565,8 +565,8 @@ export default {
       'What do you know about the day you were born?',
     ],
     quiz: [
-      { q: 'What does ‘contest’ mean?', c: ['a quiet song', 'a new baby', 'a game to find a winner', 'a kind of flower'], a: 2 },
-      { q: 'How did the Kind Maiden win?', c: ['Her flowers grew well.', 'She ran fast.', 'She sang a song.', 'She found gold.'], a: 0 },
+      { q: 'What does ‘contest’ mean?', c: ['a quiet song', 'a new baby', 'a kind of flower', 'a game to find a winner'], a: 3 },
+      { q: 'How did the Kind Maiden win?', c: ['She sang a song.', 'She ran fast.', 'Her flowers grew well.', 'She found gold.'], a: 2 },
     ],
     lines: [
       ['해설', 'Who brings babies? This is an old story from Jeju.'],
@@ -603,8 +603,8 @@ export default {
       'What did you share with others this week?',
     ],
     quiz: [
-      { q: 'What does ‘borrow’ mean?', c: ['take now and give back later', 'keep for a long time', 'buy at a shop', 'throw into the water'], a: 0 },
-      { q: 'What was in the governor’s storeroom?', c: ['a lot of gold', 'many clothes', 'a big fish', 'only some straw'], a: 3 },
+      { q: 'What does ‘borrow’ mean?', c: ['buy at a shop', 'keep for a long time', 'take now and give back later', 'throw into the water'], a: 2 },
+      { q: 'What was in the governor’s storeroom?', c: ['a lot of gold', 'only some straw', 'a big fish', 'many clothes'], a: 1 },
     ],
     lines: [
       ['해설', 'This story comes from Yeongam, in the south of Korea.'],
@@ -641,7 +641,7 @@ export default {
       'What is your animal year?',
     ],
     quiz: [
-      { q: 'What does ‘slow’ mean?', c: ['not big', 'not fast', 'not brave', 'not clean'], a: 1 },
+      { q: 'What does ‘slow’ mean?', c: ['not fast', 'not big', 'not brave', 'not clean'], a: 0 },
       { q: 'Which animal came last of the twelve?', c: ['the rabbit', 'the tiger', 'the horse', 'the pig'], a: 3 },
     ],
     lines: [
@@ -679,8 +679,8 @@ export default {
       'Did you ever say something funny to a mean person?',
     ],
     quiz: [
-      { q: 'What does ‘mean’ tell us about the master?', c: ['He is not kind.', 'He is very tall.', 'He is very sleepy.', 'He is not rich.'], a: 0 },
-      { q: 'What did Makdong hold with his hands in Seoul?', c: ['the horse', 'his hat', 'his nose', 'a bowl'], a: 2 },
+      { q: 'What does ‘mean’ tell us about the master?', c: ['He is very tall.', 'He is not kind.', 'He is very sleepy.', 'He is not rich.'], a: 1 },
+      { q: 'What did Makdong hold with his hands in Seoul?', c: ['the horse', 'his hat', 'a bowl', 'his nose'], a: 3 },
     ],
     lines: [
       ['해설', 'A mean master went to Seoul with his servant, Makdong.'],
@@ -718,8 +718,8 @@ export default {
       'Did you ever make up a funny story?',
     ],
     quiz: [
-      { q: 'What is a ‘lie’?', c: ['a true story', 'something that is not true', 'an old letter', 'a big house'], a: 1 },
-      { q: 'What did the young man say about his ox?', c: ['It could fly.', 'It could talk.', 'It was very small.', 'It had giant horns.'], a: 3 },
+      { q: 'What is a ‘lie’?', c: ['a story that is true', 'something that is not true', 'a letter from an old friend', 'a house with many rooms'], a: 1 },
+      { q: 'What did the young man say about his ox?', c: ['It had giant horns.', 'It could talk.', 'It was very small.', 'It could fly.'], a: 0 },
     ],
     lines: [
       ['해설', 'A rich man put a paper on his gate.'],

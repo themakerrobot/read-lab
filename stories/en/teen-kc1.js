@@ -50,8 +50,8 @@ export default {
       'What does it mean for us to remember countries or towns that no longer exist?',
     ],
     quiz: [
-      { q: 'The lady’s father lost his ‘throne.’ What does ‘throne’ stand for here?', c: ['his favorite boat', 'his long poem', 'his power as king', 'his summer house'], a: 2 },
-      { q: 'What happened to the long poem the lady wrote?', c: ['Hong sold it in the market.', 'A whirlwind carried it away.', 'It fell into the river.', 'The maid burned it.'], a: 1 },
+      { q: 'The lady’s father lost his ‘throne.’ What does ‘throne’ stand for here?', c: ['his favorite boat', 'his power as king', 'his long poem', 'his summer house'], a: 1 },
+      { q: 'What happened to the long poem the lady wrote?', c: ['Hong sold it in the market.', 'It fell into the river.', 'A whirlwind carried it away.', 'The maid burned it.'], a: 2 },
     ],
     lines: [
       ['해설', 'It was the time of the full autumn moon. Hong, a young merchant, came to Pyongyang to sell cloth.'],
@@ -91,8 +91,8 @@ export default {
       'Why can a ruler who uses fear not keep people’s loyalty for long?',
     ],
     quiz: [
-      { q: 'The king asked if a Buddha would take ‘bribes’ from sinners. What are bribes?', c: ['songs for the dead', 'prayers at night', 'old holy books', 'gifts given to buy favor'], a: 3 },
-      { q: 'Why did the king want to give Bak his throne?', c: ['Bak was honest and never bent his will.', 'Bak had won a great battle.', 'Bak was the king’s lost son.', 'Bak had offered much gold.'], a: 0 },
+      { q: 'The king asked if a Buddha would take ‘bribes’ from sinners. What are bribes?', c: ['gifts given to buy favor', 'prayers at night', 'old holy books', 'songs for the dead'], a: 0 },
+      { q: 'Why did the king want to give Bak his throne?', c: ['Bak was the king’s lost son.', 'Bak had won a great battle.', 'Bak was honest and never bent his will.', 'Bak had offered much gold.'], a: 2 },
     ],
     lines: [
       ['해설', 'In the city of Gyeongju lived a scholar named Bak. He was wise, but he always failed the state exam.'],
@@ -132,10 +132,10 @@ export default {
     ],
     quiz: [
       { q: 'The merchant refused the ‘ransom.’ What does ‘ransom’ mean?', c: ['a letter from home', 'money paid to free someone', 'a place on a ship', 'food for a long trip'], a: 1 },
-      { q: 'How did Choe Cheok know that the young soldier was his son?', c: ['by a song he sang', 'by a ring he wore', 'by a red mark on his back', 'by a letter he carried'], a: 2 },
+      { q: 'How did Choe Cheok know that the young soldier was his son?', c: ['by a red mark on his back', 'by a ring he wore', 'by a song he sang', 'by a letter he carried'], a: 0 },
     ],
     lines: [
-      ['해설', 'A man once visited the writer Jo Wihan in the town of Namwon. That is how the novel explains its beginning.'],
+      ['해설', 'The novel says that its hero once visited the writer Jo Wihan in Namwon. Here we imagine their talk.'],
       ['최척', 'My name is Choe Cheok. Please write down my story so that it will not be forgotten.'],
       ['조위한', 'My ink is ready. Please start from the beginning.'],
       ['최척', 'When I was a young student, a note came through the window. It was a poem from Okyeong.'],
@@ -172,8 +172,8 @@ export default {
       'How are love and responsibility connected?',
     ],
     quiz: [
-      { q: 'Ju was a ‘clerk’ for the army. What did a clerk do?', c: ['cook meals', 'train horses', 'build ships', 'write and keep records'], a: 3 },
-      { q: 'How did Gwon Pil and Ju talk to each other?', c: ['by writing on paper', 'through a singer', 'in the Korean language', 'with a helper’s help'], a: 0 },
+      { q: 'Ju was a ‘clerk’ for the army. What did a clerk do?', c: ['cook meals for the soldiers', 'write and keep records', 'build ships and bridges', 'train horses for battle'], a: 1 },
+      { q: 'How did Gwon Pil and Ju talk to each other?', c: ['through a singer', 'by writing on paper', 'in the Korean language', 'with a helper’s help'], a: 1 },
     ],
     lines: [
       ['해설', 'It was spring, 1593. Rain fell on an inn in Songdo, the old capital of Goryeo.'],
@@ -211,8 +211,8 @@ export default {
       'How is today different from a time when social class decided whom you could love?',
     ],
     quiz: [
-      { q: 'Makdong told Kim to use an ‘excuse’ to visit the house. What is an excuse?', c: ['a present for a host', 'a made-up reason', 'a letter from a king', 'a map of the city'], a: 1 },
-      { q: 'What did Kim do in front of the prince’s house after he passed the exam?', c: ['He sang under the window.', 'He climbed over the wall.', 'He knocked on the gate all night.', 'He pretended to fall off his horse.'], a: 3 },
+      { q: 'Makdong told Kim to use an ‘excuse’ to visit the house. What is an excuse?', c: ['a present for a host', 'a map of the city', 'a letter from a king', 'a made-up reason'], a: 3 },
+      { q: 'How did Yeongyeong pass her letter to Kim?', c: ['She gave it to Makdong.', 'She hid it in a book.', 'She dropped it when she brought tea.', 'She sent it to the old woman.'], a: 2 },
     ],
     lines: [
       ['해설', 'One spring day, a young scholar named Kim saw a woman going into a small house in Sangsa Alley.'],
@@ -222,24 +222,24 @@ export default {
       ['막동', 'The friend never comes, of course, so you share the food and wine with the old owner.'],
       ['해설', 'Kim did this for several days. At last the old woman laughed.'],
       ['노파', 'I do not think you are waiting for a friend, sir. Tell me the truth.'],
-      ['김생', 'I cannot forget the woman who came here in spring. Who is she?'],
+      ['김생', 'I cannot forget the woman who came here the other day. Who is she?'],
       ['노파', 'She is my niece, Yeongyeong. She serves in the house of Prince Hoesan and cannot go out freely.'],
       ['해설', 'The old woman felt sorry for him. She asked the prince’s wife to let her niece visit on a holiday.'],
       ['영영', 'I remember you too. But my life is not my own, and I must go back before sunset.'],
-      ['영영', 'On the night of the full moon, come to the broken wall. I will leave a small door open.'],
-      ['해설', 'They met under the moon, but when the morning bell rang, they had to part.'],
+      ['영영', 'Come to the palace in secret on the night we choose. I will wait for you.'],
+      ['해설', 'That night he slipped into the palace and met her, but before dawn they had to part.'],
       ['영영', 'We may never meet again. Please do not ruin your health because of me.'],
-      ['해설', 'The old woman died, and no message could pass between them. Three years went by.'],
+      ['해설', 'After that, no message could pass between them. Three years went by.'],
       ['막동', 'Open your books again, Master! If you pass the state exam, every gate will open for you.'],
       ['해설', 'Kim studied hard and won first place. He rode through the streets with flowers on his hat.'],
-      ['해설', 'In front of the prince’s house, he pretended to be drunk and fell off his horse. Servants carried him inside.'],
+      ['해설', 'He remembered the past and went into the prince’s house. He had been drinking, so the lady sent for tea.'],
       ['해설', 'The prince had died three years before. Yeongyeong brought tea and secretly dropped a letter near Kim.'],
-      ['영영', 'I wrote that even if the sky falls, my heart will never change.'],
+      ['영영', 'I wrote that three years have passed, but my heart has not changed.'],
       ['해설', 'Kim held the letter and became ill with longing. His friend Yi came to see him.'],
       ['이정자', 'The prince’s wife is my aunt. I will not let you die like this. I will speak to her.'],
       ['해설', 'After a long silence, the lady let Yeongyeong go to Kim.'],
       ['김생', 'I do not need a high office. I waited three years, and living with her is enough.'],
-      ['해설', 'Many old tales of palace women end in death. This unknown author chose to open the door.'],
+      ['해설', 'Many old tales of palace women end in death. This unknown author opened the door. We imagined some of the words here.'],
     ],
   },
   'kc1-gongchan-ghost': {
@@ -251,7 +251,7 @@ export default {
       'Can destroying a book also destroy its ideas?',
     ],
     quiz: [
-      { q: 'What does ‘possessed’ mean in this story?', c: ['controlled by a spirit', 'very rich', 'asleep for a year', 'sent to prison'], a: 0 },
+      { q: 'What does ‘possessed’ mean in this story?', c: ['sent to prison', 'very rich', 'asleep for a year', 'controlled by a spirit'], a: 3 },
       { q: 'In the land of the dead, what could women who knew how to write do?', c: ['return to life', 'judge the kings', 'hold official jobs', 'burn bad books'], a: 2 },
     ],
     lines: [
@@ -291,8 +291,8 @@ export default {
       'How have people passed on truths that were dangerous to say?',
     ],
     quiz: [
-      { q: 'The five men were ‘loyal’ to the king. What does ‘loyal’ mean?', c: ['jealous of', 'unknown to', 'faithful to', 'afraid of'], a: 2 },
-      { q: 'Who was the king in the dream?', c: ['young King Danjong', 'the author’s father', 'a king of the sea', 'King Sejo'], a: 0 },
+      { q: 'The five men were ‘loyal’ to the king. What does ‘loyal’ mean?', c: ['faithful to', 'unknown to', 'jealous of', 'afraid of'], a: 0 },
+      { q: 'Who was the king in the dream?', c: ['King Sejo', 'the author’s father', 'a king of the sea', 'young King Danjong'], a: 3 },
     ],
     lines: [
       ['해설', 'Won was a poor scholar with a strong sense of justice. He farmed by day and read history by night.'],
@@ -331,8 +331,8 @@ export default {
       'After a great disaster, why must we ask who was responsible?',
     ],
     quiz: [
-      { q: 'What is a ‘witness’?', c: ['a person who leads an army', 'a person who builds temples', 'a person who sells silk', 'a person who saw what happened'], a: 3 },
-      { q: 'Why did the commander’s wife complain?', c: ['Her husband was never punished.', 'Others with the same guilt were promoted.', 'The monk forgot her name.', 'Her house was sold.'], a: 1 },
+      { q: 'What is a ‘witness’?', c: ['a person who saw what happened', 'a person who builds temples', 'a person who sells silk', 'a person who leads an army'], a: 0 },
+      { q: 'Why did the commander’s wife complain?', c: ['Her husband was never punished.', 'The monk forgot her name.', 'Others with the same guilt were promoted.', 'Her house was sold.'], a: 2 },
     ],
     lines: [
       ['해설', 'In early 1637, the army of Qing China took Ganghwa Island. Many people who had fled there died.'],
@@ -356,8 +356,8 @@ export default {
       ['기녀', 'When the country was in danger, how many officials were ready to give their lives?'],
       ['기녀', 'The men who taught us about loyalty ran away, and the women died.'],
       ['해설', 'All the women cried out together, and the whole island seemed to shake.'],
-      ['청허', 'Wait! I will carry your words to the living!'],
-      ['해설', 'The monk woke up. Outside there was only the pale moon and the sound of water.'],
+      ['해설', 'Their cries woke the monk. Outside there was only the pale moon and the sound of water.'],
+      ['청허', 'It was a dream. But I will not forget your words.'],
       ['해설', 'No one knows who wrote this story. It judges women by old ideas of honor, so we should read it with care.'],
       ['해설', 'Still, it let the people who suffered most stand up as witnesses. Each witness was finally heard.'],
     ],
@@ -371,14 +371,14 @@ export default {
       'When one decision affects many lives, what should a leader be most careful about?',
     ],
     quiz: [
-      { q: 'What is a ‘spirit’ in this story?', c: ['the soul of a dead person', 'a strong drink', 'a secret plan', 'a kind of butterfly'], a: 0 },
-      { q: 'Where did the soldiers think General Sin should have fought?', c: ['on the open field', 'at sea', 'at the steep mountain pass', 'inside the palace'], a: 2 },
+      { q: 'What is a ‘spirit’ in this story?', c: ['a kind of butterfly', 'a strong drink', 'a secret plan', 'the soul of a dead person'], a: 3 },
+      { q: 'Where did the soldiers think General Sin should have fought?', c: ['at the steep mountain pass', 'at sea', 'on the open field', 'inside the palace'], a: 0 },
     ],
     lines: [
       ['해설', 'It was the spring of 1600, two years after the war with Japan. A young official was traveling in secret for the king.'],
       ['해설', 'By the Dalcheon River in Chungju, he saw white bones lying in the grass.'],
       ['파담자', 'This is where General Sin Rip’s army fell. The flowers come back, but the men do not.'],
-      ['해설', 'He wrote poems for the dead and went on his way. Later, a butterfly led him through a dream.'],
+      ['해설', 'He wrote poems for the dead. That night, a great butterfly led him through a dream.'],
       ['해설', 'He saw torches. The spirits of many soldiers were weeping together.'],
       ['군사의넋', 'Who will cook for my old parents now?'],
       ['군사의넋', 'Someone living is hiding behind that tree. Come out.'],
@@ -411,11 +411,11 @@ export default {
       'Do family background and money still come between people today?',
     ],
     quiz: [
-      { q: 'What does ‘social class’ mean in this story?', c: ['a lesson about dancing', 'a group of schoolmates', 'a rank people were born into', 'a rule about money'], a: 2 },
+      { q: 'What does ‘social class’ mean in this story?', c: ['a lesson about dancing', 'a group of schoolmates', 'a rule about money', 'a rank people were born into'], a: 3 },
       { q: 'What did Sim fail to do?', c: ['tell his own parents', 'climb the wall', 'read her letter', 'pass the military exam'], a: 0 },
     ],
     lines: [
-      ['해설', 'The writer Yi Ok says that he heard this story at a village school when he was twelve.'],
+      ['해설', 'The writer Yi Ok says that he heard this story at school when he was twelve. We imagine that class here.'],
       ['이옥', 'Teacher, please close the book today and tell us an old story!'],
       ['선생', 'All right. It is about Sim, a friend I once studied with. I saw the end with my own eyes.'],
       ['해설', 'Sim came from a noble family in Seoul. One day he saw a young woman in the street.'],
@@ -436,7 +436,7 @@ export default {
       ['선생', 'One day, while we were reading together, a letter arrived.'],
       ['처녀', 'The spring wind is cold. I hope your studies go well. I am very ill and will not get up again.'],
       ['처녀', 'I am sorry to leave my parents alone. I am sorry that I never met yours.'],
-      ['처녀', 'I am sorry that I never cooked you a meal or made you clothes. Please take care of yourself.'],
+      ['처녀', 'I am sorry that I never served you a meal in your own home. Please take care of yourself.'],
       ['해설', 'Sim cried aloud. She had already died.'],
       ['선생', 'He gave up his books and became a military officer, but he too died young.'],
       ['이옥', 'Why do you tell us such a sad story?'],
@@ -453,8 +453,8 @@ export default {
       'Who is hurt when people pay others to write their homework or papers?',
     ],
     quiz: [
-      { q: 'The examiner made a ‘bet’ with the governor. What is a bet?', c: ['a promise to pay taxes', 'a poem for a guest', 'a visit to a village', 'a game of guessing who is right'], a: 3 },
-      { q: 'Why did the examiner send for Yu?', c: ['to put him in prison', 'to prove that he had been right', 'to buy an essay', 'to give him a job'], a: 1 },
+      { q: 'The examiner made a ‘bet’ with the governor. What is a bet?', c: ['a promise to pay taxes', 'a poem for a guest', 'a game of guessing who is right', 'a visit to a village'], a: 2 },
+      { q: 'Why did the examiner send for Yu?', c: ['to put him in prison', 'to buy an essay', 'to prove that he had been right', 'to give him a job'], a: 2 },
     ],
     lines: [
       ['해설', 'People sell all kinds of things. The man in this story sold other people’s success.'],
@@ -496,8 +496,8 @@ export default {
       'Is a useful friend the same as a friend you want to be with?',
     ],
     quiz: [
-      { q: 'What does a ‘broker’ do?', c: ['helps people buy and sell', 'teaches poor children', 'repairs old bridges', 'guards the city gate'], a: 0 },
-      { q: 'Why did Deokhong say he had no friends?', c: ['He was too rich.', 'He lived far away.', 'He could not make himself cry.', 'He never told lies.'], a: 2 },
+      { q: 'What does a ‘broker’ do?', c: ['teaches poor children', 'helps people buy and sell', 'repairs old bridges', 'guards the city gate'], a: 1 },
+      { q: 'Why did Deokhong say he had no friends?', c: ['He was too rich.', 'He lived far away.', 'He never told lies.', 'He could not make himself cry.'], a: 3 },
     ],
     lines: [
       ['해설', 'In a horse market there is always a broker. He shakes hands, swears loudly, and moves the price up and down.'],
@@ -536,8 +536,8 @@ export default {
       'How would you stay beside a friend who feels very low?',
     ],
     quiz: [
-      { q: 'Jiwon lost his ‘appetite.’ What does ‘appetite’ mean?', c: ['a way home', 'a wish to eat', 'a good memory', 'a favorite flute'], a: 1 },
-      { q: 'Whom did Old Min call locusts seven feet tall?', c: ['farmers in the fields', 'the musicians', 'children at school', 'lazy people who only eat'], a: 3 },
+      { q: 'Jiwon lost his ‘appetite.’ What does ‘appetite’ mean?', c: ['a way home', 'a favorite flute', 'a good memory', 'a wish to eat'], a: 3 },
+      { q: 'Whom did Old Min call locusts seven feet tall?', c: ['farmers in the fields', 'the musicians', 'lazy people who only eat', 'children at school'], a: 2 },
     ],
     lines: [
       ['해설', 'The writer Park Jiwon remembers an old man he met when he was young.'],
@@ -577,8 +577,8 @@ export default {
       'Can we say that we know someone from rumors alone?',
     ],
     quiz: [
-      { q: 'What is a ‘rumor’?', c: ['talk that may not be true', 'a mountain path', 'an old temple bell', 'a pair of shoes'], a: 0 },
-      { q: 'Why did Park reach the hermitage late?', c: ['He lost his shoes.', 'He was afraid of tigers.', 'His friends were late and it rained.', 'The monk gave him a false map.'], a: 2 },
+      { q: 'What is a ‘rumor’?', c: ['a pair of shoes', 'a mountain path', 'an old temple bell', 'talk that may not be true'], a: 3 },
+      { q: 'Why did Park reach the hermitage late?', c: ['He lost his shoes.', 'He was afraid of tigers.', 'The monk gave him a false map.', 'His friends were late and it rained.'], a: 3 },
     ],
     lines: [
       ['해설', 'Around 1763, a young writer in Seoul began a strange search.'],
@@ -619,8 +619,8 @@ export default {
       'What other things give pleasure at first but may harm people later?',
     ],
     quiz: [
-      { q: 'What is a ‘biography’?', c: ['a list of taxes', 'a law about drinking', 'the story of a person’s life', 'a song for a feast'], a: 2 },
-      { q: 'Why did the king finally send Guk Sun away?', c: ['His breath smelled bad.', 'He lost a battle.', 'He stole the crown.', 'He told the truth too often.'], a: 0 },
+      { q: 'What is a ‘biography’?', c: ['the story of a person’s life', 'a law about drinking', 'a list of taxes', 'a song for a feast'], a: 0 },
+      { q: 'Why did the king finally send Guk Sun away?', c: ['He lost a battle.', 'His breath smelled bad.', 'He stole the crown.', 'He told the truth too often.'], a: 1 },
     ],
     lines: [
       ['해설', 'A court historian opens the record of an official named Guk Sun. A strange, sweet smell rises from the pages.'],
@@ -660,8 +660,8 @@ export default {
       'What do a person and a society each need for a second chance?',
     ],
     quiz: [
-      { q: 'Guk Seong wanted to ‘retire.’ What does ‘retire’ mean?', c: ['ask for more money', 'leave your job for good', 'begin a new war', 'write a long poem'], a: 1 },
-      { q: 'What did the enemy’s fortress stand for?', c: ['wealth', 'youth', 'hunger', 'worry'], a: 3 },
+      { q: 'Guk Seong wanted to ‘retire.’ What does ‘retire’ mean?', c: ['leave your job for good', 'ask for more money', 'begin a new war', 'write a long poem'], a: 0 },
+      { q: 'What did the enemy’s fortress stand for?', c: ['wealth', 'worry', 'hunger', 'youth'], a: 1 },
     ],
     lines: [
       ['해설', 'One morning, a letter arrived on the king’s desk.'],
@@ -704,7 +704,7 @@ export default {
     ],
     quiz: [
       { q: 'The farmer said that people were ‘greedy.’ What does ‘greedy’ mean?', c: ['wanting more and more', 'tired of working', 'kind to strangers', 'good at farming'], a: 0 },
-      { q: 'Why was Gongbang not worried when he lost his post?', c: ['He had many sons.', 'He could farm the land.', 'He had learned to fish.', 'He knew he would be needed again.'], a: 3 },
+      { q: 'Why was Gongbang not worried when he lost his post?', c: ['He had many sons.', 'He could farm the land.', 'He knew he would be needed again.', 'He had learned to fish.'], a: 2 },
     ],
     lines: [
       ['해설', 'Im Chun, a writer of Goryeo, told the life of money as if it were a man. Let us imagine it as a trial.'],
@@ -745,7 +745,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘spotless’ mean?', c: ['very thin', 'full of holes', 'completely clean', 'easy to burn'], a: 2 },
-      { q: 'What does Mr. Jeo regret?', c: ['He fought with his brothers.', 'An urgent letter was never opened.', 'He lost his friend, the brush.', 'He failed the state exam.'], a: 1 },
+      { q: 'What does Mr. Jeo regret?', c: ['He fought with his brothers.', 'He failed the state exam.', 'He lost his friend, the brush.', 'An urgent letter was never opened.'], a: 3 },
     ],
     lines: [
       ['해설', 'Jiwoo, a school reporter, met a special guest in the library. He came from an old Korean tale by Yi Cheom.'],
@@ -786,8 +786,8 @@ export default {
       'Even when predictions become very exact, why should we still be careful?',
     ],
     quiz: [
-      { q: 'What does ‘foresee’ mean?', c: ['to forget the past', 'to swim in deep water', 'to catch with a net', 'to know before it happens'], a: 3 },
-      { q: 'What did Hyeonbu ask the king for?', c: ['to go back to the river', 'to punish the fisherman', 'to have a silk box', 'to see his sons'], a: 0 },
+      { q: 'What does ‘foresee’ mean?', c: ['to forget the past', 'to know before it happens', 'to catch with a net', 'to swim in deep water'], a: 1 },
+      { q: 'What did Hyeonbu ask the king for?', c: ['to punish the fisherman', 'to go back to the river', 'to have a silk box', 'to see his sons'], a: 1 },
     ],
     lines: [
       ['해설', 'Hyeonbu came from an unusual family. Long ago, his ancestors held up great mountains in the sea.'],

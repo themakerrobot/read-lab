@@ -48,8 +48,8 @@ export default {
       'What makes you feel safe?',
     ],
     quiz: [
-      { q: 'What does ‘sharp’ mean?', c: ['soft like a pillow', 'cold like ice', 'wet and dirty', 'able to cut or prick'], a: 3 },
-      { q: 'What did the hedgehog do when the fox came?', c: ['He climbed a tree.', 'He became a ball.', 'He ran home.', 'He called the owl.'], a: 1 },
+      { q: 'What does ‘sharp’ mean?', c: ['soft like a pillow', 'able to cut or prick', 'wet and dirty', 'cold like ice'], a: 1 },
+      { q: 'What did the hedgehog do when the fox came?', c: ['He climbed a tree.', 'He ran home.', 'He became a ball.', 'He called the owl.'], a: 2 },
     ],
     lines: [
       ['해설', 'The moon came up. The leaves moved.'],
@@ -86,8 +86,8 @@ export default {
       'What room would you make under the ground?',
     ],
     quiz: [
-      { q: 'The mole works under the ground. What does ‘under’ mean?', c: ['above', 'below', 'far from', 'next to'], a: 1 },
-      { q: 'What are the mole’s front feet like?', c: ['little balls', 'long ropes', 'soft pillows', 'big shovels'], a: 3 },
+      { q: 'The mole works under the ground. What does ‘under’ mean?', c: ['above', 'far from', 'below', 'next to'], a: 2 },
+      { q: 'What are the mole’s front feet like?', c: ['big shovels', 'long ropes', 'soft pillows', 'little balls'], a: 0 },
     ],
     lines: [
       ['해설', 'There were little hills of soil in the field.'],
@@ -123,8 +123,8 @@ export default {
       'Do you save anything for later?',
     ],
     quiz: [
-      { q: 'What does ‘full’ mean?', c: ['with no more room', 'very old', 'very hungry', 'with nothing inside'], a: 0 },
-      { q: 'What does the squirrel do in winter?', c: ['He sleeps all winter.', 'He flies south.', 'He runs in the snow.', 'He swims in the lake.'], a: 2 },
+      { q: 'What does ‘full’ mean?', c: ['very hungry', 'very old', 'with no more room', 'with nothing inside'], a: 2 },
+      { q: 'What does the squirrel do in winter?', c: ['He sleeps all winter.', 'He flies south.', 'He swims in the lake.', 'He runs in the snow.'], a: 3 },
     ],
     lines: [
       ['해설', 'It was fall. A magpie flew into the forest.'],
@@ -161,8 +161,8 @@ export default {
       'What is good about being tall?',
     ],
     quiz: [
-      { q: 'What does ‘thirsty’ mean?', c: ['wanting to sleep', 'wanting to play', 'wanting to drink', 'wanting to run'], a: 2 },
-      { q: 'How many neck bones does a giraffe have?', c: ['two', 'five', 'a hundred', 'seven'], a: 3 },
+      { q: 'What does ‘thirsty’ mean?', c: ['wanting to sleep', 'wanting to play', 'wanting to run', 'wanting to drink'], a: 3 },
+      { q: 'How many neck bones does a giraffe have?', c: ['two', 'five', 'seven', 'a hundred'], a: 2 },
     ],
     lines: [
       ['해설', 'Bump! A baby giraffe was born in Africa.'],
@@ -199,8 +199,8 @@ export default {
       'What question do you want to ask about animals?',
     ],
     quiz: [
-      { q: 'What does ‘mixed up’ mean?', c: ['hard to tell apart', 'very clean', 'very far away', 'fast asleep'], a: 0 },
-      { q: 'What color is a zebra’s skin under its hair?', c: ['white', 'brown', 'orange', 'black'], a: 3 },
+      { q: 'What does ‘mixed up’ mean?', c: ['very clean', 'hard to tell apart', 'very far away', 'fast asleep'], a: 1 },
+      { q: 'What color is a zebra’s skin under its hair?', c: ['black', 'brown', 'orange', 'white'], a: 0 },
     ],
     lines: [
       ['해설', 'The animals met under a big tree.'],
@@ -237,8 +237,8 @@ export default {
       'What is your favorite time of the day?',
     ],
     quiz: [
-      { q: 'What does ‘heavy’ mean?', c: ['having a lot of weight', 'having long hair', 'moving very fast', 'full of light'], a: 0 },
-      { q: 'What do hippos do in the water?', c: ['They fly over it.', 'They swim very fast.', 'They walk on the bottom.', 'They eat fish.'], a: 2 },
+      { q: 'What does ‘heavy’ mean?', c: ['full of light', 'having long hair', 'moving very fast', 'having a lot of weight'], a: 3 },
+      { q: 'What do hippos do in the water?', c: ['They fly over it.', 'They walk on the bottom.', 'They swim very fast.', 'They eat fish.'], a: 1 },
     ],
     lines: [
       ['해설', 'Morning came to a river in Africa.'],
@@ -275,7 +275,7 @@ export default {
     ],
     quiz: [
       { q: 'What does a ‘guard’ do?', c: ['cooks dinner', 'makes new clothes', 'teaches songs', 'watches for danger'], a: 3 },
-      { q: 'What did Big Sister see in the sky?', c: ['a big moon', 'an eagle', 'a rain cloud', 'a kite'], a: 1 },
+      { q: 'What did Big Sister see in the sky?', c: ['a big moon', 'a rain cloud', 'an eagle', 'a kite'], a: 2 },
     ],
     lines: [
       ['해설', 'The sun came up. The meerkats came out.'],
@@ -313,7 +313,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘tiny’ mean?', c: ['very loud', 'very warm', 'very small', 'very brave'], a: 2 },
-      { q: 'Who has a pouch?', c: ['only the father', 'only the mother', 'both parents', 'only the baby'], a: 1 },
+      { q: 'Who has a pouch?', c: ['only the mother', 'only the father', 'both parents', 'only the baby'], a: 0 },
     ],
     lines: [
       ['해설', 'A mother kangaroo wrote a letter to her joey.'],
@@ -350,8 +350,8 @@ export default {
       'How do you feel after a good sleep?',
     ],
     quiz: [
-      { q: 'What does ‘lazy’ mean?', c: ['not wanting to work', 'not wanting to sleep', 'very hungry', 'very careful'], a: 0 },
-      { q: 'Why does Mother Koala smell the leaves?', c: ['to find water', 'to wake up', 'to pick good leaves', 'to call her baby'], a: 2 },
+      { q: 'What does ‘lazy’ mean?', c: ['not wanting to sleep', 'not wanting to work', 'very hungry', 'very careful'], a: 1 },
+      { q: 'Why does Mother Koala smell the leaves?', c: ['to find water', 'to pick good leaves', 'to wake up', 'to call her baby'], a: 1 },
     ],
     lines: [
       ['해설', 'A parrot sat in a tall eucalyptus tree.'],
@@ -388,8 +388,8 @@ export default {
       'What food could you eat every day?',
     ],
     quiz: [
-      { q: 'What does ‘quiet’ mean?', c: ['very tall', 'making no noise', 'very dirty', 'feeling angry'], a: 1 },
-      { q: 'What did the two people find first?', c: ['a panda’s bed', 'a baby panda', 'a red flower', 'a panda’s poop'], a: 3 },
+      { q: 'What does ‘quiet’ mean?', c: ['making no noise', 'very tall', 'very dirty', 'feeling angry'], a: 0 },
+      { q: 'What did the two people find first?', c: ['a panda’s bed', 'a baby panda', 'a panda’s poop', 'a red flower'], a: 2 },
     ],
     lines: [
       ['해설', 'Two people walked in a bamboo forest in China.'],
@@ -425,7 +425,7 @@ export default {
       'What does your family do together?',
     ],
     quiz: [
-      { q: 'What does ‘missed’ mean here?', c: ['played with it', 'did not catch it', 'ate all of it', 'sang to it'], a: 1 },
+      { q: 'What does ‘missed’ mean here?', c: ['did not catch it', 'played with it', 'ate all of it', 'sang to it'], a: 0 },
       { q: 'What did the zebras do?', c: ['They slept.', 'They bit the lions.', 'They hid in a tree.', 'They ran away.'], a: 3 },
     ],
     lines: [
@@ -462,8 +462,8 @@ export default {
       'When do you run very fast?',
     ],
     quiz: [
-      { q: 'What does ‘fastest’ mean?', c: ['with the most speed', 'with the most spots', 'with the longest tail', 'with the best food'], a: 0 },
-      { q: 'What sound does the cheetah make to her cubs?', c: ['a big roar', 'a sound like a bird', 'a sound like a drum', 'no sound at all'], a: 1 },
+      { q: 'What does ‘fastest’ mean?', c: ['with the best food', 'with the most spots', 'with the longest tail', 'with the most speed'], a: 3 },
+      { q: 'What sound does the cheetah make to her cubs?', c: ['a sound like a bird', 'a big roar', 'a sound like a drum', 'no sound at all'], a: 0 },
     ],
     lines: [
       ['해설', 'Many animals came to watch the big run.'],
@@ -501,8 +501,8 @@ export default {
       'How do you talk to someone far away?',
     ],
     quiz: [
-      { q: 'What does ‘miss’ mean in “I will miss you”?', c: ['run past you', 'be angry at you', 'forget you', 'feel sad without you'], a: 3 },
-      { q: 'Why did Big Sister leave?', c: ['She was hungry.', 'She wanted a new family.', 'She was lost.', 'She did not like snow.'], a: 1 },
+      { q: 'What does ‘miss’ mean in “I will miss you”?', c: ['run past you', 'feel sad without you', 'forget you', 'be angry at you'], a: 1 },
+      { q: 'Why did Big Sister leave?', c: ['She was hungry.', 'She was lost.', 'She wanted a new family.', 'She did not like snow.'], a: 2 },
     ],
     lines: [
       ['해설', 'Awoo! A long song filled the snowy forest.'],
@@ -538,8 +538,8 @@ export default {
       'Can you make a riddle about an animal?',
     ],
     quiz: [
-      { q: 'What does ‘smallest’ mean?', c: ['bigger than all others', 'older than all others', 'faster than all others', 'less big than all others'], a: 3 },
-      { q: 'When does the fennec fox sleep?', c: ['in the day', 'in the evening', 'all night', 'only in winter'], a: 0 },
+      { q: 'What does ‘smallest’ mean?', c: ['less big than all others', 'older than all others', 'faster than all others', 'bigger than all others'], a: 0 },
+      { q: 'When does the fennec fox sleep?', c: ['only in winter', 'in the evening', 'all night', 'in the day'], a: 3 },
     ],
     lines: [
       ['해설', 'It was bedtime, but the boy could not sleep.'],
@@ -575,8 +575,8 @@ export default {
       'How can we help the ice in the north?',
     ],
     quiz: [
-      { q: 'What does ‘dug’ mean in “She dug a hole”?', c: ['made a hole in the snow', 'closed a big door', 'cooked some food', 'painted a wall'], a: 0 },
-      { q: 'Where were the cubs born?', c: ['on a boat', 'in the sea', 'in a snow den', 'under a tree'], a: 2 },
+      { q: 'What does ‘dug’ mean in “She dug a hole”?', c: ['closed a big door', 'made a hole in the snow', 'cooked some food', 'painted a wall'], a: 1 },
+      { q: 'Where were the cubs born?', c: ['in a snow den', 'in the sea', 'on a boat', 'under a tree'], a: 0 },
     ],
     lines: [
       ['해설', 'It was fall in the cold north.'],
@@ -613,8 +613,8 @@ export default {
       'When did you walk for a long time?',
     ],
     quiz: [
-      { q: 'What does ‘cross the river’ mean?', c: ['drink from the river', 'look at the river', 'go to the other side', 'sleep by the river'], a: 2 },
-      { q: 'Why did they go up the windy hill?', c: ['There were fewer mosquitoes.', 'There was more snow.', 'There was a big house.', 'There were many wolves.'], a: 0 },
+      { q: 'What does ‘cross the river’ mean?', c: ['drink from the river', 'look at the river', 'sleep by the river', 'go to the other side'], a: 3 },
+      { q: 'Why did they go up the windy hill?', c: ['There were many wolves.', 'There was more snow.', 'There was a big house.', 'There were fewer mosquitoes.'], a: 3 },
     ],
     lines: [
       ['해설', 'This is the diary of a young reindeer.'],
@@ -651,8 +651,8 @@ export default {
       'How can we help animals in danger?',
     ],
     quiz: [
-      { q: 'What does ‘safe’ mean?', c: ['not in danger', 'not awake', 'not hungry', 'not heavy'], a: 0 },
-      { q: 'What does the pangolin eat?', c: ['leaves', 'ants', 'fish', 'honey'], a: 1 },
+      { q: 'What does ‘safe’ mean?', c: ['not hungry', 'not awake', 'not in danger', 'not heavy'], a: 2 },
+      { q: 'What does the pangolin eat?', c: ['ants', 'leaves', 'fish', 'honey'], a: 0 },
     ],
     lines: [
       ['해설', 'It was evening at an animal center in Africa.'],
@@ -689,8 +689,8 @@ export default {
       'What animals live near your home?',
     ],
     quiz: [
-      { q: 'What is a ‘clue’?', c: ['a small boat', 'a kind of fish', 'a thing that helps you find the answer', 'a loud noise at night'], a: 2 },
-      { q: 'How many toes did they see?', c: ['two', 'three', 'four', 'five'], a: 3 },
+      { q: 'What is a ‘clue’?', c: ['a small boat that goes on a river', 'something that helps you find the answer', 'a kind of fish that lives in mud', 'a loud noise that wakes you up at night'], a: 1 },
+      { q: 'How many toes did they see?', c: ['two', 'five', 'four', 'three'], a: 1 },
     ],
     lines: [
       ['해설', 'Someone came to the stream last night.'],
@@ -726,8 +726,8 @@ export default {
       'Do you have a friend who helps you?',
     ],
     quiz: [
-      { q: 'What does ‘itchy’ mean?', c: ['wanting to sing', 'wanting to scratch', 'wanting to eat', 'wanting to sleep'], a: 1 },
-      { q: 'What does the bird eat on the rhino’s back?', c: ['grass', 'fruit', 'fish', 'ticks'], a: 3 },
+      { q: 'What does ‘itchy’ mean?', c: ['wanting to sing', 'wanting to sleep', 'wanting to eat', 'wanting to scratch'], a: 3 },
+      { q: 'What does the bird eat on the rhino’s back?', c: ['grass', 'ticks', 'fish', 'fruit'], a: 1 },
     ],
     lines: [
       ['해설', 'A little bird sat on a big rhino’s back.'],

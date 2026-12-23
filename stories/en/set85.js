@@ -10,8 +10,8 @@ export default {
       'What should you do before you talk about a friend?',
     ],
     quiz: [
-      { q: 'What does ‘far’ mean?', c: ['very quiet', 'a long way', 'very cold', 'a little sad'], a: 1 },
-      { q: 'Why did Minho leave the classroom?', c: ['He was moving away.', 'He was very sick.', 'He had the hiccups.', 'He lost his bag.'], a: 2 },
+      { q: 'What does ‘far’ mean?', c: ['very quiet', 'very cold', 'a long way', 'a little sad'], a: 2 },
+      { q: 'Why did Minho leave the classroom?', c: ['He was moving away.', 'He was very sick.', 'He lost his bag.', 'He had the hiccups.'], a: 3 },
     ],
     lines: [
       ['해설', 'It was morning in the classroom.'],
@@ -45,8 +45,8 @@ export default {
       'Did someone ever come just when you talked about them?',
     ],
     quiz: [
-      { q: 'Tiger brought a ‘basket’. What do we use it for?', c: ['to carry things', 'to tell the time', 'to cut paper', 'to sleep in'], a: 0 },
-      { q: 'What did Tiger want to do?', c: ['take the acorns', 'sleep on the rock', 'scare Rabbit', 'share his fruit'], a: 3 },
+      { q: 'Tiger brought a ‘basket’. What do we use it for?', c: ['to cut paper', 'to tell the time', 'to carry things', 'to sleep in'], a: 2 },
+      { q: 'What did Tiger want to do?', c: ['share his fruit', 'sleep on the rock', 'scare Rabbit', 'take the acorns'], a: 0 },
     ],
     lines: [
       ['해설', 'One fall day, the animals sat on a big rock.'],
@@ -82,7 +82,7 @@ export default {
     ],
     quiz: [
       { q: 'What do you do when you ‘row’ a boat?', c: ['paint it blue', 'tie it to a tree', 'fill it with water', 'move it with oars'], a: 3 },
-      { q: 'Who told them how to row at last?', c: ['Bear', 'Little Duck', 'Goat', 'Monkey'], a: 1 },
+      { q: 'Who told them how to row at last?', c: ['Bear', 'Goat', 'Little Duck', 'Monkey'], a: 2 },
     ],
     lines: [
       ['해설', 'There was a big party across the river.'],
@@ -118,8 +118,8 @@ export default {
       'When you are scared, what helps you feel better?',
     ],
     quiz: [
-      { q: 'What does ‘dark’ mean?', c: ['with little light', 'with many flowers', 'very warm', 'very noisy'], a: 0 },
-      { q: 'What did the ants carry?', c: ['a stone', 'a carrot', 'a leaf', 'a drop of water'], a: 2 },
+      { q: 'What does ‘dark’ mean?', c: ['very warm', 'with many flowers', 'with little light', 'very noisy'], a: 2 },
+      { q: 'What did the ants carry?', c: ['a leaf', 'a carrot', 'a stone', 'a drop of water'], a: 0 },
     ],
     lines: [
       ['해설', 'Boom! It rained hard in the forest.'],
@@ -192,7 +192,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘stuck’ mean?', c: ['very clean', 'not able to move', 'full of water', 'ready to eat'], a: 1 },
-      { q: 'Why could Bean fix the bell?', c: ['He was loud.', 'He was tall.', 'He was small.', 'He was old.'], a: 2 },
+      { q: 'Why could Bean fix the bell?', c: ['He was small.', 'He was tall.', 'He was loud.', 'He was old.'], a: 0 },
     ],
     lines: [
       ['해설', 'Bean was a little mouse. He lived in a dark hole.'],
@@ -264,7 +264,7 @@ export default {
       'Did you ever use one thing in place of another?',
     ],
     quiz: [
-      { q: 'What is a ‘feather’?', c: ['a bird’s egg', 'a small house', 'a part of a bird', 'a kind of food'], a: 2 },
+      { q: 'What is a ‘feather’?', c: ['a bird’s egg', 'a part of a bird', 'a small house', 'a kind of food'], a: 1 },
       { q: 'Why did Jiwoo need a hat?', c: ['It was very cold.', 'She was in a play.', 'It was her birthday.', 'She lost her old hat.'], a: 1 },
     ],
     lines: [
@@ -302,7 +302,7 @@ export default {
     ],
     quiz: [
       { q: 'What do you use when you ‘lick’ something?', c: ['your ear', 'your foot', 'your hair', 'your tongue'], a: 3 },
-      { q: 'What color was the inside of the watermelon?', c: ['red', 'green', 'white', 'blue'], a: 0 },
+      { q: 'What color was the inside of the watermelon?', c: ['green', 'red', 'white', 'blue'], a: 1 },
     ],
     lines: [
       ['해설', 'There was a big round thing in the field.'],
@@ -338,7 +338,7 @@ export default {
       'Did you ever fight with a friend about a small thing?',
     ],
     quiz: [
-      { q: 'What does ‘the same’ mean?', c: ['very different', 'not different', 'much bigger', 'far apart'], a: 1 },
+      { q: 'What does ‘the same’ mean?', c: ['not different', 'very different', 'much bigger', 'far apart'], a: 0 },
       { q: 'What was Oak Tree long ago?', c: ['a stone', 'a squirrel', 'an acorn', 'a leaf'], a: 2 },
     ],
     lines: [
@@ -375,8 +375,8 @@ export default {
       'Did you ever become friends after a fight?',
     ],
     quiz: [
-      { q: 'What does ‘share’ mean here?', c: ['hide it away', 'throw it far', 'eat it together', 'sell it to him'], a: 2 },
-      { q: 'What did Deokgu really want?', c: ['to go home', 'to play together', 'to sell rice cakes', 'to get new shoes'], a: 1 },
+      { q: 'What does ‘share’ mean here?', c: ['hide it away', 'eat it together', 'throw it far', 'sell it to him'], a: 1 },
+      { q: 'What did Deokgu really want?', c: ['to go home', 'to get new shoes', 'to sell rice cakes', 'to play together'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, Grandma had a rice cake shop.'],
@@ -413,7 +413,7 @@ export default {
     ],
     quiz: [
       { q: 'Dodo and Momo are ‘twins’. What does that mean?', c: ['They were born together.', 'They live far apart.', 'They are very old.', 'They cannot walk.'], a: 0 },
-      { q: 'What did Mother Bear do with the plates?', c: ['She washed them.', 'She broke them.', 'She hid them.', 'She put them together.'], a: 3 },
+      { q: 'What did Mother Bear do with the plates?', c: ['She washed them.', 'She broke them.', 'She put them together.', 'She hid them.'], a: 2 },
     ],
     lines: [
       ['해설', 'Dodo and Momo were bear twins.'],
@@ -449,8 +449,8 @@ export default {
       'Did you ever find the answer to a strange thing?',
     ],
     quiz: [
-      { q: 'What does an ‘empty’ house mean here?', c: ['A big family lives there.', 'It is painted white.', 'Nobody lives there.', 'It is by the sea.'], a: 2 },
-      { q: 'What did Suni find in the snow?', c: ['a lamp', 'footprints', 'a hat', 'a bird'], a: 1 },
+      { q: 'What does an ‘empty’ house mean here?', c: ['Nobody lives there.', 'It is painted white.', 'A big family lives there.', 'It is by the sea.'], a: 0 },
+      { q: 'What did Suni find in the snow?', c: ['a lamp', 'a bird', 'a hat', 'footprints'], a: 3 },
     ],
     lines: [
       ['해설', 'It was a snowy evening in a small village.'],
@@ -486,8 +486,8 @@ export default {
       'Did anyone ever copy you?',
     ],
     quiz: [
-      { q: 'What does ‘muddy’ water look like?', c: ['clean and blue', 'hard and icy', 'red and hot', 'brown and dirty'], a: 3 },
-      { q: 'What did Dad do with his socks at last?', c: ['He put them in the basket.', 'He threw them on the sofa.', 'He gave them to the dog.', 'He lost them in the water.'], a: 0 },
+      { q: 'What does ‘muddy’ water look like?', c: ['brown and dirty', 'hard and icy', 'red and hot', 'clean and blue'], a: 0 },
+      { q: 'What did Dad do with his socks at last?', c: ['He lost them in the water.', 'He threw them on the sofa.', 'He gave them to the dog.', 'He put them in the basket.'], a: 3 },
     ],
     lines: [
       ['해설', 'Dad threw his socks on the sofa.'],
@@ -560,8 +560,8 @@ export default {
       'What did you make with great care?',
     ],
     quiz: [
-      { q: 'What does ‘flat’ mean?', c: ['not strong', 'even, with no bumps', 'very round', 'light as air'], a: 1 },
-      { q: 'What happened to the tower in the storm?', c: ['It fell down.', 'It rolled away.', 'It broke in two.', 'It did not fall.'], a: 3 },
+      { q: 'What does ‘flat’ mean?', c: ['even, with no bumps', 'not strong', 'very round', 'light as air'], a: 0 },
+      { q: 'What happened to the tower in the storm?', c: ['It did not fall.', 'It rolled away.', 'It broke in two.', 'It fell down.'], a: 0 },
     ],
     lines: [
       ['해설', 'There is an old stone tower on a hill.'],
@@ -596,8 +596,8 @@ export default {
       'Who is your good friend after a fight?',
     ],
     quiz: [
-      { q: 'What is a ‘note’ in this story?', c: ['a soccer ball', 'a school bag', 'a short letter', 'a rainy day'], a: 2 },
-      { q: 'What happened to the ground after the rain and sun?', c: ['It became hard.', 'It turned blue.', 'It became ice.', 'It had many flowers.'], a: 0 },
+      { q: 'What is a ‘note’ in this story?', c: ['a soccer ball', 'a short letter', 'a school bag', 'a rainy day'], a: 1 },
+      { q: 'What happened to the ground after the rain and sun?', c: ['It became ice.', 'It turned blue.', 'It became hard.', 'It had many flowers.'], a: 2 },
     ],
     lines: [
       ['해설', 'On Monday, Yuchan found a note in his desk.'],
@@ -632,8 +632,8 @@ export default {
       'What do you want to start today?',
     ],
     quiz: [
-      { q: 'What does ‘tomorrow’ mean?', c: ['the day after today', 'the day before today', 'a long time ago', 'every morning'], a: 0 },
-      { q: 'What did Yuna write about?', c: ['the moon', 'her teacher', 'a red bike', 'a yellow cat'], a: 3 },
+      { q: 'What does ‘tomorrow’ mean?', c: ['every morning', 'the day before today', 'a long time ago', 'the day after today'], a: 3 },
+      { q: 'What did Yuna write about?', c: ['the moon', 'a yellow cat', 'a red bike', 'her teacher'], a: 1 },
     ],
     lines: [
       ['해설', 'Yuna had to write a story for school.'],
@@ -669,8 +669,8 @@ export default {
       'What kind words did you hear today?',
     ],
     quiz: [
-      { q: 'What does ‘pay back’ mean?', c: ['count the money', 'find new money', 'return the money', 'hide the money'], a: 2 },
-      { q: 'What did Mangil do first?', c: ['He got angry.', 'He gave a gift.', 'He said thank you.', 'He cooked soup.'], a: 0 },
+      { q: 'What does ‘pay back’ mean?', c: ['count the money', 'find new money', 'hide the money', 'return the money'], a: 3 },
+      { q: 'What did Mangil do first?', c: ['He said thank you.', 'He gave a gift.', 'He got angry.', 'He cooked soup.'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, a rich old man lent money to people.'],
@@ -706,7 +706,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘learn’ mean?', c: ['lose a game', 'get to know how', 'go to sleep', 'run away fast'], a: 1 },
-      { q: 'Who is faster than Swallow?', c: ['Bee', 'Frog', 'Grasshopper', 'the wind'], a: 3 },
+      { q: 'Who is faster than Swallow?', c: ['Bee', 'Frog', 'the wind', 'Grasshopper'], a: 2 },
     ],
     lines: [
       ['해설', 'It was a big game day in the grass.'],

@@ -11,7 +11,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘share’ mean?', c: ['run away', 'use together', 'throw away', 'hide well'], a: 1 },
-      { q: 'Three apples are red. One is green. What is true?', c: ['All are red.', 'All are green.', 'None are red.', 'Some are red.'], a: 3 },
+      { q: 'Three apples are red. One is green. What is true?', c: ['All are red.', 'Some are red.', 'None are red.', 'All are green.'], a: 1 },
     ],
     lines: [
       ['해설', 'Five friends met for a picnic.'],
@@ -80,8 +80,8 @@ export default {
       'What two things do you take when you go out?',
     ],
     quiz: [
-      { q: 'What is a ‘rule’?', c: ['a kind of boat', 'a sweet food', 'a loud song', 'a thing we must follow'], a: 3 },
-      { q: 'You need a hat and a cup. Who can go?', c: ['Fox with a hat', 'Pig with both', 'Cat with a cup', 'Dog with nothing'], a: 1 },
+      { q: 'What is a ‘rule’?', c: ['a kind of boat', 'a sweet food', 'a thing we must follow', 'a loud song'], a: 2 },
+      { q: 'You need a hat and a cup. Who can go?', c: ['Fox with a hat', 'Dog with nothing', 'Cat with a cup', 'Pig with both'], a: 3 },
     ],
     lines: [
       ['해설', 'Squirrel was the captain of the river camp.'],
@@ -116,8 +116,8 @@ export default {
       'If it snows tomorrow, what will you do?',
     ],
     quiz: [
-      { q: 'What does ‘promise’ mean here?', c: ['a big boat', 'a birthday cake', 'words we must keep', 'a bad dream'], a: 2 },
-      { q: 'When does Grandpa break his promise?', c: ['fog and no bell', 'fog and a bell', 'no fog and a bell', 'no fog and no bell'], a: 0 },
+      { q: 'What does ‘promise’ mean here?', c: ['a big boat', 'a birthday cake', 'a bad dream', 'words we must keep'], a: 3 },
+      { q: 'When does Grandpa break his promise?', c: ['fog and a bell', 'fog and no bell', 'no fog and a bell', 'no fog and no bell'], a: 1 },
     ],
     lines: [
       ['해설', 'Grandpa and Bada lived by the sea.'],
@@ -152,7 +152,7 @@ export default {
       'Can you turn a sentence around?',
     ],
     quiz: [
-      { q: 'What does ‘brown’ tell us?', c: ['a sound', 'a color', 'a size', 'a place'], a: 1 },
+      { q: 'What does ‘brown’ tell us?', c: ['a sound', 'a size', 'a color', 'a place'], a: 2 },
       { q: 'All roses are flowers. What must be true?', c: ['All flowers are roses.', 'No rose is a flower.', 'Every flower is red.', 'My rose is a flower.'], a: 3 },
     ],
     lines: [
@@ -188,8 +188,8 @@ export default {
       'When you want something, what reason do you give?',
     ],
     quiz: [
-      { q: 'What is a ‘bench’?', c: ['a long seat', 'a tall tree', 'a small lake', 'a cold drink'], a: 0 },
-      { q: 'Which is a good reason to take an umbrella?', c: ['My shoes are new.', 'I ate breakfast.', 'The sky is very dark.', 'My friend is smiling.'], a: 2 },
+      { q: 'What is a ‘bench’?', c: ['a small lake', 'a tall tree', 'a long seat', 'a cold drink'], a: 2 },
+      { q: 'Which is a good reason to take an umbrella?', c: ['My shoes are new.', 'I ate breakfast.', 'My friend is smiling.', 'The sky is very dark.'], a: 3 },
     ],
     lines: [
       ['해설', 'The forest friends had a meeting.'],
@@ -223,7 +223,7 @@ export default {
       'What do you want to check today?',
     ],
     quiz: [
-      { q: 'What does ‘sink’ mean here?', c: ['go up high', 'go down in water', 'become clean', 'make a sound'], a: 1 },
+      { q: 'What does ‘sink’ mean here?', c: ['go up high', 'become clean', 'go down in water', 'make a sound'], a: 2 },
       { q: 'What did the big log show them?', c: ['All stones float.', 'Logs are light.', 'Small things float.', 'Some heavy things float.'], a: 3 },
     ],
     lines: [
@@ -259,8 +259,8 @@ export default {
       'How are you and your friend the same?',
     ],
     quiz: [
-      { q: 'What are ‘feathers’?', c: ['soft things on a bird', 'big teeth', 'long legs', 'things in a river'], a: 0 },
-      { q: 'How are Bat and Owl the same?', c: ['Both have feathers.', 'Both lay eggs.', 'Both can fly.', 'Both have fur.'], a: 2 },
+      { q: 'What are ‘feathers’?', c: ['long legs', 'big teeth', 'soft things on a bird', 'things in a river'], a: 2 },
+      { q: 'How are Bat and Owl the same?', c: ['Both have feathers.', 'Both can fly.', 'Both lay eggs.', 'Both have fur.'], a: 1 },
     ],
     lines: [
       ['해설', 'It is time for the night show.'],
@@ -281,7 +281,7 @@ export default {
       ['박쥐', 'Soft fur.'],
       ['올빼미', 'Soft feathers.'],
       ['여우기자', 'Question four. How do your babies start life?'],
-      ['박쥐', 'Our babies drink milk from their mother.'],
+      ['박쥐', 'They do not come from eggs. They drink milk.'],
       ['올빼미', 'Our babies come out of eggs.'],
       ['여우기자', 'Same: they fly, and they like the night.'],
       ['여우기자', 'Different: fur and feathers, milk and eggs.'],
@@ -297,8 +297,8 @@ export default {
       'How can you sort your toys?',
     ],
     quiz: [
-      { q: 'What does ‘sort’ mean?', c: ['break things', 'paint things', 'sell things', 'put things in groups'], a: 3 },
-      { q: 'Which way uses only color?', c: ['red socks and long socks', 'red socks and blue socks', 'long socks and short socks', 'new socks and blue socks'], a: 1 },
+      { q: 'What does ‘sort’ mean?', c: ['break things', 'put things in groups', 'sell things', 'paint things'], a: 1 },
+      { q: 'Which way uses only color?', c: ['red socks and blue socks', 'red socks and long socks', 'long socks and short socks', 'new socks and blue socks'], a: 0 },
     ],
     lines: [
       ['해설', 'Cat came to the clothes shop.'],
@@ -332,7 +332,7 @@ export default {
       'What is in the big group of your toys?',
     ],
     quiz: [
-      { q: 'Which one is a ‘fruit’ in this story?', c: ['a pig', 'a pear', 'a shop', 'a basket'], a: 1 },
+      { q: 'Which one is a ‘fruit’ in this story?', c: ['a pig', 'a shop', 'a pear', 'a basket'], a: 2 },
       { q: 'Four red balls and one blue ball. Which is the most?', c: ['all the balls', 'the red balls', 'the blue ball', 'They are the same.'], a: 0 },
     ],
     lines: [
@@ -368,8 +368,8 @@ export default {
       'What do you do first in the morning?',
     ],
     quiz: [
-      { q: 'What does ‘last’ mean?', c: ['at the end', 'at the start', 'very fast', 'very big'], a: 0 },
-      { q: 'Socks, then shoes. Shoes, then a hat. What is first?', c: ['the hat', 'the shoes', 'the socks', 'all together'], a: 2 },
+      { q: 'What does ‘last’ mean?', c: ['very big', 'at the start', 'very fast', 'at the end'], a: 3 },
+      { q: 'Socks, then shoes. Shoes, then a hat. What is first?', c: ['the socks', 'the shoes', 'the hat', 'all together'], a: 0 },
     ],
     lines: [
       ['해설', 'Baker Bear had four bread cards.'],
@@ -404,8 +404,8 @@ export default {
       'Can you find a pattern at home?',
     ],
     quiz: [
-      { q: 'What is a ‘pattern’ here?', c: ['a dark street', 'a loud drum', 'an old man', 'colors that repeat in order'], a: 3 },
-      { q: 'Boom, boom, clap. Boom, boom, clap. Boom, boom. What is next?', c: ['boom', 'clap', 'boom, boom', 'nothing'], a: 1 },
+      { q: 'What is a ‘pattern’ here?', c: ['a street that is dark at night', 'a drum that is very loud', 'colors that repeat in order', 'a man who walks slowly'], a: 2 },
+      { q: 'Boom, boom, clap. Boom, boom, clap. Boom, boom. What is next?', c: ['clap', 'boom', 'boom, boom', 'nothing'], a: 0 },
     ],
     lines: [
       ['해설', 'Twelve lanterns were on the street.'],
@@ -439,8 +439,8 @@ export default {
       'How do you check your school bag?',
     ],
     quiz: [
-      { q: 'What does ‘missing’ mean?', c: ['very pretty', 'not here', 'too small', 'very new'], a: 1 },
-      { q: 'Red cups: big and small. Green cups: only big. What is missing?', c: ['small green', 'big green', 'small red', 'big blue'], a: 0 },
+      { q: 'What does ‘missing’ mean?', c: ['very pretty', 'very new', 'too small', 'not here'], a: 3 },
+      { q: 'Red cups: big and small. Green cups: only big. What is missing?', c: ['big green', 'small green', 'small red', 'big blue'], a: 1 },
     ],
     lines: [
       ['해설', 'Captain Cat had a puppet show for the king.'],
@@ -511,8 +511,8 @@ export default {
       'What three things did you see today?',
     ],
     quiz: [
-      { q: 'What does ‘guess’ mean?', c: ['think without being sure', 'see with your eyes', 'clean the floor', 'close the window'], a: 0 },
-      { q: 'What did Hajun see with his own eyes?', c: ['Jiwoo dropped water.', 'Rain came in.', 'The floor was wet.', 'A thief came in.'], a: 2 },
+      { q: 'What does ‘guess’ mean?', c: ['see with your eyes', 'think without being sure', 'clean the floor', 'close the window'], a: 1 },
+      { q: 'What did Hajun see with his own eyes?', c: ['The floor was wet.', 'Rain came in.', 'Jiwoo dropped water.', 'A thief came in.'], a: 0 },
     ],
     lines: [
       ['해설', 'Hajun always had a small notebook.'],
@@ -546,7 +546,7 @@ export default {
       'Can you say one fact and one opinion?',
     ],
     quiz: [
-      { q: 'What is an ‘opinion’?', c: ['a number', 'what someone thinks', 'a new toy', 'an old paper'], a: 1 },
+      { q: 'What is an ‘opinion’?', c: ['what someone thinks', 'a number', 'a new toy', 'an old paper'], a: 0 },
       { q: 'Which one is an opinion?', c: ['There are two swings.', 'The door is green.', 'The slide is the best.', 'There are two slides.'], a: 2 },
     ],
     lines: [
@@ -582,8 +582,8 @@ export default {
       'Did you and a friend ever mix up a word?',
     ],
     quiz: [
-      { q: 'What does ‘heavy’ mean?', c: ['hard to lift', 'easy to see', 'nice to eat', 'good to smell'], a: 0 },
-      { q: 'Why did the two friends argue?', c: ['They lost the pumpkins.', 'They did not like goats.', 'They wanted to go home.', 'They used big in two ways.'], a: 3 },
+      { q: 'What does ‘heavy’ mean?', c: ['easy to see', 'hard to lift', 'nice to eat', 'good to smell'], a: 1 },
+      { q: 'Why did the two friends argue?', c: ['They used big in two ways.', 'They did not like goats.', 'They wanted to go home.', 'They lost the pumpkins.'], a: 0 },
     ],
     lines: [
       ['해설', 'There was a pumpkin contest at the market.'],
@@ -618,8 +618,8 @@ export default {
       'Did you ever change your mind after seeing more?',
     ],
     quiz: [
-      { q: 'What does ‘slow’ mean?', c: ['very small', 'very loud', 'not fast', 'not kind'], a: 2 },
-      { q: 'You see one white cat. What must be true?', c: ['There is a white cat.', 'All cats are white.', 'No cat is black.', 'All white animals are cats.'], a: 0 },
+      { q: 'What does ‘slow’ mean?', c: ['very small', 'not fast', 'very loud', 'not kind'], a: 1 },
+      { q: 'You see one white cat. What must be true?', c: ['All white animals are cats.', 'All cats are white.', 'No cat is black.', 'There is a white cat.'], a: 3 },
     ],
     lines: [
       ['해설', 'Popo, a little star child, came to Earth.'],
@@ -654,7 +654,7 @@ export default {
     ],
     quiz: [
       { q: 'When do we ‘yawn’?', c: ['when we run', 'when we eat', 'when we swim', 'when we are sleepy'], a: 3 },
-      { q: 'Why does the street light really turn on?', c: ['Cat yawns.', 'It gets dark.', 'Puppy barks.', 'It is noon.'], a: 1 },
+      { q: 'Why does the street light really turn on?', c: ['It gets dark.', 'Cat yawns.', 'Puppy barks.', 'It is noon.'], a: 0 },
     ],
     lines: [
       ['해설', 'Every evening, Cat yawned on the wall.'],
@@ -688,8 +688,8 @@ export default {
       'What rule at home is not for everyone?',
     ],
     quiz: [
-      { q: 'What does ‘most’ mean in “Most birds can fly”?', c: ['nearly all', 'only one', 'none', 'just two'], a: 0 },
-      { q: 'What shows that “all birds can fly” is wrong?', c: ['a swallow in the sky', 'a big window', 'a penguin that can’t fly', 'a new door'], a: 2 },
+      { q: 'What does ‘most’ mean in “Most birds can fly”?', c: ['only one', 'nearly all', 'none', 'just two'], a: 1 },
+      { q: 'What shows that “all birds can fly” is wrong?', c: ['a penguin that can’t fly', 'a big window', 'a swallow in the sky', 'a new door'], a: 0 },
     ],
     lines: [
       ['해설', 'There was a bird school on a high rock.'],

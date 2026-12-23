@@ -11,7 +11,7 @@ export default {
     ],
     quiz: [
       { q: 'In this story, what does ‘rotted’ mean?', c: ['grew taller', 'decayed and went bad', 'became valuable', 'floated away'], a: 1 },
-      { q: 'What did Hobbes imagine someone doing with the old planks?', c: ['burning them for heat', 'selling them in Athens', 'hiding them under water', 'building a second ship'], a: 3 },
+      { q: 'What did Hobbes imagine someone doing with the old planks?', c: ['building a second ship', 'selling them in Athens', 'hiding them under water', 'burning them for heat'], a: 0 },
     ],
     lines: [
       ['해설', 'In a small boatyard by the river, Grandfather was pulling a plank off an old ferry.'],
@@ -48,8 +48,8 @@ export default {
       'Is it ever right to ask, or to force, one person to pay a price for many?',
     ],
     quiz: [
-      { q: 'What does ‘innocent’ mean in this story?', c: ['very famous', 'badly hurt', 'not guilty', 'in a hurry'], a: 2 },
-      { q: 'In the story, who has done nothing yet and stands beside the switch?', c: ['a person passing by', 'the driver', 'the judge', 'an angry crowd'], a: 0 },
+      { q: 'What does ‘innocent’ mean in this story?', c: ['very famous', 'badly hurt', 'in a hurry', 'not guilty'], a: 3 },
+      { q: 'In the story, who has done nothing yet and stands beside the switch?', c: ['the driver', 'a person passing by', 'the judge', 'an angry crowd'], a: 1 },
     ],
     lines: [
       ['해설', 'On the floor of the drama club room, white tape showed a railway track that split in two.'],
@@ -89,7 +89,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘confess’ mean?', c: ['run away at night', 'ask for more money', 'keep a promise', 'admit doing something wrong'], a: 3 },
-      { q: 'What did the winning program do after its first move?', c: ['It always betrayed the other side.', 'It copied the other side’s last move.', 'It chose by chance.', 'It stopped playing.'], a: 1 },
+      { q: 'What did the winning program do after its first move?', c: ['It always betrayed the other side.', 'It stopped playing.', 'It chose by chance.', 'It copied the other side’s last move.'], a: 3 },
     ],
     lines: [
       ['해설', 'Late at night in a police station, two partners sat in separate rooms.'],
@@ -126,8 +126,8 @@ export default {
       'How is hiding your name on the internet like wearing this ring, and how is it different?',
     ],
     quiz: [
-      { q: 'What does ‘invisible’ mean?', c: ['impossible to see', 'easy to break', 'very powerful', 'made of gold'], a: 0 },
-      { q: 'What did Glaucon ask Socrates to show?', c: ['how to find the ring', 'who the shepherd was', 'that justice is good without rewards', 'that kings are always just'], a: 2 },
+      { q: 'What does ‘invisible’ mean?', c: ['easy to break', 'impossible to see', 'very powerful', 'made of gold'], a: 1 },
+      { q: 'What did Glaucon ask Socrates to show?', c: ['that justice is good without rewards', 'who the shepherd was', 'how to find the ring', 'that kings are always just'], a: 0 },
     ],
     lines: [
       ['해설', 'In Plato’s Republic, young Glaucon gives Socrates a hard challenge. Here is that scene, retold.'],
@@ -138,7 +138,7 @@ export default {
       ['해설', 'He took the ring. Later, at a meeting of shepherds, he turned its stone toward his palm.'],
       ['양치기', 'Strange! They are talking as if I had left. Am I invisible?'],
       ['해설', 'When he turned the stone outward, he could be seen again.'],
-      ['해설', 'He went to the palace as a messenger, removed the king, and took the kingdom.'],
+      ['해설', 'He went to the palace as a messenger, killed the king, and took the kingdom.'],
       ['글라우콘', 'Now imagine two rings. Give one to a just person and one to an unjust person.'],
       ['글라우콘', 'If they could take anything and never be caught, would they not act the same way?'],
       ['글라우콘', 'People say we are just only because we fear being caught.'],
@@ -163,8 +163,8 @@ export default {
       'If your class made its rules behind the veil, what would you want to change?',
     ],
     quiz: [
-      { q: 'What does ‘average’ mean in the cook’s words?', c: ['the largest number', 'the total divided equally', 'the first number', 'a number kept secret'], a: 1 },
-      { q: 'Why does the fisher worry about the first rule?', c: ['The island is too far away.', 'There is not enough flour.', 'The captain may change it.', 'She might get only one loaf.'], a: 3 },
+      { q: 'What does ‘average’ mean in the cook’s words?', c: ['the largest number', 'a number kept secret', 'the first number', 'the total divided equally'], a: 3 },
+      { q: 'Why does the fisher worry about the first rule?', c: ['The island is too far away.', 'There is not enough flour.', 'She might get only one loaf.', 'The captain may change it.'], a: 2 },
     ],
     lines: [
       ['해설', 'On a foggy sea, a ship was carrying ten people to a new island home.'],
@@ -203,7 +203,7 @@ export default {
     ],
     quiz: [
       { q: 'What is a ‘signal’ in this story?', c: ['a message sent to the brain', 'a cup of hot cocoa', 'a famous face', 'a kind of ant'], a: 0 },
-      { q: 'Why does the ant’s line not count as a picture of the politician?', c: ['The line was too short.', 'The sand was too wet.', 'The ant has no link to him.', 'He did not like the picture.'], a: 2 },
+      { q: 'Why does the ant’s line not count as a picture of the politician?', c: ['The ant has no link to him.', 'The sand was too wet.', 'The line was too short.', 'He did not like the picture.'], a: 0 },
     ],
     lines: [
       ['해설', 'At one in the morning, Minseo’s old radio turned on by itself.'],
@@ -242,7 +242,7 @@ export default {
       'Is it right to say that a good AI chat program understands us?',
     ],
     quiz: [
-      { q: 'What does ‘symbols’ mean in this story?', c: ['loud noises', 'secret doors', 'old machines', 'written signs'], a: 3 },
+      { q: 'What does ‘symbols’ mean in this story?', c: ['loud noises', 'secret doors', 'written signs', 'old machines'], a: 2 },
       { q: 'What did the keeper do to answer the engineer’s first reply?', c: ['He learned to speak Chinese.', 'He imagined memorizing the whole book.', 'He broke the door.', 'He built a robot.'], a: 1 },
     ],
     lines: [
@@ -283,7 +283,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘ripe’ mean?', c: ['very small and hard', 'cut into pieces', 'ready to eat', 'painted by hand'], a: 2 },
-      { q: 'According to the professor, what did Mary gain?', c: ['a new ability', 'a hidden fact', 'a black and white book', 'a better eye'], a: 0 },
+      { q: 'According to the professor, what did Mary gain?', c: ['a better eye', 'a hidden fact', 'a black and white book', 'a new ability'], a: 3 },
     ],
     lines: [
       ['해설', 'Mary is an imaginary scientist. She has always lived in a black and white room.'],
@@ -323,8 +323,8 @@ export default {
       'What have you done that matters to you because it was real, not just because it felt good?',
     ],
     quiz: [
-      { q: 'What does ‘hesitate’ mean?', c: ['shout with joy', 'stop because you are not sure', 'fall asleep quickly', 'pay a high price'], a: 1 },
-      { q: 'In the guide’s second question, where is the visitor already?', c: ['in a library', 'at his mother’s house', 'on a stage', 'inside the machine'], a: 3 },
+      { q: 'What does ‘hesitate’ mean?', c: ['shout with joy', 'fall asleep quickly', 'stop because you are not sure', 'pay a high price'], a: 2 },
+      { q: 'In the guide’s second question, where is the visitor already?', c: ['in a library', 'at his mother’s house', 'inside the machine', 'on a stage'], a: 2 },
     ],
     lines: [
       ['해설', 'A visitor walked into a bright hall with a strange machine in the middle.'],
@@ -364,8 +364,8 @@ export default {
       'When two things were equally good, how did you decide?',
     ],
     quiz: [
-      { q: 'What does ‘starve’ mean?', c: ['suffer from having no food', 'run across a field', 'sleep in the open', 'sing out loud'], a: 0 },
-      { q: 'What third choice did the farmer tell the donkey to think about?', c: ['going to the river', 'asking the crow to choose', 'going to neither side', 'eating both piles at once'], a: 2 },
+      { q: 'What does ‘starve’ mean?', c: ['run across a field', 'suffer from having no food', 'sleep in the open', 'sing out loud'], a: 1 },
+      { q: 'What third choice did the farmer tell the donkey to think about?', c: ['going to neither side', 'asking the crow to choose', 'going to the river', 'eating both piles at once'], a: 0 },
     ],
     lines: [
       ['해설', 'In the middle of a wide field stood a very reasonable donkey.'],
@@ -403,8 +403,8 @@ export default {
       'Have you ever asked someone to prove a rumor wrong?',
     ],
     quiz: [
-      { q: 'What does ‘evidence’ mean?', c: ['a kind of punishment', 'a secret wish', 'facts that help show the truth', 'a place to keep balls'], a: 2 },
-      { q: 'Why can we prove that there is no elephant in the classroom?', c: ['The room is small enough to check.', 'Elephants are all in Africa.', 'The teacher said so.', 'Russell proved it long ago.'], a: 0 },
+      { q: 'What does ‘evidence’ mean?', c: ['a kind of punishment', 'facts that help show the truth', 'a secret wish', 'a place to keep balls'], a: 1 },
+      { q: 'Why can we prove that there is no elephant in the classroom?', c: ['The teacher said so.', 'Elephants are all in Africa.', 'The room is small enough to check.', 'Russell proved it long ago.'], a: 2 },
     ],
     lines: [
       ['해설', 'A new soccer ball was missing. After school, a small trial began in the classroom.'],
@@ -444,8 +444,8 @@ export default {
       'If someone says, do not believe me, what should you believe?',
     ],
     quiz: [
-      { q: 'What does ‘honest’ mean?', c: ['very old', 'far from home', 'good at sports', 'telling the truth'], a: 3 },
-      { q: 'What did the gray light mean?', c: ['The sentence was true.', 'The sentence was neither true nor false.', 'The machine was off.', 'The sentence was too long.'], a: 1 },
+      { q: 'What does ‘honest’ mean?', c: ['very old', 'telling the truth', 'good at sports', 'far from home'], a: 1 },
+      { q: 'What did the gray light mean?', c: ['The sentence was neither true nor false.', 'The sentence was true.', 'The machine was off.', 'The sentence was too long.'], a: 0 },
     ],
     lines: [
       ['해설', 'In an attic, an inventor finished a new machine called the Truth Lamp.'],
@@ -484,8 +484,8 @@ export default {
       'Have you ever heard an argument that seemed right but had a strange ending?',
     ],
     quiz: [
-      { q: 'What does ‘overtake’ mean?', c: ['catch up with and pass', 'fall behind slowly', 'start too early', 'run in a circle'], a: 0 },
-      { q: 'What does the announcer’s math show?', c: ['The tortoise is faster.', 'The race will never end.', 'Endless parts can add up to a limited time.', 'Achilles needs one hundred seconds.'], a: 2 },
+      { q: 'What does ‘overtake’ mean?', c: ['fall behind slowly', 'catch up with and pass', 'start too early', 'run in a circle'], a: 1 },
+      { q: 'What does the announcer’s math show?', c: ['The tortoise is faster.', 'The race will never end.', 'Achilles needs one hundred seconds.', 'Endless parts can add up to a limited time.'], a: 3 },
     ],
     lines: [
       ['해설', 'Imagine a race between Achilles, the fastest Greek hero, and a tortoise.'],
@@ -523,8 +523,8 @@ export default {
       'What do you think about laws that set an exact age for becoming an adult?',
     ],
     quiz: [
-      { q: 'What does ‘grain’ mean in this story?', c: ['a large bag', 'a single small seed', 'a silver coin', 'a type of bread'], a: 1 },
-      { q: 'What does the old woman believe?', c: ['A heap has no border at all.', 'One grain is a heap.', 'The merchant is a liar.', 'There is a border, but we do not know it.'], a: 3 },
+      { q: 'What does ‘grain’ mean in this story?', c: ['a large bag', 'a type of bread', 'a silver coin', 'a single small seed'], a: 3 },
+      { q: 'What does the old woman believe?', c: ['A heap has no border at all.', 'One grain is a heap.', 'There is a border, but we do not know it.', 'The merchant is a liar.'], a: 2 },
     ],
     lines: [
       ['해설', 'On market day, a heap of wheat stood in front of a shop. It had about ten thousand grains.'],
@@ -562,8 +562,8 @@ export default {
       'If we cannot feel another person’s pain, what helps us understand it?',
     ],
     quiz: [
-      { q: 'What does ‘empty’ mean?', c: ['full of light', 'made of wood', 'with nothing inside', 'locked with a key'], a: 2 },
-      { q: 'What was in Soyul’s box?', c: ['a shiny nut', 'a small stone', 'a live beetle', 'nothing at all'], a: 0 },
+      { q: 'What does ‘empty’ mean?', c: ['with nothing inside', 'made of wood', 'full of light', 'locked with a key'], a: 0 },
+      { q: 'What was in Soyul’s box?', c: ['a small stone', 'a shiny nut', 'a live beetle', 'nothing at all'], a: 1 },
     ],
     lines: [
       ['해설', 'On the first day of a forest camp, every child got a small box with a lid.'],
@@ -601,8 +601,8 @@ export default {
       'How would you decide how much help is enough for you to give?',
     ],
     quiz: [
-      { q: 'What does ‘shallow’ mean?', c: ['very cold', 'full of fish', 'far from the road', 'not deep'], a: 3 },
-      { q: 'What worried Doa after she read about Singer’s idea?', c: ['Her teacher would be angry.', 'The need for help seemed to have no end.', 'Her uncle would come home.', 'The pond would get deeper.'], a: 1 },
+      { q: 'What does ‘shallow’ mean?', c: ['not deep', 'full of fish', 'far from the road', 'very cold'], a: 0 },
+      { q: 'What worried Doa after she read about Singer’s idea?', c: ['Her teacher would be angry.', 'Her uncle would come home.', 'The need for help seemed to have no end.', 'The pond would get deeper.'], a: 2 },
     ],
     lines: [
       ['해설', 'Doa wrote a letter to her uncle, who worked for an aid group in another country.'],
@@ -639,7 +639,7 @@ export default {
       'What promise would help protect something you share at school or in your town?',
     ],
     quiz: [
-      { q: 'What does ‘share’ mean when the ten families share the loss?', c: ['divide it among them', 'hide it from others', 'sell it at the market', 'forget about it'], a: 0 },
+      { q: 'What does ‘share’ mean when the ten families share the loss?', c: ['forget about it', 'hide it from others', 'sell it at the market', 'divide it among them'], a: 3 },
       { q: 'What did Elinor Ostrom study?', c: ['how to raise better sheep', 'the price of gold', 'commons that people managed by themselves', 'the chemistry of grass'], a: 2 },
     ],
     lines: [
@@ -678,8 +678,8 @@ export default {
       'Have you ever used the same word as someone else but meant a different thing?',
     ],
     quiz: [
-      { q: 'What does ‘identical’ mean?', c: ['very far away', 'exactly the same', 'slightly wet', 'hard to find'], a: 1 },
-      { q: 'Why does the engineer talk about elms and beeches?', c: ['They grow only on Twin Earth.', 'They need special water.', 'The captain wants to plant them.', 'We can use words without being able to tell the things apart.'], a: 3 },
+      { q: 'What does ‘identical’ mean?', c: ['very far away', 'slightly wet', 'exactly the same', 'hard to find'], a: 2 },
+      { q: 'Why does the engineer talk about elms and beeches?', c: ['They are trees that grow only on Twin Earth.', 'We use words even for things we can’t tell apart.', 'The captain wants to plant them on the new planet.', 'They need the special water found on this planet.'], a: 1 },
     ],
     lines: [
       ['해설', 'From the log of a spaceship. The crew has landed on a planet that looks identical to Earth.'],
@@ -716,8 +716,8 @@ export default {
       'Do you know another famous story whose meaning changed as it spread?',
     ],
     quiz: [
-      { q: 'What does ‘ridiculous’ mean?', c: ['very dangerous', 'easy to repeat', 'so strange that it seems silly', 'hidden in a box'], a: 2 },
-      { q: 'What did Einstein imagine instead of a cat?', c: ['gunpowder', 'a clock', 'a dog', 'a glass of water'], a: 0 },
+      { q: 'What does ‘ridiculous’ mean?', c: ['so strange that it seems silly', 'easy to repeat many times', 'so dangerous that no one dares try it', 'hidden so well that no one finds it'], a: 0 },
+      { q: 'What did Einstein imagine instead of a cat?', c: ['a glass of water', 'a clock', 'a dog', 'gunpowder'], a: 3 },
     ],
     lines: [
       ['해설', 'This is an imaginary interview. No real cat was ever put in this box.'],
@@ -756,8 +756,8 @@ export default {
       'If someone could guess almost all your choices, would you still be free?',
     ],
     quiz: [
-      { q: 'What does ‘predict’ mean?', c: ['lock a box', 'give money away', 'remember the past', 'say what will happen before it does'], a: 3 },
-      { q: 'When did the predictor fill the boxes?', c: ['after they chose', 'the night before', 'during the show', 'a year later'], a: 1 },
+      { q: 'What does ‘predict’ mean?', c: ['say what will happen before it does', 'give money away to a stranger', 'remember what happened in the past', 'lock a box so no one can open it'], a: 0 },
+      { q: 'When did the predictor fill the boxes?', c: ['after they chose', 'a year later', 'during the show', 'the night before'], a: 3 },
     ],
     lines: [
       ['해설', 'A brother and a sister stood on the stage of a game show.'],

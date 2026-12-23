@@ -10,8 +10,8 @@ export default {
       'What price do people pay when their public life and their inner life are different?',
     ],
     quiz: [
-      { q: 'The narrator says one part of Gurov’s life was full of ‘boredom’. What is ‘boredom’?', c: ['the feeling of great anger', 'the feeling of being lost at sea', 'the feeling of having nothing interesting to do', 'the feeling of winning a game'], a: 2 },
-      { q: 'What did the official say when Gurov spoke of the woman in Yalta?', c: ['That the fish had smelled bad', 'That he knew her husband', 'That Gurov should go home', 'That Yalta was too hot'], a: 0 },
+      { q: 'The narrator says one part of Gurov’s life was full of ‘boredom’. What is ‘boredom’?', c: ['the feeling of great anger', 'the feeling of having nothing interesting to do', 'the feeling of being lost at sea', 'the feeling of winning a game'], a: 1 },
+      { q: 'What did the official say when Gurov spoke of the woman in Yalta?', c: ['That Gurov should go home', 'That he knew her husband', 'That the fish had smelled bad', 'That Yalta was too hot'], a: 2 },
     ],
     lines: [
       ['해설', 'In the seaside town of Yalta, people talked of a new face. She was a lady with a little dog.'],
@@ -56,7 +56,7 @@ export default {
       'Has a very small event ever changed the way your whole day looked?',
     ],
     quiz: [
-      { q: 'Ryabovitch was the most ‘timid’ officer in the brigade. What does ‘timid’ mean?', c: ['shy and easily frightened', 'loud and full of jokes', 'strong and quick to fight', 'rich and well dressed'], a: 0 },
+      { q: 'Ryabovitch was the most ‘timid’ officer in the brigade. What does ‘timid’ mean?', c: ['rich and well dressed', 'loud and full of jokes', 'strong and quick to fight', 'shy and easily frightened'], a: 3 },
       { q: 'What surprised Ryabovitch when he told his friends about the kiss?', c: ['They already knew the woman.', 'They were angry with him.', 'They fell asleep at once.', 'The story took only a moment to tell.'], a: 3 },
     ],
     lines: [
@@ -101,8 +101,8 @@ export default {
       'If a comfortable life and a meaningful life pull you apart, what should you think about first?',
     ],
     quiz: [
-      { q: 'What does ‘dowry’ mean in this story?', c: ['a prize for good students', 'the money and property a bride brings', 'the rent for a large house', 'a debt from playing cards'], a: 1 },
-      { q: 'Why did Nikitin not mind losing twelve roubles?', c: ['He had won much more the day before.', 'His friend promised to pay him back.', 'He had not worked for that money.', 'He was happy to help a poor man.'], a: 2 },
+      { q: 'What does ‘dowry’ mean in this story?', c: ['the money and property a bride brings', 'a prize for good students', 'the rent for a large house', 'a debt from playing cards'], a: 0 },
+      { q: 'Why did Nikitin not mind losing twelve roubles?', c: ['He had not worked for that money.', 'His friend promised to pay him back.', 'He had won much more the day before.', 'He was happy to help a poor man.'], a: 0 },
     ],
     lines: [
       ['해설', 'One evening, the air was heavy with lilac. A group of young people rode out of the town on horses.'],
@@ -192,7 +192,7 @@ export default {
       'Have you ever felt loved just for yourself, and not because you were useful?',
     ],
     quiz: [
-      { q: 'Alyosha never saw his ‘wages’. What are ‘wages’?', c: ['letters from home', 'warm winter clothes', 'money paid for work', 'days without work'], a: 2 },
+      { q: 'Alyosha never saw his ‘wages’. What are ‘wages’?', c: ['letters from home', 'warm winter clothes', 'days without work', 'money paid for work'], a: 3 },
       { q: 'Why did the mistress dislike the idea of the marriage?', c: ['Ustinya wanted to leave the town.', 'She thought Ustinya would work less with a baby.', 'Alyosha had broken many pots.', 'Alyosha had to join the army.'], a: 1 },
     ],
     lines: [
@@ -237,7 +237,7 @@ export default {
       'Many people dream of getting rich all at once. Where do we see this dream today?',
     ],
     quiz: [
-      { q: 'Lizaveta was the countess’s ‘ward’. What is a ‘ward’?', c: ['a rival at cards', 'a rich older sister', 'a young person in someone’s care', 'a teacher of dancing'], a: 2 },
+      { q: 'Lizaveta was the countess’s ‘ward’. What is a ‘ward’?', c: ['a rival at cards', 'a rich older sister', 'a teacher of dancing', 'a young person in someone’s care'], a: 3 },
       { q: 'What did Hermann find in his hand on the third evening?', c: ['the queen of spades', 'the ace he had chosen', 'the countess’s letter', 'the seven of hearts'], a: 0 },
     ],
     lines: [
@@ -282,7 +282,7 @@ export default {
       'Can a careless joke still change another person’s life today?',
     ],
     quiz: [
-      { q: 'Vladimir looked for ‘witnesses’ for the wedding. What do ‘witnesses’ do?', c: ['They see an event and can say it happened.', 'They play music for the guests.', 'They cook food for a feast.', 'They drive people through the snow.'], a: 0 },
+      { q: 'Vladimir looked for ‘witnesses’ for the wedding. What do ‘witnesses’ do?', c: ['They play music for the guests.', 'They see an event and can say it happened.', 'They cook food for a feast.', 'They drive people through the snow.'], a: 1 },
       { q: 'Why did Burmin run out of the church?', c: ['He saw Vladimir at the door.', 'The storm broke the windows.', 'The priest was very angry with him.', 'The bride cried that he was the wrong man.'], a: 3 },
     ],
     lines: [
@@ -328,8 +328,8 @@ export default {
       'Do people today still use rank or class as an excuse to treat others badly?',
     ],
     quiz: [
-      { q: 'Viktor ‘shrugged’ and walked away. What did he do when he ‘shrugged’?', c: ['He wiped tears from his eyes.', 'He bent down to pick flowers.', 'He clapped his hands loudly.', 'He raised his shoulders to show he did not care.'], a: 3 },
-      { q: 'What happened to the blue cornflowers in the end?', c: ['Viktor took them to Petersburg.', 'The hunter kept them.', 'Akulina gave them to her father.', 'The wind carried them into the river.'], a: 1 },
+      { q: 'Viktor ‘shrugged’ and walked away. What did he do when he ‘shrugged’?', c: ['He wiped tears from his eyes.', 'He raised his shoulders to show he did not care.', 'He clapped his hands loudly.', 'He bent down to pick flowers.'], a: 1 },
+      { q: 'What happened to the blue cornflowers in the end?', c: ['Viktor took them to Petersburg.', 'Akulina gave them to her father.', 'The hunter kept them.', 'The wind carried them into the river.'], a: 2 },
     ],
     lines: [
       ['해설', 'One day in the middle of September, I was out hunting, and I sat down in a birch wood.'],
@@ -374,8 +374,8 @@ export default {
       'When talent, money, and fame pull in different ways, what should an artist protect?',
     ],
     quiz: [
-      { q: '“A terrible envy took hold of him.” What is ‘envy’?', c: ['joy at a friend’s good news', 'a bad feeling because others have what you want', 'a strong wish to sleep', 'fear of dark places'], a: 1 },
-      { q: 'What happened to the portrait at the auction?', c: ['The artist’s son burned it.', 'Chartkov bought it back.', 'Someone stole it during the story.', 'It was given to a monastery.'], a: 2 },
+      { q: '“A terrible envy took hold of him.” What is ‘envy’?', c: ['joy at a friend’s good news', 'a strong wish to sleep', 'a bad feeling because others have what you want', 'fear of dark places'], a: 2 },
+      { q: 'What happened to the portrait at the auction?', c: ['Someone stole it during the story.', 'Chartkov bought it back.', 'The artist’s son burned it.', 'It was given to a monastery.'], a: 0 },
     ],
     lines: [
       ['해설', 'In a poor picture shop in Petersburg, a young painter named Chartkov picked up a dusty portrait.'],
@@ -419,8 +419,8 @@ export default {
       'How far should we go to help someone who cannot stand up alone?',
     ],
     quiz: [
-      { q: 'Emelyan’s coat was in ‘rags’. What are ‘rags’?', c: ['old, torn pieces of cloth', 'new clothes from a shop', 'bright colors and flowers', 'heavy boxes for clothes'], a: 0 },
-      { q: 'What did Emelyan say just before he died?', c: ['That he had never been hungry', 'That he wanted more wine', 'That he had taken the breeches', 'That Astafy should leave the city'], a: 2 },
+      { q: 'Emelyan’s coat was in ‘rags’. What are ‘rags’?', c: ['heavy boxes for clothes', 'new clothes from a shop', 'bright colors and flowers', 'old, torn pieces of cloth'], a: 3 },
+      { q: 'What did Emelyan say just before he died?', c: ['That he had never been hungry', 'That he wanted more wine', 'That Astafy should leave the city', 'That he had taken the breeches'], a: 3 },
     ],
     lines: [
       ['해설', 'Astafy, an old soldier, rented a corner in my flat and sewed clothes. One day a thief stole my coat.'],
@@ -464,8 +464,8 @@ export default {
       'When we feel lonely in a crowded city, what can bring us out of ourselves?',
     ],
     quiz: [
-      { q: 'The young man upstairs was a new ‘lodger’. What is a ‘lodger’?', c: ['a person who guards a bridge', 'a person who pays to live in another’s house', 'a person who sings at the opera', 'a person who repairs clothes'], a: 1 },
-      { q: 'What did Nastenka’s letter say in the end?', c: ['She was leaving for Moscow alone.', 'She was angry with the dreamer.', 'Her grandmother had fallen ill.', 'She would marry the lodger next week.'], a: 3 },
+      { q: 'The young man upstairs was a new ‘lodger’. What is a ‘lodger’?', c: ['a person who guards a bridge', 'a person who sings at the opera', 'a person who pays to live in another’s house', 'a person who repairs clothes'], a: 2 },
+      { q: 'What did Nastenka’s letter say in the end?', c: ['She was leaving for Moscow alone.', 'She was angry with the dreamer.', 'She would marry the lodger next week.', 'Her grandmother had fallen ill.'], a: 2 },
     ],
     lines: [
       ['해설', 'It was Petersburg, where summer nights are as bright as day. After eight years there, I knew almost no one.'],
@@ -510,7 +510,7 @@ export default {
       'Would you rather know a painful truth, or stay happy without knowing it?',
     ],
     quiz: [
-      { q: 'Lantin called the jewels ‘imitation’. What does ‘imitation’ mean here?', c: ['very old and broken', 'borrowed from a friend', 'too heavy to wear', 'made to look like the real thing'], a: 3 },
+      { q: 'Lantin called the jewels ‘imitation’. What does ‘imitation’ mean here?', c: ['very old and broken', 'made to look like the real thing', 'too heavy to wear', 'borrowed from a friend'], a: 1 },
       { q: 'What was Lantin’s second marriage like?', c: ['His wife was honest but made him unhappy.', 'His wife loved false jewels too.', 'His wife left him for the theater.', 'His wife was gentle and clever with money.'], a: 0 },
     ],
     lines: [
@@ -555,8 +555,8 @@ export default {
       'Why do small lies about small losses often grow into bigger problems?',
     ],
     quiz: [
-      { q: 'Madame Oreille was very ‘thrifty’. What does ‘thrifty’ mean?', c: ['fond of loud parties', 'careful not to waste money', 'always late for work', 'afraid of rainy days'], a: 1 },
-      { q: 'How did the manager finally answer Madame Oreille?', c: ['He sold her a new umbrella.', 'He called the police.', 'He agreed that the company would pay.', 'He asked her husband to come.'], a: 2 },
+      { q: 'Madame Oreille was very ‘thrifty’. What does ‘thrifty’ mean?', c: ['careful not to waste money', 'fond of loud parties', 'always late for work', 'afraid of rainy days'], a: 0 },
+      { q: 'How did the manager finally answer Madame Oreille?', c: ['He sold her a new umbrella.', 'He called the police.', 'He asked her husband to come.', 'He agreed that the company would pay.'], a: 3 },
     ],
     lines: [
       ['해설', 'Madame Oreille was a thrifty woman. Every time a coin left her hand, it seemed to break her heart.'],
@@ -602,7 +602,7 @@ export default {
     ],
     quiz: [
       { q: 'Philippe worked at the ‘forge’. What is a ‘forge’?', c: ['a school for small children', 'a boat on the river', 'a place where metal is heated and shaped', 'a shop that sells bread'], a: 2 },
-      { q: 'What did Philippe tell Simon to say to his mother?', c: ['That he would visit her that evening', 'That he was leaving the village', 'That Simon should change schools', 'That he had lost his job'], a: 0 },
+      { q: 'What did Philippe tell Simon to say to his mother?', c: ['That he was leaving the village', 'That he would visit her that evening', 'That Simon should change schools', 'That he had lost his job'], a: 1 },
     ],
     lines: [
       ['해설', 'The noon bell rang and the school doors opened. But the children did not go home. They stood whispering.'],
@@ -649,8 +649,8 @@ export default {
       'When can the search for perfection ruin the work itself?',
     ],
     quiz: [
-      { q: 'Poussin lived in an ‘attic’. What is an ‘attic’?', c: ['a room just under the roof', 'a garden behind a palace', 'a shop for paints', 'a large hall for dancing'], a: 0 },
-      { q: 'Why had the woman in the painting disappeared?', c: ['Someone had cut the canvas.', 'Rain had washed the paint away.', 'Porbus had hidden the real picture.', 'Frenhofer had painted over her again and again.'], a: 3 },
+      { q: 'Poussin lived in an ‘attic’. What is an ‘attic’?', c: ['a garden behind a palace', 'a room just under the roof', 'a shop for paints', 'a large hall for dancing'], a: 1 },
+      { q: 'Why had the woman in the painting disappeared?', c: ['Frenhofer had painted over her again and again.', 'Rain had washed the paint away.', 'Porbus had hidden the real picture.', 'Someone had cut the canvas.'], a: 0 },
     ],
     lines: [
       ['해설', 'It was a cold morning near the end of 1612 in Paris. A poor young man walked up and down before a painter’s house.'],
@@ -694,8 +694,8 @@ export default {
       'How can we remember faithful work and love that nobody notices?',
     ],
     quiz: [
-      { q: '“The bull charged at them.” What does ‘charged’ mean here?', c: ['asked them for money', 'ran straight at them', 'slowly turned away', 'fell into the water'], a: 1 },
-      { q: 'What did Félicité give to the altar?', c: ['her prayer book', 'Virginie’s little hat', 'a silver candlestick', 'the stuffed parrot'], a: 3 },
+      { q: '“The bull charged at them.” What does ‘charged’ mean here?', c: ['asked them for money', 'slowly turned away', 'ran straight at them', 'fell into the water'], a: 2 },
+      { q: 'What did Félicité give to the altar?', c: ['her prayer book', 'Virginie’s little hat', 'the stuffed parrot', 'a silver candlestick'], a: 2 },
     ],
     lines: [
       ['해설', 'For fifty years, the ladies of Pont-l’Évêque envied Madame Aubain because of her servant, Félicité.'],
@@ -740,8 +740,8 @@ export default {
       'Why is it dangerous to put the honor of a group above a person’s life?',
     ],
     quiz: [
-      { q: 'Gianetto called it the house of a ‘traitor’. What is a ‘traitor’?', c: ['a person who hunts in the hills', 'a person who guards sheep', 'a person who breaks trust and helps the enemy', 'a person who gives food to guests'], a: 2 },
-      { q: 'What did Gamba use to make Fortunato speak?', c: ['a silver watch', 'a bag of gold', 'a new gun', 'a black horse'], a: 0 },
+      { q: 'Gianetto called it the house of a ‘traitor’. What is a ‘traitor’?', c: ['a person who hunts in the hills', 'a person who breaks trust and helps the enemy', 'a person who guards sheep', 'a person who gives food to guests'], a: 1 },
+      { q: 'What did Gamba use to make Fortunato speak?', c: ['a bag of gold', 'a silver watch', 'a new gun', 'a black horse'], a: 1 },
     ],
     lines: [
       ['해설', 'In Corsica, hunted men hid in the thick bushes called the maquis. Mateo Falcone’s house stood near it.'],
@@ -786,7 +786,7 @@ export default {
       'Alphonse cares more about money than love. How is this connected with the anger of Venus?',
     ],
     quiz: [
-      { q: 'The statue’s face was ‘cruel’. What does ‘cruel’ mean?', c: ['tired and ready to sleep', 'ready to hurt others without pity', 'shy in front of strangers', 'broken by age and weather'], a: 1 },
+      { q: 'The statue’s face was ‘cruel’. What does ‘cruel’ mean?', c: ['tired and ready to sleep', 'shy in front of strangers', 'ready to hurt others without pity', 'broken by age and weather'], a: 2 },
       { q: 'What did the widow do with the statue in the end?', c: ['She sold it to a museum.', 'She buried it under a tree.', 'She sent it back to Spain.', 'She had it made into a church bell.'], a: 3 },
     ],
     lines: [
@@ -800,7 +800,7 @@ export default {
       ['해설', 'The next morning I stood before the statue. She was wonderfully beautiful, but her face was proud and cruel.'],
       ['해설', 'On the base were the Latin words cave amantem. They seemed to mean, beware if she loves you.'],
       ['해설', 'The night before, a young man had thrown a stone at her. It bounced back and hit his own head.'],
-      ['해설', 'On the wedding morning, some men were playing a ball game. Traders from Aragon in Spain were winning.'],
+      ['해설', 'On the wedding morning, some men were playing a ball game. Mule drivers from Aragon in Spain were winning.'],
       ['해설', 'Alphonse, in his wedding clothes, ran to join in. But his thick ring hurt his finger as he played.'],
       ['알퐁스', 'It is this cursed ring! It made me miss the ball!'],
       ['해설', 'He put the ring on the Venus’s finger, ran back, and beat the Spaniards completely.'],
@@ -814,7 +814,7 @@ export default {
       ['해설', 'Then a scream woke the house. Alphonse lay dead in the bedroom, and his ring was on the carpet.'],
       ['신부', 'I was lying with my face to the wall. Someone came in. I thought it was my husband. The bed creaked terribly.'],
       ['신부', 'Then my husband came in, too. I turned and saw the statue. It held him in its arms until dawn.'],
-      ['해설', 'People said that the shock had made her lose her mind. The trader from Aragon was soon set free.'],
+      ['해설', 'People said that the shock had made her lose her mind. The mule driver from Aragon was soon set free.'],
       ['해설', 'In the wet garden, deep footprints went to the statue and back. But they did not prove anything.'],
       ['해설', 'On the day I left, the old man looked at the statue and wept. A few months later he died, too.'],
       ['해설', 'His widow had the Venus melted down and made into a bell for the church. The trouble seemed to be over.'],
@@ -831,8 +831,8 @@ export default {
       'Some people live by giving away pieces of themselves. Who are they in our world today?',
     ],
     quiz: [
-      { q: 'What does ‘legend’ mean in this story?', c: ['a bill from a shop', 'a list of names', 'a song for dancing', 'an old story passed down to us'], a: 3 },
-      { q: 'What did the man’s friend do one night?', c: ['He gave the man new shoes.', 'He stole a piece of the gold.', 'He told the wife the secret.', 'He took the man to a doctor.'], a: 1 },
+      { q: 'What does ‘legend’ mean in this story?', c: ['a bill from a shop', 'an old story passed down to us', 'a song for dancing', 'a list of names'], a: 1 },
+      { q: 'What did the man’s friend do one night?', c: ['He stole a piece of the gold.', 'He gave the man new shoes.', 'He told the wife the secret.', 'He took the man to a doctor.'], a: 0 },
     ],
     lines: [
       ['해설', 'Madame, you wrote that my stories are too sad, and you asked for a happy one. I felt sorry when I read it.'],

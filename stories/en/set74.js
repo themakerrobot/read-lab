@@ -10,7 +10,7 @@ export default {
       'Where will your family meet if there is a fire?',
     ],
     quiz: [
-      { q: 'What does ‘thick’ smoke look like?', c: ['clean and clear', 'small and bright', 'dark and heavy', 'pretty and pink'], a: 2 },
+      { q: 'What does ‘thick’ smoke look like?', c: ['clean and clear', 'dark and heavy', 'small and bright', 'pretty and pink'], a: 1 },
       { q: 'Where was the grandfather?', c: ['on the third floor', 'in the fire truck', 'at the fire station', 'at the market'], a: 0 },
     ],
     lines: [
@@ -48,8 +48,8 @@ export default {
       'What kind of bread do you want to make?',
     ],
     quiz: [
-      { q: 'What does ‘tiny’ mean?', c: ['very hot', 'very small', 'very old', 'very loud'], a: 1 },
-      { q: 'What did the child say about the bread?', c: ['It is too salty.', 'It is too cold.', 'It looks like the moon.', 'It looks like a smile.'], a: 3 },
+      { q: 'What does ‘tiny’ mean?', c: ['very hot', 'very loud', 'very old', 'very small'], a: 3 },
+      { q: 'What did the child say about the bread?', c: ['It is too salty.', 'It is too cold.', 'It looks like a smile.', 'It looks like the moon.'], a: 2 },
     ],
     lines: [
       ['해설', 'It is very early. The town is asleep.'],
@@ -86,8 +86,8 @@ export default {
       'Where do you want to go by train?',
     ],
     quiz: [
-      { q: 'What does ‘heavy’ mean?', c: ['not light', 'not long', 'not wet', 'not clean'], a: 0 },
-      { q: 'Why did the train go slowly?', c: ['The driver was sleepy.', 'It was raining a lot.', 'The light was broken.', 'A child was on the track.'], a: 1 },
+      { q: 'What does ‘heavy’ mean?', c: ['not long', 'not light', 'not wet', 'not clean'], a: 1 },
+      { q: 'Why did the train go slowly?', c: ['It was raining a lot.', 'The driver was sleepy.', 'The light was broken.', 'A child was on the track.'], a: 0 },
     ],
     lines: [
       ['해설', 'We are at the front of a long train.'],
@@ -95,8 +95,8 @@ export default {
       ['기관사', 'Brakes, good. Lights, good. Doors, closed!'],
       ['해설', 'She points at each thing and says it out loud.'],
       ['해설', 'This way, she does not forget anything.'],
-      ['관제사', 'This is the control room. You can go now.'],
-      ['기관사', 'Okay. Here we go!'],
+      ['관제사', 'This is the control room. The track is clear.'],
+      ['기관사', 'The light is green. Here we go!'],
       ['해설', 'The train has no round wheel to turn left or right.'],
       ['해설', 'It follows the track. The driver controls the speed.'],
       ['기관사', 'I see a green light. Go!'],
@@ -117,15 +117,15 @@ export default {
 
   'jb1-vet': {
     title: 'The Animal Doctor',
-    names: { 해설: 'Narrator', 수의사: 'Vet', 간호사: 'Nurse', 하나: 'Hana', 토끼: 'Rabbit' },
+    names: { 해설: 'Narrator', 수의사: 'Vet', 동물보건사: 'Vet Nurse', 하나: 'Hana', 토끼: 'Rabbit' },
     outro: [
       'Did you like the rabbit’s story?',
       'If you could not talk, how would you say it hurts?',
       'How can you take good care of an animal?',
     ],
     quiz: [
-      { q: 'What is a ‘clue’?', c: ['a thing that helps you find an answer', 'a bed for a rabbit', 'a kind of dry grass', 'a sound from the heart'], a: 0 },
-      { q: 'What was wrong with the rabbit?', c: ['It had a cold.', 'It hurt its leg.', 'Its teeth were too long.', 'It ate too much grass.'], a: 2 },
+      { q: 'What is a ‘clue’?', c: ['a sound from the heart', 'a bed for a rabbit', 'a kind of dry grass', 'a thing that helps you find an answer'], a: 3 },
+      { q: 'What was wrong with the rabbit?', c: ['It had a cold.', 'Its teeth were too long.', 'It hurt its leg.', 'It ate too much grass.'], a: 1 },
     ],
     lines: [
       ['해설', 'Hana runs into the animal hospital.'],
@@ -134,13 +134,13 @@ export default {
       ['토끼', 'I hurt, but I cannot tell them.'],
       ['해설', 'Animals cannot say where it hurts.'],
       ['해설', 'So a vet looks for clues.'],
-      ['간호사', 'The rabbit lost some weight.'],
+      ['동물보건사', 'The rabbit lost some weight.'],
       ['수의사', 'Its heart sounds good. Thump, thump.'],
       ['토끼', 'Not there. Look at my mouth!'],
       ['수의사', 'Hana, did you see anything different?'],
       ['하나', 'Yes. Its chin was always wet.'],
       ['수의사', 'That is a very good clue!'],
-      ['해설', 'The nurse holds the rabbit in a soft towel.'],
+      ['해설', 'The vet nurse holds the rabbit in a soft towel.'],
       ['해설', 'The vet looks into its mouth with a small light.'],
       ['수의사', 'I see it! The back teeth are too long.'],
       ['하나', 'Do rabbit teeth grow?'],
@@ -148,7 +148,7 @@ export default {
       ['하나', 'Oh. I gave it too many soft snacks.'],
       ['수의사', 'That is okay. Now you know. Give it dry grass.'],
       ['해설', 'The rabbit sleeps, and the vet fixes its teeth.'],
-      ['간호사', 'Its heart is fine. I am watching.'],
+      ['동물보건사', 'Its heart is fine. I am watching.'],
       ['해설', 'Later, the rabbit wakes up and eats some grass.'],
       ['토끼', 'Crunch, crunch! It does not hurt now!'],
       ['해설', 'Look carefully, and you can hear an animal’s heart.'],
@@ -164,14 +164,14 @@ export default {
       'When did you want more but stop?',
     ],
     quiz: [
-      { q: 'Grandma said, I ‘hold my breath’. What does she do?', c: ['She sings a song.', 'She runs very fast.', 'She does not breathe.', 'She blows up a balloon.'], a: 2 },
-      { q: 'What did Grandma do with the small shell?', c: ['She ate it.', 'She put it back.', 'She gave it to Jiwoo.', 'She sold it.'], a: 1 },
+      { q: 'Grandma said, I ‘hold my breath’. What does she do?', c: ['She sings a song.', 'She runs very fast.', 'She blows up a balloon.', 'She does not breathe.'], a: 3 },
+      { q: 'What did Grandma do with the small shell?', c: ['She put it back.', 'She ate it.', 'She gave it to Jiwoo.', 'She sold it.'], a: 0 },
     ],
     lines: [
       ['해설', 'Jiwoo visits Grandma on Jeju Island.'],
       ['지우', 'Grandma, where are you going?'],
       ['할머니', 'To the sea. I am a haenyeo.'],
-      ['해설', 'Haenyeo dive for shells and other sea food.'],
+      ['해설', 'Haenyeo dive for shells and other seafood.'],
       ['지우', 'Where is your air tank?'],
       ['할머니', 'I do not use one. I hold my breath.'],
       ['지우', 'What is this round thing?'],
@@ -204,8 +204,8 @@ export default {
       'Who do you want to write a letter to?',
     ],
     quiz: [
-      { q: 'What is a ‘hill’?', c: ['a deep river', 'a high piece of land', 'a red box', 'a big machine'], a: 1 },
-      { q: 'Where did Grandpa live?', c: ['next to the bakery', 'in the post office', 'in a big city', 'in the house with a blue gate'], a: 3 },
+      { q: 'What is a ‘hill’?', c: ['a deep river', 'a red box', 'a high piece of land', 'a big machine'], a: 2 },
+      { q: 'Where did Grandpa live?', c: ['next to the bakery', 'in the house with a blue gate', 'in a big city', 'in the post office'], a: 1 },
     ],
     lines: [
       ['해설', 'I am a letter in a yellow envelope.'],
@@ -243,7 +243,7 @@ export default {
       'What do you check before you do a big thing?',
     ],
     quiz: [
-      { q: 'What does ‘land’ mean here?', c: ['fly up high', 'come down to the ground', 'turn to the right', 'go into a cloud'], a: 1 },
+      { q: 'What does ‘land’ mean here?', c: ['fly up high', 'go into a cloud', 'turn to the right', 'come down to the ground'], a: 3 },
       { q: 'What did the co-pilot do with a flashlight?', c: ['He read a book.', 'He looked for a child.', 'He looked at the plane.', 'He made a sign.'], a: 2 },
     ],
     lines: [
@@ -282,8 +282,8 @@ export default {
       'Who do you want to thank in your town?',
     ],
     quiz: [
-      { q: 'Minjun wrote a ‘note’. What is a note?', c: ['a short letter', 'a broken cup', 'a warm coat', 'a big truck'], a: 0 },
-      { q: 'What hurt the cleaner’s hand?', c: ['a heavy bag', 'a hot cup', 'broken glass', 'a sharp leaf'], a: 2 },
+      { q: 'Minjun wrote a ‘note’. What is a note?', c: ['a warm coat', 'a broken cup', 'a short letter', 'a big truck'], a: 2 },
+      { q: 'What hurt the cleaner’s hand?', c: ['a heavy bag', 'a hot cup', 'a sharp leaf', 'broken glass'], a: 3 },
     ],
     lines: [
       ['해설', 'Swish, swish. Minjun hears a sound early in the morning.'],
@@ -320,8 +320,8 @@ export default {
       'What food did you not like at first?',
     ],
     quiz: [
-      { q: 'What does ‘sweet’ food taste like?', c: ['like salt', 'like water', 'like a lemon', 'like honey'], a: 3 },
-      { q: 'What shape were the carrots?', c: ['hearts', 'moons', 'stars', 'balls'], a: 2 },
+      { q: 'What does ‘sweet’ food taste like?', c: ['like salt', 'like water', 'like honey', 'like a lemon'], a: 2 },
+      { q: 'What shape were the carrots?', c: ['stars', 'moons', 'hearts', 'balls'], a: 0 },
     ],
     lines: [
       ['해설', 'It is early, but the school kitchen is busy.'],
@@ -358,8 +358,8 @@ export default {
       'What book do you want to find at the library?',
     ],
     quiz: [
-      { q: 'What does ‘empty’ mean?', c: ['full of books', 'with nothing in it', 'very tall', 'painted green'], a: 1 },
-      { q: 'Who had the book about the green caterpillar?', c: ['a grandma by the window', 'a boy at the door', 'the librarian', 'Doyun’s teacher'], a: 0 },
+      { q: 'What does ‘empty’ mean?', c: ['full of books', 'painted green', 'very tall', 'with nothing in it'], a: 3 },
+      { q: 'Who had the book about the green caterpillar?', c: ['a boy at the door', 'a grandma by the window', 'the librarian', 'Doyun’s teacher'], a: 1 },
     ],
     lines: [
       ['해설', 'Doyun comes to the library.'],
@@ -397,8 +397,8 @@ export default {
       'What job do you want a robot to do?',
     ],
     quiz: [
-      { q: 'What does ‘fell down’ mean?', c: ['dropped to the floor', 'went up the stairs', 'jumped over a wall', 'sat on a chair'], a: 0 },
-      { q: 'What did the robot carry on Friday?', c: ['a big box', 'a notebook', 'a mountain', 'a cup of water'], a: 3 },
+      { q: 'What does ‘fell down’ mean?', c: ['sat on a chair', 'went up the stairs', 'jumped over a wall', 'dropped to the floor'], a: 3 },
+      { q: 'What did the robot carry on Friday?', c: ['a cup of water', 'a notebook', 'a mountain', 'a big box'], a: 0 },
     ],
     lines: [
       ['해설', 'Let’s read an engineer’s diary.'],
@@ -412,7 +412,7 @@ export default {
       ['엔지니어', 'The legs move too late.'],
       ['동료', 'Let’s make them move faster.'],
       ['해설', 'The engineer writes new orders on the computer.'],
-      ['엔지니어', 'Wednesday. Ten steps! But the door step stopped it.'],
+      ['엔지니어', 'Wednesday. Ten steps! But the doorstep stopped it.'],
       ['로봇', 'Beep. There was a small mountain.'],
       ['동료', 'Then lift your feet higher!'],
       ['해설', 'On Thursday, one screw was loose.'],
@@ -435,8 +435,8 @@ export default {
       'What do you want in your dream library?',
     ],
     quiz: [
-      { q: 'What is a ‘model’ in this story?', c: ['a tall tree', 'a small copy of a building', 'a hard hat', 'a big rock'], a: 1 },
-      { q: 'What can Jiho see from the library window?', c: ['the river', 'the market', 'a school', 'the big tree'], a: 3 },
+      { q: 'What is a ‘model’ in this story?', c: ['a tall tree in a park', 'a hard hat for a builder', 'a small copy of a building', 'a big rock under a house'], a: 2 },
+      { q: 'What can Jiho see from the library window?', c: ['the river', 'the big tree', 'a school', 'the market'], a: 1 },
     ],
     lines: [
       ['해설', 'The town wants a little library.'],
@@ -473,7 +473,7 @@ export default {
       'When did the weather news help you?',
     ],
     quiz: [
-      { q: 'When do you use an ‘umbrella’?', c: ['when I sleep', 'when it rains', 'when I eat', 'when I read'], a: 1 },
+      { q: 'When do you use an ‘umbrella’?', c: ['when it rains', 'when I sleep', 'when I eat', 'when I read'], a: 0 },
       { q: 'Who makes the last choice about the weather news?', c: ['the computer', 'the clouds', 'people', 'the kid reporter'], a: 2 },
     ],
     lines: [
@@ -510,8 +510,8 @@ export default {
       'Can you say your home address?',
     ],
     quiz: [
-      { q: 'What does ‘calm’ mean?', c: ['loud and angry', 'sleepy and tired', 'fast and strong', 'quiet and not afraid'], a: 3 },
-      { q: 'Where was the list of Grandpa’s medicine?', c: ['on the refrigerator', 'in the ambulance', 'under the bed', 'at the hospital'], a: 0 },
+      { q: 'What does ‘calm’ mean?', c: ['loud and angry', 'quiet and not afraid', 'fast and strong', 'sleepy and tired'], a: 1 },
+      { q: 'Where was the list of Grandpa’s medicine?', c: ['under the bed', 'in the ambulance', 'on the refrigerator', 'at the hospital'], a: 2 },
     ],
     lines: [
       ['해설', 'Ring, ring! It is late at night.'],
@@ -548,7 +548,7 @@ export default {
       'What food from a farm did you eat today?',
     ],
     quiz: [
-      { q: 'What is a ‘weed’?', c: ['a bird that eats rice', 'a hat for the sun', 'a plant the farmer does not want', 'a tool for digging'], a: 2 },
+      { q: 'What is a ‘weed’?', c: ['a bird that eats rice', 'a plant the farmer does not want', 'a hat for the sun', 'a tool for digging'], a: 1 },
       { q: 'What did the farmer do for the scarecrow?', c: ['She fixed his hat.', 'She gave him water.', 'She gave him a new leg.', 'She took him home.'], a: 0 },
     ],
     lines: [
@@ -585,8 +585,8 @@ export default {
       'What would you put in a museum?',
     ],
     quiz: [
-      { q: 'What is a ‘crack’?', c: ['a thin broken line', 'a shiny gold ring', 'a kind of soup', 'a dark room'], a: 0 },
-      { q: 'How did the black marks get on the pot?', c: ['from paint', 'from rain', 'from a pencil', 'from a cooking fire'], a: 3 },
+      { q: 'What is a ‘crack’?', c: ['a shiny gold ring', 'a thin broken line', 'a kind of soup', 'a dark room'], a: 1 },
+      { q: 'How did the black marks get on the pot?', c: ['from paint', 'from a cooking fire', 'from a pencil', 'from rain'], a: 1 },
     ],
     lines: [
       ['해설', 'There is an old pot in a museum.'],
@@ -624,8 +624,8 @@ export default {
       'Who would be the hero of your game?',
     ],
     quiz: [
-      { q: 'What is a ‘bug’ in a computer game?', c: ['a sound of a jump', 'a new friend', 'a mistake in the program', 'a prize for a winner'], a: 2 },
-      { q: 'What did they add to help the children?', c: ['a yellow light', 'a louder sound', 'a new cat', 'a higher wall'], a: 0 },
+      { q: 'What is a ‘bug’ in a computer game?', c: ['a sound of a jump', 'a new friend', 'a prize for a winner', 'a mistake in the program'], a: 3 },
+      { q: 'What did they add to help the children?', c: ['a higher wall', 'a louder sound', 'a new cat', 'a yellow light'], a: 3 },
     ],
     lines: [
       ['해설', 'Four people sit around a table.'],
@@ -637,7 +637,7 @@ export default {
       ['기획자', 'The game must not be too easy or too hard.'],
       ['해설', 'After some months, the cat walks on the screen.'],
       ['시험담당', 'Now it is my turn. I will play in a silly way!'],
-      ['해설', 'He walks back. He hits the wall many times.'],
+      ['해설', 'He walks backward. He hits the wall many times.'],
       ['시험담당', 'Look! The cat jumps and does not come down!'],
       ['그림담당', 'Our cat is going to space!'],
       ['기획자', 'Boing, boing, boing! The sound does not stop!'],
@@ -662,8 +662,8 @@ export default {
       'What would you draw in your own book?',
     ],
     quiz: [
-      { q: 'What is a ‘shadow’?', c: ['a loud noise at night', 'a dark shape that follows you', 'a page in a book', 'a color of paint'], a: 1 },
-      { q: 'What did the writer take out of page ten?', c: ['the elephant', 'the colors', 'some words', 'the shadow'], a: 2 },
+      { q: 'What is a ‘shadow’?', c: ['a dark shape that follows you', 'a loud noise at night', 'a page in a book', 'a color of paint'], a: 0 },
+      { q: 'What did the writer take out of page ten?', c: ['the elephant', 'the colors', 'the shadow', 'some words'], a: 3 },
     ],
     lines: [
       ['해설', 'It is late at night. A small elephant is on the desk.'],
@@ -700,8 +700,8 @@ export default {
       'Did someone help you on a bus?',
     ],
     quiz: [
-      { q: 'The boy said, I am ‘late’. What does it mean?', c: ['He is very hungry.', 'He is very happy.', 'He is before time.', 'He is after the right time.'], a: 3 },
-      { q: 'What came out of the side street first?', c: ['a dog', 'a ball', 'a bike', 'a taxi'], a: 1 },
+      { q: 'The boy said, I am ‘late’. What does it mean?', c: ['He is very hungry.', 'He is very happy.', 'He is after the right time.', 'He is before time.'], a: 2 },
+      { q: 'What came out of the side street first?', c: ['a dog', 'a bike', 'a ball', 'a taxi'], a: 2 },
     ],
     lines: [
       ['해설', 'Stars are still in the sky. A bus driver starts work.'],
@@ -738,8 +738,8 @@ export default {
       'What do you want to know about the sky?',
     ],
     quiz: [
-      { q: 'What is a ‘telescope’ for?', c: ['making tea', 'looking at far things', 'opening the roof', 'driving up a mountain'], a: 1 },
-      { q: 'What is an asteroid in this story?', c: ['a warm drink', 'a white cloud', 'a round roof', 'a small rock in space'], a: 3 },
+      { q: 'What is a ‘telescope’ for?', c: ['looking at far things', 'making tea', 'opening the roof', 'driving up a mountain'], a: 0 },
+      { q: 'What is an asteroid in this story?', c: ['a small rock in space', 'a white cloud', 'a round roof', 'a warm drink'], a: 0 },
     ],
     lines: [
       ['해설', 'Byeori visits her mom’s work. It is on a high mountain.'],

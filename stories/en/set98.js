@@ -10,8 +10,8 @@ export default {
       'What game do you want to win?',
     ],
     quiz: [
-      { q: 'What does the ‘last’ stone mean?', c: ['the biggest stone', 'the final stone', 'the first stone', 'the prettiest stone'], a: 1 },
-      { q: 'Five stones are left. It is your turn. How many should you take?', c: ['one', 'three', 'two', 'zero'], a: 2 },
+      { q: 'What does the ‘last’ stone mean?', c: ['the biggest stone', 'the prettiest stone', 'the first stone', 'the final stone'], a: 3 },
+      { q: 'Five stones are left. It is your turn. How many should you take?', c: ['one', 'two', 'three', 'zero'], a: 1 },
     ],
     lines: [
       ['해설', 'Seven stones were by the river.'],
@@ -30,6 +30,7 @@ export default {
       ['해설', 'There are seven stones. Raccoon goes first.'],
       ['해설', 'Wait! How many should he take first?'],
       ['너구리', 'Six is two groups of three. I will leave six.'],
+      ['너구리', 'You take one, I take two. You take two, I take one.'],
       ['해설', 'Raccoon took one stone. Six were left.'],
       ['수달', 'I take two. Four are left.'],
       ['너구리', 'I take one. Three are left!'],
@@ -48,8 +49,8 @@ export default {
       'Do you think about your friend’s next move?',
     ],
     quiz: [
-      { q: 'A ‘corner’ is one part of a square. Where is it?', c: ['in the center', 'outside', 'under it', 'where two sides meet'], a: 3 },
-      { q: 'You have boxes three and five. Which box makes a line?', c: ['box seven', 'box one', 'box four', 'box nine'], a: 0 },
+      { q: 'A ‘corner’ is one part of a square. Where is it?', c: ['in the center', 'outside', 'where two sides meet', 'under it'], a: 2 },
+      { q: 'You have boxes three and five. Which box makes a line?', c: ['box one', 'box seven', 'box four', 'box nine'], a: 1 },
     ],
     lines: [
       ['해설', 'It was a rainy day. Sia and Uncle played a game.'],
@@ -85,8 +86,8 @@ export default {
       'What animal will you hide in your game?',
     ],
     quiz: [
-      { q: '“The cards become ‘half’ each time.” If you have eight, what is half?', c: ['two', 'six', 'four', 'ten'], a: 2 },
-      { q: 'Which card has no wings and lives only in water?', c: ['the bee', 'the goldfish', 'the rabbit', 'the sparrow'], a: 1 },
+      { q: '“The cards become ‘half’ each time.” If you have eight, what is half?', c: ['two', 'four', 'six', 'ten'], a: 1 },
+      { q: 'Which card has no wings and lives only in water?', c: ['the bee', 'the sparrow', 'the rabbit', 'the goldfish'], a: 3 },
     ],
     lines: [
       ['해설', 'One night, Grandma put down eight cards.'],
@@ -122,8 +123,8 @@ export default {
       'How do you find a page in a thick book?',
     ],
     quiz: [
-      { q: 'What does ‘guard’ mean in this story?', c: ['keep something safe', 'break something', 'read a book', 'sell something'], a: 0 },
-      { q: 'The number is from one to seven. Which number is in the middle?', c: ['two', 'seven', 'one', 'four'], a: 3 },
+      { q: 'What does ‘guard’ mean in this story?', c: ['read a book', 'break something', 'keep something safe', 'sell something'], a: 2 },
+      { q: 'The number is from one to seven. Which number is in the middle?', c: ['two', 'four', 'one', 'seven'], a: 1 },
     ],
     lines: [
       ['해설', 'A big dragon sat at the library door.'],
@@ -160,8 +161,8 @@ export default {
       'Did a wrong answer ever help you?',
     ],
     quiz: [
-      { q: '“Press each number ‘once’.” How many times is that?', c: ['two times', 'three times', 'many times', 'one time'], a: 3 },
-      { q: 'No bell for two, five, eight or five, eight, two. What is the code?', c: ['eight, two, five', 'five, two, eight', 'eight, five, two', 'two, eight, five'], a: 0 },
+      { q: '“Press each number ‘once’.” How many times is that?', c: ['two times', 'one time', 'many times', 'three times'], a: 1 },
+      { q: 'Two, five, eight: no bell. Five, eight, two: no bell. What is the code?', c: ['eight, two, five', 'five, two, eight', 'eight, five, two', 'two, eight, five'], a: 0 },
     ],
     lines: [
       ['해설', 'Mouse found an old box under a tree.'],
@@ -234,8 +235,8 @@ export default {
       'Can you tell two things that look the same?',
     ],
     quiz: [
-      { q: 'What is the opposite of ‘heavy’?', c: ['big', 'round', 'light', 'full'], a: 2 },
-      { q: 'Bori tries again. The scale says twelve grams. Which bag is heavy?', c: ['the first bag', 'the second bag', 'the third bag', 'the fourth bag'], a: 1 },
+      { q: 'What is the opposite of ‘heavy’?', c: ['big', 'light', 'round', 'full'], a: 1 },
+      { q: 'You do the same with new bags. The scale says twelve grams. Which bag is heavy?', c: ['the second bag', 'the first bag', 'the third bag', 'the fourth bag'], a: 0 },
     ],
     lines: [
       ['해설', 'Grandma had a little marble shop.'],
@@ -271,8 +272,8 @@ export default {
       'What can you draw without lifting your pencil?',
     ],
     quiz: [
-      { q: 'Which number is ‘odd’?', c: ['two', 'three', 'four', 'six'], a: 1 },
-      { q: 'Penguin starts at Bear’s house and cleans every road once. Where does he stop?', c: ['at Fox’s house', 'at Rabbit’s house', 'at Duck’s house', 'at Bear’s house'], a: 0 },
+      { q: 'Which number is ‘odd’?', c: ['three', 'two', 'four', 'six'], a: 0 },
+      { q: 'Penguin starts at Bear’s house and cleans every road once. Where does he stop?', c: ['at Rabbit’s house', 'at Fox’s house', 'at Duck’s house', 'at Bear’s house'], a: 1 },
     ],
     lines: [
       ['해설', 'Snow covered the roads of a small village.'],
@@ -346,7 +347,7 @@ export default {
     ],
     quiz: [
       { q: 'How many socks are in one ‘pair’?', c: ['two', 'one', 'three', 'four'], a: 0 },
-      { q: 'There are many socks in three colors. How many make a sure pair?', c: ['two', 'three', 'ten', 'four'], a: 3 },
+      { q: 'There are many socks in three colors. What is the smallest number for a sure pair?', c: ['four', 'three', 'ten', 'two'], a: 0 },
     ],
     lines: [
       ['해설', 'The lights went out. The house was dark.'],
@@ -361,7 +362,7 @@ export default {
       ['리아', 'Then you already have a black pair!'],
       ['도윤', 'Oh, you are right!'],
       ['해설', 'There are only two colors, black and white.'],
-      ['해설', 'Wait! How many socks make a sure pair?'],
+      ['해설', 'Wait! What is the smallest number for a sure pair?'],
       ['리아', 'Think of bad luck. You take two socks.'],
       ['도윤', 'One black and one white. No pair.'],
       ['리아', 'Now take one more.'],
@@ -381,12 +382,12 @@ export default {
       'How many hugs can your family share?',
     ],
     quiz: [
-      { q: 'What is a ‘guest’?', c: ['a person who visits', 'a kind of candy', 'a small star', 'a fast ship'], a: 0 },
-      { q: 'Four friends all shake hands once with each other. How many handshakes?', c: ['four', 'eight', 'twelve', 'six'], a: 3 },
+      { q: 'What is a ‘guest’?', c: ['a fast ship', 'a kind of candy', 'a small star', 'a person who visits'], a: 3 },
+      { q: 'Four friends all shake hands once with each other. How many handshakes?', c: ['four', 'eight', 'six', 'twelve'], a: 2 },
     ],
     lines: [
       ['해설', 'Five guests met at a space station.'],
-      ['대장', 'Everyone will shake hands once with everyone else.'],
+      ['대장', 'I am a guest, too! We will all shake hands once with each other.'],
       ['로봇', 'Beep! One star candy for each handshake.'],
       ['대장', 'How many candies do we need?'],
       ['뽀글이', 'I am Bubbles! Each guest shakes four hands.'],
@@ -418,14 +419,14 @@ export default {
     ],
     quiz: [
       { q: 'What is the opposite of the ‘top’?', c: ['the side', 'the bottom', 'the middle', 'the door'], a: 1 },
-      { q: 'Six steps have five plus eight ways. How many ways is that?', c: ['six', 'ten', 'thirteen', 'eleven'], a: 2 },
+      { q: 'Now there are six steps. How many ways are there?', c: ['six', 'ten', 'eleven', 'thirteen'], a: 3 },
     ],
     lines: [
       ['해설', 'A small tower had five stone steps.'],
       ['폴짝이', 'I can jump one step or two steps!'],
       ['달팽이', 'How many ways can you go up?'],
       ['폴짝이', 'All ones or all twos. Two ways?'],
-      ['달팽이', 'You can mix ones and twos, too.'],
+      ['달팽이', 'With all twos, one step is left. Mix ones and twos!'],
       ['달팽이', 'Start with small stairs.'],
       ['폴짝이', 'One step has one way. Two steps have two ways.'],
       ['폴짝이', 'Three steps? One one one, one two, two one. Three ways!'],
@@ -454,7 +455,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘share’ mean?', c: ['throw it away', 'use it together', 'hide it well', 'break it in two'], a: 1 },
-      { q: 'How many sticks do five squares in one row need?', c: ['sixteen', 'fifteen', 'eighteen', 'twenty'], a: 0 },
+      { q: 'How many sticks do five squares in one row need?', c: ['twenty', 'fifteen', 'eighteen', 'sixteen'], a: 3 },
     ],
     lines: [
       ['해설', 'Beaver had twelve sticks. They were all the same length.'],
@@ -489,8 +490,8 @@ export default {
       'What can you do in seven minutes?',
     ],
     quiz: [
-      { q: '“Turn them ‘over’.” What do you do with a sand clock?', c: ['wash it', 'hide it', 'put it upside down', 'fill it with water'], a: 2 },
-      { q: 'Turn over four-minute and seven-minute clocks together. Four minutes end. How much is left?', c: ['one minute', 'four minutes', 'seven minutes', 'three minutes'], a: 3 },
+      { q: '“Turn them ‘over’.” What do you do with a sand clock?', c: ['wash it', 'hide it', 'fill it with water', 'put it upside down'], a: 3 },
+      { q: 'Four-minute and seven-minute clocks start together. When the small one ends, how much is left?', c: ['one minute', 'four minutes', 'three minutes', 'seven minutes'], a: 2 },
     ],
     lines: [
       ['해설', 'The kitchen clock stopped.'],
@@ -525,7 +526,7 @@ export default {
     ],
     quiz: [
       { q: 'How many days are in one ‘week’?', c: ['seven', 'five', 'ten', 'three'], a: 0 },
-      { q: 'On this calendar, which day is just below day fourteen?', c: ['day fifteen', 'day twenty', 'day twenty-four', 'day twenty-one'], a: 3 },
+      { q: 'On this calendar, which day is just below day fourteen?', c: ['day fifteen', 'day twenty', 'day twenty-one', 'day twenty-four'], a: 2 },
     ],
     lines: [
       ['해설', 'Grandpa had a calendar. Each row was one week.'],
@@ -561,7 +562,7 @@ export default {
     ],
     quiz: [
       { q: 'An acorn was ‘alone’. What does the word mean?', c: ['very big', 'very old', 'with no partner', 'under the tree'], a: 2 },
-      { q: 'Four plates all have odd numbers. Which total is possible?', c: ['nine', 'twelve', 'eleven', 'thirteen'], a: 1 },
+      { q: 'Four plates all have odd numbers. Which total is possible?', c: ['twelve', 'nine', 'eleven', 'thirteen'], a: 0 },
     ],
     lines: [
       ['해설', 'Tori the squirrel got ready for a party.'],
@@ -595,7 +596,7 @@ export default {
       'What do you do to stay focused?',
     ],
     quiz: [
-      { q: 'What does ‘switch’ mean here?', c: ['drink from two cups', 'break the cups', 'wash the cups', 'change the places of two cups'], a: 3 },
+      { q: 'What does ‘switch’ mean here?', c: ['drink from two cups', 'break the cups', 'change the places of two cups', 'wash the cups'], a: 2 },
       { q: 'The marble is left. Switch left and right, then middle and right. Where now?', c: ['in the middle', 'on the left', 'on the right', 'on the floor'], a: 0 },
     ],
     lines: [
@@ -631,7 +632,7 @@ export default {
       'Can you give orders from your door to your room?',
     ],
     quiz: [
-      { q: 'What is a ‘corner’ in this story?', c: ['where you turn', 'a cup of tea', 'a kind of robot', 'a warm bed'], a: 0 },
+      { q: 'What is a ‘corner’ in this story?', c: ['a warm bed', 'a cup of tea', 'a kind of robot', 'where you turn'], a: 3 },
       { q: 'You turned left at a corner. You come back the same way. How do you turn?', c: ['left', 'not at all', 'right', 'two times around'], a: 2 },
     ],
     lines: [
@@ -667,8 +668,8 @@ export default {
       'Did you ever let a friend go first?',
     ],
     quiz: [
-      { q: 'You ‘wait’ in a line. What do you do?', c: ['push your friends', 'stay until your turn', 'run around', 'go home first'], a: 1 },
-      { q: 'Three friends need two, four, and seven minutes. Who goes first for less waiting?', c: ['the four-minute friend', 'the seven-minute friend', 'It is all the same.', 'the two-minute friend'], a: 3 },
+      { q: 'You ‘wait’ in a line. What do you do?', c: ['push your friends', 'run around', 'stay until your turn', 'go home first'], a: 2 },
+      { q: 'Three friends need two, four, and seven minutes. Who goes first for less waiting?', c: ['the four-minute friend', 'the two-minute friend', 'It is all the same.', 'the seven-minute friend'], a: 1 },
     ],
     lines: [
       ['해설', 'Three friends came to a spring at the same time.'],
@@ -704,7 +705,7 @@ export default {
       'Which seat do you like at home?',
     ],
     quiz: [
-      { q: '“Rabbit has only one ‘choice’.” What is a choice?', c: ['a cup of hot tea', 'a cold day', 'a thing you can pick', 'a loud sound'], a: 2 },
+      { q: '“Rabbit has only one ‘choice’.” What is a choice?', c: ['a cup of hot tea', 'a cold day', 'a loud sound', 'a thing you can pick'], a: 3 },
       { q: 'Who got a seat first in the end?', c: ['the friend with one choice', 'the friend who came first', 'the friend who was loud', 'the friend who liked books'], a: 0 },
     ],
     lines: [

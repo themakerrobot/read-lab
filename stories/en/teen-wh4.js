@@ -10,8 +10,8 @@ export default {
       'Which of the rights we enjoy today had to be demanded by someone first?',
     ],
     quiz: [
-      { q: 'What does ‘abolished’ mean?', c: ['made much stronger', 'written down again', 'paid for by the king', 'officially ended'], a: 3 },
-      { q: 'Why did the women march to Versailles in October 1789?', c: ['To see the new palace', 'Bread was still short in Paris', 'To join the army', 'To free the prisoners of the Bastille'], a: 1 },
+      { q: 'What does ‘abolished’ mean?', c: ['made much stronger', 'officially ended', 'paid for by the king', 'written down again'], a: 1 },
+      { q: 'Why did the women march to Versailles in October 1789?', c: ['Bread was still short in Paris', 'To see the new palace', 'To join the army', 'To free the prisoners of the Bastille'], a: 0 },
     ],
     lines: [
       ['해설', 'Imagine a small print shop in Paris. Ten years of revolution pass across its table.'],
@@ -27,7 +27,8 @@ export default {
       ['해설', 'In October, bread was still short. Market women led a march to Versailles.'],
       ['빵집주인', 'We walked there in the rain. The royal family came back to Paris with us.'],
       ['견습생', 'Does the declaration include you too?'],
-      ['빵집주인', 'I cannot even vote. So a writer named Olympe de Gouges wrote a declaration for women.'],
+      ['빵집주인', 'I cannot even vote. I would like to ask that question too.'],
+      ['해설', 'In 1791, a writer named Olympe de Gouges wrote a declaration for women.'],
       ['해설', 'In 1792 the monarchy was abolished, and France became a republic. The king was executed the next year.'],
       ['해설', 'War and revolt followed. Robespierre’s side had many opponents quickly tried and executed. This was the Terror.'],
       ['견습생', 'The man who ordered posters from us yesterday was arrested today.'],
@@ -49,8 +50,8 @@ export default {
       'If a history book says little about an event, what should we look for?',
     ],
     quiz: [
-      { q: 'What does ‘plantation’ mean in this story?', c: ['a small school for children', 'a fort beside a harbor', 'a large farm growing crops to sell', 'a ship that carries soldiers'], a: 2 },
-      { q: 'Why had French warships come to Haiti in 1825?', c: ['To bring food and medicine', 'To take Toussaint home', 'To ask for help in a war', 'To demand a large payment'], a: 3 },
+      { q: 'What does ‘plantation’ mean in this story?', c: ['a small school for children', 'a large farm growing crops to sell', 'a fort beside a harbor', 'a ship that carries soldiers'], a: 1 },
+      { q: 'Why had French warships come to Haiti in 1825?', c: ['To demand a large payment', 'To take Toussaint home', 'To ask for help in a war', 'To bring food and medicine'], a: 0 },
     ],
     lines: [
       ['해설', 'This story imagines a night with a grandmother and her granddaughter, but its history is real.'],
@@ -88,7 +89,7 @@ export default {
       'When a strong leader promises order, what should citizens check?',
     ],
     quiz: [
-      { q: 'What does ‘exile’ mean in this story?', c: ['being forced to live far away', 'winning a final battle', 'becoming a judge', 'being paid by the state'], a: 0 },
+      { q: 'What does ‘exile’ mean in this story?', c: ['becoming a judge', 'winning a final battle', 'being forced to live far away', 'being paid by the state'], a: 2 },
       { q: 'What did Napoleon’s government do in 1802?', c: ['It gave women the vote', 'It freed all of Spain', 'It ended the army', 'It restored slavery in colonies'], a: 3 },
     ],
     lines: [
@@ -129,7 +130,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘uprisings’ mean?', c: ['tall mountains on a map', 'revolts against those in power', 'meetings between kings', 'taxes on printed paper'], a: 1 },
-      { q: 'What happened to Belgium after 1830?', c: ['It joined Greece', 'It became part of Russia', 'It broke away from the Netherlands', 'It brought back Napoleon'], a: 2 },
+      { q: 'What happened to Belgium after 1830?', c: ['It joined Greece', 'It broke away from the Netherlands', 'It became part of Russia', 'It brought back Napoleon'], a: 1 },
     ],
     lines: [
       ['해설', 'Vienna, 1815. Let us imagine a small map shop.'],
@@ -169,8 +170,8 @@ export default {
       'Why do people who reach a great goal together sometimes split apart later?',
     ],
     quiz: [
-      { q: 'What does ‘procession’ mean?', c: ['a sudden snowstorm', 'a secret letter', 'a line of people moving slowly', 'a high mountain road'], a: 2 },
-      { q: 'What did Bolívar promise in return for Haiti’s help?', c: ['To free enslaved people', 'To give Haiti gold', 'To stop fighting Spain', 'To move to Haiti'], a: 0 },
+      { q: 'What does ‘procession’ mean?', c: ['a sudden snowstorm', 'a secret letter', 'a high mountain road', 'a line of people moving slowly'], a: 3 },
+      { q: 'What did Bolívar promise in return for Haiti’s help?', c: ['To move to Haiti', 'To give Haiti gold', 'To stop fighting Spain', 'To free enslaved people'], a: 3 },
     ],
     lines: [
       ['해설', 'In 1842, a funeral procession enters Caracas, Venezuela. Imagine an old soldier and his granddaughter watching.'],
@@ -212,8 +213,8 @@ export default {
       'When new technology changes jobs, how should its benefits be shared?',
     ],
     quiz: [
-      { q: 'What does ‘wages’ mean?', c: ['broken machines', 'money paid for work', 'secret letters', 'laws about voting'], a: 1 },
-      { q: 'What happened to the Chartists’ petitions?', c: ['They were lost in a fire', 'They became law at once', 'Parliament rejected them', 'The workers refused to sign them'], a: 2 },
+      { q: 'What does ‘wages’ mean?', c: ['broken machines', 'secret letters', 'money paid for work', 'laws about voting'], a: 2 },
+      { q: 'What happened to the Chartists’ petitions?', c: ['Parliament rejected them', 'They became law at once', 'They were lost in a fire', 'The workers refused to sign them'], a: 0 },
     ],
     lines: [
       ['해설', 'Imagine a home in Nottingham, England, where a family makes stockings. The father holds a hammer, the daughter a pen.'],
@@ -252,8 +253,8 @@ export default {
       'Why might people who have suffered be the first to help others?',
     ],
     quiz: [
-      { q: 'What does ‘rent’ mean in this story?', c: ['a kind of potato', 'a ticket for a ship', 'money paid for using land', 'a letter from home'], a: 2 },
-      { q: 'Why was food leaving Ireland during the famine?', c: ['It was being sold to England', 'The people did not like it', 'It was a gift to New York', 'The ships were bringing it back'], a: 0 },
+      { q: 'What does ‘rent’ mean in this story?', c: ['money paid for using land', 'a ticket for a ship', 'a kind of potato', 'a letter from home'], a: 0 },
+      { q: 'Why was food leaving Ireland during the famine?', c: ['The people did not like it', 'It was being sold to England', 'It was a gift to New York', 'The ships were bringing it back'], a: 1 },
     ],
     lines: [
       ['해설', 'These letters are imagined, but the history behind them is real.'],
@@ -290,7 +291,7 @@ export default {
       'What is needed to stop a trade that makes money but harms people?',
     ],
     quiz: [
-      { q: 'What does ‘smuggled’ mean?', c: ['brought in secretly against the law', 'given away for free', 'made by hand at home', 'burned in a large fire'], a: 0 },
+      { q: 'What does ‘smuggled’ mean?', c: ['given away for free', 'brought in secretly against the law', 'made by hand at home', 'burned in a large fire'], a: 1 },
       { q: 'What did the treaty of 1842 say about opium?', c: ['It banned opium', 'It set a price', 'It praised Lin Zexu', 'It said nothing'], a: 3 },
     ],
     lines: [
@@ -306,7 +307,7 @@ export default {
       ['해설', 'In June 1839, he destroyed about twenty thousand chests of it by the sea at Humen.'],
       ['해설', 'He also wrote a letter to Queen Victoria.'],
       ['임칙서', 'You know that opium is harmful. How can you sell to others a poison you would not want at home?'],
-      ['해설', 'These words give the idea of his letter. It probably never reached her.'],
+      ['해설', 'Lin’s words here only give the idea of what he wrote. The letter probably never reached her.'],
       ['상인', 'My chests were lost there too. My country should pay me back.'],
       ['서기', 'Even though you should not have been selling it?'],
       ['해설', 'Below them, a young member named Gladstone called the war unjust.'],
@@ -330,8 +331,8 @@ export default {
       'Do you know another historical event whose name people disagree about?',
     ],
     quiz: [
-      { q: 'What does ‘rumor’ mean?', c: ['a new kind of rifle', 'a law made by a king', 'a story spread without proof', 'a group of paid soldiers'], a: 2 },
-      { q: 'Who ruled much of India before the uprising of 1857?', c: ['A British trading company', 'The queen of Jhansi', 'The people of London', 'The king of France'], a: 0 },
+      { q: 'What does ‘rumor’ mean?', c: ['a story spread without proof', 'a law made by a king', 'a new kind of rifle', 'a group of paid soldiers'], a: 0 },
+      { q: 'Who ruled much of India before the uprising of 1857?', c: ['The people of London', 'The queen of Jhansi', 'A British trading company', 'The king of France'], a: 2 },
     ],
     lines: [
       ['해설', 'Imagine a history class in London. On the board there is only an empty box.'],
@@ -411,8 +412,8 @@ export default {
       'What makes people feel they belong to one country?',
     ],
     quiz: [
-      { q: 'What does ‘volunteers’ mean?', c: ['people who join by choice', 'people who collect taxes', 'people who own land', 'people who speak many languages'], a: 0 },
-      { q: 'Why did the boy not understand the soldier?', c: ['The soldier was too tired', 'They spoke very different forms of language', 'The soldier spoke French', 'The boy could not hear well'], a: 1 },
+      { q: 'What does ‘volunteers’ mean?', c: ['people who own land', 'people who collect taxes', 'people who join by choice', 'people who speak many languages'], a: 2 },
+      { q: 'Why did the boy not understand the soldier?', c: ['The soldier was too tired', 'The soldier spoke French', 'They spoke very different forms of language', 'The boy could not hear well'], a: 2 },
     ],
     lines: [
       ['해설', 'May 1860, the port of Marsala in Sicily. Imagine a boy working among lemon trees.'],
@@ -451,7 +452,7 @@ export default {
       'If a good system comes from selfish reasons, how should we judge it?',
     ],
     quiz: [
-      { q: 'What does ‘insulted’ mean?', c: ['given a prize', 'treated with rude disrespect', 'asked to dinner', 'sent home by train'], a: 1 },
+      { q: 'What does ‘insulted’ mean?', c: ['given a prize', 'sent home by train', 'asked to dinner', 'treated with rude disrespect'], a: 3 },
       { q: 'What did Bismarck do to the Ems telegram?', c: ['He burned it', 'He sent it to Austria', 'He made it shorter and sharper', 'He added a long apology'], a: 2 },
     ],
     lines: [
@@ -491,8 +492,8 @@ export default {
       'If unfair treatment continues after a law changes, what else is needed?',
     ],
     quiz: [
-      { q: 'What does ‘surrendered’ mean?', c: ['gave up fighting', 'crossed a river', 'wrote a letter', 'asked for higher pay'], a: 0 },
-      { q: 'Why did the father refuse his pay?', c: ['He did not need money', 'It came too late', 'It was less than white soldiers got', 'He wanted to be an officer'], a: 2 },
+      { q: 'What does ‘surrendered’ mean?', c: ['asked for higher pay', 'crossed a river', 'wrote a letter', 'gave up fighting'], a: 3 },
+      { q: 'Why did the father refuse his pay?', c: ['He did not need money', 'It was less than white soldiers got', 'It came too late', 'He wanted to be an officer'], a: 1 },
     ],
     lines: [
       ['해설', 'These letters between a Black soldier and his daughter are imagined, but the history is true.'],
@@ -532,8 +533,8 @@ export default {
       'When one nation grows strong and harms its neighbors, how should history record it?',
     ],
     quiz: [
-      { q: 'What does ‘domains’ mean in this story?', c: ['Japanese swords', 'lands ruled by lords', 'foreign ships', 'new schools'], a: 1 },
-      { q: 'Who defeated the angry samurai in 1877?', c: ['American sailors', 'Korean soldiers', 'An army that included farmers’ sons', 'The lords of the old domains'], a: 2 },
+      { q: 'What does ‘domains’ mean in this story?', c: ['lands ruled by lords', 'Japanese swords', 'foreign ships', 'new schools'], a: 0 },
+      { q: 'Who defeated the angry samurai in 1877?', c: ['American sailors', 'Korean soldiers', 'The lords of the old domains', 'An army that included farmers’ sons'], a: 3 },
     ],
     lines: [
       ['해설', 'Imagine a samurai family in Tokyo. One morning in 1871, the father sits before a mirror.'],
@@ -573,8 +574,8 @@ export default {
       'Why can a country with large debts lose the power to decide for itself?',
     ],
     quiz: [
-      { q: 'What does ‘shares’ mean in this story?', c: ['parts of a company that people own', 'ships waiting in line', 'tools for digging', 'promises between friends'], a: 0 },
-      { q: 'What did Britain do in Egypt in 1882?', c: ['It built the canal', 'It paid Egypt’s debts', 'It gave the canal back', 'It occupied the country'], a: 3 },
+      { q: 'What does ‘shares’ mean in this story?', c: ['promises between friends', 'ships waiting in line', 'tools for digging', 'parts of a company that people own'], a: 3 },
+      { q: 'What did Britain do in Egypt in 1882?', c: ['It built the canal', 'It paid Egypt’s debts', 'It occupied the country', 'It gave the canal back'], a: 2 },
     ],
     lines: [
       ['해설', '1883. A reporter stands by the Suez Canal. She and the people she meets are imagined.'],
@@ -614,8 +615,8 @@ export default {
       'Who has an empty chair around us today?',
     ],
     quiz: [
-      { q: 'What does ‘invited’ mean?', c: ['told to leave', 'asked to come', 'made to pay', 'drawn on a map'], a: 1 },
-      { q: 'When were most borders in Africa decided?', c: ['Before the conference', 'During one meeting in Berlin', 'In the years after the conference', 'In ancient times'], a: 2 },
+      { q: 'What does ‘invited’ mean?', c: ['told to leave', 'drawn on a map', 'made to pay', 'asked to come'], a: 3 },
+      { q: 'When were most borders in Africa decided?', c: ['Before the conference', 'In the years after the conference', 'During one meeting in Berlin', 'In ancient times'], a: 1 },
     ],
     lines: [
       ['해설', 'Imagine a school history club. Today they are acting out the Berlin Conference of 1884.'],
@@ -656,10 +657,10 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘independence’ mean?', c: ['freedom from rule by others', 'a treaty in two languages', 'help from a strong neighbor', 'a war in the mountains'], a: 0 },
-      { q: 'What did the Italian version of the treaty say?', c: ['Ethiopia could ask Italy for help', 'Italy would leave Africa', 'Ethiopia had to use Italy for diplomacy', 'Ethiopia would buy weapons'], a: 2 },
+      { q: 'What did the Italian version of the treaty say?', c: ['Ethiopia had to use Italy for diplomacy', 'Italy would leave Africa', 'Ethiopia could ask Italy for help', 'Ethiopia would buy weapons'], a: 0 },
     ],
     lines: [
-      ['해설', 'Can a war begin with one word? Follow an imagined interpreter at the court of Ethiopia.'],
+      ['해설', 'Can a war begin with one word? Let us imagine an interpreter and the talk at the court of Ethiopia.'],
       ['해설', 'In 1889, Emperor Menelik the Second signed the Treaty of Wuchale with Italy.'],
       ['해설', 'There were two versions, one in Amharic and one in Italian.'],
       ['통역관', 'Your Majesty, Italy is telling Europe that we are under its protection.'],
@@ -695,8 +696,8 @@ export default {
       'How is fixing something step by step different from starting again?',
     ],
     quiz: [
-      { q: 'What does ‘dynasty’ mean?', c: ['a family of rulers over many years', 'a factory for making guns', 'a school for young soldiers', 'a group of foreign banks'], a: 0 },
-      { q: 'Why did the soldiers in Wuchang rise so suddenly?', c: ['They wanted more food', 'The emperor visited the city', 'A foreign army attacked', 'Their secret plan had been discovered'], a: 3 },
+      { q: 'What does ‘dynasty’ mean?', c: ['a group of foreign banks', 'a factory for making guns', 'a school for young soldiers', 'a family of rulers over many years'], a: 3 },
+      { q: 'Why did the soldiers in Wuchang rise so suddenly?', c: ['They wanted more food', 'The emperor visited the city', 'Their secret plan had been discovered', 'A foreign army attacked'], a: 2 },
     ],
     lines: [
       ['해설', 'October 9, 1911, in Wuchang on the Yangtze River. Imagine three generations at dinner.'],
@@ -736,8 +737,8 @@ export default {
       'What should we be careful about when we look at other cultures today?',
     ],
     quiz: [
-      { q: 'What does ‘exhibited’ mean?', c: ['sold very cheaply', 'shown to the public', 'sent back home', 'hidden from view'], a: 1 },
-      { q: 'Why did Seoa become upset at the Paris fair of 1889?', c: ['The tower was too high', 'The tickets cost too much', 'People were being shown like objects', 'The Korean building was closed'], a: 2 },
+      { q: 'What does ‘exhibited’ mean?', c: ['sold very cheaply', 'sent back home', 'shown to the public', 'hidden from view'], a: 2 },
+      { q: 'Why did Seoa become upset at the Paris fair of 1889?', c: ['People were being shown like objects', 'The tickets cost too much', 'The tower was too high', 'The Korean building was closed'], a: 0 },
     ],
     lines: [
       ['해설', 'Imagine an elevator that travels through time. Today’s passenger is Seoa, a middle school student.'],
@@ -778,7 +779,7 @@ export default {
       'How can we learn where the things we use come from?',
     ],
     quiz: [
-      { q: 'What does ‘cargo’ mean?', c: ['a law about workers', 'a camera for travelers', 'goods carried by a ship', 'a village in the forest'], a: 2 },
+      { q: 'What does ‘cargo’ mean?', c: ['a law about workers', 'goods carried by a ship', 'a camera for travelers', 'a village in the forest'], a: 1 },
       { q: 'Who controlled the Congo from 1885 to 1908?', c: ['The British navy', 'King Leopold the Second', 'A group of missionaries', 'The Congo Reform Association'], a: 1 },
     ],
     lines: [

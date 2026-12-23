@@ -9,8 +9,8 @@ export default {
       'If your school rewrote its clothing rules, whose opinions should be heard, and how?',
     ],
     quiz: [
-      { q: 'What does ‘discretion’ mean?', c: ['a strict national law', 'a kind of school clothing', 'a vote by all students', 'the freedom to decide for oneself'], a: 3 },
-      { q: 'What reason did Doyun give for ending uniforms?', c: ['Comparing just moves to shoes and bags.', 'Uniforms make family income less visible.', 'Uniforms help people notice strangers.', 'Everyone looks the same in photos.'], a: 0 },
+      { q: 'What does ‘discretion’ mean?', c: ['a strict national law', 'the freedom to decide for oneself', 'a vote by all students', 'a kind of school clothing'], a: 1 },
+      { q: 'What reason did Doyun give for ending uniforms?', c: ['Uniforms help people notice strangers.', 'Uniforms make family income less visible.', 'Comparing just moves to shoes and bags.', 'Everyone looks the same in photos.'], a: 2 },
     ],
     lines: [
       ['해설', 'In a middle school meeting room, one question was written on the board.'],
@@ -86,8 +86,8 @@ export default {
       'If you have visited a zoo, what did you learn from the animals there?',
     ],
     quiz: [
-      { q: 'What does ‘captive’ mean here?', c: ['very hungry and tired', 'newly born in the wild', 'kept in a place and not free', 'trained to do tricks'], a: 2 },
-      { q: 'What did Junseo say could be done with zoo money?', c: ['build a bigger elephant pool', 'spend it directly on habitats', 'make more animal films', 'send children to Mongolia'], a: 1 },
+      { q: 'What does ‘captive’ mean here?', c: ['very hungry and tired', 'kept in a place and not free', 'newly born in the wild', 'trained to do tricks'], a: 1 },
+      { q: 'What did Junseo say could be done with zoo money?', c: ['spend it directly on habitats', 'build a bigger elephant pool', 'make more animal films', 'send children to Mongolia'], a: 0 },
     ],
     lines: [
       ['해설', 'One Sunday after the rain, a twin brother and sister stood before the elephants at the zoo.'],
@@ -126,7 +126,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘retrain’ mean?', c: ['teach new skills for work', 'move to another city', 'repair an old machine', 'pay a higher tax'], a: 0 },
-      { q: 'What did the worker want to do with part of the robots’ profit?', c: ['help people who lost their jobs learn new skills', 'buy safer robots for the factory', 'build a bigger city hall', 'lower the price of products'], a: 0 },
+      { q: 'What did the worker want to do with part of the robots’ profit?', c: ['buy safer robots for the factory', 'help people who lost their jobs learn new skills', 'build a bigger city hall', 'lower the price of products'], a: 1 },
     ],
     lines: [
       ['해설', 'This is an imagined hearing in the city hall of a port city, in the near future.'],
@@ -164,7 +164,7 @@ export default {
       'If you wrote the contest rules, what sentence would you add about AI?',
     ],
     quiz: [
-      { q: 'What does ‘permission’ mean?', c: ['being paid for a job', 'being allowed to do something', 'a copy of a picture', 'a prize for hard work'], a: 1 },
+      { q: 'What does ‘permission’ mean?', c: ['being allowed to do something', 'being paid for a job', 'a copy of a picture', 'a prize for hard work'], a: 0 },
       { q: 'What comparison did the curator use to support the picture?', c: ['a cook in a restaurant', 'a misty sea', 'the first cameras', 'a drawing by hand'], a: 2 },
     ],
     lines: [
@@ -203,7 +203,7 @@ export default {
       'If we used a standard other than age, what problems might appear?',
     ],
     quiz: [
-      { q: 'What does ‘petitions’ mean here?', c: ['songs asked for on the radio', 'practice elections at school', 'laws about marriage', 'written requests signed by many people'], a: 3 },
+      { q: 'What does ‘petitions’ mean here?', c: ['written requests signed by many people', 'practice elections at school', 'laws about marriage', 'songs asked for on the radio'], a: 0 },
       { q: 'Which reason did Taeyun give for keeping the voting age?', c: ['Young people live longest with the results.', 'Real votes make politicians listen.', 'It should match the ages for other duties.', 'People learn to vote by voting.'], a: 2 },
     ],
     lines: [
@@ -242,7 +242,7 @@ export default {
       'If money came every month with no conditions, how would your days and your town change?',
     ],
     quiz: [
-      { q: 'What does ‘unemployed’ mean?', c: ['without a job', 'without a family', 'working at night', 'paying no tax'], a: 0 },
+      { q: 'What does ‘unemployed’ mean?', c: ['paying no tax', 'without a family', 'working at night', 'without a job'], a: 3 },
       { q: 'What did Grandma point out about the Finnish experiment?', c: ['Most people found good jobs.', 'Voters rejected the plan.', 'Oil money paid for it.', 'People felt less stress.'], a: 3 },
     ],
     lines: [
@@ -281,7 +281,7 @@ export default {
       'Is punishment meant to give responsibility, protect society, or change a person?',
     ],
     quiz: [
-      { q: 'What does ‘undone’ mean here?', c: ['written down again', 'reversed or taken back', 'shared with others', 'finished on time'], a: 1 },
+      { q: 'What does ‘undone’ mean here?', c: ['reversed or taken back', 'written down again', 'shared with others', 'finished on time'], a: 0 },
       { q: 'What did Yunjae say about punishment?', c: ['It should always be life in prison.', 'It must match the weight of the crime.', 'It can never be a mistake.', 'It has been proven to prevent murder.'], a: 1 },
     ],
     lines: [
@@ -322,7 +322,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘descendants’ mean?', c: ['workers at a power station', 'people who leave an island', 'owners of solar panels', 'people born after us in our family line'], a: 3 },
-      { q: 'What reason did the engineer give for nuclear power?', c: ['It works day and night in any weather.', 'It is quick and cheap to build.', 'It leaves nothing to be stored.', 'Villagers can own each piece.'], a: 0 },
+      { q: 'What reason did the engineer give for nuclear power?', c: ['It leaves nothing to be stored.', 'It is quick and cheap to build.', 'It works day and night in any weather.', 'Villagers can own each piece.'], a: 2 },
     ],
     lines: [
       ['해설', 'Imagine an island village that has decided to close its old coal power station.'],
@@ -331,7 +331,7 @@ export default {
       ['이장', 'Both produce far less greenhouse gas than coal. Let us agree on that point.'],
       ['기술자', 'I made the nuclear plan. We have a hospital and ice storage that run all night.'],
       ['기술자', 'Nuclear power makes a lot of electricity day and night, in any weather, on a small piece of land.'],
-      ['기술자', 'Even counting accidents, studies find it far safer than coal for the electricity it makes.'],
+      ['기술자', 'For the power it makes, even counting accidents, studies find it far safer than coal. It is close to wind and solar.'],
       ['농부', 'I made the sun and wind plan. First, think about the size of an accident.'],
       ['농부', 'In 2011, many people near Fukushima had to leave their homes. On a small island, where could we go?'],
       ['농부', 'Used nuclear fuel must be stored safely for a very long time. We would leave that task to our descendants.'],
@@ -360,8 +360,8 @@ export default {
       'Who should draw the line between preventing disease and choosing traits, and how?',
     ],
     quiz: [
-      { q: 'What does ‘consent’ mean?', c: ['a kind of disease', 'a scientific prize', 'agreement to something', 'a strict punishment'], a: 2 },
-      { q: 'What did the researcher want the law to do?', c: ['let parents choose any trait they like', 'ban all tests on embryos', 'stop treating patients’ own cells', 'allow editing only for severe genetic diseases'], a: 3 },
+      { q: 'What does ‘consent’ mean?', c: ['a kind of disease', 'agreement to something', 'a scientific prize', 'a strict punishment'], a: 1 },
+      { q: 'What did the researcher want the law to do?', c: ['allow editing only for severe genetic diseases', 'ban all tests on embryos', 'stop treating patients’ own cells', 'let parents choose any trait they like'], a: 0 },
     ],
     lines: [
       ['해설', 'At a hospital ethics meeting, a researcher, an ethicist, and a patient sat around a table.'],
@@ -400,7 +400,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘cosmetics’ mean?', c: ['medicines for diabetes', 'cages for small animals', 'products such as makeup and skin cream', 'computer models of organs'], a: 2 },
-      { q: 'What reason did the activist give for ending animal testing?', c: ['Insulin was never useful to people.', 'Animal results may not match human results.', 'Labs already use no animals at all.', 'New drugs almost always succeed.'], a: 1 },
+      { q: 'What reason did the activist give for ending animal testing?', c: ['Animal results may not match human results.', 'Insulin was never useful to people.', 'Labs already use no animals at all.', 'New drugs almost always succeed.'], a: 0 },
     ],
     lines: [
       ['해설', 'A student reporter was writing for the school paper: should animal testing continue?'],
@@ -438,8 +438,8 @@ export default {
       'What should a government do for people’s health, and what should it leave to them?',
     ],
     quiz: [
-      { q: 'What does ‘levy’ mean?', c: ['money that must be paid by law', 'a kind of sweet drink', 'a sign on a bottle', 'a shop near a border'], a: 0 },
-      { q: 'What did British companies do because of the levy?', c: ['They cut the sugar in their drinks.', 'They moved to Denmark.', 'They built school playgrounds.', 'They stopped making ads.'], a: 0 },
+      { q: 'What does ‘levy’ mean?', c: ['a sign on a bottle', 'a kind of sweet drink', 'money that must be paid by law', 'a shop near a border'], a: 2 },
+      { q: 'What did British companies do because of the levy?', c: ['They stopped making ads.', 'They moved to Denmark.', 'They built school playgrounds.', 'They cut the sugar in their drinks.'], a: 3 },
     ],
     lines: [
       ['해설', 'After running, Minseo took a bottle of cola from the fridge in a shop near school.'],
@@ -476,8 +476,8 @@ export default {
       'If you made rules for a class board, where would you draw the line, and who would decide?',
     ],
     quiz: [
-      { q: 'What does ‘insulted’ mean?', c: ['praised someone in public', 'spoke to someone rudely and hurtfully', 'asked a difficult question', 'covered with paper'], a: 1 },
-      { q: 'What reason did Yuna give for a legal ban?', c: ['Punishment always changes a person’s mind.', 'The power to ban may be misused.', 'Hate speech makes many people silent.', 'Better words can answer wrong words.'], a: 2 },
+      { q: 'What does ‘insulted’ mean?', c: ['praised someone in public', 'asked a difficult question', 'spoke to someone rudely and hurtfully', 'covered with paper'], a: 2 },
+      { q: 'What reason did Yuna give for a legal ban?', c: ['Punishment always changes a person’s mind.', 'Hate speech makes many people silent.', 'The power to ban may be misused.', 'Better words can answer wrong words.'], a: 1 },
     ],
     lines: [
       ['해설', 'A reading club met in a public library, one hour before closing, because of a post on the board.'],
@@ -515,8 +515,8 @@ export default {
       'When you felt you learned the most, was there an exam or not?',
     ],
     quiz: [
-      { q: 'What does ‘recall’ mean?', c: ['read again slowly', 'call on the phone', 'write a new story', 'bring back to memory'], a: 3 },
-      { q: 'What did Minjun say after switching sides?', c: ['Exams give everyone the same questions.', 'Exams help us recall a text.', 'Exams turn friends into rivals.', 'Exams make grades easier to question.'], a: 2 },
+      { q: 'What does ‘recall’ mean?', c: ['bring back to memory', 'call on the phone', 'write a new story', 'read again slowly'], a: 0 },
+      { q: 'What did Minjun say after switching sides?', c: ['Exams give everyone the same questions.', 'Exams help us recall a text.', 'Exams make grades easier to question.', 'Exams turn friends into rivals.'], a: 3 },
     ],
     lines: [
       ['해설', 'Soyul and Minjun looked at the topic on the board: Let’s end exams at school.'],
@@ -554,8 +554,8 @@ export default {
       'How many cameras do you pass in a day, and how does that make you feel?',
     ],
     quiz: [
-      { q: 'What does ‘modest’ mean here?', c: ['not very large', 'very expensive', 'completely false', 'impossible to see'], a: 0 },
-      { q: 'What reason did the baker give for the cameras?', c: ['They would record friendly talk.', 'They would replace the streetlight.', 'They would cost nothing at all.', 'They could give evidence after a crime.'], a: 3 },
+      { q: 'What does ‘modest’ mean here?', c: ['impossible to see', 'very expensive', 'completely false', 'not very large'], a: 3 },
+      { q: 'What reason did the baker give for the cameras?', c: ['They would record friendly talk.', 'They would replace the streetlight.', 'They could give evidence after a crime.', 'They would cost nothing at all.'], a: 2 },
     ],
     lines: [
       ['해설', 'One night, under a blinking streetlight, neighbors met in a closed bakery.'],
@@ -593,8 +593,8 @@ export default {
       'Have you ever been kept out of a place because of your age? Was the reason fair?',
     ],
     quiz: [
-      { q: 'What does ‘discrimination’ mean?', c: ['keeping a shop quiet', 'treating a group unfairly', 'teaching good manners', 'saving money for a cafe'], a: 1 },
-      { q: 'What did the father say children learn in places like cafes?', c: ['drawing', 'manners', 'cooking', 'running'], a: 1 },
+      { q: 'What does ‘discrimination’ mean?', c: ['keeping a shop quiet', 'saving money for a cafe', 'teaching good manners', 'treating a group unfairly'], a: 3 },
+      { q: 'What did the father say children learn in places like cafes?', c: ['manners', 'drawing', 'cooking', 'running'], a: 0 },
     ],
     lines: [
       ['해설', 'In front of a small cafe on a hill, a father and his child stopped walking.'],
@@ -612,7 +612,7 @@ export default {
       ['카페주인', 'Some places already divide people by age, such as playrooms for children and places for adults only.'],
       ['아빠', 'Those places have a clear reason: to care for children or protect them. Cafes are for everyone.'],
       ['카페주인', 'I know that in 2017, Korea’s human rights commission recommended that a restaurant stop banning children. It called that discrimination.'],
-      ['카페주인', 'But a recommendation does not have the force of a court ruling, and shops like mine still struggle.'],
+      ['카페주인', 'But a recommendation does not have the force of a court ruling. It also said that owners are free to run their shops.'],
       ['아빠', 'I liked its idea of trying other ways first. You could post rules, such as no running.'],
       ['아빠', 'Children learn manners in places like this. If such places disappear, when will they learn?'],
       ['카페주인', 'I have explained rules and been shouted at many times. Owners carry that stress alone.'],
@@ -631,8 +631,8 @@ export default {
       'If something old from your town were in a museum far away, what would you want?',
     ],
     quiz: [
-      { q: 'What does ‘loan’ mean?', c: ['something broken and repaired', 'something sold at a high price', 'something hidden underground', 'something lent for a time'], a: 3 },
-      { q: 'What reason did the jar give for going home?', c: ['Its makers’ descendants live far from the museum.', 'The museum has no glass cases left.', 'Museums never let visitors in.', 'Visitors do not like old jars.'], a: 0 },
+      { q: 'What does ‘loan’ mean?', c: ['something broken and repaired', 'something lent for a time', 'something hidden underground', 'something sold at a high price'], a: 1 },
+      { q: 'What reason did the jar give for going home?', c: ['The museum has no glass cases left.', 'Its makers’ descendants live far from the museum.', 'Museums never let visitors in.', 'Visitors do not like old jars.'], a: 1 },
     ],
     lines: [
       ['해설', 'This is an imagined story. Night came to a great museum, and the last footsteps faded away.'],
@@ -669,8 +669,8 @@ export default {
       'Which jobs would find it hard to cut a working day, and how could those workers rest?',
     ],
     quiz: [
-      { q: 'What does ‘revenue’ mean?', c: ['days off for illness', 'a machine for cutting wood', 'money a company takes in', 'a meeting on Monday'], a: 2 },
-      { q: 'Why was the plant manager careful about the British results?', c: ['The companies made only furniture.', 'The workers became more tired.', 'The test lasted for ten years.', 'The companies had volunteered to join.'], a: 3 },
+      { q: 'What does ‘revenue’ mean?', c: ['money a company takes in', 'a machine for cutting wood', 'days off for illness', 'a meeting on Monday'], a: 0 },
+      { q: 'Why was the plant manager careful about the British results?', c: ['The companies made only furniture.', 'The companies had volunteered to join.', 'The test lasted for ten years.', 'The workers became more tired.'], a: 1 },
     ],
     lines: [
       ['해설', 'On Monday morning, everyone met in the office of a small furniture company.'],
@@ -708,8 +708,8 @@ export default {
       'If you planned a national budget, how much would you give to today and to the far future?',
     ],
     quiz: [
-      { q: 'What does ‘droughts’ mean?', c: ['strong winds at sea', 'bright groups of stars', 'long times without rain', 'sudden falls in price'], a: 2 },
-      { q: 'What did Aunt say about a budget?', c: ['It should be kept secret from people.', 'It is a promise about what comes first.', 'It must always be split equally.', 'It is thrown away into space.'], a: 1 },
+      { q: 'What does ‘droughts’ mean?', c: ['strong winds at sea', 'long times without rain', 'bright groups of stars', 'sudden falls in price'], a: 1 },
+      { q: 'What did Aunt say about a budget?', c: ['It should be kept secret from people.', 'It must always be split equally.', 'It is a promise about what comes first.', 'It is thrown away into space.'], a: 2 },
     ],
     lines: [
       ['해설', 'On a mountaintop, the round roof of an observatory slowly opened, and stars appeared.'],
@@ -747,8 +747,8 @@ export default {
       'If you saw something you posted years ago, would you keep it or erase it?',
     ],
     quiz: [
-      { q: 'What does ‘relevant’ mean?', c: ['connected and important to a matter', 'written a long time ago', 'hidden inside a drawer', 'famous all over the world'], a: 0 },
-      { q: 'Why did the young man want the article off his search results?', c: ['It hurt his chances of finding work.', 'It said things that never happened.', 'It made him too famous to travel.', 'It was written by a search company.'], a: 0 },
+      { q: 'What does ‘relevant’ mean?', c: ['famous all over the world', 'written a long time ago', 'hidden inside a drawer', 'connected and important to a matter'], a: 3 },
+      { q: 'Why did the young man want the article off his search results?', c: ['It was written by a search company.', 'It said things that never happened.', 'It made him too famous to travel.', 'It hurt his chances of finding work.'], a: 3 },
     ],
     lines: [
       ['해설', 'In a small counseling office, a ten-year-old newspaper article glowed on a screen.'],

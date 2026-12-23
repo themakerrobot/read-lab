@@ -10,7 +10,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘decompose’ mean?', c: ['to grow new leaves', 'to freeze into ice', 'to break down into simpler parts', 'to fly high in the air'], a: 2 },
-      { q: 'What happened to the carbon in the ancient swamp forests?', c: ['It was buried and became coal.', 'It turned into gold.', 'It left the Earth forever.', 'It became fresh water.'], a: 0 },
+      { q: 'What happened to the carbon in the ancient swamp forests?', c: ['It left the Earth forever.', 'It turned into gold.', 'It was buried and became coal.', 'It became fresh water.'], a: 2 },
     ],
     lines: [
       ['해설', 'Our hero is a single carbon atom, too small to see and older than the Earth.'],
@@ -127,7 +127,7 @@ export default {
       'What would I look at first to find traces of the ancient Earth near my home?',
     ],
     quiz: [
-      { q: 'What does ‘glacier’ mean?', c: ['a deep lake in a valley', 'a large, slowly moving body of ice', 'a warm wind from the south', 'a wall built by farmers'], a: 1 },
+      { q: 'What does ‘glacier’ mean?', c: ['a deep lake in a valley', 'a wall built by farmers', 'a warm wind from the south', 'a large, slowly moving body of ice'], a: 3 },
       { q: 'What did the ice carry that scratched the rock walls?', c: ['branches', 'salt', 'stones', 'seashells'], a: 2 },
     ],
     lines: [
@@ -166,7 +166,7 @@ export default {
       'What traces might our changes leave in the rocks of the far future?',
     ],
     quiz: [
-      { q: 'What does ‘recovery’ mean?', c: ['a sudden explosion', 'a kind of old tree', 'a museum visitor', 'a return to a healthy state'], a: 3 },
+      { q: 'What does ‘recovery’ mean?', c: ['a return to a healthy state', 'a kind of old tree', 'a museum visitor', 'a sudden explosion'], a: 0 },
       { q: 'Which group ended in the third and largest extinction?', c: ['the ginkgo', 'the trilobites', 'the ammonites', 'the dinosaurs'], a: 1 },
     ],
     lines: [
@@ -246,8 +246,8 @@ export default {
       'What can we learn from this promise for other environmental problems?',
     ],
     quiz: [
-      { q: 'What does ‘harmful’ mean?', c: ['very expensive', 'causing damage', 'easy to forget', 'full of light'], a: 1 },
-      { q: 'Why did the satellite data not raise the alarm at first?', c: ['The satellite had fallen into the sea.', 'Nobody had sent a satellite yet.', 'The numbers were kept secret by law.', 'The very low values were marked as possible errors.'], a: 3 },
+      { q: 'What does ‘harmful’ mean?', c: ['very expensive', 'easy to forget', 'causing damage', 'full of light'], a: 2 },
+      { q: 'Why did the satellite data not raise the alarm at first?', c: ['The very low values were marked as possible errors.', 'Nobody had sent a satellite yet.', 'The numbers were kept secret by law.', 'The satellite had fallen into the sea.'], a: 0 },
     ],
     lines: [
       ['해설', 'September 16 is the International Day for the Protection of the Ozone Layer. A radio studio lights up.'],
@@ -286,8 +286,8 @@ export default {
       'What does a society need in order to notice changes that no one can see?',
     ],
     quiz: [
-      { q: 'What is a ‘hatchery’?', c: ['a boat for deep water', 'a shop that sells shells', 'a place where eggs grow into young animals', 'a storm from the north'], a: 2 },
-      { q: 'When did the young oysters die?', c: ['after strong north winds brought up deep water', 'when the lights were too bright', 'after the owner stopped feeding them', 'when fishing boats came near'], a: 0 },
+      { q: 'What is a ‘hatchery’?', c: ['a boat for deep water', 'a shop that sells shells', 'a storm from the north', 'a place where eggs grow into young animals'], a: 3 },
+      { q: 'When did the young oysters die?', c: ['when the lights were too bright', 'after strong north winds brought up deep water', 'after the owner stopped feeding them', 'when fishing boats came near'], a: 1 },
     ],
     lines: [
       ['해설', 'Around 2007, something strange happened at an oyster hatchery on the coast of Oregon.'],
@@ -325,8 +325,8 @@ export default {
       'If I could cut one plastic item from my day, what would it be?',
     ],
     quiz: [
-      { q: 'What does ‘float’ mean?', c: ['to sink to the bottom', 'to break into pieces', 'to change color', 'to stay on top of water'], a: 3 },
-      { q: 'Why did they close the windows?', c: ['to keep fibers in the air from getting in', 'to keep the room warm', 'to stop the noise of the waves', 'to make the room dark'], a: 0 },
+      { q: 'What does ‘float’ mean?', c: ['to stay on top of water', 'to break into pieces', 'to change color', 'to sink to the bottom'], a: 0 },
+      { q: 'Why did they close the windows?', c: ['to keep the room warm', 'to keep fibers in the air from getting in', 'to stop the noise of the waves', 'to make the room dark'], a: 1 },
     ],
     lines: [
       ['해설', 'Science club notebook. We need a cup of beach sand, salt, filter paper, and a microscope.'],
@@ -365,8 +365,8 @@ export default {
       'When has something far away affected my own life?',
     ],
     quiz: [
-      { q: 'What does ‘drought’ mean?', c: ['a long time with too little rain', 'a sudden flood', 'a strong sea wind', 'a large school of fish'], a: 0 },
-      { q: 'What happens to the trade winds during El Niño?', c: ['They blow only at night.', 'They become weaker.', 'They turn into snowstorms.', 'They become much stronger.'], a: 1 },
+      { q: 'What does ‘drought’ mean?', c: ['a sudden flood', 'a long time with too little rain', 'a strong sea wind', 'a large school of fish'], a: 1 },
+      { q: 'What happens to the trade winds during El Niño?', c: ['They blow only at night.', 'They become much stronger.', 'They turn into snowstorms.', 'They become weaker.'], a: 3 },
     ],
     lines: [
       ['해설', 'Imagine two people who write to each other across the Pacific Ocean.'],
@@ -404,7 +404,7 @@ export default {
       'What old wisdom from my region might be worth using again?',
     ],
     quiz: [
-      { q: 'What does ‘barren’ mean?', c: ['full of tall trees', 'too poor for plants to grow', 'covered with deep snow', 'owned by a king'], a: 1 },
+      { q: 'What does ‘barren’ mean?', c: ['full of tall trees', 'owned by a king', 'covered with deep snow', 'too poor for plants to grow'], a: 3 },
       { q: 'When did the farmer dig his pits?', c: ['during the first storm', 'after the harvest festival', 'in the dry season, before the rain', 'only at night in winter'], a: 2 },
     ],
     lines: [
@@ -445,8 +445,8 @@ export default {
       'How can we warn people about a problem they cannot see yet?',
     ],
     quiz: [
-      { q: 'What does ‘erosion’ mean?', c: ['the planting of new trees', 'a heavy fall of snow', 'the building of a dam', 'the wearing away of soil by wind or water'], a: 3 },
-      { q: 'What had held the soil of the plains in place?', c: ['the roots of grass', 'stone walls', 'thick ice', 'wooden fences'], a: 0 },
+      { q: 'What does ‘erosion’ mean?', c: ['the wearing away of soil by wind or water', 'a heavy fall of snow', 'the building of a dam', 'the planting of new trees'], a: 0 },
+      { q: 'What had held the soil of the plains in place?', c: ['thick ice', 'stone walls', 'the roots of grass', 'wooden fences'], a: 2 },
     ],
     lines: [
       ['해설', 'Spring, 1935. In a meeting room of the United States Congress, a hearing about soil drags on.'],
@@ -485,7 +485,7 @@ export default {
       'If a big project came to my town, whose voices should be heard?',
     ],
     quiz: [
-      { q: 'What does ‘downstream’ mean?', c: ['in the direction a river flows', 'high up in the mountains', 'under the bottom of a lake', 'far away from any water'], a: 0 },
+      { q: 'What does ‘downstream’ mean?', c: ['far away from any water', 'high up in the mountains', 'under the bottom of a lake', 'in the direction a river flows'], a: 3 },
       { q: 'Why were the two dams on the Elwha River a problem for salmon?', c: ['They made the water boil.', 'They painted the river gray.', 'They scared away the bears.', 'They blocked the way up the river.'], a: 3 },
     ],
     lines: [
@@ -525,8 +525,8 @@ export default {
       'What is disappearing around me that I would like to protect?',
     ],
     quiz: [
-      { q: 'Birds hatched ‘in the wild’. What does ‘in the wild’ mean?', c: ['inside a small cage', 'in nature, without human care', 'in a busy city zoo', 'in a warm egg machine'], a: 1 },
-      { q: 'How many ibises were released in May 2019?', c: ['two', 'seven', 'forty', 'one hundred'], a: 2 },
+      { q: 'The birds hatched ‘in the wild’. What does ‘in the wild’ mean?', c: ['inside a small cage', 'in nature, without human care', 'in a busy city zoo', 'in a warm egg machine'], a: 1 },
+      { q: 'How many ibises were released in May 2019?', c: ['two', 'seven', 'one hundred', 'forty'], a: 3 },
     ],
     lines: [
       ['해설', 'This is the imagined diary of a keeper at the ibis center in Changnyeong, Korea.'],
@@ -566,8 +566,8 @@ export default {
       'What would make this land safe for both people and nature?',
     ],
     quiz: [
-      { q: 'What does ‘shallow’ mean?', c: ['very salty', 'frozen hard', 'not deep', 'far away'], a: 2 },
-      { q: 'Why do few people enter the zone?', c: ['There are land mines in the ground.', 'It is covered by the sea.', 'The cranes attack visitors.', 'It is too hot to walk there.'], a: 0 },
+      { q: 'What does ‘shallow’ mean?', c: ['very salty', 'not deep', 'frozen hard', 'far away'], a: 1 },
+      { q: 'Why do few people enter the zone?', c: ['It is covered by the sea.', 'There are land mines in the ground.', 'The cranes attack visitors.', 'It is too hot to walk there.'], a: 1 },
     ],
     lines: [
       ['해설', 'Late autumn. A family of red-crowned cranes flies south from the wetlands of the Amur River.'],
@@ -588,7 +588,7 @@ export default {
       ['아비', 'If a wildcat comes, we will hear the splash. The water is our guard.'],
       ['새끼', 'Who else lives here?'],
       ['어미', 'Mountain goats on the cliffs, otters in the rivers, and even musk deer, they say.'],
-      ['해설', 'Surveys in and around the zone have found about five thousand species.'],
+      ['해설', 'Surveys in and around the zone have found nearly six thousand species.'],
       ['해설', 'But mines keep researchers out of many places, so much is still unknown.'],
       ['새끼', 'So it is good for us that people are gone?'],
       ['아비', 'I am not sure. Some people look across that fence and think of their lost families.'],
@@ -608,8 +608,8 @@ export default {
       'What place near my home would I like to measure and record myself?',
     ],
     quiz: [
-      { q: 'What does ‘torches’ mean here?', c: ['burning sticks used for light', 'straw shoes', 'long ropes', 'maps of a cave'], a: 0 },
-      { q: 'What made the lines on the cave wall?', c: ['children’s pencils', 'falling rain', 'flowing lava', 'sea waves'], a: 2 },
+      { q: 'What does ‘torches’ mean here?', c: ['burning sticks used for light', 'shoes made of straw for walking', 'long ropes used for climbing down', 'maps that show the inside of a cave'], a: 0 },
+      { q: 'What made the lines on the cave wall?', c: ['children’s pencils', 'falling rain', 'sea waves', 'flowing lava'], a: 3 },
     ],
     lines: [
       ['해설', 'Gimnyeong, Jeju Island, 1946. A teacher named Bu Jong-hyu and his pupils stand before a dark cave.'],
@@ -649,8 +649,8 @@ export default {
       'How can I care for a natural place that is too far to visit often?',
     ],
     quiz: [
-      { q: 'What does ‘cliff’ mean?', c: ['a small fishing boat', 'a flat sandy beach', 'a high, steep face of rock', 'a group of birds'], a: 2 },
-      { q: 'Who used to rest on the flat rocks?', c: ['cats', 'sea lions', 'sea turtles', 'fishermen’s dogs'], a: 1 },
+      { q: 'What does ‘cliff’ mean?', c: ['a high, steep face of rock', 'a flat sandy beach', 'a small fishing boat', 'a group of birds'], a: 0 },
+      { q: 'Who used to rest on the flat rocks?', c: ['cats', 'sea turtles', 'sea lions', 'fishermen’s dogs'], a: 2 },
     ],
     lines: [
       ['해설', 'Dokdo is a rocky island in the East Sea. On a steep cliff, a low tree lies close to the ground.'],
@@ -690,8 +690,8 @@ export default {
       'If I could leave one seed for people a hundred years from now, which would I choose?',
     ],
     quiz: [
-      { q: 'What does ‘spare’ mean in ‘a spare key’?', c: ['broken', 'extra, kept in case it is needed', 'made of gold', 'very old'], a: 1 },
-      { q: 'Who owns the boxes in the vault?', c: ['the caretaker', 'the king of Norway', 'the newspapers', 'the groups that sent them'], a: 3 },
+      { q: 'What does ‘spare’ mean in ‘a spare key’?', c: ['extra, kept in case it is needed', 'broken and impossible to use', 'made of gold or silver', 'very old and covered with rust'], a: 0 },
+      { q: 'Who owns the boxes in the vault?', c: ['the caretaker', 'the king of Norway', 'the groups that sent them', 'the newspapers'], a: 2 },
     ],
     lines: [
       ['해설', 'Svalbard is a Norwegian land in the Arctic. A square door stands out from a snowy mountain.'],
@@ -732,7 +732,7 @@ export default {
       'What should we ask when we meet a useful technology with unknown effects?',
     ],
     quiz: [
-      { q: 'What does ‘misunderstand’ mean?', c: ['to read very quickly', 'to write a long letter', 'to agree with someone', 'to get the wrong meaning'], a: 3 },
+      { q: 'What does ‘misunderstand’ mean?', c: ['to read very quickly', 'to write a long letter', 'to get the wrong meaning', 'to agree with someone'], a: 2 },
       { q: 'How did Carson answer her critics?', c: ['with evidence', 'with silence', 'with jokes', 'with a new song'], a: 0 },
     ],
     lines: [
@@ -773,8 +773,8 @@ export default {
       'If I could help protect one place with small coins, where would it be?',
     ],
     quiz: [
-      { q: 'What does ‘illegally’ mean?', c: ['in a way that breaks the law', 'very early in the morning', 'with great kindness', 'by using a map'], a: 0 },
-      { q: 'What helped to persuade the members of Congress?', c: ['songs and dances', 'gold and silver', 'photographs and paintings', 'bears and wolves'], a: 2 },
+      { q: 'What does ‘illegally’ mean?', c: ['very early in the morning', 'in a way that breaks the law', 'with great kindness', 'by using a map'], a: 1 },
+      { q: 'What helped to persuade the members of Congress?', c: ['songs and dances', 'photographs and paintings', 'gold and silver', 'bears and wolves'], a: 1 },
     ],
     lines: [
       ['해설', 'At dawn, a grandfather from Gurye and his granddaughter climb a path on Jirisan.'],

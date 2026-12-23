@@ -10,8 +10,8 @@ export default {
       'When would compound interest help me, and when would it become a burden?',
     ],
     quiz: [
-      { q: 'What is ‘compound interest’?', c: ['interest paid only once', 'interest on the first amount only', 'a loan without any interest', 'interest added on past interest too'], a: 3 },
-      { q: 'What did Franklin want the cities to do with the money?', c: ['Buy land outside the city.', 'Lend it to young tradesmen.', 'Give it to his family.', 'Keep it in a locked box.'], a: 1 },
+      { q: 'What is ‘compound interest’?', c: ['interest added on past interest too', 'interest on the first amount only', 'a loan without any interest', 'interest paid only once'], a: 0 },
+      { q: 'What did Franklin want the cities to do with the money?', c: ['Buy land outside the city.', 'Give it to his family.', 'Lend it to young tradesmen.', 'Keep it in a locked box.'], a: 2 },
     ],
     lines: [
       ['해설', 'Philadelphia, 1789. Benjamin Franklin, past eighty, was adding a new part to his will.'],
@@ -50,8 +50,8 @@ export default {
       'What hidden cost was not on the receipt when I made a choice recently?',
     ],
     quiz: [
-      { q: 'What does ‘give up’ mean in this story?', c: ['let go of something', 'raise a price', 'hand out bread', 'arrive too early'], a: 0 },
-      { q: 'What was the full cost of the concert for Jiyu?', c: ['5,000 won', '30,000 won', '35,000 won', '55,000 won'], a: 2 },
+      { q: 'What does ‘give up’ mean in this story?', c: ['arrive too early', 'raise a price', 'hand out bread', 'let go of something'], a: 3 },
+      { q: 'What was the full cost of the concert for Jiyu?', c: ['5,000 won', '35,000 won', '30,000 won', '55,000 won'], a: 1 },
     ],
     lines: [
       ['해설', 'Minjae burst into the bakery, waving a poster. Behind the counter, Jiyu looked up.'],
@@ -90,8 +90,8 @@ export default {
       'If trade helps a whole country but some people lose their jobs, what should society do?',
     ],
     quiz: [
-      { q: 'What does ‘trade’ mean in this story?', c: ['fight over food', 'exchange one thing for another', 'build a new boat', 'work alone all day'], a: 1 },
-      { q: 'After sharing the work and trading, what happened?', c: ['Both of them had more fish than before.', 'Only Noeul gained something.', 'Both of them worked longer hours.', 'Hangyeol ran out of fruit.'], a: 0 },
+      { q: 'What does ‘trade’ mean in this story?', c: ['exchange one thing for another', 'fight over food', 'build a new boat', 'work alone all day'], a: 0 },
+      { q: 'After sharing the work and trading, what happened?', c: ['Both of them worked longer hours.', 'Only Noeul gained something.', 'Both of them had more fish than before.', 'Hangyeol ran out of fruit.'], a: 2 },
     ],
     lines: [
       ['해설', 'Two islands faced each other in the sea. One was rocky, and the other was sandy.'],
@@ -130,8 +130,8 @@ export default {
       'When the value of money shakes, what breaks first in a society?',
     ],
     quiz: [
-      { q: 'What does ‘inflation’ mean?', c: ['a general rise in prices', 'a tax on bread', 'a loan from a bank', 'a shortage of workers'], a: 0 },
-      { q: 'What happened to the grandfather’s savings?', c: ['They doubled in value.', 'The bank gave them to a farm.', 'He spent them on a house.', 'They lost almost all their value.'], a: 3 },
+      { q: 'What does ‘inflation’ mean?', c: ['a loan from a bank', 'a tax on bread', 'a general rise in prices', 'a shortage of workers'], a: 2 },
+      { q: 'What happened to the grandfather’s savings?', c: ['They doubled in value.', 'They lost almost all their value.', 'He spent them on a house.', 'The bank gave them to a farm.'], a: 1 },
     ],
     lines: [
       ['해설', 'Germany, autumn 1923. Let us imagine the diary of Liese, a fourteen-year-old girl.'],
@@ -170,8 +170,8 @@ export default {
       'When does seeking my own interest help everyone, and when does it hurt others?',
     ],
     quiz: [
-      { q: 'What does ‘invisible’ mean?', c: ['very strong', 'hard to break', 'not able to be seen', 'open to everyone'], a: 2 },
-      { q: 'What order did the judge give at the end?', c: ['Close all the markets.', 'Read the passage before using the Hand’s name.', 'Throw away the old book.', 'Let the government set every price.'], a: 1 },
+      { q: 'What does ‘invisible’ mean?', c: ['not able to be seen', 'hard to break', 'very strong', 'open to everyone'], a: 0 },
+      { q: 'What order did the judge give at the end?', c: ['Close all the markets.', 'Throw away the old book.', 'Read the passage before using the Hand’s name.', 'Let the government set every price.'], a: 2 },
     ],
     lines: [
       ['해설', 'In an imaginary courtroom, a strange defendant was called. The seat looked empty.'],
@@ -212,14 +212,14 @@ export default {
     ],
     quiz: [
       { q: 'What is a ‘monopoly’?', c: ['a market with many sellers', 'a day when shops close', 'a game without rules', 'one seller controlling almost a whole market'], a: 3 },
-      { q: 'What happens when Dohyeon opens a second lemonade shop?', c: ['The price goes down.', 'The price goes up.', 'Nobody buys lemonade.', 'Seoyun closes her shop.'], a: 0 },
+      { q: 'What happens when Dohyeon opens a second lemonade shop?', c: ['The price goes up.', 'The price goes down.', 'Nobody buys lemonade.', 'Seoyun closes her shop.'], a: 1 },
     ],
     lines: [
       ['해설', 'On a rainy Sunday, an old board game lay open on the kitchen table.'],
       ['도현', 'I lost again! Every time I land on Seoyun’s land, I have to pay.'],
       ['서윤', 'The first one to buy the good land wins.'],
       ['할머니', 'Do you know who made the ancestor of this game? An American woman named Lizzie Magie.'],
-      ['할머니', 'Her Landlord’s Game received a patent in 1904. It had two sets of rules.'],
+      ['할머니', 'Her Landlord’s Game received a patent in 1904. She later gave it two sets of rules.'],
       ['할머니', 'In one, a player takes the land and drives the others out of the game.'],
       ['할머니', 'In the other, money from the land is shared, and everyone becomes better off.'],
       ['도현', 'Why two sets of rules?'],
@@ -252,8 +252,8 @@ export default {
       'What harms or benefits around us are not shown in any price?',
     ],
     quiz: [
-      { q: 'What does ‘harm’ mean?', c: ['profit', 'damage', 'smoke', 'agreement'], a: 1 },
-      { q: 'What was Pigou’s way of dealing with the smoke?', c: ['Close every factory at once.', 'Move the laundry to another town.', 'Put a tax on the factory.', 'Let the wind blow it away.'], a: 2 },
+      { q: 'What does ‘harm’ mean?', c: ['damage', 'profit', 'smoke', 'agreement'], a: 0 },
+      { q: 'What was Pigou’s way of dealing with the smoke?', c: ['Close every factory at once.', 'Put a tax on the factory.', 'Move the laundry to another town.', 'Let the wind blow it away.'], a: 1 },
     ],
     lines: [
       ['해설', 'The whole village met in the hall. There was only one topic, the brick factory’s chimney.'],
@@ -293,8 +293,8 @@ export default {
       'What does everyone in my town need that would not easily appear by itself?',
     ],
     quiz: [
-      { q: 'What does a ‘free rider’ do in this story?', c: ['rides a boat at night', 'pays more than others', 'enjoys the benefit without paying', 'repairs the lighthouse'], a: 2 },
-      { q: 'In the third round, how many shells did each child have?', c: ['five', 'fifteen', 'twenty', 'ten'], a: 3 },
+      { q: 'What does a ‘free rider’ do in this story?', c: ['enjoys the benefit without paying', 'pays more than others', 'rides a boat at night', 'repairs the lighthouse'], a: 0 },
+      { q: 'In the third round, how many shells did each child have?', c: ['ten', 'fifteen', 'twenty', 'five'], a: 0 },
     ],
     lines: [
       ['해설', 'The sun went down, and the lighthouse woke up. Its beam moved slowly over the dark sea.'],
@@ -333,8 +333,8 @@ export default {
       'How can I tell patience worth keeping from stubbornness I should let go?',
     ],
     quiz: [
-      { q: 'What is a ‘sunk cost’?', c: ['a cost you will pay next year', 'the price of a new boat', 'money saved in a bank', 'a cost already paid that cannot come back'], a: 3 },
-      { q: 'In the 1985 theater study, who came more often in the first six months?', c: ['people who paid full price', 'people who got a discount', 'people who sat in front', 'people who had free tickets'], a: 0 },
+      { q: 'What is a ‘sunk cost’?', c: ['a cost you will pay next year', 'the price of a new boat', 'a cost already paid that cannot come back', 'money saved in a bank'], a: 2 },
+      { q: 'In the 1985 theater study, who came more often in the first six months?', c: ['people who had free tickets', 'people who got a discount', 'people who sat in front', 'people who paid full price'], a: 3 },
     ],
     lines: [
       ['해설', 'Ten days before the river race, Junseo and Arin’s raft sank for the third time.'],
@@ -349,9 +349,9 @@ export default {
       ['아린', 'So on the right, fixing costs 150,000 won, and renting costs 50,000.'],
       ['준서', 'But it still hurts to lose what we spent!'],
       ['선생님', 'Of course it does. Even governments feel it. Think of Concorde, the plane faster than sound.'],
-      ['선생님', 'In 1962, Britain and France agreed to build it. They expected to spend 70 million pounds.'],
-      ['선생님', 'By 1976, when it began carrying passengers, the cost was said to be over 1.5 billion.'],
-      ['아린', 'More than twenty times? Why didn’t they stop?'],
+      ['선생님', 'In 1962, Britain and France agreed to build it. They expected to spend 170 million pounds at most.'],
+      ['선생님', 'By the end of 1973, before it carried any passengers, the estimate was over one billion.'],
+      ['아린', 'That’s about six times more! Why didn’t they stop?'],
       ['선생님', 'There was national pride, and a promise between two countries. But the money already spent also pulled them on.'],
       ['해설', 'Concorde stopped flying in 2003. This kind of mistake is sometimes called the Concorde fallacy.'],
       ['선생님', 'A study from 1985 sold theater season tickets, some at full price and some at a discount.'],
@@ -374,7 +374,7 @@ export default {
       'What else in my life is like water, so common that I forget to be thankful?',
     ],
     quiz: [
-      { q: 'What does ‘marginal’ describe in ‘marginal utility’?', c: ['the joy from one more', 'the joy from all of them', 'the lowest price', 'the first customer'], a: 0 },
+      { q: 'What does ‘marginal’ describe in ‘marginal utility’?', c: ['the lowest price', 'the joy from all of them', 'the joy from one more', 'the first customer'], a: 2 },
       { q: 'Why is a diamond expensive although we can live without it?', c: ['It is needed every day.', 'Water costs more to carry.', 'It is rare, so one more feels valuable.', 'Everyone gave it ten points.'], a: 2 },
     ],
     lines: [
@@ -414,8 +414,8 @@ export default {
       'Should sellers be free to set any price for things people truly need?',
     ],
     quiz: [
-      { q: 'What does ‘elasticity’ measure in this story?', c: ['how strongly buyers react to a price change', 'how long food stays fresh', 'how many shops there are', 'how heavy a bottle is'], a: 0 },
-      { q: 'Why did most people still buy the water?', c: ['It became cheaper.', 'The teacher told them to.', 'There was nothing to replace it nearby.', 'It came with free food.'], a: 2 },
+      { q: 'What does ‘elasticity’ measure in this story?', c: ['how heavy a bottle is', 'how long food stays fresh', 'how many shops there are', 'how strongly buyers react to a price change'], a: 3 },
+      { q: 'Why did most people still buy the water?', c: ['It became cheaper.', 'There was nothing to replace it nearby.', 'The teacher told them to.', 'It came with free food.'], a: 1 },
     ],
     lines: [
       ['해설', 'It was the second morning of the school festival. A small meeting began in one class’s tent.'],
@@ -454,8 +454,8 @@ export default {
       'Is a strong currency the same thing as a strong country? Why or why not?',
     ],
     quiz: [
-      { q: 'What does ‘export’ mean?', c: ['to keep money at home', 'to sell goods to another country', 'to travel by plane', 'to lower a price'], a: 1 },
-      { q: 'What was hidden in the different prices for buying and selling lunas?', c: ['a hotel bill', 'a gift for travelers', 'the price of thread', 'the money changer’s fee'], a: 3 },
+      { q: 'What does ‘export’ mean?', c: ['to keep money at home', 'to lower a price', 'to travel by plane', 'to sell goods to another country'], a: 3 },
+      { q: 'What was hidden in the different prices for buying and selling lunas?', c: ['the money changer’s fee', 'a gift for travelers', 'the price of thread', 'a hotel bill'], a: 0 },
     ],
     lines: [
       ['해설', 'Moon Island is not on any map. People there use money called the luna.'],
@@ -493,8 +493,8 @@ export default {
       'What is reassuring about deposit insurance, and what should people be careful about?',
     ],
     quiz: [
-      { q: 'What does ‘deposit’ mean in this story?', c: ['money borrowed from a friend', 'money lost on the street', 'money put into a bank', 'money paid as a fine'], a: 2 },
-      { q: 'Why couldn’t the bank give everyone their money at once?', c: ['Most of it had been lent out.', 'The banker was asleep.', 'The money was fake.', 'The safe was broken.'], a: 0 },
+      { q: 'What does ‘deposit’ mean in this story?', c: ['money put into a bank', 'money lost on the street', 'money borrowed from a friend', 'money paid as a fine'], a: 0 },
+      { q: 'Why couldn’t the bank give everyone their money at once?', c: ['The banker was asleep.', 'Most of it had been lent out.', 'The money was fake.', 'The safe was broken.'], a: 1 },
     ],
     lines: [
       ['해설', 'This is the travel diary of a banknote.'],
@@ -535,7 +535,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘jagged’ mean?', c: ['smooth and round', 'very expensive', 'written by hand', 'uneven, with sharp points'], a: 3 },
-      { q: 'Why did the salt seller trust the broker?', c: ['The broker was his brother.', 'The broker had never missed a date in ten years.', 'The paper was made of gold.', 'The king ordered him to.'], a: 1 },
+      { q: 'Why did the salt seller trust the broker?', c: ['The broker was his brother.', 'The king ordered him to.', 'The paper was made of gold.', 'The broker had never missed a date in ten years.'], a: 3 },
     ],
     lines: [
       ['해설', 'Let us imagine a river port in late Joseon Korea, as seen by an errand boy named Deokgu.'],
@@ -576,8 +576,8 @@ export default {
       'Who is responsible for what a company does: managers, shareholders, workers, or customers?',
     ],
     quiz: [
-      { q: 'What is a ‘shareholder’?', c: ['a person who owns part of a company', 'a person who builds ships', 'a person who sells spices', 'a person who steers a boat'], a: 0 },
-      { q: 'What did the old sailor worry about?', c: ['The ink would not dry.', 'The maid had no money.', 'People would not see what their money did far away.', 'The house was too small.'], a: 2 },
+      { q: 'What is a ‘shareholder’?', c: ['a person who sells spices', 'a person who builds ships', 'a person who owns part of a company', 'a person who steers a boat'], a: 2 },
+      { q: 'What did the old sailor worry about?', c: ['The ink in the book would never dry.', 'The maid did not have enough money.', 'The house was too small for all the people.', 'People would not see what their money did.'], a: 3 },
     ],
     lines: [
       ['해설', 'Amsterdam, August 1602. People stood in line at the house of a rich merchant.'],
@@ -617,8 +617,8 @@ export default {
       'When we share risks, what part belongs to me, and what part belongs to society?',
     ],
     quiz: [
-      { q: 'What does ‘pity’ mean?', c: ['skill with numbers', 'fear of fire', 'feeling sorry for someone', 'a monthly payment'], a: 2 },
-      { q: 'Why would a fund with only ten members be risky?', c: ['Two deaths in a year could empty it.', 'Nobody would pay on time.', 'The box was too small.', 'Ten people always live longer.'], a: 0 },
+      { q: 'What does ‘pity’ mean?', c: ['feeling sorry for someone', 'fear of fire', 'skill with numbers', 'a monthly payment'], a: 0 },
+      { q: 'Why would a fund with only ten members be risky?', c: ['Nobody would pay on time.', 'Two deaths in a year could empty it.', 'The box was too small.', 'Ten people always live longer.'], a: 1 },
     ],
     lines: [
       ['해설', 'Edinburgh, Scotland, in the early 1740s. Two ministers were struggling with numbers by candlelight.'],
@@ -657,8 +657,8 @@ export default {
       'Besides money, what does a neighbor who has lost a job need?',
     ],
     quiz: [
-      { q: 'What does ‘retired’ mean?', c: ['looking for a first job', 'finished with working life', 'working at night', 'paid by the hour'], a: 1 },
-      { q: 'Who counts as unemployed in this survey?', c: ['every student in the village', 'anyone who works two hours a week', 'anyone over sixty-five', 'someone without work who is looking and ready'], a: 3 },
+      { q: 'What does ‘retired’ mean?', c: ['looking for a first job', 'working at night', 'finished with working life', 'paid by the hour'], a: 2 },
+      { q: 'Who counts as unemployed in this survey?', c: ['every student in the village', 'someone without work who is looking and ready', 'anyone over sixty-five', 'anyone who works two hours a week'], a: 1 },
     ],
     lines: [
       ['해설', 'Jiwoo followed her aunt, a survey worker, around an imaginary village. It had exactly 100 people aged fifteen or over.'],
@@ -696,8 +696,8 @@ export default {
       'If I did not know which house I would be born in, which village would I choose?',
     ],
     quiz: [
-      { q: 'What does ‘inequality’ mean in this story?', c: ['having too many apples', 'measuring land', 'a flat road', 'a difference in how much people have'], a: 3 },
-      { q: 'What could the ruler not tell the children?', c: ['how unequal a village is', 'how much difference is acceptable', 'which line drops lower', 'how many apples there are'], a: 1 },
+      { q: 'What does ‘inequality’ mean in this story?', c: ['having too many apples', 'a difference in how much people have', 'a flat road', 'measuring land'], a: 1 },
+      { q: 'What could the ruler not tell the children?', c: ['how much difference is acceptable', 'how unequal a village is', 'which line drops lower', 'how many apples there are'], a: 0 },
     ],
     lines: [
       ['해설', 'One day, a strange surveyor came to three apple villages. He did not measure land. He measured inequality.'],
@@ -738,8 +738,8 @@ export default {
       'Where would I draw the line between the work of government and the choices of individuals?',
     ],
     quiz: [
-      { q: 'What does ‘scattered’ mean?', c: ['spread in many places', 'locked in a box', 'written in a book', 'lost forever'], a: 0 },
-      { q: 'What caused the depression, according to Hayek in this story?', c: ['People saved too little food.', 'The government built too few roads.', 'Easy loans led to building in the wrong places.', 'Workers refused to work.'], a: 2 },
+      { q: 'What does ‘scattered’ mean?', c: ['locked in a box', 'spread in many places', 'written in a book', 'lost forever'], a: 1 },
+      { q: 'What caused the depression, according to Hayek in this story?', c: ['People saved too little food.', 'The government built too few roads.', 'Workers refused to work.', 'Easy loans led to building in the wrong places.'], a: 3 },
     ],
     lines: [
       ['해설', 'Cambridge, England, 1942. Every night, teachers and students climbed onto roofs to watch for fires from bombs.'],
@@ -779,8 +779,8 @@ export default {
       'How can I tell a nudge that helps me from a trick that uses me?',
     ],
     quiz: [
-      { q: 'What does ‘default’ mean in this story?', c: ['a snack near the door', 'a rule with a fine', 'a choice that is already set', 'a secret meeting'], a: 2 },
-      { q: 'What did the students decide to put up in the cafeteria?', c: ['a list of students’ names', 'a sign explaining the change', 'a bigger snack shelf', 'a camera over the counter'], a: 1 },
+      { q: 'What does ‘default’ mean in this story?', c: ['a snack near the door', 'a rule with a fine', 'a secret meeting', 'a choice that is already set'], a: 3 },
+      { q: 'What did the students decide to put up in the cafeteria?', c: ['a list of students’ names', 'a bigger snack shelf', 'a sign explaining the change', 'a camera over the counter'], a: 2 },
     ],
     lines: [
       ['해설', 'Notes from a student council meeting. The topic is the snack shelf in the school cafeteria.'],

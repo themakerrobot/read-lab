@@ -10,8 +10,8 @@ export default {
       'Which road in your town do you like best?',
     ],
     quiz: [
-      { q: 'What does ‘straight’ mean?', c: ['very wet', 'full of holes', 'very short', 'not bending'], a: 3 },
-      { q: 'Why was the middle of the road high?', c: ['So rain could run off.', 'So horses could sleep.', 'So flowers could grow.', 'So boats could pass.'], a: 0 },
+      { q: 'What does ‘straight’ mean?', c: ['very wet', 'full of holes', 'not bending', 'very short'], a: 2 },
+      { q: 'Why was the middle of the road high?', c: ['So horses could sleep.', 'So rain could run off.', 'So flowers could grow.', 'So boats could pass.'], a: 1 },
     ],
     lines: [
       ['해설', 'A tall stone stands by an old road.'],
@@ -49,7 +49,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘valley’ mean?', c: ['a big soup pot', 'a tall stone tower', 'low land between hills', 'a busy market'], a: 2 },
-      { q: 'How did the water move to the city?', c: ['A horse pulled it.', 'The wind blew it.', 'A boat carried it.', 'It ran slowly down.'], a: 3 },
+      { q: 'How did the water move to the city?', c: ['A horse pulled it.', 'It ran slowly down.', 'A boat carried it.', 'The wind blew it.'], a: 1 },
     ],
     lines: [
       ['해설', 'A little water drop came out of a mountain.'],
@@ -87,7 +87,7 @@ export default {
       'What will people find in your room one day?',
     ],
     quiz: [
-      { q: 'What does ‘bakery’ mean?', c: ['a house for dogs', 'a place that makes bread', 'a road with big stones', 'a hill with fire'], a: 1 },
+      { q: 'What does ‘bakery’ mean?', c: ['a place that makes bread', 'a house for dogs', 'a road with big stones', 'a hill with fire'], a: 0 },
       { q: 'What covered the city of Pompeii?', c: ['ash and stones', 'snow and ice', 'sand and shells', 'leaves and grass'], a: 0 },
     ],
     lines: [
@@ -127,8 +127,8 @@ export default {
       'What hard thing did you do with a friend?',
     ],
     quiz: [
-      { q: 'What does ‘narrow’ mean?', c: ['not cold', 'very bright', 'very soft', 'not wide'], a: 3 },
-      { q: 'How did the elephants cross the wide river?', c: ['on a long stone bridge', 'on rafts with dirt on them', 'on the backs of horses', 'on ships with red flags'], a: 1 },
+      { q: 'What does ‘narrow’ mean?', c: ['not cold', 'very bright', 'not wide', 'very soft'], a: 2 },
+      { q: 'How did the elephants cross the wide river?', c: ['on a long stone bridge', 'on ships with red flags', 'on the backs of horses', 'on rafts with dirt on them'], a: 3 },
     ],
     lines: [
       ['해설', 'I am an elephant in Hannibal’s army.'],
@@ -166,7 +166,7 @@ export default {
       'What day do you wait for every year?',
     ],
     quiz: [
-      { q: 'What does ‘wrong’ mean?', c: ['not right', 'not old', 'very cold', 'very fast'], a: 0 },
+      { q: 'What does ‘wrong’ mean?', c: ['very cold', 'not old', 'not right', 'very fast'], a: 2 },
       { q: 'Whose name is in the month of July?', c: ['the judge’s', 'the farmer’s', 'Caesar’s', 'the scientist’s'], a: 2 },
     ],
     lines: [
@@ -204,8 +204,8 @@ export default {
       'What do you want to do and never give up?',
     ],
     quiz: [
-      { q: 'What does ‘guide’ mean?', c: ['a very fast horse', 'a king of the west', 'a person who shows the way', 'a long silk dress'], a: 2 },
-      { q: 'What did the Yuezhi King want?', c: ['to fight a war', 'to live in peace', 'to go to China', 'to buy a camel'], a: 1 },
+      { q: 'What does ‘guide’ mean?', c: ['a very fast horse', 'a king of the west', 'a long silk dress', 'a person who shows the way'], a: 3 },
+      { q: 'What did the Yuezhi King want?', c: ['to fight a war', 'to go to China', 'to live in peace', 'to buy a camel'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, China had an emperor named Wu.'],
@@ -243,7 +243,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘heavy’ mean?', c: ['hard to lift', 'easy to read', 'soft and warm', 'small and round'], a: 0 },
-      { q: 'What did Cai Lun use to make paper?', c: ['gold and silver', 'milk and eggs', 'snow and sand', 'bark and old cloth'], a: 3 },
+      { q: 'What did Cai Lun use to make paper?', c: ['bark and old cloth', 'milk and eggs', 'snow and sand', 'gold and silver'], a: 0 },
     ],
     lines: [
       ['해설', 'A girl and her grandma put old paper in water.'],
@@ -281,7 +281,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘monk’ mean?', c: ['a man who sells horses', 'a man who lives for his religion', 'a man who builds ships', 'a man who rules a land'], a: 1 },
-      { q: 'What did Old Horse find in the desert?', c: ['gold', 'a book', 'water', 'a castle'], a: 2 },
+      { q: 'What did Old Horse find in the desert?', c: ['water', 'a book', 'gold', 'a castle'], a: 0 },
     ],
     lines: [
       ['해설', 'Xuanzang was a young monk in China.'],
@@ -318,8 +318,8 @@ export default {
       'Did you ever find out that a story was not true?',
     ],
     quiz: [
-      { q: 'What does ‘steal’ mean?', c: ['to row a boat', 'to cook a big meal', 'to sing a loud song', 'to take what is not yours'], a: 3 },
-      { q: 'What did the Farm Woman do when the men sailed away?', c: ['She took care of the farm.', 'She made silver keys.', 'She went to Canada.', 'She sold the ship.'], a: 0 },
+      { q: 'What does ‘steal’ mean?', c: ['to row a boat', 'to take what is not yours', 'to sing a loud song', 'to cook a big meal'], a: 1 },
+      { q: 'What did the Farm Woman do when the men sailed away?', c: ['She made silver keys.', 'She took care of the farm.', 'She went to Canada.', 'She sold the ship.'], a: 1 },
     ],
     lines: [
       ['해설', 'A reporter went to a Viking village, a thousand years ago.'],
@@ -357,7 +357,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘armor’ mean?', c: ['a letter from home', 'a room in a castle', 'metal clothes for a fight', 'food for a horse'], a: 2 },
-      { q: 'What did the boy break at the castle?', c: ['a sword', 'a window', 'a chair', 'a plate'], a: 3 },
+      { q: 'What did the boy break at the castle?', c: ['a plate', 'a window', 'a chair', 'a sword'], a: 0 },
     ],
     lines: [
       ['해설', 'A boy was seven. He went to live in a castle.'],
@@ -394,8 +394,8 @@ export default {
       'What would you put in your own castle?',
     ],
     quiz: [
-      { q: 'What does ‘thick’ mean?', c: ['not old', 'not thin', 'very wet', 'very quiet'], a: 1 },
-      { q: 'What was the new castle like inside?', c: ['cold and dark', 'warm and pink', 'small and wet', 'loud and bright'], a: 0 },
+      { q: 'What does ‘thick’ mean?', c: ['not old', 'very quiet', 'very wet', 'not thin'], a: 3 },
+      { q: 'What was the new castle like inside?', c: ['warm and pink', 'cold and dark', 'small and wet', 'loud and bright'], a: 1 },
     ],
     lines: [
       ['해설', 'A lady wanted a new castle on a hill.'],
@@ -432,8 +432,8 @@ export default {
       'What book do you want to share with the world?',
     ],
     quiz: [
-      { q: 'What does ‘empty’ mean?', c: ['with many colors', 'very far away', 'full of gold', 'with nothing inside'], a: 3 },
-      { q: 'Where did the ten numbers come from?', c: ['Greece', 'India', 'Rome', 'China'], a: 1 },
+      { q: 'What does ‘empty’ mean?', c: ['with nothing inside', 'very far away', 'full of gold', 'with many colors'], a: 0 },
+      { q: 'Where did the ten numbers come from?', c: ['Greece', 'China', 'Rome', 'India'], a: 3 },
     ],
     lines: [
       ['해설', 'Baghdad was a very big city long ago.'],
@@ -472,8 +472,8 @@ export default {
       'What special day would you put on your calendar?',
     ],
     quiz: [
-      { q: 'What does ‘shadow’ mean?', c: ['a dark shape made by light', 'a small yellow bean', 'a tall green tree', 'a loud sound at night'], a: 0 },
-      { q: 'In Maya numbers, what does the shell mean?', c: ['one', 'five', 'zero', 'ten'], a: 2 },
+      { q: 'What does ‘shadow’ mean?', c: ['a loud sound at night', 'a small yellow bean', 'a tall green tree', 'a dark shape made by light'], a: 3 },
+      { q: 'In Maya numbers, what does the shell mean?', c: ['one', 'zero', 'five', 'ten'], a: 1 },
     ],
     lines: [
       ['해설', 'The Maya people had cities in the green forest.'],
@@ -511,7 +511,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘temple’ mean?', c: ['a place to swim', 'a kind of flower', 'a place to pray', 'a big ship'], a: 2 },
-      { q: 'What do the five towers look like?', c: ['monkeys', 'lotus flowers', 'boats', 'crowns'], a: 1 },
+      { q: 'What do the five towers look like?', c: ['monkeys', 'crowns', 'boats', 'lotus flowers'], a: 3 },
     ],
     lines: [
       ['해설', 'The sun came up over a forest in Cambodia.'],
@@ -548,8 +548,8 @@ export default {
       'What heavy thing did you move with friends?',
     ],
     quiz: [
-      { q: 'What does ‘island’ mean?', c: ['land with water all around it', 'a mountain covered with snow', 'a boat with a big sail', 'a stone with a red hat'], a: 0 },
-      { q: 'What did the scientist use to move the stone?', c: ['wheels', 'horses', 'sticks', 'ropes'], a: 3 },
+      { q: 'What does ‘island’ mean?', c: ['a stone with a red hat', 'a mountain covered with snow', 'a boat with a big sail', 'land with water all around it'], a: 3 },
+      { q: 'What did the scientist use to move the stone?', c: ['wheels', 'horses', 'ropes', 'sticks'], a: 2 },
     ],
     lines: [
       ['해설', 'There is a small island in the big Pacific Ocean.'],
@@ -587,7 +587,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘desert’ mean?', c: ['a sweet cake after dinner', 'dry land with little rain', 'a city with many shops', 'a river with many boats'], a: 1 },
-      { q: 'What did Mansa Musa build in Timbuktu?', c: ['a gold ship', 'a salt shop', 'a big mosque', 'a stone bridge'], a: 2 },
+      { q: 'What did Mansa Musa build in Timbuktu?', c: ['a big mosque', 'a salt shop', 'a gold ship', 'a stone bridge'], a: 0 },
     ],
     lines: [
       ['해설', 'In 1324, the market in Cairo was very noisy.'],
@@ -625,7 +625,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘tired’ mean?', c: ['very angry', 'full of joy', 'good at running', 'needing rest'], a: 3 },
-      { q: 'What did the rider show to the Station Keeper?', c: ['a shiny metal pass', 'a gold crown', 'a map of the sea', 'a bag of salt'], a: 0 },
+      { q: 'What did the rider show to the Station Keeper?', c: ['a bag of salt', 'a gold crown', 'a map of the sea', 'a shiny metal pass'], a: 3 },
     ],
     lines: [
       ['해설', 'Ding, ding! Bells rang in the dark.'],
@@ -662,8 +662,8 @@ export default {
       'What is the strangest thing you ever saw?',
     ],
     quiz: [
-      { q: 'What does ‘burn’ mean?', c: ['to be very cold', 'to run away', 'to be on fire', 'to read aloud'], a: 2 },
-      { q: 'Where did Marco tell his story to the writer?', c: ['in a palace', 'on a camel', 'on a mountain', 'in a prison'], a: 3 },
+      { q: 'What does ‘burn’ mean?', c: ['to be on fire', 'to run away', 'to be very cold', 'to read aloud'], a: 0 },
+      { q: 'Where did Marco tell his story to the writer?', c: ['in a palace', 'in a prison', 'on a mountain', 'on a camel'], a: 1 },
     ],
     lines: [
       ['해설', 'In 1298, two men sat in a prison in Italy.'],
@@ -702,7 +702,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘lonely’ mean?', c: ['happy with many friends', 'sad because you are alone', 'hungry after a trip', 'angry at the rain'], a: 1 },
-      { q: 'What did Battuta ride when he first left home?', c: ['a donkey', 'a camel', 'a ship', 'a cart'], a: 0 },
+      { q: 'What did Battuta ride when he first left home?', c: ['a ship', 'a camel', 'a donkey', 'a cart'], a: 2 },
     ],
     lines: [
       ['해설', 'In 1325, a young man left his home in Morocco.'],
@@ -739,8 +739,8 @@ export default {
       'What gift do you want to send to a far friend?',
     ],
     quiz: [
-      { q: 'What does ‘leader’ mean?', c: ['a kind of ship', 'a small animal', 'a long trip', 'the head of a group'], a: 3 },
-      { q: 'Where did Giraffe come from?', c: ['China', 'East Africa', 'Korea', 'Italy'], a: 1 },
+      { q: 'What does ‘leader’ mean?', c: ['the head of a group', 'a small animal', 'a long trip', 'a kind of ship'], a: 0 },
+      { q: 'Where did Giraffe come from?', c: ['China', 'Italy', 'Korea', 'East Africa'], a: 3 },
     ],
     lines: [
       ['해설', 'I am a giraffe. I was born in East Africa.'],
