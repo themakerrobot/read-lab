@@ -651,6 +651,7 @@ export default (k) => {
     else o.beard = 'none';
     if (old) { o.old = true; if (roll('grey') < 0.8) o.grey = true; } else if (['west', 'euro', 'modern', 'greek'].includes(land)) { const r = roll('hc'); if (r < 0.2) o.hairC = 'mid'; else if (r < 0.34) o.hairC = 'light'; if (o.hairC) o.beardC = o.hairC; }
     if (o.beard === 'walrus' && !o.grey) o.beard = 'short'; // 짙은 처진 수염은 부리처럼 보임
+    if (o.beard === 'stache') o.beard = 'none'; // 작게 보면 찌푸린 입 같아 저절로는 뽑지 않음(직접 고르면 됨)
     // 서 있는 버릇(팔)
     o.arm = pick('arm', [undefined, undefined, [46, -108], [62, -150], [54, -122], [36, -106], [66, -168], [48, -186]]); if (!o.arm) delete o.arm; if (roll('arm2') < 0.4) o.arm2 = pick('a2', [[-50, -120], [-40, -108], [-30, -150], [-58, -134]]);
     // 무늬와 위·아래 짙기: 멀리서도 갈라 보이는 가장 큰 실마리
