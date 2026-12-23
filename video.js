@@ -207,7 +207,7 @@ export async function makeVideo(o) {
     try {
       const music = o.makeBgm(() => oc, total + 2);
       music.enabled = true;
-      music.sync(true, o.mood);
+      music.sync(true, o.mood, o.moodSet);
       for (const p of plan) music.duck(p.t0, p.t0 + p.dur);
     } catch (e) { console.warn('[video] 배경음악을 넣지 못했습니다', e); }
   }
