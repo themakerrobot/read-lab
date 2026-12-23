@@ -3,7 +3,7 @@ import { INDEX } from './stories/index.js';
 import { createBGM, bgmSetOf } from './bgm.js';
 import { createSFX, sfxOf } from './sfx.js';
 import { createScene3D } from './scene3d.js';
-import { createSand } from './sand.js';
+import { createSand, sandTile } from './sand.js';
 import { videoSupported, makeVideo } from './video.js';
 const HAS_EN = INDEX.some((s) => s.en);
 // 청소년 영어 원고가 하나라도 있으면 영문 모드에서도 어린이/청소년을 고를 수 있음
@@ -1235,7 +1235,7 @@ async function saveVideo() {
   try {
     const blob = await makeVideo({
       title, sub: authorOf(story) ? `${srcLabel(story.source)} · ${authorOf(story)}` : srcLabel(story.source),
-      lines, synth: (i) => audioFor(i), srcRate: tts.sampleRate, scene: view, wide: view !== sand, en: isEn(),
+      lines, synth: (i) => audioFor(i), srcRate: tts.sampleRate, scene: view, wide: view !== sand, en: isEn(), tile: view === sand ? sandTile() : null,
       stars: view !== sand && story.scene?.bg === 'night', reduce: reduceMotion(),
       makeSfx: sfx.enabled ? (get) => createSFX(get) : null,
       makeBgm: (get, len) => createBGM(get, { offline: true, ahead: len }), mood: story.scene?.bg, moodSet: bgmSetOf(story.source),
@@ -1348,10 +1348,18 @@ function theaterSub(i) {
   parts.push(span);
   sub.replaceChildren(...parts);
 }
+// 모래그림을 볼 때는 전체 화면 바탕도 그림의 땅과 이어지는 어두운 모래로
+let tileUrl = '';
+function sandLook() {
+  const s = sandOn();
+  theaterEl.classList.toggle('sandy', s);
+  if (s && !tileUrl) { tileUrl = sandTile().toDataURL(); theaterEl.style.setProperty('--tile', `url(${tileUrl})`); }
+}
 function setTheater(on) {
   if (on === theater || (on && !story)) return;
   fxEnd();
   theater = on;
+  if (on) sandLook();
   document.body.classList.toggle('theater-on', on);
   theaterWake();
   if (on) {
@@ -1714,7 +1722,7 @@ function setArt(k) {
   wxNow = '';
   setWeather(idx);
   sand.show({ line: bodyLine(idx) });
-  if (theater) return;
+  if (theater) { sandLook(); return; }
   repaginate();
 }
 let use3d = true;
@@ -2369,6 +2377,7 @@ function showStory(full, pos) {
   renderPlaylist();
   window.scrollTo({ top: 0 });
   renderScene();
+  if (theater) sandLook();
   renderLegend();
   renderCast();
   renderBook();

@@ -69,6 +69,23 @@ async function drawnPic(src, st) {
   return { cv, names, key: `s${k}` };
 }
 
+// 어두운 모래판 무늬(전체 화면의 글자 자리와 영상 바탕): 그림의 땅과 같은 색에 알갱이를 뿌린 타일
+let tile = null;
+export function sandTile() {
+  if (tile) return tile;
+  tile = canvas(256, 256);
+  const g = tile.getContext('2d');
+  const d = g.createImageData(256, 256);
+  let s = 7;
+  const r = () => ((s = (s * 16807) % 2147483647) / 2147483647);
+  for (let i = 0; i < d.data.length; i += 4) {
+    const v = r(), k = v > 0.985 ? 1.75 : v > 0.9 ? 1.3 : 0.86 + v * 0.26;
+    d.data[i] = 43 * k; d.data[i + 1] = 25 * k; d.data[i + 2] = 14 * k; d.data[i + 3] = 255;
+  }
+  g.putImageData(d, 0, 0);
+  return tile;
+}
+
 export function createSand() {
   let ok = null; // WebGL 되는지
   let gl = null, el = null, U = null, tex = null;

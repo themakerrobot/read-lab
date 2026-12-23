@@ -302,6 +302,9 @@ export async function makeVideo(o) {
   // 밤·저녁 덧칠 세기(0~1): 앱의 CSS처럼 1.6초에 걸쳐 바뀜
   const tint = { night: L[0].tod === 'night' ? 1 : 0, dusk: L[0].tod === 'dusk' ? 1 : 0 };
   const TINT_STEP = 1 / (1.6 * FPS);
+  // 모래그림이면 바탕도 어두운 모래, 글씨는 크림색 제목 글꼴(앱의 전체 화면과 같게)
+  const back = o.tile ? g.createPattern(o.tile, 'repeat') : BACK;
+  const INKC = o.tile ? '#ffe6bd' : '#fffdf8', HOT = o.tile ? '#ffb743' : '#ffd24a', FONT_S = o.tile ? FONT_T : FONT_B;
   const frames = Math.ceil(total * FPS);
   let li = 0;
   const above = []; // 문장마다: 이름표를 머리 위에 붙였는지(붙였으면 자막에는 이름을 넣지 않음)
@@ -324,8 +327,12 @@ export async function makeVideo(o) {
       const pi = li + 1 < L.length && L[li + 1].sand && tt >= plan[li + 1].t0 - 0.9 ? li + 1 : li;
       const pos = (await o.scene.step(base + tt * 1000, pi)) || [];
       g.globalCompositeOperation = 'source-over';
-      g.fillStyle = BACK; g.fillRect(0, 0, W, H);
+      g.fillStyle = back; g.fillRect(0, 0, W, H);
       g.drawImage(gl, OX, 0, PW, PH);
+      if (o.tile) { // 그림 양옆 가장자리를 모래판에 스미게
+        for (let e = 0; e < 14; e++) { g.globalAlpha = 1 - e / 14; g.fillRect(OX + e, 0, 1, PH); g.fillRect(OX + PW - 1 - e, 0, 1, PH); }
+        g.globalAlpha = 1;
+      }
       g.save();
       g.beginPath(); g.rect(OX, 0, PW, PH); g.clip(); // 덧칠·날씨·이름표는 그림 안에만
       // 때: 밤·저녁 덧칠(앱의 CSS와 같은 색, 곱하기). 갑자기 어두워지지 않게 서서히
@@ -357,7 +364,7 @@ export async function makeVideo(o) {
         g.save();
         g.translate(cx, by); g.scale(sc, sc);
         g.shadowColor = 'rgba(0,0,0,0.18)'; g.shadowBlur = 10; g.shadowOffsetY = 3;
-        g.fillStyle = 'rgba(255,253,248,0.95)';
+        g.fillStyle = o.tile ? '#ffeac8' : 'rgba(255,253,248,0.95)';
         rrect(g, -bw / 2, -bh, bw, bh, 18); g.fill();
         g.shadowColor = 'transparent';
         g.beginPath(); g.moveTo(-9, -1); g.lineTo(9, -1); g.lineTo(0, 10); g.closePath(); g.fill();
@@ -367,7 +374,7 @@ export async function makeVideo(o) {
       }
       if (l.quiz) {
         // 문제: 그림을 어둡게 하고 문제와 보기 넷을 한꺼번에(앱의 전체 화면과 같게)
-        g.fillStyle = 'rgba(20,21,26,0.78)'; g.fillRect(0, 0, W, PH);
+        g.fillStyle = o.tile ? 'rgba(43,25,14,0.8)' : 'rgba(20,21,26,0.78)'; g.fillRect(0, 0, W, PH);
       }
       if (l.title) {
         // 제목 화면
@@ -385,8 +392,9 @@ export async function makeVideo(o) {
       if (l.quiz) drawQuiz(g, l.quiz, o.en);
       if (!l.title && !l.quiz) {
         // 자막: 그림 아래 띠에 두 줄까지. 읽는 낱말은 노랗게, 긴 문장은 읽는 줄을 따라 두 줄씩
-        const fs = 32, lh = 42;
-        g.font = `500 ${fs}px ${FONT_B}`;
+        const fs = 33, lh = 42;
+        const face = o.tile ? `${fs}px ${FONT_S}` : `500 ${fs}px ${FONT_S}`;
+        g.font = face;
         let rows = wrapWords(g, p.words, W - 120);
         let cw = -1;
         if (speaking) for (let w = 0; w < p.words.length && p.words[w].t <= st; w++) cw = w;
@@ -399,14 +407,14 @@ export async function makeVideo(o) {
         let y = PH + (H - PH - lines2 * lh) / 2 + 2;
         g.textBaseline = 'top'; g.textAlign = 'center';
         if (subName) { g.font = `28px ${FONT_T}`; g.fillStyle = mixWhite(l.color, 0.42); g.fillText(l.name, W / 2, y); y += lh; }
-        g.font = `500 ${fs}px ${FONT_B}`;
+        g.font = face;
         g.textAlign = 'left';
         const space = g.measureText(' ').width;
         for (const row of rows) {
           const rw = row.reduce((a, c, n) => a + c.ww + (n ? space : 0), 0);
           let x = (W - rw) / 2;
           for (const c of row) {
-            g.fillStyle = c.i === cw ? '#ffd24a' : '#fffdf8';
+            g.fillStyle = c.i === cw ? HOT : INKC;
             g.fillText(p.words[c.i].s, x, y);
             x += c.ww + space;
           }
