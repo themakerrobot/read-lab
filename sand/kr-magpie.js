@@ -1,12 +1,13 @@
 // 은혜 갚은 까치
-// 선비 — 수염도 안 난 앳된 얼굴, 껑충하게 마른 몸에 갸름한 얼굴에 발그레한 볼, 팔꿈치와 자락을 기운 도포, 짚신을 매단 커다란 봇짐
+// 선비 — 수염도 안 난 앳된 얼굴, 껑충하게 마른 몸에 갸름한 얼굴, 팔꿈치와 자락을 기운 도포, 짚신을 매단 커다란 봇짐
 // 구렁이 — 나무통만 한 굵은 몸에 흰 비늘 줄, 짙은 눈썹  /  까치 — 둥지에 빗자루 같은 볏을 세운 새끼 셋
 import animals from './kit-animals.js';
 import korea from './kit-korea.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, limb, cut, pine, grass, hills, ground, star, moon, house } = k;
   const an = animals(k), ko = korea(k, { view: 'front' });
-  const seonbi = (o = {}) => `<g transform="scale(.88,1.07)">${ko.seonbi({ hold: null, beard: null, wide: 30, head: 1.06, face: 'long', blush: true, ...o })}${o.sit || o.lie ? '' : `<g fill="none" stroke="${L}" stroke-width="3">${P('M-44,-62 l22,-4 l3,24 l-22,4Z M18,-44 l20,-2 l2,20 l-20,2Z')}</g>`}</g>`;
+  const LOCKS = 'M-15,-18 C-23,-6 -22,8 -15,11 C-11,4 -13,-6 -8,-18Z M18,-18 C27,-6 26,4 21,8 C21,2 21,-8 16,-18Z'; // 갓 아래 귀밑머리
+  const seonbi = (o = {}) => `<g transform="scale(.88,1.07)">${ko.seonbi({ hold: null, beard: null, wide: 30, head: 1.06, face: 'long', hairD: LOCKS, ...o })}${o.sit || o.lie ? '' : `<g fill="none" stroke="${L}" stroke-width="3">${P('M-44,-62 l22,-4 l3,24 l-22,4Z M18,-44 l20,-2 l2,20 l-20,2Z')}</g>`}</g>`;
   const pack = `${G(-52, -186, ko.halo(ko.bundle(), 2), 1.05)}${G(-86, -150, ko.halo(ko.strawShoes(), 2), 0.36, 1, 70)}`;
   const trip = (o) => seonbi({ under: pack, ...o }); // 봇짐을 멘 나그네 차림
   const mag = (o) => an.magpie(o);
@@ -20,7 +21,7 @@ export default (k) => {
   // 칭칭 감긴 선비(바닥 원점, 크기 그대로). 구렁이 머리는 오른쪽 위에서 내려다봄
   const wrapped = (open, mood) => `${body('M-150,-14 C-60,10 120,8 118,-22 C112,-52 -80,-34 -84,-62', 34)}${seonbi({ sit: true, arm: [[12, -176], [16, -140], [10, -110]], mood, hd: -10 })}${body('M-60,-34 C-20,-12 60,-16 70,-44 M-58,-62 C-20,-38 50,-42 60,-74 M-50,-94 C-14,-74 40,-76 56,-104 C96,-150 190,-120 196,-190 C198,-230 170,-250 140,-248', 32)}${head(140, -248, 1.1, -1, 0, open)}`;
   // 위에서 내려다본 선비 얼굴(베개에 누움)
-  const face = (awake) => `<g fill="${K}"><ellipse cx="0" cy="-104" rx="21" ry="24"/><g transform="translate(-9,-8) scale(2.75)">${k.head({ view: 'front', face: 'long', blush: true, mood: awake ? 'surprise' : 'sleep' })}</g>${cut('M-18,-88 H18', 5)}</g>`;
+  const face = (awake) => `<g fill="${K}"><ellipse cx="0" cy="-104" rx="21" ry="24"/><g transform="translate(-9,-8) scale(2.75)">${k.head({ view: 'front', face: 'long', mood: awake ? 'surprise' : 'sleep' })}</g>${cut('M-18,-88 H18', 5)}</g>`;
   // 가까이 본 아기 까치(부리를 벌림)
   const chick = (x, y, s, f = 1) => G(x, y, `<g fill="${K}">${P('M-34,40 C-44,-10 -30,-40 2,-40 C34,-40 44,-8 34,40Z M-12,-36 L-20,-66 L-2,-48 L4,-74 L12,-46 L30,-58 L20,-32Z')}${P('M22,-22 L62,-40 L46,-12 L64,8 L24,2Z')}<circle cx="12" cy="-18" r="8" fill="${L}"/><circle cx="14" cy="-18" r="3.5"/>${P('M34,-18 L50,-26 L42,-12 L50,-4 L34,-6Z', `fill="${RED}"`)}</g>`, s, f);
   // 종각 옆 산꼭대기의 절
@@ -59,7 +60,7 @@ ${[[590, 1, 1.25], [690, -1, 1.05], [790, 1, 1.35], [905, -1, 1.1], [1000, -1, 1
 ${`${[[985, 430, 1, -1], [1060, 300, 0.9, -1], [1090, 490, 0.8, -1], [950, 220, 0.8, -1]].map(([x, y, s, f]) => G(x, y, A(mag({ fly: true, open: true }), { t: [[24, 0], [-16, 0]] }), s, f)).join('')}${line('M430,330 q-22,44 0,90 M388,310 q-32,64 0,132', 8)}${G(200, 584, trip({ hd: -10, mood: 'happy', arm: [[12, -176], [52, -176], [84, -196]] }), 1.15)}`}${N('선비', 210, 212)}` },
     { ko: [25], en: [21], sky: 'day', light: [0.5, 0.3], draw: () => `<circle cx="600" cy="130" r="60" fill="#fff"/>${hills(0.12, 0.22)}${ground()}${G(1010, 582, ko.temple(), 1)}${G(400, 930, seonbi({ mood: 'happy', hd: 4, arm: [[12, -176], [60, -160], [112, -186]] }), 2.7)}${N('선비', 410, 24)}
 ${G(700, 404, A(ko.halo(mag({ open: true }), 3), { r: [-4, 6] }), 2.1, -1)}${N('까치', 740, 190)}${G(210, 446, ko.halo(mag({}), 3), 1.5)}${G(880, 584, mag({ walk: true }), 1, -1)}` },
-    { ko: [27], en: [], sky: 'day', light: [0.5, 0.25], draw: () => `${hills(0.1, 0.2)}${ground()}${G(300, 582, ko.palace(), 1)}${G(780, 584, A((ko.rider({ who: ko.sato({ ride: true, beard: null, mood: 'happy', face: 'long', blush: true, extra: `<g>${P('M4,-280 C30,-330 80,-330 100,-290', `fill="none" stroke="${K}" stroke-width="5"`)}${[[24, -314], [54, -326], [84, -312], [100, -290]].map((p) => `<circle cx="${p[0]}" cy="${p[1]}" r="9" fill="${RED}"/>`).join('')}</g>` }) })), { r: [-1, 2] }), 1.3)}${N('선비', 770, 110)}${G(1010, 170, A(mag({ fly: true }), { t: [[0, 0], [-20, 10]] }), 1, -1)}${G(530, 130, mag({ fly: true }), 0.8)}` },
+    { ko: [27], en: [], sky: 'day', light: [0.5, 0.25], draw: () => `${hills(0.1, 0.2)}${ground()}${G(300, 582, ko.palace(), 1)}${G(780, 584, A((ko.rider({ who: ko.sato({ ride: true, beard: null, mood: 'happy', face: 'long', hairD: LOCKS, extra: `<g>${P('M4,-280 C30,-330 80,-330 100,-290', `fill="none" stroke="${K}" stroke-width="5"`)}${[[24, -314], [54, -326], [84, -312], [100, -290]].map((p) => `<circle cx="${p[0]}" cy="${p[1]}" r="9" fill="${RED}"/>`).join('')}</g>` }) })), { r: [-1, 2] }), 1.3)}${N('선비', 770, 110)}${G(1010, 170, A(mag({ fly: true }), { t: [[0, 0], [-20, 10]] }), 1, -1)}${G(530, 130, mag({ fly: true }), 0.8)}` },
     { ko: [28], en: [23], sky: 'day', light: [0.3, 0.3], draw: () => `<circle cx="240" cy="150" r="64" fill="#fff"/>${ko.peaks(0.14, 560)}${ground()}${tree(900)}${G(730, 156, nest(3), 1.2)}${G(560, 250, A(mag({ fly: true, carry: G(4, 0, `<circle r="7" fill="${RED}"/>`) }), { t: [[0, 0], [30, -20]] }), 1.3)}${G(1040, 118, mag({}), 0.9, -1)}${N('까치', 540, 130)}${G(300, 584, trip({ walk: true, hd: -10, mood: 'happy', arm: [[12, -176], [58, -180], [92, -210]] }), 1.2)}${N('선비', 306, 200)}` },
   ];
 };

@@ -14,7 +14,7 @@ export default (k) => {
     let len = 0; for (let i = 1; i < pts.length; i++) len += Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]);
     const c = Math.max(8, Math.round(len / (w * 0.72 * stretch))), at = (u, v) => g(u, v).map(f).join(','), ring = (u, s = 0.92) => `M${at(u, -s)} Q${at(Math.min(1, u + 0.35 / c), 0)} ${at(u, s)} `;
     const [hx, hy] = g(1, 0), [px, py] = g(0.95, 0), a = (Math.atan2(hy - py, hx - px) * 180) / Math.PI, r = w * 0.5;
-    const band = [0.64, 0.66, 0.69, 0.72, 0.74].map((u, i) => { const [x, y] = g(u, 0); return [x, y, w * (i % 4 ? 1.16 : 1.02)]; });
+    const band = [0.64, 0.66, 0.69, 0.72, 0.74].map((u, i) => { const [x, y] = g(u, 0); return [x, y, w * (i % 4 ? 1.08 : 0.98)]; });
     return `<g>${hairs ? line(list(c, (i) => { const u = (i + 0.5) / c, [x, y] = g(u, 1), [x2, y2] = g(u, 1.5); return `M${f(x)},${f(y)} L${f(x2)},${f(y2)} `; }), Math.max(3, w * 0.12)) : ''}${n.tube(q, `fill="${K}"${rim ? ` stroke="${L}" stroke-width="4" paint-order="stroke"` : ''}`)}${line(list(c - 1, (i) => ring((i + 1) / c)), Math.max(2.4, w * 0.11), L)}${baby ? '' : n.tube(band, `fill="${BAND}" stroke="${L}" stroke-width="3"`)}<g transform="translate(${f(hx)},${f(hy)}) rotate(${f(Math.abs(a) > 90 ? a : a)}) scale(1,${Math.abs(a) > 90 ? -1 : 1})">${dot(0, 0, f(r * 1.02))}${open ? P(`M${f(r * 0.9)},${f(r * 0.1)} L${f(-r * 0.3)},${f(r * 0.35)} L${f(r * 0.4)},${f(r * 0.95)}Z`, `fill="${L}"`) : cut(`M${f(r * 0.85)},${f(r * 0.3)} q${f(-r * 0.3)},${f(r * 0.5)} ${f(-r * 0.9)},${f(r * 0.35)}`, Math.max(2.5, w * 0.13))}</g></g>`;
   };
   // 굴(밝은 관)

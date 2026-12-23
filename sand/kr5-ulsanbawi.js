@@ -17,7 +17,7 @@ export default (k) => {
   const FR = { base: 'round', fat: 'wide', hook: 'hollow', long: 'egg', jaw: 'wide', pug: 'round', old: 'round', kid: 'kid' };
   const EY = { dot: ['dot', 'soft'], happy: ['happy', 'soft'], shut: ['shut', 'soft'], wide: ['wide', 'up'], angry: ['dot', 'angry'], sad: ['dot', 'sad'], old: ['happy', 'white'] };
   const MO = { smile: 'smile', talk: 'open', sad: 'sad', big: 'laugh', flat: 'flat', oh: 'oh' };
-  const face = ({ f = 'base', ey = 'dot', mo = 'smile', fo = {}, back = '', chin = '', hat = '' } = {}) => k.head({ view: 'front', face: FR[f], eyes: EY[ey][0], brow: EY[ey][1], mouth: MO[mo], ...fo }, { back, front: chin, hat });
+  const faceOf = ({ f = 'base', ey = 'dot', mo = 'smile', fo = {}, back = '', chin = '', hat = '' } = {}) => k.head({ view: 'front', face: FR[f], eyes: EY[ey][0], brow: EY[ey][1], mouth: MO[mo], ...fo }, { back, front: chin, hat });
   // 사람: 발끝이 원점. L1 다리 길이, T 몸통 길이, sh 어깨·be 배 너비, bf 앞으로 나온 배, 팔(arm, arm2)은 어깨에서 손까지 [가로, 세로]
   const fig = (o = {}) => {
     const { fs = 1.2, sx = 1, hd = 0, T = 98, sh = 26, be = 34, bf = 0, nk = 6, wear = 'pants', sk = 62, aw = 16, al = 92, bend = 1, arm = [44, 30], arm2, sl = 0, hold = '', hr = 0, hold2 = '', lean = 0, sit, walk, pat = '', low = '', hx = 2, foot = 1 } = o;
@@ -30,7 +30,7 @@ export default (k) => {
     const S = [6, -T + 14], S2 = [-10, -T + 14];
     const up = `${arm2 ? armOf(arm2, S2, hold2, 0) : ''}${k.lit(P(`M-9,${-T - nk - 6} h20 v${nk + 14} h-20Z`))}${P(`M${-sh * 0.95},${-T + 6} C${-be * 1.2},${-T * 0.7} ${-w * 1.12},${-T * 0.25} ${-w},8 L${w},8 C${w * 1.12 + bf},${-T * 0.2} ${w * 1.05 + bf},${-T * 0.7} ${sh * 0.75},${-T + 6} Q0,${-T - 8} ${-sh * 0.95},${-T + 6}Z`)}${cut(`M5,${-T + 2} L-7,${-T + 32} M5,${-T + 2} L19,${-T + 28}`, 3)}${pat}`;
     // 손이 얼굴 위에 올 때만 팔을 얼굴 앞에 그림
-    const hed = `<g transform="translate(${hx},${-T - nk - 18 * fs}) rotate(${hd}) scale(${fs * sx},${fs})">${face(o)}</g>`, ar = armOf(arm, S, hold, hr), top = Math.hypot(S[0] + arm[0] - hx, S[1] + arm[1] + T + nk + 18 * fs) < 30 * fs ? hed + ar : ar + hed;
+    const hed = `<g transform="translate(${hx},${-T - nk - 18 * fs}) rotate(${hd}) scale(${fs * sx},${fs})">${faceOf(o)}</g>`, ar = armOf(arm, S, hold, hr), top = Math.hypot(S[0] + arm[0] - hx, S[1] + arm[1] + T + nk + 18 * fs) < 30 * fs ? hed + ar : ar + hed;
     const toe = (x, n = 1) => P(`M${x - 10},-13 h20 v3 q12,3 9,10 h-29Z`);
     let dn;
     if (sit) dn = wear === 'skirt' ? P(`M${-w},-40 C${-sk},-34 ${-sk - 24},-8 ${-sk - 18},0 H${sk + 18} C${sk + 22},-10 ${sk},-34 ${w},-40Z`) : P(`M${-w},-42 C${-w - 34},-32 ${-w - 34},-4 ${-w - 20},0 H${w + 34} C${w + 48},-8 ${w + 38},-32 ${w + 14},-34 L${w},-42Z`) + cut(`M${-w},-10 C0,-28 20,-24 ${w + 14},-8`, 3);
