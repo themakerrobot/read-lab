@@ -33,7 +33,9 @@ const VOICE_LABEL = {
 };
 const USER_KEY = 'story-player:user-stories';
 const REPEAT_KEY = 'story-player:repeat';
-const PLAYLIST_KEY = 'story-player:playlist';
+const PLAYLIST_KEY = 'story-player:playlist'; // 지금 고른 목록의 이야기 id(옛 형식. 목록을 여러 개 두기 전부터 쓰던 키라 계속 함께 적음)
+const LISTS_KEY = 'story-player:lists'; // 저장한 목록들: { cur, lists: [{ id, name, ids }] }
+const DONE_KEY = 'story-player:done'; // 끝까지 들은 이야기 id
 const FILTER_KEY = 'story-player:filter';
 const LAST_KEY = 'story-player:last'; // 이어 읽기: { id, idx }
 const AGE_KEY = 'story-player:age'; // 'kid' | 'teen'
@@ -87,7 +89,9 @@ const UI = {
     settings: '설정', langName: '언어', qualityNote: '좋게 할수록 만드는 데 오래 걸려요.', seek: '듣는 위치', srcPick: '이야기 모음 고르기', shelfPick: '모음에서 고르기',
     today: '오늘의 이야기', resumeLabel: '이어 듣기', libSearch: '책 찾기', none: (q) => `‘${q}’ 이야기를 찾지 못했어요.`, noneOther: (a, n) => `${a} 이야기에서 ${n}편 보기`,
     coverLang: 'English',
-    close: '닫기', playlist: '재생목록', plPlay: '목록 재생', plClear: '비우기',
+    close: '닫기', playlist: '재생목록', plPlay: '재생', plClear: '비우기', lists: '내 목록', listsBtn: '관리', listPick: '재생할 목록 고르기', listNew: '새 목록 이름', listMake: '만들기', listMain: '기본 목록', listName: '목록 이름', listRename: '이름 바꾸기', listCopy: '복사', listDel: '지우기', listMix: '순서 섞기',
+    listSum: (n, m) => (n ? `${n}편, 약 ${m >= 60 ? `${Math.floor(m / 60)}시간${m % 60 ? ` ${m % 60}분` : ''}` : `${m}분`}` : '아직 비어 있어요'), listDelAsk: (n) => `‘${n}’ 목록을 지울까요?`, listCopyName: (n) => `${n} 복사`, listMode: (l, a) => `${a} · ${l}`,
+    listNote: '이 브라우저에 저장돼요. 다른 기기로 옮기거나 보관하려면 파일로 저장하세요.', listSave: '파일로 저장', listLoad: '파일 불러오기', listLoaded: (n) => `목록 ${n}개를 불러왔어요.`, listBad: '목록 파일이 아니에요.', addMany: (n) => `${n}편을 모두 담을까요?`, heard: '들음', unheard: '안 들은 이야기만', allHeard: '이 모음은 모두 들었어요.',
     plEmpty: '＋를 누르면 재생목록에 담겨요', plAddShown: '모두 담기',
     voices: '목소리 바꾸기', pgPrev: '앞 쪽', pgNext: '다음 쪽', repeat: '반복', rOff: '반복 안 함', rOne: '이 이야기만 계속',
     rList: '재생목록을 계속', quality: '목소리 품질', qFast: '빠르게', qMid: '보통', qGood: '좋게',
@@ -115,7 +119,9 @@ const UI = {
     settings: 'Settings', langName: 'Language', qualityNote: 'Better quality takes longer to make.', seek: 'Position', srcPick: 'Choose a collection', shelfPick: 'Choose a collection',
     today: 'Story of the day', resumeLabel: 'Keep listening', libSearch: 'Find a book', none: (q) => `No story found for “${q}”.`, noneOther: (a, n) => `See ${n} in ${a}`,
     coverLang: '한국어',
-    close: 'Close', playlist: 'Playlist', plPlay: 'Play list', plClear: 'Clear',
+    close: 'Close', playlist: 'Playlist', plPlay: 'Play', plClear: 'Clear', lists: 'My lists', listsBtn: 'Manage', listPick: 'Choose a playlist', listNew: 'New list name', listMake: 'Create', listMain: 'My list', listName: 'List name', listRename: 'Rename', listCopy: 'Copy', listDel: 'Delete', listMix: 'Shuffle',
+    listSum: (n, m) => (n ? `${n} ${n === 1 ? 'story' : 'stories'}, about ${m >= 60 ? `${Math.floor(m / 60)} h${m % 60 ? ` ${m % 60} min` : ''}` : `${m} min`}` : 'Nothing here yet'), listDelAsk: (n) => `Delete the list “${n}”?`, listCopyName: (n) => `${n} copy`, listMode: (l, a) => `${a} · ${l}`,
+    listNote: 'Saved in this browser. Save to a file to keep a copy or move it to another device.', listSave: 'Save to a file', listLoad: 'Load a file', listLoaded: (n) => `Loaded ${n} list(s).`, listBad: 'This is not a list file.', addMany: (n) => `Add all ${n} stories?`, heard: 'Heard', unheard: 'Not heard yet', allHeard: 'You have heard them all.',
     plEmpty: 'Tap ＋ to add to the playlist', plAddShown: 'Add all',
     voices: 'Change voices', pgPrev: 'Back', pgNext: 'Next', repeat: 'Repeat', rOff: 'No repeat', rOne: 'This story only',
     rList: 'The whole playlist', quality: 'Voice quality', qFast: 'Fast', qMid: 'Normal', qGood: 'Best',
@@ -152,6 +158,12 @@ const SRC_EN = {
   '초한지': 'The Chu–Han War', '조선왕조실록': 'Annals of the Joseon Dynasty', '세계 단편': 'World Short Stories',
   '세계 장편': 'World Novels', '셰익스피어': 'Shakespeare', '연설과 기록': 'Speeches & Records',
   '추리·괴기 명작': 'Mystery & Gothic Tales', '교양 강연': 'Talks',
+  '세계사 이야기': 'World History Tales', '그리스 신화': 'Greek Myths', '세계사': 'World History', '세계 고전': 'World Classics',
+  '사기 열전': 'Records of the Grand Historian', '자연과 생태': 'Nature & Ecology',
+  '직업 이야기': 'Jobs People Do', '직업과 진로': 'Work & Careers', '마음과 관계': 'Hearts & Relationships', '로봇과 인공지능': 'Robots & AI', '마음과 생활': 'Feelings & Everyday Life', '발명과 로봇': 'Inventions & Robots',
+  '안전 이야기': 'Staying Safe', '명절과 풍습': 'Korean Holidays & Customs', '세계의 문화': 'World Cultures', '세계 나라 여행': 'Countries of the World',
+  '그림과 음악': 'Art & Music', '생각 실험': 'Thought Experiments', '수학 이야기': 'Math Stories', '경제 이야기': 'Economics Stories', '한국사': 'Korean History',
+  '인물 이야기': 'Lives', '마음의 과학': 'Science of the Mind', '토론 이야기': 'Debates', '예술 이야기': 'Stories of Art', '과학사 이야기': 'Turning Points in Science',
 };
 const VOICE_LABEL_EN = {
   F1: 'Woman 1', F2: 'Woman 2', F3: 'Woman 3', F4: 'Woman 4', F5: 'Woman 5',
@@ -168,9 +180,9 @@ const ART_TAGS = {
   house: 'kkkkwwwwww', village: 'kkkwwwwwww', palace: 'kkkkkwwwww', night: 'nwnnnknwnn',
 };
 const EAST_SRC = new Set(['한국 전래동화', '고사성어', '속담 이야기', '우리 고전', '근대 소설', '근대 수필', '고전 산문', '고전 수필',
-  '삼국사기·삼국유사', '삼국지', '초한지', '수호지', '홍루몽', '조선왕조실록', '근대시']);
-const KR_RE = /서울|경주|부산|제주|인천|수원|전주|안동|강릉|세종|장영실|허준|한글|한양/;
-const EA_RE = /도쿄|교토|오사카|삿포로|베이징|상하이|시안|타이베이|홍콩|논어|네모 떡/; // 한국 밖 동아시아: 궁궐만 동아시아 그림
+  '삼국사기·삼국유사', '삼국지', '초한지', '사기 열전', '수호지', '홍루몽', '조선왕조실록', '근대시', '한국사', '명절과 풍습']);
+const KR_RE = /대구|여수|서울|경주|부산|제주|인천|수원|전주|안동|강릉|세종|장영실|허준|한글|한양/;
+const EA_RE = /도쿄|교토|오사카|삿포로|베이징|상하이|시안|타이베이|홍콩|논어|네모 떡|진시황|만리장성|장안|송나라|명나라|신해혁명|도쿠가와|메이지|무사 정권|겐지|헤이케|나라 탐방|후쿠오카|광저우|청두|일본|중국/; // 한국 밖 동아시아: 궁궐만 동아시아 그림
 function hashOf(str) {
   let h = 7;
   for (const c of str) h = (h * 31 + c.charCodeAt(0)) >>> 0;
@@ -209,7 +221,7 @@ const el = {
   pgPrev: $('pgPrev'), pgNext: $('pgNext'), pgNum: $('pgNum'), voices: $('voices'), pager: document.querySelector('.pager'),
   shelf: $('shelf'), openShelf: $('openShelf'), closeShelf: $('closeShelf'), backdrop: $('shelfBackdrop'),
   castList: $('castList'), repeat: $('repeat'),
-  playlist: $('playlist'), plCount: $('plCount'), plEmpty: $('plEmpty'), plPlay: $('plPlay'), plClear: $('plClear'),
+  playlist: $('playlist'), plPlay: $('plPlay'),
   play: $('playBtn'), prev: $('prevBtn'), next: $('nextBtn'), steps: $('steps'), progress: $('progress'),
   editor: $('editor'), openEditor: $('openEditor'), edTitle: $('edTitle'), edBody: $('edBody'),
 };
@@ -238,9 +250,13 @@ let lang = loadLang();
 let age = loadAge();
 let stories = storiesFor(lang);
 let story = null;
-let playlist = loadPlaylist(); // 재생목록: 이야기 id 배열 (같은 이야기를 여러 번 담아도 됨)
+let book = loadLists(); // 저장한 목록들
+let playlist = curList().ids; // 재생목록: 이야기 id 배열 (같은 이야기를 여러 번 담아도 됨)
 let srcFilter = loadFilter(); // 이야기 목록 모음 태그: 'all' 또는 source 값(탈무드, 이솝우화, 내 이야기 …)
-let plPos = -1; // 지금 재생목록의 몇 번째를 듣는 중인지 (-1: 재생목록 밖)
+let plPos = -1; // 듣는 목록의 몇 번째인지 (-1: 목록 밖)
+let plList = ''; // 듣는 목록 id. 듣는 동안 다른 목록을 골라 보아도 듣던 목록이 이어짐
+let done = loadDone(); // 끝까지 들은 이야기
+let onlyNew = false; // 안 들은 이야기만 보기
 let seq = []; // 읽을 순서: 본문 + 마무리 질문. { who, text, ask, q }
 let sents = []; // 문장 번호 → 화면의 <span>/<p>
 let units = []; // 쪽을 나누는 단위(문단, 질문 상자): { node, first, ask }
@@ -301,7 +317,11 @@ async function loadStory(id) {
   return { ...ko, ...en, cast: ko.cast, quiz: en.quiz, lang: 'en', koTitle: ko.title };
 }
 // 재생목록·이어 읽기는 모드(언어·독자)마다 따로 저장
-const keyOf = (k) => (lang === 'en' ? (age === 'teen' && HAS_TEEN_EN ? `${k}:en:teen` : `${k}:en`) : age === 'teen' ? `${k}:teen` : k);
+// (함수 선언이어야 함: 맨 위에서 목록을 읽을 때 이미 쓰임)
+function keyOf(k) {
+  if (lang === 'en') return age === 'teen' && HAS_TEEN_EN ? `${k}:en:teen` : `${k}:en`;
+  return age === 'teen' ? `${k}:teen` : k;
+}
 const isEn = () => lang === 'en';
 function t(k, ...args) {
   const v = UI[lang][k] ?? UI.ko[k];
@@ -330,14 +350,33 @@ function loadUserStories() {
 function saveUserStories() {
   try { localStorage.setItem(USER_KEY, JSON.stringify(stories.filter((s) => s.user))); } catch (_) { /* ignore */ }
 }
-function loadPlaylist() {
-  try {
-    const ids = new Set(stories.map((s) => s.id));
-    return JSON.parse(localStorage.getItem(keyOf(PLAYLIST_KEY)) || '[]').filter((id) => ids.has(id));
-  } catch (_) { return []; }
+// 목록은 모드(언어·독자)마다 따로. 처음이면 전에 쓰던 재생목록을 "기본 목록"으로 옮겨 옴
+function loadLists() {
+  const has = new Set(stories.map((s) => s.id));
+  const read = (k) => { try { return JSON.parse(localStorage.getItem(keyOf(k)) || 'null'); } catch (_) { return null; } };
+  const clean = (ids) => (Array.isArray(ids) ? ids.filter((id) => has.has(id)) : []);
+  const v = read(LISTS_KEY);
+  const lists = (Array.isArray(v?.lists) ? v.lists : []).filter((l) => l && l.id && typeof l.name === 'string')
+    .map((l) => ({ id: String(l.id), name: l.name, ids: clean(l.ids) }));
+  if (!lists.length) lists.push({ id: 'main', name: t('listMain'), ids: clean(read(PLAYLIST_KEY)) });
+  return { cur: lists.some((l) => l.id === v?.cur) ? v.cur : lists[0].id, lists };
+}
+function curList() { return book.lists.find((l) => l.id === book.cur) || book.lists[0]; }
+function loadDone() {
+  try { return new Set(JSON.parse(localStorage.getItem(keyOf(DONE_KEY)) || '[]')); } catch (_) { return new Set(); }
+}
+function markDone(id) {
+  if (done.has(id)) return;
+  done.add(id);
+  try { localStorage.setItem(keyOf(DONE_KEY), JSON.stringify([...done])); } catch (_) { /* ignore */ }
+  renderStoryList();
 }
 function savePlaylist() {
-  try { localStorage.setItem(keyOf(PLAYLIST_KEY), JSON.stringify(playlist)); } catch (_) { /* ignore */ }
+  curList().ids = playlist;
+  try {
+    localStorage.setItem(keyOf(LISTS_KEY), JSON.stringify(book));
+    localStorage.setItem(keyOf(PLAYLIST_KEY), JSON.stringify(playlist));
+  } catch (_) { /* ignore */ }
 }
 try {
   const saved = localStorage.getItem(REPEAT_KEY);
@@ -492,20 +531,22 @@ function wait(ms) { return new Promise((r) => setTimeout(r, ms)); }
 function nextStep() {
   const mode = el.repeat.value;
   if (mode === 'one') return { id: story.id, pos: plPos };
-  if (plPos < 0 || playlist[plPos] !== story.id) {
+  const q = book.lists.find((l) => l.id === plList)?.ids || [];
+  if (plPos < 0 || q[plPos] !== story.id) {
     // 재생목록 밖에서 연재를 듣는 중이면 다음 화로 이어 감
     const meta = stories.find((s) => s.id === story.id);
     const nx = meta?.sr && stories.find((s) => s.sr === meta.sr && s.ep === meta.ep + 1);
     return nx ? { id: nx.id, pos: -1, nextEp: true } : null;
   }
-  if (plPos + 1 < playlist.length) return { id: playlist[plPos + 1], pos: plPos + 1 };
-  if (mode === 'list' && playlist.length) return { id: playlist[0], pos: 0 };
+  if (plPos + 1 < q.length) return { id: q[plPos + 1], pos: plPos + 1 };
+  if (mode === 'list' && q.length) return { id: q[0], pos: 0 };
   return null;
 }
 async function playFromList(pos) {
   if (!ready || !playlist[pos]) return;
   ensureCtx();
   closeShelf();
+  plList = book.cur;
   if (await selectStory(playlist[pos], pos)) run(0);
 }
 function addToList(id) {
@@ -516,8 +557,10 @@ function addToList(id) {
 }
 function removeFromList(pos) {
   playlist.splice(pos, 1);
-  if (plPos === pos) plPos = -1;
-  else if (plPos > pos) plPos -= 1;
+  if (plList === book.cur) {
+    if (plPos === pos) plPos = -1;
+    else if (plPos > pos) plPos -= 1;
+  }
   savePlaylist();
   renderPlaylist();
   renderStoryList();
@@ -526,23 +569,27 @@ function moveInList(pos, d) {
   const to = pos + d;
   if (to < 0 || to >= playlist.length) return;
   [playlist[pos], playlist[to]] = [playlist[to], playlist[pos]];
-  if (plPos === pos) plPos = to;
-  else if (plPos === to) plPos = pos;
+  if (plList === book.cur) {
+    if (plPos === pos) plPos = to;
+    else if (plPos === to) plPos = pos;
+  }
   savePlaylist();
   renderPlaylist();
 }
-function renderPlaylist() {
+// 목록에 담긴 이야기 줄들(옆 칸과 관리 창에서 함께 씀)
+function listRows() {
   const title = (id) => stories.find((s) => s.id === id)?.title || id;
-  el.playlist.replaceChildren(...playlist.map((id, pos) => {
+  return playlist.map((id, pos) => {
     const li = document.createElement('li');
-    li.classList.toggle('on', pos === plPos);
+    li.classList.toggle('on', plList === book.cur && pos === plPos);
     const tb = document.createElement('button');
+    tb.type = 'button';
     tb.className = 'pl-title';
     tb.textContent = title(id);
-    tb.onclick = () => playFromList(pos);
+    tb.onclick = () => { $('lists').close(); playFromList(pos); };
     const mk = (label, aria, fn) => {
       const b = document.createElement('button');
-      b.className = 'pl-btn'; b.textContent = label; b.setAttribute('aria-label', aria); b.onclick = fn;
+      b.type = 'button'; b.className = 'pl-btn'; b.textContent = label; b.setAttribute('aria-label', aria); b.onclick = fn;
       return b;
     };
     li.append(tb,
@@ -550,24 +597,172 @@ function renderPlaylist() {
       mk('▼', `${title(id)} ${t('down')}`, () => moveInList(pos, 1)),
       mk('✕', `${title(id)} ${t('remove')}`, () => removeFromList(pos)));
     return li;
-  }));
-  el.plCount.textContent = playlist.length ? t('count', playlist.length) : '';
+  });
+}
+function renderPlaylist() {
+  el.playlist.replaceChildren(...listRows());
+  $('listPick').replaceChildren(...book.lists.map((l) => new Option(`${l.name} (${l.ids.length})`, l.id, false, l.id === book.cur)));
   $('plist').classList.toggle('empty', !playlist.length);
   el.plPlay.disabled = !ready || !playlist.length;
+  if ($('lists').open) renderLists();
 }
 el.plPlay.onclick = () => playFromList(0);
-el.plClear.onclick = () => {
-  if (!playlist.length || !confirm(t('clearAsk'))) return;
-  playlist = [];
-  plPos = -1;
+// 지금 목록에 보이는(모음·찾기로 거른) 이야기 가운데 아직 안 담긴 것을 모두 담기
+$('plAddShown').onclick = () => {
+  const add = listItems().flatMap((x) => (x.group ? x.eps : [x])).filter((s) => !playlist.includes(s.id));
+  if (add.length > 50 && !confirm(t('addMany', add.length))) return;
+  add.forEach((s) => playlist.push(s.id));
   savePlaylist();
   renderPlaylist();
   renderStoryList();
 };
-// 지금 목록에 보이는(태그로 거른) 이야기 가운데 아직 안 담긴 것을 모두 담기
-$('plAddShown').onclick = () => {
-  listItems().flatMap((x) => (x.group ? x.eps : [x])).filter((s) => !playlist.includes(s.id)).forEach((s) => playlist.push(s.id));
+
+/* ---------- 내 목록 관리 ---------- */
+// 목록을 여러 개 저장: 만들기·이름 바꾸기·복사·지우기·섞기, 파일로 저장·불러오기. 고른 목록이 ＋로 담기는 목록
+function pickList(id) {
+  if (!book.lists.some((l) => l.id === id)) return;
+  book.cur = id;
+  playlist = curList().ids;
   savePlaylist();
+  renderPlaylist();
+  renderStoryList();
+}
+$('listPick').onchange = (e) => pickList(e.target.value);
+// 같은 이름이 있으면 뒤에 번호를 붙임
+function freeName(name) {
+  const base = [...(name.trim() || t('listMain'))].slice(0, 30).join('');
+  let n = base;
+  for (let k = 2; book.lists.some((l) => l.name === n); k++) n = `${base} ${k}`;
+  return n;
+}
+let listSeq = 0;
+function addList(name, ids = []) {
+  const l = { id: `l${Date.now().toString(36)}${listSeq++}`, name: freeName(name), ids: [...ids] };
+  book.lists.push(l);
+  return l;
+}
+function deleteList(l) {
+  if (l.ids.length && !confirm(t('listDelAsk', l.name))) return;
+  book.lists = book.lists.filter((x) => x !== l);
+  if (!book.lists.length) addList(t('listMain'));
+  if (plList === l.id) { plList = ''; plPos = -1; }
+  pickList(l.id === book.cur ? book.lists[0].id : book.cur);
+}
+function renderLists() {
+  $('listMode').textContent = t('listMode', isEn() ? 'English' : '한국어', t(age === 'teen' ? 'teens' : 'kids'));
+  const min = new Map(stories.map((s) => [s.id, minutesOf(s)]));
+  $('listAll').replaceChildren(...book.lists.map((l) => {
+    const cur = l.id === book.cur;
+    const li = document.createElement('li');
+    li.className = 'mylist';
+    const head = document.createElement('button');
+    head.type = 'button';
+    head.className = 'mylist-head';
+    head.setAttribute('aria-expanded', String(cur));
+    const sum = t('listSum', l.ids.length, l.ids.reduce((a, id) => a + (min.get(id) || 0), 0));
+    head.append(Object.assign(document.createElement('strong'), { textContent: l.name }), Object.assign(document.createElement('small'), { textContent: sum }));
+    head.onclick = () => pickList(l.id);
+    li.append(head);
+    if (!cur) return li;
+    const bar = document.createElement('div');
+    bar.className = 'mylist-bar';
+    const btn = (label, fn, cls = 'mini', off = false) => {
+      const b = Object.assign(document.createElement('button'), { type: 'button', className: cls, textContent: label, disabled: off });
+      b.onclick = fn;
+      return b;
+    };
+    bar.append(
+      btn(t('plPlay'), () => { $('lists').close(); playFromList(0); }, 'mini solid-mini', !ready || !l.ids.length),
+      btn(t('listMix'), () => {
+        for (let i = playlist.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [playlist[i], playlist[j]] = [playlist[j], playlist[i]]; }
+        if (plList === l.id) plPos = playlist.indexOf(story?.id);
+        savePlaylist(); renderPlaylist();
+      }, 'mini', l.ids.length < 2),
+      btn(t('listRename'), () => {
+        const n = prompt(t('listName'), l.name);
+        if (!n?.trim() || n.trim() === l.name) return;
+        l.name = freeName(n);
+        savePlaylist(); renderPlaylist();
+      }),
+      btn(t('listCopy'), () => pickList(addList(t('listCopyName', l.name), l.ids).id)),
+      btn(t('plClear'), () => {
+        if (!confirm(t('clearAsk'))) return;
+        playlist = [];
+        if (plList === l.id) plPos = -1;
+        savePlaylist(); renderPlaylist(); renderStoryList();
+      }, 'mini', !l.ids.length),
+      btn(t('listDel'), () => deleteList(l)));
+    const ol = document.createElement('ol');
+    ol.className = 'playlist';
+    ol.append(...listRows());
+    li.append(bar, ol);
+    return li;
+  }));
+}
+$('listsBtn').onclick = () => { $('listMsg').textContent = ''; $('lists').showModal(); renderLists(); };
+$('listForm').onsubmit = (e) => {
+  e.preventDefault();
+  const name = $('listNew').value.trim();
+  if (!name) { $('listNew').focus(); return; }
+  $('listNew').value = '';
+  pickList(addList(name).id);
+};
+// 파일로 저장: 모든 모드(한국어·영어, 어린이·청소년)의 목록을 한 파일에
+const LIST_MODES = ['', ':teen', ':en', ':en:teen'];
+$('listSave').onclick = () => {
+  const modes = {};
+  for (const m of LIST_MODES) {
+    try { const v = JSON.parse(localStorage.getItem(LISTS_KEY + m) || 'null'); if (v?.lists) modes[m] = v.lists.map(({ name, ids }) => ({ name, ids })); } catch (_) { /* ignore */ }
+  }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify({ app: 'read-lab', kind: 'lists', modes }, null, 1)], { type: 'application/json' }));
+  a.download = 'read-lab-lists.json';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+};
+$('listLoad').onclick = () => $('listFile').click();
+// 불러오기: 있던 목록은 그대로 두고 뒤에 더함(이름과 내용이 똑같은 목록은 건너뜀)
+$('listFile').onchange = async (e) => {
+  const f = e.target.files[0];
+  e.target.value = '';
+  if (!f) return;
+  let n = 0;
+  try {
+    const v = JSON.parse(await f.text());
+    if (v?.app !== 'read-lab' || v.kind !== 'lists' || typeof v.modes !== 'object') throw new Error('형식');
+    const here = keyOf('');
+    savePlaylist();
+    const cur = book;
+    for (const m of LIST_MODES) {
+      if (!Array.isArray(v.modes[m])) continue;
+      if (m === here) book = cur;
+      else {
+        try { book = JSON.parse(localStorage.getItem(LISTS_KEY + m) || 'null'); } catch (_) { book = null; }
+        if (!Array.isArray(book?.lists)) {
+          // 아직 목록을 만든 적 없는 모드: 전에 쓰던 재생목록을 잃지 않게 먼저 옮겨 둠
+          let old = [];
+          try { old = JSON.parse(localStorage.getItem(PLAYLIST_KEY + m) || '[]'); } catch (_) { /* ignore */ }
+          book = { cur: 'main', lists: old.length ? [{ id: 'main', name: t('listMain'), ids: old }] : [] };
+        }
+      }
+      for (const l of v.modes[m].slice(0, 500)) {
+        if (typeof l?.name !== 'string' || !Array.isArray(l.ids)) continue;
+        const ids = l.ids.filter((id) => typeof id === 'string').slice(0, 5000);
+        if (book.lists.some((x) => x.name === l.name && x.ids.join() === ids.join())) continue;
+        addList(l.name, ids);
+        n++;
+      }
+      if (book.lists.length) localStorage.setItem(LISTS_KEY + m, JSON.stringify(book));
+    }
+    book = loadLists();
+    playlist = curList().ids;
+    $('listMsg').textContent = t('listLoaded', n);
+  } catch (err) {
+    console.error(err);
+    book = loadLists();
+    playlist = curList().ids;
+    $('listMsg').textContent = t('listBad');
+  }
   renderPlaylist();
   renderStoryList();
 };
@@ -610,7 +805,7 @@ const FIGURES = [
   [['🦭'], /물개|물범/], [['🦎'], /도마뱀|카멜레온/], [['🦡'], /오소리|족제비/], [['🦓'], /얼룩말/], [['🦏'], /코뿔소/],
   [['🐟', '🐠'], /물고기|붕어|잉어|연어|송사리|멸치|가자미|메기|넙치|곰치/], [['🐬'], /돌고래/], [['🦥'], /나무늘보/],
   [['🐉', '🐲'], /^용$|용왕|이무기/], [['🐰', '🐇'], /토끼/], [['🐢'], /거북|^자라$/], [['🦊'], /여우/], [['🐯', '🐅'], /호랑이|^범$|시어칸|^산군$/],
-  [['🦁'], /사자$/], [['🐆'], /표범|재규어|바기라/], [['🐺'], /늑대|아켈라/], [['🐻'], /곰|발루/], [['🐭', '🐁'], /쥐(들)?$|서대주/],
+  [['🦁'], /사자$/], [['🐆'], /표범|재규어|바기라/], [['🐺'], /늑대|아켈라/], [['🐼'], /판다/], [['🦦'], /수달|해달/], [['🦍'], /고릴라/], [['🐻'], /곰|발루/], [['🐭', '🐁'], /쥐(들)?$|서대주/],
   [['🐱', '🐈'], /고양이/], [['🐸'], /개구리|올챙이|두꺼비/],
   [['🐶', '🐕'], /^개$|^(사냥|양치기|늙은|불|들|흰|검은|떠돌이)개$|강아지|누렁이|복실/], [['🐒', '🐵'], /원숭이/],
   [['🐴', '🐎'], /말$|망아지|당나귀/], [['🐄', '🐂'], /^소$|송아지|황소|젖소|암소/],
@@ -1085,6 +1280,7 @@ async function run(from) {
   if (my !== runId) return;
   playing = false;
   if (idx >= seq.length) {
+    markDone(story.id);
     const nx = nextStep();
     if (nx) {
       el.hint.textContent = nx.id === story.id ? t('again') : nx.nextEp ? t('nextEp') : t('nextStory');
@@ -1131,7 +1327,8 @@ const openSeries = new Set();
 function listItems() {
   const q = query.trim().toLowerCase();
   // 찾을 때는 고른 모음과 상관없이 모든 모음에서
-  return q ? stories.filter((s) => matches(s, q)) : groupSeries(shownStories());
+  if (q) return stories.filter((s) => matches(s, q));
+  return groupSeries(onlyNew ? shownStories().filter((s) => !done.has(s.id)) : shownStories());
 }
 const matches = (s, q) => [s.title, s.koTitle, s.author, s.source, srcLabel(s.source)].some((v) => v && v.toLowerCase().includes(q));
 // 찾은 이야기가 없을 때: 다른 독자(어린이 ↔ 청소년) 쪽에 있으면 그리로 가는 단추를 보여 줌
@@ -1175,6 +1372,7 @@ function storyRow(s, label) {
   const src = document.createElement('span'); src.className = 's-src';
   // 연재의 한 화(label 있음)는 모음·작가를 되풀이하지 않고 길이만
   src.textContent = label ? t('minutes', minutesOf(s)) : `${srcLabel(s.source)}${authorOf(s) ? ` · ${authorOf(s)}` : ''} · ${t('minutes', minutesOf(s))}`;
+  if (done.has(s.id)) src.append(Object.assign(document.createElement('span'), { className: 's-done', textContent: t('heard') }));
   b.append(pic, ttl, src);
   b.onclick = () => { selectStory(s.id); closeShelf(); };
   const add = document.createElement('button');
@@ -1227,10 +1425,14 @@ function seriesRow(g) {
   }
   return li;
 }
+$('onlyNew').onclick = () => { onlyNew = !onlyNew; renderStoryList(); };
 function renderStoryList() {
   const items = listItems();
   el.storyList.replaceChildren(...items.map((x) => (x.group ? seriesRow(x) : storyRow(x))));
   renderNone(!items.length && !!query.trim());
+  if (!items.length && !query.trim() && onlyNew) { $('storyNone').hidden = false; $('storyNone').textContent = t('allHeard'); }
+  $('onlyNew').hidden = !done.size;
+  $('onlyNew').setAttribute('aria-pressed', String(onlyNew));
 }
 // 인물 이모지는 3D 그림(art/emoji/<코드포인트>.webp, Fluent Emoji 3D)으로. 그림이 없으면(직접 만든 이야기 등) 글자 이모지 그대로
 const emojiFile = (e) => [...e].map((c) => c.codePointAt(0).toString(16)).filter((h) => h !== 'fe0f').join('-');
@@ -1813,7 +2015,7 @@ el.openShelf.onclick = openShelf;
 $('settingsBtn').onclick = () => $('settings').showModal();
 $('aboutBtn').onclick = $('coverAbout').onclick = () => $('about').showModal();
 // 창 바깥을 누르면 닫힘(글을 쓰던 "내 이야기 넣기"는 빼고)
-for (const d of [$('settings'), $('about')]) d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
+for (const d of [$('settings'), $('about'), $('lists')]) d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
 
 // 엔진 설정(PC만): 모델을 기기에 저장 → 다시 불러오면 tts-client 가 엔진에 넘김.
 // 휴대폰·태블릿은 32비트가 메모리 부족으로 멈출 수 있고 GPU(WebGPU) 결과가 틀린 적이 있어 설정을 보이지 않음(자동 = 8비트·WASM)
@@ -2432,8 +2634,11 @@ function setAge(a) {
 function switchShelf() {
   pause();
   stories = storiesFor(lang);
-  playlist = loadPlaylist();
+  book = loadLists();
+  playlist = curList().ids;
   plPos = -1;
+  plList = '';
+  done = loadDone();
   renderLang();
   story = null;
   selectStory((loadLast() || { id: stories[0].id }).id, -1, { anim: false });

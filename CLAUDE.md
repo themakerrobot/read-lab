@@ -63,7 +63,7 @@
 
 - 이야기 추가: `stories/<파일>.js` 작성 → `stories/files.js`에 등록 → `node tools/build-index.mjs` → `node tools/check-stories.mjs`(색인 최신 여부까지 확인). 새 이모지를 쓰면 검사에서 "인물 3D 그림 없음" 경고가 나오니 `npm pack @lobehub/fluent-emoji-3d`로 받아 풀고 `node tools/build-emoji.mjs package/assets`. 영어 원고는 `node tools/check-en.mjs`.
 - 로컬 확인: 저장소 루트에서 `python3 -m http.server 8000` → http://localhost:8000
-- 기기 저장 키(`localStorage`)는 이름을 바꾸지 않습니다: `story-player:*`(`app.js`, 배경음악 켜기는 `story-player:bgm`, 효과음 끄기는 `story-player:sfx`, 3D 장면 끄기는 `story-player:3d`), `story-play:engine`(`tts-client.js`). 옛 이름이지만, 바꾸면 사용자의 이어 읽기·설정·직접 만든 이야기가 초기화됩니다.
+- 기기 저장 키(`localStorage`)는 이름을 바꾸지 않습니다: `story-player:*`(`app.js`, 배경음악 켜기는 `story-player:bgm`, 효과음 끄기는 `story-player:sfx`, 3D 장면 끄기는 `story-player:3d`, 저장한 목록들은 `story-player:lists`, 지금 고른 목록의 옛 형식 사본은 `story-player:playlist`, 끝까지 들은 이야기는 `story-player:done`. 목록·들음·이어 듣기는 모드마다 `:teen`, `:en`, `:en:teen`이 붙음), `story-play:engine`(`tts-client.js`). 옛 이름이지만, 바꾸면 사용자의 이어 읽기·설정·직접 만든 이야기가 초기화됩니다.
 - 커밋 메시지는 바꾼 기능의 카테고리만 짧게 씁니다(예: "이름 변경", "이야기 추가"). 작업 대화 내용이나 세션 링크는 커밋, 주석, 문서 어디에도 넣지 않습니다.
 - 답변은 한국어 존댓말로 합니다. 결론을 먼저 쓰고, 부품·라이브러리 이름은 영문 그대로 씁니다.
 

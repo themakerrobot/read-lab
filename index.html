@@ -150,9 +150,9 @@
 
       <section id="plist" class="plist" aria-label="재생목록" data-i18n-aria="playlist">
         <div class="plist-head">
-          <h2><span data-i18n="playlist">재생목록</span> <span id="plCount" class="count"></span></h2>
-          <button id="plPlay" class="mini solid-mini" disabled data-i18n="plPlay">목록 재생</button>
-          <button id="plClear" class="mini" data-i18n="plClear">비우기</button>
+          <select id="listPick" class="src-pick" aria-label="재생할 목록 고르기" data-i18n-aria="listPick"></select>
+          <button id="plPlay" class="mini solid-mini" disabled data-i18n="plPlay">재생</button>
+          <button id="listsBtn" class="mini" aria-haspopup="dialog" data-i18n="listsBtn">관리</button>
         </div>
         <ol id="playlist" class="playlist"></ol>
         <div class="plist-add">
@@ -161,6 +161,7 @@
         </div>
       </section>
 
+      <button id="onlyNew" class="mini only-new" aria-pressed="false" data-i18n="unheard" hidden>안 들은 이야기만</button>
       <ul id="storyList" class="story-list"></ul>
       <div id="storyNone" class="story-none" aria-live="polite" hidden></div>
       <button id="openEditor" class="ghost">내 이야기 넣기</button>
@@ -224,6 +225,28 @@
     <button id="bgmBtn" class="tbtn bgm t-bgm" aria-pressed="false" aria-label="배경음악" data-i18n-aria="bgm"><svg class="ic" aria-hidden="true"><use href="#i-music"/></svg></button>
     <button id="sfxBtn" class="tbtn bgm t-sfx" aria-pressed="true" aria-label="효과음·자연 소리" data-i18n-aria="sfx"><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg></button>
   </nav>
+
+  <!-- 내 목록: 저장한 재생목록 관리 -->
+  <dialog id="lists" class="editor lists" aria-labelledby="listsTitle">
+    <div class="lists-in">
+      <div class="set-head">
+        <h2 id="listsTitle"><span data-i18n="lists">내 목록</span> <small id="listMode" class="count"></small></h2>
+        <form method="dialog"><button class="icon-btn" aria-label="닫기" data-i18n-aria="close"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button></form>
+      </div>
+      <form id="listForm" class="list-new">
+        <input id="listNew" class="search" type="text" maxlength="30" placeholder="새 목록 이름" data-i18n-ph="listNew" data-i18n-aria="listNew" aria-label="새 목록 이름">
+        <button class="mini solid-mini" data-i18n="listMake">만들기</button>
+      </form>
+      <ul id="listAll" class="list-all"></ul>
+      <div class="list-file">
+        <p class="hint" data-i18n="listNote">이 브라우저에 저장돼요. 다른 기기로 옮기거나 보관하려면 파일로 저장하세요.</p>
+        <button id="listSave" type="button" class="mini" data-i18n="listSave">파일로 저장</button>
+        <button id="listLoad" type="button" class="mini" data-i18n="listLoad">파일 불러오기</button>
+        <input id="listFile" type="file" accept="application/json,.json" hidden>
+        <p id="listMsg" class="hint" aria-live="polite"></p>
+      </div>
+    </div>
+  </dialog>
 
   <!-- 설정: 자주 바꾸지 않는 것을 한곳에 -->
   <dialog id="settings" class="editor settings" aria-labelledby="setTitle">
