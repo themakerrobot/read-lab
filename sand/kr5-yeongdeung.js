@@ -6,7 +6,7 @@ import korea from './kit-korea.js';
 import animals from './kit-animals.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, cut, hills, ground, star, cloud, house } = k;
-  const q = korea(k), an = animals(k);
+  const q = korea(k, { view: 'front' }), an = animals(k);
   const ln = (d, w = 6, c = K) => P(d, `fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"`);
   const dot = (x, y, r, c = K) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
   const wh = (d, w = 3, c = K) => P(d, `fill="${L}" stroke="${c}" stroke-width="${w}" stroke-linejoin="round"`);
@@ -27,8 +27,9 @@ export default (k) => {
       return `${sl ? P(`M${e[0]},${e[1] - aw / 2} L${h[0]},${h[1] - aw / 2} L${h[0] - 3},${h[1] + sl} Q${(e[0] + h[0]) / 2},${Math.max(e[1], h[1]) + sl * 1.15} ${e[0] - 4},${e[1] + aw / 2}Z`, `stroke="${L}" stroke-width="2.5"`) : ''}${ln(d1, aw + 5, L)}${it ? G(h[0], h[1], it, 1, 1, r) : ''}${ln(d1, aw)}${k.fist(h[0], h[1], aw * 0.66)}`;
     };
     const S = [6, -T + 14], S2 = [-10, -T + 14];
-    const up = `${arm2 ? armOf(arm2, S2, hold2, 0) : ''}${k.lit(P(`M-9,${-T - nk - 6} h20 v${nk + 14} h-20Z`))}${P(`M${-sh * 0.95},${-T + 6} C${-be * 1.2},${-T * 0.7} ${-w * 1.12},${-T * 0.25} ${-w},8 L${w},8 C${w * 1.12 + bf},${-T * 0.2} ${w * 1.05 + bf},${-T * 0.7} ${sh * 0.75},${-T + 6} Q0,${-T - 8} ${-sh * 0.95},${-T + 6}Z`)}${cut(`M5,${-T + 2} L-7,${-T + 32} M5,${-T + 2} L19,${-T + 28}`, 3)}${pat}
-<g transform="translate(${hx},${-T - nk - 18 * fs}) rotate(${hd}) scale(${fs * sx},${fs})">${face(o)}</g>${armOf(arm, S, hold, hr)}`;
+    const up = `${arm2 ? armOf(arm2, S2, hold2, 0) : ''}${k.lit(P(`M-9,${-T - nk - 6} h20 v${nk + 14} h-20Z`))}${P(`M${-sh * 0.95},${-T + 6} C${-be * 1.2},${-T * 0.7} ${-w * 1.12},${-T * 0.25} ${-w},8 L${w},8 C${w * 1.12 + bf},${-T * 0.2} ${w * 1.05 + bf},${-T * 0.7} ${sh * 0.75},${-T + 6} Q0,${-T - 8} ${-sh * 0.95},${-T + 6}Z`)}${cut(`M5,${-T + 2} L-7,${-T + 32} M5,${-T + 2} L19,${-T + 28}`, 3)}${pat}`;
+    // 손이 얼굴 위에 올 때만 팔을 얼굴 앞에 그림
+    const hed = `<g transform="translate(${hx},${-T - nk - 18 * fs}) rotate(${hd}) scale(${fs * sx},${fs})">${face(o)}</g>`, ar = armOf(arm, S, hold, hr), top = Math.hypot(S[0] + arm[0] - hx, S[1] + arm[1] + T + nk + 18 * fs) < 30 * fs ? hed + ar : ar + hed;
     const toe = (x, n = 1) => P(`M${x - 10},-13 h20 v3 q12,3 9,10 h-29Z`);
     let dn;
     if (sit) dn = wear === 'skirt' ? P(`M${-w},-40 C${-sk},-34 ${-sk - 24},-8 ${-sk - 18},0 H${sk + 18} C${sk + 22},-10 ${sk},-34 ${w},-40Z`) : P(`M${-w},-42 C${-w - 34},-32 ${-w - 34},-4 ${-w - 20},0 H${w + 34} C${w + 48},-8 ${w + 38},-32 ${w + 14},-34 L${w},-42Z`) + cut(`M${-w},-10 C0,-28 20,-24 ${w + 14},-8`, 3);
@@ -36,7 +37,7 @@ export default (k) => {
       const v = Math.max(w, 30), leg = (x) => P(`M${x * 0.8 - w * 0.6},${-L1 - 4} C${x - v * 0.7},${-L1 * 0.5} ${x - v * 0.62},-26 ${x - 11},-14 H${x + 11} C${x + v * 0.62},-26 ${x + v * 0.7},${-L1 * 0.5} ${x * 0.8 + w * 0.6},${-L1 - 4}Z`) + toe(x) + cut(`M${x - 12},-15 h24`, 3);
       dn = walk ? A(leg(0), { o: [0, -L1], r: [17, -15] }) + A(leg(0), { o: [0, -L1], r: [-17, 15] }) : leg(-v * 0.62) + leg(v * 0.62);
     } else { const hem = wear === 'skirt' ? 3 : 14; dn = (foot ? (walk ? A(toe(-sk * 0.4), { t: [[-10, 0], [16, 0]] }) + A(toe(sk * 0.3), { t: [[14, 0], [-10, 0]] }) : toe(-sk * 0.35) + toe(sk * 0.35)) : '') + P(`M${-w},${-L1 - 4} C${-w - 14},${-L1 * 0.7} ${-sk},${-L1 * 0.4} ${-sk},${-hem} Q0,${-hem + 8} ${sk},${-hem} C${sk},${-L1 * 0.4} ${w + 14},${-L1 * 0.7} ${w},${-L1 - 4}Z`); }
-    return g(`${dn}${low}<g transform="translate(0,${-L1}) rotate(${lean})">${up}${cut(`M${-w},4 H${w}`, 3)}</g>`);
+    return g(`${dn}${low}<g transform="translate(0,${-L1}) rotate(${lean})">${up}${top}${cut(`M${-w},4 H${w}`, 3)}</g>`);
   };
   // 검은 그림을 하얀 그림으로 뒤집고 짙은 테두리를 두름
   const ghost = (s, w = 4) => `<g stroke="${K}" stroke-width="${2 * w}" fill="${K}">${s.replaceAll(L, K).replaceAll(RED, K).replace(/stroke-width="([\d.]+)"/g, (_, n) => `stroke-width="${+n + 2 * w}"`)}</g>${s.replaceAll(K, '#0').replaceAll(L, K).replaceAll('#0', L)}`;

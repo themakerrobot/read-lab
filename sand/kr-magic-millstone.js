@@ -8,12 +8,13 @@ export default (k) => {
   const q = korea(k, { view: 'front' }), an = animals(k), { child, granny } = q;
   // 얼굴 모양은 옵션으로 정하고, 몸 비율만 여기서 바꿈
   const look = (svg, x = 1, y = 1) => `<g transform="scale(${x},${y})">${svg}</g>`;
-  const king = (o = {}) => look(q.king({ fat: 1.4, beard: 'short', wide: 40, face: 'wide', brow: 'thick', head: 1.08, ...o, extra: '' }), 1, 0.9);
+  const goatee = P('M0,22 C6,26 12,25 17,21 C21,35 16,46 9,53 C2,46 -3,34 0,22Z', `fill="${K}"`);
+  const king = (o = {}) => look(q.king({ fat: 1.4, beard: '', stache: 'short', onFace: goatee, wide: 40, face: 'wide', brow: 'thick', head: 1.08, ...o, extra: '' }), 1, 0.9);
   const aide = (o = {}) => look(q.sato({ beard: '', badge: false, lean: 10, face: 'egg', stache: 'M7,9 C1,7 -5,16 -7,32 M9,9 C15,7 21,16 23,32', ...o, extra: `<g fill="${L}"><circle cx="-14" cy="-150" r="4"/><circle cx="8" cy="-140" r="4"/><circle cx="-8" cy="-124" r="4"/><circle cx="18" cy="-118" r="4"/></g>` }), 0.8, 1.08);
   const TX = 0.88, TY = 1.02;
   const scarf = P('M-20,-14 C-36,-18 -42,-7 -55,-10 C-48,-1 -46,7 -51,16 C-38,13 -28,5 -20,0Z M-24,-5 C-29,-28 -13,-38 4,-38 C22,-38 33,-27 29,-5 C17,-14 -11,-14 -24,-5Z', `fill="${K}" stroke="${L}" stroke-width="1.6"`) + cut('M-22,-13 Q3,-24 27,-13', 2.6);
   const thief = (o = {}) => look(q.folk({ hat: '', beard: '', face: 'hollow', nose: 'hook', stache: 'curl', head: 1.12, onHead: scarf, ...o, extra: cut('M-32,-178 Q0,-166 32,-178 M-36,-158 Q0,-146 36,-158 M-37,-138 Q0,-126 37,-138 M-37,-118 Q0,-106 37,-118', 6) }), TX, TY);
-  const fisher = (o = {}) => look(q.boatman({ beard: 'short', face: 'wide', nose: 'big', brow: 'thick', ...o, extra: `<g fill="none" stroke="${L}" stroke-width="3">${P('M-30,-186 L-40,-150 M-14,-190 L-20,-146 M4,-188 V-144 M20,-186 L26,-148 M-36,-142 L-42,-104 M-16,-138 L-18,-102 M6,-138 V-102 M26,-140 L32,-104')}</g>` }), 1.24, 0.92);
+  const fisher = (o = {}) => look(q.boatman({ beard: '', onFace: goatee, face: 'wide', nose: 'big', brow: 'thick', ...o, extra: `<g fill="none" stroke="${L}" stroke-width="3">${P('M-30,-186 L-40,-150 M-14,-190 L-20,-146 M4,-188 V-144 M20,-186 L26,-148 M-36,-142 L-42,-104 M-16,-138 L-18,-102 M6,-138 V-102 M26,-140 L32,-104')}</g>` }), 1.24, 0.92);
   const floor = ground('M-40,576 H1240 V715 H-40Z');
     const stone = q.millstone({ turn: false });
   // 도는 맷돌: 손잡이는 사람 쪽(왼쪽), 위에 도는 자국

@@ -7,7 +7,7 @@ import korea from './kit-korea.js';
 import animals from './kit-animals.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, cut, hills, ground, star, cloud, pine } = k;
-  const q = korea(k), an = animals(k);
+  const q = korea(k, { view: 'front' }), an = animals(k);
   const ln = (d, w = 6, c = K) => P(d, `fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"`);
   const dot = (x, y, r, c = K) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
   const wh = (d, w = 3, c = K) => P(d, `fill="${L}" stroke="${c}" stroke-width="${w}" stroke-linejoin="round"`);
@@ -28,8 +28,9 @@ export default (k) => {
       return `${sl ? P(`M${e[0]},${e[1] - aw / 2} L${h[0]},${h[1] - aw / 2} L${h[0] - 3},${h[1] + sl} Q${(e[0] + h[0]) / 2},${Math.max(e[1], h[1]) + sl * 1.15} ${e[0] - 4},${e[1] + aw / 2}Z`, `stroke="${L}" stroke-width="2.5"`) : ''}${ln(d1, aw + 5, L)}${it ? G(h[0], h[1], it, 1, 1, r) : ''}${ln(d1, aw)}${k.fist(h[0], h[1], aw * 0.66)}`;
     };
     const S = [6, -T + 14], S2 = [-10, -T + 14];
-    const up = `${arm2 ? armOf(arm2, S2, hold2, 0) : ''}${k.lit(P(`M-9,${-T - nk - 6} h20 v${nk + 14} h-20Z`))}${P(`M${-sh * 0.95},${-T + 6} C${-be * 1.2},${-T * 0.7} ${-w * 1.12},${-T * 0.25} ${-w},8 L${w},8 C${w * 1.12 + bf},${-T * 0.2} ${w * 1.05 + bf},${-T * 0.7} ${sh * 0.75},${-T + 6} Q0,${-T - 8} ${-sh * 0.95},${-T + 6}Z`)}${cut(`M5,${-T + 2} L-7,${-T + 32} M5,${-T + 2} L19,${-T + 28}`, 3)}${pat}
-<g transform="translate(${hx},${-T - nk - 18 * fs}) rotate(${hd}) scale(${fs * sx},${fs})">${face(o)}</g>${armOf(arm, S, hold, hr)}`;
+    const up = `${arm2 ? armOf(arm2, S2, hold2, 0) : ''}${k.lit(P(`M-9,${-T - nk - 6} h20 v${nk + 14} h-20Z`))}${P(`M${-sh * 0.95},${-T + 6} C${-be * 1.2},${-T * 0.7} ${-w * 1.12},${-T * 0.25} ${-w},8 L${w},8 C${w * 1.12 + bf},${-T * 0.2} ${w * 1.05 + bf},${-T * 0.7} ${sh * 0.75},${-T + 6} Q0,${-T - 8} ${-sh * 0.95},${-T + 6}Z`)}${cut(`M5,${-T + 2} L-7,${-T + 32} M5,${-T + 2} L19,${-T + 28}`, 3)}${pat}`;
+    // 손이 얼굴 위에 올 때만 팔을 얼굴 앞에 그림
+    const hed = `<g transform="translate(${hx},${-T - nk - 18 * fs}) rotate(${hd}) scale(${fs * sx},${fs})">${face(o)}</g>`, ar = armOf(arm, S, hold, hr), top = Math.hypot(S[0] + arm[0] - hx, S[1] + arm[1] + T + nk + 18 * fs) < 30 * fs ? hed + ar : ar + hed;
     const toe = (x, n = 1) => P(`M${x - 10},-13 h20 v3 q12,3 9,10 h-29Z`);
     let dn;
     if (sit) dn = wear === 'skirt' ? P(`M${-w},-40 C${-sk},-34 ${-sk - 24},-8 ${-sk - 18},0 H${sk + 18} C${sk + 22},-10 ${sk},-34 ${w},-40Z`) : P(`M${-w},-42 C${-w - 34},-32 ${-w - 34},-4 ${-w - 20},0 H${w + 34} C${w + 48},-8 ${w + 38},-32 ${w + 14},-34 L${w},-42Z`) + cut(`M${-w},-10 C0,-28 20,-24 ${w + 14},-8`, 3);
@@ -37,7 +38,7 @@ export default (k) => {
       const v = Math.max(w, 30), leg = (x) => P(`M${x * 0.8 - w * 0.6},${-L1 - 4} C${x - v * 0.7},${-L1 * 0.5} ${x - v * 0.62},-26 ${x - 11},-14 H${x + 11} C${x + v * 0.62},-26 ${x + v * 0.7},${-L1 * 0.5} ${x * 0.8 + w * 0.6},${-L1 - 4}Z`) + toe(x) + cut(`M${x - 12},-15 h24`, 3);
       dn = walk ? A(leg(0), { o: [0, -L1], r: [17, -15] }) + A(leg(0), { o: [0, -L1], r: [-17, 15] }) : leg(-v * 0.62) + leg(v * 0.62);
     } else { const hem = wear === 'skirt' ? 3 : 14; dn = (foot ? (walk ? A(toe(-sk * 0.4), { t: [[-10, 0], [16, 0]] }) + A(toe(sk * 0.3), { t: [[14, 0], [-10, 0]] }) : toe(-sk * 0.35) + toe(sk * 0.35)) : '') + P(`M${-w},${-L1 - 4} C${-w - 14},${-L1 * 0.7} ${-sk},${-L1 * 0.4} ${-sk},${-hem} Q0,${-hem + 8} ${sk},${-hem} C${sk},${-L1 * 0.4} ${w + 14},${-L1 * 0.7} ${w},${-L1 - 4}Z`); }
-    return g(`${dn}${low}<g transform="translate(0,${-L1}) rotate(${lean})">${up}${cut(`M${-w},4 H${w}`, 3)}</g>`);
+    return g(`${dn}${low}<g transform="translate(0,${-L1}) rotate(${lean})">${up}${top}${cut(`M${-w},4 H${w}`, 3)}</g>`);
   };
   const lord = (o = {}) => fig({ f: 'long', fs: 1.25, sx: 1.05, L1: 122, T: 98, sh: 19, be: 21, nk: 20, wear: 'coat', sk: 42, aw: 13, al: 104, sl: 44, hat: P('M-62,-20 Q2,-38 66,-20 Q2,-8 -62,-20Z M-16,-24 L-12,-74 H16 L19,-24Z') + cut('M-15,-34 H18', 3.5) + ln('M-14,-60 C-30,-84 -56,-86 -74,-70', 9, RED) + ln('M-14,-14 C-24,20 -10,48 10,60', 5, K).replace('/>', ' stroke-dasharray="1 9"/>'), chin: P('M4,28 C12,34 18,32 18,28 C26,46 22,66 34,74 C20,80 4,60 4,28Z') + ln('M20,12 C32,10 36,2 44,4', 4), ...o });
   const monk = (o = {}) => fig({ f: 'old', fs: 1.45, L1: 74, T: 78, sh: 30, be: 40, nk: -2, lean: 16, hd: -8, wear: 'coat', sk: 58, aw: 17, al: 78, sl: 30, ey: 'shut', chin: ln('M4,-13 C16,-20 24,-8 22,16 M4,-13 C14,-14 16,0 14,20', 4.5, L), pat: ln('M-20,-70 C-14,-36 14,-30 20,-66', 6, RED), low: wh('M-30,-52 h22 v22 h-22Z M14,-34 h20 v16 h-20Z', 2.5), ...o });

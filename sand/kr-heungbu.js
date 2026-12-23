@@ -7,7 +7,7 @@ export default (k) => {
   const at = () => k.at.step;
   const patch = (x, y) => `<path d="M${x},${y} h17 v17 h-17Z" fill="none" stroke="${L}" stroke-width="3" stroke-dasharray="5 3"/>`;
   const heung = (o) => folk({ hat: 'knot', fat: 0.92, face: 'slim', extra: patch(-26, -138) + patch(14, -120), ...o });
-  const nolbu = (o) => folk({ body: 'coat', hat: 'gat', beard: 'short', stache: 'curl', nose: 'big', face: 'wide', brow: ['angry', 'sad', 'cry'].includes(o.mood) ? undefined : 'thick', fat: 1.42, arm: [[22, -176], [58, -150], [44, -128]], ...o });
+  const nolbu = (o) => folk({ body: 'coat', hat: 'gat', beard: 'short', stache: ['sad', 'cry'].includes(o.mood) ? undefined : 'M8,9 C3,7 -3,11 -9,7 M8,9 C13,7 19,11 25,7', nose: 'big', face: 'wide', brow: ['angry', 'sad', 'cry'].includes(o.mood) ? undefined : 'thick', fat: 1.42, arm: [[22, -176], [58, -150], [44, -128]], ...o });
   const son = (o) => child(o), girl = (o) => child({ girl: true, ...o });
   // 제비 둥지: n 은 남은 새끼 수
   const nest = (n = 3) => `<g fill="${K}">${P('M-56,0 C-54,34 54,34 56,0Z')}${cut('M-46,8 q20,10 40,2 M-10,16 q24,8 46,-4', 2.5)}${[-28, 0, 28].slice(0, n).map((x) => `<circle cx="${x}" cy="-8" r="14"/>${P(`M${x - 6},-20 l6,-14 l8,12Z`)}<circle cx="${x + 5}" cy="-10" r="2.6" fill="${L}"/>`).join('')}</g>`;

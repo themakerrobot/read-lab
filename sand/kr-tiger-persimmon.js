@@ -11,7 +11,7 @@ export default (k) => {
   const tigerWalk = ({ scared, ...o } = {}) => timid(k.tigerWalk(o), scared), tigerUp = ({ scared, ...o } = {}) => timid(k.tigerUp(o), scared);
   const thead = (open, scared) => `<g fill="${K}">${timid(k.thead(open, 0), scared)}</g>`;
   // 소도둑: 어깨에 멘 밧줄
-  const thief = (o = {}) => folk({ hat: 'band', beard: 'short', stache: 'curl', face: 'slim', brow: o.mood === 'happy' ? 'thick' : undefined, extra: P('M-26,-186 C-6,-160 20,-134 34,-104', `fill="none" stroke="${L}" stroke-width="6" stroke-dasharray="9 5"`), ...o });
+  const thief = (o = {}) => folk({ hat: 'band', beard: 'short', stache: 'M8,9 C3,7 -1,11 -6,7 M8,9 C13,7 17,11 22,7', face: 'slim', brow: o.mood === 'happy' ? 'thick' : undefined, extra: P('M-26,-186 C-6,-160 20,-134 34,-104', `fill="none" stroke="${L}" stroke-width="6" stroke-dasharray="9 5"`), ...o });
   const mom = (o = {}) => wife(o);
   // 펑펑 내리는 눈(문장마다 조금씩 움직임)
   const snow = (n = 50, y1 = 560, x0 = 0) => Array.from({ length: n }, (_, i) => { const j = i + (k.at.line % 2) * 3; return `<circle cx="${(x0 + ((j * 137.5) % (1200 - x0))).toFixed(0)}" cy="${(j * 211 + i * 17) % y1}" r="${4.5 + (i % 3) * 2}" fill="${L}"/>`; }).join('');
@@ -52,7 +52,7 @@ ${G(560, 540, `${tigerWalk({ open: true, scared: true })}`, 1, -1, -15)}${N('호
     // 나뭇가지에 대롱대롱, 멀리 달아나는 호랑이
     { ko: [22], en: [19], sky: 'late', light: [0.6, 0.25], draw: () => `${moon(960, 130, 54)}${hills(0.18, 0.36)}${ground()}${drift()}
 <g transform="translate(1200,0) scale(-1,1)" fill="${K}">${P('M1050,600 C1070,460 1040,340 1070,200 C1060,120 1090,60 1120,-20 L1190,-20 C1150,100 1150,200 1160,300 C1160,420 1170,500 1200,600Z M1080,190 C960,140 800,120 640,136 L640,116 C800,94 980,106 1090,150Z')}${limb([[820, 120], [800, 80], [760, 60]], 9)}${limb([[720, 126], [690, 100], [650, 90]], 8)}</g>
-${A(G(400, 510, thief({ mood: 'sad', sweat: true, arm: [[14, -180], [44, -250], [34, -312]], arm2: [[-16, -180], [-46, -250], [-36, -312]] }), 1.2), { o: [400, 126], r: [-6, 6] })}${N('소도둑', 400, 195)}
+${A(G(400, 510, thief({ mood: 'sad', sweat: true, arm: [[14, -180], [66, -240], [36, -312]], arm2: [[-16, -180], [-66, -240], [-36, -312]] }), 1.2), { o: [400, 126], r: [-6, 6] })}${N('소도둑', 400, 195)}
 ${G(880, 586, tigerWalk({ scared: true }), 0.75, -1)}${N('호랑이', 900, 400)}<g fill="none" stroke="${K}" stroke-width="6">${P('M600,500 h-70 M590,540 h-90')}</g>${snow(40)}` },
     // 새근새근 잠든 아기(가까이)
     { ko: [26], en: [22], sky: 'late', light: [0.45, 0.55], draw: () => `<rect width="1200" height="675" fill="${L}" opacity=".65"/><rect x="810" y="90" width="270" height="230" fill="${K}" opacity=".5"/>${G(1010, 150, `<circle r="26" fill="${L}"/>`)}${P('M945,90 V320 M810,205 H1080 M806,86 H1084 V324 H806Z', `fill="none" stroke="${K}" stroke-width="10"`)}${G(90, 250, gotgam(3), 1.3)}${ground('M-40,600 H1240 V715 H-40Z')}
