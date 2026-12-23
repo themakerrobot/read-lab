@@ -361,6 +361,8 @@ body.theater-on .transport { z-index: 61; --sheet: rgba(30, 31, 38, 0.86); --ink
 }
 /* 듣는 동안은 머리 위 이름표가 있으므로 자막에는 이름을 넣지 않음(멈춰 있을 때만) */
 body.is-playing .th-sub b { display: none; }
+.th-sub.long #thSubText { font-size: 0.88em; }
+.th-sub.xlong #thSubText { font-size: 0.75em; }
 .th-sub b { display: block; font-family: var(--font-title); font-weight: 400; font-size: 0.7em; color: color-mix(in srgb, var(--c) 60%, white); }
 /* 가로 화면: 그림을 화면 가득, 글자는 그림 아래쪽에 겹침. 재생바는 듣는 동안 잠시 뒤 숨음(th-idle) */
 .theater-on .transport { transition: transform 0.3s ease, opacity 0.3s ease; }

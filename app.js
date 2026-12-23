@@ -1286,6 +1286,9 @@ function theaterSub(i) {
   const span = document.createElement('span');
   span.id = 'thSubText';
   span.textContent = shown(line.text);
+  const len = [...span.textContent].length;
+  sub.classList.toggle('long', len > 48); // 긴 문장은 글자를 조금 줄임
+  sub.classList.toggle('xlong', len > 78);
   parts.push(span);
   sub.replaceChildren(...parts);
 }
