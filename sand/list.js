@@ -11,4 +11,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'ae2-oak-reed', 'ae2-wolf-dog', 'ae2-crab', 'ae2-full-fox', 'ae2-lion-boar', 'ae2-two-goats', 'ae2-stag',
   'ae4-lion-share', 'ae4-peacock-crane',
   'gr2-hare-hedgehog', 'gr2-fox-cat', 'gj-jangkki',
+  'nt2-frog', 'nt2-butterfly', 'nt2-bee-dance', 'nt2-spider-web', 'nt2-salmon', 'nt2-bat', 'nt3-emperor-penguin', 'nt4-octopus',
 ]);
