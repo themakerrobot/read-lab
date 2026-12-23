@@ -36,7 +36,7 @@ export default (k) => {
   const hall = (night) => `${P('M-40,-40 H1240 V26 H-40Z')}${[170, 600, 1030].map((x) => `${P(`M${x - 60},330 V130 C${x - 60},50 ${x + 60},50 ${x + 60},130 V330Z`, `fill="${night ? '#6f6356' : L}" stroke="${K}" stroke-width="12"`)}${line(`M${x},70 V330 M${x - 60},210 H${x + 60}`, 6)}`).join('')}${[385, 815].map((x) => `<g opacity=".3">${P(`M${x - 24},26 h48 v560 h-48Z M${x - 40},26 h80 v26 h-80Z`)}</g>`).join('')}`;
   const np = (x, y) => N('공주', x, y), nf = (x, y) => N('개구리', x, y), nk = (x, y) => N('임금님', x, y), nr = (x, y) => N('왕자', x, y);
   const at2 = () => k.at.line % 2 === 0;
-  const pbust = (o = {}) => lk.bust({ ...PS, pattern: 'none', ...o });
+  const pbust = (o = {}) => lk.bust({ ...PS, pattern: 'none', freckle: false, ...o });
   return [
     { ko: [0, 1], en: [0, 1], sky: 'day', light: [0.5, 0.35], draw: () => `${when(0, `${P('M-40,440 C200,330 420,360 640,420 C860,470 1060,400 1240,360 V715 H-40Z', `fill="${K}" opacity=".22"`)}${G(760, 590, we.castle(), 1.12)}${land()}${linden(150, 588, 0.9, 0.5)}${G(380, 586, A(ps({ walk: true, mood: 'happy', arm: [60, -220] }), { t: [[0, 0], [14, -8]] }), 0.9)}`, 1)}${when(1, `${G(360, 690, pbust({ mood: 'happy', eyes: 'lash', hd: 6 }), 0.98)}${G(850, 500, lk.hand({ pose: 'cup', wear: 'slim', small: true }), 1.35)}${G(850, 380, ball(3.3))}${shine(850, 380, 2.3)}${floor(610)}`)}` },
     { ko: [2, 3], en: [2, 2], sky: 'day', light: [0.5, 0.35], draw: () => `${when(0, `${linden(1000, 600, 1.35, 0.8, -1)}${land(596)}${G(760, 600, spring(1))}${G(420, 600, A(ps({ arm: [40, -250], arm2: [-30, -250], hd: -24, mood: 'laugh' }), { t: [[0, 0], [0, -14]] }), 1.45)}${G(520, 130, A(ball(1.2), { t: [[0, 60], [0, 0]] }))}${line('M490,270 V230 M520,290 V240 M550,270 V230', 8)}`, 1)}

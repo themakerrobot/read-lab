@@ -14,7 +14,7 @@ export default (k) => {
   const line = (d, w = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${w}" ${x}`);
   const op = (o, s) => `<g opacity="${o}">${s}</g>`;
   const SAD = { mood: '', eyes: 'dot', brow: 'sad', mouth: 'sad' }; // 슬픈 얼굴(처진 눈꺼풀은 화나 보여서 쓰지 않음)
-  const SW = { body: 'kid12', face: 'kdome', hair: 'braids', red: 'tie', wear: 'kirtle', topC: 'light', pattern: 'star', on: 'low', eyes: 'lash' };
+  const SW = { body: 'kid12', face: 'kdome', hair: 'braids', red: 'tie', wear: 'kirtle', topC: 'light', pattern: 'star', on: 'low', eyes: 'dot' };
   const Q = { body: 'tall', face: 'egg', hat: 'tiara', hair: 'updo', wear: 'gown', pattern: 'diamond', on: 'all', beads: true, earring: true, eyes: 'sly', brow: 'thin', lean: -3 };
   const DQ = { ...Q, wear: 'rag', pattern: 'patch', on: 'low', beads: false, earring: false, shawl: 'mid', hat: 'floppy', hair: 'braid' }; // 사과 장수로 변장
   const HU = { body: 'stocky', face: 'square', hat: 'felt', beard: 'mutton', wear: 'tunic', pack: 'quiver', pattern: 'dash', on: 'low' };

@@ -13,7 +13,7 @@ export default (k) => {
   const line = (d, w = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${w}" ${x}`);
   const op = (o, s) => `<g opacity="${o}">${s}</g>`;
   const SAD = { mood: '', eyes: 'dot', brow: 'sad', mouth: 'sad' }; // 슬픈 얼굴(처진 눈꺼풀은 화나 보여서 쓰지 않음)
-  const BU = { body: 'slight', face: 'heart', hair: 'high', red: 'tie', wear: 'kirtle', pattern: 'dash', on: 'low', apron: true, eyes: 'lash', freckle: true };
+  const BU = { body: 'slight', face: 'heart', hair: 'high', red: 'tie', wear: 'kirtle', pattern: 'dash', on: 'low', apron: true, eyes: 'dot', freckle: true };
   const LA = { body: 'pear', height: 0.92, face: 'chubby', hair: 'messy', wear: 'kirtle', pattern: 'bigdot', on: 'low', topC: 'mid', eyes: 'sleepy', scarf: true, belt: false };
   const HO = { body: 'fat', height: 1.2, face: 'buck', hat: 'bonnet', hatC: 'light', hair: 'puffs', grey: true, old: true, wear: 'kirtle', pattern: 'leaf', on: 'low', shawl: 'light' };
   const fr = (i, q) => (i * q + 0.13) % 1, QX = 0.75488, QY = 0.56984; // 고르게 흩뿌림

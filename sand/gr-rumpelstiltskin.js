@@ -13,7 +13,7 @@ export default (k) => {
   const op = (o, s) => `<g opacity="${o}">${s}</g>`;
   const SAD = { mood: '', eyes: 'dot', brow: 'sad', mouth: 'sad' }; // 슬픈 얼굴(처진 눈꺼풀은 화나 보여서 쓰지 않음)
   const RU = { body: { H: 34, T: 46, sh: 22, ch: 25, wa: 26, hp: 26, aw: 12, al: 46, lw: 13, hs: 1.5, nk: 0 }, face: 'dome', hat: 'cone', red: 'hat', hair: 'messy', hairC: 'light', beard: 'fork', beardC: 'light', brow: 'bushy', wear: { low: 'hose', flap: 0.4, ff: 1.5, sl: 'tube', col: 'none', mid: 'belt', ft: 'curl' }, pattern: 'zigzag', on: 'top' };
-  const GI = { body: 'norm', girth: 0.86, face: 'snub', hair: 'curly', freckle: true, wear: 'kirtle', pattern: 'stripe', on: 'low', apron: true, eyes: 'lash' };
+  const GI = { body: 'norm', girth: 0.86, face: 'snub', hair: 'curly', freckle: true, wear: 'kirtle', pattern: 'stripe', on: 'low', apron: true, eyes: 'dot' };
   const GN = { ...GI, beads: true }; // 목걸이를 하고 있을 때
   const QU = { ...GI, wear: 'gown', apron: false, hat: 'tiara', pattern: 'star', on: 'low', topC: 'mid' };
   const KI = { body: 'belly', face: 'egg', hat: 'crown', hair: 'page', beard: 'kaiser', wear: 'royal', pattern: 'diamond', on: 'top' };
