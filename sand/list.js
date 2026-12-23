@@ -3,4 +3,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'kr-magic-millstone', 'kr2-snail-bride', 'kr2-gyeonwoo-jiknyeo', 'kr2-dog-cat-bead', 'kr2-teacher-honey', 'kr2-millet-groom', 'kr2-banjjogi', 'kr2-five-friends', 'kr2-jaringobi', 'kr2-story-pouch', 'kr2-clever-rabbit', 'kr2-anchovy-dream', 'kr2-short-pants', 'kr3-three-year-hill', 'kr3-stone-trial', 'kr3-crooked-grandma', 'kr3-grateful-tiger', 'kr3-mole-groom', 'kr3-winter-berry', 'kr3-toad-groom', 'kr3-ant-waist', 'kr3-tree-boy', 'kr3-fire-dogs', 'kr3-nail-rat',
   'kr2-tiger-brother', 'kr2-rabbit-trial', 'kr2-tree-shade', 'kr2-youth-spring', 'kr2-gold-brothers', 'kr2-lazy-ox', 'kr2-red-blue-fan', 'kr2-ttokbo', 'kr3-luck-journey', 'kr3-persimmon-branch', 'kr3-two-oxen', 'kr3-goblin-hat', 'kr3-goblin-debt', 'kr3-singing-turtle', 'kr3-rice-cake-name', 'kr3-storehouse-key',
   'kr5-little-groom', 'kr5-crab-monkey', 'kr5-osu-dog', 'kr5-kumgang-tiger', 'kr5-uturi', 'kr5-ricegrain-flower', 'kr5-pasqueflower', 'kr5-hundred-days',
+  'kr-rabbit-turtle', 'kr-magpie', 'kr-green-frog', 'kr-kongjwi', 'kr-fairy-woodcutter', 'kr-goblin-club', 'kr-good-brothers',
 ]);
