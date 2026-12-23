@@ -11,7 +11,7 @@ export default (k) => {
   const an = animals(k), w = west(k), { who, bust, hand } = look(k);
   const line = (d, t = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${t}" ${x}`);
   const hans = (o = {}) => who({ body: 'lanky', face: 'snub', hair: 'cowlick', wear: 'waistcoat', pattern: 'patch', on: 'low', scarf: true, red: 'scarf', mood: 'happy', ...o });
-  const rider = (o = {}) => who({ body: 'tall', face: 'hawk', hair: 'page', hat: 'feather', wear: 'doublet', cape: 'short', beard: 'pencil', mood: 'sly', ...o });
+  const rider = (o = {}) => who({ body: 'tall', face: 'hawk', hair: 'page', hat: 'felt', wear: 'doublet', cape: 'short', beard: 'pencil', mood: 'sly', ...o });
   const farmer = (o = {}) => who({ body: 'stocky', face: 'bulb', hair: 'short', hat: 'straw', hatC: 'light', beard: 'bushy', wear: 'shirt', ...o });
   const uncle = (o = {}) => who({ body: 'belly', face: 'double', hair: 'ring', beard: 'walrus', wear: 'overalls', pattern: 'stripe', on: 'top', ...o });
   const grinder = (o = {}) => who({ body: 'stoop', face: 'long', hair: 'wisp', hat: 'beanie', beard: 'stubble', wear: 'coat', apron: true, ...o });

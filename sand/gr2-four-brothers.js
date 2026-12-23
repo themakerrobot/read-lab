@@ -15,7 +15,7 @@ export default (k) => {
   const B = [
     { body: 'thin', face: 'sharp', hair: 'crop', hat: 'hood', wear: 'tunic', cape: 'short', mood: 'sly' },
     { body: 'tall', face: 'long', hair: 'page', hat: 'beret', wear: 'coat', pattern: 'star', on: 'low' },
-    { body: 'strong', face: 'square', hair: 'short', hat: 'feather', beard: 'short', wear: 'tunic', pattern: 'leaf', on: 'low', pack: 'quiver' },
+    { body: 'strong', face: 'square', hair: 'short', hat: 'felt', beard: 'short', wear: 'tunic', pattern: 'leaf', on: 'low', pack: 'quiver' },
     { body: 'short', face: 'button', hair: 'curly', eyes: 'glass', wear: 'waistcoat', pattern: 'check', on: 'low' },
   ];
   const TALL = [265, 295, 262, 212];
