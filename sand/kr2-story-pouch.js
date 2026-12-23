@@ -5,14 +5,14 @@
 import animals from './kit-animals.js';
 import korea from './kit-korea.js';
 export default (k) => {
-  const { K, L, RED, A, when, N, G, P, limb, cut, pine, house, grass, hills, ground, moon, star, room, lamp, granny } = k;
-  const an = animals(k), q = korea(k);
-  // 얼굴 옆모습(d)과 머리 크기, 몸 비율을 바꿔 인물마다 다르게
-  const mk = (d, { head = 1, sx = 1, sy = 1 } = {}) => (s) => `<g transform="scale(${sx},${sy})">${s.replaceAll('M-21,-3 C-22,-21 -7,-26 5,-24 C17,-22 21,-13 20,-6 L25,2 C26,5 22,6 20,6 C22,9 19,10 20,12 C20,18 13,21 4,21 C-12,21 -21,11 -21,-3Z', d).replace(/translate\(2,-222\) scale\(([\d.]+)\)/g, (_, n) => `translate(2,-222) scale(${n * head})`)}</g>`;
-  const chub = mk('M-24,0 C-25,-20 -8,-26 5,-24 C18,-22 22,-12 21,-7 C28,-8 32,0 27,5 C34,12 28,26 10,27 C-12,28 -25,16 -24,0Z', { sx: 1.16, sy: 0.97 }), lank = mk('M-20,-6 C-21,-22 -6,-26 5,-24 C17,-22 20,-14 19,-8 L28,-1 C29,4 22,5 19,5 C21,8 19,9 20,11 C31,13 31,27 18,29 C4,31 -18,18 -20,-6Z', { sx: 0.9, sy: 1.08 });
-  const kid = (o) => chub(q.boy({ hat: 'bokgeon', ...o })); // 어린 도령
-  const groom = (o) => chub(q.groom(o)); // 장가가는 도령
-  const mus = (o) => lank(q.folk({ hat: 'band', body: 'pants', vest: true, ...o })); // 머슴
+  const { K, L, RED, A, when, N, G, P, limb, cut, pine, house, grass, hills, ground, moon, star, room, lamp } = k;
+  const an = animals(k), q = korea(k, { view: 'front' });
+  // 몸 비율(sx·sy)과 머리 크기를 바꿔 인물마다 다르게. 머리는 몸을 따라 찌그러지지 않게 되돌림. 얼굴은 모두 살짝 앞을 봄
+  const mk = ({ head = 1, sx = 1, sy = 1 } = {}) => (s) => `<g transform="scale(${sx},${sy})">${s.replace(/translate\(2,-222\) scale\(([\d.]+)\)/g, (_, n) => `translate(2,-222) scale(${(n * head / sx).toFixed(3)},${(n * head / sy).toFixed(3)})`)}</g>`;
+  const chub = mk({ head: 1.1, sx: 1.16, sy: 0.97 }), lank = mk({ sx: 0.9, sy: 1.08 });
+  const kid = (o) => chub(q.boy({ hat: 'bokgeon', face: 'wide', nose: 'snub', ...o })); // 어린 도령
+  const groom = (o) => chub(q.groom({ face: 'wide', nose: 'snub', blush: true, ...o })); // 장가가는 도령
+  const mus = (o) => lank(q.folk({ hat: 'band', body: 'pants', vest: true, face: 'egg', nose: 'hook', ...o })); // 머슴
   // 이야기 도깨비불: 꼬리 달린 하얀 김에 눈과 입
   const sp = ({ cross = false } = {}) => A(`<g>${P('M-40,-8 C-46,-52 -14,-62 4,-58 C2,-74 16,-82 26,-74 C16,-72 16,-62 20,-54 C44,-46 48,-16 36,6 C24,28 0,26 -14,44 C-30,64 -56,54 -74,74 C-78,40 -52,46 -44,26 C-40,14 -38,6 -40,-8Z', `fill="${L}" stroke="${K}" stroke-width="7"`)}<g fill="${K}"><ellipse cx="-8" cy="-22" rx="6.5" ry="9"/><ellipse cx="20" cy="-22" rx="6.5" ry="9"/>${P(cross ? 'M-6,4 Q8,-10 22,4 L18,8 Q8,0 -2,8Z' : 'M-10,-4 Q6,6 24,-4 Q18,18 6,17 Q-6,16 -10,-4Z')}</g>${cross ? P('M-20,-40 L-2,-33 M34,-40 L16,-33', `fill="none" stroke="${K}" stroke-width="6"`) : ''}</g>`, { t: [[0, 0], [6, -12]] });
   // 불룩한 주머니: 안에서 이야기들이 내다봄
@@ -57,7 +57,7 @@ ${when(1, `<circle cx="690" cy="200" r="152" fill="${L}"/><circle cx="690" cy="2
 ${when(1, `${q.peaks(0.2, 440)}${P('M-40,430 C200,380 420,450 700,410 C900,380 1080,420 1240,390 V715 H-40Z', `fill="${K}" opacity=".4"`)}${[[110, 470, 0.4], [300, 510, 0.5], [880, 500, 0.46], [1090, 470, 0.4], [990, 560, 0.5]].map(([x, y, z]) => G(x, y, house(), z)).join('')}${P('M-40,610 C200,560 420,590 560,540 C660,510 760,560 860,600 C1000,630 1120,600 1240,610 V715 H-40Z', `fill="${K}"`)}${G(560, 548, groom({ mood: 'happy', arm: [[12, -176], [50, -210], [70, -250]], arm2: [[-14, -176], [-50, -210], [-70, -250]] }), 0.62)}${N('도령', 560, 350)}${G(690, 546, fatPouch({ faces: false, open: true }), 0.5)}
 ${[[706, 400, 0.6], [760, 320, 0.75], [690, 250, 0.9], [570, 190, 1], [420, 150, 0.95], [270, 200, 0.8], [140, 130, 0.7], [860, 210, 0.95], [1000, 150, 0.85], [1120, 260, 0.7], [740, 110, 0.7], [130, 330, 0.55], [990, 360, 0.55]].map(([x, y, z], i) => G(x, y, sp(), z, i > 2 && i < 7 ? -1 : 1)).join('')}`)}` },
     { ko: [26, 27], en: [22, 22], sky: 'dusk', light: [0.5, 0.4], draw: () => `${moon(1050, 130, 52)}${star(180, 90)}${hills(0.16, 0.3)}${when(1, G(1060, 576, house(), 0.9))}${ground()}
-${when(0, `${G(360, 582, groom({ sit: true, mood: 'talk', arm: [[12, -176], [60, -190], [98, -214]], arm2: [[-14, -176], [-50, -190], [-80, -206]] }), 1.4)}${N('도령', 360, 220)}`, 1)}${when(1, `${G(180, 582, q.grandpa({ sit: true, mood: 'happy', hold: null, arm: [[12, -176], [50, -180], [80, -200]] }), 1.2)}${G(390, 582, granny({ arm: [[14, -168], [50, -170], [78, -196]] }), 1.2)}`)}
+${when(0, `${G(360, 582, groom({ sit: true, mood: 'talk', arm: [[12, -176], [60, -190], [98, -214]], arm2: [[-14, -176], [-50, -190], [-80, -206]] }), 1.4)}${N('도령', 360, 220)}`, 1)}${when(1, `${G(180, 582, q.grandpa({ sit: true, mood: 'happy', hold: null, arm: [[12, -176], [50, -180], [80, -200]] }), 1.2)}${G(390, 582, q.granny({ arm: [[14, -168], [50, -170], [78, -196]] }), 1.2)}`)}
 ${G(620, 582, q.boy({ hat: 'braid', body: 'pants', sit: true, mood: 'happy', hd: -12 }), 1.4, -1)}${G(760, 582, q.maiden({ sit: true, mood: 'happy', hd: -10 }), 0.95, -1)}${G(500, 220, sp(), 0.9)}${G(680, 170, sp(), 0.75)}${G(840, 260, sp(), 0.65)}` },
   ];
 };

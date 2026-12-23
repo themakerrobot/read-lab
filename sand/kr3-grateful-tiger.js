@@ -5,17 +5,17 @@
 import korea from './kit-korea.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, limb, cut, pine, house, jar, grass, hills, ground, moon, cloud, snow, drift, tigerWalk, bowl, steam, room } = k;
-  const ko = korea(k);
+  const ko = korea(k, { view: 'front' });
   // 이 이야기의 사람 뼈대: S 에 몸통·아랫도리·머리를 넣어 저마다 다른 몸집을 만듦(팔 좌표는 어깨 y -176 기준)
   const fig = (S) => (o = {}) => {
     const { arm = S.arm, arm2, hd = 0, lean = 0, sit, kneel, ride, walk, hold, hr = 0, mood = 'smile' } = o;
-    const ar = (p) => { const [s, m, h] = p, q = `M${s} Q${m} ${h}`; if (!S.wide) return P(q, `fill="none" stroke="${L}" stroke-width="${S.w + 5}"`) + P(q, `fill="none" stroke="${K}" stroke-width="${S.w}"`) + `<circle cx="${h[0]}" cy="${h[1]}" r="${S.w * 0.56}"/>`; const d = h[0] >= s[0] ? 1 : -1; return `<circle cx="${h[0] + d * 6}" cy="${h[1]}" r="8.5"/>${P(`M${s[0] - d * 9},${s[1] - 9} Q${m[0]},${m[1] - 13} ${h[0] + d * 2},${h[1] - 9} L${h[0] + d * 4},${h[1] + S.wide} Q${m[0]},${m[1] + S.wide} ${s[0] - d * 11},${s[1] + 24}Z`, `stroke="${L}" stroke-width="3"`)}`; };
+    const ar = (p) => { const [s, m, h] = p, q = `M${s} Q${m} ${h}`; if (!S.wide) return P(q, `fill="none" stroke="${L}" stroke-width="${S.w + 5}"`) + P(q, `fill="none" stroke="${K}" stroke-width="${S.w}"`) + `${k.fist(h[0], h[1], S.w * 0.58)}`; const d = h[0] >= s[0] ? 1 : -1; return `${k.fist(h[0] + d * 6, h[1], 8.5)}${P(`M${s[0] - d * 9},${s[1] - 9} Q${m[0]},${m[1] - 13} ${h[0] + d * 2},${h[1] - 9} L${h[0] + d * 4},${h[1] + S.wide} Q${m[0]},${m[1] + S.wide} ${s[0] - d * 11},${s[1] + 24}Z`, `stroke="${L}" stroke-width="3"`)}`; };
     const leg = (x, r) => A(G(x, 0, S.leg || ''), { o: [0, -90], r });
     const low = sit ? S.sit : kneel ? S.kneel : ride ? S.ride : walk && S.leg ? leg(-16, [14, -12]) + leg(16, [-14, 12]) + (S.hem || '') : S.stand;
     return `<g fill="${K}">${low}<g transform="translate(0,${sit ? 62 : kneel ? 50 : 0}) rotate(${lean},0,-96)">${arm2 ? ar(arm2) : ''}${S.torso}<g transform="translate(${S.hx || 2},${S.hy || -222}) rotate(${hd})">${S.head(mood)}</g>${hold ? G(arm[2][0], arm[2][1], ko.halo(hold, 3), 1, 1, hr) : ''}${ar(arm)}</g></g>`;
   };
-  // 눈·눈썹·입: (x,y) 눈 자리, (mx,my) 입 자리
-  const look = (m, x, y, mx, my, e = 3.4) => `${m === 'happy' ? cut(`M${x - 7},${y + 1} q7,-9 14,0`, 3) : m === 'cry' || m === 'sleep' ? cut(`M${x - 7},${y} q7,6 14,0`, 3) : `<circle cx="${x}" cy="${y}" r="${e}" fill="${L}"/>`}${m === 'sad' || m === 'cry' ? cut(`M${x - 9},${y - 9} L${x + 8},${y - 15}`, 3.4) : m === 'angry' ? cut(`M${x - 9},${y - 16} L${x + 9},${y - 9}`, 4) : cut(`M${x - 9},${y - 11} q9,-6 18,-1`, 3.4)}${m === 'talk' ? `<ellipse cx="${mx + 4}" cy="${my + 1}" rx="6" ry="5" fill="${L}"/>` : m === 'sad' || m === 'angry' || m === 'cry' ? cut(`M${mx - 4},${my + 4} q6,-7 12,-2`, 2.8) : cut(`M${mx - 5},${my} q7,5 13,-3`, 2.8)}`;
+  // 앞을 보는 밝은 얼굴 하나: s 크기, o 얼굴 옵션, parts 쓰개·수염
+  const face = (s, o, parts) => `<g transform="translate(${-3 * s},0) scale(${s})">${k.head({ view: 'front', ...o }, parts)}</g>`;
   const man = fig({ w: 23, arm: [[14, -174], [44, -156], [62, -142]],
     torso: P('M-40,-192 C-62,-160 -56,-112 -44,-88 H46 C60,-114 60,-162 36,-192Z') + cut('M-46,-106 l9,11 l9,-11 l9,11 l9,-11 l9,11 l9,-11 l9,11 l9,-11 l9,11 l9,-11 M6,-190 C-4,-160 0,-130 -2,-106 M-34,-150 l6,10 M30,-150 l-6,10 M-36,-128 l6,10 M34,-130 l-6,10', 3),
     stand: P('M-44,-98 C-60,-64 -54,-46 -42,-42 L-6,-42 L0,-72 L8,-42 L42,-42 C56,-48 58,-66 44,-98Z M-36,-46 h26 v38 h-26Z M12,-46 h26 v38 h-26Z M-38,-11 h34 v11 h-34Z M10,-11 h34 q10,5 5,11 h-39Z') + cut('M-36,-34 l26,8 M-36,-20 l26,8 M12,-34 l26,8 M12,-20 l26,8', 3),
@@ -23,7 +23,10 @@ export default (k) => {
     sit: P('M-40,-38 C-74,-30 -80,-4 -66,0 L82,0 C98,-6 88,-34 60,-36 L38,-42Z') + cut('M-40,-10 C-10,-28 28,-26 56,-8', 3),
     kneel: P('M-40,-52 C-68,-46 -82,-14 -76,0 L52,0 C70,-4 66,-36 46,-50Z') + cut('M-66,-14 C-30,-22 10,-20 50,-14', 3),
     ride: limb([[-6, -96], [46, -80], [30, -40]], 38) + P('M12,-36 h30 q14,6 8,14 h-38Z') + cut('M14,-52 L48,-58', 3),
-    head: (m) => `${P('M-12,-32 C-26,-46 -14,-60 -2,-54 C4,-68 22,-54 14,-34Z M-14,-50 L-26,-60 L-18,-44Z M10,-52 L22,-62 L18,-46Z')}${P('M-32,0 C-34,-28 -12,-36 4,-35 C26,-34 34,-18 32,-6 C46,-8 46,9 32,9 C32,26 16,36 0,36 C-22,35 -31,18 -32,0Z')}${P('M-30,2 L-44,14 L-30,20 L-40,36 L-22,34 L-20,50 L-4,40 L6,54 L14,40 L30,46 L28,30 L40,24 L26,16 C12,28 -10,26 -16,8 L-18,-6Z', `stroke="${L}" stroke-width="2.6"`)}${cut('M-31,-14 C-10,-22 16,-24 31,-18', 7)}${P('M-28,-18 l-26,-8 l4,12 l-8,10 l28,-4Z')}${look(m, 14, -4, 18, 17)}` });
+    head: (m) => face(1.42, { mood: m, face: 'wide', nose: 'big' }, {
+      back: P('M-6,-26 C-16,-36 -8,-45 0,-41 C4,-50 16,-42 11,-27Z M-8,-37 L-17,-44 L-11,-32Z M9,-39 L17,-46 L14,-34Z'),
+      front: P('M-23,3 L-31,11 L-24,15 L-29,25 L-17,25 L-15,35 L-4,30 L4,39 L11,30 L22,34 L23,24 L35,22 L29,13 L36,7 L29,2 C28,14 23,21 14,23 Q4,25 -7,22 C-17,19 -21,12 -23,3Z'),
+      hat: `${P('M-20,-14 l-19,-5 l3,9 l-5,7 l20,-3Z')}${k.pen('M-21,-12 Q3,-25 28,-12', 9)}${k.pen('M-21,-12 Q3,-25 28,-12', 5, L)}` }) });
   const mother = (o = {}) => `<g transform="scale(.9)">${ko.wife({ old: true, lean: o.sit || o.lie ? 0 : 12, extra: cut('M-24,-184 L-6,-148 M-32,-166 L-16,-142 M26,-184 L10,-150 M32,-164 L18,-142 M-6,-184 L-28,-148 M8,-182 L30,-146', 2.4), ...o })}</g>`;
   // 늙은 호랑이: 처진 흰 눈썹·흰 수염(머리와 함께 움직임)
   const tiger = (o = {}) => `<g>${tigerWalk(o)}${A(`<g fill="${L}" stroke="${K}" stroke-width="2.5">${P('M14,-186 C-6,-192 -26,-180 -38,-150 C-28,-160 -12,-170 12,-172Z')}${o.open ? '' : P('M-46,-112 C-44,-92 -30,-76 -14,-66 C-14,-86 -8,-94 4,-100Z')}</g><circle cx="-14" cy="-160" r="3.4" fill="${L}"/>`, { o: [52, -140], r: [-3, 4], d: 1.6 })}</g>`;

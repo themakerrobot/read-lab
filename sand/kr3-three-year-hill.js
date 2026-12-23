@@ -5,23 +5,22 @@
 import korea from './kit-korea.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, limb, cut, pine, house, grass, hills, ground, star, moon, room, bowl, steam } = k;
-  const q = korea(k);
-  // 얼굴 옆모습(d)과 머리 크기, 몸 비율을 바꿔 인물마다 다르게
-  const mk = (d, { head = 1, sx = 1, sy = 1 } = {}) => (s) => `<g transform="scale(${sx},${sy})">${s.replaceAll('M-21,-3 C-22,-21 -7,-26 5,-24 C17,-22 21,-13 20,-6 L25,2 C26,5 22,6 20,6 C22,9 19,10 20,12 C20,18 13,21 4,21 C-12,21 -21,11 -21,-3Z', d).replace(/translate\(2,-222\) scale\(([\d.]+)\)/g, (_, n) => `translate(2,-222) scale(${n * head})`)}</g>`;
-  const gpF = mk('M-20,-3 C-21,-21 -7,-26 5,-24 C15,-22 18,-14 17,-9 C24,-14 38,-10 37,2 C36,12 24,12 19,8 C21,11 18,12 19,14 C18,22 12,24 4,23 C-12,22 -20,11 -20,-3Z', { head: 1.28, sx: 0.96, sy: 0.94 });
-  const gmF = mk('M-24,0 C-25,-20 -8,-26 5,-24 C18,-22 22,-12 21,-7 C28,-8 32,0 27,5 C34,12 28,26 10,27 C-12,28 -25,16 -24,0Z', { sx: 1.18, sy: 0.92 });
-  const doF = mk('M-23,0 C-25,-22 -6,-30 7,-27 C21,-24 24,-10 21,-4 C27,-6 29,1 23,4 C25,8 22,10 22,13 C20,22 10,24 2,23 C-14,22 -22,14 -23,0Z', { head: 1.12 });
-  const gp = (o) => gpF(q.folk({ hat: 'knot', old: true, beard: 'white', body: 'pants', vest: true, ...o }));
-  const gm = (o) => gmF(q.folk({ body: 'skirt', hair: 'low', hat: 'towel', lean: 8, ...o }));
-  const spike = P('M-40,-226 L-66,-246 L-40,-252 L-54,-286 L-24,-268 L-20,-306 L2,-274 L22,-304 L28,-266 L56,-278 L44,-240Z');
-  const dol = (o) => doF(q.boy({ hat: 'bald', body: 'pants', extra: spike, ...o }));
+  const q = korea(k, { view: 'front' });
+  // 몸 비율(sx·sy)과 머리 크기를 바꿔 인물마다 다르게. 머리는 몸을 따라 찌그러지지 않게 되돌림. 얼굴은 모두 살짝 앞을 봄
+  const mk = ({ head = 1, sx = 1, sy = 1 } = {}) => (s) => `<g transform="scale(${sx},${sy})">${s.replace(/translate\(2,-222\) scale\(([\d.]+)\)/g, (_, n) => `translate(2,-222) scale(${(n * head / sx).toFixed(3)},${(n * head / sy).toFixed(3)})`)}</g>`;
+  // 나이 든 얼굴의 눈썹: 슬프거나 화날 때 말고는 부드럽게
+  const kind = (o = {}) => (['sad', 'cry', 'angry'].includes(o.mood) ? {} : { brow: 'soft' });
+  const gpF = mk({ head: 1.2, sx: 0.96, sy: 0.94 }), gmF = mk({ head: 1.08, sx: 1.18, sy: 0.92 }), doF = mk({ head: 1.12 });
+  const gp = (o) => gpF(q.folk({ hat: 'knot', old: true, beard: 'white', body: 'pants', vest: true, nose: 'big', brow: ['sad', 'cry'].includes(o.mood) ? 'sad' : 'white', ...o }));
+  const gm = (o) => gmF(q.folk({ body: 'skirt', hair: 'low', hat: 'towel', lean: 8, face: 'wide', old: true, blush: true, ...kind(o), ...o }));
+  const dol = (o) => doF(q.boy({ hat: 'bald', hair: 'messy', body: 'pants', ...o }));
   const line = (d, w = 6, c = K) => P(d, `fill="none" stroke="${c}" stroke-width="${w}"`);
   const slope = P('M-40,600 C200,596 420,530 640,420 C820,330 1000,280 1240,262 V715 H-40Z', `fill="${K}"`);
   const hill = `${P('M-40,610 C160,600 300,470 440,360 C540,290 660,290 760,360 C900,460 1040,600 1240,610 V715 H-40Z', `fill="${K}"`)}${cut('M120,660 C340,640 520,560 540,500 C556,456 700,450 690,400 C684,372 600,370 600,320', 5)}`;
   // 데굴데굴: 몸을 공처럼 말았음(몸 가운데가 원점)
-  const ball = `<g fill="${K}"><circle cx="-8" cy="6" r="76"/><circle cx="66" cy="-62" r="45"/><circle cx="118" cy="-58" r="15"/>${P('M22,-54 C14,-104 56,-122 90,-104 C66,-94 54,-70 56,-42 C42,-34 26,-40 22,-54Z', `fill="${L}" stroke="${K}" stroke-width="4"`)}<circle cx="40" cy="-120" r="13"/>
-${cut('M78,-68 q10,-12 20,0', 5)}${cut('M72,-88 q14,-10 26,0', 6)}${P('M58,-34 C80,-26 98,-30 112,-42 C116,-8 92,26 48,40 C38,14 44,-14 58,-34Z', `fill="${L}" stroke="${K}" stroke-width="4"`)}${cut('M-70,-24 C-50,0 -40,30 -44,64 M-44,-56 C-20,-20 -14,20 -18,74 M-10,-66 C6,-40 12,-20 12,0', 4)}
-${line('M-30,58 C20,120 90,110 104,60', 46, L)}${line('M-30,58 C20,120 90,110 104,60', 36)}${cut('M84,56 L122,66', 5)}${P('M88,50 C84,30 100,22 112,30 L140,10 C156,8 158,26 148,34 L122,60Z')}${cut('M118,28 l14,14 M130,18 l12,14', 3)}${line('M10,-8 C60,-4 84,30 84,70', 27, L)}${line('M10,-8 C60,-4 84,30 84,70', 18)}<circle cx="84" cy="74" r="11"/></g>`;
+  const ballHead = k.head({ view: 'front', old: true, mood: 'happy', nose: 'big', brow: 'white' }, { hat: `<circle cx="-2" cy="-32" r="8" fill="${K}"/>`, front: k.lit(P('M-9,17 C1,23 12,21 19,16 C27,32 22,50 6,64 C-6,50 -15,36 -9,17Z')) + k.pen('M0,31 Q1,42 6,52 M11,30 Q13,40 10,48', 2) });
+  const ball = `<g fill="${K}"><circle cx="-8" cy="6" r="76"/></g><g transform="translate(64,-66) rotate(14) scale(1.75)">${ballHead}</g><g fill="${K}">${cut('M-70,-24 C-50,0 -40,30 -44,64 M-44,-56 C-20,-20 -14,20 -18,74 M-10,-66 C6,-40 12,-20 12,0', 4)}
+${line('M-30,58 C20,120 90,110 104,60', 46, L)}${line('M-30,58 C20,120 90,110 104,60', 36)}${cut('M84,56 L122,66', 5)}${P('M88,50 C84,30 100,22 112,30 L140,10 C156,8 158,26 148,34 L122,60Z')}${cut('M118,28 l14,14 M130,18 l12,14', 3)}${line('M10,-8 C60,-4 84,30 84,70', 27, L)}${line('M10,-8 C60,-4 84,30 84,70', 18)}${k.fist(84, 74, 10)}</g>`;
   const spin = (x, y, s = 1) => G(x, y, line('M-130,-20 a132,132 0 0 1 104,-108 M130,30 a132,132 0 0 1 -104,104', 7), s);
   const inRoom = (s) => `${room(60, 1140, 150)}${s}${ground('M-40,576 H1240 V715 H-40Z')}`;
   const lying = (o, x = 400, s = 1.7) => G(x, 578, gp({ lie: true, quilt: true, ...o }), s);

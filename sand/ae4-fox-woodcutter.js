@@ -6,7 +6,7 @@ import look from './kit-look.js';
 import beasts from './kit-beasts.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, cut, at, hills, ground, moon } = k;
-  const { who, bust } = look(k), { foxSly } = beasts(k);
+  const { who, bust, hand } = look(k), { foxSly } = beasts(k);
   const line = (d, w = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${w}" ${x}`);
   const dot = (x, y, r, c = K) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
   const oval = (x, y, a, b, c = K, r = 0) => `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${c}" transform="rotate(${r},${x},${y})"/>`;
@@ -35,7 +35,7 @@ export default (k) => {
   const stump = (x, y, s = 1) => G(x, y, `${P('M-56,0 C-44,-20 -44,-50 -46,-70 H46 C44,-50 44,-20 56,0Z', `fill="${K}"`)}<ellipse cx="0" cy="-70" rx="46" ry="13" fill="${L}" stroke="${K}" stroke-width="5"/>${line('M-22,-70 a22,6 0 1 0 22,-6', 3)}`, s);
   const gang = (x, y, s, f, o = {}) => G(x, y, `${G(-190, 0, who({ ...H2, ...o, prop: null, arm: [58, -150], hold: bow }))}${G(-90, 0, who({ ...H3, ...o, arm: [50, -140] }))}${G(30, 0, who({ ...H1, ...o, arm: [66, -160], hold: bow, ...o.h1 }))}`, s, f);
   // 손가락으로 가리키는 큰 손: 손목이 원점, 오른쪽을 가리킴
-  const point = `<g fill="${K}" stroke="${L}" stroke-width="6" paint-order="stroke">${tube([[-420, 90, 90], [-160, 30, 70], [-30, 0, 62], [40, 0, 66]])}${tube([[40, -30, 26], [140, -50, 23], [250, -56, 17]])}${tube([[30, 6, 24], [110, 0, 24], [96, 26, 20], [50, 26, 18]])}${tube([[24, 40, 22], [96, 42, 22], [80, 64, 18], [40, 60, 16]])}${tube([[-10, -44, 22], [50, -84, 20], [104, -86, 14]])}</g>${light('M236,-66 q18,0 24,10 q-8,8 -24,6Z')}`;
+  const point = G(20, 0, hand({ pose: 'point', wear: 'slim', sleeve: 360 }), 1.25);
   return [
     // 헐레벌떡 달리는 여우 / 뒤쫓는 사냥꾼들
     { ko: [0, 1], en: [0, 1], sky: 'day', light: [0.55, 0.35], draw: () => `${wood([[130, 34], [420, 28, -1], [700, 32], [1000, 30, -1]], 0.18)}${ground('M-40,596 H1240 V715 H-40Z')}${when(0, `${G(640, 590, fox({ run: true, open: true }), 1.75)}<g fill="${K}" opacity=".35">${dot(330, 566, 22)}${dot(270, 556, 30)}${dot(200, 572, 18)}</g>${G(920, 260, drops, 1.3)}${wood([[60, 50], [1160, 54, -1]])}`, 1)}${when(1, `${G(1000, 590, fox({ run: true, open: true }), 1.05)}${gang(420, 596, 1.15, 1, { walk: true, mood: 'shout', lean: 10 })}${line('M640,560 l50,-24 M650,590 h60', 8, K, 'opacity=".5"')}`)}` },

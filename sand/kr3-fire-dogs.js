@@ -4,7 +4,7 @@
 import korea from './kit-korea.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, limb, cut, star, cloud, moon, hills, ground } = k;
-  const ko = korea(k), step = () => k.at.step;
+  const ko = korea(k, { view: 'front' }), step = () => k.at.step;
   const flame = (x, y, s = 1, r = 0, c = RED) => G(x, y, P('M-14,6 C-30,-18 -8,-30 -10,-58 C6,-46 8,-34 6,-24 C14,-30 16,-38 14,-46 C30,-24 28,0 14,8Z', `fill="${c}"`), s, 1, r);
   // 불개 머리: 목이 원점, 오른쪽을 봄. open 턱 벌림 각도
   const dogHead = ({ open = 0, eye = 'on', tongue = 0, ice = false, bite = false } = {}) => { const u = open * 0.62, d = open * 0.62, pt = (r, x) => `${(8 + x * Math.cos(r / 57.3)).toFixed(1)},${(6 + x * Math.sin(r / 57.3)).toFixed(1)}`; return `<g fill="${K}">${flame(-26, -14, 0.9, -50)}${flame(-10, -34, 0.9, -24)}${flame(-34, 14, 0.8, -80)}
@@ -24,11 +24,11 @@ ${eye === 'on' ? `<path d="M28,-24 q12,-10 24,2 q-12,8 -24,-2Z" fill="${L}"/><ci
 ${sag ? limb([[84, -104], [120, -96]], 48) : limb([[80, -108], [112, -146]], 48)}<g transform="translate(${sag ? '130,-84' : '118,-150'}) rotate(${(sag ? 24 : 0) + hd})">${dogHead({ open, eye, tongue })}</g></g>`;
   };
   // 임금(키 250, 촛불까지 300)
-  const king = ({ arm = [[30, -132], [62, -120], [84, -110]], arm2, hd = 0, mood = 1, back = false } = {}) => `<g fill="${K}">${arm2 ? limb(arm2, 26) + `<circle cx="${arm2.at(-1)[0]}" cy="${arm2.at(-1)[1]}" r="13"/>` : ''}${P('M-34,-160 C-104,-140 -122,-40 -104,-8 C-60,4 60,4 106,-8 C122,-50 104,-140 38,-160Z M-50,-8 h40 v10 h-40Z M20,-8 h40 q14,6 8,10 h-48Z')}
+  const king = ({ arm = [[30, -132], [62, -120], [84, -110]], arm2, hd = 0, mood = 1, back = false } = {}) => `<g fill="${K}">${arm2 ? limb(arm2, 26) + k.fist(...arm2.at(-1), 13) : ''}${P('M-34,-160 C-104,-140 -122,-40 -104,-8 C-60,4 60,4 106,-8 C122,-50 104,-140 38,-160Z M-50,-8 h40 v10 h-40Z M20,-8 h40 q14,6 8,10 h-48Z')}
 ${[[-64, -96], [-28, -46], [28, -92], [66, -44], [-78, -36], [-10, -118]].map((p) => G(p[0], p[1], P('M0,-10 L3,-3 L10,-2 L4.5,3 L6,10 L0,6 L-6,10 L-4.5,3 L-10,-2 L-3,-3Z', `fill="${L}"`), 0.95)).join('')}
-<g transform="translate(4,-184) rotate(${hd})">${back ? '<ellipse cx="0" cy="0" rx="42" ry="38"/>' + P('M-44,6 L-52,30 L-36,26 L-34,46 L-16,32 L-4,50 L8,32 L26,46 L30,26 L48,30 L42,4Z') : `${P('M-42,2 C-44,-34 -10,-42 10,-40 C36,-36 44,-20 42,-8 C58,-10 60,10 42,10 C40,30 10,38 -8,36 C-32,34 -42,20 -42,2Z')}${P('M-34,10 L-52,22 L-36,28 L-46,46 L-26,42 L-26,60 L-8,46 L2,64 L12,46 L30,58 L30,40 L48,44 L40,26 L50,16 L30,16 C20,24 0,24 -8,12Z', `stroke="${L}" stroke-width="3"`)}<circle cx="16" cy="-10" r="7" fill="${L}"/><circle cx="18" cy="-10" r="3.2"/>${cut(mood < 0 ? 'M6,-26 L28,-18' : mood ? 'M6,-24 q12,-6 22,0' : 'M4,-20 L26,-27', 4)}${mood === 2 ? `<path d="M10,20 q14,8 28,-2 q-2,18 -16,16 q-10,-2 -12,-14Z" fill="${L}"/>` : cut('M18,24 q10,2 16,-4', 3)}`}
+<g transform="translate(4,-184) rotate(${hd})">${back ? '<ellipse cx="0" cy="0" rx="42" ry="38"/>' + P('M-44,6 L-52,30 L-36,26 L-34,46 L-16,32 L-4,50 L8,32 L26,46 L30,26 L48,30 L42,4Z') : `<g transform="translate(-4,4) scale(1.72)">${k.head({ view: 'front', face: 'wide', nose: 'big', hair: 'none', ...(mood < 0 ? { brow: 'angry', mouth: 'talk' } : { mood: ['sad', 'smile', 'laugh'][mood] }) }, { front: P('M-23,2 L-32,8 L-25,14 L-33,24 L-20,24 L-20,36 L-8,30 L2,42 L12,31 L25,36 L25,24 L38,23 L31,13 L37,7 L29,2 C28,14 23,21 14,23 Q4,25 -7,22 C-17,19 -21,12 -23,2Z') })}</g>`}
 ${P('M-44,-20 L-48,-50 C-20,-60 20,-60 48,-50 L44,-18 C20,-32 -20,-34 -44,-20Z') + P('M-38,-50 V-88 M-54,-84 V-68 H-22 V-84 M38,-50 V-88 M22,-84 V-68 H54 V-84 M-1,-54 V-66 M-14,-66 H12', `fill="none" stroke="${K}" stroke-width="8" stroke-linejoin="round"`) + cut('M-40,-36 C-20,-46 20,-46 40,-35', 3)}${P('M-9,-68 h16 v-24 h-16Z', `fill="${L}" stroke="${K}" stroke-width="4"`)}${A(flame(-1, -94, 0.6), { o: [-1, -94], r: [-8, 8] })}</g>
-${limb(arm, 26)}${cut(`M${arm[0][0] - 4},${arm[0][1] + 16} Q${arm[1][0]},${arm[1][1] + 17} ${arm.at(-1)[0] - 4},${arm.at(-1)[1] + 15}`, 3)}<circle cx="${arm.at(-1)[0]}" cy="${arm.at(-1)[1]}" r="13"/></g>`;
+${limb(arm, 26)}${cut(`M${arm[0][0] - 4},${arm[0][1] + 16} Q${arm[1][0]},${arm[1][1] + 17} ${arm.at(-1)[0] - 4},${arm.at(-1)[1] + 15}`, 3)}${k.fist(...arm.at(-1), 13)}</g>`;
   const dark = (o = 0.5) => `<rect x="-10" y="-10" width="1220" height="700" fill="${K}" opacity="${o}"/>`;
   const glow = (x, y, r, o = 0.9) => [1, 0.8, 0.6].map((f, i) => `<circle cx="${x}" cy="${y}" r="${r * f}" fill="${i ? L : '#ffe9b8'}" opacity="${o * (0.35 + i * 0.25)}"/>`).join('');
   // 어둠 속 집들: 창만 밝음

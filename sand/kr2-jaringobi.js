@@ -1,21 +1,21 @@
 // 자린고비
-// 자린고비 — 비쩍 마르고 껑충함, 코가 길고 뾰족, 옆구리에 기운 자국, 낡은 갓
+// 자린고비 — 비쩍 마르고 껑충함, 갸름한 얼굴에 코가 길고 뾰족, 옆구리에 기운 자국, 낡은 갓
 // 막내아들 — 동그란 들창코, 머리가 큼 / 이웃 — 배가 나오고 볼이 둥글둥글
 import animals from './kit-animals.js';
 import korea from './kit-korea.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, limb, cut, pine, house, jar, grass, hills, ground, moon, star, room, bowl } = k;
-  const an = animals(k), q = korea(k);
-  // 얼굴 옆모습(d)과 머리 크기, 몸 비율을 바꿔 인물마다 다르게
-  const mk = (d, { head = 1, sx = 1, sy = 1 } = {}) => (s) => `<g transform="scale(${sx},${sy})">${s.replaceAll('M-21,-3 C-22,-21 -7,-26 5,-24 C17,-22 21,-13 20,-6 L25,2 C26,5 22,6 20,6 C22,9 19,10 20,12 C20,18 13,21 4,21 C-12,21 -21,11 -21,-3Z', d).replace(/translate\(2,-222\) scale\(([\d.]+)\)/g, (_, n) => `translate(2,-222) scale(${n * head})`)}</g>`;
+  const an = animals(k), q = korea(k, { view: 'front' });
+  // 몸 비율(sx·sy)과 머리 크기를 바꿔 인물마다 다르게. 머리는 몸을 따라 찌그러지지 않게 되돌림. 얼굴은 모두 살짝 앞을 봄
+  const mk = ({ head = 1, sx = 1, sy = 1 } = {}) => (s) => `<g transform="scale(${sx},${sy})">${s.replace(/translate\(2,-222\) scale\(([\d.]+)\)/g, (_, n) => `translate(2,-222) scale(${(n * head / sx).toFixed(3)},${(n * head / sy).toFixed(3)})`)}</g>`;
   // 기운 자국이 있는 두루마기
   const patch = cut('M-28,-134 h20 v20 h-20Z M-28,-124 h20 M-18,-134 v20', 2.4);
-  const thin = mk('M-19,-4 C-20,-22 -6,-27 5,-25 C14,-23 18,-14 17,-8 L40,7 C41,11 30,11 19,10 C21,12 18,14 19,17 C17,27 8,28 0,24 C-12,20 -19,11 -19,-4Z', { sx: 0.88, sy: 1.05 });
-  const jarin = (o) => thin(q.folk({ body: 'coat', hat: 'gat', beard: 'short', extra: patch, ...o }));
-  const pug = mk('M-23,0 C-25,-22 -6,-30 7,-27 C21,-24 24,-10 21,-4 C27,-6 29,1 23,4 C25,8 22,10 22,13 C20,22 10,24 2,23 C-14,22 -22,14 -23,0Z', { head: 1.15 }), tub = mk('M-24,0 C-25,-20 -8,-26 5,-24 C18,-22 22,-12 21,-7 C28,-8 32,0 27,5 C34,12 28,26 10,27 C-12,28 -25,16 -24,0Z', { sx: 1.18, sy: 0.95 });
-  const son = (o) => pug(q.boy({ hat: 'braid', body: 'pants', ...o }));
+  const thin = mk({ sx: 0.88, sy: 1.05 });
+  const jarin = (o) => thin(q.folk({ body: 'coat', hat: 'gat', beard: 'short', face: 'slim', nose: 'M7,-3 L15,8 Q11,11 6,8', extra: patch, ...o }));
+  const pug = mk({ head: 1.12 }), tub = mk({ head: 1.12, sx: 1.18, sy: 0.95 });
+  const son = (o) => pug(q.boy({ hat: 'braid', body: 'pants', nose: 'snub', ...o }));
   const bro = (o) => q.boy({ hat: 'chorip', body: 'pants', ...o });
-  const near = (o) => tub(q.folk({ hat: 'band', body: 'pants', ...o }));
+  const near = (o) => tub(q.folk({ hat: 'band', body: 'pants', face: 'wide', nose: 'big', stache: 'short', ...o }));
   const aunt = (o) => q.wife({ hat: 'towel', ...o });
   // 새끼줄에 매달린 굴비
   const gulbi = (y0, y) => `${limb([[0, y0], [0, y - 90]], 5)}${G(0, y, an.fish(), 1.1, 1, -90)}${cut(`M-30,${y - 40} H30 M-24,${y - 52} H24`, 4)}`;

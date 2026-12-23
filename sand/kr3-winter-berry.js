@@ -6,37 +6,39 @@ import animals from './kit-animals.js';
 import korea from './kit-korea.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, limb, cut, pine, house, jar, grass, hills, ground, moon, cloud, snow, room, wall } = k;
-  const an = animals(k), ko = korea(k), step = () => k.at.step;
+  const an = animals(k), ko = korea(k, { view: 'front' }), step = () => k.at.step;
   // 이 이야기의 사람 뼈대: S 에 몸통·아랫도리·머리를 넣어 저마다 다른 몸집을 만듦(팔 좌표는 어깨 y -176 기준)
   const fig = (S) => (o = {}) => {
     const { arm = S.arm, arm2, hd = 0, lean = 0, sit, kneel, ride, walk, hold, hr = 0, mood = 'smile' } = o;
-    const ar = (p) => { const [s, m, h] = p, q = `M${s} Q${m} ${h}`; if (!S.wide) return P(q, `fill="none" stroke="${L}" stroke-width="${S.w + 5}"`) + P(q, `fill="none" stroke="${K}" stroke-width="${S.w}"`) + `<circle cx="${h[0]}" cy="${h[1]}" r="${S.w * 0.56}"/>`; const d = h[0] >= s[0] ? 1 : -1; return `<circle cx="${h[0] + d * 6}" cy="${h[1]}" r="8.5"/>${P(`M${s[0] - d * 9},${s[1] - 9} Q${m[0]},${m[1] - 13} ${h[0] + d * 2},${h[1] - 9} L${h[0] + d * 4},${h[1] + S.wide} Q${m[0]},${m[1] + S.wide} ${s[0] - d * 11},${s[1] + 24}Z`, `stroke="${L}" stroke-width="3"`)}`; };
+    const ar = (p) => { const [s, m, h] = p, q = `M${s} Q${m} ${h}`; if (!S.wide) return P(q, `fill="none" stroke="${L}" stroke-width="${S.w + 5}"`) + P(q, `fill="none" stroke="${K}" stroke-width="${S.w}"`) + `${k.fist(h[0], h[1], S.w * 0.58)}`; const d = h[0] >= s[0] ? 1 : -1; return `${k.fist(h[0] + d * 6, h[1], 8.5)}${P(`M${s[0] - d * 9},${s[1] - 9} Q${m[0]},${m[1] - 13} ${h[0] + d * 2},${h[1] - 9} L${h[0] + d * 4},${h[1] + S.wide} Q${m[0]},${m[1] + S.wide} ${s[0] - d * 11},${s[1] + 24}Z`, `stroke="${L}" stroke-width="3"`)}`; };
     const leg = (x, r) => A(G(x, 0, S.leg || ''), { o: [0, -90], r });
     const low = sit ? S.sit : kneel ? S.kneel : ride ? S.ride : walk && S.leg ? leg(-16, [14, -12]) + leg(16, [-14, 12]) + (S.hem || '') : S.stand;
     return `<g fill="${K}">${low}<g transform="translate(0,${sit ? 62 : kneel ? 50 : 0}) rotate(${lean},0,-96)">${arm2 ? ar(arm2) : ''}${S.torso}<g transform="translate(${S.hx || 2},${S.hy || -222}) rotate(${hd})">${S.head(mood)}</g>${hold ? G(arm[2][0], arm[2][1], ko.halo(hold, 3), 1, 1, hr) : ''}${ar(arm)}</g></g>`;
   };
-  // 눈·눈썹·입: (x,y) 눈 자리, (mx,my) 입 자리
-  const look = (m, x, y, mx, my, e = 3.4) => `${m === 'happy' ? cut(`M${x - 7},${y + 1} q7,-9 14,0`, 3) : m === 'cry' || m === 'sleep' ? cut(`M${x - 7},${y} q7,6 14,0`, 3) : `<circle cx="${x}" cy="${y}" r="${e}" fill="${L}"/>`}${m === 'sad' || m === 'cry' ? cut(`M${x - 9},${y - 9} L${x + 8},${y - 15}`, 3.4) : m === 'angry' ? cut(`M${x - 9},${y - 16} L${x + 9},${y - 9}`, 4) : cut(`M${x - 9},${y - 11} q9,-6 18,-1`, 3.4)}${m === 'talk' ? `<ellipse cx="${mx + 4}" cy="${my + 1}" rx="6" ry="5" fill="${L}"/>` : m === 'sad' || m === 'angry' || m === 'cry' ? cut(`M${mx - 4},${my + 4} q6,-7 12,-2`, 2.8) : cut(`M${mx - 5},${my} q7,5 13,-3`, 2.8)}`;
+  // 앞을 보는 밝은 얼굴 하나: s 크기, o 얼굴 옵션, parts 쓰개·수염
+  const face = (s, o, parts) => `<g transform="translate(${-3 * s},0) scale(${s})">${k.head({ view: 'front', ...o }, parts)}</g>`;
   const dad = fig({ w: 13, arm: [[8, -174], [34, -150], [50, -132]], hx: 16, hy: -224,
-    torso: P('M-14,-196 C-40,-176 -36,-120 -24,-90 L26,-90 C28,-120 26,-170 16,-194Z') + limb([[2, -190], [14, -212]], 13) + cut('M4,-190 L-6,-164 M4,-190 L18,-166 M-25,-96 H27 M-26,-138 h14 v16 h-13Z M8,-128 h12 v12 h-12Z', 2.8),
+    torso: k.lit(P('M2,-216 L18,-214 L14,-184 L-4,-186Z')) + P('M-14,-196 C-40,-176 -36,-120 -24,-90 L26,-90 C28,-120 26,-170 16,-194Z') + cut('M4,-190 L-6,-164 M4,-190 L18,-166 M-25,-96 H27 M-26,-138 h14 v16 h-13Z M8,-128 h12 v12 h-12Z', 2.8),
     stand: P('M-24,-96 C-38,-54 -34,-22 -26,-14 L-4,-14 L0,-70 L6,-14 L28,-14 C36,-24 34,-54 26,-96Z M-26,-12 h22 v12 h-22Z M6,-12 h22 q11,5 6,12 h-28Z') + cut('M-27,-15 H-5 M5,-15 H28 M12,-54 h13 v14 h-13Z', 2.8),
     leg: P('M-14,-100 C-22,-54 -18,-22 -10,-13 H10 C18,-22 20,-54 14,-100Z M-11,-12 h22 q12,4 7,12 h-29Z', `stroke="${L}" stroke-width="2.5"`),
     sit: P('M-26,-36 C-52,-28 -62,-4 -52,0 L66,0 C82,-6 72,-30 50,-34 L26,-40Z') + cut('M-28,-10 C-4,-26 24,-24 48,-8', 3),
     kneel: P('M-28,-50 C-54,-44 -66,-12 -62,0 L42,0 C58,-4 54,-34 32,-48Z') + cut('M-54,-14 C-26,-20 8,-18 38,-14', 3),
-    head: (m) => `<circle cx="-10" cy="-44" r="8"/>${P('M-22,-14 C-20,-38 12,-38 19,-20 L22,-6 L32,4 C32,9 26,9 23,9 L22,26 C18,40 0,42 -8,30 C-18,18 -24,4 -22,-14Z')}${cut('M-20,-24 C-6,-32 10,-32 19,-26', 6)}${P('M-20,-26 l-20,6 l3,8 l18,-6Z')}${P('M12,34 q6,10 2,24 M4,36 q2,12 -4,20', `stroke="${K}" stroke-width="3.5" fill="none"`)}${look(m, 9, -8, 14, 20)}` });
+    head: (m) => face(1.26, { mood: m, face: 'long', cheek: true, brow: ['sad', 'cry'].includes(m) ? 'sad' : 'thick' }, {
+      back: '<circle cx="-1" cy="-35" r="7"/>', front: k.pen('M1,26 q-3,8 -7,13 M6,27 q1,8 -1,15 M11,25 q4,7 4,13', 2.4),
+      hat: `${P('M-15,-13 l-18,2 l4,7 l-3,7 l19,-7Z')}${k.pen('M-16,-12 Q3,-24 22,-12', 8)}${k.pen('M-16,-12 Q3,-24 22,-12', 4.4, L)}` }) });
   const kid = fig({ w: 17, wide: 30, arm: [[12, -168], [38, -150], [58, -142]], hx: 4, hy: -232,
     torso: P('M-22,-188 C-44,-150 -46,-90 -50,-60 H54 C50,-90 46,-150 24,-188Z') + cut('M2,-186 L-10,-156 M2,-186 L18,-158 M-46,-112 C-20,-102 20,-102 47,-112 M2,-106 V-62', 3.4),
     stand: P('M-30,-70 h28 v58 h-28Z M6,-70 h28 v58 h-28Z M-32,-14 h32 v14 h-32Z M4,-14 h32 q14,6 8,14 h-40Z') + cut('M-31,-20 h30 M5,-20 h30', 3),
     leg: P('M-14,-72 h28 v60 h-28Z M-16,-14 h32 q14,6 8,14 h-40Z', `stroke="${L}" stroke-width="3"`),
-    head: (m) => `<circle cx="-34" cy="-50" r="16"/><circle cx="26" cy="-56" r="16"/>${cut('M-44,-40 l20,8 M16,-46 l20,2', 5)}${P('M-54,2 C-56,-38 -24,-52 6,-50 C38,-48 52,-28 50,-6 L58,6 C58,14 50,14 47,14 C42,38 22,46 -4,46 C-34,45 -52,28 -54,2Z')}${cut('M0,-50 C-4,-36 -2,-28 4,-22', 3.4)}<ellipse cx="-22" cy="8" rx="8" ry="11" fill="none" stroke="${L}" stroke-width="3"/>${look(m, 24, -4, 28, 24, 6)}` });
+    head: (m) => face(2.05, { mood: m, hair: 'kid', eyes: ['happy', 'sad'].includes(m) ? undefined : 'big', blush: true }, {
+      back: `<circle cx="-15" cy="-29" r="9"/><circle cx="21" cy="-29" r="9"/>${k.pen('M-21,-22 l11,-6 M27,-22 l-11,-6', 2.6, L)}` }) });
   const boy = (o = {}) => `<g transform="scale(.66)">${kid(o)}</g>`;
   const sato = fig({ w: 22, wide: 42, arm: [[24, -166], [58, -150], [82, -148]], hx: 10, hy: -214,
     torso: P('M-34,-190 C-84,-164 -96,-96 -82,-58 H92 C112,-104 88,-166 44,-190Z') + cut('M-80,-104 C-30,-84 50,-84 100,-106 M10,-164 h40 v34 h-40Z M18,-138 C20,-154 34,-148 42,-158', 4),
     stand: P('M-80,-62 C-92,-40 -96,-24 -94,-12 H100 C104,-30 100,-46 92,-62Z M-52,-14 h40 v14 h-40Z M14,-14 h40 q16,5 8,14 h-48Z') + cut('M30,-60 C38,-44 40,-28 40,-14', 3.5),
     sit: P('M-78,-40 C-104,-30 -108,-4 -94,0 L110,0 C124,-8 112,-34 90,-42Z') + cut('M-60,-10 C-20,-26 40,-24 76,-8', 3),
-    head: (m) => `${P('M-42,2 C-46,-32 -18,-42 6,-41 C34,-40 46,-22 42,-6 C48,-18 60,-14 56,-2 C54,8 46,10 42,10 C42,32 22,40 -2,40 C-28,39 -41,24 -42,2Z')}<circle cx="50" cy="-4" r="3" fill="${L}"/>
-${P('M-24,-36 C-26,-52 -22,-70 -8,-72 C4,-72 6,-60 8,-50 C18,-50 22,-42 22,-34Z', `stroke="${L}" stroke-width="2.4"`)}${limb([[-20, -46], [-40, -54]], 4)}${limb([[18, -44], [38, -54]], 4)}<ellipse cx="-50" cy="-58" rx="16" ry="8" transform="rotate(14,-50,-58)"/><ellipse cx="48" cy="-58" rx="16" ry="8" transform="rotate(-14,48,-58)"/>
-${look(m, 20, -10, 24, 26)}${P('M34,12 C48,6 62,18 78,2 C76,24 54,30 34,22Z M30,14 C18,8 2,22 -16,8 C-12,30 12,30 30,24Z', `stroke="${L}" stroke-width="2.4"`)}` });
+    head: (m) => `${face(1.75, { mood: m, face: 'wide', nose: 'snub', hair: 'up', under: true, my: 18 }, { front: P('M7,9 C0,3 -7,13 -22,3 C-22,16 -4,20 7,14 C18,20 36,16 38,3 C22,13 14,3 7,9Z') })}
+${P('M-24,-36 C-26,-52 -22,-70 -8,-72 C4,-72 6,-60 8,-50 C18,-50 22,-42 22,-34Z', `stroke="${L}" stroke-width="2.4"`)}${limb([[-20, -46], [-40, -54]], 4)}${limb([[18, -44], [38, -54]], 4)}<ellipse cx="-50" cy="-58" rx="16" ry="8" transform="rotate(14,-50,-58)"/><ellipse cx="48" cy="-58" rx="16" ry="8" transform="rotate(-14,48,-58)"/>` });
   const berry = (x, y, s = 1) => G(x, y, `${P('M-17,-8 C-14,-18 14,-18 17,-8 C22,8 8,24 0,24 C-8,24 -22,8 -17,-8Z', `fill="${RED}"`)}${cut('M-9,-2 v1 M9,-2 v1 M0,6 v1 M-8,12 v1 M8,12 v1', 4.5)}${P('M-18,-12 L0,-22 L18,-12 L6,-12 L0,-4 L-6,-12Z', `fill="${K}"`)}`, s);
   const basket = (full = true) => `<g fill="${K}">${full ? berry(-30, -44, 1.2) + berry(0, -50, 1.3) + berry(30, -44, 1.2) : ''}${P('M-58,-34 H58 L44,0 H-44Z')}${cut('M-52,-24 H52 M-48,-12 H48 M-30,-34 V0 M0,-34 V0 M30,-34 V0', 2.6)}${P('M-52,-34 C-50,-116 50,-116 52,-34', `fill="none" stroke="${K}" stroke-width="7"`)}</g>`;
   // 말풍선 생각: (dx,dy) 쪽으로 작은 방울이 이어짐
@@ -55,8 +57,8 @@ ${G(920, 606, ko.halo(ko.folk({ hat: 'towel', mood: 'sad', walk: true, lean: 14,
     { ko: [2, 3], en: [1, 2], sky: 'winter', light: [0.5, 0.25], draw: () => `<g opacity=".4">${G(560, 470, ko.office(), 1.75)}</g>${P('M300,470 H860 L900,520 H940 L980,572 H180 L220,520 H260Z', `fill="${K}"`)}${cut('M262,518 H900 M222,560 H938', 5)}${P('M-40,572 C200,560 900,560 1240,570 V636 H-40Z', `fill="${L}"`)}
 ${G(540, 472, sato({ mood: 'angry', arm: step() ? [[24, -166], [70, -160], [112, -128]] : [[24, -166], [58, -150], [82, -148]] }), 1.5)}${N('원님', 560, 60)}${G(960, 640, ko.halo(dad({ kneel: true, mood: 'sad', hd: -16, arm: [[8, -174], [36, -158], [56, -168]] }), 5), 1.25, -1)}${N('아버지', 940, 326)}
 ${when(1, think(1030, 130, 0.85, G(0, 56, basket(), 1.05)))}${snow(52)}` },
-    { ko: [6], en: [5], sky: 'night', light: [0.5, 0.5], draw: () => `${P('M-40,-20 H1240 V715 H-40Z', `fill="${K}" opacity=".8"`)}<rect x="250" y="130" width="700" height="420" fill="${L}"/><g opacity=".82">${G(440, 546, dad({ sit: true, mood: 'sad', hd: 22, lean: 14, arm: [[8, -174], [40, -160], [34, -200]] }), 1.45)}${G(740, 546, boy({ hd: -4, arm: [[12, -168], [46, -166], [66, -190]] }), 1.6, -1)}</g>
-<g stroke="${K}" fill="none">${P('M250,130 H950 V550 H250Z M600,130 V550', 'stroke-width="18"')}${P(`${[1, 2, 3].map((i) => `M${250 + i * 87},130 V550 M${600 + i * 87},130 V550`).join(' ')} M250,235 H950 M250,340 H950 M250,445 H950`, 'stroke-width="3.5"')}</g>${N('아버지', 460, 216)}${N('꼬마', 740, 238)}
+    { ko: [6], en: [5], sky: 'night', light: [0.5, 0.5], draw: () => `${P('M-40,-20 H1240 V715 H-40Z', `fill="${K}" opacity=".8"`)}<rect x="250" y="130" width="700" height="420" fill="${L}"/><g stroke="${K}" fill="none">${P('M250,130 H950 V550 H250Z M600,130 V550', 'stroke-width="18"')}${P(`${[1, 2, 3].map((i) => `M${250 + i * 87},130 V550 M${600 + i * 87},130 V550`).join(' ')} M250,235 H950 M250,340 H950 M250,445 H950`, 'stroke-width="3.5"')}</g>
+${G(440, 546, dad({ sit: true, mood: 'sad', hd: 22, lean: 14, arm: [[8, -174], [40, -160], [34, -200]] }), 1.45)}${G(740, 546, boy({ hd: -4, arm: [[12, -168], [46, -166], [66, -190]] }), 1.6, -1)}${N('아버지', 460, 216)}${N('꼬마', 740, 238)}
 ${P('M-40,40 C200,-10 1000,-10 1240,40 V100 C1000,76 200,76 -40,100Z', `fill="${K}"`)}${P('M-40,84 C200,60 1000,60 1240,84 V104 C1000,80 200,80 -40,104Z', `fill="${L}"`)}${P('M-40,590 C200,574 1000,574 1240,590 V640 H-40Z', `fill="${L}"`)}${snow(60, 600)}` },
     { ko: [9], en: [7], sky: 'winter', light: [0.6, 0.3], draw: () => `${ko.peaks(0.2, 560)}${P('M-40,560 C240,520 420,470 640,450 C860,430 1040,430 1240,420 V715 H-40Z', `fill="${K}"`)}${P('M-40,560 C240,520 420,470 640,450 C860,430 1040,430 1240,420 V600 C1000,560 700,600 500,626 H-40Z', `fill="${L}"`)}
 ${G(960, 446, ko.gate({}), 0.95)}${pine(90, 556, 1.8, 0.7)}${G(420, 524, boy({ walk: true, lean: 8, arm: [[12, -176], [36, -150], [40, -122]] }), 1)}${N('꼬마', 430, 322)}

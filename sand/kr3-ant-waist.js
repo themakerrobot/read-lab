@@ -6,7 +6,7 @@ import animals from './kit-animals.js';
 import korea from './kit-korea.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, limb, cut, hills, ground, moon, star, cloud, bowl } = k;
-  const an = animals(k), ko = korea(k), step = () => k.at.step;
+  const an = animals(k), ko = korea(k, { view: 'front' }), step = () => k.at.step;
   const kerchief = (x, y, r = 0) => G(x, y, P('M-14,-4 C-14,-16 4,-20 12,-10 L10,-4 C2,-12 -6,-8 -14,-4Z M-13,-4 l-18,-6 l4,9 l-6,8 l18,-4Z', `fill="${RED}"`), 1, 1, r);
   const ant = ({ thin = false, ...o } = {}) => {
     if (!o.up) return `<g>${thin ? '' : limb([[-44, -31], [16, -32]], 30)}${an.ant(o)}${kerchief(38, -42)}</g>`;
@@ -31,7 +31,7 @@ ${fly ? A(P('M10,-60 C10,-116 -20,-160 -58,-176 C-66,-130 -46,-76 -20,-44Z', `st
   return [
     { ko: [0], en: [0], sky: 'day', light: [0.5, 0.3], draw: () => `<circle cx="560" cy="130" r="56" fill="#fff"/>${hills(0.1, 0.22)}${jungle()}${boulder(860, 590, 2.3)}${ground()}
 ${G(250, 584, ant({ up: true, arm: [40, -92] }), 1.8)}${N('개미', 260, 322)}${G(520, 584, hopper({ up: true, arm: [46, -104] }), 2.1)}${N('메뚜기', 530, 208)}${G(890, 260, king(), 1.2, -1)}${N('물총새', 860, 82)}` },
-    { ko: [4], en: [4], sky: 'day', light: [0.4, 0.3], draw: () => `${cloud(220, 110, 0.9, 0.2)}${ko.paddy(500)}${P('M-40,556 C300,540 800,556 1240,540 V604 C800,620 300,606 -40,618Z', `fill="${L}"`)}${G(520, 590, ko.wife({ top: G(0, 0, `<g fill="${K}">${P('M-62,-34 H62 L46,0 H-46Z')}${cut('M-54,-22 H54 M-50,-10 H50', 2.6)}<path d="M-54,-36 C-40,-70 40,-70 54,-36Z" fill="${L}" stroke="${K}" stroke-width="5"/></g>`), hat: 'towel', walk: true }), 1.45)}
+    { ko: [4], en: [4], sky: 'day', light: [0.4, 0.3], draw: () => `${cloud(220, 110, 0.9, 0.2)}${ko.paddy(500)}${P('M-40,556 C300,540 800,556 1240,540 V604 C800,620 300,606 -40,618Z', `fill="${L}"`)}${G(520, 590, ko.wife({ top: G(0, 0, `<g fill="${K}">${P('M-62,-34 H62 L46,0 H-46Z')}${cut('M-54,-22 H54 M-50,-10 H50', 2.6)}<path d="M-54,-36 C-40,-70 40,-70 54,-36Z" fill="${L}" stroke="${K}" stroke-width="5"/></g>`), hat: 'towel', walk: true, mood: 'happy' }), 1.45)}
 ${G(190, 588, ant({}), 1.15)}${N('개미', 220, 440)}${G(980, 470, ko.folk({ hat: 'satgat', lean: 22, arm: [[12, -176], [44, -140], [60, -110]] }), 0.5)}${G(1090, 476, ko.folk({ hat: 'towel', lean: 20, arm: [[12, -176], [44, -140], [60, -110]] }), 0.5, -1)}` },
     { ko: [7], en: [5], sky: 'day', light: [0.4, 0.4], draw: () => `${hills(0.08, 0.16)}${jungle(0.2)}${ground()}${limb([[1290, 20], [990, 280]], 150)}${cut('M1016,120 L1130,250', 9)}${cut('M1034,104 L1148,234', 5)}
 ${G(850, 372, bowl, 5)}${P('M700,254 C740,196 960,196 1004,254Z', `fill="${L}" stroke="${K}" stroke-width="7"`)}${cut('M810,286 q0,-34 34,-30 q30,4 26,36 M874,290 q4,-34 34,-28 q28,6 22,38 M940,296 q8,-28 34,-20 q22,8 14,34', 7)}${P('M810,286 q0,-34 34,-30 q30,4 26,36 v30 h-60Z M874,290 q4,-34 34,-28 q28,6 22,38 v26 h-56Z M940,296 q8,-28 34,-20 q22,8 14,34 v16 h-48Z', `fill="${K}" stroke="${L}" stroke-width="5"`)}

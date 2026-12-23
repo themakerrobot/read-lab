@@ -12,31 +12,23 @@ export default (k) => {
   const wh = (d, w = 3, c = K) => P(d, `fill="${L}" stroke="${c}" stroke-width="${w}" stroke-linejoin="round"`);
   const g = (s) => `<g fill="${K}">${s}</g>`;
   const rep = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
-  // 옆얼굴 윤곽(오른쪽을 봄)
-  const FC = {
-    base: 'M-21,-3 C-22,-21 -7,-26 5,-24 C17,-22 21,-13 20,-6 L25,2 C26,5 22,6 20,6 C22,9 19,10 20,12 C20,18 13,21 4,21 C-12,21 -21,11 -21,-3Z',
-    fat: 'M-24,0 C-25,-20 -8,-27 5,-25 C17,-23 21,-14 20,-7 C25,-5 26,1 21,3 C23,6 22,8 21,10 C22,20 12,26 0,26 C-16,26 -24,14 -24,0Z',
-    hook: 'M-20,-4 C-21,-22 -6,-26 5,-24 C15,-22 19,-15 19,-9 C28,-7 36,2 32,9 C28,9 24,6 20,8 C22,11 20,12 20,14 C20,21 13,24 4,23 C-10,22 -20,12 -20,-4Z',
-    long: 'M-17,-6 C-19,-28 -6,-34 4,-33 C15,-32 19,-22 18,-12 L26,2 C26,6 22,6 19,7 C22,10 19,12 20,14 C22,22 18,31 9,32 C-2,32 -16,18 -17,-6Z',
-    jaw: 'M-22,-4 C-24,-20 -14,-27 4,-25 C18,-24 21,-16 20,-8 L25,0 C26,4 22,5 20,5 C23,9 20,10 22,13 C24,23 20,27 10,27 L-6,24 C-18,22 -21,10 -22,-4Z',
-    pug: 'M-21,-2 C-23,-22 -6,-27 6,-25 C17,-23 22,-14 20,-6 C21,-5 27,-8 29,-3 C28,2 22,3 20,4 C22,7 18,9 17,12 C15,19 10,21 2,21 C-12,21 -20,12 -21,-2Z',
-    old: 'M-20,-4 C-21,-21 -6,-25 5,-23 C15,-21 18,-14 18,-8 C26,-6 30,3 26,6 C22,6 18,6 17,8 C16,10 17,11 19,12 C25,13 26,20 20,23 C12,26 2,22 -2,20 C-12,19 -20,8 -20,-4Z',
-    kid: 'M-25,-2 C-27,-24 -10,-31 5,-29 C20,-27 25,-15 22,-5 C27,-4 27,1 22,3 C23,6 21,8 20,11 C17,19 10,22 1,22 C-14,22 -24,12 -25,-2Z',
-  };
-  const EY = { dot: () => dot(10, -4, 3, L), happy: () => ln('M4,-2 q6,-8 12,0', 3, L), shut: () => ln('M4,-4 q6,6 12,0', 3, L), wide: () => dot(10, -5, 6.5, L) + dot(12, -5, 2.6), angry: () => dot(10, -3, 3, L) + ln('M1,-14 L17,-8', 3.4, L), sad: () => dot(10, -3, 3, L) + ln('M2,-9 L15,-14', 3, L), old: () => ln('M5,-3 q5,-4 10,0', 3, L) + ln('M1,-12 q8,-6 16,1', 5, L) };
-  const MO = { smile: () => ln('M10,11 q6,3 9,-3', 2.4, L), talk: () => P('M8,8 Q16,8 21,5 Q21,17 13,17Z', `fill="${L}"`), sad: () => ln('M11,14 q4,-6 8,-3', 2.4, L), big: () => P('M4,7 Q14,8 21,4 Q22,20 11,19 Q4,16 4,7Z', `fill="${L}"`), flat: () => ln('M11,11 h8', 2.4, L) };
+  // 앞얼굴(살짝 오른쪽을 봄, 밝은 살). f 얼굴 윤곽, ey 눈·눈썹, mo 입, fo 그 밖의 kit.head 옵션
+  const FR = { base: 'round', fat: 'wide', hook: 'hollow', long: 'egg', jaw: 'wide', pug: 'round', old: 'round', kid: 'kid' };
+  const EY = { dot: ['dot', 'soft'], happy: ['happy', 'soft'], shut: ['shut', 'soft'], wide: ['wide', 'up'], angry: ['dot', 'angry'], sad: ['dot', 'sad'], old: ['happy', 'white'] };
+  const MO = { smile: 'smile', talk: 'open', sad: 'sad', big: 'laugh', flat: 'flat', oh: 'oh' };
+  const face = ({ f = 'base', ey = 'dot', mo = 'smile', fo = {}, back = '', chin = '', hat = '' } = {}) => k.head({ view: 'front', face: FR[f], eyes: EY[ey][0], brow: EY[ey][1], mouth: MO[mo], ...fo }, { back, front: chin, hat });
   // 사람: 발끝이 원점. L1 다리 길이, T 몸통 길이, sh 어깨·be 배 너비, bf 앞으로 나온 배, 팔(arm, arm2)은 어깨에서 손까지 [가로, 세로]
   const fig = (o = {}) => {
-    const { f = 'base', fs = 1.2, sx = 1, ey = 'dot', mo = 'smile', hd = 0, hat = '', back = '', chin = '', T = 98, sh = 26, be = 34, bf = 0, nk = 6, wear = 'pants', sk = 62, aw = 16, al = 92, bend = 1, arm = [44, 30], arm2, sl = 0, hold = '', hr = 0, hold2 = '', lean = 0, sit, walk, pat = '', low = '', hx = 2, foot = 1 } = o;
+    const { fs = 1.2, sx = 1, hd = 0, T = 98, sh = 26, be = 34, bf = 0, nk = 6, wear = 'pants', sk = 62, aw = 16, al = 92, bend = 1, arm = [44, 30], arm2, sl = 0, hold = '', hr = 0, hold2 = '', lean = 0, sit, walk, pat = '', low = '', hx = 2, foot = 1 } = o;
     const L1 = sit ? 34 : o.L1 || 96, w = wear === 'pants' ? be : be * 0.9;
     const armOf = (a, s, it, r) => {
       const h = [s[0] + a[0], s[1] + a[1]], d = Math.min(Math.hypot(...a), al - 1) || 1, m = Math.sqrt(Math.max(0, (al * al - d * d) / 4)), e = [s[0] + a[0] / 2 - (a[1] / d) * m * bend, s[1] + a[1] / 2 + (a[0] / d) * m * bend].map((v) => +v.toFixed(1));
       const d1 = `M${s} L${e} L${h}`;
-      return `${sl ? P(`M${e[0]},${e[1] - aw / 2} L${h[0]},${h[1] - aw / 2} L${h[0] - 3},${h[1] + sl} Q${(e[0] + h[0]) / 2},${Math.max(e[1], h[1]) + sl * 1.15} ${e[0] - 4},${e[1] + aw / 2}Z`, `stroke="${L}" stroke-width="2.5"`) : ''}${ln(d1, aw + 5, L)}${it ? G(h[0], h[1], it, 1, 1, r) : ''}${ln(d1, aw)}${dot(h[0], h[1], aw * 0.62)}`;
+      return `${sl ? P(`M${e[0]},${e[1] - aw / 2} L${h[0]},${h[1] - aw / 2} L${h[0] - 3},${h[1] + sl} Q${(e[0] + h[0]) / 2},${Math.max(e[1], h[1]) + sl * 1.15} ${e[0] - 4},${e[1] + aw / 2}Z`, `stroke="${L}" stroke-width="2.5"`) : ''}${ln(d1, aw + 5, L)}${it ? G(h[0], h[1], it, 1, 1, r) : ''}${ln(d1, aw)}${k.fist(h[0], h[1], aw * 0.66)}`;
     };
     const S = [6, -T + 14], S2 = [-10, -T + 14];
-    const up = `${arm2 ? armOf(arm2, S2, hold2, 0) : ''}${P(`M-9,${-T - nk - 6} h20 v${nk + 14} h-20Z`)}${P(`M${-sh * 0.95},${-T + 6} C${-be * 1.2},${-T * 0.7} ${-w * 1.12},${-T * 0.25} ${-w},8 L${w},8 C${w * 1.12 + bf},${-T * 0.2} ${w * 1.05 + bf},${-T * 0.7} ${sh * 0.75},${-T + 6} Q0,${-T - 8} ${-sh * 0.95},${-T + 6}Z`)}${cut(`M5,${-T + 2} L-7,${-T + 32} M5,${-T + 2} L19,${-T + 28}`, 3)}${pat}
-<g transform="translate(${hx},${-T - nk - 18 * fs}) rotate(${hd}) scale(${fs * sx},${fs})">${back}${P(FC[f])}${EY[ey]()}${MO[mo]()}${chin}${hat}</g>${armOf(arm, S, hold, hr)}`;
+    const up = `${arm2 ? armOf(arm2, S2, hold2, 0) : ''}${k.lit(P(`M-9,${-T - nk - 6} h20 v${nk + 14} h-20Z`))}${P(`M${-sh * 0.95},${-T + 6} C${-be * 1.2},${-T * 0.7} ${-w * 1.12},${-T * 0.25} ${-w},8 L${w},8 C${w * 1.12 + bf},${-T * 0.2} ${w * 1.05 + bf},${-T * 0.7} ${sh * 0.75},${-T + 6} Q0,${-T - 8} ${-sh * 0.95},${-T + 6}Z`)}${cut(`M5,${-T + 2} L-7,${-T + 32} M5,${-T + 2} L19,${-T + 28}`, 3)}${pat}
+<g transform="translate(${hx},${-T - nk - 18 * fs}) rotate(${hd}) scale(${fs * sx},${fs})">${face(o)}</g>${armOf(arm, S, hold, hr)}`;
     const toe = (x, n = 1) => P(`M${x - 10},-13 h20 v3 q12,3 9,10 h-29Z`);
     let dn;
     if (sit) dn = wear === 'skirt' ? P(`M${-w},-40 C${-sk},-34 ${-sk - 24},-8 ${-sk - 18},0 H${sk + 18} C${sk + 22},-10 ${sk},-34 ${w},-40Z`) : P(`M${-w},-42 C${-w - 34},-32 ${-w - 34},-4 ${-w - 20},0 H${w + 34} C${w + 48},-8 ${w + 38},-32 ${w + 14},-34 L${w},-42Z`) + cut(`M${-w},-10 C0,-28 20,-24 ${w + 14},-8`, 3);
