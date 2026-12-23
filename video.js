@@ -8,6 +8,8 @@
 // 만든 뒤에는 MP4만 보면 되므로 다시 볼 때 목소리 합성·3D 그리기가 없음.
 
 const W = 1280, H = 720, FPS = 24, RATE = 48000;
+const PH = 624; // 그림 높이. 그 아래 96px 은 자막 자리(그림을 가리지 않음)
+const BACK = '#14151a';
 const LEAD = 0.8; // 처음 쉼(초)
 const TAIL = 1.6; // 끝 쉼
 const FADE = 0.6; // 처음·끝 어둡게
@@ -244,7 +246,9 @@ export async function makeVideo(o) {
   try { await Promise.all([document.fonts.load(`36px ${FONT_B}`, all), document.fonts.load(`700 36px ${FONT_B}`, all), document.fonts.load(`36px ${FONT_T}`, all)]); } catch (_) { /* 기본 글꼴 */ }
   const weather = makeWeather();
   const figs = [...new Set(L.map((l) => l.fig).filter(Boolean))];
-  const gl = o.scene.record(W, H);
+  const PW = o.wide ? W : Math.round((PH * 16) / 9); // 모래그림은 16:9 그대로, 3D는 옆까지 채움
+  const OX = (W - PW) / 2;
+  const gl = o.scene.record(PW, PH);
   if (!gl) throw new Error('no 3d');
   const base = performance.now();
   // 밤·저녁 덧칠 세기(0~1): 앱의 CSS처럼 1.6초에 걸쳐 바뀜
@@ -272,18 +276,21 @@ export async function makeVideo(o) {
       const pi = li + 1 < L.length && L[li + 1].sand && tt >= plan[li + 1].t0 - 0.9 ? li + 1 : li;
       const pos = (await o.scene.step(base + tt * 1000, pi)) || [];
       g.globalCompositeOperation = 'source-over';
-      g.drawImage(gl, 0, 0, W, H);
+      g.fillStyle = BACK; g.fillRect(0, 0, W, H);
+      g.drawImage(gl, OX, 0, PW, PH);
+      g.save();
+      g.beginPath(); g.rect(OX, 0, PW, PH); g.clip(); // 덧칠·날씨·이름표는 그림 안에만
       // 때: 밤·저녁 덧칠(앱의 CSS와 같은 색, 곱하기). 갑자기 어두워지지 않게 서서히
       for (const kind of ['night', 'dusk']) {
         const goal = l.tod === kind ? 1 : 0;
         tint[kind] += Math.max(-TINT_STEP, Math.min(TINT_STEP, goal - tint[kind]));
         if (tint[kind] <= 0.001) continue;
-        const gr = g.createLinearGradient(0, 0, 0, H);
+        const gr = g.createLinearGradient(0, 0, 0, PH);
         if (kind === 'night') { gr.addColorStop(0, 'rgb(52,66,140)'); gr.addColorStop(1, 'rgb(84,100,168)'); }
         else { gr.addColorStop(0, 'rgba(214,92,44,0.32)'); gr.addColorStop(1, 'rgba(120,52,92,0.26)'); }
         g.globalCompositeOperation = 'multiply';
         g.globalAlpha = tint[kind];
-        g.fillStyle = gr; g.fillRect(0, 0, W, H);
+        g.fillStyle = gr; g.fillRect(0, 0, W, PH);
         g.globalAlpha = 1;
         g.globalCompositeOperation = 'source-over';
       }
@@ -297,8 +304,8 @@ export async function makeVideo(o) {
         g.font = `34px ${FONT_T}`;
         const tw = g.measureText(l.name).width, bw = tw + 36, bh = 52;
         const sc = 1 + amp * 0.08;
-        const cx = Math.max(bw / 2 + 8, Math.min(W - bw / 2 - 8, fp.x * W));
-        const by = Math.max(bh + 12, (1 - fp.top) * H - 12);
+        const cx = Math.max(OX + bw / 2 + 8, Math.min(OX + PW - bw / 2 - 8, OX + fp.x * PW));
+        const by = Math.max(bh + 12, (1 - fp.top) * PH - 12);
         g.save();
         g.translate(cx, by); g.scale(sc, sc);
         g.shadowColor = 'rgba(0,0,0,0.18)'; g.shadowBlur = 10; g.shadowOffsetY = 3;
@@ -312,39 +319,35 @@ export async function makeVideo(o) {
       }
       if (l.title) {
         // 제목 화면
-        g.fillStyle = 'rgba(0,0,0,0.35)'; g.fillRect(0, 0, W, H);
+        g.fillStyle = 'rgba(0,0,0,0.35)'; g.fillRect(0, 0, W, PH);
         g.textAlign = 'center'; g.textBaseline = 'middle';
         g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 16;
         let fs = 84;
         g.font = `${fs}px ${FONT_T}`;
-        while (g.measureText(o.title).width > W - 160 && fs > 40) { fs -= 4; g.font = `${fs}px ${FONT_T}`; }
-        g.fillStyle = '#fffdf8'; g.fillText(o.title, W / 2, H / 2 - 20);
-        if (o.sub) { g.font = `32px ${FONT_T}`; g.fillStyle = 'rgba(255,253,248,0.85)'; g.fillText(o.sub, W / 2, H / 2 + 58); }
+        while (g.measureText(o.title).width > PW - 120 && fs > 40) { fs -= 4; g.font = `${fs}px ${FONT_T}`; }
+        g.fillStyle = '#fffdf8'; g.fillText(o.title, W / 2, PH / 2 - 20);
+        if (o.sub) { g.font = `32px ${FONT_T}`; g.fillStyle = 'rgba(255,253,248,0.85)'; g.fillText(o.sub, W / 2, PH / 2 + 58); }
         g.shadowBlur = 0; g.shadowColor = 'transparent';
-      } else {
-        // 자막: 아래 띠, 이름은 인물 색, 읽는 낱말은 노랗게
-        let fs = 40;
+      }
+      g.restore();
+      if (!l.title) {
+        // 자막: 그림 아래 띠에 두 줄까지. 읽는 낱말은 노랗게, 긴 문장은 읽는 줄을 따라 두 줄씩
+        const fs = 32, lh = 42;
         g.font = `500 ${fs}px ${FONT_B}`;
-        let rows = wrapWords(g, p.words, W - 200);
-        while (rows.length > 3 && fs > 28) { fs -= 3; g.font = `500 ${fs}px ${FONT_B}`; rows = wrapWords(g, p.words, W - 200); }
-        const lh = fs * 1.42, nameH = subName ? 42 : 0;
-        const boxH = rows.length * lh + nameH + 44;
-        const gr = g.createLinearGradient(0, H - boxH - 60, 0, H);
-        gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(0.5, 'rgba(0,0,0,0.3)'); gr.addColorStop(1, 'rgba(0,0,0,0.45)');
-        g.fillStyle = gr; g.fillRect(0, H - boxH - 60, W, boxH + 60);
-        // 글자 뒤 어두운 판: 그림 위에서도 또렷하게
-        const sw = g.measureText(' ').width;
-        const bw = Math.max(...rows.map((row) => row.reduce((a, c, n) => a + c.ww + (n ? sw : 0), 0)), 220) + 64;
-        g.fillStyle = 'rgba(14,10,7,0.78)';
-        rrect(g, (W - bw) / 2, H - boxH - 4, bw, boxH - 10, 20); g.fill();
-        let y = H - boxH + 14;
-        g.textBaseline = 'top'; g.textAlign = 'center';
-        if (subName) { g.font = `36px ${FONT_T}`; g.fillStyle = mixWhite(l.color, 0.42); g.fillText(l.name, W / 2, y); y += nameH; }
+        let rows = wrapWords(g, p.words, W - 120);
         let cw = -1;
         if (speaking) for (let w = 0; w < p.words.length && p.words[w].t <= st; w++) cw = w;
+        const max = subName ? 1 : 2;
+        if (rows.length > max) {
+          const at = speaking ? Math.max(0, rows.findIndex((row) => row.some((c) => c.i === cw))) : st > p.len ? rows.length - 1 : 0;
+          rows = rows.slice(at - (at % max), at - (at % max) + max);
+        }
+        const lines2 = rows.length + (subName ? 1 : 0);
+        let y = PH + (H - PH - lines2 * lh) / 2 + 2;
+        g.textBaseline = 'top'; g.textAlign = 'center';
+        if (subName) { g.font = `28px ${FONT_T}`; g.fillStyle = mixWhite(l.color, 0.42); g.fillText(l.name, W / 2, y); y += lh; }
         g.font = `500 ${fs}px ${FONT_B}`;
         g.textAlign = 'left';
-        g.shadowColor = 'rgba(0,0,0,0.6)'; g.shadowBlur = 6;
         const space = g.measureText(' ').width;
         for (const row of rows) {
           const rw = row.reduce((a, c, n) => a + c.ww + (n ? space : 0), 0);
@@ -356,7 +359,6 @@ export async function makeVideo(o) {
           }
           y += lh;
         }
-        g.shadowBlur = 0; g.shadowColor = 'transparent';
       }
       // 처음·끝 어둡게
       const fade = Math.max(0, 1 - tt / FADE, 1 - (total - tt) / FADE);

@@ -1027,6 +1027,7 @@ function fxTick() {
       r.setStart(w.node, w.a);
       r.setEnd(w.node, w.b);
       HL.add(r);
+      if (theater) followSub(r);
     }
   }
   fxRaf = requestAnimationFrame(fxTick);
@@ -1231,7 +1232,7 @@ async function saveVideo() {
   try {
     const blob = await makeVideo({
       title, sub: authorOf(story) ? `${srcLabel(story.source)} · ${authorOf(story)}` : srcLabel(story.source),
-      lines, synth: (i) => audioFor(i), srcRate: tts.sampleRate, scene: view,
+      lines, synth: (i) => audioFor(i), srcRate: tts.sampleRate, scene: view, wide: view !== sand,
       stars: view !== sand && story.scene?.bg === 'night', reduce: reduceMotion(),
       makeSfx: sfx.enabled ? (get) => createSFX(get) : null,
       makeBgm: (get, len) => createBGM(get, { offline: true, ahead: len }), mood: story.scene?.bg, moodSet: bgmSetOf(story.source),
@@ -1272,6 +1273,15 @@ async function saveVideo() {
 let theater = false;
 let wentFull = false;
 const theaterEl = $('theater');
+// 자막이 두 줄을 넘으면 읽는 낱말이 있는 두 줄로 넘김
+function followSub(range) {
+  const box = $('thSubText');
+  if (!box || box.scrollHeight <= box.clientHeight + 4) return;
+  const lh = parseFloat(getComputedStyle(box).lineHeight) || 1;
+  const y = range.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop;
+  const top = Math.floor((y + lh * 0.3) / (lh * 2)) * lh * 2;
+  if (Math.abs(top - box.scrollTop) > 2) box.scrollTop = top;
+}
 function theaterSub(i) {
   if (!theater || !story) return;
   const sub = $('thSub');
