@@ -268,8 +268,12 @@ body.is-playing .scene::before { animation-play-state: running; }
 .page.cover-page .scene.sand { flex: none; width: min(720px, 100%, calc(max(130px, min(46vh, 100vh - 500px)) * 16 / 9)); max-width: none; height: auto; max-height: none; aspect-ratio: 16 / 9; margin-inline: auto; }
 .page.compact .scene.sand { flex: 0 1 auto; width: min(100%, calc(34vh * 16 / 9)); height: auto; max-width: none; aspect-ratio: 16 / 9; margin-inline: auto; }
 body.spread .page.compact .scene.sand { width: 100%; max-height: none; }
-.theater .scene.sand { aspect-ratio: 16 / 9; max-width: none; }
-.th-stage:has(.scene.sand) { width: min(100%, calc((100dvh - 17rem) * 16 / 9)); }
+@media (orientation: portrait) {
+  .theater .scene.sand { aspect-ratio: 16 / 9; max-width: none; border-radius: 0; }
+  .theater:has(.scene.sand) { padding-left: 0; padding-right: 0; }
+  .th-stage:has(.scene.sand) { width: 100%; }
+  .theater:has(.scene.sand) .th-sub { padding: 0 18px; font-size: clamp(1.4rem, 6vw, 2.6rem); }
+}
 .head-tools { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 12px; }
 .head-tools .voices[open] { flex: 1 0 100%; }
 .art-btn { min-height: 40px; padding: 6px 10px; border: 0; background: none; color: var(--ink-soft); font: inherit; font-size: 0.9rem; text-decoration: underline; text-underline-offset: 4px; }
@@ -335,7 +339,9 @@ body.spread .page.compact .scene.sand { width: 100%; max-height: none; }
 .vid-note { margin: 10px 0 14px; font-size: 0.85rem; color: var(--ink-soft); line-height: 1.5; }
 .vid-cancel { border: 1.5px solid var(--line); background: var(--sheet); border-radius: 999px; padding: 6px 18px; font-family: var(--font-title); font-size: 1rem; cursor: pointer; }
 body.theater-on { overflow: hidden; }
-body.theater-on .transport { z-index: 61; }
+body.theater-on .transport .tbtn[aria-pressed="true"] { color: #2a2f3d; }
+/* 반투명해야 함: 불투명한 재생바가 WebGL 그림을 덮으면 크롬이 그림 위쪽을 지움 */
+body.theater-on .transport { z-index: 61; --sheet: rgba(30, 31, 38, 0.86); --ink: #fffdf8; --ink-soft: #c9c4b8; --line: rgba(255, 253, 248, 0.16); background: var(--sheet); color: var(--ink); }
 .theater {
   position: fixed; inset: 0; z-index: 55; background: #14151a; color: #fffdf8;
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(10px, 3vh, 28px);
@@ -353,6 +359,25 @@ body.theater-on .transport { z-index: 61; }
   font-size: clamp(1.2rem, 3.2vw, 2.3rem); line-height: 1.5;
 }
 .th-sub b { display: block; font-family: var(--font-title); font-weight: 400; font-size: 0.7em; color: color-mix(in srgb, var(--c) 60%, white); }
+/* 가로 화면: 그림을 화면 가득, 글자는 그림 아래쪽에 겹침. 재생바는 듣는 동안 잠시 뒤 숨음(th-idle) */
+.theater-on .transport { transition: transform 0.3s ease, opacity 0.3s ease; }
+.theater-on.th-idle .transport { transform: translateY(100%); opacity: 0; pointer-events: none; }
+.theater-exit { transition: opacity 0.3s ease; }
+.theater-on.th-idle .theater-exit { opacity: 0; pointer-events: none; }
+.theater-on.th-idle .theater { cursor: none; }
+@media (orientation: landscape) {
+  .theater { padding: 0; }
+  .th-stage, .th-stage:has(.scene.sand) { width: 100%; height: 100%; display: grid; place-items: center; }
+  .theater .scene { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; box-shadow: none; }
+  .theater .scene.sand { width: min(100vw, calc(100vh * 16 / 9)); width: min(100vw, calc(100dvh * 16 / 9)); height: auto; aspect-ratio: 16 / 9; }
+  .th-sub {
+    position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; max-width: none; min-height: 0; pointer-events: none; box-sizing: border-box;
+    padding: 3.2em max(6vw, 24px) calc(92px + env(safe-area-inset-bottom, 0px)); background: linear-gradient(transparent, rgba(0, 0, 0, 0.5) 45%, rgba(0, 0, 0, 0.78));
+    font-size: clamp(1.15rem, min(3vw, 5.6vh), 2.3rem); text-shadow: 0 2px 6px rgba(0, 0, 0, 0.75); transition: padding-bottom 0.3s ease; word-break: keep-all;
+  }
+  .theater-on.th-idle .th-sub { padding-bottom: calc(max(12px, 2.5vh) + env(safe-area-inset-bottom, 0px)); }
+  .theater .scene .item { bottom: 22%; }
+}
 /* 세로 화면: 그림을 세로로 길게(배경은 가운데를 잘라 씀) */
 @media (orientation: portrait) {
   .theater { padding-top: calc(62px + env(safe-area-inset-top, 0px)); padding-bottom: calc(108px + env(safe-area-inset-bottom, 0px)); }
@@ -362,7 +387,7 @@ body.theater-on .transport { z-index: 61; }
   .theater .scene .say { font-size: clamp(0.9rem, 3.8vw, 1.6rem); }
 }
 .theater-exit {
-  position: absolute; top: calc(10px + env(safe-area-inset-top, 0px)); right: 14px; width: 44px; height: 44px; padding: 0; display: grid; place-items: center; border-radius: 50%;
+  position: absolute; z-index: 3; top: calc(10px + env(safe-area-inset-top, 0px)); right: 14px; width: 44px; height: 44px; padding: 0; display: grid; place-items: center; border-radius: 50%;
   border: 1.5px solid rgba(255, 253, 248, 0.4); background: rgba(255, 253, 248, 0.08); color: #fffdf8; font-size: 1.1rem;
 }
 
