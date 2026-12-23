@@ -1,2 +1,4 @@
 // 모래그림 장면이 있는 이야기 id(장면 파일: sand/<id>.js)
-export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr-red-bean-grandma', 'kr-tiger-persimmon']);
+export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr-red-bean-grandma', 'kr-tiger-persimmon',
+  'kr-magic-millstone', 'kr2-snail-bride', 'kr2-gyeonwoo-jiknyeo', 'kr2-dog-cat-bead', 'kr2-teacher-honey', 'kr2-millet-groom', 'kr2-banjjogi', 'kr2-five-friends', 'kr2-jaringobi', 'kr2-story-pouch', 'kr2-clever-rabbit', 'kr2-anchovy-dream', 'kr2-short-pants', 'kr3-three-year-hill', 'kr3-stone-trial', 'kr3-crooked-grandma', 'kr3-grateful-tiger', 'kr3-mole-groom', 'kr3-winter-berry', 'kr3-toad-groom', 'kr3-ant-waist', 'kr3-tree-boy', 'kr3-fire-dogs', 'kr3-nail-rat',
+]);
