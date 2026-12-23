@@ -2491,8 +2491,11 @@ const cover = $('cover');
 function fillCard(card, label, s) {
   const art = card.querySelector('.pc-art');
   const sc = s.scene || { bg: 'field', items: [s.emoji || '📖'] };
-  art.style.setProperty('--art', `url("${artOf(sc, s.id)}")`);
-  art.replaceChildren(...sc.items.slice(0, 2).map(emojiImg));
+  // 모래그림이 있으면 그 이야기의 대표 장면(미리 만들어 둔 작은 그림)
+  const sandy = artPick === 'sand' && !s.user && sand.drawn(s.id);
+  art.classList.toggle('sandy', sandy);
+  art.style.setProperty('--art', `url("${sandy ? `sand/thumb/${s.id}.webp` : artOf(sc, s.id)}")`);
+  art.replaceChildren(...(sandy ? [] : sc.items.slice(0, 2).map(emojiImg)));
   card.querySelector('.pc-label').textContent = label;
   card.querySelector('.pc-title').textContent = s.title;
   card.querySelector('.pc-meta').textContent = `${srcLabel(s.source)}, ${t('minutes', minutesOf(s))}`;
