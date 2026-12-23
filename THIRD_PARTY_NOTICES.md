@@ -9,6 +9,9 @@
 | ONNX Runtime Web 1.22.0 | npm 패키지 `dist/`의 파일 3개를 수정 없이 씀. jsDelivr(`onnxruntime-web@1.22.0`, 버전 고정)에서 먼저 받고, 실패하면 같은 사이트 `vendor/ort/` 사본을 씀(두 곳 파일 동일) | Copyright (c) Microsoft Corporation | MIT → [`licenses/onnxruntime-MIT.txt`](licenses/onnxruntime-MIT.txt) |
 | 글꼴 Jua | Fontsource `@fontsource/jua` 5.3.0의 woff2를 `vendor/fonts/`에 포함 | Copyright 2018 The BM JUA Project Authors | SIL OFL 1.1 → [`licenses/Jua-OFL.txt`](licenses/Jua-OFL.txt) |
 | 글꼴 Noto Sans KR (400, 500) | Fontsource `@fontsource/noto-sans-kr` 5.3.0의 woff2를 `vendor/fonts/`에 포함 | Google Inc. | SIL OFL 1.1 → [`licenses/NotoSansKR-OFL.txt`](licenses/NotoSansKR-OFL.txt) |
+| three.js 0.187.0 | 3D 장면. jsDelivr에서 먼저 받고, 실패하면 `vendor/three/` 사본을 씀 | three.js authors | MIT → [`vendor/three/LICENSE`](vendor/three/LICENSE) |
+| mp4-muxer 5.2.1 | 영상(MP4) 저장. `vendor/mp4-muxer/`에 포함 | 라이선스 원문에 적힌 저작권자 | MIT → [`vendor/mp4-muxer/LICENSE`](vendor/mp4-muxer/LICENSE) |
+| Fluent Emoji (3D) | 인물 그림. `art/emoji/`에 포함(webp 변환본, 일부 덧그림) | Microsoft, LobeHub | MIT → [`art/emoji/LICENSE.md`](art/emoji/LICENSE.md) |
 | 이야기 원전 (탈무드, 이솝우화, 한국 전래동화, 영국 민담, 그림 형제, 안데르센, 페로, 세계 민담, 고사성어) | 줄거리만 참고, 문장은 모두 자체 각색. 시중 번역본·그림책·애니메이션(디즈니 등)의 문장·이름·설정은 쓰지 않음 | 원전은 퍼블릭 도메인 | — |
 
 ## Supertonic 3 모델 사용 조건 (Open RAIL-M 요약)

@@ -86,7 +86,7 @@ ES module과 fetch를 쓰므로 file://로 열면 동작하지 않습니다. Git
 - 글꼴: Jua와 Noto Sans KR(400, 500)의 woff2를 `vendor/fonts/`에 넣었습니다(Fontsource 5.3.0, 약 5MB). 한글은 유니코드 범위별로 나뉘어 있어 화면에 나온 글자가 든 파일만 받습니다(Google Fonts 의존 없음).
 - 외부로 나가는 요청은 모델 파일(huggingface.co)뿐입니다.
 - 라이선스: 모델은 BigScience Open RAIL-M(원문 `licenses/OpenRAIL-M.txt`), 예제 코드는 MIT입니다. 제3자 고지는 `THIRD_PARTY_NOTICES.md`, 사용 제한을 담은 이용약관 초안은 `TERMS_DRAFT.md`에 있습니다.
-- edge-lab 저장소에는 AGPL-3.0 태그가 붙어 있습니다. 모델 파일은 원래 Open RAIL-M이라 AGPL로 바꿀 수 없으므로, 태그를 고치고 `tts/` 폴더에 Open RAIL-M 원문을 함께 두는 것을 권장합니다(라이선스 4b: 받는 사람에게 사본 제공).
+- edge-lab 모델 저장소는 폴더마다 라이선스가 다르다고 표시합니다. 음성 모델(`tts/`, `tts-int8/`)은 OpenRAIL-M입니다.
 - GitHub Pages는 파일당 100MB 제한이 있습니다. 자체 호스팅(`assets/`)을 쓸 때만 해당합니다.
 
 ## 8비트 모델 (휴대폰·태블릿용)
