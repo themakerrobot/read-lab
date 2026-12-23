@@ -46,6 +46,11 @@ for (const id of SAND) {
       kit.spots(d);
       if (/<[a-z][^<>]*<!--n:/i.test(d)) fail(id, `장면 ${k + 1}: N() 이 태그 속성 안에 있음`);
       if (/undefined|NaN/.test(d)) fail(id, `장면 ${k + 1}-${step + 1}: 빠진 값`);
+      // 속성이 겹치거나 깨지면 그림이 통째로 비어 나옴
+      for (const [tag, attrs] of d.matchAll(/<[a-z]+ ([^<>]*)>/gi)) {
+        const names = [...attrs.matchAll(/([\w:-]+)="[^"]*"/g)].map((x) => x[1]);
+        if (attrs.replace(/[\w:-]+="[^"]*"/g, '').replace('/', '').trim() || new Set(names).size !== names.length) { fail(id, `장면 ${k + 1}-${step + 1}: 깨진 태그 ${tag.slice(0, 80)}`); break; }
+      }
       const stack = [];
       for (const [, close, tag, self] of d.matchAll(/<(\/?)([a-z]+)[^>]*?(\/?)>/gi)) {
         if (close) { if (stack.pop() !== tag) { fail(id, `장면 ${k + 1}-${step + 1}: </${tag}> 짝이 안 맞음`); break; } } else if (!self) stack.push(tag);
