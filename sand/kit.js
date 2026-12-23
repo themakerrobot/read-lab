@@ -16,7 +16,7 @@ export function createKit() {
   const when = (a, inner, b = 99) => (at.step >= a && at.step < b ? inner : ''); // 단계 a 부터 b 전까지만
   // 이름 말풍선 자리. 그림 글 안에 표를 남겨, 이 단계에 실제로 그려진 자리만 쓰임(when 안의 다른 단계 것은 빠짐)
   const N = (name, x, y) => { at.names[name] = [x / 1200, y / 675]; return `<!--n:${name}|${x}|${y}-->`; };
-  const spots = (svg) => { for (const m of svg.matchAll(/<!--n:([^|]*)\|([^|]*)\|([^|]*?)-->/g)) at.names[m[1]] = [m[2] / 1200, m[3] / 675]; return at.names; };
+  const spots = (svg) => { at.names = {}; for (const m of svg.matchAll(/<!--n:([^|]*)\|([^|]*)\|([^|]*?)-->/g)) at.names[m[1]] = [m[2] / 1200, m[3] / 675]; return at.names; };
   const G=(x,y,inner,s=1,flip=1,rot=0)=>`<g transform="translate(${x},${y}) rotate(${rot}) scale(${s*flip},${s})">${inner}</g>`;
   const P=(d,x='')=>`<path d="${d}" ${x}/>`;
   const limb=(pts,w)=>P('M'+pts[0]+(pts.length===3?' Q'+pts[1]+' '+pts[2]:' L'+pts[1]),`fill="none" stroke="${K}" stroke-width="${w}"`);
