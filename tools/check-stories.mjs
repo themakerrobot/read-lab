@@ -42,6 +42,8 @@ for (const s of list) {
     if (!(c.speed >= 0.85 && c.speed <= 1.25)) E(`${n} speed 범위`);
     if (c.age !== undefined && !['child', 'normal', 'adult', 'old'].includes(c.age)) E(`${n} age 잘못됨: ${c.age}`);
     if (/\s/.test(n) || [...n].length > 6) E(`인물 이름: ${n}`);
+    if (c.e !== undefined && typeof c.e !== 'string') E(`${n} e 잘못됨`);
+    if (c.e && !existsSync(`art/emoji/${emojiFile(c.e)}.webp`)) noArt.add(c.e);
   }
   const lines = s.lines || [];
   // 시(poem: true): 원문 그대로라 줄 수·문장부호·길이 규칙은 적용하지 않음. 빈 줄('')은 연 구분.

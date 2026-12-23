@@ -794,7 +794,7 @@ export default [
     ],
     cast: {
       해설: { voice: 'F2', speed: 0.95 },
-      문지기: { voice: 'M3', speed: 1.0 },
+      문지기: { voice: 'M3', speed: 1.0, e: '🦉' },
       버섯: { voice: 'F4', speed: 1.1 },
       달팽이: { voice: 'F3', speed: 0.9 },
     },

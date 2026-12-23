@@ -389,9 +389,9 @@ export default [
     ],
     cast: {
       해설: { voice: 'F2', speed: 0.95 },
-      회색이: { voice: 'M2', speed: 1.15, age: 'child' },
+      회색이: { voice: 'M2', speed: 1.15, age: 'child', e: '🐣' },
       엄마: { voice: 'F3', speed: 1.0 },
-      친구: { voice: 'F4', speed: 1.1, age: 'child' },
+      친구: { voice: 'F4', speed: 1.1, age: 'child', e: '' },
     },
     lines: [
       ['회색이', '엄마, 나는 왜 이렇게 못생긴 회색이에요?'],
@@ -548,7 +548,7 @@ export default [
     ],
     cast: {
       해설: { voice: 'F2', speed: 0.95 },
-      수채: { voice: 'F4', speed: 1.1, age: 'child' },
+      수채: { voice: 'F4', speed: 1.1, age: 'child', e: '' },
       송사리: { voice: 'M2', speed: 1.15 },
       할머니잠자리: { voice: 'F5', speed: 0.9, age: 'old' },
     },
@@ -654,7 +654,7 @@ export default [
     ],
     cast: {
       해설: { voice: 'F2', speed: 0.95 },
-      장수: { voice: 'M3', speed: 1.0 },
+      장수: { voice: 'M3', speed: 1.0, e: '🪲' },
       사슴벌레: { voice: 'M5', speed: 1.05 },
       나방: { voice: 'F1', speed: 1.25 },
     },
@@ -707,7 +707,7 @@ export default [
     ],
     cast: {
       해설: { voice: 'F2', speed: 0.95 },
-      장미: { voice: 'F5', speed: 0.95 },
+      장미: { voice: 'F5', speed: 0.95, e: '🌹' },
       무당벌레: { voice: 'F4', speed: 1.15 },
       개미: { voice: 'M3', speed: 1.1 },
       애벌레: { voice: 'M2', speed: 1.15, age: 'child' },
