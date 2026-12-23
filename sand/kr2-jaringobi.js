@@ -1,15 +1,21 @@
 // 자린고비
+// 자린고비 — 비쩍 마르고 껑충함, 코가 길고 뾰족, 옆구리에 기운 자국, 낡은 갓
+// 막내아들 — 동그란 들창코, 머리가 큼 / 이웃 — 배가 나오고 볼이 둥글둥글
 import animals from './kit-animals.js';
 import korea from './kit-korea.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, limb, cut, pine, house, jar, grass, hills, ground, moon, star, room, bowl } = k;
   const an = animals(k), q = korea(k);
+  // 얼굴 옆모습(d)과 머리 크기, 몸 비율을 바꿔 인물마다 다르게
+  const mk = (d, { head = 1, sx = 1, sy = 1 } = {}) => (s) => `<g transform="scale(${sx},${sy})">${s.replaceAll('M-21,-3 C-22,-21 -7,-26 5,-24 C17,-22 21,-13 20,-6 L25,2 C26,5 22,6 20,6 C22,9 19,10 20,12 C20,18 13,21 4,21 C-12,21 -21,11 -21,-3Z', d).replace(/translate\(2,-222\) scale\(([\d.]+)\)/g, (_, n) => `translate(2,-222) scale(${n * head})`)}</g>`;
   // 기운 자국이 있는 두루마기
   const patch = cut('M-28,-134 h20 v20 h-20Z M-28,-124 h20 M-18,-134 v20', 2.4);
-  const jarin = (o) => q.folk({ body: 'coat', hat: 'gat', beard: 'short', extra: patch, ...o });
-  const son = (o) => q.boy({ hat: 'braid', body: 'pants', ...o });
+  const thin = mk('M-19,-4 C-20,-22 -6,-27 5,-25 C14,-23 18,-14 17,-8 L40,7 C41,11 30,11 19,10 C21,12 18,14 19,17 C17,27 8,28 0,24 C-12,20 -19,11 -19,-4Z', { sx: 0.88, sy: 1.05 });
+  const jarin = (o) => thin(q.folk({ body: 'coat', hat: 'gat', beard: 'short', extra: patch, ...o }));
+  const pug = mk('M-23,0 C-25,-22 -6,-30 7,-27 C21,-24 24,-10 21,-4 C27,-6 29,1 23,4 C25,8 22,10 22,13 C20,22 10,24 2,23 C-14,22 -22,14 -23,0Z', { head: 1.15 }), tub = mk('M-24,0 C-25,-20 -8,-26 5,-24 C18,-22 22,-12 21,-7 C28,-8 32,0 27,5 C34,12 28,26 10,27 C-12,28 -25,16 -24,0Z', { sx: 1.18, sy: 0.95 });
+  const son = (o) => pug(q.boy({ hat: 'braid', body: 'pants', ...o }));
   const bro = (o) => q.boy({ hat: 'chorip', body: 'pants', ...o });
-  const near = (o) => q.folk({ hat: 'band', body: 'pants', ...o });
+  const near = (o) => tub(q.folk({ hat: 'band', body: 'pants', ...o }));
   const aunt = (o) => q.wife({ hat: 'towel', ...o });
   // 새끼줄에 매달린 굴비
   const gulbi = (y0, y) => `${limb([[0, y0], [0, y - 90]], 5)}${G(0, y, an.fish(), 1.1, 1, -90)}${cut(`M-30,${y - 40} H30 M-24,${y - 52} H24`, 4)}`;
@@ -24,9 +30,9 @@ export default (k) => {
   return [
     { ko: [0, 1], en: [0, 1], sky: 'day', light: [0.55, 0.3], draw: () => `<circle cx="640" cy="110" r="54" fill="#fff"/>${hills(0.13, 0.25)}${pine(1130, 560, 1.7, 0.45)}${ground()}${G(220, 574, house(), 1.15)}${G(610, 582, jarin({ arm: [[12, -176], [38, -176], [44, -206]], hd: -6 }), 1.4)}${G(674, 288, q.coin({ r: 17 }), 1)}${N('자린고비', 612, 190)}
 ${G(900, 582, near({ arm: [[12, -176], [32, -200], [24, -216]], lean: 6 }), 1.05, -1)}${G(1020, 582, aunt({ arm: [[12, -178], [44, -190], [74, -196]] }), 1, -1)}` },
-    { ko: [2, 3, 4], en: [2, 3, 4], sky: 'day', light: [0.5, 0.6], draw: () => inRoom(`${G(610, 0, A(gulbi(150, 280), { o: [0, 150], r: [-5, 5] }), 1)}
-${G(330, 578, jarin({ sit: true, hd: -14, arm: when(1, '1') ? [[12, -176], [50, -190], [86, -214]] : [[12, -176], [34, -146], [52, -128]] }), 1.25)}${N('자린고비', 330, 270)}${G(600, 578, q.meal(), 1.35)}
-${G(800, 578, son({ sit: true, hd: -22, mood: 'talk', arm: [[12, -176], [46, -170], [70, -186]] }), 1.35, -1)}${N('아들', 800, 384)}${G(980, 578, bro({ sit: true, hd: -20 }), 1.45, -1)}`) },
+    { ko: [2, 3, 4], en: [2, 3, 4], sky: 'day', light: [0.5, 0.45], draw: () => `${P('M-40,-20 H1240 V52 H-40Z', `fill="${K}"`)}${cut('M-20,34 H1220', 4)}${G(620, 0, A(`${limb([[0, 40], [0, 90]], 9)}${G(0, 268, an.fish({ open: true }), 2.3, 1, -90)}${cut('M-66,130 H66 M-60,152 H60', 7)}`, { o: [0, 40], r: [-4, 4] }), 1)}${ground('M-40,590 H1240 V715 H-40Z')}
+${when(1, `<g fill="none" stroke="${K}" stroke-width="5" stroke-dasharray="14 12" opacity=".8">${P('M330,400 L520,300')}${when(2, P('M850,440 L710,310 M1010,440 L720,270'))}</g>`)}${G(260, 588, jarin({ sit: true, hd: -18, arm: when(1, '1') ? [[12, -176], [50, -190], [86, -214]] : [[12, -176], [34, -146], [52, -128]] }), 1.12)}${N('자린고비', 250, 300)}${G(610, 588, q.meal(), 0.9)}
+${G(880, 588, son({ sit: true, hd: -26, mood: 'talk', arm: [[12, -176], [46, -170], [70, -186]] }), 1.15, -1)}${N('아들', 880, 412)}${G(1040, 588, bro({ sit: true, hd: -24 }), 1.25, -1)}` },
     { ko: [5, 6, 7], en: [5, 6, 7], sky: 'day', light: [0.6, 0.45], draw: () => inRoom(`${G(880, 0, A(gulbi(150, 290), { o: [0, 150], r: [-5, 5] }), 1.15)}
 ${G(610, 580, son({ hd: -24, mood: when(2, '1') ? 'happy' : 'smile', arm: [[12, -176], [40, -190], [64, -210]] }), 2)}${N('아들', 625, 262)}${when(0, P('M700,330 L812,300 M690,362 L806,346', `fill="none" stroke="${K}" stroke-width="6" stroke-dasharray="16 14"`), 1)}
 ${when(1, `${G(300, 580, A(jarin({ mood: 'angry', lean: 8, arm: [[12, -176], [60, -190], [106, -186]], arm2: [[-14, -176], [-46, -150], [-20, -116]] }), { r: [-2, 3] }), 1.2)}${N('자린고비', 330, 240)}`)}${when(2, G(1000, 580, bro({ mood: 'happy', arm: [[12, -176], [36, -150], [16, -128]] }), 1.7, -1))}`) },

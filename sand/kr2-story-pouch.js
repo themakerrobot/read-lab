@@ -1,12 +1,18 @@
 // 이야기 주머니
+// 도령 — 볼이 통통하고 배가 나온 욕심꾸러기, 자라도 그대로 통통함
+// 머슴 — 키가 껑충하고 턱이 길며 매부리코, 머리띠와 줄무늬 조끼
+// 이야기 — 꼬리 달린 하얀 김, 꼬마이야기는 작음
 import animals from './kit-animals.js';
 import korea from './kit-korea.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, limb, cut, pine, house, grass, hills, ground, moon, star, room, lamp, granny } = k;
   const an = animals(k), q = korea(k);
-  const kid = (o) => q.boy({ hat: 'bokgeon', ...o }); // 어린 도령
-  const groom = (o) => q.groom(o); // 장가가는 도령
-  const mus = (o) => q.folk({ hat: 'band', body: 'pants', vest: true, ...o }); // 머슴
+  // 얼굴 옆모습(d)과 머리 크기, 몸 비율을 바꿔 인물마다 다르게
+  const mk = (d, { head = 1, sx = 1, sy = 1 } = {}) => (s) => `<g transform="scale(${sx},${sy})">${s.replaceAll('M-21,-3 C-22,-21 -7,-26 5,-24 C17,-22 21,-13 20,-6 L25,2 C26,5 22,6 20,6 C22,9 19,10 20,12 C20,18 13,21 4,21 C-12,21 -21,11 -21,-3Z', d).replace(/translate\(2,-222\) scale\(([\d.]+)\)/g, (_, n) => `translate(2,-222) scale(${n * head})`)}</g>`;
+  const chub = mk('M-24,0 C-25,-20 -8,-26 5,-24 C18,-22 22,-12 21,-7 C28,-8 32,0 27,5 C34,12 28,26 10,27 C-12,28 -25,16 -24,0Z', { sx: 1.16, sy: 0.97 }), lank = mk('M-20,-6 C-21,-22 -6,-26 5,-24 C17,-22 20,-14 19,-8 L28,-1 C29,4 22,5 19,5 C21,8 19,9 20,11 C31,13 31,27 18,29 C4,31 -18,18 -20,-6Z', { sx: 0.9, sy: 1.08 });
+  const kid = (o) => chub(q.boy({ hat: 'bokgeon', ...o })); // 어린 도령
+  const groom = (o) => chub(q.groom(o)); // 장가가는 도령
+  const mus = (o) => lank(q.folk({ hat: 'band', body: 'pants', vest: true, ...o })); // 머슴
   // 이야기 도깨비불: 꼬리 달린 하얀 김에 눈과 입
   const sp = ({ cross = false } = {}) => A(`<g>${P('M-40,-8 C-46,-52 -14,-62 4,-58 C2,-74 16,-82 26,-74 C16,-72 16,-62 20,-54 C44,-46 48,-16 36,6 C24,28 0,26 -14,44 C-30,64 -56,54 -74,74 C-78,40 -52,46 -44,26 C-40,14 -38,6 -40,-8Z', `fill="${L}" stroke="${K}" stroke-width="7"`)}<g fill="${K}"><ellipse cx="-8" cy="-22" rx="6.5" ry="9"/><ellipse cx="20" cy="-22" rx="6.5" ry="9"/>${P(cross ? 'M-6,4 Q8,-10 22,4 L18,8 Q8,0 -2,8Z' : 'M-10,-4 Q6,6 24,-4 Q18,18 6,17 Q-6,16 -10,-4Z')}</g>${cross ? P('M-20,-40 L-2,-33 M34,-40 L16,-33', `fill="none" stroke="${K}" stroke-width="6"`) : ''}</g>`, { t: [[0, 0], [6, -12]] });
   // 불룩한 주머니: 안에서 이야기들이 내다봄

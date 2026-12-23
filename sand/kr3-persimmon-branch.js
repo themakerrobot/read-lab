@@ -1,12 +1,20 @@
 // 오성의 감나무. ko·en: 단계마다 시작하는 본문 줄 번호
+// 오성 — 짱구머리 개구쟁이, 앞머리 잔머리 세 가닥이 뻗침, 앞니 하나가 빠짐, 큼직한 짚신, 무릎 기운 바지
+// 대감 — 옆으로 퍼진 몸집에 짧은 목, 주먹코, 여덟 팔 자 콧수염, 처진 흰 눈썹
+// 하인 — 하나는 껑충하고 턱이 길고, 하나는 작고 배가 나옴
 import korea from './kit-korea.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, limb, cut, hills, ground, star, moon, cloud, grass, lamp } = k;
   const q = korea(k);
-  const oh = (o) => q.boy({ hat: 'braid', ...o });
-  const lord = (o) => q.folk({ body: 'coat', hat: 'jeongja', beard: 'white', old: true, wide: 40, arm: [[12, -176], [40, -156], [58, -146]], ...o });
-  const servant = (o) => q.folk({ hat: 'towel', ...o });
   const line = (d, w = 6, c = K) => P(d, `fill="none" stroke="${c}" stroke-width="${w}"`);
+  // 얼굴 덧그림을 고개·몸 기울기에 맞춰 얹음
+  const wear = (p, face) => { const f = p.body === 'skirt', dy = p.sit ? (f ? 62 : 66) : p.kneel ? 50 : 0, s = `<g transform="${p.bow ? 'translate(-34,-46) rotate(66) translate(0,96)' : `translate(0,${dy}) rotate(${p.lean || 0},0,${f ? -142 : -96})`} translate(2,-222) scale(${p.kid ? 1.62 : 1.2}) rotate(${p.bow ? -30 : p.hd || 0})">${face}</g>`; return `<g>${q.folk(p)}${p.kid ? `<g transform="scale(.66)">${s}</g>` : s}</g>`; };
+  const oface = `<g fill="${K}">${P('M-4,-22 L2,-40 L8,-24 L18,-36 L18,-18 L30,-24 L20,-10Z')}<ellipse cx="-12" cy="4" rx="6" ry="8" stroke="${L}" stroke-width="2"/>${P('M-24,-8 C-30,-28 -10,-34 2,-26Z')}</g>${P('M9,9 L22,7 Q22,18 13,17Z', `fill="${L}"`)}${P('M15,8 h4 v5 h-4Z', `fill="${K}"`)}`;
+  const oh = (o = {}) => `<g transform="scale(1.06,.98)">${wear({ kid: true, body: 'pants', hat: 'braid', braid: 140, arm: [[12, -176], [38, -156], [58, -148]], ...o, extra: o.sit || o.kneel ? '' : `${cut('M10,-60 h20 v20 h-20Z M14,-64 v8 M26,-64 v8 M14,-44 v8 M26,-44 v8', 3)}<g fill="${K}" stroke="${L}" stroke-width="3">${o.walk ? '' : P('M-42,0 C-46,-20 -20,-24 -2,-8 V2 H-42Z M4,0 C0,-20 30,-24 50,-8 V2 H4Z')}</g>` }, oface)}</g>`;
+  const lface = `<g fill="${K}">${P('M16,-8 C32,-12 38,6 26,10 L16,8Z')}<ellipse cx="-2" cy="16" rx="25" ry="13"/></g>${P('M-6,16 C6,8 20,12 28,18 C24,40 14,50 4,48 C-6,44 -12,30 -6,16Z', `fill="${L}" stroke="${K}" stroke-width="2.4"`)}${line('M6,24 V40 M14,24 V42', 2.2)}${line('M18,10 C26,12 30,18 30,28 M12,10 C4,12 0,18 0,26', 4.6)}${line('M0,-14 Q10,-18 20,-8', 5, L)}`;
+  const lord = (o = {}) => `<g transform="scale(1.14,.93)">${wear({ body: 'coat', hat: 'jeongja', beard: null, old: true, fat: 1.35, wide: 40, arm: [[12, -176], [40, -156], [58, -146]], ...o }, lface)}</g>`;
+  const tface = `<g fill="${K}">${P('M-4,14 C4,20 10,38 20,36 C28,32 24,18 20,8Z')}</g>`;
+  const servant = (o = {}) => o.hat === 'band' ? `<g transform="scale(1.26,.8)">${q.folk({ fat: 1.2, ...o })}</g>` : `<g transform="scale(.88,1.1)">${wear({ hat: 'towel', ...o }, tface)}</g>`;
   const sun = (x, y, r) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff"/>`;
   const gam = (x, y, s = 1) => G(x, y, `<ellipse rx="17" ry="15" fill="${RED}"/><g fill="${K}">${P('M-9,-13 L0,-7 L9,-13 L3,-20 H-3Z')}</g>`, s);
   const basket = (full = true) => `${full ? gam(-26, -46) + gam(0, -52) + gam(26, -46) + gam(-12, -64) + gam(14, -64) : ''}<g fill="${K}" stroke="${L}" stroke-width="2.5">${P('M-52,-42 H52 L38,0 H-38Z')}</g>${cut('M-46,-28 H46 M-42,-14 H42', 2.5)}`;
