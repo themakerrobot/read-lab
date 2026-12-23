@@ -36,6 +36,9 @@ const REPEAT_KEY = 'story-player:repeat';
 const PLAYLIST_KEY = 'story-player:playlist'; // 지금 고른 목록의 이야기 id(옛 형식. 목록을 여러 개 두기 전부터 쓰던 키라 계속 함께 적음)
 const LISTS_KEY = 'story-player:lists'; // 저장한 목록들: { cur, lists: [{ id, name, ids }] }
 const DONE_KEY = 'story-player:done'; // 끝까지 들은 이야기 id
+const FAV_KEY = 'story-player:fav'; // 즐겨찾기 이야기 id(연재는 화마다)
+const RECENT_KEY = 'story-player:recent'; // 최근에 들은 이야기 id(새것부터 60편)
+const VIEW_KEY = 'story-player:view'; // 목록 보기: { view, sort }
 const FILTER_KEY = 'story-player:filter';
 const LAST_KEY = 'story-player:last'; // 이어 읽기: { id, idx }
 const AGE_KEY = 'story-player:age'; // 'kid' | 'teen'
@@ -91,7 +94,8 @@ const UI = {
     coverLang: 'English',
     close: '닫기', playlist: '재생목록', plPlay: '재생', plClear: '비우기', lists: '내 목록', listsBtn: '관리', listPick: '재생할 목록 고르기', listNew: '새 목록 이름', listMake: '만들기', listMain: '기본 목록', listName: '목록 이름', listRename: '이름 바꾸기', listCopy: '복사', listDel: '지우기', listMix: '순서 섞기',
     listSum: (n, m) => (n ? `${n}편, 약 ${m >= 60 ? `${Math.floor(m / 60)}시간${m % 60 ? ` ${m % 60}분` : ''}` : `${m}분`}` : '아직 비어 있어요'), listDelAsk: (n) => `‘${n}’ 목록을 지울까요?`, listCopyName: (n) => `${n} 복사`, listMode: (l, a) => `${a} · ${l}`,
-    listNote: '이 브라우저에 저장돼요. 다른 기기로 옮기거나 보관하려면 파일로 저장하세요.', listSave: '파일로 저장', listLoad: '파일 불러오기', listLoaded: (n) => `목록 ${n}개를 불러왔어요.`, listBad: '목록 파일이 아니에요.', addMany: (n) => `${n}편을 모두 담을까요?`, heard: '들음', unheard: '안 들은 이야기만', allHeard: '이 모음은 모두 들었어요.',
+    listNote: '이 브라우저에 저장돼요. 다른 기기로 옮기거나 보관하려면 파일로 저장하세요.', listSave: '파일로 저장', listLoad: '파일 불러오기', listLoaded: (n) => `목록 ${n}개를 불러왔어요.`, listBad: '목록 파일이 아니에요.', addMany: (n) => `${n}편을 모두 담을까요?`, heard: '들음', viewPick: '골라 보기', vAll: '모두 보기', vFav: '즐겨찾기', vRecent: '최근 들은 것', vNew: '안 들은 것', vDone: '들은 것', sortPick: '순서', sBase: '모음 순서', sTitle: '가나다순', sShort: '짧은 것부터', sLong: '긴 것부터', fav: '즐겨찾기',
+    vNone: { fav: '이야기 표지에서 ♡를 누르면 여기에 모여요.', recent: '아직 들은 이야기가 없어요.', new: '모두 들었어요!', done: '끝까지 들은 이야기가 아직 없어요.' },
     plEmpty: '＋를 누르면 재생목록에 담겨요', plAddShown: '모두 담기',
     voices: '목소리 바꾸기', pgPrev: '앞 쪽', pgNext: '다음 쪽', repeat: '반복', rOff: '반복 안 함', rOne: '이 이야기만 계속',
     rList: '재생목록을 계속', quality: '목소리 품질', qFast: '빠르게', qMid: '보통', qGood: '좋게',
@@ -121,7 +125,8 @@ const UI = {
     coverLang: '한국어',
     close: 'Close', playlist: 'Playlist', plPlay: 'Play', plClear: 'Clear', lists: 'My lists', listsBtn: 'Manage', listPick: 'Choose a playlist', listNew: 'New list name', listMake: 'Create', listMain: 'My list', listName: 'List name', listRename: 'Rename', listCopy: 'Copy', listDel: 'Delete', listMix: 'Shuffle',
     listSum: (n, m) => (n ? `${n} ${n === 1 ? 'story' : 'stories'}, about ${m >= 60 ? `${Math.floor(m / 60)} h${m % 60 ? ` ${m % 60} min` : ''}` : `${m} min`}` : 'Nothing here yet'), listDelAsk: (n) => `Delete the list “${n}”?`, listCopyName: (n) => `${n} copy`, listMode: (l, a) => `${a} · ${l}`,
-    listNote: 'Saved in this browser. Save to a file to keep a copy or move it to another device.', listSave: 'Save to a file', listLoad: 'Load a file', listLoaded: (n) => `Loaded ${n} list(s).`, listBad: 'This is not a list file.', addMany: (n) => `Add all ${n} stories?`, heard: 'Heard', unheard: 'Not heard yet', allHeard: 'You have heard them all.',
+    listNote: 'Saved in this browser. Save to a file to keep a copy or move it to another device.', listSave: 'Save to a file', listLoad: 'Load a file', listLoaded: (n) => `Loaded ${n} list(s).`, listBad: 'This is not a list file.', addMany: (n) => `Add all ${n} stories?`, heard: 'Heard', viewPick: 'Show', vAll: 'Everything', vFav: 'Favorites', vRecent: 'Recently played', vNew: 'Not heard yet', vDone: 'Heard', sortPick: 'Order', sBase: 'By collection', sTitle: 'A to Z', sShort: 'Shortest first', sLong: 'Longest first', fav: 'Favorite',
+    vNone: { fav: 'Tap ♡ on a story cover to keep it here.', recent: 'Nothing played yet.', new: 'You have heard them all!', done: 'No story finished yet.' },
     plEmpty: 'Tap ＋ to add to the playlist', plAddShown: 'Add all',
     voices: 'Change voices', pgPrev: 'Back', pgNext: 'Next', repeat: 'Repeat', rOff: 'No repeat', rOne: 'This story only',
     rList: 'The whole playlist', quality: 'Voice quality', qFast: 'Fast', qMid: 'Normal', qGood: 'Best',
@@ -255,8 +260,12 @@ let playlist = curList().ids; // 재생목록: 이야기 id 배열 (같은 이�
 let srcFilter = loadFilter(); // 이야기 목록 모음 태그: 'all' 또는 source 값(탈무드, 이솝우화, 내 이야기 …)
 let plPos = -1; // 듣는 목록의 몇 번째인지 (-1: 목록 밖)
 let plList = ''; // 듣는 목록 id. 듣는 동안 다른 목록을 골라 보아도 듣던 목록이 이어짐
-let done = loadDone(); // 끝까지 들은 이야기
-let onlyNew = false; // 안 들은 이야기만 보기
+let done = loadIds(DONE_KEY); // 끝까지 들은 이야기
+let fav = loadIds(FAV_KEY); // 즐겨찾기
+let recent = loadIds(RECENT_KEY); // 최근 들은 이야기(뒤가 최근)
+const VIEWS = ['all', 'fav', 'recent', 'new', 'done'];
+const SORTS = ['base', 'title', 'short', 'long'];
+let shelfView = loadView();
 let seq = []; // 읽을 순서: 본문 + 마무리 질문. { who, text, ask, q }
 let sents = []; // 문장 번호 → 화면의 <span>/<p>
 let units = []; // 쪽을 나누는 단위(문단, 질문 상자): { node, first, ask }
@@ -362,14 +371,40 @@ function loadLists() {
   return { cur: lists.some((l) => l.id === v?.cur) ? v.cur : lists[0].id, lists };
 }
 function curList() { return book.lists.find((l) => l.id === book.cur) || book.lists[0]; }
-function loadDone() {
-  try { return new Set(JSON.parse(localStorage.getItem(keyOf(DONE_KEY)) || '[]')); } catch (_) { return new Set(); }
+function loadIds(k) {
+  try { return new Set(JSON.parse(localStorage.getItem(keyOf(k)) || '[]')); } catch (_) { return new Set(); }
+}
+function saveIds(k, set) {
+  try { localStorage.setItem(keyOf(k), JSON.stringify([...set])); } catch (_) { /* ignore */ }
+}
+function loadView() {
+  let v = null;
+  try { v = JSON.parse(localStorage.getItem(VIEW_KEY) || 'null'); } catch (_) { /* ignore */ }
+  return { view: VIEWS.includes(v?.view) ? v.view : 'all', sort: SORTS.includes(v?.sort) ? v.sort : 'base' };
 }
 function markDone(id) {
   if (done.has(id)) return;
   done.add(id);
-  try { localStorage.setItem(keyOf(DONE_KEY), JSON.stringify([...done])); } catch (_) { /* ignore */ }
+  saveIds(DONE_KEY, done);
   renderStoryList();
+}
+// 듣기 시작하면 최근 목록 맨 뒤(가장 최근)로
+function markRecent(id) {
+  recent.delete(id);
+  recent.add(id);
+  while (recent.size > 60) recent.delete(recent.values().next().value);
+  saveIds(RECENT_KEY, recent);
+}
+function toggleFav(ids) {
+  const all = ids.every((id) => fav.has(id));
+  for (const id of ids) { if (all) fav.delete(id); else fav.add(id); }
+  saveIds(FAV_KEY, fav);
+  renderFav();
+  renderStoryList();
+}
+// 이야기 표지의 ♡(지금 이야기)와 책장에서 꺼낸 책의 ♡(연재는 고른 화)
+function renderFav() {
+  for (const [b, id] of [[$('favBtn'), story?.id], [$('libFav'), pulled?.pick?.id]]) b.setAttribute('aria-pressed', String(!!id && fav.has(id)));
 }
 function savePlaylist() {
   curList().ids = playlist;
@@ -711,11 +746,13 @@ $('listForm').onsubmit = (e) => {
 const LIST_MODES = ['', ':teen', ':en', ':en:teen'];
 $('listSave').onclick = () => {
   const modes = {};
+  const favs = {};
   for (const m of LIST_MODES) {
     try { const v = JSON.parse(localStorage.getItem(LISTS_KEY + m) || 'null'); if (v?.lists) modes[m] = v.lists.map(({ name, ids }) => ({ name, ids })); } catch (_) { /* ignore */ }
+    try { const f = JSON.parse(localStorage.getItem(FAV_KEY + m) || '[]'); if (f.length) favs[m] = f; } catch (_) { /* ignore */ }
   }
   const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([JSON.stringify({ app: 'read-lab', kind: 'lists', modes }, null, 1)], { type: 'application/json' }));
+  a.href = URL.createObjectURL(new Blob([JSON.stringify({ app: 'read-lab', kind: 'lists', modes, favs }, null, 1)], { type: 'application/json' }));
   a.download = 'read-lab-lists.json';
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 10000);
@@ -754,6 +791,14 @@ $('listFile').onchange = async (e) => {
       }
       if (book.lists.length) localStorage.setItem(LISTS_KEY + m, JSON.stringify(book));
     }
+    for (const m of LIST_MODES) {
+      if (!Array.isArray(v.favs?.[m])) continue;
+      let old = [];
+      try { old = JSON.parse(localStorage.getItem(FAV_KEY + m) || '[]'); } catch (_) { /* ignore */ }
+      localStorage.setItem(FAV_KEY + m, JSON.stringify([...new Set([...old, ...v.favs[m].filter((id) => typeof id === 'string')])].slice(0, 5000)));
+    }
+    fav = loadIds(FAV_KEY);
+    renderFav();
     book = loadLists();
     playlist = curList().ids;
     $('listMsg').textContent = t('listLoaded', n);
@@ -1242,6 +1287,7 @@ async function run(from) {
   cancelPending(from);
   playing = true;
   idx = from;
+  markRecent(story.id);
   el.hint.textContent = '';
   renderPlayState();
   while (my === runId && idx < seq.length) {
@@ -1327,8 +1373,23 @@ const openSeries = new Set();
 function listItems() {
   const q = query.trim().toLowerCase();
   // 찾을 때는 고른 모음과 상관없이 모든 모음에서
-  if (q) return stories.filter((s) => matches(s, q));
-  return groupSeries(onlyNew ? shownStories().filter((s) => !done.has(s.id)) : shownStories());
+  if (q) return sortItems(stories.filter((s) => matches(s, q)));
+  const { view } = shelfView;
+  const base = shownStories();
+  if (view === 'recent') { // 최근 들은 것은 늘 새것부터, 화마다 낱낱이
+    const m = new Map(base.map((s) => [s.id, s]));
+    return [...recent].reverse().map((id) => m.get(id)).filter(Boolean);
+  }
+  const keep = { fav: (s) => fav.has(s.id), new: (s) => !done.has(s.id), done: (s) => done.has(s.id) }[view];
+  return sortItems(groupSeries(keep ? base.filter(keep) : base));
+}
+const itemTitle = (x) => (x.group ? seriesTitle(x.eps[0]) : x.title);
+const itemMin = (x) => (x.group ? x.eps.reduce((a, e) => a + minutesOf(e), 0) : minutesOf(x));
+function sortItems(list) {
+  const { sort } = shelfView;
+  if (sort === 'title') return [...list].sort((a, b) => itemTitle(a).localeCompare(itemTitle(b), lang, { numeric: true }));
+  if (sort === 'short' || sort === 'long') return [...list].sort((a, b) => (itemMin(a) - itemMin(b)) * (sort === 'short' ? 1 : -1));
+  return list;
 }
 const matches = (s, q) => [s.title, s.koTitle, s.author, s.source, srcLabel(s.source)].some((v) => v && v.toLowerCase().includes(q));
 // 찾은 이야기가 없을 때: 다른 독자(어린이 ↔ 청소년) 쪽에 있으면 그리로 가는 단추를 보여 줌
@@ -1372,6 +1433,7 @@ function storyRow(s, label) {
   const src = document.createElement('span'); src.className = 's-src';
   // 연재의 한 화(label 있음)는 모음·작가를 되풀이하지 않고 길이만
   src.textContent = label ? t('minutes', minutesOf(s)) : `${srcLabel(s.source)}${authorOf(s) ? ` · ${authorOf(s)}` : ''} · ${t('minutes', minutesOf(s))}`;
+  if (fav.has(s.id)) src.append(Object.assign(document.createElement('span'), { className: 's-fav', textContent: '♥', title: t('fav') }));
   if (done.has(s.id)) src.append(Object.assign(document.createElement('span'), { className: 's-done', textContent: t('heard') }));
   b.append(pic, ttl, src);
   b.onclick = () => { selectStory(s.id); closeShelf(); };
@@ -1425,14 +1487,24 @@ function seriesRow(g) {
   }
   return li;
 }
-$('onlyNew').onclick = () => { onlyNew = !onlyNew; renderStoryList(); };
+// 골라 보기(즐겨찾기·최근·안 들은 것·들은 것)와 순서. 기기에 기억
+$('viewPick').value = shelfView.view;
+$('sortPick').value = shelfView.sort;
+$('viewPick').onchange = $('sortPick').onchange = () => {
+  shelfView = { view: $('viewPick').value, sort: $('sortPick').value };
+  try { localStorage.setItem(VIEW_KEY, JSON.stringify(shelfView)); } catch (_) { /* ignore */ }
+  $('sortPick').disabled = shelfView.view === 'recent';
+  renderStoryList();
+  el.shelf.scrollTop = 0;
+};
+$('sortPick').disabled = shelfView.view === 'recent';
+$('favBtn').onclick = () => { if (story) toggleFav([story.id]); };
+$('libFav').onclick = () => { if (pulled?.pick) toggleFav([pulled.pick.id]); };
 function renderStoryList() {
   const items = listItems();
   el.storyList.replaceChildren(...items.map((x) => (x.group ? seriesRow(x) : storyRow(x))));
   renderNone(!items.length && !!query.trim());
-  if (!items.length && !query.trim() && onlyNew) { $('storyNone').hidden = false; $('storyNone').textContent = t('allHeard'); }
-  $('onlyNew').hidden = !done.size;
-  $('onlyNew').setAttribute('aria-pressed', String(onlyNew));
+  if (!items.length && !query.trim() && shelfView.view !== 'all') { $('storyNone').hidden = false; $('storyNone').textContent = t('vNone')[shelfView.view]; }
 }
 // 인물 이모지는 3D 그림(art/emoji/<코드포인트>.webp, Fluent Emoji 3D)으로. 그림이 없으면(직접 만든 이야기 등) 글자 이모지 그대로
 const emojiFile = (e) => [...e].map((c) => c.codePointAt(0).toString(16)).filter((h) => h !== 'fe0f').join('-');
@@ -2124,6 +2196,7 @@ function showStory(full, pos) {
   buildWeather();
   wxNow = '';
   highlight(-1);
+  renderFav();
   el.hint.textContent = ready ? t('tapHint') : t('readFirst');
   renderPlayState();
   saveLast();
@@ -2514,12 +2587,13 @@ function pullOut(x, spine) {
       const b = document.createElement('button');
       b.dataset.id = e.id;
       b.textContent = t('epLabel', e.ep);
-      b.onclick = () => { pick = e; pulled.pick = e; mark(); };
+      b.onclick = () => { pick = e; pulled.pick = e; mark(); renderFav(); };
       return b;
     }));
     mark();
   }
   pulled = { x, spine, d, pick };
+  renderFav();
   stage.hidden = false;
   stage.classList.remove('shown');
   // 자리(slot)를 잡은 뒤 그 위치로 날아감
@@ -2638,7 +2712,9 @@ function switchShelf() {
   playlist = curList().ids;
   plPos = -1;
   plList = '';
-  done = loadDone();
+  done = loadIds(DONE_KEY);
+  fav = loadIds(FAV_KEY);
+  recent = loadIds(RECENT_KEY);
   renderLang();
   story = null;
   selectStory((loadLast() || { id: stories[0].id }).id, -1, { anim: false });
