@@ -28,7 +28,7 @@
 //   어린이: kround 동글 / ksnub 들창코 / kdome 짱구 / kchubby 통통 / kear 큰 귀 / kbuck 앞니 / kpoint 뾰족 / ksmall 작은 얼굴 / ksquare 네모
 // ■ 눈 eyes dot·big 부리부리·moon 반달·shut 감음·droop 처짐·sly 흘김·sleepy 졸림·wide 동그람·lash 속눈썹·up 위를 봄·squint 찡긋·glass 안경·patch 안대
 //   눈썹 brow none·thin·thick·angry·sad·raise·one 일자·bushy 흰 털   입 mouth smile·flat·sad·smirk·pout·grin 이·open·laugh·shout·oh·teeth 앞니·wail·tongue
-//   mood happy·laugh·sad·cry·angry·shout·scared·surprise·sly·sleep·talk·calm·think·proud·dizzy: 눈·눈썹·입을 한꺼번에(안경·안대·흰 눈썹은 남음)
+//   mood happy·laugh·sad·cry·angry·shout·scared·surprise·sly·sleep·talk·calm·think·proud·dizzy·smile 입만·smirk·grin: 눈·눈썹·입을 한꺼번에(안경·안대·흰 눈썹은 남음)
 //     mood 와 함께 따로 적은 eyes·brow·mouth 가 이김: { ...A, mood:'sad', eyes:'up' } 처럼 mood 뒤에 적음. 인물 묶음에 먼저 적어 둔 eyes·brow 는 mood 를 따름
 //   old 주름, grey 흰 머리·수염, blush 볼연지, freckle 주근깨, mole 점, earring 귀고리, head 머리 크기 배율
 // ■ 머리 hair (hairC 'dark'·'mid'·'light')
@@ -52,6 +52,8 @@
 // ■ 무늬 pattern stripe·hoop 가로줄·check·dot·bigdot·flower·bolt 번개·patch 기운 자국·button·zigzag·wave·star·diamond·leaf·dash·cross·lattice·hem 밑단·band 띠·fold 주름   on 'top'·'low'·'all', pattern2 아래만 다른 무늬, hem 밑단에 덧댈 무늬
 // ■ 든 것 prop cane·staff·gnarl 굽은 지팡이(바닥까지 저절로 닿음)·book·open 펼친 책·fan·basket·lantern·flower·broom·umbrella·scroll·bowl·hammer·hoe·brush·bag·ball·spoon·pail·flute·stick·bundle   등 pack bundle·quiver·basket·sack·school·baby·lute
 // ■ 나라 land kr·west 중세·euro 근대·greek·arab·india·china·japan·africa·andes·america·arctic·steppe·modern (이름 목록은 names 로도 봄)
+//
+// ■ 모르는 이름: 목록에 없는 이름은 기본 모습으로 그려지고, 검사할 때(node)만 "kit-look: 모르는 이름 …" 한 줄이 나옴. 별명: face jut=lantern·point=sharp·straight=plain, wear robe=monk
 //
 // ■ 지킬 것: 코·턱·몸집 같은 생김새를 어느 겨레의 표나 못된 사람의 표로 쓰지 않음(cast 는 나라마다 굳은 편견이 있는 옆모습을 빼고 뽑음). 나쁜 역할은 mood·자세·짙기로 나타냄.
 //   깃 머리띠·isicholo 처럼 뜻이 있는 쓰개는 그 고장 이야기에서만 씀.
@@ -203,7 +205,7 @@ export default (k) => {
     if (e === 'glass') return `<circle cx="10" cy="-4" r="10" fill="none" stroke="${FL}" stroke-width="1.500"/>${w('M0,-5 L-13,-7', 2.6)}<g transform="translate(2,-.8) scale(.8)">${bigEye('dot', [lx, ly])}</g>`;
     if (e === 'patch') return EYES.patch();
     const s = { big: 1.14, wide: 1.2, up: 1.14 }[e] || 1.05, lid = { droop: 'M0,-4 L18.500,-10', sly: 'M0,-7.500 L18.500,-5.500', sleepy: 'M0,-6 H18' }[e], dy = e === 'up' ? -2 : 0;
-    return `<g transform="translate(9.500,-4) scale(${s})"><path d="M-8,0.500 C-6,-8 5,-9 7.500,-1 C6,6.500 -5,7 -8,0.500Z" fill="${L}" ${rim(1.5)}/>${dot(0.8 + lx, -0.6 + ly + dy, 4.9)}${dot(2.5 + lx, -2.6 + ly + dy, 1.9, L)}${dot(-1 + lx, 1.8 + ly + dy, 0.9, L)}</g>${lid ? P(`${lid} V-11.500 H0Z`, `fill="${FK}"`) + w(lid, 2.4) : w('M1,-8 C6,-15.500 14,-15 18.500,-8', 1.7)}${e === 'lash' ? w('M2,-7.500 l-4,-3 M5,-10.500 l-3,-4 M9,-12 l-1,-4', 2) : ''}`;
+    return `<g transform="translate(9.500,-4) scale(${s})"><path d="M-8,0.500 C-6,-8 5,-9 7.500,-1 C6,6.500 -5,7 -8,0.500Z" fill="${L}" ${rim(1.5)}/>${dot(0.8 + lx, -0.6 + ly + dy, 4.9)}${dot(2.5 + lx, -2.6 + ly + dy, 1.9, L)}${dot(-1 + lx, 1.8 + ly + dy, 0.9, L)}</g>${lid ? P(`${lit ? lid.replace(/(L|H)18(\.500)?/, '$115.800') : lid} V-11.500 H0Z`, `fill="${FK}"`) + w(lid, 2.4) : w('M1,-8 C6,-15.500 14,-15 18.500,-8', 1.7)}${e === 'lash' ? w('M2,-7.500 l-4,-3 M5,-10.500 l-3,-4 M9,-12 l-1,-4', 2) : ''}`;
   };
 
   /* ---------- 머리 모양 ---------- (b 몸 뒤, f 얼굴 위) */
@@ -579,7 +581,7 @@ export default (k) => {
 
   /* ---------- 이름 살피기 ---------- */
   // 비슷한 이름은 별명으로 받아 줌
-  const ALIAS = {};
+  const ALIAS = { face: { jut: 'lantern', point: 'sharp', straight: 'plain' }, wear: { robe: 'monk' } };
   const TONE = { dark: 1, mid: 1, light: 1, red: 1 };
   const KNOWN = { mood: MOOD, eyes: EYES, brow: BROW, mouth: MOUTH, face: FACES, hair: HAIR, hat: HAT, beard: BEARD, body: BODY, wear: WEAR, pattern: PATTERN, pattern2: PATTERN, hem: PATTERN, prop: PROP, prop2: PROP, hold: PROP, hold2: PROP, pack: PACK,
     topC: TONE, lowC: TONE, hatC: TONE, hairC: TONE, beardC: TONE, capeC: TONE, skin: { dark: 1, light: 1 }, on: { top: 1, low: 1, all: 1 }, red: { hat: 1, top: 1, low: 1, belt: 1, cape: 1, scarf: 1, tie: 1, goreum: 1, beads: 1 } };
@@ -589,6 +591,7 @@ export default (k) => {
   const warn = (kind, v) => { if (node && !told.has(kind + v)) { told.add(kind + v); console.warn(`kit-look: 모르는 이름 ${kind}: '${v}'`); } };
   const tidy = (o) => {
     let out = o;
+    if (o.hat === 'knot' || o.hat === 'braid' || o.hat === 'jjok') out = o = { ...o, hat: 'none', hair: o.hair || o.hat }; // 머리 모양을 쓰개 자리에 적은 것
     for (const n in KNOWN) {
       let v = o[n]; if (typeof v !== 'string' || !v || v.includes('<')) continue;
       if (ALIAS[n] && has(ALIAS[n], v)) { v = ALIAS[n][v]; if (out === o) out = { ...o }; out[n] = v; if (o.base?.[n] === o[n]) out.base = { ...out.base, [n]: v }; }
