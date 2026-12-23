@@ -135,6 +135,54 @@ function makeWeather() {
   };
 }
 
+// 문제 화면: 문제(가운데 위), 보기 넷(두 칸씩 두 줄). 읽는 보기는 노란 테두리, 정답은 노란 바탕
+function drawQuiz(g, z, en) {
+  g.textAlign = 'center'; g.textBaseline = 'middle';
+  if (z.think) { // 생각할 거리: 정답 없는 물음을 위아래로
+    g.font = `52px ${FONT_T}`; g.fillStyle = '#ffd24a';
+    g.fillText(z.q, W / 2, 130);
+    z.c.forEach((c, k) => {
+      const y = 220 + k * 196;
+      g.fillStyle = k === z.cur ? 'rgba(255,210,74,0.24)' : 'rgba(255,253,248,0.12)';
+      rrect(g, 130, y, W - 260, 168, 28); g.fill();
+      if (k === z.cur) { g.lineWidth = 4; g.strokeStyle = '#ffd24a'; g.stroke(); }
+      const ws = c.split(/\s+/);
+      let f = 40, rows;
+      do { g.font = `500 ${f}px ${FONT_B}`; rows = wrapWords(g, ws.map((s) => ({ s })), W - 340); f -= 3; } while (rows.length > 3 && f > 24);
+      g.fillStyle = '#fffdf8';
+      rows.forEach((r, m) => g.fillText(r.map((x) => ws[x.i]).join(' '), W / 2, y + 86 + (m - (rows.length - 1) / 2) * (f + 3) * 1.3));
+    });
+    return;
+  }
+  g.font = `34px ${FONT_T}`; g.fillStyle = '#ffd24a';
+  g.fillText(en ? `Question ${z.n + 1}` : `문제 ${z.n + 1}`, W / 2, 96);
+  const wrap = (text, fs, font, w) => { g.font = `${fs}px ${font}`; return wrapWords(g, text.split(/\s+/).map((s) => ({ s })), w).map((r) => r.map((c) => text.split(/\s+/)[c.i]).join(' ')); };
+  let fs = 58, rows = wrap(z.q, fs, FONT_T, W - 220);
+  while (rows.length > 2 && fs > 38) { fs -= 4; rows = wrap(z.q, fs, FONT_T, W - 220); }
+  g.fillStyle = '#fffdf8';
+  rows.forEach((r, k) => g.fillText(r, W / 2, 206 + (k - (rows.length - 1) / 2) * fs * 1.28));
+  const bw = 540, bh = 142, gap = 26, x0 = (W - bw * 2 - gap) / 2, y0 = 330;
+  z.c.forEach((c, k) => {
+    const x = x0 + (k % 2) * (bw + gap), y = y0 + Math.floor(k / 2) * (bh + gap);
+    const right = z.done && k === z.a, cur = k === z.cur;
+    g.globalAlpha = z.done && !right ? 0.4 : 1;
+    g.fillStyle = right ? '#ffd24a' : cur ? 'rgba(255,210,74,0.24)' : 'rgba(255,253,248,0.12)';
+    rrect(g, x, y, bw, bh, 26); g.fill();
+    if (cur) { g.lineWidth = 4; g.strokeStyle = '#ffd24a'; g.stroke(); }
+    g.fillStyle = right ? '#2a2f3d' : 'rgba(255,253,248,0.92)';
+    g.beginPath(); g.arc(x + 52, y + bh / 2, 29, 0, 7); g.fill();
+    g.fillStyle = right ? '#ffd24a' : '#2a2f3d';
+    g.font = `34px ${FONT_T}`; g.textAlign = 'center';
+    if (right) { g.lineWidth = 6; g.strokeStyle = '#ffd24a'; g.beginPath(); g.moveTo(x + 39, y + bh / 2); g.lineTo(x + 49, y + bh / 2 + 11); g.lineTo(x + 66, y + bh / 2 - 12); g.stroke(); } else g.fillText(String(k + 1), x + 52, y + bh / 2 + 2);
+    let f2 = 36, t = wrap(c, f2, FONT_B, bw - 130);
+    while (t.length > 2 && f2 > 24) { f2 -= 3; t = wrap(c, f2, FONT_B, bw - 130); }
+    g.font = `500 ${f2}px ${FONT_B}`; g.textAlign = 'left';
+    g.fillStyle = right ? '#2a2f3d' : '#fffdf8';
+    t.forEach((r, m) => g.fillText(r, x + 100, y + bh / 2 + 2 + (m - (t.length - 1) / 2) * f2 * 1.3));
+    g.globalAlpha = 1;
+  });
+}
+
 // 자막 줄 나누기(낱말 단위, 한 낱말이 너무 길면 글자 단위)
 function wrapWords(g, words, maxW) {
   const lines = [[]];
@@ -317,6 +365,10 @@ export async function makeVideo(o) {
         g.fillText(l.name, 0, -bh / 2 + 2);
         g.restore();
       }
+      if (l.quiz) {
+        // 문제: 그림을 어둡게 하고 문제와 보기 넷을 한꺼번에(앱의 전체 화면과 같게)
+        g.fillStyle = 'rgba(20,21,26,0.78)'; g.fillRect(0, 0, W, PH);
+      }
       if (l.title) {
         // 제목 화면
         g.fillStyle = 'rgba(0,0,0,0.35)'; g.fillRect(0, 0, W, PH);
@@ -330,7 +382,8 @@ export async function makeVideo(o) {
         g.shadowBlur = 0; g.shadowColor = 'transparent';
       }
       g.restore();
-      if (!l.title) {
+      if (l.quiz) drawQuiz(g, l.quiz, o.en);
+      if (!l.title && !l.quiz) {
         // 자막: 그림 아래 띠에 두 줄까지. 읽는 낱말은 노랗게, 긴 문장은 읽는 줄을 따라 두 줄씩
         const fs = 32, lh = 42;
         g.font = `500 ${fs}px ${FONT_B}`;

@@ -386,6 +386,32 @@ body.is-playing .th-sub b { display: none; }
   /* 듣는 동안은 두 줄까지만. 긴 문장은 읽는 줄을 따라 두 줄씩 넘어감(app.js followSub) */
   body.is-playing #thSubText { display: block; max-height: calc(1.34em * 2); overflow: hidden; }
 }
+/* 문제: 그림을 어둡게 하고 문제와 보기 넷을 한꺼번에 크게 */
+.theater.quiz-on .th-stage { opacity: 0.22; }
+.theater.quiz-on .th-sub { visibility: hidden; }
+.th-quiz {
+  position: absolute; inset: 0; z-index: 2; pointer-events: none; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; align-items: center;
+  gap: clamp(10px, 3vh, 34px); padding: 12px clamp(18px, 6vw, 90px) 84px; word-break: keep-all;
+}
+.th-quiz[hidden] { display: none; }
+.theater-on.th-idle .th-quiz { padding-bottom: 12px; }
+.thq-q { margin: 0; max-width: 26em; text-align: center; font-family: var(--font-title); font-size: clamp(1.3rem, min(4.4vw, 7.6vh), 3.2rem); line-height: 1.3; }
+.thq-q small { display: block; margin-bottom: 0.25em; font-size: 0.52em; color: #ffd24a; }
+.th-quiz ol { list-style: none; counter-reset: q; margin: 0; padding: 0; width: min(100%, 46em); display: grid; grid-template-columns: 1fr 1fr; gap: clamp(8px, 1.8vh, 18px) clamp(10px, 2vw, 24px); font-size: clamp(1rem, min(2.7vw, 5.2vh), 2rem); }
+.th-quiz li { counter-increment: q; display: flex; align-items: center; gap: 0.6em; padding: 0.55em 0.8em; border-radius: 0.8em; background: rgba(255, 253, 248, 0.12); border: 2px solid transparent; line-height: 1.3; transition: background-color 0.25s, opacity 0.25s; }
+.th-quiz li::before { content: counter(q); flex: none; width: 1.7em; height: 1.7em; display: grid; place-items: center; border-radius: 50%; background: rgba(255, 253, 248, 0.9); color: #2a2f3d; font-family: var(--font-title); }
+/* 생각할 거리: 정답 없는 물음 둘을 크게 */
+.th-quiz:not(.think) li { pointer-events: auto; cursor: pointer; }
+.th-quiz.think ol { grid-template-columns: 1fr; width: min(100%, 34em); font-size: clamp(1.1rem, min(3.1vw, 6vh), 2.4rem); }
+.th-quiz.think li::before { content: '?'; }
+.th-quiz.think .thq-q { color: #ffd24a; }
+.th-quiz li.cur { background: rgba(255, 210, 74, 0.24); border-color: #ffd24a; }
+.th-quiz li.right { background: #ffd24a; color: #2a2f3d; font-weight: 700; }
+.th-quiz li.right::before { content: '✓'; background: #2a2f3d; color: #ffd24a; }
+.th-quiz li.wrong { border-color: #ff9d8a; background: rgba(255, 120, 96, 0.22); }
+.th-quiz li.wrong::before { content: '✕'; }
+.th-quiz li.dim { opacity: 0.4; }
+@media (orientation: portrait) { .th-quiz ol { grid-template-columns: 1fr; font-size: clamp(1.1rem, 5vw, 2rem); } .thq-q { font-size: clamp(1.4rem, 6.6vw, 3rem); } }
 /* 세로 화면: 그림을 세로로 길게(배경은 가운데를 잘라 씀) */
 @media (orientation: portrait) {
   .theater { padding-top: calc(62px + env(safe-area-inset-top, 0px)); padding-bottom: calc(108px + env(safe-area-inset-bottom, 0px)); }

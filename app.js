@@ -81,6 +81,7 @@ const LOOKAHEAD = 4; // 이야기를 고르면 첫 문장 + LOOKAHEAD 문장을 
 const NARRATION_PER_PARA = 3; // 해설 문장을 한 문단에 몇 개까지 이어 붙일지
 const GAP_MS = 500; // 문장 사이 쉼
 const SAND_LEAD_MS = 900; // 모래 장면이 바뀔 때: 모래를 먼저 쓸고 나서 읽음(그동안 목소리를 만듦)
+const MULL_MS = 3000; // 생각할 거리 하나를 읽은 뒤
 const THINK_MS = 7000; // 질문 뒤 아이가 생각할 시간
 const STANZA_MS = 600; // 시에서 연이 바뀔 때 더 쉬는 시간
 const PARA_MS = 300; // 원문 산문에서 문단이 바뀔 때 더 쉬는 시간
@@ -464,6 +465,8 @@ function buildSeq() {
     const ans = c[a].replace(/[.!?]$/, '');
     quiz.push({ who: NARRATOR, text: en ? `The answer is number ${a + 1}: ${ans}!` : `정답은 ${a + 1}번, ${ans}!`, ask: true, q: false, kind: 'ans', right: a });
   });
+  // 문제 뒤에 생각할 거리(정답 없음): 천천히 하나씩
+  quiz.push(...outro.slice(1).map((l) => ({ ...l, q: false, kind: 'think' })));
   return [title, ...body, ...quiz];
 }
 function keyFor(i) {
@@ -1223,16 +1226,16 @@ async function saveVideo() {
     }
     return {
       text: shown(l.text), title: !!l.title, name: l.who === NARRATOR || l.title ? '' : nameOf(l.who), color: colorOf(l.who) || '#6b5b45',
-      who: talk ? l.who : null, sand: view === sand ? (i ? sand.kind(bodyLine(i)) : 'trace') : null,
+      who: talk ? l.who : null, quiz: quizAt(i), sand: view === sand ? (i ? sand.kind(bodyLine(i)) : 'trace') : null,
       fig: talk && view !== sand ? figureOf(l.who) : null, weather: view === sand ? null : weatherAt[i] || null,
       tod: view !== sand && !story.image && story.scene?.bg !== 'night' ? timeAt[i] || null : null, sfx: fx, rate: ageOf(castOf(l.who)).pitch,
-      gapMs: l.q ? THINK_MS : GAP_MS + (seq[i + 1]?.stanza ? (story.prose ? PARA_MS : STANZA_MS) : 0) + (view === sand && sand.kind(bodyLine(i + 1)) && seq[i + 1] && !seq[i + 1].ask ? SAND_LEAD_MS : 0),
+      gapMs: l.q ? THINK_MS : l.kind === 'think' ? MULL_MS : GAP_MS + (seq[i + 1]?.stanza ? (story.prose ? PARA_MS : STANZA_MS) : 0) + (view === sand && sand.kind(bodyLine(i + 1)) && seq[i + 1] && !seq[i + 1].ask ? SAND_LEAD_MS : 0),
     };
   });
   try {
     const blob = await makeVideo({
       title, sub: authorOf(story) ? `${srcLabel(story.source)} · ${authorOf(story)}` : srcLabel(story.source),
-      lines, synth: (i) => audioFor(i), srcRate: tts.sampleRate, scene: view, wide: view !== sand,
+      lines, synth: (i) => audioFor(i), srcRate: tts.sampleRate, scene: view, wide: view !== sand, en: isEn(),
       stars: view !== sand && story.scene?.bg === 'night', reduce: reduceMotion(),
       makeSfx: sfx.enabled ? (get) => createSFX(get) : null,
       makeBgm: (get, len) => createBGM(get, { offline: true, ahead: len }), mood: story.scene?.bg, moodSet: bgmSetOf(story.source),
@@ -1282,8 +1285,51 @@ function followSub(range) {
   const top = Math.floor((y + lh * 0.3) / (lh * 2)) * lh * 2;
   if (Math.abs(top - box.scrollTop) > 2) box.scrollTop = top;
 }
+// 이 문장이 속한 문제: { n, q, c, a, cur(읽는 보기, 없으면 -1), done(정답 차례) }. 문제가 아니면 null
+function quizAt(i) {
+  if (!seq[i]?.kind || !story.quiz) return null;
+  if (seq[i].kind === 'think') { // 생각할 거리: 두 물음을 함께
+    const f = seq.findIndex((l) => l.kind === 'think');
+    return { n: 'think', q: t('think'), c: seq.slice(f).map((l) => shown(l.text)), a: -1, cur: i - f, done: false, think: true, at: f };
+  }
+  let s = i;
+  while (s > 0 && seq[s].kind !== 'quiz') s--;
+  const n = seq.slice(0, s + 1).filter((l) => l.kind === 'quiz').length - 1;
+  const it = story.quiz[n];
+  return it ? { n, q: it.q, c: it.c, a: it.a, cur: seq[i].kind === 'opt' ? i - s - 1 : -1, done: seq[i].kind === 'ans', at: s + 1 } : null;
+}
+// 전체 화면: 문제와 보기 넷을 한꺼번에 크게. 읽는 보기를 밝히고, 정답 차례에 표시
+function theaterQuiz(i) {
+  const box = $('thQuiz');
+  const z = quizAt(i);
+  theaterEl.classList.toggle('quiz-on', !!z);
+  box.hidden = !z;
+  if (!z) return;
+  if (box.dataset.k !== `${story.id}|${story.lang || ''}|${z.n}`) {
+    box.dataset.k = `${story.id}|${story.lang || ''}|${z.n}`;
+    const q = Object.assign(document.createElement('p'), { className: 'thq-q', textContent: z.q });
+    const no = Object.assign(document.createElement('small'), { textContent: isEn() ? `Question ${z.n + 1}` : `문제 ${z.n + 1}` });
+    if (!z.think) q.prepend(no);
+    box.classList.toggle('think', !!z.think);
+    const ol = document.createElement('ol');
+    ol.append(...z.c.map((x, k) => {
+      const li = Object.assign(document.createElement('li'), { textContent: x });
+      if (!z.think) li.onclick = (e) => { e.stopPropagation(); box.dataset.pick = k; choose(z.at + k); }; // 눌러서 답하기
+      return li;
+    }));
+    delete box.dataset.pick;
+    box.replaceChildren(q, ol);
+  }
+  [...box.querySelectorAll('li')].forEach((li, k) => {
+    li.classList.toggle('cur', k === z.cur);
+    li.classList.toggle('right', z.done && k === z.a);
+    li.classList.toggle('wrong', z.done && k !== z.a && String(k) === box.dataset.pick);
+    li.classList.toggle('dim', z.done && k !== z.a && String(k) !== box.dataset.pick);
+  });
+}
 function theaterSub(i) {
   if (!theater || !story) return;
+  theaterQuiz(i);
   const sub = $('thSub');
   const line = i >= 0 ? seq[i] : { who: NARRATOR, text: story.title };
   const parts = [];
@@ -1391,7 +1437,7 @@ async function run(from) {
     const turns = turnsOf(idx, pcm.length / tts.sampleRate / rate).map(({ at, page }) => setTimeout(() => {
       if (my === runId && page >= 0 && page !== curPage) flip('fwd', () => showPage(page));
     }, at * 1000));
-    await playPCM(pcm, seq[idx].q ? THINK_MS : GAP_MS + (seq[idx + 1]?.stanza ? (story.prose ? PARA_MS : STANZA_MS) : 0), rate, idx);
+    await playPCM(pcm, seq[idx].q ? THINK_MS : seq[idx].kind === 'think' ? MULL_MS : GAP_MS + (seq[idx + 1]?.stanza ? (story.prose ? PARA_MS : STANZA_MS) : 0), rate, idx);
     turns.forEach(clearTimeout);
     if (my !== runId) return;
     idx += 1;
@@ -1868,7 +1914,7 @@ function renderBook() {
       return;
     }
     const s = document.createElement(ask ? 'p' : 'span');
-    s.className = ask ? `sent${kind ? ` ${kind}` : q ? ' q' : ''}` : 'sent';
+    s.className = ask ? `sent${kind === 'think' ? ' q' : kind ? ` ${kind}` : q ? ' q' : ''}` : 'sent';
     s.onclick = () => { if (!ready) return; ensureCtx(); run(i); };
     if (kind === 'opt') {
       s.tabIndex = 0;
@@ -1880,13 +1926,15 @@ function renderBook() {
     if (ask) {
       // 4지선다: 두 번째 문제부터는 새 상자(새 쪽)에서 시작해 문제·보기·정답이 한 쪽에 모이게
       if (kind === 'quiz' && askBox?.querySelector('.quiz')) askBox = null;
+      const mull = kind === 'think';
+      if (mull && askBox?.classList.contains('quizbox')) askBox = null; // 생각할 거리는 문제와 다른 상자
       if (!askBox) {
         askBox = document.createElement('section');
         const second = kind === 'quiz' && sents.slice(0, -1).some((n) => n.classList.contains('quiz'));
-        askBox.className = story.quiz?.length ? `ask quizbox${second ? ' cont' : ''}` : 'ask';
+        askBox.className = story.quiz?.length && !mull ? `ask quizbox${second ? ' cont' : ''}` : 'ask';
         if (!second) {
           const h = document.createElement('h3');
-          h.textContent = t(story.quiz?.length ? 'quiz' : 'think');
+          h.textContent = t(story.quiz?.length && !mull ? 'quiz' : 'think');
           askBox.append(h);
         }
         units.push({ node: askBox, first: i, ask: true });
