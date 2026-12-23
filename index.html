@@ -49,6 +49,7 @@
       <symbol id="i-next" viewBox="0 0 24 24"><path class="fill" d="M5.5 6.300v11.400a.7.7 0 0 0 1.1.6l8.4-5.700a.7.7 0 0 0 0-1.200L6.6 5.700a.7.7 0 0 0-1.1.6z"/><path d="M18 6v12"/></symbol>
       <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 17.500V6l10-2v11.5"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="15.5" r="2.5"/></symbol>
       <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16.500V11a6 6 0 0 1 12 0v5.500l1.5 1.500h-15zM10 20.500h4"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z"/></symbol>
       <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
     </defs>
   </svg>
@@ -122,6 +123,7 @@
           <div id="libEps" class="lib-eps" role="group"></div>
           <div class="lib-info-actions">
             <button id="libRead" class="cover-btn lib-read" data-i18n="libRead">읽기</button>
+            <button id="libFav" class="fav-btn on-dark" aria-pressed="false" aria-label="즐겨찾기" data-i18n-aria="fav" data-i18n-title="fav"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></button>
             <button id="libPutBack" class="lib-putback" data-i18n="libPutBack">책장에 꽂기</button>
           </div>
         </div>
@@ -161,7 +163,21 @@
         </div>
       </section>
 
-      <button id="onlyNew" class="mini only-new" aria-pressed="false" data-i18n="unheard" hidden>안 들은 이야기만</button>
+      <div class="view-row">
+        <select id="viewPick" class="src-pick" aria-label="골라 보기" data-i18n-aria="viewPick">
+          <option value="all" data-i18n="vAll">모두 보기</option>
+          <option value="fav" data-i18n="vFav">즐겨찾기</option>
+          <option value="recent" data-i18n="vRecent">최근 들은 것</option>
+          <option value="new" data-i18n="vNew">안 들은 것</option>
+          <option value="done" data-i18n="vDone">들은 것</option>
+        </select>
+        <select id="sortPick" class="src-pick" aria-label="순서" data-i18n-aria="sortPick">
+          <option value="base" data-i18n="sBase">모음 순서</option>
+          <option value="title" data-i18n="sTitle">가나다순</option>
+          <option value="short" data-i18n="sShort">짧은 것부터</option>
+          <option value="long" data-i18n="sLong">긴 것부터</option>
+        </select>
+      </div>
       <ul id="storyList" class="story-list"></ul>
       <div id="storyNone" class="story-none" aria-live="polite" hidden></div>
       <button id="openEditor" class="ghost">내 이야기 넣기</button>
@@ -170,6 +186,7 @@
 
     <main class="stage">
       <article id="page" class="page">
+        <button id="favBtn" class="fav-btn" aria-pressed="false" aria-label="즐겨찾기" data-i18n-aria="fav" data-i18n-title="fav"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></button>
         <header class="page-head">
           <div id="scene" class="scene" role="img"></div>
           <div class="head-text">

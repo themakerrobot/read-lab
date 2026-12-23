@@ -580,8 +580,17 @@ body.low .page.cover-page .title { font-size: clamp(1.6rem, 5vw, 2.6rem); }
 .list-file { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-top: 12px; border-top: 1px solid var(--line); }
 .list-file .hint { flex-basis: 100%; font-size: 0.85rem; }
 .list-file .hint:empty { display: none; }
-.only-new { margin: 0 0 8px; }
-.only-new[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--sheet); }
+.view-row { display: flex; gap: 8px; margin: 0 0 8px; }
+.view-row .src-pick { min-height: 40px; font-size: 0.9rem; }
+.view-row .src-pick:disabled { opacity: 0.5; }
+.s-fav { margin-left: 8px; color: #d6336c; }
+/* 즐겨찾기: 이야기 표지 오른쪽 위, 책장에서 꺼낸 책 아래 */
+.fav-btn { flex: none; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 50%; background: rgba(255, 253, 248, 0.92); color: #2a2f3d; }
+.fav-btn .ic { width: 26px; height: 26px; }
+.fav-btn[aria-pressed="true"] { color: #d6336c; }
+.fav-btn[aria-pressed="true"] .ic { fill: currentColor; }
+.page .fav-btn { display: none; position: absolute; top: 12px; right: 12px; z-index: 4; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); }
+.page.cover-page .fav-btn { display: grid; }
 .s-done { margin-left: 8px; padding: 1px 7px; border-radius: 999px; background: color-mix(in srgb, #1e8a5a 16%, var(--sheet)); color: color-mix(in srgb, #1e8a5a 80%, var(--ink)); }
 
 /* ---------- 설정 ---------- */
