@@ -361,8 +361,10 @@ body.theater-on .transport { z-index: 61; --sheet: rgba(30, 31, 38, 0.86); --ink
 }
 /* 듣는 동안은 머리 위 이름표가 있으므로 자막에는 이름을 넣지 않음(멈춰 있을 때만) */
 body.is-playing .th-sub b { display: none; }
-.th-sub.long #thSubText { font-size: 0.88em; }
-.th-sub.xlong #thSubText { font-size: 0.75em; }
+@media (orientation: portrait) {
+  .th-sub.long #thSubText { font-size: 0.88em; }
+  .th-sub.xlong #thSubText { font-size: 0.75em; }
+}
 .th-sub b { display: block; font-family: var(--font-title); font-weight: 400; font-size: 0.7em; color: color-mix(in srgb, var(--c) 60%, white); }
 /* 가로 화면: 그림을 화면 가득, 글자는 그림 아래쪽에 겹침. 재생바는 듣는 동안 잠시 뒤 숨음(th-idle) */
 .theater-on .transport { transition: transform 0.3s ease, opacity 0.3s ease; }
@@ -371,18 +373,18 @@ body.is-playing .th-sub b { display: none; }
 .theater-on.th-idle .theater-exit { opacity: 0; pointer-events: none; }
 .theater-on.th-idle .theater { cursor: none; }
 @media (orientation: landscape) {
-  .theater { padding: 0; }
-  .th-stage, .th-stage:has(.scene.sand) { width: 100%; height: 100%; display: grid; place-items: center; }
+  /* 위는 그림, 아래는 자막 두 줄 자리. 재생바가 나와 있을 때는 그만큼 위로 올림 */
+  .theater { --sub: clamp(1.05rem, min(2.6vw, 5.2vh), 2.2rem); padding: 0 0 calc(76px + env(safe-area-inset-bottom, 0px)); gap: 0; }
+  .theater-on.th-idle .theater { padding-bottom: env(safe-area-inset-bottom, 0px); }
+  .th-stage, .th-stage:has(.scene.sand) { flex: 1 1 0; min-height: 0; width: 100%; container-type: size; display: grid; place-items: center; }
   .theater .scene { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; box-shadow: none; }
-  .theater .scene.sand { width: min(100vw, calc(100vh * 16 / 9)); width: min(100vw, calc(100dvh * 16 / 9)); height: auto; aspect-ratio: 16 / 9; }
-  /* 자막: 저장한 영상과 같은 모양(어두운 판, 이름은 위에 작게, 읽는 낱말은 노란 글씨) */
+  .theater .scene.sand { width: min(100cqw, calc(100cqh * 16 / 9)); height: auto; aspect-ratio: 16 / 9; }
   .th-sub {
-    position: absolute; left: 50%; bottom: calc(86px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 2; box-sizing: border-box;
-    width: max-content; max-width: min(92vw, 34em); min-height: 0; padding: 0.35em 1.1em 0.45em; border-radius: 0.7em; background: rgba(14, 10, 7, 0.78); pointer-events: none;
-    font-size: clamp(1.15rem, min(3vw, 5.6vh), 2.3rem); font-weight: 500; line-height: 1.42; word-break: keep-all; text-wrap: balance; transition: bottom 0.3s ease;
+    flex: none; box-sizing: border-box; width: 100%; max-width: none; min-height: calc(var(--sub) * 1.34 * 2 + 0.7rem); padding: 0.2rem 3vw 0.5rem;
+    display: grid; place-content: center; font-size: var(--sub); font-weight: 500; line-height: 1.34; word-break: keep-all;
   }
-  .theater-on.th-idle .th-sub { bottom: calc(max(12px, 2.6vh) + env(safe-area-inset-bottom, 0px)); }
-  .theater .scene .item { bottom: 22%; }
+  /* 듣는 동안은 두 줄까지만. 긴 문장은 읽는 줄을 따라 두 줄씩 넘어감(app.js followSub) */
+  body.is-playing #thSubText { display: block; max-height: calc(1.34em * 2); overflow: hidden; }
 }
 /* 세로 화면: 그림을 세로로 길게(배경은 가운데를 잘라 씀) */
 @media (orientation: portrait) {
