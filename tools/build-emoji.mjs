@@ -25,6 +25,7 @@ for (const [file, from, to] of [['app.js', 'const FIGURES', '];'], ['scene3d.js'
 for (const s of STORIES) {
   for (const e of s.scene?.items || []) used.add(e);
   if (s.emoji) used.add(s.emoji);
+  for (const c of Object.values(s.cast || {})) if (c.e) used.add(c.e);
 }
 const out = path.resolve('art/emoji');
 fs.mkdirSync(out, { recursive: true });

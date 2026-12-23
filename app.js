@@ -91,7 +91,7 @@ const UI = {
     shelf: '이야기 목록', kids: '어린이', teens: '청소년', app: 'Read Lab', toCover: '처음 표지로', theater: '극장 모드', theaterExit: '극장 모드 끝내기', video: '영상(MP4)으로 저장', videoShort: '영상 저장', videoVoice: (n, m) => `목소리 만드는 중 ${n}/${m}`, videoSound: '소리 섞는 중', videoFrames: (p) => `영상 만드는 중 ${p}%`, videoCancel: '그만두기', videoDone: '영상을 저장했어요', videoNeed: '이야기를 열고 AI 목소리가 준비되면 만들 수 있어요', videoNeed3d: '3D 장면이 켜져 있어야 영상을 만들 수 있어요', videoFail: (m) => `영상을 만들지 못했어요 (${m})`, videoNote: '한 번 만들어 두면 볼 때는 목소리 합성이 없어요. 화면을 켜 둔 채 기다려 주세요.', scene3d: '3D 장면', scene3dNote: '끄면 그림으로 보여요. 기기가 뜨거울 때 끄세요.', ai: 'AI 목소리', aiTitle: '안내 보기', aiCover: '목소리는 AI가 만들어요',
     settings: '설정', langName: '언어', qualityNote: '좋게 할수록 만드는 데 오래 걸려요.', seek: '듣는 위치', srcPick: '이야기 모음 고르기', shelfPick: '모음에서 고르기',
     today: '오늘의 이야기', resumeLabel: '이어 듣기', libSearch: '책 찾기', none: (q) => `‘${q}’ 이야기를 찾지 못했어요.`, noneOther: (a, n) => `${a} 이야기에서 ${n}편 보기`,
-    coverLang: 'English',
+    coverLang: 'English', tocPrev: '앞 모음', tocNext: '다음 모음',
     close: '닫기', playlist: '재생목록', plPlay: '재생', plClear: '비우기', lists: '내 목록', listsBtn: '관리', listPick: '재생할 목록 고르기', listNew: '새 목록 이름', listMake: '만들기', listMain: '기본 목록', listName: '목록 이름', listRename: '이름 바꾸기', listCopy: '복사', listDel: '지우기', listMix: '순서 섞기',
     listSum: (n, m) => (n ? `${n}편, 약 ${m >= 60 ? `${Math.floor(m / 60)}시간${m % 60 ? ` ${m % 60}분` : ''}` : `${m}분`}` : '아직 비어 있어요'), listDelAsk: (n) => `‘${n}’ 목록을 지울까요?`, listCopyName: (n) => `${n} 복사`, listMode: (l, a) => `${a} · ${l}`,
     listNote: '이 브라우저에 저장돼요. 다른 기기로 옮기거나 보관하려면 파일로 저장하세요.', listSave: '파일로 저장', listLoad: '파일 불러오기', listLoaded: (n) => `목록 ${n}개를 불러왔어요.`, listBad: '목록 파일이 아니에요.', addMany: (n) => `${n}편을 모두 담을까요?`, heard: '들음', viewPick: '골라 보기', vAll: '모두 보기', vFav: '즐겨찾기', vRecent: '최근 들은 것', vNew: '안 들은 것', vDone: '들은 것', sortPick: '순서', sBase: '모음 순서', sTitle: '가나다순', sShort: '짧은 것부터', sLong: '긴 것부터', fav: '즐겨찾기',
@@ -122,7 +122,7 @@ const UI = {
     shelf: 'Stories', kids: 'Kids', teens: 'Teens', app: 'Read Lab', toCover: 'Back to the cover', theater: 'Theater mode', theaterExit: 'Exit theater mode', video: 'Save as video (MP4)', videoShort: 'Save video', videoVoice: (n, m) => `Making voices ${n}/${m}`, videoSound: 'Mixing sound', videoFrames: (p) => `Making the video ${p}%`, videoCancel: 'Cancel', videoDone: 'Video saved', videoNeed: 'Open a story and wait for the AI voice to be ready', videoNeed3d: 'Turn on the 3D scene to make a video', videoFail: (m) => `Could not make the video (${m})`, videoNote: 'Once saved, watching it needs no voice making. Keep the screen on while it works.', scene3d: '3D scene', scene3dNote: 'Off shows a drawing instead. Turn it off if the device gets hot.', ai: 'AI voice', aiTitle: 'About', aiCover: 'The voices are made by AI',
     settings: 'Settings', langName: 'Language', qualityNote: 'Better quality takes longer to make.', seek: 'Position', srcPick: 'Choose a collection', shelfPick: 'Choose a collection',
     today: 'Story of the day', resumeLabel: 'Keep listening', libSearch: 'Find a book', none: (q) => `No story found for “${q}”.`, noneOther: (a, n) => `See ${n} in ${a}`,
-    coverLang: '한국어',
+    coverLang: '한국어', tocPrev: 'Earlier collections', tocNext: 'More collections',
     close: 'Close', playlist: 'Playlist', plPlay: 'Play', plClear: 'Clear', lists: 'My lists', listsBtn: 'Manage', listPick: 'Choose a playlist', listNew: 'New list name', listMake: 'Create', listMain: 'My list', listName: 'List name', listRename: 'Rename', listCopy: 'Copy', listDel: 'Delete', listMix: 'Shuffle',
     listSum: (n, m) => (n ? `${n} ${n === 1 ? 'story' : 'stories'}, about ${m >= 60 ? `${Math.floor(m / 60)} h${m % 60 ? ` ${m % 60} min` : ''}` : `${m} min`}` : 'Nothing here yet'), listDelAsk: (n) => `Delete the list “${n}”?`, listCopyName: (n) => `${n} copy`, listMode: (l, a) => `${a} · ${l}`,
     listNote: 'Saved in this browser. Save to a file to keep a copy or move it to another device.', listSave: 'Save to a file', listLoad: 'Load a file', listLoaded: (n) => `Loaded ${n} list(s).`, listBad: 'This is not a list file.', addMany: (n) => `Add all ${n} stories?`, heard: 'Heard', viewPick: 'Show', vAll: 'Everything', vFav: 'Favorites', vRecent: 'Recently played', vNew: 'Not heard yet', vDone: 'Heard', sortPick: 'Order', sBase: 'By collection', sTitle: 'A to Z', sShort: 'Shortest first', sLong: 'Longest first', fav: 'Favorite',
@@ -166,7 +166,7 @@ const SRC_EN = {
   '세계사 이야기': 'World History Tales', '그리스 신화': 'Greek Myths', '세계사': 'World History', '세계 고전': 'World Classics',
   '사기 열전': 'Records of the Grand Historian', '자연과 생태': 'Nature & Ecology',
   '직업 이야기': 'Jobs People Do', '직업과 진로': 'Work & Careers', '마음과 관계': 'Hearts & Relationships', '로봇과 인공지능': 'Robots & AI', '마음과 생활': 'Feelings & Everyday Life', '발명과 로봇': 'Inventions & Robots',
-  '안전 이야기': 'Staying Safe', '명절과 풍습': 'Korean Holidays & Customs', '세계의 문화': 'World Cultures', '세계 나라 여행': 'Countries of the World',
+  '안전 이야기': 'Staying Safe', '논리 이야기': 'Logic Stories', '명절과 풍습': 'Korean Holidays & Customs', '세계의 문화': 'World Cultures', '세계 나라 여행': 'Countries of the World',
   '그림과 음악': 'Art & Music', '생각 실험': 'Thought Experiments', '수학 이야기': 'Math Stories', '경제 이야기': 'Economics Stories', '한국사': 'Korean History',
   '인물 이야기': 'Lives', '마음의 과학': 'Science of the Mind', '토론 이야기': 'Debates', '예술 이야기': 'Stories of Art', '과학사 이야기': 'Turning Points in Science',
 };
@@ -734,6 +734,27 @@ function renderLists() {
     return li;
   }));
 }
+// 표지 선반: 모음이 화면보다 많으면 좌우 단추와 마우스 휠로 넘김(휴대폰은 밀기)
+function tocNav() {
+  const t = $('coverToc');
+  const max = t.scrollWidth - t.clientWidth;
+  $('tocPrev').disabled = t.scrollLeft < 4;
+  $('tocNext').disabled = t.scrollLeft > max - 4;
+}
+{
+  const t = $('coverToc');
+  const go = (d) => t.scrollBy({ left: d * t.clientWidth * 0.7, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  $('tocPrev').onclick = () => go(-1);
+  $('tocNext').onclick = () => go(1);
+  t.addEventListener('scroll', tocNav, { passive: true });
+  addEventListener('resize', tocNav);
+  t.addEventListener('wheel', (e) => {
+    if (e.ctrlKey || Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    const before = t.scrollLeft;
+    t.scrollLeft += e.deltaY * (e.deltaMode === 1 ? 30 : 1);
+    if (t.scrollLeft !== before) e.preventDefault(); // 끝까지 가면 화면이 그대로 움직이게 둠
+  }, { passive: false });
+}
 $('listsBtn').onclick = () => { $('listMsg').textContent = ''; $('lists').showModal(); renderLists(); };
 $('listForm').onsubmit = (e) => {
   e.preventDefault();
@@ -881,6 +902,8 @@ function figureOf(name) {
   const items = [...el.scene.querySelectorAll('.item')];
   const own = items.find((n) => n.dataset.name === name); // 3D 장면에서 이름을 붙여 세운 인물
   if (own) return own;
+  const e = story?.cast?.[name]?.e;
+  if (e !== undefined) return (e && items.find((n) => emojiFile(n.dataset.e) === emojiFile(e))) || null;
   for (const [ems, re] of FIGURES) {
     if (!re.test(name)) continue;
     const hit = items.find((n) => ems.includes(n.dataset.e));
@@ -1623,6 +1646,13 @@ function mount3d() {
     extras.push(n);
   };
   for (const name of names) {
+    // 이야기가 정한 모습(cast의 e). 빈 글자면 세우지 않음: 이름만으로는 알 수 없는 동물·물건
+    const e = story.cast[name].e;
+    if (e !== undefined) {
+      const mine = e && items.find((n) => !claimed.has(n) && emojiFile(n.dataset.e) === emojiFile(e));
+      if (mine) { claimed.add(mine); mine.dataset.name = name; } else if (e && !used.has(e)) addExtra(name, e);
+      continue;
+    }
     const hit = FIGURES.find(([, re]) => re.test(name));
     if (hit) {
       const mine = items.find((n) => !claimed.has(n) && hit[0].includes(n.dataset.e));
@@ -2348,6 +2378,7 @@ function renderCover() {
     return b;
   }));
   $('coverToc').scrollLeft = 0;
+  tocNav();
   const last = loadLast();
   const resume = $('coverResume');
   const lastStory = last && stories.find((s) => s.id === last.id);

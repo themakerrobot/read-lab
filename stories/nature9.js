@@ -230,7 +230,7 @@ export default [
     ],
     cast: {
       해설: { voice: 'F2', speed: 0.95 },
-      판사: { voice: 'M4', speed: 0.95 },
+      판사: { voice: 'M4', speed: 0.95, e: '🐙' },
       갈매기: { voice: 'M1', speed: 1.1 },
       칠게: { voice: 'F4', speed: 1.15 },
       도요새: { voice: 'F3', speed: 1.0 },

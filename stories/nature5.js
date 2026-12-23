@@ -384,9 +384,9 @@ export default [
     ],
     cast: {
       해설: { voice: 'F2', speed: 0.95 },
-      막내: { voice: 'F4', speed: 1.15, age: 'child' },
+      막내: { voice: 'F4', speed: 1.15, age: 'child', e: '' },
       보초누나: { voice: 'F1', speed: 1.05 },
-      이모: { voice: 'F3', speed: 1.0 },
+      이모: { voice: 'F3', speed: 1.0, e: '' },
     },
     lines: [
       ['해설', '해가 떠오르자 모래땅 굴에서 미어캣들이 하나둘 나왔어요.'],
