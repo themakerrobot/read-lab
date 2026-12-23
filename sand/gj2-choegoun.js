@@ -29,7 +29,7 @@ export default (k) => {
   // 황제 관의 구슬발
   const beads = (w, z) => [-w, w].map((x) => [-9, 9].map((d) => line(`M${x + d * z},0 v${50 * z}`, 3 * z) + [14, 32, 50].map((y) => dot(x + d * z, y * z, 5.5 * z)).join('')).join('')).join('');
   const emp = (o = {}) => { const p = { ...EM, ...o }, h = spot(p).head; return `<g>${who(p)}${G(h[0] - 3, h[1] - 38, beads(42, 0.62))}</g>`; };
-  const empBig = (o = {}) => `<g>${empBig({ ...o })}${G(-10 * (o.zoom || 1), -540 * (o.zoom || 1), beads(185, 2.1))}</g>`;
+  const empBig = (o = {}) => `<g>${bust({ ...EM, ...o })}${G(-10 * (o.zoom || 1), -540 * (o.zoom || 1), beads(185, 2.1))}</g>`;
   // 돌 상자: 끈으로 꽁꽁 묶고 봉인 하나
   const box = ({ open = false, inner = '' } = {}) => `<g>${P('M-100,-104 H100 L92,0 H-92Z', `fill="${K}" stroke="${L}" stroke-width="3"`)}${inner}${cut('M-96,-52 H-40 M40,-52 H96 M-60,-104 v52 M58,-52 V0 M-30,-20 h22', 3)}${open ? G(160, -92, `<g transform="rotate(66)">${P('M-108,-14 H108 V16 H-108Z', `fill="${K}" stroke="${L}" stroke-width="3"`)}</g>`) : `${P('M-112,-134 H112 V-102 H-112Z', `fill="${K}" stroke="${L}" stroke-width="3"`)}${line('M-6,-134 V0 M6,-134 V0 M-112,-86 H112 M-112,-74 H112', 5, L)}<rect x="-22" y="-100" width="44" height="40" fill="${RED}" stroke="${L}" stroke-width="3"/>`}</g>`;
   const wave = (x, y, n = 3) => Array.from({ length: n }, (_, i) => line(`M${x + i * 26},${y - 20 - i * 9} q${14 + i * 3},${20 + i * 9} 0,${40 + i * 18}`, 7)).join('');
