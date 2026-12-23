@@ -28,7 +28,8 @@
 //   어린이: kround 동글 / ksnub 들창코 / kdome 짱구 / kchubby 통통 / kear 큰 귀 / kbuck 앞니 / kpoint 뾰족 / ksmall 작은 얼굴 / ksquare 네모
 // ■ 눈 eyes dot·big 부리부리·moon 반달·shut 감음·droop 처짐·sly 흘김·sleepy 졸림·wide 동그람·lash 속눈썹·up 위를 봄·squint 찡긋·glass 안경·patch 안대
 //   눈썹 brow none·thin·thick·angry·sad·raise·one 일자·bushy 흰 털   입 mouth smile·flat·sad·smirk·pout·grin 이·open·laugh·shout·oh·teeth 앞니·wail·tongue
-//   mood happy·laugh·sad·cry·angry·shout·scared·surprise·sly·sleep·talk·calm·think·proud·dizzy: 눈·눈썹·입을 한꺼번에(안경·안대는 남음)
+//   mood happy·laugh·sad·cry·angry·shout·scared·surprise·sly·sleep·talk·calm·think·proud·dizzy: 눈·눈썹·입을 한꺼번에(안경·안대·흰 눈썹은 남음)
+//     mood 와 함께 따로 적은 eyes·brow·mouth 가 이김: { ...A, mood:'sad', eyes:'up' } 처럼 mood 뒤에 적음. 인물 묶음에 먼저 적어 둔 eyes·brow 는 mood 를 따름
 //   old 주름, grey 흰 머리·수염, blush 볼연지, freckle 주근깨, mole 점, earring 귀고리, head 머리 크기 배율
 // ■ 머리 hair (hairC 'dark'·'mid'·'light')
 //   두루 short·crop 바짝·part 가르마·slick 넘김·spiky 뻗침·messy 더벅·cowlick 한 가닥·bowl 바가지·curly·wavy·page 단발·bob·long·straight·pony·side 옆묶음·twin 양갈래·braids 짧은 땋음·bun·updo 올림·high 높은 묶음·ringlet 늘어진 곱슬·bald·ring 옆머리만·wisp 몇 가닥·tuft 배냇머리
@@ -175,8 +176,8 @@ export default (k) => {
   /* ---------- 눈·눈썹·입 ---------- */
   const w = (d, x = 2.6) => line(d, x * Z, FL), wf = (d) => P(d, `fill="${L}" ${rim(2 * Z)}`), ball0 = (x, y, r) => dot(x, y, r, L, rim(2.2 * Z)); // 흰자
   const EYES = {
-    dot: () => dot(10, -4, 4.1, FL), big: () => ball0(10, -4, 6.6) + dot(12, -4, 2.9), moon: () => w('M3.500,-2 q6,-8 12.500,0', 3), shut: () => w('M3.500,-5 q6,6.500 12.500,0', 3), droop: () => wf('M3,-6 L17,-4 C17,3 6,4 3,-6Z') + w('M2,-10 L17,-5', 2.4) + dot(11, -2.5, 2),
-    sly: () => wf('M2,-3 L16,-7 C17,1 6,3 2,-3Z') + dot(12, -3.5, 2.1), sleepy: () => wf('M3,-4 H17 C17,3 5,3 3,-4Z') + dot(11, -2.5, 2), wide: () => ball0(9, -5, 8) + dot(10, -5, 2.2), lash: () => dot(10.5, -4, 3.4, FL) + w('M7,-7 L1,-10 M6,-4 L0,-5', 2.2), up: () => ball0(10, -4, 6.4) + dot(11, -7.5, 2.8),
+    dot: () => dot(10, -4, 4.1, FL), big: () => ball0(10, -4, 6.6) + dot(12, -4, 2.9), moon: () => w('M3.500,-2 q6,-8 12.500,0', 3), shut: () => w('M3.500,-5 q6,6.500 12.500,0', 3), droop: () => wf('M3,-3 L17,-7.500 C18,1.500 7,4 3,-3Z') + w('M0.500,-2.500 L18,-8.500', 2.6) + dot(11.5, -2.8, 2.3),
+    sly: () => wf('M2,-5.500 L17,-4.500 C16,2 5,2 2,-5.500Z') + w('M1,-6.500 L18,-5', 2.4) + dot(13, -3, 2.1), sleepy: () => wf('M3,-4 H17 C17,3 5,3 3,-4Z') + dot(11, -2.5, 2), wide: () => ball0(9, -5, 8) + dot(10, -5, 2.2), lash: () => dot(10.5, -4, 3.4, FL) + w('M7,-7 L1,-10 M6,-4 L0,-5', 2.2), up: () => ball0(10, -4, 6.4) + dot(11, -7.5, 2.8),
     squint: () => w('M3,-7 L13,-4 L4,-1', 2.8), glass: () => `<circle cx="10" cy="-4" r="8.500" fill="none" stroke="${FL}" stroke-width="${2.6 * Z}"/>` + dot(10, -4, 2.8, FL) + w('M1.500,-5 L-13,-7', 2.4), patch: () => P('M1,-11 H18 L15,3 C10,6 5,4 3,1Z', `fill="${K}" stroke="${L}" stroke-width="${2.2 * Z}"`) + w('M1,-10 L-20,-14 M4,2 L-18,14', 2),
   };
   const BROW = {
@@ -194,13 +195,14 @@ export default (k) => {
     happy: ['moon', 'raise', 'smile'], laugh: ['moon', 'raise', 'laugh'], sad: ['droop', 'sad', 'sad'], cry: ['shut', 'sad', 'wail'], angry: ['big', 'angry', 'sad'], shout: ['big', 'angry', 'shout'], scared: ['wide', 'sad', 'oh'], surprise: ['wide', 'raise', 'open'],
     sly: ['sly', 'thin', 'smirk'], sleep: ['shut', 'none', 'flat'], talk: [null, null, 'open'], calm: ['dot', 'none', 'flat'], think: ['up', 'raise', 'pout'], proud: ['shut', 'raise', 'smirk'], dizzy: ['squint', 'sad', 'tongue'],
   };
+  const STRONG = new Set(['open', 'laugh', 'shout', 'wail', 'sad', 'pout', 'grin', 'tongue', 'oh']);
   // 크게 볼 때의 눈: 흰자·눈동자·빛
   const bigEye = (e, [lx, ly] = [0, 0]) => {
     if (['shut', 'moon', 'squint'].includes(e)) return EYES[e]() + (e === 'shut' ? w('M4,-1 l-2,3 M8,1.500 l-1,3.500 M13,0 l1,3', 2) : '');
     if (e === 'glass') return `<circle cx="10" cy="-4" r="10" fill="none" stroke="${FL}" stroke-width="1.500"/>${w('M0,-5 L-13,-7', 2.6)}<g transform="translate(2,-.8) scale(.8)">${bigEye('dot', [lx, ly])}</g>`;
     if (e === 'patch') return EYES.patch();
-    const s = { big: 1.14, wide: 1.2, up: 1.14 }[e] || 1.05, lid = { droop: 'M0,-10 L18,-5', sly: 'M0,-6 L18,-9.500', sleepy: 'M0,-6 H18' }[e], dy = e === 'up' ? -2 : 0;
-    return `<g transform="translate(9.500,-4) scale(${s})"><path d="M-8,0.500 C-6,-8 5,-9 7.500,-1 C6,6.500 -5,7 -8,0.500Z" fill="${L}" ${rim(1.5)}/>${dot(0.8 + lx, -0.6 + ly + dy, 4.9)}${dot(2.5 + lx, -2.6 + ly + dy, 1.9, L)}${dot(-1 + lx, 1.8 + ly + dy, 0.9, L)}</g>${lid ? P(`${lid} V-15 H0Z`, `fill="${FK}"`) + w(lid, 2.4) : w('M1,-8 C6,-15.500 14,-15 18.500,-8', 1.7)}${e === 'lash' ? w('M2,-7.500 l-4,-3 M5,-10.500 l-3,-4 M9,-12 l-1,-4', 2) : ''}`;
+    const s = { big: 1.14, wide: 1.2, up: 1.14 }[e] || 1.05, lid = { droop: 'M0,-4 L18.500,-10', sly: 'M0,-7.500 L18.500,-5.500', sleepy: 'M0,-6 H18' }[e], dy = e === 'up' ? -2 : 0;
+    return `<g transform="translate(9.500,-4) scale(${s})"><path d="M-8,0.500 C-6,-8 5,-9 7.500,-1 C6,6.500 -5,7 -8,0.500Z" fill="${L}" ${rim(1.5)}/>${dot(0.8 + lx, -0.6 + ly + dy, 4.9)}${dot(2.5 + lx, -2.6 + ly + dy, 1.9, L)}${dot(-1 + lx, 1.8 + ly + dy, 0.9, L)}</g>${lid ? P(`${lid} V-11.500 H0Z`, `fill="${FK}"`) + w(lid, 2.4) : w('M1,-8 C6,-15.500 14,-15 18.500,-8', 1.7)}${e === 'lash' ? w('M2,-7.500 l-4,-3 M5,-10.500 l-3,-4 M9,-12 l-1,-4', 2) : ''}`;
   };
 
   /* ---------- 머리 모양 ---------- (b 몸 뒤, f 얼굴 위) */
@@ -293,7 +295,7 @@ export default (k) => {
     hood: () => T('M20,-18 C8,-44 -26,-52 -50,-38 C-36,-28 -34,-8 -32,12 C-30,28 -18,32 4,30 C-8,14 -8,-10 20,-18Z') + V('M-26,-24 C-26,-6 -24,8 -20,20', 2.4), cone: () => T('M-22,-12 C-16,-20 14,-24 22,-14 L-10,-86Z') + V('M-20,-17 C-6,-24 10,-24 20,-19') + TD(-10, -88, 7), jester: () => T('M22,-12 C28,-34 44,-40 54,-20 C36,-54 10,-46 2,-32 C-8,-58 -44,-54 -52,-20 C-40,-34 -28,-24 -24,-8 C-8,-17 8,-18 22,-12Z') + TD(54, -17, 6) + TD(-52, -17, 6) + V('M2,-31 V-18', 2.4),
     crown: () => T('M-20,-13 L-28,-50 L-12,-34 L0,-58 L12,-35 L29,-48 L22,-13Z') + TD(-28, -51, 5) + TD(0, -60, 5.5) + TD(29, -50, 5) + V('M-21,-18 C-6,-23 8,-23 22,-19') + dot(0, -31, 4.5, tc.p), coronet: () => T('M-20,-14 L-24,-36 L-13,-27 L-4,-42 L5,-28 L17,-38 L21,-15Z') + V('M-20,-18 C-6,-23 8,-23 20,-19'), tiara: () => T('M-10,-23 L-10,-39 L-1,-32 L6,-48 L12,-32 L22,-36 L20,-14Z') + dot(6, -30, 3, tc.p), laurel: () => line('M-23,-4 C-18,-20 4,-26 20,-15', 4 * Z, tc.o) + [[-24, -4, 14], [-22, -14, 34], [-14, -23, 58], [-3, -27, 80], [8, -26, 102], [18, -19, 124]].map(([x, y, r]) => TE(x, y, 4.2, 9.5, r)).join(''),
     helm: () => T('M-24,22 C-32,-8 -22,-40 0,-43 C22,-41 30,-14 28,4 L22,26 C6,30 -10,30 -24,22Z') + line('M2,-7 H28', 6 * Z, L) + V('M3,-20 V20 M12,6 v6 M19,5 v6', 2.6) + T('M-2,-42 C-10,-72 -50,-70 -58,-30 C-46,-42 -30,-38 -8,-34Z'), greek: () => T('M28,-34 C14,-72 -42,-68 -52,-24 C-56,0 -52,14 -60,30 C-40,26 -30,6 -26,-12 C-16,-34 6,-40 28,-34Z') + V('M8,-55 L5,-42 M-12,-58 L-9,-44 M-30,-51 L-22,-38 M-44,-34 L-31,-26 M-50,-12 L-35,-10', 2.6) + T('M-26,22 C-32,-8 -26,-36 2,-39 C22,-38 26,-18 25,-10 L6,-12 L8,2 L16,2 L14,26 L4,20 L-6,28Z'),
-    top: () => T('M-20,-18 L-24,-72 C-10,-78 14,-78 26,-72 L22,-18Z') + T('M-40,-14 C-20,-26 24,-28 42,-16 C24,-10 -20,-8 -40,-14Z') + V('M-20,-28 C-6,-33 10,-33 22,-29', 4.5), bowler: () => T('M-23,-16 C-26,-52 24,-54 25,-18Z') + T('M-38,-16 C-28,-10 -20,-14 0,-18 C20,-20 30,-16 40,-20 C34,-8 -28,-2 -38,-16Z') + V('M-22,-23 C-8,-29 10,-29 23,-25'), tricorn: () => T('M-46,-26 C-30,-22 -16,-34 0,-46 C16,-36 30,-24 52,-24 C36,-8 20,-10 4,-12 C-16,-12 -32,-8 -46,-26Z') + V('M-40,-23 C-20,-14 20,-16 44,-21', 2.8), fedora: () => T('M-22,-15 C-24,-36 -20,-50 -8,-46 C0,-42 6,-50 16,-46 C24,-42 22,-28 24,-17Z') + T('M-40,-10 C-20,-20 20,-24 44,-14 C26,-8 -20,-6 -40,-10Z') + V('M-21,-22 C-6,-28 10,-28 22,-24', 4),
+    top: () => T('M-20,-18 L-24,-72 C-10,-78 14,-78 26,-72 L22,-18Z') + T('M-40,-14 C-20,-26 24,-28 42,-16 C24,-10 -20,-8 -40,-14Z') + V('M-20,-28 C-6,-33 10,-33 22,-29', 4.5), bowler: () => T('M-23,-16 C-26,-52 24,-54 25,-18Z') + T('M-38,-16 C-28,-10 -20,-14 0,-18 C20,-20 30,-16 40,-20 C34,-8 -28,-2 -38,-16Z') + V('M-22,-23 C-8,-29 10,-29 23,-25'), tricorn: () => T('M-20,-24 C-20,-54 22,-56 24,-28Z') + T('M34,-8 C38,-18 42,-28 52,-42 C40,-38 28,-34 14,-20Z') + T('M-50,-44 C-40,-26 -12,-36 20,-22 L36,-6 C6,-10 -36,-6 -50,-44Z') + V('M-43,-33 C-32,-22 -8,-28 18,-16 L27,-9 M46,-34 C41,-29 38,-22 35,-14', 2.6) + dot(-14, -22, 4.2, tc.p), fedora: () => T('M-22,-15 C-24,-36 -20,-50 -8,-46 C0,-42 6,-50 16,-46 C24,-42 22,-28 24,-17Z') + T('M-40,-10 C-20,-20 20,-24 44,-14 C26,-8 -20,-6 -40,-10Z') + V('M-21,-22 C-6,-28 10,-28 22,-24', 4),
     bonnet: () => T('M-30,6 C-40,-34 -4,-42 10,-36 L32,-40 C40,-24 36,-6 26,2 C22,-14 8,-18 -4,-10 C-10,0 -12,14 -8,22 C-20,24 -28,18 -30,6Z') + V('M10,-36 C2,-28 -2,-18 -5,-9 M30,-34 C32,-22 30,-12 26,-4', 2.4), beret: () => T('M-30,-14 C-48,-30 -20,-46 4,-42 C26,-40 30,-22 20,-14 C6,-19 -12,-18 -30,-14Z') + V('M-24,-17 C-8,-22 8,-22 19,-18', 2.6) + limb([[-6, -42], [-8, -50]], 4), night: () => T('M23,-11 C16,-40 -20,-48 -38,-26 C-50,-8 -44,12 -52,26 C-38,26 -30,12 -25,-5 C-8,-15 8,-17 23,-11Z') + TD(-52, 31, 8) + V('M-23,-9 C-8,-18 8,-20 21,-16') + V('M-26,-30 C-20,-24 -18,-18 -18,-12 M-40,-10 L-28,-8', 2.4), sailor: () => T('M-22,-14 L-32,-32 C-14,-44 20,-44 34,-32 L22,-14Z') + V('M-22,-19 C-6,-24 10,-24 22,-19 M-30,-31 C-10,-37 14,-37 32,-31', 2.4) + T('M-22,-14 L-38,8 L-30,10 L-18,-8Z'),
     wimple: () => T('M22,-14 C20,-34 -4,-42 -20,-28 C-36,-10 -34,30 -46,62 L-10,56 L4,36 C-6,14 -6,-12 22,-14Z') + V('M20,-20 C4,-26 -16,-14 -20,10 C-22,28 -26,42 -32,54', 2.4), beanie: () => T('M-24,-6 C-28,-42 22,-46 23,-12Z') + V('M-23,-13 C-8,-19 10,-20 22,-18 M-12,-34 V-20 M0,-38 V-21 M12,-34 V-21', 2.6) + TD(-2, -42, 8), ball: () => T('M-24,-8 C-28,-40 22,-44 22,-14 L48,-10 C44,-4 26,-8 14,-10Z') + V('M-22,-12 C-8,-17 8,-18 22,-15 M-2,-37 C-6,-30 -7,-22 -7,-17', 2.4) + TD(-1, -38, 3),
     witch: () => T('M-22,-14 C-18,-44 -14,-70 -46,-92 C-8,-90 16,-56 22,-18Z') + T('M-54,-6 C-26,-24 22,-28 50,-12 C24,-8 -24,-1 -54,-6Z') + V('M-20,-22 C-8,-27 8,-27 20,-24', 4),
@@ -316,7 +318,9 @@ export default (k) => {
     setSkin(o.skin);
     const F = typeof o.face === 'object' ? o.face : FACES[o.face] || FACES.plain, m = MOOD[o.mood] || [];
     const grey = o.grey ?? o.white, spec = o.eyes === 'glass' || o.eyes === 'patch';
-    const eye = spec ? o.eyes : m[0] || o.eyes || 'dot', brow = m[1] && o.brow !== 'bushy' ? m[1] : o.brow || 'none', mouth = m[2] || o.mouth || (F.teeth ? 'teeth' : F.big ? 'grin' : 'smile');
+    // mood 와 함께 따로 적은 것이 이김: mood 뒤에 적었거나, cast 가 뽑은 바탕과 다르거나, 뚜렷한 입(open·laugh…). 인물의 타고난 눈·눈썹(먼저 적은 것)은 mood 를 따름
+    const ks = Object.keys(o), own = (n) => o[n] && (!o.mood || (o.base?.[n] ? o[n] !== o.base[n] : ks.indexOf(n) > ks.indexOf('mood')) || (n === 'mouth' && STRONG.has(o[n]) && o.base?.mouth !== o.mouth));
+    const eye = spec || own('eyes') ? o.eyes : m[0] || o.eyes || 'dot', brow = own('brow') ? o.brow : m[1] && o.brow !== 'bushy' ? m[1] : o.brow || 'none', mouth = own('mouth') ? o.mouth : m[2] || o.mouth || (F.teeth ? 'teeth' : F.big ? 'grin' : 'smile');
     const hat = HAT[o.hat] ? o.hat : 'none', ww = F.w || 1, tt = F.t || 0, beard = BEARD[o.beard] ? o.beard : 'none';
     hc = ink(o.hairC || (grey ? 'light' : 'dark')); bc = ink(o.beardC || (grey ? 'light' : 'dark')); tc = ink(o.hatC || (o.red === 'hat' ? 'red' : 'dark')); tieC = o.red === 'tie' ? RED : L;
     const hairN = hat === 'none' || LOW.has(hat) ? o.hair || 'short' : FULL.has(hat) ? 'bald' : underHat(o.hair || 'short');
@@ -693,8 +697,9 @@ export default (k) => {
     if (prop === true) o.prop = pick('prop', kid ? 'ball flower basket stick book lantern' : old ? 'cane gnarl staff basket lantern fan' : { kr: 'fan basket hoe book lantern broom', west: 'basket hoe broom book pail lantern', modern: 'bag umbrella book flower' }[land] || 'basket staff scroll bowl lantern'); else if (prop) o.prop = prop;
     else if (body === 'bent' && roll('cane') < 0.6) o.prop = pick('cn', 'cane gnarl');
     if (body === 'bent' && ['cane', 'gnarl', 'staff'].includes(o.prop)) o.arm = [58, -122];
-    if (mood) o.mood = mood;
     Object.assign(o, rest);
+    o.base = { eyes: o.eyes, brow: o.brow, mouth: o.mouth }; // 타고난 표정: mood 가 있으면 mood 를 따름
+    if (mood) o.mood = mood;
     Object.defineProperty(o, 'toString', { value: () => who(o), enumerable: false });
     return o;
   };
