@@ -1290,6 +1290,7 @@ function setTheater(on) {
   fxEnd();
   theater = on;
   document.body.classList.toggle('theater-on', on);
+  theaterWake();
   if (on) {
     $('thStage').append(el.scene);
     theaterEl.hidden = false;
@@ -1308,7 +1309,17 @@ function setTheater(on) {
 }
 $('theaterBtn').onclick = () => setTheater(!theater);
 $('theaterExit').onclick = () => setTheater(false);
-$('thStage').onclick = () => { if (ready && story) { ensureCtx(); el.play.click(); } };
+// 재생바는 듣는 동안 2.5초 뒤 숨고, 화면을 누르거나 마우스를 움직이면 다시 보임. 숨어 있을 때 누르면 멈추지 않고 보이기만 함
+let idleTimer = 0;
+let wokeAt = 0;
+function theaterWake() {
+  if (document.body.classList.contains('th-idle')) wokeAt = performance.now();
+  document.body.classList.remove('th-idle');
+  clearTimeout(idleTimer);
+  if (theater && playing) idleTimer = setTimeout(() => { if (theater && playing) document.body.classList.add('th-idle'); }, 2500);
+}
+for (const ev of ['pointermove', 'pointerdown', 'keydown', 'focusin']) addEventListener(ev, () => { if (theater) theaterWake(); }, true);
+$('thStage').onclick = () => { if (performance.now() - wokeAt < 700) return; if (ready && story) { ensureCtx(); el.play.click(); } };
 document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && theater && wentFull) setTheater(false); });
 
 /* ---------- 책 펼침: 넓은 가로 화면에서는 왼쪽에 그림, 오른쪽에 글 ---------- */
@@ -2232,6 +2243,7 @@ function renderPlayState() {
   bgm.sync(playing, story?.scene?.bg, bgmSetOf(story?.source));
   sfx.sync(playing, story?.scene?.bg);
   document.body.classList.toggle('is-playing', playing);
+  theaterWake();
   depthWake();
   scene3d.poke();
   setIcon(el.play, playing ? 'pause' : 'play');
