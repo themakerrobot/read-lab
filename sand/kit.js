@@ -14,7 +14,9 @@ export function createKit() {
     return `<g${x ? ` transform="${x}"` : ''}${op ? ` opacity="${from != null ? (on ? 1 : 0) : Math.max(0.6, op[k])}"` : ''}>${inner}</g>`;
   };
   const when = (a, inner, b = 99) => (at.step >= a && at.step < b ? inner : ''); // 단계 a 부터 b 전까지만
-  const N = (name, x, y) => { at.names[name] = [x / 1200, y / 675]; return ''; }; // 이름 말풍선 자리
+  // 이름 말풍선 자리. 그림 글 안에 표를 남겨, 이 단계에 실제로 그려진 자리만 쓰임(when 안의 다른 단계 것은 빠짐)
+  const N = (name, x, y) => { at.names[name] = [x / 1200, y / 675]; return `<!--n:${name}|${x}|${y}-->`; };
+  const spots = (svg) => { for (const m of svg.matchAll(/<!--n:([^|]*)\|([^|]*)\|([^|]*?)-->/g)) at.names[m[1]] = [m[2] / 1200, m[3] / 675]; return at.names; };
   const G=(x,y,inner,s=1,flip=1,rot=0)=>`<g transform="translate(${x},${y}) rotate(${rot}) scale(${s*flip},${s})">${inner}</g>`;
   const P=(d,x='')=>`<path d="${d}" ${x}/>`;
   const limb=(pts,w)=>P('M'+pts[0]+(pts.length===3?' Q'+pts[1]+' '+pts[2]:' L'+pts[1]),`fill="none" stroke="${K}" stroke-width="${w}"`);
@@ -128,5 +130,5 @@ ${seed ? P('M76,-6 q14,-6 18,4 q-6,10 -18,2Z', `fill="${R}"`) : ''}${sore ? cut(
   const snow = (n = 60, y1 = 560, x0 = 0) => Array.from({ length: n }, (_, i) => { const j = i + (at.line % 2) * 3; return `<circle cx="${x0 + ((j * 137.5) % (1200 - x0))}" cy="${(j * 211 + i * 17) % y1}" r="${3 + (i % 3) * 1.6}" fill="${L}"/>`; }).join('');
   const drift = (d = 'M-40,560 C160,520 320,560 520,548 C760,534 900,566 1240,536 V612 H-40Z') => P(d, `fill="${L}"`); // 쌓인 눈
   const wall = (x, w, h) => `<g fill="${K}">${P(`M${x},${580 - h} h${w} v${h} h${-w}Z M${x - 12},${568 - h} h${w + 24} v18 h${-w - 24}Z`)}</g>`;
-  return { at, K, L, RED: R, thead, A, when, N, G, P, limb, cut, eye, child, basket, mom, tigerWalk, tigerUp, pine, house, jar, grass, hills, ground, cloud, star, rope, moon, tree, well, sorghum, man, granny, club, goblin, swallow, gourd, gourdHalf, saw, coins, sack, chestnut, turtle, mat, matRoll, jige, stove, steam, bowl, cow, baby, gotgam, room, lamp, snow, drift, wall };
+  return { at, spots, K, L, RED: R, thead, A, when, N, G, P, limb, cut, eye, child, basket, mom, tigerWalk, tigerUp, pine, house, jar, grass, hills, ground, cloud, star, rope, moon, tree, well, sorghum, man, granny, club, goblin, swallow, gourd, gourdHalf, saw, coins, sack, chestnut, turtle, mat, matRoll, jige, stove, steam, bowl, cow, baby, gotgam, room, lamp, snow, drift, wall };
 }

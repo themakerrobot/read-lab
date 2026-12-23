@@ -33,7 +33,7 @@ for (const id of SAND) {
       if (who === '해설') return;
       const s = list.filter((x) => x[lang][0] <= line).at(-1);
       Object.assign(kit.at, { line, step: s[lang].filter((n) => n <= line).length - 1, names: {} });
-      s.draw();
+      kit.spots(s.draw());
       if (!kit.at.names[who]) fail(id, `${lang} ${line}번 줄: ${who} 말풍선 자리 없음(장면 ${scenes.indexOf(s) + 1})`);
     });
   }
@@ -42,6 +42,8 @@ for (const id of SAND) {
     s.ko.forEach((line, step) => {
       Object.assign(kit.at, { line, step, names: {} });
       const d = s.draw();
+      kit.spots(d);
+      if (/<[a-z][^<>]*<!--n:/i.test(d)) fail(id, `장면 ${k + 1}: N() 이 태그 속성 안에 있음`);
       if (/undefined|NaN/.test(d)) fail(id, `장면 ${k + 1}-${step + 1}: 빠진 값`);
       const stack = [];
       for (const [, close, tag, self] of d.matchAll(/<(\/?)([a-z]+)[^>]*?(\/?)>/gi)) {

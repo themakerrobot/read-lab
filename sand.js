@@ -56,7 +56,7 @@ async function drawnPic(src, st) {
   kit.at.step = Math.max(0, from.filter((n) => n <= line).length - 1);
   kit.at.names = {};
   const body = sc.draw();
-  const names = kit.at.names;
+  const names = kit.spots(body);
   const [a, b] = TONE[sc.sky] || TONE.day;
   const [cx, cy] = sc.light || [0.5, 0.35];
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" stroke-linecap="round" stroke-linejoin="round"><defs><radialGradient id="sky" cx="${cx}" cy="${cy}" r=".95"><stop offset="0" stop-color="#000" stop-opacity="${a}"/><stop offset="1" stop-color="#000" stop-opacity="${b}"/></radialGradient><linearGradient id="half"><stop offset=".45" stop-opacity="0"/><stop offset=".75" stop-opacity=".42"/></linearGradient></defs><rect width="${W}" height="${H}" fill="#fff"/><rect width="${W}" height="${H}" fill="url(#sky)"/>${body}</svg>`;
