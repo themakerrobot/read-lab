@@ -1,7 +1,7 @@
 // 화왕계. ko·en: 단계마다 시작하는 본문 줄 번호
 // 신문왕 — 길고 갸름한 얼굴, 나뭇가지 모양 금관, 턱을 괴는 버릇 / 설총 — 자그마하고 다부짐, 검은 두건, 늘 두루마리
 // 모란왕 — 겹겹이 큰 꽃잎이 얼굴을 둘러쌈, 배불뚝이 임금 / 장미 — 붉은 꽃잎 머리, 잎 달린 가는 몸, 붉은 볼
-// 할미꽃 — 고개 숙인 종 모양 꽃을 쓰고 흰 머리와 긴 수염, 꼬부랑 허리, 성긴 베옷과 지팡이
+// 할미꽃 — 고개 숙인 종 모양 꽃을 쓰고 등으로 늘어진 흰 머리와 흰 염소수염, 꼬부랑 허리, 성긴 베옷과 지팡이
 import korea from './kit-korea.js';
 import look from './kit-look.js';
 import stage from './kit-stage.js';
@@ -15,7 +15,7 @@ export default (k) => {
   const SC = cast('gj2-hwawang-설총', { sex: 'm', age: 45, land: 'kr', face: 'round', hair: 'short', hat: 'tanggeon', hatC: 'dark', wear: 'durumagi', body: 'stocky', height: 0.85, beard: 'stache', beardC: 'dark', pattern: undefined, topC: 'light', lowC: 'light', prop: undefined });
   const PEO = cast('gj2-hwawang-모란', { sex: 'm', age: 40, land: 'kr', face: 'double', hair: 'bald', hat: undefined, wear: 'dopo', body: 'belly', beard: 'three', beardC: 'dark', pattern: 'flower', on: 'all', topC: 'dark', lowC: 'dark', prop: undefined });
   const ROS = cast('gj2-hwawang-장미', { sex: 'f', age: 20, land: 'kr', face: 'heart', hair: 'bald', hat: undefined, wear: 'chima', body: 'slight', eyes: 'lash', blush: true, red: 'low', pattern: 'leaf', on: 'low', topC: 'dark', lowC: 'light', prop: undefined });
-  const HAL = cast('gj2-hwawang-할미꽃', { sex: 'm', age: 78, land: 'kr', face: 'wrinkle', hair: 'long', hairC: 'light', hat: undefined, wear: 'durumagi', body: 'bent', beard: 'long', beardC: 'light', brow: 'sad', pattern: 'lattice', on: 'all', topC: 'light', lowC: 'light', prop: undefined });
+  const HAL = cast('gj2-hwawang-할미꽃', { sex: 'm', age: 78, land: 'kr', face: 'wrinkle', hair: 'ring', hairC: 'light', hat: undefined, wear: 'durumagi', body: 'bent', beard: 'goatee', beardC: 'light', brow: 'sad', pattern: 'lattice', on: 'all', topC: 'light', lowC: 'light', prop: undefined });
   // 신라 금관
   const silla = `<g>${P('M-30,0 H30 V-13 H-30Z', `fill="${L}" stroke="${K}" stroke-width="4"`)}${[-22, 0, 22].map((x) => line(`M${x},-12 V-60 M${x - 9},-36 V-25 H${x + 9} V-36 M${x - 9},-56 V-45 H${x + 9} V-56`, 5)).join('')}${line('M24,0 V26 M-26,0 V26', 4)}${dot(24, 30, 5)}${dot(-26, 30, 5)}</g>`;
   const king = (o = {}) => { const p = { ...SM, ...o }, h = spot(p).head; return `<g>${who(p)}${G(h[0], h[1] - 15, silla)}</g>`; };
@@ -30,9 +30,10 @@ export default (k) => {
   const rosBig = (o = {}) => `<g>${G(-30, -300, `${petals(7, 180, 110, 110, RED, 9)}`)}${bust({ ...ROS, zoom: 0.76, ...o })}${G(-14, -372, `${P('M-24,14 C-40,-20 -10,-38 4,-28 C26,-32 34,-10 26,2 C8,-8 -8,-6 -16,14Z', `fill="${RED}" stroke="${L}" stroke-width="2"`)}${cut('M-14,-6 q4,-16 18,-14', 1.8)}`, 5.2)}</g>`;
   // 고개 숙인 종 모양 꽃(솜털)
   const bell = `<g>${line('M-6,-34 C-20,-70 -50,-60 -58,-30', 6)}${P('M-36,4 C-38,-30 -14,-42 4,-38 C26,-34 34,-16 32,6 L20,-4 L10,8 L-2,-3 L-14,8 L-24,-3Z', `fill="${K}" stroke="${L}" stroke-width="3"`)}${cut('M-20,-10 q4,-16 14,-20 M4,-8 q2,-14 -2,-22 M18,-10 q-2,-12 -8,-18', 3)}</g>`;
-  const hal = (o = {}) => { const p = { ...HAL, ...o }, h = spot(p).head; return `<g>${who(p)}${G(h[0] - 4, h[1] - 16, bell, 1, 1, 8)}</g>`; };
-  const halBig = (o = {}) => `<g>${bust({ ...HAL, zoom: 0.72, ...o })}${G(-8, -372, bell, 4.5, 1, 6)}</g>`;
-
+  // 등으로 늘어진 흰 머리(얼굴은 가리지 않음)
+  const mane = `${P('M-10,-26 C-34,-24 -36,4 -34,24 C-33,42 -42,56 -50,66 C-34,72 -12,60 -8,36 C-4,14 -2,-8 -10,-26Z', `fill="${L}" stroke="${K}" stroke-width="2.6"`)}${line('M-22,-10 C-28,14 -20,34 -34,58 M-14,0 C-18,20 -12,36 -22,56', 2.4)}`;
+  const hal = (o = {}) => { const p = { ...HAL, ...o }, h = spot(p).head; return `<g>${who(p)}${G(h[0], h[1], mane)}${G(h[0] - 4, h[1] - 16, bell, 1, 1, 8)}</g>`; };
+  const halBig = (o = {}) => `<g>${G(4, -216, mane, 5.4)}${bust({ ...HAL, zoom: 0.72, ...o })}${G(-8, -372, bell, 4.5, 1, 6)}</g>`;
   // 심부름 드는 작은 꽃들
   const folk = (i, o = {}) => { const h = spot(o).head; const f = [() => petals(9, 26, 11, 20, L), () => petals(5, 24, 18, 20, K), () => petals(12, 26, 8, 20, L), () => petals(6, 24, 14, 22, L)][i % 4](); return `<g>${G(h[0], h[1], f)}${who(o)}</g>`; };
   const F = [['f', 'chima', 'slight'], ['m', 'jeogori', 'short'], ['f', 'chima', 'pear'], ['m', 'durumagi', 'thin']].map(([sex, wear, body], i) => cast(`gj2-hwawang-꽃${i}`, { sex, wear, body, age: 30, land: 'kr', hair: 'bald', hat: undefined, beard: undefined, prop: undefined }));
@@ -62,7 +63,7 @@ ${when(1, `${G(560, 700, halBig({ mood: 'calm' }))}${N('할미꽃', 560, 50)}${s
     { ko: [10, 11, 12], en: [9, 10, 11], sky: 'day', light: [0.5, 0.4], draw: () => { const st = on(2) ? 2 : on(1) ? 1 : 0; return `${ground('M-40,600 H1240 V715 H-40Z')}${st < 2 ? `${G(250, 606, hal({ mood: 'talk', prop: 'cane', arm: st ? [84, -170] : [70, -120], ...(st ? { prop: undefined } : {}) }), 1.75)}${N('할미꽃', 300, 170)}` : ''}
 ${when(0, s.thought(`${P('M740,440 C780,380 870,370 850,300 C836,250 890,220 890,170 L920,170 C930,220 890,250 916,300 C950,370 930,400 920,440Z', `fill="${L}" stroke="${K}" stroke-width="6"`)}${[[720, 330, 0.7], [790, 250, 0.5], [1010, 330, 0.85], [980, 230, 0.5]].map(([x, y, z]) => G(x, y + 40, `${line('M0,0 C4,-50 -6,-80 24,-96 C44,-100 50,-90 50,-78', 7)}${G(50, -60, bell, 0.6)}${line('M0,-20 l-26,-20 M0,-20 l24,-24', 7)}`, z * 1.3)).join('')}`, { x: 850, y: 250, r: 230, ry: 190, from: [420, 260] }), 1)}
 ${when(1, `${G(830, 606, q.meal({ big: true }), 2.2)}${P('M1010,120 A92,92 0 1 0 1012,120Z', `fill="${L}" stroke="${RED}" stroke-width="10"`)}${herb(1010, 260, 1)}`, 2)}
-${when(2, `${throne(930, 604, 1.4)}${G(930, 492, peo({ sit: true, mood: 'think', arm: [40, -190] }), 1.3, -1)}${N('모란왕', 910, 80)}${G(330, 606, hal({ kneel: true, mood: 'talk', arm: [104, -70] }), 1.8)}${herb(585, 560, 1)}${N('할미꽃', 370, 200)}`)}`; } },
+${when(2, `${throne(930, 604, 1.4)}${G(930, 492, peo({ sit: true, mood: 'think', arm: [40, -190] }), 1.3, -1)}${N('모란왕', 910, 80)}${(() => { const o = { kneel: true, mood: 'talk', arm: [122, -138] }, h = spot({ ...HAL, ...o }).hand; return `${G(330, 606, hal(o), 1.8)}${herb(330 + h[0] * 1.8 + 22, 606 + h[1] * 1.8 + 6, 1)}`; })()}${N('할미꽃', 370, 200)}`)}`; } },
     // 누구를 고르시겠습니까
     { ko: [13, 14, 15], en: [12, 12, 12], sky: 'day', light: [0.5, 0.4], draw: () => `${when(0, `${hall()}${ground('M-40,600 H1240 V715 H-40Z')}${throne(600, 604, 1.5)}${G(600, 484, peo({ sit: true, mood: 'think', arm: [36, -200] }), 1.35)}${N('모란왕', 600, 70)}${G(260, 606, ros({ mood: 'smile', arm: [60, -170] }), 1.35)}${G(950, 606, hal({ prop: 'cane', arm: [70, -120], mood: 'calm' }), 1.35, -1)}${G(420, 640, q.halo(folk(1, { ...F[1], back: true }), 4), 0.75)}${G(780, 640, q.halo(folk(3, { ...F[3], back: true }), 4), 0.75)}`, 1)}
 ${when(1, `${G(600, 720, peoBig({ mood: 'think', look: on(2) ? [2, 0] : [-1.5, 0] }), 0.98)}${N('모란왕', 600, 40)}${G(1070, 690, ros({ mood: 'smile', arm: [60, -200] }), on(2) ? 1.7 : 1.4, -1)}${G(130, 690, hal({ mood: 'sad', prop: 'cane', arm: [70, -120] }), 1.3)}`)}` },
