@@ -7,7 +7,7 @@
 import korea from './kit-korea.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, limb, cut, at, pine, hills, ground, star, moon, cloud, grass } = k;
-  const q = korea(k);
+  const q = korea(k, { view: 'front' });
   /* 이 이야기의 사람: 얼굴 옆선·몸집을 숫자로 정해 새로 만듦(발끝 원점, 오른쪽을 봄) */
   const line = (d, w = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${w}" ${x}`);
   const dot = (x, y, r, c = K) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
@@ -56,7 +56,7 @@ export default (k) => {
   const fan = (c = K) => q.fan({ red: c === RED });
   const pack = (s = 1) => `<g transform="scale(${s})">${P('M-34,6 C-50,-26 -30,-52 0,-54 C30,-52 50,-26 34,6Z M-6,-48 C-30,-74 -36,-56 -10,-46Z M6,-48 C30,-74 36,-56 10,-46Z', `fill="${K}" stroke="${L}" stroke-width="3"`)}${[[-20, -12], [4, -4], [22, -18], [-4, -30], [-30, -28]].map(([x, y]) => dot(x, y, 4.4, L)).join('')}</g>`;
   /* 숯총각 */
-  const manHead = (m) => hf(m, { hair: 'messy', face: 'wide', nose: 'big', brow: m === 'wow' ? 'up' : 'thick', onFace: k.pen('M-17,7 l9,-2 M-16,12 l8,-2 M18,8 l7,2', 2.6) });
+  const manHead = (m) => hf(m, { hair: 'messy', face: 'wide', nose: 'big', brow: m === 'wow' ? 'up' : 'thick', onFace: P('M-19,5 q6,-4 10,0 q2,4 -3,5 q1,4 -4,4 q-5,-3 -3,-9Z', 'fill="#8d7a63"') });
   const manFig = fig({ H: 190, sw: 36, hw: 32, leg: 78, lw: 28, aw: 22, hs: 1.26, neck: 12, kind: 'pants', head: manHead, arm: [[34, 44], [62, 26]], deco: ({ t, T }) => cut(`M6,${t + 2} L-12,${t + 40} M6,${t + 2} L26,${t + 38} M-32,${t + T * 0.84} H38`, 4) + line(`M-30,${t + 14} L-22,${t + T * 0.8} M30,${t + 14} L28,${t + T * 0.8}`, 3, L, 'stroke-dasharray="9 8"') });
   /* 숯가마: 돌을 쌓은 둥근 가마 */
   const kiln = ({ gold = 0, fire = true, smoke = true } = {}) => { const rows = [[0, 9, 176], [1, 8, 156], [2, 6, 122], [3, 4, 72]]; let i = 0; const st = rows.map(([r, n, w]) => Array.from({ length: n }, (_, c) => { const x = -w + (c + 0.5) * ((2 * w) / n), y = -22 - r * 42, g = (i++ * 7) % 10 < gold; return Math.abs(x) < 58 && r < 2 ? '' : `<ellipse cx="${x.toFixed(0)}" cy="${y}" rx="${((w / n) * 0.96).toFixed(0)}" ry="20" fill="${g ? GOLD : K}" stroke="${g ? K : L}" stroke-width="${g ? 4 : 3}"/>${g ? line(`M${(x - 8).toFixed(0)},${y - 4} l8,-6`, 3) : ''}`; }).join('')).join('');
@@ -70,7 +70,7 @@ export default (k) => {
     { ko: [0], en: [0], sky: 'day', light: [0.5, 0.35], draw: () => `<rect width="1200" height="600" fill="#fff" opacity=".6"/>${G(600, 520, q.folding({ n: 10, h: 400, w: 96 }), 1.05)}${ground('M-40,512 H1240 V715 H-40Z')}${cut('M-40,560 H1240 M-40,626 H1240 M200,512 L120,715 M500,512 L470,715 M760,512 L800,715 M1040,512 L1130,715', 3)}${P('M390,540 H810 L850,586 H350Z', `fill="${RED}" stroke="${L}" stroke-width="5"`)}
 ${G(600, 570, q.halo(dad({ sit: true, arm2: [[-40, 40], [-20, 76]], arm: [[40, 40], [70, 54]] }), 6), 1.8)}${G(170, 640, q.halo(big({ arm: [[34, 20], [44, -4]], hold: fan() }), 5), 1.35)}${G(350, 650, q.halo(mid({}), 5), 1.2)}${G(1010, 650, q.halo(lil({ m: 'happy' }), 5), 1.4, -1)}` },
     // 누구 덕에 잘 사느냐(얼굴 가까이, 담뱃대)
-    { ko: [1], en: [1], sky: 'day', light: [0.62, 0.35], draw: () => `${G(330, 810, dad({ m: 'talk', hd: -10, arm: [[60, 6], [92, -16]], hold: pipe(110) }), 2.6)}${N('아버지', 340, 66)}${line('M720,250 q-30,-40 0,-80 q30,-40 0,-80', 18, K, 'opacity=".3"')}${ground('M-40,630 H1240 V715 H-40Z')}${G(850, 632, big({ arm: [[30, 30], [34, 50]] }), 0.95, -1)}${G(980, 632, mid({ arm: [[26, 34], [30, 40]] }), 0.95, -1)}${G(1100, 632, lil({ arm: [[26, 34], [30, 40]] }), 0.95, -1)}` },
+    { ko: [1], en: [1], sky: 'day', light: [0.62, 0.35], draw: () => `${G(330, 826, dad({ m: 'talk', hd: -10, arm: [[60, 6], [92, -16]], hold: pipe(110) }), 2.6)}${N('아버지', 340, 66)}${line('M720,250 q-30,-40 0,-80 q30,-40 0,-80', 18, K, 'opacity=".3"')}${ground('M-40,630 H1240 V715 H-40Z')}${G(850, 632, big({ arm: [[30, 30], [34, 50]] }), 0.95, -1)}${G(980, 632, mid({ arm: [[26, 34], [30, 40]] }), 0.95, -1)}${G(1100, 632, lil({ arm: [[26, 34], [30, 40]] }), 0.95, -1)}` },
     // 아버지 덕분이지요 / 둘째도
     { ko: [2, 3], en: [2, 2], sky: 'day', light: [0.4, 0.35], draw: () => `${sun(330, 260, 220)}${G(390, 930, big({ m: 'happy', hd: 4, arm: [[62, 36], [66, 6]], hold: fan(RED) }), 3)}${N('큰딸', 400, 96)}${when(1, G(890, 930, mid({ m: 'happy', hd: 6, arm: [[36, 10], [22, -14]], arm2: [[40, 30], [50, 0]] }), 4))}` },
     // 저는 제 복에 사는 것 같아요 → 올려다본 큰 아버지

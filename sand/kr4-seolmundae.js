@@ -6,7 +6,7 @@ import animals from './kit-animals.js';
 import korea from './kit-korea.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, limb, cut, at, pine, hills, ground, star, moon, cloud, grass } = k;
-  const an = animals(k), q = korea(k);
+  const an = animals(k), q = korea(k, { view: 'front' });
   /* 이 이야기의 사람: 얼굴 옆선·몸집을 숫자로 정해 새로 만듦(발끝 원점, 오른쪽을 봄) */
   const line = (d, w = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${w}" ${x}`);
   const dot = (x, y, r, c = K) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;

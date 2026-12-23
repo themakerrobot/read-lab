@@ -7,7 +7,7 @@ import animals from './kit-animals.js';
 import korea from './kit-korea.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, limb, cut, at, pine, hills, ground, star, moon, cloud, grass } = k;
-  const an = animals(k), q = korea(k);
+  const an = animals(k), q = korea(k, { view: 'front' });
   /* 이 이야기의 사람: 얼굴 옆선·몸집을 숫자로 정해 새로 만듦(발끝 원점, 오른쪽을 봄) */
   const line = (d, w = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${w}" ${x}`);
   const dot = (x, y, r, c = K) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
@@ -37,7 +37,7 @@ export default (k) => {
   /* 사위: st — hat 초립, braid 총각, samo 신랑 */
   const chorip = `<g>${P('M-34,-15 Q4,-28 42,-13 Q4,-5 -34,-15Z M-13,-19 L-10,-44 H16 L20,-18Z', `stroke="${L}" stroke-width="2"`)}${cut('M-12,-24 H18', 3)}${P('M-6,-40 C-16,-70 -34,-72 -38,-60 C-30,-58 -20,-50 -10,-36Z', `fill="${RED}"`)}</g>`;
   const samo = `<g>${P('M-22,-12 C-26,-34 -26,-60 -8,-62 C6,-63 8,-48 9,-36 C21,-36 26,-24 24,-12Z')}${cut('M-21,-17 H23', 2.6)}<ellipse cx="-46" cy="-30" rx="20" ry="9" transform="rotate(14,-46,-30)"/><ellipse cx="48" cy="-30" rx="20" ry="9" transform="rotate(-14,48,-30)"/></g>`;
-  const sawiHead = (st = 'hat') => (m) => hf(m, { face: 'long', ear: 'big', hair: st === 'braid' ? 'plain' : 'up', under: st === 'hat' || st === 'samo', eyes: ['smile', 'talk'].includes(m) ? 'big' : undefined, brow: 'up', mouth: { smile: 'open', happy: 'laugh', talk: 'laugh' }[m], blush: true, onFace: { smile: P('M6,11.5 h5 v3.6 h-5Z', `fill="${L}"`), happy: P('M6,11.2 h5.4 v5 h-5.4Z', `fill="${L}"`), talk: P('M6,11.2 h5.4 v5 h-5.4Z', `fill="${L}"`) }[m] || '' }, { back: st === 'braid' ? line('M-14,12 C-34,34 -32,70 -36,104', 11) + cut('M-36,44 l12,2 M-40,64 l12,2 M-41,84 l12,2', 2.2) : st === 'none' ? dot(0, -36, 8) : '', hat: st === 'hat' ? `<g transform="translate(1,-6)">${chorip}</g>` : st === 'samo' ? `<g transform="translate(3,-5)">${samo}</g>` : '' });
+  const sawiHead = (st = 'hat') => (m) => hf(m, { face: 'long', hair: st === 'braid' ? 'plain' : 'up', under: st === 'hat' || st === 'samo', eyes: ['smile', 'talk'].includes(m) ? 'big' : undefined, brow: 'up', mouth: { smile: 'open', happy: 'laugh', talk: 'laugh' }[m], blush: true, onFace: { smile: P('M6,11.5 h5 v3.6 h-5Z', `fill="${L}"`), happy: P('M6,11.2 h5.4 v5 h-5.4Z', `fill="${L}"`), talk: P('M6,11.2 h5.4 v5 h-5.4Z', `fill="${L}"`) }[m] || '' }, { back: k.lit('<ellipse cx="-19" cy="2" rx="7" ry="9"/><ellipse cx="25" cy="2" rx="7" ry="9"/>', 2.4) + (st === 'braid' ? line('M-14,12 C-34,34 -32,70 -36,104', 11) + cut('M-36,44 l12,2 M-40,64 l12,2 M-41,84 l12,2', 2.2) : st === 'none' ? dot(0, -36, 8) : ''), hat: st === 'hat' ? `<g transform="translate(1,-6)">${chorip}</g>` : st === 'samo' ? `<g transform="translate(3,-5)">${samo}</g>` : '' });
   const sawiC = (st) => ({ H: 232, sw: 17, hw: 26, leg: 118, lw: 19, aw: 13, hs: 1.24, neck: 24, hx: 4, foot: 1.7, kind: 'pants', head: sawiHead(st), arm: [[20, 54], [50, 64]], arm2: [[-20, 50], [-26, 92]], nape: () => `<ellipse rx="20" ry="29"/><ellipse cx="-21" cy="5" rx="7" ry="10"/><ellipse cx="21" cy="5" rx="7" ry="10"/>${st === 'hat' ? chorip : ''}`, deco: ({ t, T }) => cut(`M6,${t + 2} L-8,${t + 34} M6,${t + 2} L18,${t + 32} M4,${t + 32} C-4,${t + 50} 2,${t + 60} -4,${t + 74} M4,${t + 32} C14,${t + 48} 10,${t + 58} 16,${t + 66} M-24,${t + T * 0.86} H28`, 3) });
   const groom = fig(sawiC('hat')), lad = fig(sawiC('braid')), capless = fig(sawiC('none')), wedman = fig(sawiC('samo'));
   /* 어머니 */
