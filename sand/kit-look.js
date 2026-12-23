@@ -195,6 +195,7 @@ export default (k) => {
     happy: ['moon', 'raise', 'smile'], laugh: ['moon', 'raise', 'laugh'], sad: ['droop', 'sad', 'sad'], cry: ['shut', 'sad', 'wail'], angry: ['big', 'angry', 'sad'], shout: ['big', 'angry', 'shout'], scared: ['wide', 'sad', 'oh'], surprise: ['wide', 'raise', 'open'],
     sly: ['sly', 'thin', 'smirk'], sleep: ['shut', 'none', 'flat'], talk: [null, null, 'open'], calm: ['dot', 'none', 'flat'], think: ['up', 'raise', 'pout'], proud: ['shut', 'raise', 'smirk'], dizzy: ['squint', 'sad', 'tongue'],
   };
+  Object.assign(MOOD, { smile: [null, null, 'smile'], smirk: ['sly', 'raise', 'smirk'], grin: ['moon', 'raise', 'grin'] });
   const STRONG = new Set(['open', 'laugh', 'shout', 'wail', 'sad', 'pout', 'grin', 'tongue', 'oh']);
   // 크게 볼 때의 눈: 흰자·눈동자·빛
   const bigEye = (e, [lx, ly] = [0, 0]) => {
@@ -576,12 +577,33 @@ export default (k) => {
       + `<g transform="scale(${ww},1)">${FULL.has(hat) ? T('M0,-42 C-26,-40 -32,-16 -30,6 C-30,22 -36,34 -40,44 C-16,54 16,54 40,44 C36,34 30,22 30,6 C32,-16 26,-40 0,-42Z') + V('M0,-34 C-3,-6 -3,18 0,40 M-14,-22 C-18,0 -18,16 -22,34 M14,-22 C18,0 18,16 22,34', 2.4) : (st ? st() : '') + (hat === 'veil' ? T('M0,-38 C-26,-36 -30,-10 -32,20 L-38,96 H38 L32,20 C30,-10 26,-36 0,-38Z') + V('M-12,-20 L-18,88 M12,-20 L18,88', 2.4) : `<g transform="translate(0,2)">${HAT[hat]()}</g>`)}</g>`;
   };
 
+  /* ---------- 이름 살피기 ---------- */
+  // 비슷한 이름은 별명으로 받아 줌
+  const ALIAS = {};
+  const TONE = { dark: 1, mid: 1, light: 1, red: 1 };
+  const KNOWN = { mood: MOOD, eyes: EYES, brow: BROW, mouth: MOUTH, face: FACES, hair: HAIR, hat: HAT, beard: BEARD, body: BODY, wear: WEAR, pattern: PATTERN, pattern2: PATTERN, hem: PATTERN, prop: PROP, prop2: PROP, hold: PROP, hold2: PROP, pack: PACK,
+    topC: TONE, lowC: TONE, hatC: TONE, hairC: TONE, beardC: TONE, capeC: TONE, skin: { dark: 1, light: 1 }, on: { top: 1, low: 1, all: 1 }, red: { hat: 1, top: 1, low: 1, belt: 1, cape: 1, scarf: 1, tie: 1, goreum: 1, beads: 1 } };
+  const has = (t, n) => Object.prototype.hasOwnProperty.call(t, n);
+  // 검사할 때(node)만 모르는 이름을 한 번씩 알림. 브라우저에서는 조용함
+  const node = typeof window === 'undefined' && typeof process !== 'undefined' && !!process.versions?.node, told = new Set();
+  const warn = (kind, v) => { if (node && !told.has(kind + v)) { told.add(kind + v); console.warn(`kit-look: 모르는 이름 ${kind}: '${v}'`); } };
+  const tidy = (o) => {
+    let out = o;
+    for (const n in KNOWN) {
+      let v = o[n]; if (typeof v !== 'string' || !v || v.includes('<')) continue;
+      if (ALIAS[n] && has(ALIAS[n], v)) { v = ALIAS[n][v]; if (out === o) out = { ...o }; out[n] = v; if (o.base?.[n] === o[n]) out.base = { ...out.base, [n]: v }; }
+      if (v !== 'none' && !has(KNOWN[n], v)) warn(n, v);
+    }
+    return out;
+  };
+
   /* ---------- 부르는 함수 ---------- */
   const LIEHAIR = new Set(['braid', 'braids', 'twobraid', 'andes', 'long', 'straight', 'wavy', 'loose', 'pony', 'side', 'twin', 'locs', 'ringlet', 'jjok', 'bun']);
-  const who = (o = {}) => figure(o.lie ? { ...o, hair: LIEHAIR.has(o.hair) ? 'page' : o.hair, cape: false, pack: null, satchel: false } : o, !!o.back);
-  const back = (o = {}) => figure({ ...o, hd: 0, lean: o.lean || 0 }, true);
+  const who = (o0 = {}) => { const o = tidy(o0); return figure(o.lie ? { ...o, hair: LIEHAIR.has(o.hair) ? 'page' : o.hair, cape: false, pack: null, satchel: false } : o, !!o.back); };
+  const back = (o = {}) => figure({ ...tidy(o), hd: 0, lean: o.lean || 0 }, true);
   // 얼굴을 크게: 아래 가운데가 원점(화면 아래에 맞춤), 높이 약 600
-  const bust = (o = {}) => {
+  const bust = (o0 = {}) => {
+    const o = tidy(o0);
     setSkin(o.skin);
     const m = bodyOf(o), W = typeof o.wear === 'object' ? { ...WEAR.tunic, ...o.wear } : WEAR[o.wear] || WEAR.tunic, ti = ink(o.red === 'top' ? 'red' : o.topC || W.tc), zoom = o.zoom || 1, ww = Math.min(1.35, (m.sh / 30) ** 0.7), bw = ww * (m.small ? 1.02 : 1), s = 7.8;
     const a = area(-118, 0, curve([[0, -60 * bw], [0.3, -190 * bw], [1, -285 * bw - m.hu * 2]]), curve([[0, 74 * bw], [0.3, 180 * bw], [1, 255 * bw]]));
@@ -596,8 +618,10 @@ export default (k) => {
 
   /* ---------- 손 크게 ---------- */
   // 손가락: 굵은 선 하나씩, 흰 테두리로 떨어져 보이게
+  const HANDS = { open: 1, point: 1, fist: 1, grab: 1, pinch: 1, cup: 1, wave: 1, pray: 1, shake: 1 };
   const hand = ({ pose = 'open', wear = 'tube', cuff = true, sleeve = 220, small = false, old = false, hold = '', hs = 1, hr = 0, skin } = {}) => {
     setSkin(skin);
+    if (!has(HANDS, pose)) warn('pose', pose);
     const fw = small ? 30 : 34, I = skin === 'mid' ? INK.mid : skinInk(), fg = (d, x = fw) => line(d, x + 9, I.o) + line(d, x, I.f), pal = (d) => P(d, `fill="${I.f}" stroke="${I.o}" stroke-width="7"`), nail = (x, y, r) => oval(x, y, 9, 6, r, 'none', `stroke="${I.p}" stroke-width="3.500"`), kn = (d) => line(d, 4.5, I.p);
     const it = hold ? G(0, 0, hold, hs, 1, hr) : '';
     // 팔목과 소매: 손목 (x,y) 에서 r 방향(도)으로 뻗음
@@ -646,6 +670,9 @@ export default (k) => {
     const id = String(label), pick = (salt, list) => { const l = Array.isArray(list) ? list : sp(list); return l[hash(`${id}/${salt}`) % l.length]; }, roll = (salt) => hash(`${salt}:${id}`) / 4294967296;
     const n = typeof age === 'number' ? age : { baby: 1, toddler: 4, kid: 8, teen: 13, adult: 32, old: 72 }[age] || 32;
     const sx = sex ? (/^(f|girl|woman|여)/.test(sex) ? 'f' : 'm') : roll('sex') < 0.5 ? 'm' : 'f', f = sx === 'f', kid = n < 16, old = n >= 60;
+    if (!has(LAND, land)) warn('land', land);
+    if (typeof age !== 'number' && !['baby', 'toddler', 'kid', 'teen', 'adult', 'old'].includes(age)) warn('age', age);
+    if (rank && !['poor', 'rich', 'royal'].includes(rank)) warn('rank', rank);
     const J = LAND[land] || LAND.kr, D = J[kid ? `${sx}k` : sx], A0 = J[sx], poor = rank === 'poor', rich = rank === 'rich' || rank === 'royal';
     const no = new Set(sp(AVOID[land])), faces = sp(n < 14 ? FACE_K : old ? FACE_O : f ? FACE_F : FACE_M).filter((x) => !no.has(x) && !(x === 'kbuck' && no.has('buck')));
     const body = n < 3 ? 'baby' : n < 6 ? 'kid4' : n < 11 ? 'kid8' : n < 15 ? 'kid12' : pick('body', old ? (f ? 'bent bent short pear small fat thin norm slight' : 'bent bent short thin norm belly small stoop fat tall') : n < 19 ? 'slight lanky thin norm small' : rich ? 'fat belly tall stocky norm pear' : f ? 'norm fat thin tall short pear slight stocky small lanky' : 'norm fat thin tall short strong belly stoop lanky stocky slight');

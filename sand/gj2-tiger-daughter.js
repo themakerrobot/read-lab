@@ -18,7 +18,7 @@ export default (k) => {
   const men = [c('m1', { hat: 'towel', body: 'strong', beard: 'bushy', topC: 'dark' }), c('m2', { hat: 'band', body: 'lanky', beard: false, topC: 'light' }), c('m3', { hat: 'paeraengi', body: 'short', beard: 'walrus', topC: 'mid' })];
   const tg = (o = {}) => b.tigerOld(o);
   const face = (m = '', o = {}) => b.tigerOld({ big: true, ...(m ? { mood: m } : {}), ...o });
-  const W = (o = {}) => who({ ...wife, ...o }), D = ({ mood = 'calm', ...o } = {}) => who({ ...dad, ...o, eyes: 'shut', mouth: { smile: 'smile', sad: 'sad', surprise: 'open', calm: 'flat' }[mood] });
+  const W = ({ mood, ...o } = {}) => who({ ...wife, ...o, ...(mood === 'sad' ? { brow: 'sad', mouth: 'sad' } : { mood }) }), D = ({ mood = 'calm', ...o } = {}) => who({ ...dad, ...o, eyes: 'shut', mouth: { smile: 'smile', sad: 'sad', surprise: 'open', calm: 'flat' }[mood] });
   const table = `<g fill="${K}">${P('M-100,-60 H100 V-46 H84 L92,0 H76 L66,-46 H-66 L-76,0 H-92 L-84,-46 H-100Z')}${P('M-70,-62 h50 l-8,-26 h-34Z M20,-62 h56 l-8,-22 h-40Z')}${P('M-62,-88 C-58,-112 -32,-112 -28,-88Z')}</g>${cut('M26,-72 h44 M-62,-74 h36', 3)}`;
   const steam = (x, y) => A(line(`M${x},${y} q-14,-18 0,-36 t0,-36 M${x + 34},${y} q-14,-18 0,-36 t0,-36`, 6, '#8a7458'), { t: [[0, 0], [6, -10]] });
   const room = (inner) => `<rect x="110" y="110" width="980" height="480" fill="#fff" opacity=".65"/><g fill="${K}">${P('M-40,40 H1240 V104 H-40Z M90,100 h28 V600 h-28Z M1082,100 h28 V600 h-28Z')}</g>${inner}${ground('M-40,590 H1240 V715 H-40Z')}`;
