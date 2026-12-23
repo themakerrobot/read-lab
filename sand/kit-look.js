@@ -10,7 +10,9 @@
 //   bust({ 같은 옵션, zoom, look:[dx,dy] })  화면 가득 얼굴: G(600, 675, bust(A)). 높이 약 600(모자가 크면 zoom:.8), look 은 눈동자 방향(±2)
 //   back({ 같은 옵션 })  뒷모습(who({ back:true }) 와 같음)
 //   hand({ pose })  큰 손(너비 약 350, 소매는 왼쪽. 원점은 손바닥 가운데)
-//     pose grab 잡기·point 가리키기·open 펴기·fist 주먹·pray 모으기·pinch 집기·wave 흔들기·cup 받치기   wear 소매 tube·wide·slim·none, sleeve 소매 길이, small 아이 손, old 주름, skin 'light'·'mid', hold 쥔 것(hs 크기, hr 각도)
+//     pose grab 잡기·point 가리키기·open 펴기·fist 주먹·pray 모으기·pinch 집기·wave 흔들기·cup 받치기   wear 소매 tube·wide·slim·none, sleeve 소매 길이, small 아이 손, old 주름, skin 'light'·'dark'·'mid', hold 쥔 것(hs 크기, hr 각도)
+//   skin:'light'·'dark' 살빛(who·cast·bust·back·hand 모두). light 는 모래를 긁어낸 밝은 얼굴·손에 짙은 이목구비. 안 적으면 아래 상수 SKIN. 어느 나라 사람이든 같은 방식
+//     장면에서 얼굴 위에 선을 덧그릴 때는 skin 을 꼭 적어 두면 색이 어긋나지 않음
 //   spot({ 같은 옵션 })  { head, top, hand, hand2: [x,y], tall } 이름표(N)·소품 자리. 보기: N('흥부', 300 + top[0]*s, 580 + top[1]*s)
 //
 // ■ 자세(kit-west 의 person 과 같은 방식)
@@ -26,7 +28,8 @@
 //   어린이: kround 동글 / ksnub 들창코 / kdome 짱구 / kchubby 통통 / kear 큰 귀 / kbuck 앞니 / kpoint 뾰족 / ksmall 작은 얼굴 / ksquare 네모
 // ■ 눈 eyes dot·big 부리부리·moon 반달·shut 감음·droop 처짐·sly 흘김·sleepy 졸림·wide 동그람·lash 속눈썹·up 위를 봄·squint 찡긋·glass 안경·patch 안대
 //   눈썹 brow none·thin·thick·angry·sad·raise·one 일자·bushy 흰 털   입 mouth smile·flat·sad·smirk·pout·grin 이·open·laugh·shout·oh·teeth 앞니·wail·tongue
-//   mood happy·laugh·sad·cry·angry·shout·scared·surprise·sly·sleep·talk·calm·think·proud·dizzy: 눈·눈썹·입을 한꺼번에(안경·안대는 남음)
+//   mood happy·laugh·sad·cry·angry·shout·scared·surprise·sly·sleep·talk·calm·think·proud·dizzy: 눈·눈썹·입을 한꺼번에(안경·안대·흰 눈썹은 남음)
+//     mood 와 함께 따로 적은 eyes·brow·mouth 가 이김: { ...A, mood:'sad', eyes:'up' } 처럼 mood 뒤에 적음. 인물 묶음에 먼저 적어 둔 eyes·brow 는 mood 를 따름
 //   old 주름, grey 흰 머리·수염, blush 볼연지, freckle 주근깨, mole 점, earring 귀고리, head 머리 크기 배율
 // ■ 머리 hair (hairC 'dark'·'mid'·'light')
 //   두루 short·crop 바짝·part 가르마·slick 넘김·spiky 뻗침·messy 더벅·cowlick 한 가닥·bowl 바가지·curly·wavy·page 단발·bob·long·straight·pony·side 옆묶음·twin 양갈래·braids 짧은 땋음·bun·updo 올림·high 높은 묶음·ringlet 늘어진 곱슬·bald·ring 옆머리만·wisp 몇 가닥·tuft 배냇머리
@@ -44,6 +47,7 @@
 //   그리스 chiton·himation·peplos   서아시아 thawb·bisht·kaftan·sirwal   인도 sari·kurta·dhoti·lehenga·sherwani·angrakha   중국 hanfu·ruqun·changshan·tang   일본 kimono·hakama·happi   초원 deel
 //   아프리카 boubou·wrapper·dashiki·shuka·kanga   안데스 poncho·pollera   북아메리카 fringe·fringed(긴 것)   북극 parka   현대 tee·hoodie·suit·shorts·dressm·skirtm·jacket·trench·bodysuit(아기)
 //   topC·lowC 위·아래 짙기 'dark'·'mid'·'light'(먼 데서도 갈라 보이는 가장 큰 실마리), flare 치마폭, belt:false, apron(true·무늬 이름), cape(true·'short', capeC), shawl(true·'light'), poncho, scarf, beads 목걸이, satchel 가방
+//   blush 볼연지(밝은 얼굴의 아이·통통한 볼에는 저절로 작게, blush:false 로 끔)
 //   red 색모래 한 곳: 'hat'·'top'·'low'·'belt'·'cape'·'scarf'·'tie'(댕기)·'goreum'(고름)·'beads'
 // ■ 무늬 pattern stripe·hoop 가로줄·check·dot·bigdot·flower·bolt 번개·patch 기운 자국·button·zigzag·wave·star·diamond·leaf·dash·cross·lattice·hem 밑단·band 띠·fold 주름   on 'top'·'low'·'all', pattern2 아래만 다른 무늬, hem 밑단에 덧댈 무늬
 // ■ 든 것 prop cane·staff·gnarl 굽은 지팡이(바닥까지 저절로 닿음)·book·open 펼친 책·fan·basket·lantern·flower·broom·umbrella·scroll·bowl·hammer·hoe·brush·bag·ball·spoon·pail·flute·stick·bundle   등 pack bundle·quiver·basket·sack·school·baby·lute
@@ -51,6 +55,9 @@
 //
 // ■ 지킬 것: 코·턱·몸집 같은 생김새를 어느 겨레의 표나 못된 사람의 표로 쓰지 않음(cast 는 나라마다 굳은 편견이 있는 옆모습을 빼고 뽑음). 나쁜 역할은 mood·자세·짙기로 나타냄.
 //   깃 머리띠·isicholo 처럼 뜻이 있는 쓰개는 그 고장 이야기에서만 씀.
+// 살빛의 기본값: 'dark' 짙은 모래 얼굴 / 'light' 모래를 긁어낸 밝은 얼굴. 여기만 바꾸면 이 부품을 쓰는 모든 장면이 바뀜
+const SKIN = 'dark';
+
 export default (k) => {
   const { K, L, RED, A, G, P, limb, cut } = k;
   const MID = '#8d8175'; // 반쯤 뿌린 모래(중간 짙기)
@@ -64,6 +71,12 @@ export default (k) => {
   const ink = (t) => INK[t] || INK.dark;
   let Z = 1; // 선 굵기 배율(얼굴을 크게 그릴 때 가늘게)
   const fillOf = (i, w = i.w) => `fill="${i.f}" stroke="${i.o}" stroke-width="${f1(w * Z)}"`;
+
+  // 살빛: FK 살, FL 이목구비 선. 사람마다 그리기 전에 setSkin 으로 맞춤
+  let FK = K, FL = L, lit = false;
+  const setSkin = (v) => { lit = (v || SKIN) === 'light'; [FK, FL] = lit ? [L, K] : [K, L]; };
+  const skinInk = () => (lit ? INK.light : INK.dark);
+  const rim = (x) => (lit ? `stroke="${K}" stroke-width="${f1(x)}"` : ''); // 밝은 살의 짙은 윤곽
 
   /* ---------- 이름에서 고르게 뽑기 ---------- */
   const hash = (s) => { let h = 2166136261; for (const c of String(s)) { h ^= c.codePointAt(0); h = Math.imul(h, 16777619); } h ^= h >>> 15; h = Math.imul(h, 2246822507); h ^= h >>> 13; h = Math.imul(h, 3266489909); return (h ^ (h >>> 16)) >>> 0; };
@@ -161,34 +174,36 @@ export default (k) => {
   };
 
   /* ---------- 눈·눈썹·입 ---------- */
-  const w = (d, x = 2.6) => line(d, x * Z), wf = (d) => P(d, `fill="${L}"`);
+  const w = (d, x = 2.6) => line(d, x * Z, FL), wf = (d) => P(d, `fill="${L}" ${rim(2 * Z)}`), ball0 = (x, y, r) => dot(x, y, r, L, rim(2.2 * Z)); // 흰자
   const EYES = {
-    dot: () => dot(10, -4, 4.1, L), big: () => dot(10, -4, 6.6, L) + dot(12, -4, 2.9), moon: () => w('M3.500,-2 q6,-8 12.500,0', 3), shut: () => w('M3.500,-5 q6,6.500 12.500,0', 3), droop: () => wf('M3,-6 L17,-4 C17,3 6,4 3,-6Z') + w('M2,-10 L17,-5', 2.4) + dot(11, -2.5, 2),
-    sly: () => wf('M2,-3 L16,-7 C17,1 6,3 2,-3Z') + dot(12, -3.5, 2.1), sleepy: () => wf('M3,-4 H17 C17,3 5,3 3,-4Z') + dot(11, -2.5, 2), wide: () => dot(9, -5, 8, L) + dot(10, -5, 2.2), lash: () => dot(10.5, -4, 3.4, L) + w('M7,-7 L1,-10 M6,-4 L0,-5', 2.2), up: () => dot(10, -4, 6.4, L) + dot(11, -7.5, 2.8),
-    squint: () => w('M3,-7 L13,-4 L4,-1', 2.8), glass: () => `<circle cx="10" cy="-4" r="8.500" fill="none" stroke="${L}" stroke-width="${2.6 * Z}"/>` + dot(10, -4, 2.8, L) + w('M1.500,-5 L-13,-7', 2.4), patch: () => P('M1,-11 H18 L15,3 C10,6 5,4 3,1Z', `fill="${K}" stroke="${L}" stroke-width="${2.2 * Z}"`) + w('M1,-10 L-20,-14 M4,2 L-18,14', 2),
+    dot: () => dot(10, -4, 4.1, FL), big: () => ball0(10, -4, 6.6) + dot(12, -4, 2.9), moon: () => w('M3.500,-2 q6,-8 12.500,0', 3), shut: () => w('M3.500,-5 q6,6.500 12.500,0', 3), droop: () => wf('M3,-3 L17,-7.500 C18,1.500 7,4 3,-3Z') + w('M0.500,-2.500 L18,-8.500', 2.6) + dot(11.5, -2.8, 2.3),
+    sly: () => wf('M2,-5.500 L17,-4.500 C16,2 5,2 2,-5.500Z') + w('M1,-6.500 L18,-5', 2.4) + dot(13, -3, 2.1), sleepy: () => wf('M3,-4 H17 C17,3 5,3 3,-4Z') + dot(11, -2.5, 2), wide: () => ball0(9, -5, 8) + dot(10, -5, 2.2), lash: () => dot(10.5, -4, 3.4, FL) + w('M7,-7 L1,-10 M6,-4 L0,-5', 2.2), up: () => ball0(10, -4, 6.4) + dot(11, -7.5, 2.8),
+    squint: () => w('M3,-7 L13,-4 L4,-1', 2.8), glass: () => `<circle cx="10" cy="-4" r="8.500" fill="none" stroke="${FL}" stroke-width="${2.6 * Z}"/>` + dot(10, -4, 2.8, FL) + w('M1.500,-5 L-13,-7', 2.4), patch: () => P('M1,-11 H18 L15,3 C10,6 5,4 3,1Z', `fill="${K}" stroke="${L}" stroke-width="${2.2 * Z}"`) + w('M1,-10 L-20,-14 M4,2 L-18,14', 2),
   };
   const BROW = {
     none: () => '', thin: () => w('M3,-12 q7,-5 13,0', 2.4), thick: () => w('M3,-13 q7,-4 13,1', 4.4), angry: () => w('M3,-15 q7,0 13,4', 3.4), sad: () => w('M2,-9 L15,-15', 3.4), raise: () => w('M3,-15 q7,-7 13,-1', 3), one: () => w('M-1,-13 L19,-12', 4.4),
     bushy: () => P('M1,-10 C4,-19 16,-19 28,-15 L22,-11 L25,-7 L15,-9Z', `fill="${L}" stroke="${K}" stroke-width="${2 * Z}"`),
   };
-  const wm = (d) => P(d, `fill="${L}" stroke="${K}" stroke-width="${2.4 * Z}"`);
+  const wm = (d) => P(d, `fill="${FL}" stroke="${K}" stroke-width="${2.4 * Z}"`);
   const MOUTH = {
     smile: () => w('M8.500,9.500 q4.500,6 10.500,2.500', 2.9), flat: () => w('M9,12.500 h9', 2.8), sad: () => w('M9,15.500 q4,-5 10,-3', 2.6), smirk: () => w('M8,9 q4.500,5.500 11,3.500', 2.6), pout: () => w('M13,12.500 h6', 2.6) + w('M8,17 q4,2 7,1', 2),
     grin: () => wm('M19.500,11 C15.500,11.500 11,11 7,8.500 C9,14.500 14,16.500 19,14.500Z'), open: () => wm('M19.500,11.500 C16,12 12,11.500 8.500,10 C9.500,15 14,17.500 18.500,16Z'), laugh: () => wm('M20,10.500 C15.500,11.500 10,10.500 5.500,7.500 C7,15.500 13.500,19 19.500,16.500Z'),
-    shout: () => wm('M19.500,10.500 C16,10.200 12,10.500 9,11 C8,15 11,19 15,19 C18,19 20,15 19.500,10.500Z'), oh: () => oval(18, 13, 3.4, 4.2, 0, L, `stroke="${K}" stroke-width="${2 * Z}"`), teeth: () => w('M9,10 q4,4 9,2.500', 2.6) + P('M16.500,12 h5 v3.500 q-2.500,1.500 -5,0Z', `fill="${L}"`),
+    shout: () => wm('M19.500,10.500 C16,10.200 12,10.500 9,11 C8,15 11,19 15,19 C18,19 20,15 19.500,10.500Z'), oh: () => oval(18, 13, 3.4, 4.2, 0, FL, `stroke="${K}" stroke-width="${2 * Z}"`), teeth: () => w('M9,10 q4,4 9,2.500', 2.6) + P('M16.500,12 h5 v3.500 q-2.500,1.500 -5,0Z', `fill="${L}" ${rim(1.8 * Z)}`),
     wail: () => wm('M8.500,17 C10,11.500 15,10.500 19.500,11.500 C20,13.500 19.500,15.500 18.800,17 C15.500,14.800 12,15 8.500,17Z'), tongue: () => w('M8,12 q2.500,-3 5,0 t5,0', 2.6),
   };
   const MOOD = {
     happy: ['moon', 'raise', 'smile'], laugh: ['moon', 'raise', 'laugh'], sad: ['droop', 'sad', 'sad'], cry: ['shut', 'sad', 'wail'], angry: ['big', 'angry', 'sad'], shout: ['big', 'angry', 'shout'], scared: ['wide', 'sad', 'oh'], surprise: ['wide', 'raise', 'open'],
     sly: ['sly', 'thin', 'smirk'], sleep: ['shut', 'none', 'flat'], talk: [null, null, 'open'], calm: ['dot', 'none', 'flat'], think: ['up', 'raise', 'pout'], proud: ['shut', 'raise', 'smirk'], dizzy: ['squint', 'sad', 'tongue'],
   };
+  Object.assign(MOOD, { smile: [null, null, 'smile'], smirk: ['sly', 'raise', 'smirk'], grin: ['moon', 'raise', 'grin'] });
+  const STRONG = new Set(['open', 'laugh', 'shout', 'wail', 'sad', 'pout', 'grin', 'tongue', 'oh']);
   // 크게 볼 때의 눈: 흰자·눈동자·빛
   const bigEye = (e, [lx, ly] = [0, 0]) => {
     if (['shut', 'moon', 'squint'].includes(e)) return EYES[e]() + (e === 'shut' ? w('M4,-1 l-2,3 M8,1.500 l-1,3.500 M13,0 l1,3', 2) : '');
-    if (e === 'glass') return `<circle cx="10" cy="-4" r="10" fill="none" stroke="${L}" stroke-width="1.500"/>${w('M0,-5 L-13,-7', 2.6)}<g transform="translate(2,-.8) scale(.8)">${bigEye('dot', [lx, ly])}</g>`;
+    if (e === 'glass') return `<circle cx="10" cy="-4" r="10" fill="none" stroke="${FL}" stroke-width="1.500"/>${w('M0,-5 L-13,-7', 2.6)}<g transform="translate(2,-.8) scale(.8)">${bigEye('dot', [lx, ly])}</g>`;
     if (e === 'patch') return EYES.patch();
-    const s = { big: 1.14, wide: 1.2, up: 1.14 }[e] || 1.05, lid = { droop: 'M0,-10 L18,-5', sly: 'M0,-6 L18,-9.500', sleepy: 'M0,-6 H18' }[e], dy = e === 'up' ? -2 : 0;
-    return `<g transform="translate(9.500,-4) scale(${s})"><path d="M-8,0.500 C-6,-8 5,-9 7.500,-1 C6,6.500 -5,7 -8,0.500Z" fill="${L}"/>${dot(0.8 + lx, -0.6 + ly + dy, 4.9)}${dot(2.5 + lx, -2.6 + ly + dy, 1.9, L)}${dot(-1 + lx, 1.8 + ly + dy, 0.9, L)}</g>${lid ? P(`${lid} V-15 H0Z`, `fill="${K}"`) + w(lid, 2.4) : w('M1,-8 C6,-15.500 14,-15 18.500,-8', 1.7)}${e === 'lash' ? w('M2,-7.500 l-4,-3 M5,-10.500 l-3,-4 M9,-12 l-1,-4', 2) : ''}`;
+    const s = { big: 1.14, wide: 1.2, up: 1.14 }[e] || 1.05, lid = { droop: 'M0,-4 L18.500,-10', sly: 'M0,-7.500 L18.500,-5.500', sleepy: 'M0,-6 H18' }[e], dy = e === 'up' ? -2 : 0;
+    return `<g transform="translate(9.500,-4) scale(${s})"><path d="M-8,0.500 C-6,-8 5,-9 7.500,-1 C6,6.500 -5,7 -8,0.500Z" fill="${L}" ${rim(1.5)}/>${dot(0.8 + lx, -0.6 + ly + dy, 4.9)}${dot(2.5 + lx, -2.6 + ly + dy, 1.9, L)}${dot(-1 + lx, 1.8 + ly + dy, 0.9, L)}</g>${lid ? P(`${lid} V-11.500 H0Z`, `fill="${FK}"`) + w(lid, 2.4) : w('M1,-8 C6,-15.500 14,-15 18.500,-8', 1.7)}${e === 'lash' ? w('M2,-7.500 l-4,-3 M5,-10.500 l-3,-4 M9,-12 l-1,-4', 2) : ''}`;
   };
 
   /* ---------- 머리 모양 ---------- (b 몸 뒤, f 얼굴 위) */
@@ -251,13 +266,13 @@ export default (k) => {
   let bc = INK.dark;
   const B = (d) => P(d, fillOf(bc)), BS = (d, x = 2) => line(d, x * Z, bc.p);
   const BEARD = {
-    none: () => '', goatee: () => B('M10,20 C18,18 22,18 24,17 C28,28 26,42 20,54 C14,46 8,34 10,20Z') + BS('M17,25 C19,34 19,40 19,46'), stache: () => P('M22.500,8.500 C16,6.500 6,9 0,18.500 C8,14.500 17,14.500 22.500,8.500Z', `fill="${L}"`),
-    pencil: () => line('M12,9.500 C18,7 24,8 28,9.500', 3.6 * Z, L), kaiser: () => B('M4,8 C2,0 -4,2 -3,8 C0,18 14,18 21,12 C28,18 40,12 40,2 C39,-4 33,-3 34,2 C32,9 26,8 21,7 C15,6 9,12 4,8Z'),
+    none: () => '', goatee: () => B('M10,20 C18,18 22,18 24,17 C28,28 26,42 20,54 C14,46 8,34 10,20Z') + BS('M17,25 C19,34 19,40 19,46'), stache: () => (lit ? P('M23,8 C16,6 6,9 0,18.500 C8,17 17,16 24,12.500 C26,11 25,8.500 23,8Z', `fill="${bc.f}" stroke="${K}" stroke-width="${1.8 * Z}"`) : P('M22.500,8.500 C16,6.500 6,9 0,18.500 C8,14.500 17,14.500 22.500,8.500Z', `fill="${L}"`)),
+    pencil: () => line('M12,9.500 C18,7 24,8 28,9.500', 3.6 * Z, FL), kaiser: () => B('M4,8 C2,0 -4,2 -3,8 C0,18 14,18 21,12 C28,18 40,12 40,2 C39,-4 33,-3 34,2 C32,9 26,8 21,7 C15,6 9,12 4,8Z'),
     walrus: () => B('M6,11 C11,6 18,6 23,8.500 C29,10 30,19 27,29 C25,23 23,18.500 20,16.500 C13,18 7,26 1,32 C0,23 2,15 6,11Z') + BS('M17,10 C11,12.500 7,18 5,24', 1.8), short: () => B('M-8,8 C0,15 10,13 22,11 C32,22 24,40 10,40 C-6,38 -14,20 -8,8Z'),
     bushy: () => B('M-18,0 C-8,12 4,8 24,8 L34,16 L30,24 L38,34 L28,38 L28,50 L16,48 L10,58 L0,50 L-10,54 L-12,42 L-22,38 L-18,26 L-26,18Z') + BS('M0,20 L-4,36 M12,20 L12,40 M22,18 L26,32'), full: () => B('M-18,-2 C-6,14 8,9 24,9 C40,24 32,48 18,52 C12,60 2,58 -4,50 C-16,48 -26,20 -18,-2Z') + BS('M-6,18 C-6,30 -2,38 2,44 M12,18 C14,30 14,40 12,48'),
     long: () => B('M-12,6 C2,15 12,11 24,10 C36,34 32,70 14,98 C-4,72 -22,32 -12,6Z') + BS('M2,26 C4,46 8,62 13,78 M15,24 C20,42 19,60 17,72'), wide: () => B('M-17,2 C0,15 12,10 24,10 C46,30 46,66 40,84 L26,76 L14,92 L0,78 L-14,86 C-26,62 -28,24 -17,2Z') + BS('M-6,24 C-10,44 -8,56 -8,68 M8,22 V72 M22,22 C28,40 28,54 28,64'),
     mutton: () => B('M-12,-4 C-4,-4 -2,0 -1,6 C2,14 8,14 12,16 C12,26 4,34 -6,32 C-18,26 -18,6 -12,-4Z') + BS('M-8,8 L-10,20 M0,18 L-2,26'), fork: () => B('M-6,10 C4,16 14,12 23,11 C32,26 34,44 38,58 C28,56 20,44 16,34 C12,46 4,56 -6,58 C2,44 -8,26 -6,10Z'), three: () => line('M14,9 C22,10 30,18 32,34 M8,22 C6,34 8,44 12,54 M20,24 C22,34 22,44 18,56', 4 * Z, K) + line('M16,8 C20,9 23,12 24,16', 2 * Z, L),
-    braided: () => B('M-10,8 C0,15 12,12 23,11 C30,22 24,34 12,36 C-2,34 -12,22 -10,8Z') + ball([[12, 40, 6], [12, 50, 5.6], [12, 60, 5]]) + tie(12, 68, 0, 0.8), stubble: () => rep(9, (i) => dot(-6 + (i % 5) * 5.5, 16 + Math.floor(i / 5) * 5, 1.3, L)),
+    braided: () => B('M-10,8 C0,15 12,12 23,11 C30,22 24,34 12,36 C-2,34 -12,22 -10,8Z') + ball([[12, 40, 6], [12, 50, 5.6], [12, 60, 5]]) + tie(12, 68, 0, 0.8), stubble: () => rep(9, (i) => dot(-6 + (i % 5) * 5.5, 16 + Math.floor(i / 5) * 5, 1.3, FL)),
   };
   const GOAT = new Set(['stache', 'pencil', 'kaiser', 'walrus', 'goatee', 'mutton', 'three', 'stubble', 'none']); // 입이 보이는 수염
 
@@ -267,7 +282,7 @@ export default (k) => {
   const HAT = {
     none: () => '',
     // 한국
-    gat: () => T('M-19,-20 L-15,-60 H18 L22,-20Z') + T('M-58,-15 Q2,-32 62,-15 Q2,-8 -58,-15Z') + V('M-17,-27 H20') + line('M-9,-10 Q-2,14 9,24', 2.2 * Z, L), biggat: () => T('M-18,-20 L-14,-54 H17 L21,-20Z') + T('M-80,-10 Q2,-36 84,-10 Q2,-4 -80,-10Z') + V('M-17,-27 H20') + line('M-9,-10 Q-2,14 9,24', 2.2 * Z, L),
+    gat: () => T('M-19,-20 L-15,-60 H18 L22,-20Z') + T('M-58,-15 Q2,-32 62,-15 Q2,-8 -58,-15Z') + V('M-17,-27 H20') + line('M-9,-10 Q-2,14 9,24', 2.2 * Z, FL), biggat: () => T('M-18,-20 L-14,-54 H17 L21,-20Z') + T('M-80,-10 Q2,-36 84,-10 Q2,-4 -80,-10Z') + V('M-17,-27 H20') + line('M-9,-10 Q-2,14 9,24', 2.2 * Z, FL),
     paeraengi: () => T('M-24,-14 C-22,-46 22,-46 25,-14Z') + T('M-44,-12 Q2,-24 46,-12 Q2,-4 -44,-12Z') + V('M-20,-22 H22 M-14,-34 H16', 2.4), satgat: () => T('M-66,2 L2,-58 L70,2 Q2,-10 -66,2Z') + V('M2,-54 L-34,-6 M2,-54 L-6,-9 M2,-54 L20,-8 M2,-54 L48,-4', 2.4),
     jeongja: () => T('M-23,-10 L-27,-40 L-14,-34 L-12,-56 L2,-46 L16,-56 L17,-34 L30,-40 L24,-10Z') + V('M-22,-16 H23 M-16,-32 L-14,-20 M2,-42 V-20 M19,-32 L17,-20', 2.6), tanggeon: () => T('M-22,-11 C-24,-34 -16,-46 -4,-46 L2,-36 C14,-38 21,-28 22,-12Z') + V('M-21,-17 H21', 2.6),
     samo: () => TE(-44, -28, 20, 8, 10) + TE(46, -28, 20, 8, -10) + T('M-23,-10 C-26,-30 -24,-60 -8,-62 C6,-63 8,-50 9,-36 C21,-36 25,-24 23,-10Z') + V('M-22,-16 H22 M-17,-33 C-6,-38 4,-38 13,-34', 2.6), chorip: () => T('M-15,-19 L-12,-46 H14 L18,-19Z') + T('M-42,-15 Q2,-29 46,-15 Q2,-7 -42,-15Z') + V('M-13,-25 H16') + limb([[14, -40], [30, -64]], 4),
@@ -281,7 +296,7 @@ export default (k) => {
     hood: () => T('M20,-18 C8,-44 -26,-52 -50,-38 C-36,-28 -34,-8 -32,12 C-30,28 -18,32 4,30 C-8,14 -8,-10 20,-18Z') + V('M-26,-24 C-26,-6 -24,8 -20,20', 2.4), cone: () => T('M-22,-12 C-16,-20 14,-24 22,-14 L-10,-86Z') + V('M-20,-17 C-6,-24 10,-24 20,-19') + TD(-10, -88, 7), jester: () => T('M22,-12 C28,-34 44,-40 54,-20 C36,-54 10,-46 2,-32 C-8,-58 -44,-54 -52,-20 C-40,-34 -28,-24 -24,-8 C-8,-17 8,-18 22,-12Z') + TD(54, -17, 6) + TD(-52, -17, 6) + V('M2,-31 V-18', 2.4),
     crown: () => T('M-20,-13 L-28,-50 L-12,-34 L0,-58 L12,-35 L29,-48 L22,-13Z') + TD(-28, -51, 5) + TD(0, -60, 5.5) + TD(29, -50, 5) + V('M-21,-18 C-6,-23 8,-23 22,-19') + dot(0, -31, 4.5, tc.p), coronet: () => T('M-20,-14 L-24,-36 L-13,-27 L-4,-42 L5,-28 L17,-38 L21,-15Z') + V('M-20,-18 C-6,-23 8,-23 20,-19'), tiara: () => T('M-10,-23 L-10,-39 L-1,-32 L6,-48 L12,-32 L22,-36 L20,-14Z') + dot(6, -30, 3, tc.p), laurel: () => line('M-23,-4 C-18,-20 4,-26 20,-15', 4 * Z, tc.o) + [[-24, -4, 14], [-22, -14, 34], [-14, -23, 58], [-3, -27, 80], [8, -26, 102], [18, -19, 124]].map(([x, y, r]) => TE(x, y, 4.2, 9.5, r)).join(''),
     helm: () => T('M-24,22 C-32,-8 -22,-40 0,-43 C22,-41 30,-14 28,4 L22,26 C6,30 -10,30 -24,22Z') + line('M2,-7 H28', 6 * Z, L) + V('M3,-20 V20 M12,6 v6 M19,5 v6', 2.6) + T('M-2,-42 C-10,-72 -50,-70 -58,-30 C-46,-42 -30,-38 -8,-34Z'), greek: () => T('M28,-34 C14,-72 -42,-68 -52,-24 C-56,0 -52,14 -60,30 C-40,26 -30,6 -26,-12 C-16,-34 6,-40 28,-34Z') + V('M8,-55 L5,-42 M-12,-58 L-9,-44 M-30,-51 L-22,-38 M-44,-34 L-31,-26 M-50,-12 L-35,-10', 2.6) + T('M-26,22 C-32,-8 -26,-36 2,-39 C22,-38 26,-18 25,-10 L6,-12 L8,2 L16,2 L14,26 L4,20 L-6,28Z'),
-    top: () => T('M-20,-18 L-24,-72 C-10,-78 14,-78 26,-72 L22,-18Z') + T('M-40,-14 C-20,-26 24,-28 42,-16 C24,-10 -20,-8 -40,-14Z') + V('M-20,-28 C-6,-33 10,-33 22,-29', 4.5), bowler: () => T('M-23,-16 C-26,-52 24,-54 25,-18Z') + T('M-38,-16 C-28,-10 -20,-14 0,-18 C20,-20 30,-16 40,-20 C34,-8 -28,-2 -38,-16Z') + V('M-22,-23 C-8,-29 10,-29 23,-25'), tricorn: () => T('M-46,-26 C-30,-22 -16,-34 0,-46 C16,-36 30,-24 52,-24 C36,-8 20,-10 4,-12 C-16,-12 -32,-8 -46,-26Z') + V('M-40,-23 C-20,-14 20,-16 44,-21', 2.8), fedora: () => T('M-22,-15 C-24,-36 -20,-50 -8,-46 C0,-42 6,-50 16,-46 C24,-42 22,-28 24,-17Z') + T('M-40,-10 C-20,-20 20,-24 44,-14 C26,-8 -20,-6 -40,-10Z') + V('M-21,-22 C-6,-28 10,-28 22,-24', 4),
+    top: () => T('M-20,-18 L-24,-72 C-10,-78 14,-78 26,-72 L22,-18Z') + T('M-40,-14 C-20,-26 24,-28 42,-16 C24,-10 -20,-8 -40,-14Z') + V('M-20,-28 C-6,-33 10,-33 22,-29', 4.5), bowler: () => T('M-23,-16 C-26,-52 24,-54 25,-18Z') + T('M-38,-16 C-28,-10 -20,-14 0,-18 C20,-20 30,-16 40,-20 C34,-8 -28,-2 -38,-16Z') + V('M-22,-23 C-8,-29 10,-29 23,-25'), tricorn: () => T('M-20,-24 C-20,-54 22,-56 24,-28Z') + T('M34,-8 C38,-18 42,-28 52,-42 C40,-38 28,-34 14,-20Z') + T('M-50,-44 C-40,-26 -12,-36 20,-22 L36,-6 C6,-10 -36,-6 -50,-44Z') + V('M-43,-33 C-32,-22 -8,-28 18,-16 L27,-9 M46,-34 C41,-29 38,-22 35,-14', 2.6) + dot(-14, -22, 4.2, tc.p), fedora: () => T('M-22,-15 C-24,-36 -20,-50 -8,-46 C0,-42 6,-50 16,-46 C24,-42 22,-28 24,-17Z') + T('M-40,-10 C-20,-20 20,-24 44,-14 C26,-8 -20,-6 -40,-10Z') + V('M-21,-22 C-6,-28 10,-28 22,-24', 4),
     bonnet: () => T('M-30,6 C-40,-34 -4,-42 10,-36 L32,-40 C40,-24 36,-6 26,2 C22,-14 8,-18 -4,-10 C-10,0 -12,14 -8,22 C-20,24 -28,18 -30,6Z') + V('M10,-36 C2,-28 -2,-18 -5,-9 M30,-34 C32,-22 30,-12 26,-4', 2.4), beret: () => T('M-30,-14 C-48,-30 -20,-46 4,-42 C26,-40 30,-22 20,-14 C6,-19 -12,-18 -30,-14Z') + V('M-24,-17 C-8,-22 8,-22 19,-18', 2.6) + limb([[-6, -42], [-8, -50]], 4), night: () => T('M23,-11 C16,-40 -20,-48 -38,-26 C-50,-8 -44,12 -52,26 C-38,26 -30,12 -25,-5 C-8,-15 8,-17 23,-11Z') + TD(-52, 31, 8) + V('M-23,-9 C-8,-18 8,-20 21,-16') + V('M-26,-30 C-20,-24 -18,-18 -18,-12 M-40,-10 L-28,-8', 2.4), sailor: () => T('M-22,-14 L-32,-32 C-14,-44 20,-44 34,-32 L22,-14Z') + V('M-22,-19 C-6,-24 10,-24 22,-19 M-30,-31 C-10,-37 14,-37 32,-31', 2.4) + T('M-22,-14 L-38,8 L-30,10 L-18,-8Z'),
     wimple: () => T('M22,-14 C20,-34 -4,-42 -20,-28 C-36,-10 -34,30 -46,62 L-10,56 L4,36 C-6,14 -6,-12 22,-14Z') + V('M20,-20 C4,-26 -16,-14 -20,10 C-22,28 -26,42 -32,54', 2.4), beanie: () => T('M-24,-6 C-28,-42 22,-46 23,-12Z') + V('M-23,-13 C-8,-19 10,-20 22,-18 M-12,-34 V-20 M0,-38 V-21 M12,-34 V-21', 2.6) + TD(-2, -42, 8), ball: () => T('M-24,-8 C-28,-40 22,-44 22,-14 L48,-10 C44,-4 26,-8 14,-10Z') + V('M-22,-12 C-8,-17 8,-18 22,-15 M-2,-37 C-6,-30 -7,-22 -7,-17', 2.4) + TD(-1, -38, 3),
     witch: () => T('M-22,-14 C-18,-44 -14,-70 -46,-92 C-8,-90 16,-56 22,-18Z') + T('M-54,-6 C-26,-24 22,-28 50,-12 C24,-8 -24,-1 -54,-6Z') + V('M-20,-22 C-8,-27 8,-27 20,-24', 4),
@@ -289,7 +304,7 @@ export default (k) => {
     turban: () => T('M-28,-6 C-42,-24 -30,-46 -4,-48 C22,-50 36,-30 24,-12 C8,-17 -10,-14 -28,-6Z') + V('M-30,-16 C-14,-34 6,-34 26,-20 M-24,-34 C-8,-40 14,-36 28,-26 M-30,-10 C-16,-24 -2,-26 10,-24', 2.4), pagri: () => T('M-26,0 C-40,14 -34,36 -44,58 L-24,54 C-20,34 -14,18 -14,2Z') + T('M-26,-6 C-38,-22 -28,-42 -4,-46 C20,-48 32,-30 23,-13 C8,-18 -8,-15 -26,-6Z') + T('M2,-44 L-6,-66 L6,-58 L16,-66 L14,-44Z') + V('M-28,-18 L16,-42 M-22,-10 L26,-32', 2.6), kufiya: () => T('M22,-14 C20,-34 -6,-41 -21,-27 C-35,-10 -30,26 -46,56 L-20,62 L-4,40 C-10,20 -8,-10 22,-14Z') + V('M-18,-16 C-26,10 -24,34 -34,54 M-8,-6 C-14,16 -14,34 -18,54', 2.4) + line('M-25,-17 C-10,-29 8,-30 21,-21', 8 * Z, tc.o) + line('M-25,-17 C-10,-29 8,-30 21,-21', 4.6 * Z, tc.p === L ? L : K), fez: () => T('M-20,-14 L-15,-48 H16 L21,-16Z') + V('M-18,-22 H20', 2.4) + line('M0,-48 C-14,-52 -24,-46 -26,-26', 3.4 * Z, K) + oval(-26, -20, 3.5, 7), hijab: () => T('M20,-13 C20,-36 -8,-42 -22,-26 C-36,-8 -28,18 -38,40 C-20,54 14,54 26,34 L12,26 C-4,16 -6,-10 20,-13Z') + V('M10,-22 C-10,-18 -14,2 -4,22 C4,32 14,34 24,32 M-24,0 C-22,16 -26,28 -30,38', 2.4), veil: () => T('M12,-28 C-4,-40 -24,-32 -28,-14 C-38,10 -38,54 -52,92 L-14,86 C-14,50 -10,20 -10,-2 C-6,-14 2,-20 12,-28Z') + V('M-22,-10 C-28,18 -28,52 -38,86', 2.4) + V('M8,-26 C-6,-20 -14,-8 -15,8 C-17,34 -18,60 -20,82', 2.4),
     // 중국·일본·초원
     guan: () => T('M-10,-28 C-12,-46 10,-46 10,-28Z') + line('M-22,-34 L22,-34', 4 * Z, K) + V('M-8,-30 H9 M0,-42 V-31', 2.2), putou: () => T('M-22,-12 C-24,-30 -14,-36 -10,-36 C-12,-56 12,-56 10,-35 C20,-32 23,-22 22,-13Z') + V('M-20,-18 C-6,-23 8,-23 21,-19 M-10,-36 C-4,-32 4,-32 10,-35', 2.6) + T('M-20,-18 L-50,-26 L-52,-16 L-20,-12Z'), dongpa: () => T('M-20,-12 L-20,-58 H14 L16,-12Z') + T('M-26,-10 L-26,-38 L-4,-32 L20,-40 L22,-12Z') + V('M-22,-17 H20 M-4,-32 V-17', 2.4), douli: () => T('M-54,-2 C-30,-14 -10,-34 0,-46 C10,-34 32,-14 56,-4 C30,-12 -28,-10 -54,-2Z') + V('M0,-42 L-26,-12 M0,-42 V-12 M0,-42 L28,-13', 2.2),
-    phoenix: () => T('M-20,-14 C-30,-40 -18,-52 -4,-54 L2,-68 L10,-54 C26,-50 30,-32 22,-14Z') + T('M-20,-34 C-38,-44 -44,-32 -44,-12 C-38,-24 -30,-24 -20,-20Z') + V('M-20,-19 C-6,-24 10,-24 22,-19', 2.8) + [[-10, -36], [2, -42], [14, -36], [2, -30]].map(([x, y]) => dot(x, y, 3.6, tc.p)).join('') + limb([[24, -22], [27, 2]], 3) + dot(27, 5, 4), eboshi: () => T('M-20,-14 C-26,-44 -22,-72 -4,-76 C12,-74 18,-44 20,-16Z') + V('M-19,-20 C-6,-25 8,-25 19,-21 M-14,-40 C-6,-48 2,-46 8,-40', 2.6), kasa: () => T('M-52,-12 C-40,-34 40,-38 54,-14 C30,-19 -28,-18 -52,-12Z') + V('M-30,-26 C-10,-32 14,-32 34,-26', 2.4) + line('M-10,-12 L4,24', 2.2 * Z, L), fur: () => T('M-20,-24 C-16,-52 16,-54 20,-28Z') + T('M-32,-6 C-40,-28 -10,-34 4,-32 C26,-32 34,-22 26,-10 C8,-16 -12,-14 -22,-4 C-20,10 -22,24 -28,30 C-40,24 -36,6 -32,-6Z') + V('M-24,-22 l5,8 M-10,-28 l3,9 M6,-29 l1,9 M20,-25 l-2,8 M-34,2 l9,2 M-34,14 l9,1', 2.4) + TD(0, -51, 5), kalpak: () => T('M-26,-14 L-14,-62 C-4,-68 8,-68 16,-62 L27,-16 C10,-10 -10,-9 -26,-14Z') + V('M-24,-22 C-8,-17 10,-18 25,-24 M-2,-64 L-4,-22', 2.8),
+    phoenix: () => T('M-20,-14 C-30,-40 -18,-52 -4,-54 L2,-68 L10,-54 C26,-50 30,-32 22,-14Z') + T('M-20,-34 C-38,-44 -44,-32 -44,-12 C-38,-24 -30,-24 -20,-20Z') + V('M-20,-19 C-6,-24 10,-24 22,-19', 2.8) + [[-10, -36], [2, -42], [14, -36], [2, -30]].map(([x, y]) => dot(x, y, 3.6, tc.p)).join('') + limb([[24, -22], [27, 2]], 3) + dot(27, 5, 4), eboshi: () => T('M-20,-14 C-26,-44 -22,-72 -4,-76 C12,-74 18,-44 20,-16Z') + V('M-19,-20 C-6,-25 8,-25 19,-21 M-14,-40 C-6,-48 2,-46 8,-40', 2.6), kasa: () => T('M-52,-12 C-40,-34 40,-38 54,-14 C30,-19 -28,-18 -52,-12Z') + V('M-30,-26 C-10,-32 14,-32 34,-26', 2.4) + line('M-10,-12 L4,24', 2.2 * Z, FL), fur: () => T('M-20,-24 C-16,-52 16,-54 20,-28Z') + T('M-32,-6 C-40,-28 -10,-34 4,-32 C26,-32 34,-22 26,-10 C8,-16 -12,-14 -22,-4 C-20,10 -22,24 -28,30 C-40,24 -36,6 -32,-6Z') + V('M-24,-22 l5,8 M-10,-28 l3,9 M6,-29 l1,9 M20,-25 l-2,8 M-34,2 l9,2 M-34,14 l9,1', 2.4) + TD(0, -51, 5), kalpak: () => T('M-26,-14 L-14,-62 C-4,-68 8,-68 16,-62 L27,-16 C10,-10 -10,-9 -26,-14Z') + V('M-24,-22 C-8,-17 10,-18 25,-24 M-2,-64 L-4,-22', 2.8),
     // 아프리카·아메리카·북극
     gele: () => T('M-26,-4 C-54,-20 -48,-56 -20,-58 C-14,-72 22,-72 26,-52 C46,-44 36,-18 22,-12 C6,-18 -10,-14 -26,-4Z') + V('M-24,-10 C-34,-28 -30,-44 -16,-54 M-14,-14 C-18,-34 -8,-50 12,-62 M4,-17 C2,-32 12,-44 28,-46', 2.8), wrap: () => T('M-24,-2 C-34,-26 -20,-38 4,-36 C22,-34 26,-20 21,-11 C6,-17 -10,-14 -24,-2Z') + T('M4,-34 C-4,-56 20,-60 18,-44 C32,-52 36,-34 18,-30Z') + V('M-24,-12 C-10,-26 6,-28 20,-22', 2.6), kufi: () => T('M-23,-10 L-21,-36 C-8,-42 12,-42 20,-36 L22,-14 C8,-19 -8,-18 -23,-10Z') + V('M-22,-16 C-6,-23 10,-23 22,-20 M-20,-27 L-14,-34 L-8,-27 L-2,-36 L4,-28 L10,-36 L16,-28', 2.4), fila: () => T('M-23,-10 C-24,-30 -30,-44 -44,-50 C-24,-58 14,-54 22,-34 L22,-14 C8,-19 -8,-18 -23,-10Z') + V('M-22,-16 C-6,-23 10,-23 22,-20 M-24,-42 C-10,-40 6,-36 20,-30', 2.6), isicholo: () => T('M-20,-13 L-44,-54 C-20,-68 26,-68 46,-54 L21,-14 C6,-20 -8,-19 -20,-13Z') + V('M-42,-52 C-18,-42 22,-42 44,-52 M-22,-20 C-8,-26 8,-26 24,-21', 3),
     chullo: () => T('M22,-10 C24,-34 8,-44 -2,-58 C-12,-42 -30,-32 -26,-6 C-26,8 -22,18 -14,24 C-8,16 -8,4 -6,-4 C2,-12 12,-13 22,-10Z') + V('M-25,-13 C-10,-22 8,-23 22,-18 M-20,-22 L-14,-29 L-7,-23 L0,-31 L7,-24 L14,-30', 2.6) + TD(-2, -60, 7) + limb([[-15, 22], [-16, 44]], 4) + TD(-16, 48, 5), montera: () => T('M-46,-20 C-20,-12 24,-12 48,-22 C44,-34 24,-36 0,-36 C-24,-36 -46,-32 -46,-20Z') + V('M-40,-23 C-16,-17 20,-17 42,-24', 2.6) + rep(5, (i) => limb([[-36 + i * 8, -16], [-37 + i * 8, -6]], 3)), feather: () => T('M-20,-16 C-34,-30 -46,-54 -42,-74 C-28,-60 -18,-36 -14,-18Z') + V('M-19,-22 L-37,-60', 2) + line('M-23,-8 C-10,-17 6,-19 20,-15', 9 * Z, K) + line('M-23,-8 C-10,-17 6,-19 20,-15', 6 * Z, L) + line('M-18,-11 L18,-16', 3 * Z, K, `stroke-dasharray="${4} ${6}"`), parka: () => T('M12,-36 C-10,-50 -38,-34 -38,-4 C-38,16 -30,32 -12,37 L8,35 C-12,20 -12,-16 12,-36Z') + line('M16,-34 C-10,-24 -12,16 8,33', 12 * Z, K) + line('M16,-34 C-10,-24 -12,16 8,33', 8.5 * Z, L, `stroke-dasharray="${2} ${8.5 * Z + 1}"`),
@@ -298,24 +313,29 @@ export default (k) => {
   const LOW = new Set(['none', 'band', 'tiara', 'laurel', 'guan', 'jokduri', 'veil', 'feather', 'kerchief']); // 머리 모양이 그대로 보이는 것
 
   // 머리 하나(머리 가운데가 원점)
+  // 벌린 입이 수염 위에 놓이면 수염 짙기에 맞춤
+  const mouthOn = (m, beard) => { const old = [FK, FL, lit]; if (!GOAT.has(beard)) { lit = bc.f !== K; [FK, FL] = lit ? [L, K] : [K, L]; } const out = (MOUTH[m] || MOUTH.smile)(); [FK, FL, lit] = old; return out; };
   const head = (o, big = false) => {
+    setSkin(o.skin);
     const F = typeof o.face === 'object' ? o.face : FACES[o.face] || FACES.plain, m = MOOD[o.mood] || [];
     const grey = o.grey ?? o.white, spec = o.eyes === 'glass' || o.eyes === 'patch';
-    const eye = spec ? o.eyes : m[0] || o.eyes || 'dot', brow = m[1] && o.brow !== 'bushy' ? m[1] : o.brow || 'none', mouth = m[2] || o.mouth || (F.teeth ? 'teeth' : F.big ? 'grin' : 'smile');
+    // mood 와 함께 따로 적은 것이 이김: mood 뒤에 적었거나, cast 가 뽑은 바탕과 다르거나, 뚜렷한 입(open·laugh…). 인물의 타고난 눈·눈썹(먼저 적은 것)은 mood 를 따름
+    const ks = Object.keys(o), own = (n) => o[n] && (!o.mood || (o.base?.[n] ? o[n] !== o.base[n] : ks.indexOf(n) > ks.indexOf('mood')) || (n === 'mouth' && STRONG.has(o[n]) && o.base?.mouth !== o.mouth));
+    const eye = spec || own('eyes') ? o.eyes : m[0] || o.eyes || 'dot', brow = own('brow') ? o.brow : m[1] && o.brow !== 'bushy' ? m[1] : o.brow || 'none', mouth = own('mouth') ? o.mouth : m[2] || o.mouth || (F.teeth ? 'teeth' : F.big ? 'grin' : 'smile');
     const hat = HAT[o.hat] ? o.hat : 'none', ww = F.w || 1, tt = F.t || 0, beard = BEARD[o.beard] ? o.beard : 'none';
     hc = ink(o.hairC || (grey ? 'light' : 'dark')); bc = ink(o.beardC || (grey ? 'light' : 'dark')); tc = ink(o.hatC || (o.red === 'hat' ? 'red' : 'dark')); tieC = o.red === 'tie' ? RED : L;
     const hairN = hat === 'none' || LOW.has(hat) ? o.hair || 'short' : FULL.has(hat) ? 'bald' : underHat(o.hair || 'short');
     const lift = (s, f = 0.55) => (ww === 1 && !tt ? s : `<g transform="translate(0,${f1(-tt * f)}) scale(${f1(ww * 10) / 10},1)">${s}</g>`);
     const closed = hat === 'helm', e = F.e || 1, bare = ['bald', 'ring', 'crop', 'wisp', 'tonsure', 'chonmage', 'under', 'short', 'part', 'cornrow', 'tuft', 'knot'].includes(hairN) && !FULL.has(hat);
-    const ear = (!bare && e < 1.5) || ['gat', 'biggat'].includes(hat) ? '' : e > 1.4 ? `<g transform="translate(${-8 * ww},0) rotate(-14) scale(${e * 0.56})">${P('M4,8 C-2,14 -16,6 -16,-6 C-16,-16 0,-18 4,-6Z', `fill="${K}" stroke="${L}" stroke-width="${2.4 * Z}"`)}${line('M-10,-6 C-8,-11 -2,-9 -2,-3 C-2,2 -6,3 -6,6', 2 * Z)}</g>` : big ? P('M-1,8 C-6,15 -14,8 -13,-1 C-13,-10 -2,-11 0,-3Z', `fill="${K}" stroke="${L}" stroke-width="1.500"`) + line('M-9,-1 C-8,-6 -3,-5 -4,0 C-4,4 -7,4 -6,7', 1.2) : line('M-3,5 C-8,9 -13,3 -11,-3 C-9,-7 -4,-5 -4,-1', 2.2);
+    const ear = (!bare && e < 1.5) || ['gat', 'biggat'].includes(hat) ? '' : e > 1.4 ? `<g transform="translate(${-8 * ww},0) rotate(-14) scale(${e * 0.56})">${P('M4,8 C-2,14 -16,6 -16,-6 C-16,-16 0,-18 4,-6Z', `fill="${FK}" stroke="${FL}" stroke-width="${2.4 * Z}"`)}${line('M-10,-6 C-8,-11 -2,-9 -2,-3 C-2,2 -6,3 -6,6', 2 * Z, FL)}</g>` : big ? P('M-1,8 C-6,15 -14,8 -13,-1 C-13,-10 -2,-11 0,-3Z', `fill="${FK}" stroke="${FL}" stroke-width="1.500"`) + line('M-9,-1 C-8,-6 -3,-5 -4,0 C-4,4 -7,4 -6,7', 1.2, FL) : line('M-3,5 C-8,9 -13,3 -11,-3 C-9,-7 -4,-5 -4,-1', 2.2, FL);
     const wr = F.wr || o.old ? w(`M5,3 q5,1 6,5${(F.wr || 0) > 1 || o.old ? ' M-3,-5 l5,2 M-3,-1 l5,0' : ''}`, 2) + (hat === 'none' && (F.wr || 0) > 1 ? w('M6,-19 q5,-2 9,1', 2) : '') : '';
-    const extra = (F.cheek ? w('M0,9 q3.500,-3.500 7,-0.500', 1.9) : '') + (F.gaunt ? w('M2,5 C6,9 5,14 2,18', 2.2) : '') + (o.blush ? dot(5, 5, 4.6, RED) : '') + (o.freckle ? dot(4, 4, 1.5, L) + dot(8, 6, 1.5, L) + dot(11, 3, 1.5, L) : '') + (o.mole ? dot(4, 13, 2, L) : '')
-      + (big ? (F.kid || F.soft ? '' : line('M22,5.500 q2.500,-1.500 4,0.500', 1.2)) : '');
+    const extra = (F.cheek ? w('M0,9 q3.500,-3.500 7,-0.500', 1.9) : '') + (F.gaunt ? w('M2,5 C6,9 5,14 2,18', 2.2) : '') + (o.blush || (lit && (F.kid || F.cheek) && o.blush !== false) ? (lit ? dot(2.5, 7.5, o.blush ? 4 : 2.8, RED) : dot(5, 5, 4.6, RED)) : '') + (o.freckle ? dot(4, 4, 1.5, FL) + dot(8, 6, 1.5, FL) + dot(11, 3, 1.5, FL) : '') + (o.mole ? dot(4, 13, 2, FL) : '')
+      + (big ? (F.kid || F.soft || (lit && !['hawk', 'long', 'droop', 'roman', 'bulb'].includes(F.n)) ? '' : line('M22,5.500 q2.500,-1.500 4,0.500', 1.2, FL)) : '');
     const showM = GOAT.has(beard) || ['open', 'laugh', 'shout', 'oh', 'wail', 'grin'].includes(mouth);
-    const tear = o.mood === 'cry' ? A(P('M12,2 C16,8 15,12 12,12 C9,12 8,8 12,2Z', `fill="${L}"`), { t: [[0, 0], [1, 7]] }) : '';
-    return P(profile(F), `fill="${K}" stroke="${L}" stroke-width="${2.2 * Z}"`) + lift((HAIR[hairN] || HAIR.short)()) + ear
+    const tear = o.mood === 'cry' ? A(P('M12,2 C16,8 15,12 12,12 C9,12 8,8 12,2Z', `fill="${L}" ${rim(1.8 * Z)}`), { t: [[0, 0], [1, 7]] }) : '';
+    return P(profile(F), `fill="${FK}" stroke="${FL}" stroke-width="${(lit ? 3 : 2.2) * Z}"`) + lift((HAIR[hairN] || HAIR.short)()) + ear
       + (closed ? '' : (big ? bigEye(eye, o.look) : EYES[eye] ? EYES[eye]() : EYES.dot()) + (big && !['shut', 'moon', 'squint'].includes(eye) ? `<g transform="translate(0,-3.500)">${(BROW[brow] || BROW.none)()}</g>` : (BROW[brow] || BROW.none)()) + wr + extra + tear)
-      + (closed ? '' : ['stache', 'kaiser', 'pencil', 'walrus', 'three'].includes(beard) ? `<g transform="translate(0,${beard === 'three' ? 0 : 5})">${(MOUTH[mouth] || MOUTH.smile)()}</g>` + BEARD[beard]() : BEARD[beard]() + (showM ? (MOUTH[mouth] || MOUTH.smile)() : '')) + (o.earring ? `<circle cx="-7" cy="13" r="4.500" fill="none" stroke="${o.earring === 'red' ? RED : L}" stroke-width="${2.4 * Z}"/>` : '')
+      + (closed ? '' : ['stache', 'kaiser', 'pencil', 'walrus', 'three'].includes(beard) ? `<g transform="translate(0,${beard === 'three' ? 0 : 5})">${(MOUTH[mouth] || MOUTH.smile)()}</g>` + BEARD[beard]() : BEARD[beard]() + (showM ? mouthOn(mouth, beard) : '')) + (o.earring ? `<circle cx="-7" cy="13" r="4.500" fill="none" stroke="${o.earring === 'red' ? RED : FL}" stroke-width="${2.4 * Z}"/>` : '')
       + `<g transform="translate(0,${{ gat: -4, biggat: -4, satgat: -8, chorip: -3, paeraengi: -3, douli: -5, floppy: -4 }[hat] || 0})">${lift(HAT[hat](), 0.8)}</g>`;
   };
 
@@ -369,7 +389,7 @@ export default (k) => {
     kr: () => P('M-10,-12 H10 C12,-8 18,-8 23,-14 C28,-8 24,0 16,0 H-12Z') + cut('M-9,-12 C-2,-7 6,-7 11,-10', 2), straw: () => P('M-10,-11 H9 L23,-6 q5,6 0,6 H-12Z') + cut('M0,-10 l8,8 M10,-9 l-4,8', 2), boot: () => P('M-11,-32 H11 L11,-11 L24,-8 q7,8 0,8 H-12Z') + cut('M-11,-31 H11', 2.4), shoe: () => P('M-9,-14 H9 L22,-7 q6,7 0,7 H-11Z') + cut('M-9,-13 H9', 2), buckle: () => P('M-9,-14 H9 L22,-8 q6,8 0,8 H-11Z') + cut('M-9,-13 H9 M8,-9 h7 v5 h-7Z', 2),
     point: () => P('M-9,-14 H8 C18,-8 28,-8 38,-12 C34,-2 24,0 14,0 H-11Z') + cut('M-9,-13 H9', 2), curl: () => P('M-10,-13 H8 C18,-6 26,-8 28,-18 C36,-16 32,0 18,0 H-11Z') + cut('M-9,-12 H8', 2), sandal: () => P('M-7,-16 H7 L20,-7 q5,5 0,5 H-9Z M-11,-3 H24 V1 H-11Z') + cut('M-8,-4 L8,-12 M8,-3 L14,-9', 2), bare: () => P('M-7,-16 H6 L20,-7 q6,7 0,7 H-9Z') + cut('M17,-6 v5', 1.8), cloth: () => P('M-10,-10 H9 L22,-7 q5,7 0,7 H-11Z') + cut('M-10,-3 H24', 2), geta: () => P('M-8,-18 H8 L20,-12 q4,5 0,5 H-9Z M-12,-8 H25 V-4 H-12Z M-7,-5 h6 v6 h-6Z M10,-5 h6 v6 h-6Z') + cut('M8,-16 L16,-9', 2), mocc: () => P('M-10,-20 H10 L22,-7 q5,7 0,7 H-11Z') + cut('M-10,-13 L-4,-18 L2,-12 L8,-17', 2), muk: () => P('M-13,-34 H13 L12,-12 L24,-9 q7,9 0,9 H-14Z') + cut('M-13,-30 H13', 5), sneak: () => P('M-10,-16 H8 L22,-9 q6,9 0,9 H-12Z') + cut('M-11,-4 H25 M4,-13 l4,4 M9,-11 l4,4', 2),
   };
-  const footAt = (kind, x, y, z) => `<g transform="translate(${f1(x)},${f1(y)}) scale(${f1(z * 100) / 100})">${(FOOT[kind] || FOOT.shoe)()}</g>`;
+  const footAt = (kind, x, y, z) => lit && kind === 'bare' ? `<g transform="translate(${f1(x)},${f1(y)}) scale(${f1(z * 100) / 100})" fill="${L}" stroke="${K}" stroke-width="2.600">${FOOT.bare().replaceAll(L, K)}</g>` : `<g transform="translate(${f1(x)},${f1(y)}) scale(${f1(z * 100) / 100})">${(FOOT[kind] || FOOT.shoe)()}</g>`;
   // 깃·앞섶(목 아래 가운데가 원점, 어른 크기). q 는 선, W 반폭 비율
   const COL = {
     none: () => '', krshort: (q) => q('M3,-1 L-11,30 M3,-1 L17,26', 3.4), kr: (q) => q('M3,-1 L-9,32 M3,-1 L21,27', 3) + q('M7,30 C-1,46 4,60 -3,82 M7,30 C16,44 12,58 18,70', 3.2), krlong: (q) => q('M3,-1 L-9,34 M3,-1 L22,30', 3) + q('M9,34 C2,52 6,72 0,104 M9,34 C18,52 14,70 20,88', 3.4), vest: (q) => q('M3,-1 L-8,30 M3,-1 L18,26 M4,30 V92 M-20,10 C-15,40 -17,70 -19,92 M22,12 C17,40 19,70 21,92', 2.8), round: (q) => q('M-12,3 Q4,16 16,3', 2.8),
@@ -393,16 +413,16 @@ export default (k) => {
     const [s, e, h] = p.map((q) => q.map(f1)), aw = m.aw, z = m.z, sl = W.sl || 'tube', dir = h[0] >= s[0] ? 1 : -1;
     const dx = h[0] - e[0], dy = h[1] - e[1], n = Math.hypot(dx, dy) || 1, ux = dx / n, uy = dy / n, d = `M${s} Q${e} ${h}`;
     const near = (r) => [h[0] - ux * r, h[1] - uy * r], cuff = (r, sw, c, hw = aw * 0.5) => { const [x, y] = near(r); return line(`M${f1(x - uy * hw)},${f1(y + ux * hw)} L${f1(x + uy * hw)},${f1(y - ux * hw)}`, sw, c); };
-    const hand = dot(h[0], h[1], aw * (W.mitt ? 0.72 : 0.55), K), stroke = (t) => line(d, t + (i.f === K ? 4.4 : 6), i.o) + line(d, t, i.f);
+    const hand = W.mitt ? dot(h[0], h[1], aw * 0.72, K) : dot(h[0], h[1], aw * 0.55, FK, rim(2.8 * z)), skinArm = (t, e = 4.4) => line(d, t + (lit ? 5.6 * z : e), FL) + line(d, t, FK), stroke = (t) => line(d, t + (i.f === K ? 4.4 : 6), i.o) + line(d, t, i.f);
     let out;
     if (['wide', 'bell', 'box'].includes(sl)) {
       const sw = (W.sw || 30) * (m.S / 190), [a, c] = near(aw * 0.55), mx = (s[0] + e[0]) / 2, my = (s[1] + e[1]) / 2, t = sl === 'bell' ? 0.55 : 1;
       const back = sl === 'box' ? `L${f1(a + dir * 3)},${f1(c + sw)} L${f1(a - dir * aw * 1.5)},${f1(c + sw)} Q${f1(mx)},${f1(my + aw)} ${f1(s[0] - dir * aw * 0.5)},${f1(s[1] + aw)}` : `L${f1(a + dir * 4 * t)},${f1(c + sw)} Q${f1(e[0] * 0.7 + mx * 0.3)},${f1(e[1] + sw * 0.75 * t + aw * 0.6)} ${f1(s[0] - dir * aw * 0.5)},${f1(s[1] + aw * 1.1)}`;
-      out = line(d, aw * 0.8 + 4, L) + line(d, aw * 0.8, K) + hand + P(`M${f1(s[0] - dir * aw * 0.4)},${f1(s[1] - aw * 0.45)} Q${f1(e[0])},${f1(e[1] - aw * 0.75)} ${f1(a)},${f1(c - aw * 0.6)} ${back}Z`, `fill="${i.f}" stroke="${i.o}" stroke-width="${i.w + 0.4}"`) + line(`M${f1(a - dir * 5 * z)},${f1(c + 1)} L${f1(a - dir * (sl === 'box' ? 1 : 0) - dir * 4 * z)},${f1(c + sw - 5)}`, 2.6 * z, i.p);
+      out = skinArm(aw * 0.8, 4) + hand + P(`M${f1(s[0] - dir * aw * 0.4)},${f1(s[1] - aw * 0.45)} Q${f1(e[0])},${f1(e[1] - aw * 0.75)} ${f1(a)},${f1(c - aw * 0.6)} ${back}Z`, `fill="${i.f}" stroke="${i.o}" stroke-width="${i.w + 0.4}"`) + line(`M${f1(a - dir * 5 * z)},${f1(c + 1)} L${f1(a - dir * (sl === 'box' ? 1 : 0) - dir * 4 * z)},${f1(c + sw - 5)}`, 2.6 * z, i.p);
     } else if (sl === 'none' || sl === 'short') {
-      const t = aw * 0.84; out = line(d, t + 4.4, L) + line(d, t, K) + dot(h[0], h[1], aw * 0.52);
+      const t = aw * 0.84; out = lit ? dot(h[0], h[1], aw * 0.52, FK, rim(5.6 * z)) + skinArm(t) + dot(h[0], h[1], aw * 0.52, FK) : skinArm(t) + dot(h[0], h[1], aw * 0.52);
       if (sl === 'short') { const q = [(s[0] + e[0]) / 2 + (h[0] - s[0]) * 0.06, (s[1] + e[1]) / 2 + (h[1] - s[1]) * 0.06], x = e[0] - s[0], y = e[1] - s[1], r = Math.hypot(x, y) || 1, v = aw * 0.72; out += line(`M${s} L${q.map(f1)}`, aw * 1.25 + (i.f === K ? 4 : 6), i.o, 'stroke-linecap="butt"') + line(`M${s} L${q.map(f1)}`, aw * 1.25, i.f, 'stroke-linecap="butt"') + dot(s[0], s[1], aw * 0.62, i.f) + line(`M${f1(q[0] - (y / r) * v)},${f1(q[1] + (x / r) * v)} L${f1(q[0] + (y / r) * v)},${f1(q[1] - (x / r) * v)}`, 2.8 * z, i.f === K ? L : K); }
-    } else out = stroke(sl === 'slim' ? aw * 0.86 : aw) + (i.f === K ? '' : dot(h[0], h[1], aw * 0.56)) + (i.f === K ? hand : '') + cuff(aw * 0.75, (W.furry ? 6 : 2.6) * z, i.p) + (sl === 'puff' ? dot(s[0], s[1] + 3, aw * 0.86, i.f, `stroke="${i.o}" stroke-width="${i.w}"`) + line(`M${f1(s[0] - aw * 0.6)},${f1(s[1] + aw * 0.5)} q${f1(aw * 0.6)},5 ${f1(aw * 1.2)},0`, 2.2 * z, i.p) : '')
+    } else out = stroke(sl === 'slim' ? aw * 0.86 : aw) + (i.f === K || lit ? hand : dot(h[0], h[1], aw * 0.56)) + cuff(aw * 0.75, (W.furry ? 6 : 2.6) * z, i.p) + (sl === 'puff' ? dot(s[0], s[1] + 3, aw * 0.86, i.f, `stroke="${i.o}" stroke-width="${i.w}"`) + line(`M${f1(s[0] - aw * 0.6)},${f1(s[1] + aw * 0.5)} q${f1(aw * 0.6)},5 ${f1(aw * 1.2)},0`, 2.2 * z, i.p) : '')
       + (W.stripe ? [0.28, 0.42, 0.56, 0.7].map((t) => { const q = (a, b2, c) => (1 - t) ** 2 * a + 2 * t * (1 - t) * b2 + t * t * c, x = q(s[0], e[0], h[0]), y = q(s[1], e[1], h[1]), tx = (1 - t) * (e[0] - s[0]) + t * (h[0] - e[0]), ty = (1 - t) * (e[1] - s[1]) + t * (h[1] - e[1]), r = Math.hypot(tx, ty) || 1, v = aw * 0.42; return line(`M${f1(x - (ty / r) * v)},${f1(y + (tx / r) * v)} L${f1(x + (ty / r) * v)},${f1(y - (tx / r) * v)}`, 3.4 * z, i.p); }).join('') : '')
       + (W.tassel ? [0.35, 0.5, 0.65, 0.8].map((t) => { const x = (1 - t) ** 2 * s[0] + 2 * t * (1 - t) * e[0] + t * t * h[0], y = (1 - t) ** 2 * s[1] + 2 * t * (1 - t) * e[1] + t * t * h[1]; return line(`M${f1(x)},${f1(y + aw * 0.4)} l${-dir * 3},${f1(13 * z)}`, 3 * z, K); }).join('') : '');
     return (item || '') + out;
@@ -433,7 +453,9 @@ export default (k) => {
     const h = at([m.nf, m.hy]);
     return { head: h, top: [h[0], f1(h[1] - 32 * m.hs)], hand: at(map(o.arm || [58, -128], [m.sh * 0.3, -m.S + 17 * m.z], [10, -176])), hand2: at(map(o.arm2 || [-44, -128], [-m.sh * 0.5, -m.S + 17 * m.z], [-14, -176])), tall: f1(-h[1] + 27 * m.hs) };
   };
+  const shin = (pts, t) => (lit ? line(`M${pts[0]} L${pts[1]}`, t + 5, K) + line(`M${pts[0]} L${pts[1]}`, t, L) : limb(pts, t));
   const figure = (o, back = false) => {
+    setSkin(o.skin);
     const { m, W, pose, seat, drop, lean, long } = parts(o), sway = lean * (pose === 'stand' && Math.abs(lean) > 12 ? 0.3 : 1); PL = m.S < 75 ? 0.4 : m.S < 110 ? 0.62 : m.S < 150 ? 0.8 : 1; const z = m.z, walk = o.walk && !o.lie, tk = m.T / 96;
     const ti = ink(o.red === 'top' ? 'red' : o.topC || W.tc), li = ink(o.red === 'low' ? 'red' : o.lowC || W.lc);
     const at = (x) => back ? (v) => (x.l(v) - x.r(v)) / 2 : x.l, sy = (x) => back ? { ...area(x.y0, x.y1, at(x), (v) => -at(x)(v)) } : x;
@@ -452,33 +474,33 @@ export default (k) => {
       const wd = m.hp + Math.min(m.hp, 34 * tk) * Math.min(1, 40 / m.hp) * (W.fl - 1) * (o.flare || 1), sh = { bell: [[0, m.hp + 2], [0.3, m.hp + (wd - m.hp) * 0.62], [0.65, m.hp + (wd - m.hp) * 0.92], [1, wd]], a: [[0, m.hp + 1], [0.4, m.hp + (wd - m.hp) * 0.36], [1, wd]], col: [[0, m.hp + 1], [0.3, m.hp + (wd - m.hp) * 0.7], [1, wd]], tube: [[0, m.hp + 1], [0.4, m.hp * 1.12], [1, wd]] }[W.shape || 'a'], c = curve(sh);
       if (pose === 'stand') {
         const a = sy(area(-m.H - 2, -hem(W.hem), (v) => -c(v) - (W.train || 0) * tk * v ** 3 - (W.bustle || 0) * tk * hump(v, 0.18, 0.24), (v) => c(v) + bulge * (1 - v)));
-        const ft = (x, r) => { const bareLeg = hem(W.hem) > 24 ? limb([[0, -hem(W.hem) - 14], [0, -10]], m.lw * 0.62) : hem(W.hem) > 14 ? limb([[0, -hem(W.hem) - 6], [0, -10]], m.lw * 0.8) : '', d = G(x, 0, bareLeg) + foot(x); return walk ? A(d, { o: [0, -m.H], r }) : d; };
+        const ft = (x, r) => { const bareLeg = hem(W.hem) > 24 ? shin([[0, -hem(W.hem) - 14], [0, -10]], m.lw * 0.62) : hem(W.hem) > 14 ? limb([[0, -hem(W.hem) - 6], [0, -10]], m.lw * 0.8) : '', d = G(x, 0, bareLeg) + foot(x); return walk ? A(d, { o: [0, -m.H], r }) : d; };
         const st = Math.min(wd * 0.36, 19);
         low = (back ? foot(-st) + foot(st) : ft(-st * 0.95, [-9, 13]) + ft(st, [12, -10])) + (W.one ? '' : (W.ragged ? P(a.d.replace(/L[^L]*L[^L]*$/, (s) => s), fillOf(li)) + P(`M${Array.from({ length: 11 }, (_, i) => `${f1(a.x(-1 + i * 0.2, 1))},${f1(a.y1 + (i % 2 ? 11 : -1) * z)}`).join(' L')}Z`, `fill="${li.f}"`) : cloth(a, li))
           + (lowP ? pat(a, lowP, li) : W.fold === 'front' ? line(a.down(back ? 0 : 0.22, 0.02, 0.97), 2.8 * z, li.p) + line(a.down(-0.5, 0.3, 0.95), 2.2 * z, li.p) : W.fold === 'pleat' ? [-0.7, -0.42, -0.14, 0.14, 0.42, 0.7].map((u) => line(a.down(u, 0.05, 0.96), 2.4 * z, li.p)).join('') : pat(a, W.fold, li))
           + (o.hem || W.trim ? pat(a, o.hem || W.trim, li) : '') + (W.slit ? line(a.down(0.45, 0.35, 1), 2.8 * z, li.p) : '') + (W.apronOn || o.apron ? (() => { const q = area(-m.H, -hem(W.hem) - (a.y1 - a.y0) * 0.16, (v) => a.x(-0.1 - v * 0.12, v * 0.84), (v) => a.x(0.86, v * 0.84)); return back ? '' : cloth(q, INK.light) + (typeof o.apron === 'string' ? pat(q, o.apron, INK.light) : line(q.down(-0.3, 0.2, 0.86) + q.down(0.35, 0.2, 0.86), 2.2 * z, K)); })() : ''));
       } else if (pose === 'sit') {
         const kn = Math.min(m.H * 0.56, 66), y = -seat - m.lw * 0.5, lap = area(y - m.lw * 0.5, y + m.lw * 0.75, (v) => -m.hp - 2 - 4 * v, (v) => kn * (0.7 + 0.32 * v) + m.lw * 0.3), dr = area(y, -Math.min(hem(W.hem), seat * 0.6), (v) => kn - m.lw * 1.5 - 10 * v, (v) => kn + m.lw * 0.55 + 4 * v);
-        low = foot(kn - 4) + (hem(W.hem) > 18 ? limb([[kn - 4, -hem(W.hem)], [kn - 4, -8]], m.lw * 0.7) : '') + cloth(dr, li) + cloth(lap, li) + (lowP ? pat(lap, lowP, li) + pat(dr, lowP, li) : line(`M4,${f1(y + 4)} C${kn * 0.6},${f1(y + 2)} ${kn - 6},${f1(y + 8)} ${kn - 6},${-hem(W.hem) - 4}`, 2.4 * z, li.p));
+        low = foot(kn - 4) + (hem(W.hem) > 18 ? shin([[kn - 4, -hem(W.hem)], [kn - 4, -8]], m.lw * 0.7) : '') + cloth(dr, li) + cloth(lap, li) + (lowP ? pat(lap, lowP, li) + pat(dr, lowP, li) : line(`M4,${f1(y + 4)} C${kn * 0.6},${f1(y + 2)} ${kn - 6},${f1(y + 8)} ${kn - 6},${-hem(W.hem) - 4}`, 2.4 * z, li.p));
       } else {
         const kn = pose === 'kneel', wd2 = Math.min(wd, m.hp * 2) , a = area(kn ? -m.H * 0.52 : -m.lw * 1.5, 0, curve([[0, -m.hp - 2], [0.6, -m.hp - (kn ? 24 : 12) * z], [1, -wd2 * (kn ? 1.15 : 0.95) - 6]]), curve([[0, m.hp + bulge], [0.5, m.hp + bulge + (kn ? 6 : 26) * z], [1, wd2 * (kn ? 0.7 : 1.25) + 14 * z]]));
         low = cloth(a, li) + (lowP ? pat(a, lowP, li) : pat(a, 'fold2', li)) + (o.hem || W.trim ? pat(a, o.hem || W.trim, li) : '');
       }
     } else {
       const lw = m.lw, x1 = m.hp * 0.5, bareLeg = ['bare', 'bloom'].includes(W.low);
-      const legW = { pants: [[0, lw * 0.72], [0.5, lw * 0.6], [1, lw * 0.5]], slimp: [[0, lw * 0.62], [0.5, lw * 0.44], [1, lw * 0.36]], hose: [[0, lw * 0.56], [0.55, lw * 0.4], [0.75, lw * 0.42], [1, lw * 0.3]], baggy: [[0, lw * 0.8], [0.45, lw * 0.98], [0.8, lw * 0.8], [1, lw * 0.44]], wide: [[0, lw * 0.75], [0.5, lw * 0.86], [1, lw * 1.05]], balloon: [[0, lw * 0.9], [0.4, lw * 1.35], [0.8, lw * 1.2], [1, lw * 0.4]], dhoti: [[0, lw * 0.9], [0.4, lw * 1.05], [0.64, lw * 0.75], [0.7, lw * 0.36], [1, lw * 0.3]], knee: [[0, lw * 0.8], [0.4, lw * 0.92], [0.56, lw * 0.8], [0.62, lw * 0.36], [0.78, lw * 0.4], [1, lw * 0.28]], bare: [[0, lw * 0.44], [0.55, lw * 0.36], [0.75, lw * 0.4], [1, lw * 0.28]], bloom: [[0, lw * 0.6], [1, lw * 0.36]] }[W.low] || [[0, lw * 0.7], [1, lw * 0.5]], c = curve(legW), I = bareLeg ? INK.dark : li;
+      const legW = { pants: [[0, lw * 0.72], [0.5, lw * 0.6], [1, lw * 0.5]], slimp: [[0, lw * 0.62], [0.5, lw * 0.44], [1, lw * 0.36]], hose: [[0, lw * 0.56], [0.55, lw * 0.4], [0.75, lw * 0.42], [1, lw * 0.3]], baggy: [[0, lw * 0.8], [0.45, lw * 0.98], [0.8, lw * 0.8], [1, lw * 0.44]], wide: [[0, lw * 0.75], [0.5, lw * 0.86], [1, lw * 1.05]], balloon: [[0, lw * 0.9], [0.4, lw * 1.35], [0.8, lw * 1.2], [1, lw * 0.4]], dhoti: [[0, lw * 0.9], [0.4, lw * 1.05], [0.64, lw * 0.75], [0.7, lw * 0.36], [1, lw * 0.3]], knee: [[0, lw * 0.8], [0.4, lw * 0.92], [0.56, lw * 0.8], [0.62, lw * 0.36], [0.78, lw * 0.4], [1, lw * 0.28]], bare: [[0, lw * 0.44], [0.55, lw * 0.36], [0.75, lw * 0.4], [1, lw * 0.28]], bloom: [[0, lw * 0.6], [1, lw * 0.36]] }[W.low] || [[0, lw * 0.7], [1, lw * 0.5]], c = curve(legW), I = bareLeg ? skinInk() : li, calf = W.ft === 'buckle' ? INK.dark : skinInk();
       const ankle = ['boot', 'muk'].includes(W.ft) ? 14 : 9;
       const leg = (x) => { const a = area(-m.H - 2, -ankle * z, (v) => x - c(v), (v) => x + c(v)); let s;
-        if (['knee', 'dhoti'].includes(W.low)) { const cutv = W.low === 'knee' ? 0.6 : 0.68, up = area(a.y0, a.y0 + (a.y1 - a.y0) * cutv, (v) => a.l(v * cutv), (v) => a.r(v * cutv)); s = foot(x) + cloth(a, INK.dark) + cloth(up, li) + (lowP ? pat(up, lowP, li) : W.low === 'dhoti' ? line(up.across(0.3, -0.9, 0.9, 12) + up.across(0.6, -0.9, 0.9, 12), 2.4 * z, li.p) : line(up.across(0.86, -0.95, 0.95), 2.6 * z, li.p)); }
+        if (['knee', 'dhoti'].includes(W.low)) { const cutv = W.low === 'knee' ? 0.6 : 0.68, up = area(a.y0, a.y0 + (a.y1 - a.y0) * cutv, (v) => a.l(v * cutv), (v) => a.r(v * cutv)); s = foot(x) + cloth(a, calf) + cloth(up, li) + (lowP ? pat(up, lowP, li) : W.low === 'dhoti' ? line(up.across(0.3, -0.9, 0.9, 12) + up.across(0.6, -0.9, 0.9, 12), 2.4 * z, li.p) : line(up.across(0.86, -0.95, 0.95), 2.6 * z, li.p)); }
         else s = foot(x) + cloth(a, I) + (bareLeg ? '' : lowP ? pat(a, lowP, li) : '') + (['baggy', 'balloon'].includes(W.low) ? line(a.across(0.94, -1, 1), 3 * z, li.p) + line(a.down(0.1, 0.35, 0.8), 2.2 * z, li.p) : W.tassel ? rep(5, (i) => line(`M${a.pt(-1, 0.3 + i * 0.14)} l${-7 * z},${6 * z}`, 3 * z, K)) : '');
         return s; };
       if (pose === 'stand') { const L1 = leg(-x1), L2 = leg(x1); low = walk ? A(L1, { o: [0, -m.H], r: [-22, 19] }) + A(L2, { o: [0, -m.H], r: [19, -22] }) : L1 + L2; }
       else {
-        const kn = Math.min(m.H * 0.56, 66), y = -seat - lw * 0.4, tw = lw * (['baggy', 'wide', 'balloon', 'dhoti'].includes(W.low) ? 1.55 : 1.25), bw = lw * (bareLeg || W.low === 'knee' || W.low === 'dhoti' ? 0.72 : 0.95), sIn = bareLeg || W.low === 'knee' || W.low === 'dhoti' ? INK.dark : li;
+        const kn = Math.min(m.H * 0.56, 66), y = -seat - lw * 0.4, tw = lw * (['baggy', 'wide', 'balloon', 'dhoti'].includes(W.low) ? 1.55 : 1.25), bw = lw * (bareLeg || W.low === 'knee' || W.low === 'dhoti' ? 0.72 : 0.95), sIn = bareLeg || W.low === 'knee' || W.low === 'dhoti' ? (bareLeg ? skinInk() : calf) : li;
         const seg = (p, wd3, i) => line(p, wd3 + (i.f === K ? 4 : 6), i.o) + line(p, wd3, i.f);
         if (pose === 'sit') low = foot(kn * 0.6) + seg(`M${kn * 0.66},${f1(y)} L${kn * 0.58},-14`, bw, sIn) + foot(kn) + seg(`M${kn},${f1(y)} L${kn},-14`, bw, sIn) + seg(`M0,${f1(y)} L${kn},${f1(y)}`, tw, li);
         else if (pose === 'kneel') low = seg(`M-4,${-m.H * 0.5} L-12,${-lw * 0.6}`, tw, li) + seg(`M-12,${-lw * 0.5} L${-m.H * 0.55},${-lw * 0.45}`, bw, sIn) + foot(m.H * 0.45) + seg(`M${m.H * 0.45},${-m.H * 0.5} L${m.H * 0.43},-14`, bw, sIn) + seg(`M2,${-m.H * 0.5} L${m.H * 0.45},${-m.H * 0.52}`, tw, li);
-        else { const r = Math.max(26, m.H * 0.55); low = W.low === 'bloom' ? P(`M${-m.hp - 3},-4 C${-m.hp - 8},-26 ${m.hp + 6},-28 ${m.hp + 4},-4 C${m.hp},2 ${-m.hp},2 ${-m.hp - 3},-4Z`, fillOf(li)) + seg(`M6,-6 L${m.hp + 12},-6`, lw * 0.9, INK.dark) + dot(m.hp + 15, -10, lw * 0.5) : seg(`M${r * 0.4},${-lw * 0.45} L${-r * 0.55},${-lw * 0.5}`, bw, sIn) + seg(`M0,${-lw * 0.7} C${r * 0.7},${-lw * 1.1} ${r * 1.1},${-lw} ${r * 1.15},${-lw * 0.55} C${r * 0.8},${-lw * 0.4} ${r * 0.4},${-lw * 0.4} ${r * 0.1},${-lw * 0.45}`, bw * 1.1, li) + seg(`M${-m.hp * 0.6},${-lw * 0.8} L${m.hp * 0.6},${-lw * 0.8}`, tw, li); }
+        else { const r = Math.max(26, m.H * 0.55); low = W.low === 'bloom' ? P(`M${-m.hp - 3},-4 C${-m.hp - 8},-26 ${m.hp + 6},-28 ${m.hp + 4},-4 C${m.hp},2 ${-m.hp},2 ${-m.hp - 3},-4Z`, fillOf(li)) + seg(`M6,-6 L${m.hp + 12},-6`, lw * 0.9, skinInk()) + dot(m.hp + 15, -10, lw * 0.5, FK, rim(2.8)) : seg(`M${r * 0.4},${-lw * 0.45} L${-r * 0.55},${-lw * 0.5}`, bw, sIn) + seg(`M0,${-lw * 0.7} C${r * 0.7},${-lw * 1.1} ${r * 1.1},${-lw} ${r * 1.15},${-lw * 0.55} C${r * 0.8},${-lw * 0.4} ${r * 0.4},${-lw * 0.4} ${r * 0.1},${-lw * 0.45}`, bw * 1.1, li) + seg(`M${-m.hp * 0.6},${-lw * 0.8} L${m.hp * 0.6},${-lw * 0.8}`, tw, li); }
       }
       if (bareLeg && W.low === 'bloom' && pose === 'stand') low += P(`M${-m.hp - 3},${-m.H - 2} H${m.hp + 3} L${m.hp},${-m.H * 0.45} H${-m.hp}Z`, fillOf(li));
     }
@@ -528,7 +550,7 @@ export default (k) => {
     const item = (p, it, s, r) => (it ? `<g transform="translate(${p[2].map(f1)}) rotate(${f1(-lean)})">${propS(it, s, r, -(rot(p[2], [0, -m.H], lean)[1] + drop))}</g>` : '');
     const A1 = a1 ? (() => { const p = put(back ? a1 : a1, s1, back ? [22, -176] : [10, -176]); return armS(p, m, W, ti, item(p, o.hold ?? o.prop, o.hs ?? Math.max(0.62, m.al / 88), o.hr || 0)); })() : '';
     const A2 = a2 ? (() => { const p = put(a2, s2, back ? [-22, -176] : [-14, -176]); return armS(p, m, W, ti, item(p, o.hold2 ?? o.prop2, o.hs2 ?? Math.max(0.62, m.al / 88), o.hr2 || 0)); })() : '';
-    const hx = back ? 0 : m.nf, neck = P(`M${f1(hx - 8 * m.hs * 0.9)},${f1(m.hy + 12)} H${f1(hx + 9 * m.hs * 0.8)} L${f1(m.sh * 0.42)},${-m.S + 5} H${f1(-m.sh * 0.42)}Z`);
+    const hx = back ? 0 : m.nf, neck = P(`M${f1(hx - 8 * m.hs * 0.9)},${f1(m.hy + 12)} H${f1(hx + 9 * m.hs * 0.8)} L${f1(m.sh * 0.42)},${-m.S + 5} H${f1(-m.sh * 0.42)}Z`, `fill="${FK}" ${rim(2.8 * z)}`);
     const headG = `<g transform="translate(${f1(hx)},${f1(m.hy)}) scale(${f1(m.hs * 100) / 100}) rotate(${f1((o.hd || 0) - lean * 0.62)})">${back ? headBack(o) : head(o)}</g>`;
     const high = Array.isArray(o.arm) && !Array.isArray(o.arm[0]) && o.arm[1] < -225, deep = high || ['long', 'wide', 'bushy', 'full', 'fork', 'braided', 'goatee'].includes(o.beard) && !(o.arm && o.arm[1] < -190 && !high);
     const upper = `${back ? '' : capeS + A2 + pack}${neck}${cloth(top, ti)}${topP && !W.over ? pat(top, topP, ti) : ''}${colS}${btn}${badge}${W.robe && pose === 'stand' ? line(top.across(1, -0.9, 0.9), 7 * z, ti.f) : ''}${W.tails || sway !== lean ? '' : flap}${openS}${pads}${mid}${hiS}${gor}${clasp}${beads}${strap}${W.over === 'poncho' ? A1 + poncho : ''}${shawl}${scarf}${W.over === 'poncho' ? headG : deep || back ? (back ? A2 : '') + A1 + (back ? capeS + pack : '') + headG : headG + A1}`;
@@ -544,22 +566,45 @@ export default (k) => {
   /* ---------- 뒷머리 ---------- */
   const BACKHAIR = { bald: 0, ring: 'ring', tonsure: 'ring', tuft: 0, wisp: 'ring', long: 'long', straight: 'long', wavy: 'long', loose: 'long', veil: 'long', locs: 'long', ringlet: 'long', braid: 'braid', andes: 'two', twobraid: 'two', braids: 'two', twin: 'twin', pony: 'pony', side: 'pony', bun: 'bun', jjok: 'jjok', gajra: 'bun', updo: 'top', high: 'top', knot: 'top', chonmage: 'top', shimada: 'top', bun2: 'ears', puffs: 'ears', curly: 'curl', afro: 'afro', page: 'bob', bob: 'bob', bowl: 'bob', spiky: 'spiky', messy: 'spiky', wig: 'pony' };
   const headBack = (o) => {
+    setSkin(o.skin);
     const F = FACES[o.face] || FACES.plain, ww = F.w || 1, e = F.e || 1, grey = o.grey ?? o.white, hat = HAT[o.hat] ? o.hat : 'none';
     hc = ink(o.hairC || (grey ? 'light' : 'dark')); tc = ink(o.hatC || (o.red === 'hat' ? 'red' : 'dark')); tieC = o.red === 'tie' ? RED : L;
     let n = BACKHAIR[o.hair || 'short']; if (n === undefined) n = 'plain'; if (hat !== 'none' && !LOW.has(hat) && ['top', 'ears', 'afro', 'curl', 'spiky', 'twin'].includes(n)) n = 'plain';
     const skull = (d) => H(d || 'M0,-32 C-18,-32 -25,-18 -24,-2 C-23,10 -16,20 0,20 C16,20 23,10 24,-2 C25,-18 18,-32 0,-32Z');
     const st = { ring: () => H('M-23,-9 C-14,-15 14,-15 23,-9 C24,12 13,21 0,21 C-13,21 -24,12 -23,-9Z') + S('M-9,-9 C-15,0 -15,8 -10,16 M9,-9 C15,0 15,8 10,16 M-1,-10 C-4,0 -3,8 1,17'), plain: () => skull() + S('M0,-27 V13 M-4,-26 C-13,-14 -14,2 -12,12 M4,-26 C13,-14 14,2 12,12'), long: () => H('M0,-34 C-22,-34 -28,-14 -28,6 C-28,34 -34,54 -30,76 C-10,84 10,84 30,76 C34,54 28,34 28,6 C28,-14 22,-34 0,-34Z') + S('M0,-28 V60 M-12,-22 C-18,10 -16,40 -18,70 M12,-22 C18,10 16,40 18,70'), braid: () => skull() + S('M0,-28 V8') + plait(0, 24, 0, 13, 7, 8), two: () => skull() + S('M0,-30 V16') + plait(-17, 22, -1.5, 12, 5, 7) + plait(17, 22, 1.5, 12, 5, 7), twin: () => skull() + S('M0,-30 V16') + H('M-22,-14 C-48,-20 -54,8 -48,28 C-36,22 -34,0 -22,-4Z M22,-14 C48,-20 54,8 48,28 C36,22 34,0 22,-4Z'), pony: () => skull() + H('M-6,-14 C-16,6 -14,34 -4,56 C10,42 14,10 6,-14Z') + line('M-8,-13 H8', 6 * Z, tieC) + S('M0,0 C-3,16 -2,30 -1,42'), bun: () => skull() + HD(0, 8, 13) + S('M0,-29 V-7 M4,2 C-4,-1 -8,8 -2,12 C4,15 8,8 3,6'), jjok: () => skull() + S('M0,-30 V-2 M-5,-26 C-15,-14 -16,0 -14,6 M5,-26 C15,-14 16,0 14,6') + HD(0, 12, 12) + line('M-24,8 L24,16', 6 * Z, K) + line('M-24,8 L24,16', 3.4 * Z, tieC),
       top: () => skull() + HD(0, -40, 12) + line('M-8,-30 H8', 5 * Z, tieC) + S('M-9,16 C-11,0 -7,-16 -2,-27 M9,16 C11,0 7,-16 2,-27 M0,16 V-26'), ears: () => skull() + HD(-20, -30, 12) + HD(20, -30, 12) + S('M0,-30 V16'), curl: () => ball([[0, -28, 13], [-16, -22, 12], [16, -22, 12], [-24, -6, 12], [24, -6, 12], [-18, 10, 12], [18, 10, 12], [0, 14, 13], [0, -8, 18]]) + S('M-14,-18 q6,-5 9,2 M6,-16 q6,-5 9,2 M-20,2 q6,-5 9,2 M2,4 q6,-5 9,2'), afro: () => H('M0,-50 C-34,-50 -46,-24 -42,2 C-38,24 -16,26 0,24 C16,26 38,24 42,2 C46,-24 34,-50 0,-50Z') + S('M-24,-20 q4,-5 8,0 M0,-30 q4,-5 8,0 M16,-14 q4,-5 8,0 M-14,0 q4,-5 8,0 M8,6 q4,-5 8,0 M-30,2 q4,-5 8,0'), bob: () => H('M0,-34 C-22,-34 -30,-16 -29,4 C-29,14 -28,20 -26,24 H26 C28,20 29,14 29,4 C30,-16 22,-34 0,-34Z') + S('M0,-28 V18 M-14,-22 C-18,-6 -17,8 -17,20 M14,-22 C18,-6 17,8 17,20'), spiky: () => H('M0,22 L-12,26 L-14,16 L-30,18 L-26,4 L-38,-6 L-26,-14 L-30,-32 L-12,-28 L-4,-46 L6,-30 L24,-38 L24,-18 L38,-10 L26,2 L32,16 L16,16 L12,26Z') }[n];
-    const er = 4.5 * e; return oval(0, -4, 23 * ww, 25) + (n === 'long' || n === 'bob' || n === 'afro' || FULL.has(hat) ? '' : oval(-23 * ww - er * 0.3, 0, er, er * 1.6, -10, K, `stroke="${L}" stroke-width="2"`) + oval(23 * ww + er * 0.3, 0, er, er * 1.6, 10, K, `stroke="${L}" stroke-width="2"`))
+    const er = 4.5 * e; return oval(0, -4, 23 * ww, 25, 0, FK, rim(3)) + (n === 'long' || n === 'bob' || n === 'afro' || FULL.has(hat) ? '' : oval(-23 * ww - er * 0.3, 0, er, er * 1.6, -10, FK, `stroke="${FL}" stroke-width="2"`) + oval(23 * ww + er * 0.3, 0, er, er * 1.6, 10, FK, `stroke="${FL}" stroke-width="2"`))
       + `<g transform="scale(${ww},1)">${FULL.has(hat) ? T('M0,-42 C-26,-40 -32,-16 -30,6 C-30,22 -36,34 -40,44 C-16,54 16,54 40,44 C36,34 30,22 30,6 C32,-16 26,-40 0,-42Z') + V('M0,-34 C-3,-6 -3,18 0,40 M-14,-22 C-18,0 -18,16 -22,34 M14,-22 C18,0 18,16 22,34', 2.4) : (st ? st() : '') + (hat === 'veil' ? T('M0,-38 C-26,-36 -30,-10 -32,20 L-38,96 H38 L32,20 C30,-10 26,-36 0,-38Z') + V('M-12,-20 L-18,88 M12,-20 L18,88', 2.4) : `<g transform="translate(0,2)">${HAT[hat]()}</g>`)}</g>`;
+  };
+
+  /* ---------- 이름 살피기 ---------- */
+  // 비슷한 이름은 별명으로 받아 줌
+  const ALIAS = {};
+  const TONE = { dark: 1, mid: 1, light: 1, red: 1 };
+  const KNOWN = { mood: MOOD, eyes: EYES, brow: BROW, mouth: MOUTH, face: FACES, hair: HAIR, hat: HAT, beard: BEARD, body: BODY, wear: WEAR, pattern: PATTERN, pattern2: PATTERN, hem: PATTERN, prop: PROP, prop2: PROP, hold: PROP, hold2: PROP, pack: PACK,
+    topC: TONE, lowC: TONE, hatC: TONE, hairC: TONE, beardC: TONE, capeC: TONE, skin: { dark: 1, light: 1 }, on: { top: 1, low: 1, all: 1 }, red: { hat: 1, top: 1, low: 1, belt: 1, cape: 1, scarf: 1, tie: 1, goreum: 1, beads: 1 } };
+  const has = (t, n) => Object.prototype.hasOwnProperty.call(t, n);
+  // 검사할 때(node)만 모르는 이름을 한 번씩 알림. 브라우저에서는 조용함
+  const node = typeof window === 'undefined' && typeof process !== 'undefined' && !!process.versions?.node, told = new Set();
+  const warn = (kind, v) => { if (node && !told.has(kind + v)) { told.add(kind + v); console.warn(`kit-look: 모르는 이름 ${kind}: '${v}'`); } };
+  const tidy = (o) => {
+    let out = o;
+    for (const n in KNOWN) {
+      let v = o[n]; if (typeof v !== 'string' || !v || v.includes('<')) continue;
+      if (ALIAS[n] && has(ALIAS[n], v)) { v = ALIAS[n][v]; if (out === o) out = { ...o }; out[n] = v; if (o.base?.[n] === o[n]) out.base = { ...out.base, [n]: v }; }
+      if (v !== 'none' && !has(KNOWN[n], v)) warn(n, v);
+    }
+    return out;
   };
 
   /* ---------- 부르는 함수 ---------- */
   const LIEHAIR = new Set(['braid', 'braids', 'twobraid', 'andes', 'long', 'straight', 'wavy', 'loose', 'pony', 'side', 'twin', 'locs', 'ringlet', 'jjok', 'bun']);
-  const who = (o = {}) => figure(o.lie ? { ...o, hair: LIEHAIR.has(o.hair) ? 'page' : o.hair, cape: false, pack: null, satchel: false } : o, !!o.back);
-  const back = (o = {}) => figure({ ...o, hd: 0, lean: o.lean || 0 }, true);
+  const who = (o0 = {}) => { const o = tidy(o0); return figure(o.lie ? { ...o, hair: LIEHAIR.has(o.hair) ? 'page' : o.hair, cape: false, pack: null, satchel: false } : o, !!o.back); };
+  const back = (o = {}) => figure({ ...tidy(o), hd: 0, lean: o.lean || 0 }, true);
   // 얼굴을 크게: 아래 가운데가 원점(화면 아래에 맞춤), 높이 약 600
-  const bust = (o = {}) => {
+  const bust = (o0 = {}) => {
+    const o = tidy(o0);
+    setSkin(o.skin);
     const m = bodyOf(o), W = typeof o.wear === 'object' ? { ...WEAR.tunic, ...o.wear } : WEAR[o.wear] || WEAR.tunic, ti = ink(o.red === 'top' ? 'red' : o.topC || W.tc), zoom = o.zoom || 1, ww = Math.min(1.35, (m.sh / 30) ** 0.7), bw = ww * (m.small ? 1.02 : 1), s = 7.8;
     const a = area(-118, 0, curve([[0, -60 * bw], [0.3, -190 * bw], [1, -285 * bw - m.hu * 2]]), curve([[0, 74 * bw], [0.3, 180 * bw], [1, 255 * bw]]));
     const Z0 = Z; Z = 0.5;
@@ -568,16 +613,19 @@ export default (k) => {
     const q = (d, x) => line(d, x * 0.62, ti.p), cs = 5.2 * ww;
     const p = o.pattern && PATTERN[o.pattern] ? PATTERN[o.pattern](a, ti.p, 2.6) : '';
     const fur = W.furry ? line('M-190,-50 C-70,-6 90,-6 190,-50', 34, L, 'stroke-dasharray="4 30"') : '';
-    return `<g fill="${K}" transform="scale(${f1(zoom * wide * 100) / 100})">${P(`M${-62 * ww ** 0.5},-200 H${64 * ww ** 0.5} L${88 * ww},-70 H${-96 * ww}Z`)}${P(a.d, `fill="${ti.f}" stroke="${ti.o}" stroke-width="7"`)}${p || W.over === 'poncho' ? p : `<clipPath id="bustc"><path d="${a.d}"/></clipPath><g clip-path="url(#bustc)"><g transform="translate(8,-112) scale(${f1(cs)},${f1(cs * 0.8)})">${(COL[W.col] || COL.none)(q)}</g></g>`}${fur}${o.scarf ? P('M-110,-128 C-40,-70 60,-70 124,-128 L134,-70 C60,-10 -50,-10 -126,-70Z', `fill="${o.red === 'scarf' ? RED : L}" stroke="${K}" stroke-width="7"`) : ''}${h}</g>`;
+    return `<g fill="${K}" transform="scale(${f1(zoom * wide * 100) / 100})">${P(`M${-62 * ww ** 0.5},-200 H${64 * ww ** 0.5} L${88 * ww},-70 H${-96 * ww}Z`, `fill="${FK}" ${rim(10)}`)}${P(a.d, `fill="${ti.f}" stroke="${ti.o}" stroke-width="7"`)}${p || W.over === 'poncho' ? p : `<clipPath id="bustc"><path d="${a.d}"/></clipPath><g clip-path="url(#bustc)"><g transform="translate(8,-112) scale(${f1(cs)},${f1(cs * 0.8)})">${(COL[W.col] || COL.none)(q)}</g></g>`}${fur}${o.scarf ? P('M-110,-128 C-40,-70 60,-70 124,-128 L134,-70 C60,-10 -50,-10 -126,-70Z', `fill="${o.red === 'scarf' ? RED : L}" stroke="${K}" stroke-width="7"`) : ''}${h}</g>`;
   };
 
   /* ---------- 손 크게 ---------- */
   // 손가락: 굵은 선 하나씩, 흰 테두리로 떨어져 보이게
+  const HANDS = { open: 1, point: 1, fist: 1, grab: 1, pinch: 1, cup: 1, wave: 1, pray: 1, shake: 1 };
   const hand = ({ pose = 'open', wear = 'tube', cuff = true, sleeve = 220, small = false, old = false, hold = '', hs = 1, hr = 0, skin } = {}) => {
-    const fw = small ? 30 : 34, I = ink(skin), fg = (d, x = fw) => line(d, x + 9, I.o) + line(d, x, I.f), pal = (d) => P(d, `fill="${I.f}" stroke="${I.o}" stroke-width="7"`), nail = (x, y, r) => oval(x, y, 9, 6, r, 'none', `stroke="${I.p}" stroke-width="3.500"`), kn = (d) => line(d, 4.5, I.p);
+    setSkin(skin);
+    if (!has(HANDS, pose)) warn('pose', pose);
+    const fw = small ? 30 : 34, I = skin === 'mid' ? INK.mid : skinInk(), fg = (d, x = fw) => line(d, x + 9, I.o) + line(d, x, I.f), pal = (d) => P(d, `fill="${I.f}" stroke="${I.o}" stroke-width="7"`), nail = (x, y, r) => oval(x, y, 9, 6, r, 'none', `stroke="${I.p}" stroke-width="3.500"`), kn = (d) => line(d, 4.5, I.p);
     const it = hold ? G(0, 0, hold, hs, 1, hr) : '';
     // 팔목과 소매: 손목 (x,y) 에서 r 방향(도)으로 뻗음
-    const arm = (x, y, r) => { const sw = { wide: 84, tube: 56, slim: 44, none: 0 }[wear] ?? 56; return `<g transform="translate(${x},${y}) rotate(${r})">${P(`M-14,-34 H${sleeve} V34 H-14Z`, `fill="${I.f}"`)}${sw ? P(`M44,${-sw * 0.86} L${sleeve + 40},${-sw * 1.15} V${sw * 1.15} L44,${wear === 'wide' ? sw * 1.7 : sw * 0.86}Z`, `fill="${K}" stroke="${L}" stroke-width="7"`) + (cuff ? cut(`M68,${-sw * 0.8} V${wear === 'wide' ? sw * 1.55 : sw * 0.8}`, 7) : '') : ''}</g>`; };
+    const arm = (x, y, r) => { const sw = { wide: 84, tube: 56, slim: 44, none: 0 }[wear] ?? 56; return `<g transform="translate(${x},${y}) rotate(${r})">${P(`M-14,-34 H${sleeve} V34 H-14Z`, `fill="${I.f}"${I.f === K ? '' : ` stroke="${K}" stroke-width="7"`}`)}${sw ? P(`M44,${-sw * 0.86} L${sleeve + 40},${-sw * 1.15} V${sw * 1.15} L44,${wear === 'wide' ? sw * 1.7 : sw * 0.86}Z`, `fill="${K}" stroke="${L}" stroke-width="7"`) + (cuff ? cut(`M68,${-sw * 0.8} V${wear === 'wide' ? sw * 1.55 : sw * 0.8}`, 7) : '') : ''}</g>`; };
     const D = {
       open: () => arm(-96, 14, 176) + fg('M-54,-34 C-40,-62 -30,-84 -34,-112', fw + 2) + pal('M-104,-22 C-70,-52 -20,-50 14,-38 C30,-20 30,24 8,42 C-30,56 -76,52 -104,46Z') + fg('M6,-30 L98,-54') + fg('M12,-8 L118,-14') + fg('M10,14 L108,26') + fg('M0,34 L78,60', fw - 5) + kn('M-66,-14 C-40,-4 -26,14 -24,36 M-40,-28 C-20,-20 -6,-10 0,4'),
       point: () => arm(-96, 10, 178) + fg('M6,-26 L142,-34', fw) + pal('M-104,-28 C-70,-52 -10,-48 14,-40 C36,-20 34,30 12,46 C-30,58 -76,52 -104,44Z') + fg('M16,-2 C44,-4 44,18 14,18') + fg('M12,18 C38,18 36,38 8,38', fw - 3) + fg('M4,38 C24,40 22,56 -4,54', fw - 8) + fg('M-46,-20 C-20,-28 6,-16 22,-8', fw + 2) + nail(134, -36, -4),
@@ -589,7 +637,7 @@ export default (k) => {
       pray: () => arm(14, 112, 92) + arm(-16, 112, 88) + pal('M-34,104 C-54,60 -46,10 -28,-20 L0,-124 C10,-134 20,-126 20,-112 L16,-20 L18,104Z') + pal('M50,104 C64,60 56,10 42,-18 L32,-118 C28,-134 8,-132 8,-116 L4,104Z') + fg('M34,46 C22,24 14,6 6,-6', fw - 4) + kn('M44,-14 L38,-70 M52,76 C40,70 30,72 22,78') + nail(24, -114, 84),
     };
     D.shake = D.wave;
-    return `<g fill="${K}">${(D[pose] || D.open)()}${old ? cut('M-84,-4 C-70,-10 -62,-8 -54,-2 M-88,18 C-72,14 -64,16 -58,22', 4.5) : ''}${pose !== 'grab' && pose !== 'cup' && pose !== 'pinch' ? it : ''}</g>`;
+    return `<g fill="${K}">${(D[pose] || D.open)()}${old ? line('M-84,-4 C-70,-10 -62,-8 -54,-2 M-88,18 C-72,14 -64,16 -58,22', 4.5, I.p) : ''}${pose !== 'grab' && pose !== 'cup' && pose !== 'pinch' ? it : ''}</g>`;
   };
   /* ---------- 이름표로 뽑기 ---------- */
   const sp = (s) => (s || '').split(' ').filter(Boolean);
@@ -622,6 +670,9 @@ export default (k) => {
     const id = String(label), pick = (salt, list) => { const l = Array.isArray(list) ? list : sp(list); return l[hash(`${id}/${salt}`) % l.length]; }, roll = (salt) => hash(`${salt}:${id}`) / 4294967296;
     const n = typeof age === 'number' ? age : { baby: 1, toddler: 4, kid: 8, teen: 13, adult: 32, old: 72 }[age] || 32;
     const sx = sex ? (/^(f|girl|woman|여)/.test(sex) ? 'f' : 'm') : roll('sex') < 0.5 ? 'm' : 'f', f = sx === 'f', kid = n < 16, old = n >= 60;
+    if (!has(LAND, land)) warn('land', land);
+    if (typeof age !== 'number' && !['baby', 'toddler', 'kid', 'teen', 'adult', 'old'].includes(age)) warn('age', age);
+    if (rank && !['poor', 'rich', 'royal'].includes(rank)) warn('rank', rank);
     const J = LAND[land] || LAND.kr, D = J[kid ? `${sx}k` : sx], A0 = J[sx], poor = rank === 'poor', rich = rank === 'rich' || rank === 'royal';
     const no = new Set(sp(AVOID[land])), faces = sp(n < 14 ? FACE_K : old ? FACE_O : f ? FACE_F : FACE_M).filter((x) => !no.has(x) && !(x === 'kbuck' && no.has('buck')));
     const body = n < 3 ? 'baby' : n < 6 ? 'kid4' : n < 11 ? 'kid8' : n < 15 ? 'kid12' : pick('body', old ? (f ? 'bent bent short pear small fat thin norm slight' : 'bent bent short thin norm belly small stoop fat tall') : n < 19 ? 'slight lanky thin norm small' : rich ? 'fat belly tall stocky norm pear' : f ? 'norm fat thin tall short pear slight stocky small lanky' : 'norm fat thin tall short strong belly stoop lanky stocky slight');
@@ -673,8 +724,9 @@ export default (k) => {
     if (prop === true) o.prop = pick('prop', kid ? 'ball flower basket stick book lantern' : old ? 'cane gnarl staff basket lantern fan' : { kr: 'fan basket hoe book lantern broom', west: 'basket hoe broom book pail lantern', modern: 'bag umbrella book flower' }[land] || 'basket staff scroll bowl lantern'); else if (prop) o.prop = prop;
     else if (body === 'bent' && roll('cane') < 0.6) o.prop = pick('cn', 'cane gnarl');
     if (body === 'bent' && ['cane', 'gnarl', 'staff'].includes(o.prop)) o.arm = [58, -122];
-    if (mood) o.mood = mood;
     Object.assign(o, rest);
+    o.base = { eyes: o.eyes, brow: o.brow, mouth: o.mouth }; // 타고난 표정: mood 가 있으면 mood 를 따름
+    if (mood) o.mood = mood;
     Object.defineProperty(o, 'toString', { value: () => who(o), enumerable: false });
     return o;
   };
