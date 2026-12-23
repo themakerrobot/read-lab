@@ -25,6 +25,18 @@ for (const id of SAND) {
     }
   }
   const names = new Set(Object.keys(ko.cast));
+  // 말하는 인물은 그 장면에 말풍선 자리(N)가 있어야 함
+  for (const [lang, st] of [['ko', ko], ['en', en]]) {
+    if (!st) continue;
+    const list = scenes.filter((s) => s[lang].length);
+    st.lines.forEach(([who], line) => {
+      if (who === '해설') return;
+      const s = list.filter((x) => x[lang][0] <= line).at(-1);
+      Object.assign(kit.at, { line, step: s[lang].filter((n) => n <= line).length - 1, names: {} });
+      s.draw();
+      if (!kit.at.names[who]) fail(id, `${lang} ${line}번 줄: ${who} 말풍선 자리 없음(장면 ${scenes.indexOf(s) + 1})`);
+    });
+  }
   for (const [k, s] of scenes.entries()) {
     if (s.en.length && s.en.length !== s.ko.length) fail(id, `장면 ${k + 1}: 한·영 단계 수가 다름`);
     s.ko.forEach((line, step) => {

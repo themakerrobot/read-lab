@@ -178,6 +178,7 @@ export function createSand() {
     const sweep = !fresh && pic.key !== c.key;
     c.names = pic.names;
     c.key = pic.key;
+    c.src.ready?.(); // 말풍선을 새 자리로
     on = 1 - on;
     gl.activeTexture(gl.TEXTURE0 + on);
     gl.bindTexture(gl.TEXTURE_2D, tex[on]);
@@ -196,7 +197,7 @@ export function createSand() {
     available: () => init(),
     drawn: (id) => SAND.has(id),
     get active() { return !!cur; },
-    // host: #scene, src: { id, lang('ko'|'en'), last(마지막 본문 줄), state(문장 번호)→{ line }, calm(), sound(방식) }
+    // host: #scene, src: { id, lang('ko'|'en'), last(마지막 본문 줄), state(문장 번호)→{ line }, calm(), sound(방식), ready(그림이 올라옴) }
     mount(host, src) {
       api.unmount();
       if (!SAND.has(src.id) || !init()) return false;
@@ -223,7 +224,7 @@ export function createSand() {
     redraw() { if (cur?.st && !cur.rec) { cur.key = null; show(cur.st, false); } },
     // 본문 줄마다 새로 그리는 방식: 'sweep'(장면이 바뀜) 또는 null
     kind(line) { return cur?.src.scenes?.some((s, k) => k && s[cur.src.lang][0] === line) ? 'sweep' : null; },
-    // 말풍선 자리(0~1): [x, 머리 위 y]
+    // 말풍선 자리(0~1): [x, 머리 위 y]. 그 문장의 그림이 아직 안 올라왔으면 옛 자리
     spot: (name) => cur?.names[name] || null,
 
     /* 영상 만들기: scene3d 와 같은 쓰임. step 은 그 문장의 그림을 올릴 때까지 기다림 */

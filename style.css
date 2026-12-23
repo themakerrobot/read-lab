@@ -223,6 +223,7 @@ button { cursor: pointer; }
 .scene .say.free { left: 50%; }
 .scene .say.free::after { display: none; }
 ::highlight(rl-word) { background-color: #f2b33d; color: #2a2f3d; }
+#thSubText::highlight(rl-word) { background-color: transparent; color: #ffd24a; }
 
 /* 배경 그림: 듣는 동안 아주 천천히 다가가거나 옆으로 흐름(쪽마다 방향을 바꿈) */
 .scene::before {
@@ -370,12 +371,13 @@ body.theater-on .transport { z-index: 61; --sheet: rgba(30, 31, 38, 0.86); --ink
   .th-stage, .th-stage:has(.scene.sand) { width: 100%; height: 100%; display: grid; place-items: center; }
   .theater .scene { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; box-shadow: none; }
   .theater .scene.sand { width: min(100vw, calc(100vh * 16 / 9)); width: min(100vw, calc(100dvh * 16 / 9)); height: auto; aspect-ratio: 16 / 9; }
+  /* 자막: 저장한 영상과 같은 모양(어두운 판, 이름은 위에 작게, 읽는 낱말은 노란 글씨) */
   .th-sub {
-    position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; max-width: none; min-height: 0; pointer-events: none; box-sizing: border-box;
-    padding: 3.2em max(6vw, 24px) calc(92px + env(safe-area-inset-bottom, 0px)); background: linear-gradient(transparent, rgba(0, 0, 0, 0.5) 45%, rgba(0, 0, 0, 0.78));
-    font-size: clamp(1.15rem, min(3vw, 5.6vh), 2.3rem); text-shadow: 0 2px 6px rgba(0, 0, 0, 0.75); transition: padding-bottom 0.3s ease; word-break: keep-all;
+    position: absolute; left: 50%; bottom: calc(86px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 2; box-sizing: border-box;
+    width: max-content; max-width: min(92vw, 34em); min-height: 0; padding: 0.35em 1.1em 0.45em; border-radius: 0.7em; background: rgba(14, 10, 7, 0.78); pointer-events: none;
+    font-size: clamp(1.15rem, min(3vw, 5.6vh), 2.3rem); font-weight: 500; line-height: 1.42; word-break: keep-all; text-wrap: balance; transition: bottom 0.3s ease;
   }
-  .theater-on.th-idle .th-sub { padding-bottom: calc(max(12px, 2.5vh) + env(safe-area-inset-bottom, 0px)); }
+  .theater-on.th-idle .th-sub { bottom: calc(max(12px, 2.6vh) + env(safe-area-inset-bottom, 0px)); }
   .theater .scene .item { bottom: 22%; }
 }
 /* 세로 화면: 그림을 세로로 길게(배경은 가운데를 잘라 씀) */

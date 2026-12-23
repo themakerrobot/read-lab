@@ -327,11 +327,16 @@ export async function makeVideo(o) {
         const lh = fs * 1.42, nameH = l.name ? 42 : 0;
         const boxH = rows.length * lh + nameH + 44;
         const gr = g.createLinearGradient(0, H - boxH - 60, 0, H);
-        gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(0.35, 'rgba(0,0,0,0.5)'); gr.addColorStop(1, 'rgba(0,0,0,0.72)');
+        gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(0.5, 'rgba(0,0,0,0.3)'); gr.addColorStop(1, 'rgba(0,0,0,0.45)');
         g.fillStyle = gr; g.fillRect(0, H - boxH - 60, W, boxH + 60);
+        // 글자 뒤 어두운 판: 그림 위에서도 또렷하게
+        const sw = g.measureText(' ').width;
+        const bw = Math.max(...rows.map((row) => row.reduce((a, c, n) => a + c.ww + (n ? sw : 0), 0)), 220) + 64;
+        g.fillStyle = 'rgba(14,10,7,0.78)';
+        rrect(g, (W - bw) / 2, H - boxH - 4, bw, boxH - 10, 20); g.fill();
         let y = H - boxH + 14;
         g.textBaseline = 'top'; g.textAlign = 'center';
-        if (l.name) { g.font = `36px ${FONT_T}`; g.fillStyle = mixWhite(l.color, 0.55); g.fillText(l.name, W / 2, y); y += nameH; }
+        if (l.name) { g.font = `36px ${FONT_T}`; g.fillStyle = mixWhite(l.color, 0.42); g.fillText(l.name, W / 2, y); y += nameH; }
         let cw = -1;
         if (speaking) for (let w = 0; w < p.words.length && p.words[w].t <= st; w++) cw = w;
         g.font = `500 ${fs}px ${FONT_B}`;
