@@ -3,27 +3,12 @@
 // 손녀 — 짱구 이마에 양 갈래 머리, 물방울무늬 원피스, 궁금하면 몸이 앞으로 기욺
 // 가이아 — 누우면 그대로 언덕이 되는 여신. 머리에 나무와 풀이 자람
 // 우라노스 — 별이 박힌 밤하늘 망토를 두른 신. 위에서 아래를 내려다봄
-import look from './kit-look.js';
+import greek from './kit-greek.js';
 import stage from './kit-stage.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, cut, star } = k;
   const s = stage(k);
-  const { who: who0, bust: bust0, hand, spot } = look(k);
-  // 슬픈 얼굴은 눈썹 안쪽이 올라가고 눈은 동그랗게(화난 눈으로 보이지 않게)
-  const calm = (o) => (o.mood === 'sad' ? { ...o, mood: '', eyes: o.eyes === 'glass' ? 'glass' : 'dot', brow: 'sad', mouth: o.mouth || 'sad' } : o);
-  const who = (o = {}) => who0(calm(o)), bust = (o = {}) => bust0(calm(o));
-  const line = (d, w = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${w}" ${x}`);
-  const dot = (x, y, r, c = K, x2 = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${x2}/>`;
-  const ink = (d, w = 3) => P(d, `fill="${K}" stroke="${L}" stroke-width="${w}"`);
-  // 사람 + 머리에 얹는 그림(머리 가운데가 원점). f({ big: true }) 면 화면 가득 얼굴
-  const make = (base, art = '') => (o = {}) => {
-    const p = { ...base, ...o };
-    if (p.big) return `<g>${bust(p)}<g transform="scale(${p.zoom || 1}) translate(6,-300) scale(7.8) rotate(${p.hd || 0})">${art}</g></g>`;
-    const q = spot(p), z = (q.tall + q.head[1]) / 27;
-    return `<g>${who(p)}<g transform="translate(${q.head}) scale(${z.toFixed(2)}) rotate(${(p.hd || 0) + (p.lean || 0) * 0.38})">${art}</g></g>`;
-  };
-  // 그리스 도자기의 네모 물결 띠
-  const key = (y, x0 = -20, x1 = 1220, s = 1) => cut(Array.from({ length: Math.ceil((x1 - x0) / (44 * s)) }, (_, i) => `M${x0 + i * 44 * s},${y} h${36 * s} v${-26 * s} h${-24 * s} v${14 * s} h${12 * s}`).join(' '), 4 * Math.max(0.8, s));
+  const { who, bust, line, dot, ink, make, key } = greek(k);
   const granny = (o = {}) => who({ body: 'stoop', height: 0.92, face: 'soft', hair: 'bun', hairC: 'mid', old: true, eyes: 'glass', shawl: true, wear: 'kirtle', ...o });
   const girl = (o = {}) => who({ body: 'kid8', face: 'kdome', hair: 'twin', wear: 'dressm', pattern: 'dot', on: 'low', red: 'tie', ...o });
   const granB = (o = {}) => bust({ body: 'stoop', face: 'soft', hair: 'bun', hairC: 'mid', old: true, eyes: 'glass', wear: 'kirtle', ...o });

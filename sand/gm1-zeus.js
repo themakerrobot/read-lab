@@ -3,38 +3,14 @@
 // 레아 — 머리에 긴 천을 두른 조용한 어머니, 마름모무늬 옷
 // 제우스 — 떡 벌어진 어깨, 물결 머리에 짧은 수염과 흰 머리띠(왕관은 이긴 뒤에)
 // 포세이돈 — 다부진 몸, 물결 관, 배까지 오는 긴 수염   하데스 — 껑충하고 뾰족한 관, 염소수염, 긴 망토
-import look from './kit-look.js';
+import greek from './kit-greek.js';
 import stage from './kit-stage.js';
 import west from './kit-west.js';
 import animals from './kit-animals.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, limb, cut, star } = k;
   const s = stage(k), w = west(k), an = animals(k);
-  const { who: who0, bust: bust0, hand, spot } = look(k);
-  // 슬픈 얼굴은 눈썹 안쪽이 올라가고 눈은 동그랗게(화난 눈으로 보이지 않게)
-  const calm = (o) => (o.mood === 'sad' ? { ...o, mood: '', eyes: o.eyes === 'glass' ? 'glass' : 'dot', brow: 'sad', mouth: o.mouth || 'sad' } : o);
-  const who = (o = {}) => who0(calm(o)), bust = (o = {}) => bust0(calm(o));
-  const line = (d, w = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${w}" ${x}`);
-  const dot = (x, y, r, c = K, x2 = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${x2}/>`;
-  const ink = (d, w = 3) => P(d, `fill="${K}" stroke="${L}" stroke-width="${w}"`);
-  // 사람 + 머리에 얹는 그림(머리 가운데가 원점). f({ big: true }) 면 화면 가득 얼굴
-  const make = (base, art = '') => (o = {}) => {
-    const p = { ...base, ...o };
-    if (p.big) return `<g>${bust(p)}<g transform="scale(${p.zoom || 1}) translate(6,-300) scale(7.8) rotate(${p.hd || 0})">${art}</g></g>`;
-    const q = spot(p), z = (q.tall + q.head[1]) / 27;
-    return `<g>${who(p)}<g transform="translate(${q.head}) scale(${z.toFixed(2)}) rotate(${(p.hd || 0) + (p.lean || 0) * 0.38})">${art}</g></g>`;
-  };
-  // 그리스 도자기의 네모 물결 띠
-  const key = (y, x0 = -20, x1 = 1220, s = 1) => cut(Array.from({ length: Math.ceil((x1 - x0) / (44 * s)) }, (_, i) => `M${x0 + i * 44 * s},${y} h${36 * s} v${-26 * s} h${-24 * s} v${14 * s} h${12 * s}`).join(' '), 4 * Math.max(0.8, s));
-  const bolt = P('M-6,14 L-8,-30 L-32,-24 L6,-112 L8,-60 L32,-66Z', `fill="${RED}" stroke="${K}" stroke-width="4"`);
-  const zeus = make({ body: 'strong', height: 1.08, face: 'roman', hair: 'wavy', beard: 'full', brow: 'thick', wear: 'himation', cape: true, hs: 1 }, ink('M-24,-13 L-30,-40 L-16,-29 L-10,-54 L1,-33 L14,-55 L16,-30 L31,-38 L24,-11 C10,-19 -10,-20 -24,-13Z', 2.2) + cut('M-20,-20 C-8,-25 8,-25 21,-18', 2.6));
-  const trident = ink('M-5,170 L-4,-92 H-34 V-138 L-24,-156 L-16,-136 V-108 H-6 V-146 L2,-172 L10,-146 V-108 H20 V-136 L28,-156 L38,-138 V-92 H8 L7,170Z', 3);
-  const poseidon = make({ body: 'stocky', face: 'bulb', hair: 'long', beard: 'long', brow: 'thick', wear: 'himation', pattern: 'wave', hold: trident }, ink('M-24,-12 C-34,-26 -30,-40 -20,-44 C-22,-36 -18,-32 -12,-32 C-14,-46 -4,-56 6,-54 C0,-46 2,-38 8,-34 C10,-46 20,-50 28,-46 C22,-40 24,-30 23,-11 C10,-19 -10,-20 -24,-12Z', 2.2));
-  const hades = make({ body: 'tall', face: 'sharp', hair: 'straight', beard: 'goatee', brow: 'thick', wear: 'himation', topC: 'dark', cape: true, hold: ink('M-5,172 L-4,-92 C-26,-96 -28,-124 -20,-156 L-10,-150 C-14,-126 -10,-108 1,-106 C12,-108 16,-126 12,-150 L22,-156 C30,-124 28,-96 7,-92 L6,172Z', 3) }, ink('M-24,-10 L-27,-58 L-15,-32 L-8,-66 L1,-34 L10,-66 L16,-32 L28,-58 L24,-9 C10,-17 -10,-18 -24,-10Z', 2.2) + dot(0, -22, 3.6, L));
-  const wheat = [[-18, -24, -34], [-8, -30, -14], [4, -31, 6], [15, -26, 26]].map(([x, y, r]) => `<g transform="translate(${x},${y}) rotate(${r})">${ink('M0,4 C-8,-4 -8,-14 0,-32 C8,-14 8,-4 0,4Z', 1.8)}${cut('M0,0 V-20 M0,-6 l-4,-5 M0,-6 l4,-5 M0,-14 l-3,-4 M0,-14 l3,-4', 1.6)}</g>`).join('');
-  const demeter = make({ body: 'pear', face: 'soft', hair: 'bun', eyes: 'lash', wear: 'peplos', pattern: 'leaf', on: 'low', shawl: true }, wheat + line('M-24,-14 C-8,-24 10,-24 22,-16', 4.5, L));
-  const cronus = make({ body: 'giant', girth: 1.18, face: 'lantern', hair: 'long', beard: 'fork', brow: 'one', wear: 'himation', pattern: 'zigzag', on: 'low' }, ink('M-25,-10 L-34,-46 L-18,-32 L-12,-60 L0,-36 L14,-60 L18,-32 L34,-46 L25,-9 C10,-17 -10,-18 -25,-10Z', 2.2));
-  const rhea = make({ body: 'norm', face: 'gentle', hair: 'long', hat: 'veil', eyes: 'lash', wear: 'peplos', pattern: 'diamond', on: 'low' });
+  const { who, hand, line, dot, ink, make, key, bolt, zeus, poseidon, hades, demeter, cronus, rhea } = greek(k);
   const young = make({ body: 'strong', height: 1.04, face: 'roman', hair: 'wavy', beard: 'short', wear: 'chiton', cape: 'short' }, line('M-23,-9 C-8,-17 8,-18 22,-13', 5, L));
   const hera = (o = {}) => who({ body: 'tall', face: 'mild', hair: 'updo', hat: 'tiara', eyes: 'lash', wear: 'peplos', pattern: 'diamond', on: 'low', ...o });
   const hestia = (o = {}) => who({ body: 'pear', height: 0.92, face: 'round', hair: 'long', hat: 'veil', wear: 'peplos', pattern: 'hem', ...o });

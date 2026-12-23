@@ -2,33 +2,13 @@
 // 케크롭스 — 짤막하고 둥근 옛 임금, 땋은 수염, 작은 관, 뱀이 감긴 지팡이
 // 꼬마 — 더벅머리에 앞니가 큰 아이, 무엇이든 제일 먼저 달려감
 // 포세이돈 — 다부진 몸, 물결 관, 배까지 오는 수염, 삼지창   아테나 — 껑충한 키, 볏 달린 투구와 창, 어깨나 곁에 부엉이
-import look from './kit-look.js';
+import greek from './kit-greek.js';
 import stage from './kit-stage.js';
 import west from './kit-west.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, cut, star } = k;
   const s = stage(k), w = west(k);
-  const { who: who0, bust: bust0, hand, spot } = look(k);
-  // 슬픈 얼굴은 눈썹 안쪽이 올라가고 눈은 동그랗게(화난 눈으로 보이지 않게)
-  const calm = (o) => (o.mood === 'sad' ? { ...o, mood: '', eyes: o.eyes === 'glass' ? 'glass' : 'dot', brow: 'sad', mouth: o.mouth || 'sad' } : o);
-  const who = (o = {}) => who0(calm(o)), bust = (o = {}) => bust0(calm(o));
-  const line = (d, w = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${w}" ${x}`);
-  const dot = (x, y, r, c = K, x2 = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${x2}/>`;
-  const ink = (d, w = 3) => P(d, `fill="${K}" stroke="${L}" stroke-width="${w}"`);
-  // 사람 + 머리에 얹는 그림(머리 가운데가 원점). f({ big: true }) 면 화면 가득 얼굴
-  const make = (base, art = '') => (o = {}) => {
-    const p = { ...base, ...o };
-    if (p.big) return `<g>${bust(p)}<g transform="scale(${p.zoom || 1}) translate(6,-300) scale(7.8) rotate(${p.hd || 0})">${art}</g></g>`;
-    const q = spot(p), z = (q.tall + q.head[1]) / 27;
-    return `<g>${who(p)}<g transform="translate(${q.head}) scale(${z.toFixed(2)}) rotate(${(p.hd || 0) + (p.lean || 0) * 0.38})">${art}</g></g>`;
-  };
-  // 그리스 도자기의 네모 물결 띠
-  const key = (y, x0 = -20, x1 = 1220, s = 1) => cut(Array.from({ length: Math.ceil((x1 - x0) / (44 * s)) }, (_, i) => `M${x0 + i * 44 * s},${y} h${36 * s} v${-26 * s} h${-24 * s} v${14 * s} h${12 * s}`).join(' '), 4 * Math.max(0.8, s));
-  const trident = ink('M-5,170 L-4,-92 H-34 V-138 L-24,-156 L-16,-136 V-108 H-6 V-146 L2,-172 L10,-146 V-108 H20 V-136 L28,-156 L38,-138 V-92 H8 L7,170Z', 3);
-  const poseidon = make({ body: 'stocky', face: 'bulb', hair: 'long', beard: 'long', brow: 'thick', wear: 'himation', pattern: 'wave', hold: trident }, ink('M-24,-12 C-34,-26 -30,-40 -20,-44 C-22,-36 -18,-32 -12,-32 C-14,-46 -4,-56 6,-54 C0,-46 2,-38 8,-34 C10,-46 20,-50 28,-46 C22,-40 24,-30 23,-11 C10,-19 -10,-20 -24,-12Z', 2.2));
-  const athena = make({ body: 'tall', girth: 0.95, face: 'gentle', hair: 'long', eyes: 'lash', hat: 'greek', wear: 'peplos', pattern: 'hem', shawl: false, hold: ink('M-4,172 V-120 L-13,-122 L1,-172 L15,-122 L6,-120 V172Z', 3) });
-  // 아테나의 부엉이(앞모습, 발끝이 원점)
-  const owl = (s = 1, x = 0, y = 0) => G(x, y, ink('M-20,0 C-36,-20 -34,-52 -26,-66 L-28,-84 L-12,-74 H12 L28,-84 L26,-66 C34,-52 36,-20 20,0Z', 3) + dot(-12, -56, 11, L) + dot(12, -56, 11, L) + dot(-11, -56, 5) + dot(13, -56, 5) + P('M-5,-48 h10 l-5,12Z', `fill="${L}"`) + cut('M-14,-24 l5,7 l5,-7 M2,-24 l5,7 l5,-7 M-8,-12 l5,6 l5,-6', 3), s);
+  const { who, bust, line, dot, ink, make, key, trident, poseidon, athena, owl } = greek(k);
   const snakeStaff = ink('M-5,170 V-60 H5 V170Z', 3) + line('M0,120 C-30,100 -24,76 0,66 C26,54 22,30 0,20 C-24,10 -20,-12 2,-20', 13, L) + line('M0,120 C-30,100 -24,76 0,66 C26,54 22,30 0,20 C-24,10 -20,-12 2,-20', 9) + ink('M-6,-30 C6,-46 34,-40 36,-26 C28,-14 6,-12 -6,-20Z', 3) + dot(16, -30, 3, L);
   const cecrops = make({ body: 'short', girth: 1.15, height: 1.06, face: 'round', hair: 'ring', beard: 'braided', hat: 'coronet', wear: 'himation', pattern: 'zigzag', on: 'low', hold2: snakeStaff, arm2: [-52, -150] });
   const kid = (o = {}) => who({ body: 'kid4', height: 1.15, face: 'kbuck', hair: 'messy', wear: 'chiton', red: 'belt', ...o });

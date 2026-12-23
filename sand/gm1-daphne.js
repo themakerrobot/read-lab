@@ -3,30 +3,13 @@
 // 아폴론 — 늘어진 곱슬, 흰 머리띠, 화살통, 커다란 활. 이야기 끝에 월계관을 씀
 // 에로스 — 통통한 꼬마 신, 곱슬머리, 작은 날개, 손바닥만 한 활
 // 강의 신 — 물결이 그대로 머리카락과 수염인 늙은 아버지, 갈대 관
-import look from './kit-look.js';
+import greek from './kit-greek.js';
 import stage from './kit-stage.js';
 import animals from './kit-animals.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, cut, star } = k;
   const s = stage(k), an = animals(k);
-  const { who: who0, bust: bust0, hand, spot } = look(k);
-  // 슬픈 얼굴은 눈썹 안쪽이 올라가고 눈은 동그랗게(화난 눈으로 보이지 않게)
-  const calm = (o) => (o.mood === 'sad' ? { ...o, mood: '', eyes: o.eyes === 'glass' ? 'glass' : 'dot', brow: 'sad', mouth: o.mouth || 'sad' } : o);
-  const who = (o = {}) => who0(calm(o)), bust = (o = {}) => bust0(calm(o));
-  const line = (d, w = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${w}" ${x}`);
-  const dot = (x, y, r, c = K, x2 = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${x2}/>`;
-  const ink = (d, w = 3) => P(d, `fill="${K}" stroke="${L}" stroke-width="${w}"`);
-  // 사람 + 머리에 얹는 그림(머리 가운데가 원점). f({ big: true }) 면 화면 가득 얼굴
-  const make = (base, art = '') => (o = {}) => {
-    const p = { ...base, ...o };
-    if (p.big) return `<g>${bust(p)}<g transform="scale(${p.zoom || 1}) translate(6,-300) scale(7.8) rotate(${p.hd || 0})">${art}</g></g>`;
-    const q = spot(p), z = (q.tall + q.head[1]) / 27;
-    return `<g>${who(p)}<g transform="translate(${q.head}) scale(${z.toFixed(2)}) rotate(${(p.hd || 0) + (p.lean || 0) * 0.38})">${art}</g></g>`;
-  };
-  const apollo = make({ body: 'norm', height: 1.06, face: 'roman', hair: 'ringlet', wear: 'chiton', pattern: 'dot', on: 'low', cape: 'short', pack: 'quiver' }, line('M-23,-9 C-8,-17 8,-18 22,-13', 5, L));
-  const erosWing = ink('M-14,-64 C-40,-104 -78,-108 -92,-92 C-84,-88 -80,-82 -82,-76 C-74,-76 -70,-70 -72,-62 C-62,-64 -58,-58 -58,-50 C-44,-48 -26,-50 -14,-56Z', 3) + cut('M-24,-68 C-40,-84 -58,-90 -76,-88 M-24,-62 C-40,-70 -52,-72 -66,-70', 3);
-  const erosBody = make({ body: 'kid4', face: 'kchubby', hair: 'curly', wear: 'chiton' });
-  const eros = (o = {}) => `<g>${o.big ? '' : A(erosWing, { o: [-14, -60], r: [-8, 12] })}${erosBody(o)}</g>`;
+  const { who, hand, line, dot, ink, make, apollo, erosWing, eros } = greek(k);
   const leaf = (x, y, r, z = 1, light = false) => `<g transform="translate(${x},${y}) rotate(${r}) scale(${z})">${P('M0,0 C12,-16 40,-18 58,0 C40,18 12,16 0,0Z', `fill="${light ? L : K}" stroke="${light ? K : L}" stroke-width="${light ? 3.5 : 2.5}"`)}${line('M8,0 H46', 2.4, light ? K : L)}</g>`;
   const daphne = make({ body: 'slight', height: 1.02, face: 'gentle', hair: 'long', eyes: 'lash', wear: 'chiton', pattern: 'leaf', on: 'low' }, leaf(-14, -26, -150, 0.42) + leaf(-8, -28, -110, 0.42));
   const laurelA = make({ body: 'norm', height: 1.06, face: 'roman', hair: 'ringlet', hat: 'laurel', wear: 'chiton', pattern: 'dot', on: 'low', cape: 'short' });

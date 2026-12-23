@@ -3,7 +3,7 @@
 // 아이 — 배냇머리 한 줌, 나뭇잎 옷, 추우면 두 팔로 몸을 감쌈   사람들 — 거친 털가죽 조각과 넝마를 걸친 작은 이들
 // 제우스 — 뾰족 왕관, 물결 머리와 풍성한 수염, 긴 망토, 붉은 번개
 // 헤라클레스 — 사자 머리 두건을 쓴 네모턱 장사
-import look from './kit-look.js';
+import greek from './kit-greek.js';
 import stage from './kit-stage.js';
 import west from './kit-west.js';
 import animals from './kit-animals.js';
@@ -11,27 +11,7 @@ import beasts from './kit-beasts.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, cut, star } = k;
   const s = stage(k), w = west(k), an = animals(k), be = beasts(k);
-  const { who: who0, bust: bust0, hand, spot } = look(k);
-  // 슬픈 얼굴은 눈썹 안쪽이 올라가고 눈은 동그랗게(화난 눈으로 보이지 않게)
-  const calm = (o) => (o.mood === 'sad' ? { ...o, mood: '', eyes: o.eyes === 'glass' ? 'glass' : 'dot', brow: 'sad', mouth: o.mouth || 'sad' } : o);
-  const who = (o = {}) => who0(calm(o)), bust = (o = {}) => bust0(calm(o));
-  const line = (d, w = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${w}" ${x}`);
-  const dot = (x, y, r, c = K, x2 = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${x2}/>`;
-  const ink = (d, w = 3) => P(d, `fill="${K}" stroke="${L}" stroke-width="${w}"`);
-  // 사람 + 머리에 얹는 그림(머리 가운데가 원점). f({ big: true }) 면 화면 가득 얼굴
-  const make = (base, art = '') => (o = {}) => {
-    const p = { ...base, ...o };
-    if (p.big) return `<g>${bust(p)}<g transform="scale(${p.zoom || 1}) translate(6,-300) scale(7.8) rotate(${p.hd || 0})">${art}</g></g>`;
-    const q = spot(p), z = (q.tall + q.head[1]) / 27;
-    return `<g>${who(p)}<g transform="translate(${q.head}) scale(${z.toFixed(2)}) rotate(${(p.hd || 0) + (p.lean || 0) * 0.38})">${art}</g></g>`;
-  };
-  // 그리스 도자기의 네모 물결 띠
-  const key = (y, x0 = -20, x1 = 1220, s = 1) => cut(Array.from({ length: Math.ceil((x1 - x0) / (44 * s)) }, (_, i) => `M${x0 + i * 44 * s},${y} h${36 * s} v${-26 * s} h${-24 * s} v${14 * s} h${12 * s}`).join(' '), 4 * Math.max(0.8, s));
-  const bolt = P('M-6,14 L-8,-30 L-32,-24 L6,-112 L8,-60 L32,-66Z', `fill="${RED}" stroke="${K}" stroke-width="4"`);
-  const zeus = make({ body: 'strong', height: 1.08, face: 'roman', hair: 'wavy', beard: 'full', brow: 'thick', wear: 'himation', cape: true, hs: 1 }, ink('M-24,-13 L-30,-40 L-16,-29 L-10,-54 L1,-33 L14,-55 L16,-30 L31,-38 L24,-11 C10,-19 -10,-20 -24,-13Z', 2.2) + cut('M-20,-20 C-8,-25 8,-25 21,-18', 2.6));
-  const prometheus = make({ body: 'giant', girth: 0.86, face: 'plain', hair: 'messy', beard: 'short', wear: 'chiton', pattern: 'patch', on: 'low' }, line('M-23,-10 C-8,-17 8,-18 22,-13', 5, L));
-  const lionHood = ink('M-30,26 C-46,-4 -40,-40 -8,-46 C4,-52 22,-48 34,-38 L42,-24 L30,-18 L22,-24 C8,-24 -4,-16 -10,-2 C-12,14 -16,24 -20,34Z M-20,-40 C-28,-54 -18,-62 -8,-56 L-4,-46Z', 2.2) + dot(18, -36, 3.4, L) + P('M26,-22 l3,9 l5,-10Z', `fill="${L}"`) + cut('M-32,14 l8,-6 M-36,0 l9,-4 M-36,-14 l9,0 M-30,-28 l8,4', 2);
-  const heracles = make({ body: 'strong', girth: 1.15, height: 1.05, face: 'square', hair: 'short', beard: 'short', wear: 'chiton', cape: 'short', capeC: 'mid' }, lionHood);
+  const { who, hand, line, dot, ink, key, bolt, zeus, prometheus, heracles } = greek(k);
   const kid = (o = {}) => who({ body: 'kid4', height: 1.1, face: 'kround', hair: 'tuft', wear: 'rag', ...o });
   const FOLK = [{ body: 'thin', face: 'plain', hair: 'messy', beard: 'short' }, { body: 'norm', face: 'soft', hair: 'long' }, { body: 'stocky', face: 'square', hair: 'crop' }, { body: 'pear', face: 'round', hair: 'wavy' }, { body: 'stoop', face: 'gentle', hair: 'wisp', beard: 'long', old: true }];
   const folk = (i, o = {}) => who({ ...FOLK[i % 5], wear: 'rag', ...o });

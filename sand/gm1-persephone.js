@@ -3,41 +3,13 @@
 // 페르세포네 — 가냘픈 소녀, 물결 머리에 붉은 꽃 두 송이, 꽃무늬 옷
 // 하데스 — 껑충하고 뾰족한 관, 염소수염, 긴 망토, 두 갈래 창   헤르메스 — 날개 모자와 신발, 뱀 지팡이
 // 해의 신 — 둥근 얼굴 둘레로 햇살이 뻗음
-import look from './kit-look.js';
+import greek from './kit-greek.js';
 import stage from './kit-stage.js';
 import animals from './kit-animals.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, cut, star } = k;
   const s = stage(k), an = animals(k);
-  const { who: who0, bust: bust0, hand, spot } = look(k);
-  // 슬픈 얼굴은 눈썹 안쪽이 올라가고 눈은 동그랗게(화난 눈으로 보이지 않게)
-  const calm = (o) => (o.mood === 'sad' ? { ...o, mood: '', eyes: o.eyes === 'glass' ? 'glass' : 'dot', brow: 'sad', mouth: o.mouth || 'sad' } : o);
-  const who = (o = {}) => who0(calm(o)), bust = (o = {}) => bust0(calm(o));
-  const line = (d, w = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${w}" ${x}`);
-  const dot = (x, y, r, c = K, x2 = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${x2}/>`;
-  const ink = (d, w = 3) => P(d, `fill="${K}" stroke="${L}" stroke-width="${w}"`);
-  // 사람 + 머리에 얹는 그림(머리 가운데가 원점). f({ big: true }) 면 화면 가득 얼굴
-  const make = (base, art = '') => (o = {}) => {
-    const p = { ...base, ...o };
-    if (p.big) return `<g>${bust(p)}<g transform="scale(${p.zoom || 1}) translate(6,-300) scale(7.8) rotate(${p.hd || 0})">${art}</g></g>`;
-    const q = spot(p), z = (q.tall + q.head[1]) / 27;
-    return `<g>${who(p)}<g transform="translate(${q.head}) scale(${z.toFixed(2)}) rotate(${(p.hd || 0) + (p.lean || 0) * 0.38})">${art}</g></g>`;
-  };
-  // 그리스 도자기의 네모 물결 띠
-  const key = (y, x0 = -20, x1 = 1220, s = 1) => cut(Array.from({ length: Math.ceil((x1 - x0) / (44 * s)) }, (_, i) => `M${x0 + i * 44 * s},${y} h${36 * s} v${-26 * s} h${-24 * s} v${14 * s} h${12 * s}`).join(' '), 4 * Math.max(0.8, s));
-  const bolt = P('M-6,14 L-8,-30 L-32,-24 L6,-112 L8,-60 L32,-66Z', `fill="${RED}" stroke="${K}" stroke-width="4"`);
-  const zeus = make({ body: 'strong', height: 1.08, face: 'roman', hair: 'wavy', beard: 'full', brow: 'thick', wear: 'himation', cape: true, hs: 1 }, ink('M-24,-13 L-30,-40 L-16,-29 L-10,-54 L1,-33 L14,-55 L16,-30 L31,-38 L24,-11 C10,-19 -10,-20 -24,-13Z', 2.2) + cut('M-20,-20 C-8,-25 8,-25 21,-18', 2.6));
-  const hades = make({ body: 'tall', face: 'sharp', hair: 'straight', beard: 'goatee', brow: 'thick', wear: 'himation', topC: 'dark', cape: true, hold: ink('M-5,172 L-4,-92 C-26,-96 -28,-124 -20,-156 L-10,-150 C-14,-126 -10,-108 1,-106 C12,-108 16,-126 12,-150 L22,-156 C30,-124 28,-96 7,-92 L6,172Z', 3) }, ink('M-24,-10 L-27,-58 L-15,-32 L-8,-66 L1,-34 L10,-66 L16,-32 L28,-58 L24,-9 C10,-17 -10,-18 -24,-10Z', 2.2) + dot(0, -22, 3.6, L));
-  const wing = 'M-14,-26 C-34,-34 -52,-52 -54,-76 C-44,-66 -38,-62 -34,-62 C-38,-70 -38,-78 -36,-84 C-24,-66 -10,-54 -4,-36Z';
-  const petasos = ink('M-40,-12 C-24,-24 22,-26 42,-16 C24,-8 -20,-4 -40,-12Z', 2.2) + ink('M-19,-17 C-20,-42 18,-44 20,-19 C8,-23 -8,-22 -19,-17Z', 2.2) + ink(wing, 2.2) + cut('M-14,-36 L-42,-64 M-10,-42 L-32,-72', 2);
-  const caduceus = ink('M-4,92 L-4,-74 H4 L4,92Z', 2.4) + line('M0,40 C-26,24 -22,4 0,-6 C20,-16 18,-34 0,-42 M0,40 C26,24 22,4 0,-6 C-20,-16 -18,-34 0,-42', 6) + ink('M0,-60 C-16,-84 -40,-86 -52,-78 C-40,-60 -20,-50 0,-52 C20,-50 40,-60 52,-78 C40,-86 16,-84 0,-60Z', 2.4) + dot(0, -80, 9);
-  // 발목의 작은 날개는 땅에 섰을 때만(fly 면 아래쪽에 같이 그림)
-  const hermesBody = make({ body: 'lanky', face: 'button', hair: 'curly', wear: 'chiton', cape: 'short', hold: caduceus }, petasos);
-  const hermes = (o = {}) => `<g>${hermesBody(o)}${o.big ? '' : [-20, 16].map((x) => ink(`M${x},-14 C${x - 12},-15 ${x - 22},-24 ${x - 24},-36 C${x - 16},-32 ${x - 6},-30 ${x},-24Z`, 2.4)).join('')}</g>`;
-  const wheat = [[-18, -24, -34], [-8, -30, -14], [4, -31, 6], [15, -26, 26]].map(([x, y, r]) => `<g transform="translate(${x},${y}) rotate(${r})">${ink('M0,4 C-8,-4 -8,-14 0,-32 C8,-14 8,-4 0,4Z', 1.8)}${cut('M0,0 V-20 M0,-6 l-4,-5 M0,-6 l4,-5 M0,-14 l-3,-4 M0,-14 l3,-4', 1.6)}</g>`).join('');
-  const demeter = make({ body: 'pear', face: 'soft', hair: 'bun', eyes: 'lash', wear: 'peplos', pattern: 'leaf', on: 'low', shawl: true }, wheat + line('M-24,-14 C-8,-24 10,-24 22,-16', 4.5, L));
-  const bloom = (x, y, r = 7, c = RED) => [0, 72, 144, 216, 288].map((a) => dot((x + r * Math.sin(a / 57.3)).toFixed(1), (y - r * Math.cos(a / 57.3)).toFixed(1), r * 0.62, c)).join('') + dot(x, y, r * 0.42, L);
-  const persephone = make({ body: 'slight', height: 0.88, face: 'button', hair: 'wavy', eyes: 'lash', wear: 'peplos', pattern: 'flower', on: 'low' }, bloom(-12, -24, 8) + bloom(6, -28, 7));
+  const { who, hand, line, dot, ink, make, key, zeus, hades, hermes, demeter, bloom, persephone } = greek(k);
   const ground = (y = 596) => P(`M-40,${y} C300,${y - 12} 800,${y + 8} 1240,${y} V715 H-40Z`, `fill="${K}"`);
   // 밀 한 포기: droop 이면 고개를 떨굼
   const ear = (h = 130, droop = false) => (droop ? line(`M0,0 C-4,${-h * 0.6} 6,${-h} 34,${-h * 0.86} C46,${-h * 0.7} 44,${-h * 0.5} 42,${-h * 0.36}`, 6) + G(42, -h * 0.42, P('M0,0 C-12,14 -10,34 0,48 C10,34 12,14 0,0Z', `fill="${K}"`)) : line(`M0,0 C-4,${-h * 0.4} 6,${-h * 0.7} 2,${-h}`, 6) + G(2, -h, P('M0,8 C-14,-8 -12,-34 0,-56 C12,-34 14,-8 0,8Z', `fill="${K}" stroke="${L}" stroke-width="2"`) + line('M0,-54 V-82 M-8,-44 L-18,-72 M8,-44 L18,-72', 3.5) + cut('M0,0 V-44 M0,-10 l-7,-8 M0,-10 l7,-8 M0,-26 l-6,-8 M0,-26 l6,-8', 2.4)));

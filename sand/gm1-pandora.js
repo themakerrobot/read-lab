@@ -3,36 +3,12 @@
 // 에피메테우스 — 배가 볼록하고 볼이 통통, 정수리에 뻗친 머리 한 가닥, 까칠한 수염. 늘 뒤늦게 이마를 침
 // 헤르메스 — 날개 달린 챙모자와 신발, 뱀 두 마리 지팡이
 // 희망 — 손바닥만 한 빛의 아이, 투명한 날개   재앙들 — 심술 난 얼굴의 시커먼 벌레 떼
-import look from './kit-look.js';
+import greek from './kit-greek.js';
 import stage from './kit-stage.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, cut, star } = k;
   const s = stage(k);
-  const { who: who0, bust: bust0, hand, spot } = look(k);
-  // 슬픈 얼굴은 눈썹 안쪽이 올라가고 눈은 동그랗게(화난 눈으로 보이지 않게)
-  const calm = (o) => (o.mood === 'sad' ? { ...o, mood: '', eyes: o.eyes === 'glass' ? 'glass' : 'dot', brow: 'sad', mouth: o.mouth || 'sad' } : o);
-  const who = (o = {}) => who0(calm(o)), bust = (o = {}) => bust0(calm(o));
-  const line = (d, w = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${w}" ${x}`);
-  const dot = (x, y, r, c = K, x2 = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${x2}/>`;
-  const ink = (d, w = 3) => P(d, `fill="${K}" stroke="${L}" stroke-width="${w}"`);
-  // 사람 + 머리에 얹는 그림(머리 가운데가 원점). f({ big: true }) 면 화면 가득 얼굴
-  const make = (base, art = '') => (o = {}) => {
-    const p = { ...base, ...o };
-    if (p.big) return `<g>${bust(p)}<g transform="scale(${p.zoom || 1}) translate(6,-300) scale(7.8) rotate(${p.hd || 0})">${art}</g></g>`;
-    const q = spot(p), z = (q.tall + q.head[1]) / 27;
-    return `<g>${who(p)}<g transform="translate(${q.head}) scale(${z.toFixed(2)}) rotate(${(p.hd || 0) + (p.lean || 0) * 0.38})">${art}</g></g>`;
-  };
-  // 그리스 도자기의 네모 물결 띠
-  const key = (y, x0 = -20, x1 = 1220, s = 1) => cut(Array.from({ length: Math.ceil((x1 - x0) / (44 * s)) }, (_, i) => `M${x0 + i * 44 * s},${y} h${36 * s} v${-26 * s} h${-24 * s} v${14 * s} h${12 * s}`).join(' '), 4 * Math.max(0.8, s));
-  const pandora = make({ body: 'thin', face: 'mild', hair: 'updo', eyes: 'lash', earring: true, beads: true, wear: 'peplos', pattern: 'star', on: 'low' }, line('M-23,-12 C-8,-22 10,-22 22,-15', 5, RED));
-  const epimetheus = make({ body: 'belly', height: 0.96, face: 'chubby', hair: 'cowlick', beard: 'stubble', wear: 'chiton', pattern: 'button', on: 'top' });
-  const prometheus = make({ body: 'giant', girth: 0.86, face: 'plain', hair: 'messy', beard: 'short', wear: 'chiton', pattern: 'patch', on: 'low' }, line('M-23,-10 C-8,-17 8,-18 22,-13', 5, L));
-  const wing = 'M-14,-26 C-34,-34 -52,-52 -54,-76 C-44,-66 -38,-62 -34,-62 C-38,-70 -38,-78 -36,-84 C-24,-66 -10,-54 -4,-36Z';
-  const petasos = ink('M-40,-12 C-24,-24 22,-26 42,-16 C24,-8 -20,-4 -40,-12Z', 2.2) + ink('M-19,-17 C-20,-42 18,-44 20,-19 C8,-23 -8,-22 -19,-17Z', 2.2) + ink(wing, 2.2) + cut('M-14,-36 L-42,-64 M-10,-42 L-32,-72', 2);
-  const caduceus = ink('M-4,92 L-4,-74 H4 L4,92Z', 2.4) + line('M0,40 C-26,24 -22,4 0,-6 C20,-16 18,-34 0,-42 M0,40 C26,24 22,4 0,-6 C-20,-16 -18,-34 0,-42', 6) + ink('M0,-60 C-16,-84 -40,-86 -52,-78 C-40,-60 -20,-50 0,-52 C20,-50 40,-60 52,-78 C40,-86 16,-84 0,-60Z', 2.4) + dot(0, -80, 9);
-  // 발목의 작은 날개는 땅에 섰을 때만(fly 면 아래쪽에 같이 그림)
-  const hermesBody = make({ body: 'lanky', face: 'button', hair: 'curly', wear: 'chiton', cape: 'short', hold: caduceus }, petasos);
-  const hermes = (o = {}) => `<g>${hermesBody(o)}${o.big ? '' : [-20, 16].map((x) => ink(`M${x},-14 C${x - 12},-15 ${x - 22},-24 ${x - 24},-36 C${x - 16},-32 ${x - 6},-30 ${x},-24Z`, 2.4)).join('')}</g>`;
+  const { who, hand, line, dot, ink, key, hermes, prometheus, epimetheus, pandora } = greek(k);
   const ground = (y = 600) => P(`M-40,${y} H1240 V715 H-40Z`, `fill="${K}"`);
   // 커다란 항아리: 바닥 가운데가 원점, 어깨까지 300. 뚜껑은 [dx, dy, 기울기], false 면 없음
   const lidG = ink('M-84,0 C-80,-34 80,-34 84,0Z M-16,-26 C-24,-56 24,-56 16,-26Z', 5) + cut('M-66,-9 H66', 4);

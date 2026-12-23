@@ -2,31 +2,13 @@
 // 아기 헤르메스 — 볼이 빵빵하고 배냇머리 한 줌, 귀 위에 콩알만 한 날개, 늘 눈치를 살피는 눈
 // 아폴론 — 어깨에 닿는 늘어진 곱슬, 흰 머리띠, 물방울무늬 짧은 옷, 등에 화살통
 // 제우스 — 뾰족 왕관, 풍성한 수염, 긴 망토   마이아 — 졸음이 많은 가냘픈 어머니, 물결 머리에 별 핀, 물결무늬 옷
-import look from './kit-look.js';
+import greek from './kit-greek.js';
 import stage from './kit-stage.js';
 import animals from './kit-animals.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, cut, star } = k;
   const s = stage(k), an = animals(k);
-  const { who: who0, bust: bust0, hand, spot } = look(k);
-  // 슬픈 얼굴은 눈썹 안쪽이 올라가고 눈은 동그랗게(화난 눈으로 보이지 않게)
-  const calm = (o) => (o.mood === 'sad' ? { ...o, mood: '', eyes: o.eyes === 'glass' ? 'glass' : 'dot', brow: 'sad', mouth: o.mouth || 'sad' } : o);
-  const who = (o = {}) => who0(calm(o)), bust = (o = {}) => bust0(calm(o));
-  const line = (d, w = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${w}" ${x}`);
-  const dot = (x, y, r, c = K, x2 = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${x2}/>`;
-  const ink = (d, w = 3) => P(d, `fill="${K}" stroke="${L}" stroke-width="${w}"`);
-  // 사람 + 머리에 얹는 그림(머리 가운데가 원점). f({ big: true }) 면 화면 가득 얼굴
-  const make = (base, art = '') => (o = {}) => {
-    const p = { ...base, ...o };
-    if (p.big) return `<g>${bust(p)}<g transform="scale(${p.zoom || 1}) translate(6,-300) scale(7.8) rotate(${p.hd || 0})">${art}</g></g>`;
-    const q = spot(p), z = (q.tall + q.head[1]) / 27;
-    return `<g>${who(p)}<g transform="translate(${q.head}) scale(${z.toFixed(2)}) rotate(${(p.hd || 0) + (p.lean || 0) * 0.38})">${art}</g></g>`;
-  };
-  // 그리스 도자기의 네모 물결 띠
-  const key = (y, x0 = -20, x1 = 1220, s = 1) => cut(Array.from({ length: Math.ceil((x1 - x0) / (44 * s)) }, (_, i) => `M${x0 + i * 44 * s},${y} h${36 * s} v${-26 * s} h${-24 * s} v${14 * s} h${12 * s}`).join(' '), 4 * Math.max(0.8, s));
-  const bolt = P('M-6,14 L-8,-30 L-32,-24 L6,-112 L8,-60 L32,-66Z', `fill="${RED}" stroke="${K}" stroke-width="4"`);
-  const zeus = make({ body: 'strong', height: 1.08, face: 'roman', hair: 'wavy', beard: 'full', brow: 'thick', wear: 'himation', cape: true, hs: 1 }, ink('M-24,-13 L-30,-40 L-16,-29 L-10,-54 L1,-33 L14,-55 L16,-30 L31,-38 L24,-11 C10,-19 -10,-20 -24,-13Z', 2.2) + cut('M-20,-20 C-8,-25 8,-25 21,-18', 2.6));
-  const apollo = make({ body: 'norm', height: 1.06, face: 'roman', hair: 'ringlet', wear: 'chiton', pattern: 'dot', on: 'low', cape: 'short', pack: 'quiver' }, line('M-23,-9 C-8,-17 8,-18 22,-13', 5, L));
+  const { hand, line, dot, ink, make, key, zeus, apollo } = greek(k);
   const tinyWing = ink('M-14,-14 C-30,-18 -44,-30 -46,-46 C-38,-42 -32,-40 -28,-40 C-30,-46 -30,-50 -28,-54 C-18,-44 -8,-34 -4,-24Z', 2) + cut('M-14,-22 L-34,-40', 1.8);
   const baby = make({ body: 'kid4', height: 0.86, face: 'kchubby', hair: 'tuft', wear: 'chiton' }, `<g transform="translate(-10,4) scale(.72)">${tinyWing}</g>`);
   const maia = make({ body: 'slight', face: 'mild', hair: 'wavy', eyes: 'lash', wear: 'peplos', pattern: 'wave', on: 'low' }, P('M4,-40 L8,-31 L18,-30 L10,-24 L13,-14 L4,-20 L-5,-14 L-2,-24 L-10,-30 L0,-31Z', `fill="${L}" stroke="${K}" stroke-width="2.5"`));
