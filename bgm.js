@@ -1,6 +1,9 @@
 // 배경음악: 음원 파일 없이 Web Audio로 직접 연주함(받는 용량 없음).
 // 배경(scene.bg) 8가지마다 8마디짜리 짧은 곡을 3곡씩 새로 지어 넣었음.
 // 들을 때 그 배경의 곡 가운데 하나를 무작위로 고르고, 두 바퀴 돌면 다른 곡으로 넘어감.
+// 모음(카테고리)마다 악기 묶음이 다름(SETS): 한국 전통은 가야금·거문고·장구로 우리 음계의 곡을, 동아시아는 고쟁으로 오음 음계의 곡을,
+// 서양 옛이야기는 하프, 세계 이야기는 칼림바·기타, 근현대·지식은 피아노·기타로 배경마다의 곡을 연주함.
+// 줄 소리는 Karplus-Strong(뜯은 줄의 떨림을 짧은 되돌림으로 계산)으로 만들어 음마다 한 번만 계산해 둠.
 // 목소리가 나오는 동안에는 음악을 작게 줄이고(ducking), 문장 사이·생각할 시간에는 조금 키움.
 
 const NOTE = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
@@ -116,6 +119,60 @@ const TRIM = { field: 0.92, forest: 0.76, sky: 1.05, river: 0.95, house: 0.98, v
 const AHEAD = 2.5; // 몇 초 앞까지 미리 예약할지(화면이 꺼져 타이머가 느려져도 끊기지 않게)
 const LOOPS = 2; // 한 곡을 몇 바퀴 돌고 다른 곡으로 넘어갈지
 
+// 악기 묶음마다 따로 지은 곡. 박은 8분음표 하나, 한 마디 12박(굿거리·자진모리 꼴). low: 마디마다 낮은 줄의 첫 음, calm: 잔잔한 곡
+const own = (low, mel, bpm, calm) => ({ low: low.split(' '), mel: bars(mel), bpm, calm, beats: 12 });
+const TRAD = {
+  kr: [
+    // 평조(솔라도레미), 굿거리
+    own('G2 C3 A2 G2 D3 C3 G2 G2', ['D4:3 G4:3 A4:2 C5:1 A4:3', 'G4:3 E4:2 D4:1 E4:3 G4:3', 'A4:3 C5:3 D5:2 E5:1 D5:3', 'C5:2 A4:1 G4:3 A4:6',
+      'D5:3 E5:2 D5:1 C5:3 A4:3', 'C5:2 D5:1 C5:2 A4:1 G4:3 E4:3', 'G4:3 A4:2 C5:1 A4:2 G4:1 E4:3', 'D4:3 E4:2 G4:1 G4:6'], 176, false),
+    // 계면조(라도레미솔), 느리게
+    own('A2 A2 G2 D3 E3 C3 D3 A2', ['A4:4 C5:2 D5:6', 'E5:3 D5:3 C5:2 A4:4', 'G4:3 A4:3 C5:6', 'D5:2 C5:1 A4:3 G4:2 A4:4',
+      'E5:4 G5:2 E5:3 D5:3', 'C5:3 D5:3 E5:2 D5:4', 'D5:2 C5:1 A4:3 C5:3 A4:3', 'G4:3 E4:3 A4:6'], 128, true),
+    // 평조, 자진모리(잔칫날처럼)
+    own('D3 D3 G2 A2 D3 B2 A2 D3', ['A4:2 B4:1 D5:3 B4:2 A4:1 F#4:3', 'E4:2 F#4:1 A4:3 A4:6', 'B4:2 D5:1 E5:3 D5:2 B4:1 A4:3', 'B4:2 A4:1 F#4:3 E4:6',
+      'D5:2 E5:1 F#5:3 E5:2 D5:1 B4:3', 'A4:2 B4:1 D5:2 B4:1 A4:3 F#4:3', 'E4:2 F#4:1 A4:2 B4:1 A4:3 F#4:3', 'E4:2 F#4:1 D4:3 D4:6'], 216, false),
+    // 계면조, 달밤처럼 띄엄띄엄
+    own('E2 G2 A2 E2 D3 A2 B2 E2', ['E4:6 G4:3 A4:3', 'B4:6 A4:6', 'D5:3 B4:3 A4:6', 'G4:3 A4:3 E4:6', 'A4:4 B4:2 D5:6', 'E5:6 D5:3 B4:3', 'A4:3 G4:3 A4:3 B4:3', 'G4:3 D4:3 E4:6'], 118, true),
+  ],
+  ea: [
+    own('D3 A2 G2 A2 B2 G2 A2 D3', ['D5:3 E5:3 F#5:4 A5:2', 'E5:6 D5:3 B4:3', 'A4:3 B4:3 D5:6', 'E5:4 D5:2 B4:6', 'F#5:3 A5:3 B5:4 A5:2', 'F#5:3 E5:3 D5:6', 'B4:3 D5:3 E5:3 F#5:3', 'E5:3 B4:3 D5:6'], 156, false),
+    own('A2 E3 D3 E3 A2 C3 D3 A2', ['A4:6 C5:3 D5:3', 'E5:9 D5:3', 'G5:3 E5:3 D5:6', 'C5:3 D5:3 E5:6', 'A5:4 G5:2 E5:6', 'D5:3 E5:3 C5:6', 'D5:3 C5:3 A4:3 G4:3', 'A4:12'], 126, true),
+    own('G2 G2 C3 D3 E3 C3 D3 G2', ['G4:3 A4:3 B4:3 D5:3', 'E5:4 D5:2 B4:6', 'G5:3 E5:3 D5:3 E5:3', 'D5:3 B4:3 A4:6', 'B4:3 D5:3 E5:4 G5:2', 'E5:3 D5:3 B4:6', 'A4:3 B4:3 D5:3 B4:3', 'A4:3 E4:3 G4:6'], 168, false),
+  ],
+};
+// 배경마다의 곡을 다른 악기로 연주할 때: 원래 악기 → 바꿀 악기
+const all = (lead, comp, low, padOn) => ({ box: lead, bell: lead, flute: lead, harp: lead, pluck: comp, bass: low, pad: padOn ? 'pad' : null });
+const SETS = {
+  kr: { songs: TRAD.kr, lead: 'gayageum', low: 'geomungo', drum: true },
+  ea: { songs: TRAD.ea, lead: 'zheng', low: 'zhengLow' },
+  west: { swap: all('harpS', 'harpS', 'harpS', true) },
+  world: { swap: all('kalimba', 'guitar', 'guitar', false) },
+  modern: { swap: all('piano', 'guitar', 'piano', false) },
+};
+// 모음 → 악기 묶음. 여기 없는 모음(자연 관찰, 논리, 안전 등)은 배경마다의 원래 악기로
+const SET_OF = {
+  kr: ['한국 전래동화', '우리 고전', '속담 이야기', '명절과 풍습', '신화와 역사', '고전 산문', '고전 수필', '삼국사기·삼국유사', '조선왕조실록', '한국사'],
+  ea: ['고사성어', '삼국지', '초한지', '수호지', '홍루몽', '사기 열전'],
+  west: ['이솝우화', '그림 형제', '안데르센', '페로', '영국 민담', '탈무드', '그리스 신화', '명작 동화', '명작 연재', '셰익스피어', '세계 고전', '세계 장편', '세계 단편', '추리·괴기 명작'],
+  world: ['세계 민담', '세계 도시 탐방', '세계 나라 여행', '세계의 문화'],
+  modern: ['근대 소설', '근대 수필', '근대시', '수필·편지', '연설과 기록', '세계사 이야기', '세계사', '세계 위인', '인물 이야기', '그림과 음악', '예술 이야기', '교양 강연', '과학 고전', '과학사 이야기', '인문 고전',
+    '직업 이야기', '직업과 진로', '발명과 로봇', '로봇과 인공지능', '경제 이야기', '수학 이야기', '생각 실험', '마음의 과학', '마음과 관계', '토론 이야기'],
+};
+const SET_TRIM = { kr: 0.68, ea: 0.9, west: 0.42, world: 0.78, modern: 0.62 }; // 묶음마다 음량 맞춤
+const SET_BY_SRC = new Map(Object.entries(SET_OF).flatMap(([k, list]) => list.map((src) => [src, k])));
+export const bgmSetOf = (source) => SET_BY_SRC.get(source) || null;
+
+// 줄 악기의 성질: bright 뜯을 때의 밝기(0~1), pos 뜯는 자리, damp 되돌림마다 깎는 정도, sec 여운(초), body 울림통 크기, vol 음량
+const STRING = {
+  gayageum: { bright: 0.6, pos: 0.13, damp: 0.12, sec: 2.4, vol: 0.5, body: 260, bend: 26 },
+  geomungo: { bright: 0.42, pos: 0.2, damp: 0.24, sec: 1.9, vol: 0.62, body: 150, thud: 0.5 },
+  zheng: { bright: 0.85, pos: 0.09, damp: 0.06, sec: 3.2, vol: 0.4, body: 340, bend: 18 },
+  zhengLow: { bright: 0.6, pos: 0.12, damp: 0.12, sec: 3, vol: 0.45, body: 200 },
+  harpS: { bright: 0.3, pos: 0.4, damp: 0.1, sec: 3.2, vol: 0.52, body: 220 },
+  guitar: { bright: 0.45, pos: 0.22, damp: 0.2, sec: 2, vol: 0.44, body: 120 },
+};
+
 // 녹음 확인 도구용: 배경 이름과 곡 수, 곡 길이(초)
 export const MOOD_INFO = Object.fromEntries(Object.entries(MOODS).map(([k, md]) => [k,
   md.songs.map((sg) => (sg.mel.length * md.beats * 60) / (sg.bpm || md.bpm))]));
@@ -136,6 +193,9 @@ export function createBGM(getCtx, opts = {}) {
   let loops = 0;
   let nextBar = 0;
   let on = false;
+  let set = null; // 악기 묶음(SETS) 또는 null(배경마다의 원래 악기)
+  const bufs = new Map(); // 악기·음마다 계산해 둔 줄 소리
+  let hiss = null; // 장구 채 소리용 소음
 
   function graph() {
     if (ctx) return;
@@ -196,8 +256,111 @@ export function createBGM(getCtx, opts = {}) {
     o.stop(end);
     return o;
   }
-  function voice(kind, n, t, dur, vel) {
+  // 뜯은 줄 소리 한 음(Karplus-Strong): 짧은 소음을 줄 길이만큼 되돌리며 조금씩 깎음
+  function stringBuf(kind, n) {
+    const key = `${kind}${n}`;
+    if (bufs.has(key)) return bufs.get(key);
+    const S = STRING[kind], sr = ctx.sampleRate, f = hz(n);
+    const len = Math.round(sr * S.sec);
+    const buf = ctx.createBuffer(1, len, sr);
+    const y = buf.getChannelData(0);
+    const want = sr / f - S.damp, N = Math.floor(want - 0.2), frac = want - N;
+    const C = (1 - frac) / (1 + frac); // 소수점 길이 맞춤(올패스)
+    const loss = 0.001 ** (1 / (f * S.sec * 2.4)); // 뒤로 갈수록 여운이 길게 남게
+    let seed = n * 7919 + kind.length * 104729;
+    const rnd = () => ((seed = (seed * 16807) % 2147483647) / 1073741823.5) - 1;
+    const ex = new Float32Array(N);
+    let lp = 0;
+    for (let i = 0; i < N; i++) { lp += S.bright * (rnd() - lp); ex[i] = lp; }
+    const p = Math.max(1, Math.round(N * S.pos));
+    let mean = 0;
+    const comb = ex.map((v, i) => v - ex[(i + N - p) % N]);
+    for (const v of comb) mean += v / N;
+    let prev = 0, ax = 0, ay = 0, top = 0;
+    for (let i = 0; i < len; i++) {
+      const back = i >= N ? y[i - N] : 0;
+      const low = (1 - S.damp) * back + S.damp * prev;
+      prev = back;
+      const ap = C * low + ax - C * ay;
+      ax = low; ay = ap;
+      y[i] = (i < N ? comb[i] - mean : 0) + loss * ap;
+    }
+    // 울림통: 낮은 쪽을 조금 더함
+    const k = Math.min(0.5, (2 * Math.PI * S.body) / sr);
+    let b1 = 0;
+    for (let i = 0; i < len; i++) { b1 += k * (y[i] - b1); y[i] = y[i] * 0.8 + b1 * 0.9; top = Math.max(top, Math.abs(y[i])); }
+    const fade = Math.round(sr * 0.25);
+    for (let i = 0; i < len; i++) y[i] = Math.tanh((y[i] / (top || 1)) * 2.4) * 0.92 * Math.min(1, (len - i) / fade) * Math.min(1, i / 24);
+    bufs.set(key, buf);
+    return buf;
+  }
+  function pluckString(kind, n, t, dur, vel) {
+    const S = STRING[kind];
+    const src = ctx.createBufferSource();
+    src.buffer = stringBuf(kind, n);
+    const g = ctx.createGain();
+    g.gain.value = S.vol * vel;
+    src.connect(g);
+    g.connect(out);
+    // 농현: 긴 음은 뜯은 뒤 줄을 눌러 흔듦
+    if (S.bend && dur > 0.75) {
+      const lfo = ctx.createOscillator();
+      const lg = ctx.createGain();
+      lfo.frequency.value = 5.2;
+      lg.gain.setValueAtTime(0, t);
+      lg.gain.setValueAtTime(0, t + 0.22);
+      lg.gain.linearRampToValueAtTime(S.bend, t + 0.55);
+      lg.gain.linearRampToValueAtTime(0, t + Math.max(0.8, dur));
+      lfo.connect(lg);
+      lg.connect(src.detune);
+      lfo.start(t);
+      lfo.stop(t + Math.max(0.8, dur) + 0.05);
+    }
+    if (S.thud) osc('sine', 120, t, t + 0.12, env(t, S.thud * 0.2 * vel, 0.002, 0.1)); // 술대가 울림통에 닿는 소리
+    src.start(t);
+    src.stop(t + S.sec);
+  }
+  // 장구: 북편(쿵)과 채편(덕)
+  function drum(kind, t, vel) {
+    if (kind === 'kung') {
+      const o = osc('sine', 118, t, t + 0.3, env(t, 0.3 * vel, 0.004, 0.26));
+      o.frequency.exponentialRampToValueAtTime(74, t + 0.16);
+      return;
+    }
+    if (!hiss) {
+      hiss = ctx.createBuffer(1, Math.round(ctx.sampleRate * 0.1), ctx.sampleRate);
+      const d = hiss.getChannelData(0);
+      for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+    }
+    const s0 = ctx.createBufferSource();
+    s0.buffer = hiss;
+    const bp = ctx.createBiquadFilter();
+    bp.type = 'bandpass'; bp.frequency.value = 1500; bp.Q.value = 1.6;
+    s0.connect(bp);
+    bp.connect(env(t, 0.22 * vel, 0.001, 0.06));
+    s0.start(t);
+    s0.stop(t + 0.09);
+  }
+  function voice(kind0, n, t, dur, vel) {
+    const kind = set?.swap ? set.swap[kind0] : kind0;
+    if (!kind) return;
     const f = hz(n);
+    if (STRING[kind]) { pluckString(kind, n, t, dur, vel); return; }
+    if (kind === 'kalimba') { // 칼림바: 둥근 소리에 쇠붙이 배음
+      osc('sine', f, t, t + 1.5, env(t, 0.34 * vel, 0.003, 1.4));
+      osc('sine', f * 5.4, t, t + 0.2, env(t, 0.05 * vel, 0.001, 0.16));
+      osc('triangle', f * 2, t, t + 0.4, env(t, 0.05 * vel, 0.002, 0.35));
+      return;
+    }
+    if (kind === 'piano') { // 피아노: 배음마다 다른 길이로 사라짐
+      const long = Math.max(0.9, 2.6 - (n - 48) * 0.03);
+      [[1, 0.24, 1], [2, 0.1, 0.7], [3, 0.05, 0.5], [4, 0.028, 0.38], [5, 0.016, 0.28]].forEach(([h, a, d], i) => {
+        const g = env(t, a * vel, 0.004, long * d);
+        osc('sine', f * h * (1 + 0.0003 * h * h), t, t + long * d + 0.05, g, i ? 0 : -2);
+        if (!i) osc('sine', f, t, t + long + 0.05, g, 3);
+      });
+      return;
+    }
     if (kind === 'box') { // 오르골: 맑은 사인 + 옥타브 위 배음, 빨리 사라짐
       osc('sine', f, t, t + 1.7, env(t, 0.32 * vel, 0.004, 1.6));
       osc('sine', f * 2.01, t, t + 0.6, env(t, 0.09 * vel, 0.002, 0.5));
@@ -230,8 +393,35 @@ export function createBGM(getCtx, opts = {}) {
     }
   }
 
+  // 따로 지은 곡(한국 전통·동아시아) 한 마디: 가락 + 낮은 줄 + (흥겨운 곡이면) 장구
+  function playOwn(sg, i, t0) {
+    const spb = 60 / sg.bpm;
+    let t = t0, k = 0;
+    for (const [n, d] of sg.mel[i]) {
+      if (n !== '-') {
+        const m = midi(n);
+        if (d >= 6 && k === 0 && i % 2) voice(set.lead, m - 12, t - 0.02, 0.4, 0.4); // 긴 음 앞에 옥타브 아래를 슬쩍
+        voice(set.lead, m, t, d * spb, t === t0 ? 0.95 : 0.8);
+      }
+      t += d * spb;
+      k++;
+    }
+    const root = midi(sg.low[i]);
+    voice(set.low, root, t0, 6 * spb, 0.9);
+    voice(set.low, root + 7, t0 + 6 * spb, 3 * spb, 0.55);
+    if (!sg.calm) voice(set.low, root + 12, t0 + 9 * spb, 3 * spb, 0.45);
+    if (set.drum && !sg.calm) {
+      drum('kung', t0, 0.75); drum('deok', t0, 0.5);
+      drum('deok', t0 + 3 * spb, 0.4);
+      drum('kung', t0 + 6 * spb, 0.55);
+      drum('deok', t0 + 9 * spb, 0.42); drum('deok', t0 + 11 * spb, 0.24);
+    }
+    return 12 * spb;
+  }
+
   // 한 마디 예약
   function playBar(md, sg, i, t0) {
+    if (sg.low) return playOwn(sg, i, t0);
     const spb = 60 / (sg.bpm || md.bpm); // 한 박 길이(초)
     const vel = md.soft ? 0.7 : 1;
     const chord = (CHORD[sg.chords[i]] || CHORD.C).map(midi);
@@ -264,7 +454,9 @@ export function createBGM(getCtx, opts = {}) {
 
   // 같은 배경의 곡 가운데 방금 것과 다른 곡을 무작위로
   function pickSong() {
-    const list = MOODS[mood].songs;
+    // 따로 지은 곡이 있는 묶음: 밤·물가·집 안·하늘은 잔잔한 곡, 그 밖은 흥겨운 곡도
+    const calm = ['night', 'river', 'house', 'sky'].includes(mood);
+    const list = set?.songs ? (calm ? set.songs.filter((x) => x.calm) : set.songs) : MOODS[mood].songs;
     let n = Math.floor(Math.random() * list.length);
     if (list.length > 1 && n === curNo) n = (n + 1 + Math.floor(Math.random() * (list.length - 1))) % list.length;
     if (opts.song != null) n = opts.song;
@@ -301,18 +493,20 @@ export function createBGM(getCtx, opts = {}) {
     setTimeout(() => old.disconnect(), (sec + ahead + 1) * 1000);
   }
 
-  function start(m) {
+  function start(m, setName) {
     graph();
     const next = MOODS[m] ? m : 'field';
-    if (next === mood && timer) return;
+    const nextSet = SETS[setName] || null;
+    if (next === mood && nextSet === set && timer) return;
     // 배경이 바뀌면 이전 곡은 서서히 줄이고 새 배경의 곡을 처음부터
     release(0.6);
     out = ctx.createGain();
     out.gain.setValueAtTime(0, ctx.currentTime);
-    out.gain.linearRampToValueAtTime(TRIM[next] || 1, ctx.currentTime + 1.2);
+    out.gain.linearRampToValueAtTime(nextSet ? SET_TRIM[setName] : TRIM[next] || 1, ctx.currentTime + 1.2);
     out.connect(master);
-    if (next !== mood) curNo = -1;
+    if (next !== mood || nextSet !== set) curNo = -1;
     mood = next;
+    set = nextSet;
     pickSong();
     nextBar = ctx.currentTime + 0.15;
     clearInterval(timer);
@@ -330,9 +524,9 @@ export function createBGM(getCtx, opts = {}) {
   return {
     get enabled() { return on; },
     set enabled(v) { on = v; if (!v) stop(); },
-    // 재생 상태가 바뀔 때마다 부름: 듣는 중이고 켜져 있으면 연주, 아니면 서서히 멈춤
-    sync(playing, m) {
-      if (on && playing) start(m);
+    // 재생 상태가 바뀔 때마다 부름: 듣는 중이고 켜져 있으면 연주, 아니면 서서히 멈춤. setName: 악기 묶음(bgmSetOf)
+    sync(playing, m, setName) {
+      if (on && playing) start(m, setName);
       else stop();
     },
     // 목소리가 t0~t1 동안 나옴 → 그동안 줄이고, 끝나면 다시 키움

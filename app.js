@@ -1,6 +1,6 @@
 import { createTTS, VOICES, ENGINE_KEY, engineSettings, engineAdjustable } from './tts-client.js';
 import { INDEX } from './stories/index.js';
-import { createBGM } from './bgm.js';
+import { createBGM, bgmSetOf } from './bgm.js';
 import { createSFX, sfxOf } from './sfx.js';
 import { createScene3D } from './scene3d.js';
 import { createSand } from './sand.js';
@@ -1230,7 +1230,7 @@ async function saveVideo() {
       lines, synth: (i) => audioFor(i), srcRate: tts.sampleRate, scene: view,
       stars: view !== sand && story.scene?.bg === 'night', reduce: reduceMotion(),
       makeSfx: sfx.enabled ? (get) => createSFX(get) : null,
-      makeBgm: (get, len) => createBGM(get, { offline: true, ahead: len }), mood: story.scene?.bg,
+      makeBgm: (get, len) => createBGM(get, { offline: true, ahead: len }), mood: story.scene?.bg, moodSet: bgmSetOf(story.source),
       isCancelled: () => job.cancel,
       onProgress: (kind, n, m) => {
         if (kind === 'voice') show(t('videoVoice', n, m), (n / m) * 0.6);
@@ -2229,7 +2229,7 @@ function highlight(i) {
   sents[i]?.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
 }
 function renderPlayState() {
-  bgm.sync(playing, story?.scene?.bg);
+  bgm.sync(playing, story?.scene?.bg, bgmSetOf(story?.source));
   sfx.sync(playing, story?.scene?.bg);
   document.body.classList.toggle('is-playing', playing);
   depthWake();
@@ -2353,7 +2353,7 @@ $('bgmBtn').onclick = () => {
   bgm.enabled = !bgm.enabled;
   try { localStorage.setItem(BGM_KEY, bgm.enabled ? '1' : '0'); } catch (_) { /* ignore */ }
   if (bgm.enabled) ensureCtx();
-  bgm.sync(playing, story?.scene?.bg);
+  bgm.sync(playing, story?.scene?.bg, bgmSetOf(story?.source));
   renderBgm();
 };
 function renderSfx() {
