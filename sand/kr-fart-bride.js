@@ -1,5 +1,5 @@
 // 방귀쟁이 며느리
-// 며느리 — 어깨보다 엉덩이가 훨씬 큰 듬직한 몸, 참을 때는 볼이 공처럼 부풂, 쪽머리, 물결무늬 앞치마
+// 며느리 — 어깨보다 엉덩이가 훨씬 큰 듬직한 몸, 동글동글한 얼굴에 작은 입과 발그레한 볼, 참을 때는 볼이 홀쭉하고 땀이 남, 쪽머리, 물결무늬 앞치마
 // 시아버지 — 바람에 날아갈 듯 작고 가벼운 노인, 바닥에 닿을 듯한 외가닥 수염, 헐렁한 도포, 정자관
 // 신랑 — 껑충한 키에 주걱턱, 옆으로 꺾인 긴 상투  /  시어머니 — 동글납작, 흰 머릿수건
 // 비단장수 — 배불뚝이 콧수염과 꼬챙이처럼 마른 짝, 둘 다 패랭이에 비단 짐
@@ -8,23 +8,43 @@ export default (k) => {
   const { K, L, RED, A, when, N, G, P, limb, cut, hills, moon, star, cloud, pine } = k;
   const ko = korea(k);
   const line = (d, w = 6, x = '') => P(d, `fill="none" stroke="${K}" stroke-width="${w}" stroke-linecap="round" ${x}`);
-  const F0 = 'M-21,-3 C-22,-21 -7,-26 5,-24 C17,-22 21,-13 20,-6 L25,2 C26,5 22,6 20,6 C22,9 19,10 20,12 C20,18 13,21 4,21 C-12,21 -21,11 -21,-3Z';
+  // 사람: 얼굴과 손은 밝은 면, 이목구비와 윤곽은 짙은 선, 머리와 옷은 짙은 면. 얼굴은 살짝 앞을 보는 모습
+  const lit = (d, w = 3) => P(d, `fill="${L}" stroke="${K}" stroke-width="${w}" stroke-linejoin="round"`);
+  const dot = (x, y, r, x2 = '') => `<circle cx="${x}" cy="${y}" r="${r}" ${x2 || `fill="${K}"`}/>`;
+  const drop = (x, y, s = 0.5) => G(x, y, lit('M0,-18 C10,-4 12,6 0,10 C-12,6 -10,-4 0,-18Z', 4), s);
   const S0 = 'M-25,-146 C-62,-118 -80,-50 -74,-8 C-34,0 38,0 72,-8 C72,-60 54,-118 32,-146Z';
-  const look = (s, { face, back = '', front = '', head = 1.2, skirt }) => { const r = s.replace(/scale\(1\.2\) rotate\(([^)]*)\)">/, `scale(${head}) rotate($1)">${back}`).replace(P(F0), P(face) + front); return skirt ? r.replace(S0, skirt) : r; };
-  const ROUND = 'M-23,-3 C-24,-22 -8,-28 5,-26 C17,-24 21,-14 20,-7 C25,-7 27,0 22,3 C25,6 22,9 22,12 C22,20 12,24 3,23 C-13,23 -23,12 -23,-3Z';
-  const PUFF = 'M-23,-3 C-24,-22 -8,-28 5,-26 C16,-24 20,-15 19,-8 C24,-8 26,-2 22,0 C36,2 38,20 24,25 C10,31 -23,26 -23,-3Z';
+  // 눈·눈썹·코·입. y 는 입 높이, hold 는 꾹 참는 얼굴
+  const feat = (mood, { y = 12, old = false, hold = false, blush = false, nose = 'M8,1 q5,5 -1,6' } = {}) => `${blush ? [-9, 20].map((x) => dot(x, 8, 4.6, `fill="${RED}" fill-opacity=".5"`)).join('') : ''}
+${hold ? line('M-5,-6 l6,4 l-6,3 M19,-6 l-6,4 l6,3', 2.2) : mood === 'happy' ? line('M-5,-1 q4,-6 8,0 M11,-1 q4,-6 8,0', 2.3) : mood === 'cry' || mood === 'sleep' ? line('M-5,-3 q4,5 8,0 M11,-3 q4,5 8,0', 2.3) : dot(-1, -2, 2.8) + dot(15, -2, 2.8)}
+${mood === 'sad' || mood === 'cry' || hold ? line('M-7,-9 L1,-12 M21,-9 L13,-12', 2) : old ? line('M-7,-9 q5,-5 9,-1 M12,-10 q5,-4 9,1', 3) : line('M-5,-10 q4,-3 7,-1 M12,-11 q4,-2 7,1', 1.8)}
+${line(nose, 1.9)}${hold ? dot(8, y, 2.4) : mood === 'talk' || mood === 'happy' ? P(`M2,${y - 1} Q8,${y + 1} 14,${y - 1} Q13,${y + 7} 8,${y + 7} Q3,${y + 7} 2,${y - 1}Z`, `fill="${K}"`) : mood === 'sad' || mood === 'cry' ? line(`M4,${y + 2} q4,-4 8,0`, 2) : line(`M3,${y - 1} q5,4 10,0`, 2)}`;
+  // 바탕 사람의 머리를 새 얼굴로 바꾸고(쓰개는 그대로) 손과 목을 밝게
+  const look = (s, { back = '', face, scale = 1.35, skirt }) => {
+    const m = /<g transform="translate\(2,-222\) scale\([\d.]+\) rotate\(([^)]*)\)">/.exec(s);
+    let e = m.index + m[0].length, n = 1;
+    const a = e;
+    while (n) { const t = /<(\/?)g\b[^>]*>/g; t.lastIndex = e; const q = t.exec(s); n += q[1] ? -1 : 1; e = q.index + (n ? q[0].length : 0); }
+    const hat = s.slice(a, e).split('\n').at(-1);
+    const fix = (t) => t.replace(/<circle cx="([^"]+)" cy="([^"]+)" r="(?:9\.18|8\.5)"[^>]*\/>/g, (_, x, y) => `<circle cx="${x}" cy="${y}" r="10" fill="${L}" stroke="${K}" stroke-width="3.5"/>`);
+    const out = `${fix(s.slice(0, m.index)).replace(P('M-8,-206 h18 v18 h-18Z'), lit('M-7,-208 h16 v20 h-16Z'))}<g transform="translate(2,-222) scale(${scale}) rotate(${m[1]})">${back}${face}${hat}${fix(s.slice(e))}`;
+    return skirt ? out.replace(S0, skirt) : out;
+  };
   const wave = cut('M-34,-60 q8,-10 17,0 t17,0 t17,0 t17,0 M-40,-34 q10,-10 20,0 t20,0 t20,0 t20,0', 3.4);
-  // 며느리: puff 볼 부풂, rear 엉덩이를 내밀고 엎드림
+  // 며느리: puff 꾹 참음, pale 볼이 홀쭉하고 땀, rosy 볼이 발그레, rear 엉덩이를 내밀고 엎드림
   const HIP = 'M-22,-146 C-74,-134 -104,-84 -98,-34 C-94,-14 -84,-8 -74,-8 C-34,0 38,0 78,-8 C84,-50 60,-118 30,-146Z';
-  const bride = ({ puff = false, rosy = false, pale = false, ...o } = {}) => `<g transform="scale(1.06,.96)">${(pale ? (t) => t.replace(P(PUFF), P(PUFF, `fill="${L}"`) + P(PUFF, `fill="${K}" fill-opacity=".5" stroke="${K}" stroke-width="3"`) + P('M-23,-3 C-24,-22 -8,-28 5,-26 C-2,-16 -8,-4 -14,12 C-20,8 -23,4 -23,-3Z')) : (t) => t)(look(ko.wife(o), { face: puff ? PUFF : ROUND, head: 1.36, skirt: HIP, front: rosy ? `<circle cx="7" cy="8" r="6.5" fill="${RED}"/>` : puff ? cut('M8,14 q8,6 14,0', 2.5) : '' }))}${o.sit || o.bow ? '' : wave}</g>`;
-  const rear = (o = {}) => bride({ lean: 62, hd: -52, arm: [[12, -178], [34, -140], [22, -106]], ...o });
-  const father = (o = {}) => `<g transform="scale(.84,.86)">${look(ko.teacher({ sit: false, beard: null, wide: 58, old: true, ...o }), { head: 1.3, face: 'M-19,-5 C-20,-23 -6,-28 5,-26 C15,-24 19,-15 18,-9 L29,-1 C31,3 24,5 20,6 C22,9 19,10 20,13 C18,20 10,22 3,21 C-12,20 -19,9 -19,-5Z', front: P('M6,16 C14,18 20,14 20,10 C34,40 24,70 34,112 C14,84 2,48 6,16Z', `fill="${L}" stroke="${K}" stroke-width="3"`) })}</g>`;
-  const groom = (o = {}) => `<g transform="scale(.9,1.16)">${look(ko.folk({ hat: '', ...o }), { head: 1.12, face: 'M-19,-8 C-20,-26 -6,-32 6,-30 C16,-28 20,-18 19,-9 L26,2 C27,6 22,7 19,7 C22,10 20,12 23,15 C32,20 32,31 22,34 C8,36 -18,16 -19,-8Z', back: line('M-4,-26 C-6,-44 6,-50 4,-62 C2,-70 -10,-72 -20,-66', 11) + cut('M-10,-32 l12,-2', 4) })}${o.sit ? '' : cut('M-30,-60 h20 M12,-60 h20 M-32,-40 h22 M12,-40 h22', 3)}</g>`;
-  const mother = (o = {}) => `<g transform="scale(1.22,.8)">${look(ko.wife({ hat: 'towel', old: true, ...o }), { head: 1.3, face: ROUND })}</g>`;
+  const BUN = dot(-27, 9, 11) + P('M-42,-3 l28,15 l-3,5 l-28,-15Z', `fill="${RED}"`);
+  const PART = P('M-22,8 C-31,-20 -14,-33 4,-33 C22,-33 32,-18 27,3 C25,-8 18,-16 6,-22 C-5,-17 -14,-9 -17,5 C-18,10 -21,12 -22,8Z') + cut('M6,-22 L3,-32', 1.8);
+  const bride = ({ puff = false, rosy = false, pale = false, ...o } = {}) => `<g transform="scale(1.06,.96)">${look(ko.wife(o), { scale: 1.55, skirt: HIP, back: BUN, face: `${pale ? lit('M-20,-3 C-20,-17 -10,-25 3,-25 C17,-25 25,-16 25,-3 C25,6 18,9 17,16 C15,23 10,27 5,27 C-1,27 -7,23 -9,16 C-11,9 -19,7 -20,-3Z', 2.4) + line('M-13,6 q3,3 3,8 M20,6 q-3,3 -3,8', 1.7) : lit('M-22,1 C-22,-15 -11,-25 3,-25 C18,-25 27,-14 27,1 C27,15 17,25 3,25 C-12,25 -22,15 -22,1Z', 2.4)}${feat(o.mood, { hold: puff && !pale, blush: !pale, y: pale ? 15 : 12 })}${rosy ? [-9, 20].map((x) => dot(x, 8, 5, `fill="${RED}" fill-opacity=".6"`)).join('') : ''}${PART}${pale ? drop(-12, -18, 0.42) + drop(32, -4, 0.42) : ''}` })}${o.sit || o.bow ? '' : wave}</g>`;
+  const rear = (o = {}) => bride({ lean: 62, hd: -58, arm: [[12, -178], [34, -140], [22, -106]], ...o });
+  const father = (o = {}) => `<g transform="scale(.84,.86)">${look(ko.teacher({ sit: false, beard: null, wide: 58, old: true, ...o }), { scale: 1.45, face: `${lit('M-17,-2 C-18,-18 -8,-25 4,-25 C16,-25 23,-16 23,-3 C23,10 15,25 5,25 C-6,25 -16,12 -17,-2Z', 2.5)}${feat(o.mood, { old: true, y: 15, nose: 'M7,-1 q8,8 -2,9' })}${line('M-10,8 q3,2 3,6 M20,7 q-3,2 -3,6', 1.5)}${lit('M2,24 C7,27 11,26 14,22 C24,52 14,78 24,112 C6,88 -4,54 2,24Z', 2.5)}` })}</g>`;
+  const groom = (o = {}) => `<g transform="scale(.9,1.16)">${look(ko.folk({ hat: '', ...o }), { scale: 1.3, back: line('M-2,-28 C-4,-46 8,-52 6,-64 C4,-72 -8,-74 -18,-68', 11), face: `${lit('M-17,-4 C-18,-21 -8,-28 4,-28 C17,-28 23,-19 23,-6 C23,10 22,30 7,32 C-8,32 -16,14 -17,-4Z', 2.6)}${feat(o.mood, { y: 18, nose: 'M7,0 q6,8 -1,9' })}${P('M-18,2 C-26,-22 -12,-35 4,-35 C20,-35 29,-22 24,-2 C22,-14 14,-21 2,-21 C-8,-19 -14,-10 -18,2Z')}${cut('M-7,-33 h16', 3)}` })}${o.sit ? '' : cut('M-30,-60 h20 M12,-60 h20 M-32,-40 h22 M12,-40 h22', 3)}</g>`;
+  const mother = (o = {}) => `<g transform="scale(1.22,.8)">${look(ko.wife({ hat: 'towel', old: true, ...o }), { scale: 1.45, back: BUN, face: `${lit('M-22,2 C-22,-14 -11,-24 3,-24 C18,-24 26,-13 26,2 C26,15 16,24 3,24 C-12,24 -22,15 -22,2Z', 2.5)}${feat(o.mood, { old: true })}${line('M-10,8 q-2,4 0,7 M20,8 q2,4 0,7', 1.5)}` })}</g>`;
   // 비단 두루마리 짐
   const silk = `<g stroke="${L}" stroke-width="4">${[[-70, -40], [-70, -76], [-70, -112], [-70, -148], [-70, -184]].map(([x, y], i) => `<g fill="${i % 2 ? RED : K}"><rect x="${x - 46}" y="${y - 17}" width="92" height="34" rx="15"/><circle cx="${x - 30}" cy="${y}" r="9" fill="none"/></g>`).join('')}</g>`;
-  const fatMan = (o = {}) => `<g>${look(ko.folk({ hat: 'chorip', fat: 1.5, vest: true, ...o }), { head: 1.3, face: 'M-22,-2 C-23,-21 -8,-26 4,-24 C15,-22 19,-15 18,-9 C30,-14 38,0 26,6 C24,8 21,8 20,9 C28,14 26,26 12,27 C-8,30 -22,16 -22,-2Z', front: cut('M10,10 C18,4 26,10 30,4', 4.5) })}</g>`;
-  const thinMan = (o = {}) => `<g transform="scale(.72,1.08)">${look(ko.folk({ hat: 'chorip', beard: 'short', ...o }), { head: 1.25, face: 'M-18,-6 C-19,-24 -6,-29 5,-27 C15,-25 18,-15 17,-9 L36,0 C38,4 26,6 19,7 C20,10 17,12 18,16 C14,22 -16,18 -18,-6Z' })}</g>`;
+  const SIDE = P('M-22,-14 C-27,-2 -24,10 -18,10 C-14,4 -15,-6 -12,-14Z'); // 귀밑머리
+  const fatMan = (o = {}) => `<g>${look(ko.folk({ hat: 'chorip', fat: 1.5, vest: true, ...o }), { scale: 1.45, face: `${lit('M-23,1 C-23,-16 -12,-25 3,-25 C20,-25 29,-15 29,2 C29,18 18,28 3,28 C-13,28 -23,17 -23,1Z', 2.5)}${feat(o.mood, { y: 17, nose: 'M3,3 a5,4.5 0 1 0 9,0' })}${line('M7,12 C1,8 -4,16 -11,9 M8,12 C14,8 19,16 26,9', 3.4)}${SIDE}` })}</g>`;
+  const thinMan = (o = {}) => `<g transform="scale(.72,1.08)">${look(ko.folk({ hat: 'chorip', ...o }), { scale: 1.4, face: `${lit('M-18,-3 C-19,-18 -9,-25 3,-25 C16,-25 23,-16 23,-4 C23,10 16,27 5,27 C-7,27 -17,12 -18,-3Z', 2.5)}${feat(o.mood, { y: 14, nose: 'M7,-2 q9,9 -2,10' })}${P('M1,24 C5,27 9,27 12,23 C14,34 9,42 6,46 C2,40 -1,32 1,24Z')}${SIDE}` })}</g>`;
+  const boy = (o = {}) => look(ko.boy(o), { scale: 1.75, face: `${lit('M-21,1 C-21,-15 -10,-24 3,-24 C18,-24 26,-14 26,1 C26,15 16,24 3,24 C-11,24 -21,15 -21,1Z', 2.4)}${feat(o.mood, { blush: true })}${o.hat === 'bokgeon' ? '' : P('M-21,8 C-30,-20 -14,-32 4,-32 C22,-32 31,-18 26,2 C22,-12 14,-16 2,-17 C-10,-14 -14,-6 -16,6Z')}` });
   // 방귀 바람: 소용돌이 구름과 바람 줄
   const poof = (x, y, s, o = 0.6) => G(x, y, A(`<g fill="${K}" opacity="${o}">${P('M-90,30 C-130,20 -130,-30 -92,-36 C-100,-80 -40,-100 -18,-70 C6,-110 74,-96 70,-52 C116,-56 128,4 86,20 C80,60 20,64 0,40 C-24,66 -76,60 -90,30Z')}</g>${cut('M-60,-4 a18,18 0 1 1 20,18 M0,-30 a20,20 0 1 1 22,20 M44,6 a14,14 0 1 1 16,14 M-20,22 a13,13 0 1 1 14,12', 6)}`, { s: [0.92, 1.08], r: [-4, 5] }), s);
   const wind = (x, y, s = 1, f = 1) => G(x, y, A(line('M0,0 C80,-30 160,20 250,-14 C290,-30 280,-64 254,-56 M20,46 C110,20 190,64 300,36 M-10,-50 C60,-76 120,-40 180,-60', 9, 'opacity=".7"'), { t: [[0, 0], [22, -6]] }), s, f);
@@ -65,7 +85,7 @@ ${when(1, G(120, 640, A(father({ mood: 'happy', arm: [[12, -176], [40, -210], [5
 ${G(300, 540, bride({ mood: 'happy', rosy: true, walk: true, arm: [[12, -178], [48, -186], [82, -202]], under: `<g transform="translate(6,-20) scale(.8)">${silk}</g>` }), 1.15)}${N('며느리', 306, 200)}${G(110, 552, father({ walk: true, mood: 'happy', hold: ko.staff({ plain: true, down: 146 }) }), 1.05)}` },
     { ko: [26, 27], en: [22, 22], sky: 'day', light: [0.45, 0.3], draw: () => when(0, `${ko.peaks(0.1, 600)}<circle cx="600" cy="330" r="320" fill="${L}" opacity=".5"/>${N('며느리', 600, 40)}${G(560, 1010, A(bride({ rosy: true, mood: 'happy', arm: [[12, -178], [58, -172], [96, -206]], arm2: [[-14, -178], [-46, -196], [-60, -236]] }), { r: [-1, 2] }), 3.4)}${[[180, 200], [240, 420], [1000, 180], [1040, 430], [900, 90]].map(([x, y]) => G(x, y, ko.blossom(0, 0, 13), 2)).join('')}`, 1) || `${ko.peaks(0.1, 560)}${land()}${wind(420, 420, 1.1, -1)}${wind(330, 260, 0.9, -1)}${poof(450, 500, 0.9, 0.35)}
 ${G(720, 588, A(rear({ rosy: true, mood: 'happy' }), { t: [[0, 0], [10, -6]] }), 1.45)}${N('며느리', 850, 230)}${[[170, 120, 1.2, -12], [330, 70, 0.9, 10], [90, 270, 0.8, -20]].map(([x, y, s, r], i) => G(x, y, A(`<g>${P('M-44,-56 H44 V56 H-44Z', `fill="${i % 2 ? RED : L}" stroke="${K}" stroke-width="7"`)}<circle r="17" fill="${i % 2 ? L : K}"/>${line('M-44,-56 L44,56 M44,-56 L-44,56', 3)}</g>`, { t: [[0, 0], [-10, -14]] }), s, 1, r)).join('')}${line('M180,186 C230,330 240,400 262,466 M334,120 C370,260 390,360 376,470 M96,316 C130,380 130,420 146,470', 3)}
-${G(230, 588, ko.boy({ hat: 'braid', mood: 'happy', arm: [[12, -176], [40, -200], [48, -226]] }), 0.95, -1)}${G(350, 588, ko.boy({ hat: 'bokgeon', mood: 'happy', arm: [[12, -176], [36, -210], [40, -240]] }), 0.85)}${G(110, 588, ko.boy({ hat: 'braid', body: 'pants', mood: 'happy', arm: [[12, -176], [36, -210], [48, -236]] }), 0.8)}
+${G(230, 588, boy({ hat: 'braid', mood: 'happy', arm: [[12, -176], [40, -200], [48, -226]] }), 0.95, -1)}${G(350, 588, boy({ hat: 'bokgeon', mood: 'happy', arm: [[12, -176], [36, -210], [40, -240]] }), 0.85)}${G(110, 588, boy({ hat: 'braid', body: 'pants', mood: 'happy', arm: [[12, -176], [36, -210], [48, -236]] }), 0.8)}
 ${G(1120, 588, ko.jangseung(), 1.1)}${G(1010, 588, father({ mood: 'happy', lean: 10, arm: [[12, -176], [-30, -160], [-60, -150]], arm2: [[-14, -176], [-40, -140], [-66, -120]] }), 1.05)}` },
     { ko: [28], en: [23], sky: 'night', light: [0.55, 0.35], draw: () => `${moon(260, 150, 60)}${star(500, 90)}${star(960, 80, 0.9)}${star(1090, 190, 0.8)}${ko.peaks(0.26, 600)}${P('M-40,590 C300,500 860,480 1240,560 V715 H-40Z', `fill="${K}"`)}
 ${G(620, 560, `<g fill="${K}">${P('M-230,-170 H230 V0 H-230Z')}</g><g fill="${L}">${P('M-190,-140 H190 V-10 H-190Z')}</g><g opacity=".85" transform="translate(0,-8)">${G(-120, 0, father({ sit: true, mood: 'happy' }), 0.5)}${G(-20, 0, mother({ sit: true, mood: 'happy' }), 0.5)}${G(56, 0, bride({ sit: true, mood: 'happy' }), 0.52, -1)}${G(140, 0, groom({ sit: true, mood: 'happy' }), 0.44, -1)}</g>${line('M-190,-75 H190 M-95,-140 V-10 M0,-140 V-10 M95,-140 V-10', 3)}`, 1.6)}
