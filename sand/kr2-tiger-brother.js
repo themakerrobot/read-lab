@@ -4,15 +4,17 @@
 // 어머니 — 손주만 한 키, 허리가 푹 굽고 커다란 머릿수건을 씀
 import korea from './kit-korea.js';
 export default (k) => {
-  const { K, L, RED, A, when, N, G, P, limb, cut, thead, tigerWalk, tigerUp, granny, child, pine, house, jar, grass, hills, ground, cloud, star, moon, room, lamp } = k;
-  const ko = korea(k);
+  const { K, L, RED, A, when, N, G, P, limb, cut, thead, tigerWalk, tigerUp, lit, pen, pine, house, jar, grass, hills, ground, cloud, star, moon, room, lamp } = k;
+  const ko = korea(k, { view: 'front' });
   const sun = (x, y, r = 58) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff"/>`;
-  // 나무꾼: 키를 늘이고 머리는 따로 그림
-  const son = (o = {}) => { const { lean = 0, hd = 0, load, sit, bow, ride } = o; const hair = `<g fill="${K}">${P('M-22,-4 C-36,-34 -8,-54 16,-44 C36,-38 46,-24 42,-8 C32,-20 20,-24 6,-18 C-4,-14 -8,-6 -12,2Z')}${limb([[-18, -22], [-44, -34], [-50, -6]], 9)}${cut('M-26,-26 l8,12 M4,-40 C20,-38 30,-30 36,-20', 3)}</g>`;
+  // 나무꾼: 키를 늘임. 작은 얼굴에 더벅머리, 뒤로 뻗친 꽁지
+  const HEAD = { hat: 'none', hair: 'messy', face: 'long', blush: true, head: 1.04, behind: limb([[-16, -20], [-46, -30], [-50, 0]], 9) };
+  const son = (o = {}) => { const { lean = 0, hd = 0, load, sit, bow } = o;
     const bag = `<g>${P('M22,-186 C0,-160 -20,-140 -34,-116', `fill="none" stroke="${L}" stroke-width="13"`)}${P('M22,-186 C0,-160 -20,-140 -34,-116', `fill="none" stroke="${RED}" stroke-width="8"`)}${P('M-26,-122 C-30,-100 -52,-88 -68,-100 C-84,-118 -66,-140 -46,-136 C-36,-134 -28,-130 -26,-122Z', `fill="${RED}" stroke="${K}" stroke-width="4"`)}</g>`;
-    const wear = `<g transform="translate(0,${sit ? 66 : 0}) rotate(${lean},0,-96)">${load || bow ? '' : bag}<g transform="translate(2,-222) scale(1.2) rotate(${hd})">${hair}</g></g>`;
-    return `<g transform="scale(.92,1.1)">${load ? ko.woodcutter({ hat: 'none', hair: 'plain', ...o, lean, hd }) : ko.folk({ hat: 'none', hair: 'plain', ...(bow ? { extra: `${bag}<g transform="translate(2,-222) scale(1.2) rotate(-30)">${hair}</g>` } : {}), ...o })}${bow ? '' : wear}</g>`; };
-  const ma = (o = {}) => `<g transform="scale(.95,.82)">${granny({ lean: 30, ...o })}</g>`;
+    const wear = `<g transform="translate(0,${sit ? 66 : 0}) rotate(${lean},0,-96)">${load || bow ? '' : bag}</g>`;
+    return `<g transform="scale(.92,1.1)">${load ? ko.woodcutter({ ...HEAD, ...o, lean, hd }) : ko.folk({ ...HEAD, ...(bow ? { extra: bag } : {}), ...o })}${bow ? '' : wear}</g>`; };
+  const SCARF = lit(P('M-28,4 C-34,-28 -12,-40 4,-39 C24,-38 36,-22 32,-4 C24,-16 -4,-20 -14,-6 L-24,10 L-42,22 L-46,6Z'), 2.6) + pen('M-22,-14 Q2,-32 28,-14 M-28,4 L-42,12', 2);
+  const ma = (o = {}) => `<g transform="scale(.95,.82)">${ko.granny({ lean: 30, blush: true, onHead: SCARF, ...o })}</g>`;
   // 옆모습 호랑이 얼굴에 덧그리는 것: 처진 눈썹, 볼털, 송곳니
   const extra = `<g stroke="${K}" stroke-width="2.5" fill="${L}">${P('M-100,-22 C-94,-44 -72,-46 -58,-30 C-70,-32 -84,-30 -92,-14Z')}</g><g fill="${K}" stroke="${L}" stroke-width="3.5">${P('M-26,-10 L-34,16 L-16,8 L-20,36 L0,22 L2,50 L18,30 L30,46 L30,10 L16,-16Z')}</g>${P('M-88,24 l5,20 l9,-18Z', `fill="${L}" stroke="${K}" stroke-width="1.5"`)}`;
   const tigerW = (o = {}) => `<g>${tigerWalk(o)}${A(G(52, -142, extra), { o: [52, -140], r: [-3, 4] })}</g>`;
@@ -38,13 +40,13 @@ ${G(0, -176, thead(open) + extra, 1, 1, hd)}${tear ? G(0, -176, A(`<g fill="${L}
   return [
     { ko: [0, 1], en: [0, 1], sky: 'day', light: [0.5, 0.25], draw: () => `${sun(600, 120)}${ko.peaks(0.16, 560)}${pine(1110, 566, 1.9, 0.6)}${ground()}${G(230, 576, house(), 1.2)}${G(500, 582, ma({ arm: [[14, -168], [42, -176], [62, -204]] }), 1)}${G(820, 582, son({ load: 'none', walk: true }), 1.12)}${grass(980, 580, 0.9)}` },
     { ko: [2, 3], en: [2, 3], sky: 'late', light: [0.5, 0.3], draw: () => `${when(0, `${ko.pass()}${pine(150, 640, 2.6, 0.95)}${pine(1080, 660, 3, 0.95)}${G(700, 296, son({ load: 'wood', walk: true }), 0.42)}${G(800, 524, tigerW({ walk: false }), 0.66, -1)}`, 1)}
-${when(1, `${ko.peaks(0.2, 620)}${G(660, 330, A(tigerF({ open: true }), { s: [1, 1.04] }), 1.75)}<path d="M-40,600 C300,570 800,590 1240,580 V715 H-40Z" fill="${K}"/>${G(160, 604, A(son({ lean: -14, hd: -10, mood: 'talk', arm: [[12, -176], [44, -200], [56, -240]], arm2: [[-14, -176], [-46, -200], [-54, -240]] }), { t: [[0, 0], [-10, 0]] }), 0.86)}${bangs('M300,150 l-44,-22 M280,230 h-50 M300,310 l-40,20', 9)}`)}${N('호랑이', 660, 40)}` },
+${when(1, `${ko.peaks(0.2, 620)}${G(660, 330, A(tigerF({ open: true }), { s: [1, 1.04] }), 1.75)}<path d="M-40,600 C300,570 800,590 1240,580 V715 H-40Z" fill="${K}"/>${G(160, 604, A(son({ lean: -14, hd: -10, mood: 'surprise', arm: [[12, -176], [44, -200], [56, -240]], arm2: [[-14, -176], [-46, -200], [-54, -240]] }), { t: [[0, 0], [-10, 0]] }), 0.86)}${bangs('M300,150 l-44,-22 M280,230 h-50 M300,310 l-40,20', 9)}`)}${N('호랑이', 660, 40)}` },
     { ko: [4, 6], en: [4, 6], sky: 'late', light: [0.4, 0.35], draw: () => `${ko.peaks(0.2, 560)}${pine(70, 566, 2, 0.6)}${pine(1140, 560, 2.2, 0.5)}${ground()}${G(330, 584, son({ bow: true, mood: 'talk' }), 1.35)}${N('나무꾼', 400, 392)}
 ${when(0, G(690, 584, tigerSit({ open: true }), 1.3), 1)}${when(1, G(690, 584, tigerSit({ hd: -14, paw: [-96, -104] }), 1.3) + `<g fill="${K}">${P('M500,190 C500,150 566,150 566,194 C566,222 540,224 540,250 H524 C524,216 548,216 548,194 C548,174 518,174 518,194Z M522,262 h20 v20 h-20Z')}</g>`)}${N('호랑이', 690, 226)}` },
     { ko: [7, 8], en: [7, 8], sky: 'late', light: [0.62, 0.35], draw: () => `${ground()}${P('M400,290 C360,200 440,110 540,130 C590,50 740,40 800,100 C880,40 1030,60 1060,150 C1150,170 1170,300 1100,360 C1110,450 980,500 900,456 C820,510 680,510 620,456 C520,490 400,430 430,356 C408,340 400,310 400,290Z', `fill="${L}" stroke="${K}" stroke-width="7"`)}<circle cx="396" cy="430" r="20" fill="${L}" stroke="${K}" stroke-width="6"/><circle cx="352" cy="462" r="12" fill="${L}" stroke="${K}" stroke-width="5"/>
 ${G(210, 584, son({ mood: 'talk', arm: [[12, -176], [44, -186], [78, -214]] }), 1.3)}${N('나무꾼', 220, 250)}
-${when(0, `<g fill="${K}">${P('M560,440 C700,424 900,428 1000,440 L980,448 H580Z')}</g>${pine(860, 440, 1.3, 0.3)}${G(600, 438, child({ arm: [[4, -62], [24, -76], [36, -94]] }), 1.35)}${bangs('M668,370 h62 M710,350 l22,20 l-22,20')}${G(990, 438, tigerW({ walk: false }), 0.62, -1)}`, 1)}
-${when(1, `<g fill="${K}">${P('M520,440 C700,424 900,428 1020,440 L1000,448 H540Z')}</g>${G(920, 438, ko.hut(), 1.25)}${G(690, 438, ma({ hd: 16, lean: 20, arm: [[14, -168], [40, -176], [26, -204]] }), 1.05)}${A(`<g fill="${K}">${P('M752,262 q-10,18 0,22 q10,-4 0,-22Z M766,308 q-10,18 0,22 q10,-4 0,-22Z')}</g>`, { t: [[0, 0], [0, 10]] })}`)}` },
+${when(0, `<g fill="${K}">${P('M560,440 C700,424 900,428 1000,440 L980,448 H580Z')}</g>${pine(860, 440, 1.3, 0.3)}${G(600, 438, ko.child({ arm: [[4, -62], [24, -76], [36, -94]] }), 1.35)}${bangs('M668,370 h62 M710,350 l22,20 l-22,20')}${G(990, 438, tigerW({ walk: false }), 0.62, -1)}`, 1)}
+${when(1, `<g fill="${K}">${P('M520,440 C700,424 900,428 1020,440 L1000,448 H540Z')}</g>${G(920, 438, ko.hut(), 1.25)}${G(690, 438, ma({ hd: 16, lean: 20, mood: 'sad', arm: [[14, -168], [40, -176], [26, -204]] }), 1.05)}${A(`<g fill="${K}">${P('M752,262 q-10,18 0,22 q10,-4 0,-22Z M766,308 q-10,18 0,22 q10,-4 0,-22Z')}</g>`, { t: [[0, 0], [0, 10]] })}`)}` },
     { ko: [9, 10], en: [9, 10], sky: 'dusk', light: [0.5, 0.4], draw: () => `${when(0, `${G(600, 350, tigerF({ cry: true }), 1.95)}${N('호랑이', 600, 30)}`, 1)}${when(1, `${moon(210, 150, 60)}${hills(0.16, 0.3)}${ground()}${G(720, 588, tigerSit({ hd: -14, tear: true, paw: [-66, -96] }), 1.6)}${N('호랑이', 700, 150)}<ellipse cx="560" cy="588" rx="96" ry="10" fill="${L}"/>${G(330, 584, son({ mood: 'sad', arm: [[12, -176], [40, -170], [64, -190]] }), 1.02)}`)}` },
     { ko: [12, 13], en: [12, 13], sky: 'night', light: [0.55, 0.4], draw: () => `${moon(980, 120, 52)}${star(700, 90)}${star(520, 140, 0.8)}${star(1120, 230, 0.8)}${hills(0.2, 0.36)}${ground()}${G(230, 576, house(), 1.25)}${G(530, 584, ko.fence({ w: 100 }), 1)}
 ${when(0, `${G(790, 584, tigerW(), 1.05)}<g stroke="${L}" stroke-width="4">${G(716, 424, berries, 0.9)}</g>`, 1)}${when(1, `${G(640, 586, berries, 1.1)}${G(780, 586, honey, 1.15)}${G(1080, 584, tigerW(), 0.62, -1)}`)}` },

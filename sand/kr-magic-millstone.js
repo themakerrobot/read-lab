@@ -1,19 +1,20 @@
 // 요술 맷돌
 // 임금님 — 작고 뚱뚱, 두툼한 턱, 넓게 퍼진 옷자락 / 신하 — 꼬챙이처럼 길고 구부정, 늘어진 두 갈래 수염
-// 도둑 — 매부리코, 눈가리개 띠와 펄럭이는 검은 두건, 가로 줄무늬 옷 / 어부 — 딱 벌어진 몸에 주먹코, 도롱이와 큰 삿갓
+// 도둑 — 매부리코, 말린 콧수염, 펄럭이는 검은 두건, 가로 줄무늬 옷 / 어부 — 딱 벌어진 몸에 주먹코, 도롱이와 큰 삿갓
 import korea from './kit-korea.js';
 import animals from './kit-animals.js';
 export default (k) => {
-  const { at, K, L, RED, A, when, N, G, P, limb, cut, granny, child, pine, hills, ground, moon, star, sack, cloud, coins } = k;
-  const q = korea(k), an = animals(k);
-  // 얼굴 옆모습·머리 크기·덧그림을 인물마다 바꿈
-  const F0 = 'M-21,-3 C-22,-21 -7,-26 5,-24 C17,-22 21,-13 20,-6 L25,2 C26,5 22,6 20,6 C22,9 19,10 20,12 C20,18 13,21 4,21 C-12,21 -21,11 -21,-3Z';
-  const look = (svg, { face = F0, on = '', head = 1, x = 1, y = 1, over = '' }) => `<g transform="scale(${x},${y})">${svg.replaceAll(`<path d="${F0}" />`, P(face) + on).replaceAll('translate(2,-222) scale(1.2)', `translate(2,${-222 - (head - 1) * 22}) scale(${1.2 * head})`)}${over}</g>`;
-  const king = (o = {}) => look(q.king({ fat: 1.4, beard: 'short', wide: 40, ...o, extra: '' }), { face: 'M-24,0 C-25,-22 -8,-27 5,-24 C16,-22 20,-14 19,-8 L27,-2 C29,3 24,6 20,6 C25,10 24,20 18,26 C8,34 -14,32 -21,20 C-25,12 -24,8 -24,0Z', head: 1.12, x: 1, y: 0.9 });
-  const aide = (o = {}) => look(q.sato({ beard: '', badge: false, lean: 10, ...o, extra: `<g fill="${L}"><circle cx="-14" cy="-150" r="4"/><circle cx="8" cy="-140" r="4"/><circle cx="-8" cy="-124" r="4"/><circle cx="18" cy="-118" r="4"/></g>` }), { face: 'M-18,-8 C-19,-28 -6,-34 4,-32 C15,-30 18,-20 17,-10 L26,4 C27,8 22,9 19,9 C21,12 18,14 19,18 C21,28 14,34 6,32 C-8,30 -18,14 -18,-8Z', x: 0.8, y: 1.08, on: P('M10,12 C4,20 4,34 -2,42 C12,40 18,26 18,14Z M16,12 C24,18 24,30 30,38 C18,36 12,24 12,14Z', `stroke="${L}" stroke-width="1.6"`) });
+  const { at, K, L, RED, A, when, N, G, P, limb, cut, pen, skin, pine, hills, ground, moon, star, sack, cloud, coins } = k;
+  const q = korea(k, { view: 'front' }), an = animals(k), { child, granny } = q;
+  // 얼굴 모양은 옵션으로 정하고, 몸 비율만 여기서 바꿈
+  const look = (svg, x = 1, y = 1) => `<g transform="scale(${x},${y})">${svg}</g>`;
+  const goatee = P('M0,22 C6,26 12,25 17,21 C21,35 16,46 9,53 C2,46 -3,34 0,22Z', `fill="${K}"`);
+  const king = (o = {}) => look(q.king({ fat: 1.4, beard: '', stache: 'short', onFace: goatee, wide: 40, face: 'wide', brow: 'thick', head: 1.08, ...o, extra: '' }), 1, 0.9);
+  const aide = (o = {}) => look(q.sato({ beard: '', badge: false, lean: 10, face: 'egg', stache: 'M7,9 C1,7 -5,16 -7,32 M9,9 C15,7 21,16 23,32', ...o, extra: `<g fill="${L}"><circle cx="-14" cy="-150" r="4"/><circle cx="8" cy="-140" r="4"/><circle cx="-8" cy="-124" r="4"/><circle cx="18" cy="-118" r="4"/></g>` }), 0.8, 1.08);
   const TX = 0.88, TY = 1.02;
-  const thief = (o = {}) => look(q.folk({ hat: '', beard: '', ...o, extra: cut('M-32,-178 Q0,-166 32,-178 M-36,-158 Q0,-146 36,-158 M-37,-138 Q0,-126 37,-138 M-37,-118 Q0,-106 37,-118', 6) }), { face: 'M-20,-4 C-21,-22 -7,-27 5,-25 C14,-23 18,-16 18,-10 C27,-11 34,0 29,12 C26,7 22,6 19,7 C21,10 19,11 20,13 C28,16 27,24 20,25 C10,26 -20,16 -20,-4Z', head: 1.15, x: TX, y: TY, on: P('M-22,-8 C-30,-30 -10,-40 6,-34 C20,-30 22,-20 19,-14Z M-20,-14 C-36,-14 -40,-4 -52,-6 C-46,2 -44,8 -48,16 C-36,12 -26,4 -18,0Z') + cut('M-22,-12 L20,-14 M-20,3 L18,3', 4) });
-  const fisher = (o = {}) => look(q.boatman({ beard: 'short', ...o, extra: `<g fill="none" stroke="${L}" stroke-width="3">${P('M-30,-186 L-40,-150 M-14,-190 L-20,-146 M4,-188 V-144 M20,-186 L26,-148 M-36,-142 L-42,-104 M-16,-138 L-18,-102 M6,-138 V-102 M26,-140 L32,-104')}</g>` }), { face: 'M-21,-3 C-22,-21 -7,-26 5,-24 C16,-22 20,-15 20,-8 C30,-12 38,-2 32,5 C28,9 23,8 20,7 C22,9 19,10 20,12 C20,18 13,21 4,21 C-12,21 -21,11 -21,-3Z', head: 1.1, x: 1.24, y: 0.92 });
+  const scarf = P('M-20,-14 C-36,-18 -42,-7 -55,-10 C-48,-1 -46,7 -51,16 C-38,13 -28,5 -20,0Z M-24,-5 C-29,-28 -13,-38 4,-38 C22,-38 33,-27 29,-5 C17,-14 -11,-14 -24,-5Z', `fill="${K}" stroke="${L}" stroke-width="1.6"`) + cut('M-22,-13 Q3,-24 27,-13', 2.6);
+  const thief = (o = {}) => look(q.folk({ hat: '', beard: '', face: 'hollow', nose: 'hook', stache: 'curl', head: 1.12, onHead: scarf, ...o, extra: cut('M-32,-178 Q0,-166 32,-178 M-36,-158 Q0,-146 36,-158 M-37,-138 Q0,-126 37,-138 M-37,-118 Q0,-106 37,-118', 6) }), TX, TY);
+  const fisher = (o = {}) => look(q.boatman({ beard: '', onFace: goatee, face: 'wide', nose: 'big', brow: 'thick', ...o, extra: `<g fill="none" stroke="${L}" stroke-width="3">${P('M-30,-186 L-40,-150 M-14,-190 L-20,-146 M4,-188 V-144 M20,-186 L26,-148 M-36,-142 L-42,-104 M-16,-138 L-18,-102 M6,-138 V-102 M26,-140 L32,-104')}</g>` }), 1.24, 0.92);
   const floor = ground('M-40,576 H1240 V715 H-40Z');
     const stone = q.millstone({ turn: false });
   // 도는 맷돌: 손잡이는 사람 쪽(왼쪽), 위에 도는 자국
@@ -34,7 +35,7 @@ export default (k) => {
   const night = (x) => `${moon(x, 130, 56)}${star(560, 80)}${star(760, 130, 0.8)}${star(300, 100, 0.9)}`;
   return [
     { ko: [0, 1], en: [0, 1], sky: 'day', light: [0.5, 0.3], draw: () => at.step ? `${ground('M-40,630 H1240 V715 H-40Z')}${G(600, 640, stone, 2.3, -1)}${G(600, 640, spin, 2.3)}<g fill="none" stroke="${K}" stroke-width="7" stroke-dasharray="3 16">${P('M470,420 Q360,470 290,450 M500,360 Q450,330 420,280 M600,350 V250 M700,360 Q750,330 780,280 M730,420 Q840,470 910,450')}</g>${wish(180, 410, 108, G(0, 42, q.meal({ big: true }), 0.95))}${wish(350, 180, 104, G(0, 32, q.cloth({ red: true }), 1.05))}${wish(600, 140, 104, G(0, 40, q.riceSack(), 0.9))}${wish(850, 180, 104, G(0, 56, q.coinString(), 0.95))}${wish(1020, 410, 108, G(0, 40, q.flowerShoes(), 1.15))}` : `<circle cx="960" cy="120" r="56" fill="#fff"/>${hills(0.12, 0.22)}<g opacity=".8">${G(330, 578, q.palace(), 1.05)}</g>${ground()}${G(960, 584, q.rock({ w: 0.9 }), 0.62)}${mill(960, 498, 1.35)}${G(740, 582, king({ arm: [[12, -176], [50, -176], [92, -186]] }), 1.2)}${N('임금님', 745, 236)}` },
-    { ko: [2, 3, 5], en: [3, 4, 5], sky: 'day', light: [0.65, 0.4], draw: () => `${when(1, `${G(900, 690, heap(400, 250))}${G(500, 660, stone, 3.3, -1)}${G(500, 660, spin, 3.3)}${G(700, 440, `<g transform="scale(2.4)">${grains(4, -2, 90)}</g>`)}<g fill="${K}" stroke="${L}" stroke-width="5">${P('M-60,90 C80,70 200,110 300,190 L262,330 C160,300 60,290 -60,320Z M270,220 L340,230 L336,290 L262,286Z')}<circle cx="336" cy="262" r="44"/></g>${cut('M322,240 h44 M320,262 h50 M322,284 h42 M250,200 L214,300', 5)}${N('임금님', 160, 40)}`, 2)}
+    { ko: [2, 3, 5], en: [3, 4, 5], sky: 'day', light: [0.65, 0.4], draw: () => `${when(1, `${G(900, 690, heap(400, 250))}${G(500, 660, stone, 3.3, -1)}${G(500, 660, spin, 3.3)}${G(700, 440, `<g transform="scale(2.4)">${grains(4, -2, 90)}</g>`)}<g fill="${K}" stroke="${L}" stroke-width="5">${P('M-60,90 C80,70 200,110 300,190 L262,330 C160,300 60,290 -60,320Z')}</g>${P('M276,222 L326,230 L322,290 L264,286Z', skin(7))}${P('M306,226 C326,206 372,212 380,240 C388,264 380,300 352,306 C322,310 300,296 298,270 C296,252 298,236 306,226Z', skin(7))}${pen('M344,240 h36 M342,262 h42 M344,284 h34', 5)}${cut('M250,200 L214,300', 5)}${N('임금님', 160, 40)}`, 2)}
 ${when(0, `${hall(300)}${floor}${P('M560,540 H810 V580 H560Z', `fill="${K}"`)}${cut('M568,552 H802', 3)}${mill(690, 540, 1.45, true)}${G(470, 580, king({ hd: 4, arm: grip(470, 580, 1.35, 1, 690, 540, 1.45, 1, 0.9) }), 1.35)}${N('임금님', 476, 200)}`, 1)}
 ${when(2, `${hall(300)}${floor}${P('M560,540 H810 V580 H560Z', `fill="${K}"`)}${cut('M568,552 H802', 3)}${G(930, 580, heap(210, 210))}${mill(690, 540, 1.45)}${G(430, 580, king({ hd: -6, arm: [[12, -176], [50, -190], [90, -214]] }), 1.35)}${N('임금님', 436, 200)}`)}` },
     { ko: [6, 7], en: [6, 7], sky: 'day', light: [0.5, 0.3], draw: () => `${hills(0.12, 0.24)}<g opacity=".5">${G(210, 578, q.gate({ wall: true }), 1.2)}</g>${ground()}${[0, 1].map((i) => G(470 + i * 150, 580, q.riceSack(), 0.9)).join('')}${G(545, 526, q.riceSack(), 0.9)}

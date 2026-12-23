@@ -10,6 +10,7 @@
 //   생김새 바꾸기: hair short|page(단발)|curly|bun(쪽)|long|braid|braids|none, beard short|full|long, white 흰 머리·수염, old 주름, nose hook|big, head 머리 크기(1.2)
 //     hat hood|scarf|cap|straw|felt|crown|coronet|tiara|witch|dwarf|chap|rain|night(잠모자)|kettle|helm|greek|laurel|fillet(머리띠)|halo|none, hatC 색(RED 등)
 //     fit tunic|vest|doublet|armor|coat|chiton(짧은 옷) / dress|gown|robe|rag|peplos(긴 자락), cape true|'short'|'fur', capeC 색, apron, shawl, feet boot|bare|shoe
+//     얼굴·손·맨팔·맨다리는 밝은 면에 짙은 선. 얼굴 옵션(view:'front', face, eyes, brow, mouth, stache, ear, blush, freckle, onFace, onHead, behind … kit.js 의 head 참고)도 됨. mood 는 -1 말고 'happy'·'sad' 같은 이름도 됨
 //   person 옵션만으로 새 사람을 만듦    kid 아이 바탕(girl, hood, 위 옵션)
 //   manW 남자    womanW 여자(긴 머리)    farmer 농부(밀짚모자)    woman 아주머니(두건·앞치마)
 //   oldWoman 할머니(흰 쪽머리·숄·지팡이)    oldMan 할아버지(긴 흰 수염·지팡이)
@@ -40,10 +41,9 @@
 //   broom 빗자루    staff 지팡이(len: 손 높이)    cane 굽은 지팡이(len)    crook 양치기 지팡이(len)    wand 별 지팡이(red)    trident 삼지창    bolt 번개
 //   torch 횃불    flute 피리(왼쪽 끝이 입: arm [44,-208])    keyBig 열쇠    lantern 등불(stand:true 면 바닥이 원점)    wBasket 바구니(기본은 바닥이 원점, 들 때 stand:false. full cloth|apple|bread|flower|'')
 export default (k) => {
-  const { K, L, RED, A, G, P, limb, cut, eye } = k;
+  const { K, L, RED, A, G, P, limb, cut, FACE, skin, lit, fist, feat, head: headDraw } = k;
   const g = (s) => `<g fill="${K}">${s}</g>`;
   const dot = (x, y, r, c = K) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
-  const FACE = 'M-21,-3 C-22,-21 -7,-26 5,-24 C17,-22 21,-13 20,-6 L25,2 C26,5 22,6 20,6 C22,9 19,10 20,12 C20,18 13,21 4,21 C-12,21 -21,11 -21,-3Z';
   const inked = (c, w = 3) => `fill="${c}" stroke="${K}" stroke-width="${w}"`;
 
   /* ---------- 머리 ---------- */
@@ -86,18 +86,16 @@ export default (k) => {
     none: () => '',
   };
   // 옆얼굴 하나: FACE 좌표(머리 가운데가 원점)
-  const face = ({ hair = 'short', hat = 'none', hatC, beard = 'none', white = false, nose, sleep = false, open = false, mood = 0, old = false }) => {
-    const hid = hat === 'helm' || hat === 'greek';
+  const face = (o) => {
+    const { hair = 'short', hat = 'none', hatC, beard = 'none', white = false, nose, sleep = false, open = false, mood = 0, old = false, view, behind = '', onHead = '' } = o;
+    const hid = hat === 'helm' || hat === 'greek', f = view === 'front';
     let hr = (HAIR[hid ? 'none' : hair] || HAIR.none)();
     if (white && !hid && hair !== 'none') hr = `<g fill="${L}" stroke="${K}" stroke-width="3">${hr.replaceAll(`fill="${K}"`, '').replaceAll(`stroke="${L}"`, `stroke="${K}"`)}</g>`;
-    const h = P(FACE)
-      + (nose === 'hook' ? P('M18,-12 C32,-12 44,2 38,18 C34,8 26,6 18,8Z M8,12 C18,14 32,16 34,26 C20,30 6,26 0,20Z') : nose === 'big' ? `<ellipse cx="25" cy="2" rx="10" ry="7.500"/>` : '')
-      + hr
-      + (hid ? '' : sleep ? cut('M5,-4 q5,5 10,0', 2.6) : eye(10, -4))
-      + (hid || beard === 'long' || beard === 'full' ? '' : open ? `<ellipse cx="15" cy="12" rx="4.500" ry="4.500" fill="${L}"/>` : cut(mood < 0 ? 'M12,15 q3,-5 8,-3' : nose === 'hook' ? 'M10,14 q6,2 12,-3' : 'M12,11 q5,2 8,-3', 2.2))
-      + (mood < 0 && !hid ? cut('M4,-9 L13,-13', 2.2) : old ? cut('M3,-12 q7,-5 12,0 M1,3 l6,3', 2) : '');
-    const b = beard === 'none' ? '' : (BEARD[beard] || BEARD.short)(white ? inked(L, 3.5) : `stroke="${L}" stroke-width="2.200"`) + (white ? P('M9,9 q10,-6 16,1 q-8,5 -16,-1Z', `fill="${L}"`) + (beard === 'long' ? P('M4,24 C6,40 8,50 13,60 M14,22 C18,36 17,46 16,54', `fill="none" stroke="${K}" stroke-width="2.200"`) : '') : '');
-    return h + b + (HAT[hat] || HAT.none)(hatC);
+    const m = typeof mood === 'string' ? mood : mood < 0 ? 'angry' : 'smile', full = beard === 'long' || beard === 'full';
+    // 앞얼굴의 머리카락은 kit.js 것을 쓰고, 땋은 머리·긴 머리만 얼굴 뒤로 보냄
+    const h = hid ? lit(P(FACE)) : headDraw({ ...o, mood: sleep ? 'sleep' : m, ...(open ? { mouth: 'oh' } : full && !o.mouth && m === 'smile' ? { mouth: '' } : {}), hair: f && hair !== 'none' ? (['short', 'curly'].includes(hair) ? 'up' : 'plain') : 'none', hairD: null, hairC: white ? 'white' : 'dark', ear: o.ear ?? false, brow: o.brow || (old && m === 'smile' ? 'thick' : undefined), behind: '', onHead: '', onFace: `${f ? '' : hr}${o.onFace || ''}` }, { back: f && ['long', 'braid', 'braids', 'page', 'bun'].includes(hair) ? hr : '' });
+    const b = beard === 'none' ? '' : (BEARD[beard] || BEARD.short)(white ? inked(L, 2.8) : `stroke="${L}" stroke-width="2.200"`) + (full ? P('M12,16 q4,3 8,-1', `fill="none" stroke="${white ? K : L}" stroke-width="2.4"`) : '') + (white ? (beard === 'long' ? P('M4,28 C6,40 8,50 13,60 M14,26 C18,36 17,46 16,54', `fill="none" stroke="${K}" stroke-width="2.200"`) : '') : '');
+    return `${behind}${h}${b}${(HAT[hat] || HAT.none)(hatC)}${onHead}`;
   };
 
   // 누울 때: 바닥으로 처지는 머리·두건을 짧게
@@ -113,23 +111,25 @@ export default (k) => {
     if (n[1] < -0.15 || (Math.abs(n[1]) <= 0.15 && n[0] > 0)) n = [-n[0], -n[1]];
     return [sh, [sh[0] + dx / 2 + n[0] * h, sh[1] + dy / 2 + n[1] * h].map((v) => +v.toFixed(1)), a];
   };
-  const reach = (a, sh, len, w, item, s = 1, r = 0, puff = 0) => {
+  // 맨팔·맨다리: 짙은 테두리 안을 밝게
+  const bareLimb = (p, w) => limb(p, w + 2.8) + limb(p, w - 2.8).replaceAll(K, L);
+  const reach = (a, sh, len, w, item, s = 1, r = 0, puff = 0, naked = false) => {
     if (!a) return '';
     const p = bend(a, sh, len), [x, y] = p.at(-1);
-    return `${item ? G(x, y, item, s, 1, r) : ''}${limb(p, w)}${dot(x, y, w * 0.56)}${puff ? dot(sh[0], sh[1] + 2, puff) + cut(`M${sh[0] - puff},${sh[1] + 9} q${puff},8 ${puff * 2},-2`, 2.2) : ''}`;
+    return `${item ? G(x, y, item, s, 1, r) : ''}${naked ? bareLimb(p, w - 3) : limb(p, w)}${fist(x, y, w * 0.56, w < 12 ? 2.4 : 3)}${puff ? dot(sh[0], sh[1] + 2, puff) + cut(`M${sh[0] - puff},${sh[1] + 9} q${puff},8 ${puff * 2},-2`, 2.2) : ''}`;
   };
 
   /* ---------- 어른 ---------- */
   const boot = (x, y = 0) => P(`M${x - 12},${y - 34} H${x + 11} L${x + 10},${y - 11} L${x + 24},${y - 8} q7,8 0,8 H${x - 12}Z`) + cut(`M${x - 12},${y - 33} H${x + 11}`, 2.6);
-  const bare = (x, y = 0) => P(`M${x - 9},${y - 34} H${x + 8} L${x + 9},${y - 10} L${x + 22},${y - 7} q5,7 0,7 H${x - 11}Z`) + cut(`M${x - 9},${y - 12} L${x + 9},${y - 20} M${x - 8},${y - 24} L${x + 8},${y - 30}`, 2.2);
+  const bare = (x, y = 0) => P(`M${x - 8},${y - 34} H${x + 8} L${x + 9},${y - 10} L${x + 22},${y - 7} q5,7 0,6 H${x - 10}Z`, skin(2.8)) + P(`M${x - 9},${y - 12} L${x + 9},${y - 20} M${x - 8},${y - 24} L${x + 8},${y - 30}`, `fill="none" stroke="${K}" stroke-width="2.6"`);
   const foot = { boot, bare, shoe: (x, y = 0) => P(`M${x - 9},${y - 34} H${x + 9} L${x + 9},${y - 10} L${x + 23},${y - 7} q6,7 0,7 H${x - 11}Z`) + cut(`M${x - 10},${y - 10} H${x + 10}`, 2.2) };
   // 바지 다리: 서기·걷기·앉기·무릎 꿇기·바닥 앉기
   const legs = ({ pose, walk, seat, feet }) => {
-    const f = foot[feet] || boot, W = feet === 'bare' ? 17 : 21;
-    if (pose === 'sit') { const y = -seat - 14, dn = Math.max(y + 14, -50) === y + 14 ? 0 : y + 64; return limb([[0, y], [36, y + 6]], 26) + limb([[36, y + 6], [28, dn - 16]], W) + f(27, dn) + limb([[0, y], [52, y]], 28) + limb([[53, y + 2], [54, dn - 16]], W) + f(54, dn); }
-    if (pose === 'kneel') return limb([[-4, -52], [-14, -12]], 28) + limb([[-14, -11], [-58, -9]], 19) + limb([[4, -52], [42, -54]], 27) + limb([[43, -52], [42, -16]], W) + f(42);
-    if (pose === 'floor') return limb([[0, -18], [34, -58]], 25) + limb([[34, -58], [58, -16]], W) + f(60) + limb([[0, -16], [60, -14]], 26) + limb([[60, -12], [92, -10]], W);
-    const one = (x, r) => { const d = P(`M${x - 15},-108 H${x + 14} L${x + W / 2 - 1},-24 H${x - W / 2 - 1}Z`) + f(x); return walk ? A(d, { o: [x * 0.3, -104], r }) : d; };
+    const f = foot[feet] || boot, nk = feet === 'bare', W = nk ? 17 : 21, shin = (p, w) => (nk ? bareLimb(p, w - 1) : limb(p, w));
+    if (pose === 'sit') { const y = -seat - 14, dn = Math.max(y + 14, -50) === y + 14 ? 0 : y + 64; return limb([[0, y], [36, y + 6]], 26) + shin([[36, y + 6], [28, dn - 16]], W) + f(27, dn) + limb([[0, y], [52, y]], 28) + shin([[53, y + 2], [54, dn - 16]], W) + f(54, dn); }
+    if (pose === 'kneel') return limb([[-4, -52], [-14, -12]], 28) + shin([[-14, -11], [-58, -9]], 19) + limb([[4, -52], [42, -54]], 27) + shin([[43, -52], [42, -16]], W) + f(42);
+    if (pose === 'floor') return limb([[0, -18], [34, -58]], 25) + shin([[34, -58], [58, -16]], W) + f(60) + limb([[0, -16], [60, -14]], 26) + shin([[60, -12], [92, -10]], W);
+    const one = (x, r) => { const d = (nk ? P(`M${x - 10},-108 H${x + 10} L${x + 8},-26 H${x - 8}Z`, skin(2.8)) : P(`M${x - 15},-108 H${x + 14} L${x + W / 2 - 1},-24 H${x - W / 2 - 1}Z`)) + f(x); return walk ? A(d, { o: [x * 0.3, -104], r }) : d; };
     return one(-15, [-20, 17]) + one(15, [17, -20]);
   };
   // 긴 치마·겉옷 자락: kind 별로 자세마다 다른 윤곽
@@ -177,8 +177,8 @@ export default (k) => {
     const clasp = cape ? cut('M-22,-182 C-10,-170 12,-172 20,-184', cape === 'fur' ? 7 : 3) : '';
     const apr = apron && !bust ? (pose === 'stand' ? P('M-4,-136 C-10,-96 -14,-60 -12,-30 L42,-30 C42,-66 32,-106 21,-136Z', `fill="${L}" stroke="${K}" stroke-width="3"`) + P('M6,-122 C4,-96 4,-66 6,-42 M17,-122 C24,-96 28,-66 29,-42', `fill="none" stroke="${K}" stroke-width="2.400"`) : cut('M-20,-138 H22', 4)) : '';
     const shw = shawl ? P('M-6,-200 C-34,-190 -44,-160 -46,-134 C-44,-124 -36,-126 -34,-132 C-32,-122 -24,-122 -20,-130 C-18,-120 -8,-120 -4,-128 C0,-118 10,-120 12,-128 C16,-120 26,-122 28,-132 C32,-160 28,-188 14,-198Z') + cut('M-45,-142 C-24,-136 6,-134 30,-140 M14,-194 C4,-182 0,-164 0,-140 M-10,-190 C-22,-178 -28,-162 -30,-144', 2.6) : '';
-    const armS = reach(arm, sh, slim ? 80 : 88, w, hold, hs, hr, fit === 'gown' ? 12 : fit === 'doublet' ? 14 : 0), under = o.beard === 'long' || (o.white && o.beard === 'full');
-    const up = `${capeS}${wings}${reach(arm2, sb, slim ? 80 : 88, w, hold2, hs2, hr2, fit === 'gown' ? 12 : 0)}${TOP[slim ? 'slim' : 'man']()}${flap}${mid}${apr}${clasp}${P('M-8,-206 h18 v18 h-18Z')}${fit === 'armor' ? dot(-22, -180, 14) + dot(20, -180, 14) + cut('M-34,-174 q12,8 24,0 M8,-174 q12,8 24,0', 2.4) : ''}${shw}${under ? armS : ''}
+    const armS = reach(arm, sh, slim ? 80 : 88, w, hold, hs, hr, fit === 'gown' ? 12 : fit === 'doublet' ? 14 : 0, fit === 'chiton' || fit === 'peplos'), under = o.beard === 'long' || (o.white && o.beard === 'full');
+    const up = `${capeS}${wings}${lit(P('M-8,-206 h18 v18 h-18Z'))}${reach(arm2, sb, slim ? 80 : 88, w, hold2, hs2, hr2, fit === 'gown' ? 12 : 0, fit === 'chiton' || fit === 'peplos')}${TOP[slim ? 'slim' : 'man']()}${flap}${mid}${apr}${clasp}${fit === 'armor' ? dot(-22, -180, 14) + dot(20, -180, 14) + cut('M-34,-174 q12,8 24,0 M8,-174 q12,8 24,0', 2.4) : ''}${shw}${under ? armS : ''}
 <g transform="translate(2,-222) scale(${head}) rotate(${hd - lean * 0.5})">${face(lie ? { ...o, ...flat(o) } : o)}</g>${under ? '' : armS}`;
     if (bust) return `<g fill="${K}" transform="translate(0,${slim ? 138 : 106})">${up}</g>`;
     const all = `<g fill="${K}">${low}<g transform="translate(0,${dy}) rotate(${lean},0,-100)">${up}</g></g>`;
@@ -206,7 +206,7 @@ export default (k) => {
     const body = f ? P('M-6,-72 C-18,-64 -18,-52 -14,-44 L15,-44 C19,-54 16,-66 8,-72Z') + cut('M-15,-45 H16', 2.6) + (apron && pose === 'stand' ? P('M-2,-43 C-6,-32 -7,-24 -6,-16 L25,-16 C24,-26 20,-36 14,-43Z', inked(L, 2.4)) : '')
       : P(pose === 'stand' ? 'M-12,-72 C-22,-60 -24,-42 -27,-26 L27,-26 C24,-44 20,-64 10,-72Z' : 'M-12,-72 C-22,-60 -22,-42 -20,-28 L20,-28 C22,-44 20,-64 10,-72Z') + cut('M-22,-43 H22', 2.8) + cut('M3,-70 L1,-56', 2.2);
     const cp = hood ? P(`M8,-76 C-16,-80 -28,-62 -36,-34 C-40,-22 -44,-16 -46,-12 L-14,-14 L4,-46 L18,-52Z`, `fill="${hoodC || RED}"`) + cut('M-2,-72 C-10,-56 -18,-34 -24,-16', 2) : '';
-    const up = `${reach(arm2, [-6, -62], 38, 10.5, hold2, hs2, hr2)}${body}${P('M-5,-78 h11 v10 h-11Z')}${cp}<g transform="translate(0,-90) rotate(${hd - lean * 0.5})">${face({ hair: f ? 'braids' : 'short', ...o, ...(lie ? flat({ hair: f ? 'braids' : 'short', ...o }) : {}), ...(hood ? { hat: 'hood', hatC: hoodC || RED, hair: 'none' } : {}) })}</g>${reach(arm, [4, -62], 38, 10.5, hold, hs, hr)}`;
+    const up = `${reach(arm2, [-6, -62], 38, 10.5, hold2, hs2, hr2)}${lit(P('M-5,-78 h11 v10 h-11Z'), 2.4)}${body}${cp}<g transform="translate(0,-90) rotate(${hd - lean * 0.5})">${face({ hair: f ? 'braids' : 'short', blush: true, ...o, ...(lie ? flat({ hair: f ? 'braids' : 'short', ...o }) : {}), ...(hood ? { hat: 'hood', hatC: hoodC || RED, hair: 'none' } : {}) })}</g>${reach(arm, [4, -62], 38, 10.5, hold, hs, hr)}`;
     const all = `<g fill="${K}">${low}<g transform="translate(0,${dy}) rotate(${lean},0,-42)">${up}</g></g>`;
     return lie ? `<g transform="translate(58,-28) rotate(-90)">${all}</g>` : all;
   };
@@ -260,7 +260,7 @@ export default (k) => {
   const bed = ({ canopy = false, who = '', dx = -8 } = {}) => g((canopy ? P('M-170,-250 H170 V-232 H-170Z M-166,-240 h12 V0 h-12Z M154,-240 h12 V0 h-12Z M-176,-262 H176 V-248 H-176Z') + P('M-154,-234 C-116,-180 -150,-120 -154,-70Z M154,-234 C116,-180 150,-120 154,-70Z') + cut('M-150,-226 C-132,-180 -146,-130 -152,-96 M150,-226 C132,-180 146,-130 152,-96', 2.6) : '')
     + P('M-160,-122 C-154,-140 -138,-140 -132,-122 V0 H-160Z M136,-84 C142,-96 154,-96 160,-84 V0 H136Z') + P('M-140,-60 H144 V-24 H-140Z') + P('M-128,-56 C-136,-84 -120,-92 -96,-88 C-70,-92 -56,-82 -62,-58Z', inked(L, 4)) + (who ? G(dx, -56, who, 0.88) : '')
     + P(who ? 'M-26,-58 C-34,-116 -4,-132 30,-128 C58,-126 74,-152 98,-150 C118,-148 126,-112 142,-90 V-22 H-32 C-38,-34 -34,-46 -26,-58Z' : 'M-40,-58 C-44,-76 -20,-78 10,-78 C70,-78 130,-80 142,-72 V-22 H-44 C-48,-36 -46,-46 -40,-58Z') + cut(who ? 'M-26,-58 C-34,-116 -4,-132 30,-128 M8,-116 C14,-86 8,-50 10,-26 M52,-114 C60,-86 54,-50 56,-26 M98,-136 C108,-90 100,-50 102,-26 M-28,-74 C30,-84 90,-80 140,-70' : 'M-40,-60 C-36,-50 -40,-36 -44,-24 M4,-72 V-26 M50,-72 V-26 M96,-72 V-26 M-42,-48 H140', 2.8));
-  const cradle = ({ baby = true } = {}) => A(g(P('M-60,-14 C-40,8 40,8 60,-14', `fill="none" stroke="${K}" stroke-width="9"`) + (baby ? `<g transform="translate(-26,-62) rotate(-70) scale(.72)">${P(FACE)}${cut('M5,-4 q5,5 10,0', 3)}</g>` : '') + P('M-60,-58 H56 L46,-10 H-50Z M-62,-60 C-74,-104 -38,-112 -24,-98 L-44,-56Z') + cut('M-54,-46 H50 M-40,-90 L-52,-62', 3)), { r: [-4, 4] });
+  const cradle = ({ baby = true } = {}) => A(g(P('M-60,-14 C-40,8 40,8 60,-14', `fill="none" stroke="${K}" stroke-width="9"`) + (baby ? `<g transform="translate(-26,-62) rotate(-70) scale(.72)">${headDraw({ mood: 'sleep', hair: 'none', blush: true, ear: false })}</g>` : '') + P('M-60,-58 H56 L46,-10 H-50Z M-62,-60 C-74,-104 -38,-112 -24,-98 L-44,-56Z') + cut('M-54,-46 H50 M-40,-90 L-52,-62', 3)), { r: [-4, 4] });
   const wardrobe = ({ open = false } = {}) => g(P('M-72,-232 C-40,-256 40,-256 72,-232 V-10 H-72Z M-80,-236 H80 V-222 H-80Z M-66,-12 h16 V0 h-16Z M50,-12 h16 V0 h-16Z') + (open ? P('M-54,-210 H54 V-24 H-54Z', `fill="${L}"`) + P('M-50,-200 H50 V-194 H-50Z M-36,-196 L-50,-176 L-46,-90 H-20 L-18,-176Z M4,-196 L-8,-176 L-14,-76 H22 L16,-176Z M34,-196 L24,-180 V-110 H48 V-180Z') + P('M-54,-212 L-104,-222 V-14 L-54,-22Z M54,-212 L104,-222 V-14 L54,-22Z') + cut('M-62,-196 L-94,-202 V-36 L-62,-40Z M62,-196 L94,-202 V-36 L62,-40Z', 3) : cut('M0,-218 V-16 M-58,-206 H-12 V-124 H-58Z M12,-206 H58 V-124 H12Z M-58,-108 H-12 V-26 H-58Z M12,-108 H58 V-26 H12Z', 3) + dot(-7, -116, 4, L) + dot(7, -116, 4, L)));
   const mirror = ({ who = '', wall = false } = {}) => g((wall ? '' : limb([[0, -40], [-40, 0]], 10) + limb([[0, -40], [40, 0]], 10) + P('M-8,-60 h16 V-24 h-16Z')) + G(0, wall ? 45 : 0, `<ellipse cx="0" cy="-138" rx="56" ry="88"/>` + P('M-26,-216 C-16,-244 16,-244 26,-216Z') + dot(0, -240, 9) + `<ellipse cx="0" cy="-138" rx="43" ry="74" fill="${L}"/>` + (who ? G(0, -80, who, 0.72) : P('M-20,-150 L4,-186 M-14,-128 L18,-172', `stroke="${K}" stroke-width="3.500" opacity=".5"`))));
   const fireplace = ({ fire = true, potOn = false } = {}) => g(P('M-110,-150 H110 V0 H-110Z M-124,-164 H124 V-148 H-124Z M-84,-164 L-62,-320 H62 L84,-164Z') + cut('M-108,-146 H108', 3) + cut('M-100,-116 h26 M-104,-84 h28 M-100,-52 h26 M-104,-22 h28 M100,-116 h-26 M104,-84 h-28 M100,-52 h-26 M104,-22 h-28 M-40,-200 h34 M8,-232 h30 M-34,-264 h28', 2.6) + P('M-64,0 V-76 C-64,-124 64,-124 64,-76 V0Z', `fill="${L}"`) + (fire ? A(P(potOn ? 'M-26,-10 C-32,-24 -18,-28 -16,-40 C-6,-32 -2,-28 2,-42 C14,-34 28,-28 26,-10Z' : 'M-32,-8 C-44,-36 -22,-44 -22,-66 C-8,-54 -8,-40 0,-34 C2,-56 14,-62 10,-84 C34,-62 44,-34 32,-8Z', `fill="${RED}"`), { o: [0, -8], s: [[1, 0.94], [1, 1.06]] }) : '') + limb([[-40, -5], [36, -13]], 9) + limb([[-34, -13], [42, -5]], 9) + (potOn ? limb([[0, -106], [0, -90]], 5) + G(0, -44, pot({ legs: false }), 0.6) : ''));
@@ -334,7 +334,7 @@ export default (k) => {
   const fairy = (o = {}) => fig({ fit: 'gown', hair: 'bun', hat: 'tiara', wings: fairyWing, arm: [58, -172], hold: wand() }, o);
   const angelWing = A(P('M-2,-186 C-22,-222 -50,-268 -92,-282 C-124,-290 -146,-268 -148,-238 C-150,-206 -146,-178 -142,-146 C-134,-128 -124,-140 -122,-154 C-120,-132 -106,-120 -100,-146 C-96,-124 -82,-118 -78,-144 C-72,-126 -58,-124 -56,-146 C-48,-132 -36,-134 -34,-150 C-26,-142 -12,-146 -4,-156Z') + cut('M-132,-222 q10,14 20,0 q10,14 20,0 q10,14 20,0 q10,14 18,0 M-120,-248 q10,13 20,0 q10,13 20,0 q8,12 16,2 M-122,-196 V-158 M-100,-196 V-152 M-78,-196 V-150 M-56,-196 V-152 M-36,-190 V-156 M-130,-198 q-4,20 -4,38', 3), { o: [-6, -170], r: [-6, 5] });
   const angel = as({ fit: 'peplos', hair: 'curly', hat: 'halo', wings: angelWing, arm: [52, -164] });
-  const mermaid = ({ swim = false, arm = [58, -164], arm2 = [-44, -128], hd = 0, hair = 'long', hat = 'none', hold, sleep, open, mood } = {}) => { const s = `<g fill="${K}">${A(P('M-19,-142 C-34,-110 -34,-80 -10,-52 C8,-32 0,-16 -40,-14 C-66,-12 -84,-24 -92,-40 L-104,-30 C-92,0 -50,8 -20,4 C30,0 58,-34 42,-76 C34,-100 30,-120 21,-142Z') + P('M-90,-34 C-112,-34 -132,-52 -134,-82 C-116,-74 -106,-72 -98,-62 C-98,-78 -88,-92 -70,-98 C-68,-70 -74,-46 -90,-34Z') + cut('M-20,-112 q9,9 18,0 q9,9 18,0 M-22,-92 q10,9 20,0 q10,9 20,0 M-10,-72 q10,9 20,0 q9,8 16,0 M6,-52 q9,8 18,0 M-4,-34 q10,6 18,0 M-112,-66 L-94,-44 M-82,-80 L-88,-48', 2.6), { o: [0, -130], r: [-2, 3] })}${reach(arm2, [-8, -178], 80, 13)}${TOP.slim()}${cut('M-20,-140 q10,8 20,0 q10,8 20,0 M-10,-168 q8,8 14,0 q8,8 14,0', 2.6)}${P('M-8,-206 h18 v18 h-18Z')}<g transform="translate(2,-222) scale(1.2) rotate(${hd})">${face({ hair, hat, sleep, open, mood })}</g>${reach(arm, [8, -178], 80, 13, hold)}</g>`; return swim ? `<g transform="translate(-110,-40) rotate(68)">${s}</g>` : s; };
+  const mermaid = ({ swim = false, arm = [58, -164], arm2 = [-44, -128], hd = 0, hair = 'long', hat = 'none', hold, sleep, open, mood, ...o } = {}) => { const s = `<g fill="${K}">${A(P('M-19,-142 C-34,-110 -34,-80 -10,-52 C8,-32 0,-16 -40,-14 C-66,-12 -84,-24 -92,-40 L-104,-30 C-92,0 -50,8 -20,4 C30,0 58,-34 42,-76 C34,-100 30,-120 21,-142Z') + P('M-90,-34 C-112,-34 -132,-52 -134,-82 C-116,-74 -106,-72 -98,-62 C-98,-78 -88,-92 -70,-98 C-68,-70 -74,-46 -90,-34Z') + cut('M-20,-112 q9,9 18,0 q9,9 18,0 M-22,-92 q10,9 20,0 q10,9 20,0 M-10,-72 q10,9 20,0 q9,8 16,0 M6,-52 q9,8 18,0 M-4,-34 q10,6 18,0 M-112,-66 L-94,-44 M-82,-80 L-88,-48', 2.6), { o: [0, -130], r: [-2, 3] })}${lit(P('M-8,-206 h18 v18 h-18Z'))}${reach(arm2, [-8, -178], 80, 13)}${TOP.slim()}${cut('M-20,-140 q10,8 20,0 q10,8 20,0 M-10,-168 q8,8 14,0 q8,8 14,0', 2.6)}<g transform="translate(2,-222) scale(1.2) rotate(${hd})">${face({ ...o, hair, hat, sleep, open, mood })}</g>${reach(arm, [8, -178], 80, 13, hold)}</g>`; return swim ? `<g transform="translate(-110,-40) rotate(68)">${s}</g>` : s; };
   const dwarf = ({ arm = [44, -58], arm2, hold, hs = 1, hr = 0, hd = 0, hatC = RED, white = true, walk = false, sit = false, ...o } = {}) => { const f = (x, r) => { const d = P(`M${x - 11},-30 H${x + 10} L${x + 10},-10 L${x + 20},-7 q6,7 0,7 H${x - 12}Z`) + cut(`M${x - 11},-16 H${x + 10}`, 2.4); return walk ? A(d, { o: [0, -34], r }) : d; }; return `<g fill="${K}">${sit ? limb([[0, -14], [36, -12]], 18) + P('M34,0 v-24 q12,-2 12,8 v16Z') : f(-15, [-16, 14]) + f(15, [14, -16])}<g transform="translate(0,${sit ? 11 : 0})">${reach(arm2, [-14, -72], 46, 14)}${P('M-20,-84 C-40,-66 -40,-36 -32,-24 L34,-24 C42,-40 40,-68 18,-84Z')}${cut('M-37,-41 H38', 4)}${reach(arm, [14, -70], 46, 14, hold, hs, hr)}<g transform="translate(2,-98) scale(1.15) rotate(${hd})">${face({ hat: 'dwarf', hatC, hair: 'none', nose: 'big', beard: 'long', white, ...o })}</g></g></g>`; };
   const giant = (o = {}) => G(0, 0, fig({ fit: 'tunic', hat: 'none', hair: 'curly', beard: 'full', nose: 'big', mood: -1, head: 0.98, feet: 'bare', arm: [66, -150], arm2: [-52, -132], hold: o.sit ? '' : g(P('M-7,18 L-12,-20 C-34,-90 -24,-118 0,-120 C24,-118 34,-90 12,-20 L7,18Z') + dot(-12, -90, 5, L) + dot(8, -76, 5, L) + dot(4, -102, 5, L) + dot(-6, -56, 4, L)), hr: 20 }, o), 1.75);
   const greekMan = as({ fit: 'chiton', hat: 'fillet', hair: 'curly' });

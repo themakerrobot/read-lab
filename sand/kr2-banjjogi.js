@@ -5,21 +5,22 @@
 import korea from './kit-korea.js';
 import animals from './kit-animals.js';
 export default (k) => {
-  const { at, K, L, RED, A, when, N, G, P, limb, cut, tigerWalk, pine, house, hills, ground, moon, star, cloud } = k;
-  const q = korea(k), an = animals(k);
-  // 얼굴 옆모습·머리 크기·덧그림을 인물마다 바꿈
-  const F0 = 'M-21,-3 C-22,-21 -7,-26 5,-24 C17,-22 21,-13 20,-6 L25,2 C26,5 22,6 20,6 C22,9 19,10 20,12 C20,18 13,21 4,21 C-12,21 -21,11 -21,-3Z';
-  const look = (svg, { face = F0, on = '', head = 1, x = 1, y = 1, over = '' }) => `<g transform="scale(${x},${y})">${svg.replaceAll(`<path d="${F0}" />`, P(face) + on).replaceAll('translate(2,-222) scale(1.2)', `translate(2,${-222 - (head - 1) * 22}) scale(${1.2 * head})`)}${over}</g>`;
+  const { at, K, L, RED, A, when, N, G, P, limb, cut, pen, skin, fist, tigerWalk, pine, house, hills, ground, moon, star, cloud } = k;
+  const q = korea(k, { view: 'front' }), an = animals(k);
+  // 얼굴 모양은 옵션으로 정하고, 몸 비율만 여기서 바꿈
+  const look = (svg, x = 1, y = 1) => `<g transform="scale(${x},${y})">${svg}</g>`;
   // 반쪽이: 옆모습 반쪽 몸. 눈 하나, 팔 하나, 굵은 외다리. hop 이면 뛰는 자세
   const half = ({ arm = [[8, -96], [44, -92], [66, -108]], hop = 0, hd = 0, mood = 'smile' } = {}) => `<g transform="translate(0,${-hop})"><g fill="${K}">
 ${hop ? limb([[-2, -50], [16, -32], [-4, -8]], 26) + P('M-18,-14 h24 q16,6 10,16 h-34Z') : P('M-18,-54 L-13,-8 H13 L18,-54Z M-16,-12 h28 q18,4 12,12 h-40Z')}${cut(hop ? 'M-12,-18 L8,-14' : 'M-14,-15 H13', 3.5)}
 ${P('M-20,-112 C-30,-88 -28,-62 -22,-48 H22 C30,-66 28,-92 16,-112Z')}${cut('M-20,-60 H22', 4)}<path d="M2,-112 L-3,-60" fill="none" stroke="${L}" stroke-width="3"/>${P('M-16,-96 l12,0 M-18,-84 l14,0 M-18,-72 l14,0', `fill="none" stroke="${L}" stroke-width="3"`)}
-<g transform="translate(0,-138) rotate(${hd}) scale(1.45)">${P('M-21,-2 C-23,-20 -10,-27 2,-26 C16,-25 21,-14 20,-7 C27,-8 28,3 20,4 C23,14 12,22 0,22 C-14,22 -20,12 -21,-2Z')}${P('M-16,-18 C-30,-34 -16,-48 -8,-36 C-10,-52 10,-54 8,-36 C18,-44 26,-34 16,-22Z')}${cut('M-14,-22 Q0,-30 15,-22', 4)}${mood === 'happy' ? cut('M2,-4 q6,-9 13,0', 3.4) : `<circle cx="9" cy="-5" r="6" fill="${L}"/><circle cx="11" cy="-5" r="2.6"/>`}${cut(mood === 'angry' ? 'M0,-16 L17,-10' : 'M1,-15 q8,-5 15,-1', 3)}${mood === 'talk' ? P('M6,8 Q14,10 18,6 Q18,17 10,17Z', `fill="${L}"`) : cut(mood === 'sad' ? 'M8,14 q5,-5 9,-1' : 'M5,9 q8,7 13,-1', 3)}</g>
-${P(`M${arm[0]} Q${arm[1]} ${arm[2]}`, `fill="none" stroke="${L}" stroke-width="26"`)}${limb(arm, 19)}<circle cx="${arm[2][0]}" cy="${arm[2][1]}" r="14"/></g></g>`;
-  const big = (o = {}) => look(q.seonbi({ hold: null, hat: 'chorip', beard: '', ...o }), { face: 'M-18,-8 C-19,-28 -6,-34 4,-32 C15,-30 18,-20 17,-10 L26,4 C27,8 22,9 19,9 C21,12 18,14 19,18 C21,28 14,34 6,32 C-8,30 -18,14 -18,-8Z', x: 0.84, y: 1.12 }); // 큰형: 길쭉하고 새침
-  const mid = (o = {}) => look(q.seonbi({ hold: null, beard: '', hat: 'gat', body: 'coat', ...o }), { face: 'M-24,0 C-25,-22 -8,-27 5,-24 C16,-22 20,-14 19,-8 L27,-2 C29,3 24,6 20,6 C25,10 24,20 18,26 C8,34 -14,32 -21,20 C-25,12 -24,8 -24,0Z', x: 1.22, y: 0.86 }); // 작은형: 통통하고 겁 많음
-  const ma = (o = {}) => look(q.wife({ hat: 'towel', old: true, ...o }), { face: 'M-23,0 C-24,-20 -10,-27 2,-26 C16,-25 22,-14 21,-6 C27,-6 27,3 21,3 C22,14 12,22 0,22 C-14,22 -23,12 -23,0Z', x: 1, y: 0.9 });
-  const rich = (o = {}) => look(q.rich({ hat: 'gat', beard: 'short', fat: 1.7, ...o, extra: `<g fill="none" stroke="${L}" stroke-width="3">${P('M-20,-150 l10,-8 l10,8 l-10,8Z M14,-140 l10,-8 l10,8 l-10,8Z M-8,-120 l10,-8 l10,8 l-10,8Z')}</g>` }), { face: 'M-21,-3 C-22,-21 -7,-26 5,-24 C16,-22 20,-15 20,-8 C30,-12 38,-2 32,5 C28,9 23,8 20,7 C22,9 19,10 20,12 C20,18 13,21 4,21 C-12,21 -21,11 -21,-3Z', head: 1.2, x: 1.05, y: 0.9, on: `<circle cx="-6" cy="14" r="9"/>` + cut('M4,12 q6,-6 12,-4', 2.4) });
+<g transform="translate(0,-138) rotate(${hd}) scale(1.45)">${P('M-21,-2 C-23,-20 -10,-27 2,-26 C16,-25 21,-14 20,-7 C27,-8 28,3 20,4 C23,14 12,22 0,22 C-14,22 -20,12 -21,-2Z', skin(2.4))}<circle cx="1" cy="9" r="4.6" fill="${RED}" fill-opacity=".5"/>
+${mood === 'happy' ? pen('M2,-2 q7,-10 14,0', 2.8) : `<circle cx="9" cy="-3" r="5" fill="${K}"/><circle cx="10.8" cy="-4.8" r="1.6" fill="${L}"/>`}${pen(mood === 'angry' ? 'M1,-14 L18,-9' : mood === 'sad' ? 'M2,-10 L16,-14' : 'M2,-13 q7,-5 14,-1', 2.4)}${mood === 'talk' || mood === 'happy' ? P('M6,8 Q13,10 19,6 Q18,16 11,16 Q7,14 6,8Z', `fill="${K}"`) : pen(mood === 'sad' || mood === 'angry' ? 'M8,14 q5,-5 9,-1' : 'M7,9 q6,6 12,-1', 2.2)}
+${P('M18,-15 C10,-20 -4,-19 -9,-9 C-10,0 -12,6 -18,10 C-25,0 -24,-14 -16,-20 C-30,-34 -16,-48 -8,-36 C-10,-52 10,-54 8,-36 C18,-44 26,-34 18,-22Z')}${cut('M-20,-16 Q-2,-27 18,-19', 4)}<ellipse cx="-11" cy="4" rx="4" ry="5.4" ${skin(2)}/></g>
+${P(`M${arm[0]} Q${arm[1]} ${arm[2]}`, `fill="none" stroke="${L}" stroke-width="26"`)}${limb(arm, 19)}${fist(...arm[2], 13)}</g></g>`;
+  const big = (o = {}) => look(q.seonbi({ hold: null, hat: 'chorip', beard: '', face: 'egg', ...o }), 0.84, 1.12); // 큰형: 길쭉하고 새침
+  const mid = (o = {}) => look(q.seonbi({ hold: null, beard: '', hat: 'gat', body: 'coat', face: 'wide', blush: true, nose: 'snub', ...o }), 1.22, 0.86); // 작은형: 통통하고 겁 많음
+  const ma = (o = {}) => look(q.wife({ hat: 'towel', old: true, face: 'wide', brow: 'soft', blush: true, ...o }), 1, 0.9);
+  const rich = (o = {}) => look(q.rich({ hat: 'gat', beard: '', stache: 'short', fat: 1.7, face: 'wide', nose: 'big', brow: 'thick', head: 1.15, onFace: P('M0,22 C6,26 12,25 17,21 C21,35 16,46 9,53 C2,46 -3,34 0,22Z', `fill="${K}"`), ...o, extra: `<g fill="none" stroke="${L}" stroke-width="3">${P('M-20,-150 l10,-8 l10,8 l-10,8Z M14,-140 l10,-8 l10,8 l-10,8Z M-8,-120 l10,-8 l10,8 l-10,8Z')}</g>` }), 1.05, 0.9);
   // 호랑이 셋: 두목(짙은 흰 눈썹과 턱수염), 홀쭉이, 뚱보. 왼쪽을 봄
   const tig = (kind, o = {}) => { const [x, y] = { boss: [1.08, 1.1], thin: [0.82, 1.22], fat: [1.22, 0.84] }[kind]; return `<g transform="scale(${x},${y})">${tigerWalk(o)}${kind === 'boss' ? `<g fill="${L}">${P('M-44,-168 C-40,-184 -24,-186 -10,-178 C-22,-178 -34,-174 -44,-168Z M-52,-116 L-44,-84 L-30,-106 L-18,-76 L-6,-102 L8,-84 L14,-104Z', `stroke="${K}" stroke-width="2"`)}</g>` : kind === 'fat' ? P('M-46,-118 C-44,-96 -30,-92 -24,-102 L-26,-116Z', `fill="${RED}"`) : cut('M-40,-182 L-14,-172', 5)}</g>`; };
   const up = [[10, -96], [68, -140], [44, -238]]; // 번쩍 든 팔

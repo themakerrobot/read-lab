@@ -5,16 +5,17 @@ import korea from './kit-korea.js';
 import animals from './kit-animals.js';
 export default (k) => {
   const { at, K, L, RED, A, when, N, G, P, limb, cut, house, hills, ground, moon, star, cloud } = k;
-  const q = korea(k), an = animals(k);
-  // 얼굴 옆모습·머리 크기·덧그림을 인물마다 바꿈
-  const F0 = 'M-21,-3 C-22,-21 -7,-26 5,-24 C17,-22 21,-13 20,-6 L25,2 C26,5 22,6 20,6 C22,9 19,10 20,12 C20,18 13,21 4,21 C-12,21 -21,11 -21,-3Z';
-  const look = (svg, { face = F0, on = '', head = 1, x = 1, y = 1, over = '' }) => `<g transform="scale(${x},${y})">${svg.replaceAll(`<path d="${F0}" />`, P(face) + on).replaceAll('translate(2,-222) scale(1.2)', `translate(2,${-222 - (head - 1) * 22}) scale(${1.2 * head})`)}${over}</g>`;
+  const q = korea(k, { view: 'front' }), an = animals(k);
+  // 얼굴 모양은 옵션으로 정하고, 몸 비율만 여기서 바꿈
+  const look = (svg, x = 1, y = 1) => `<g transform="scale(${x},${y})">${svg}</g>`;
   // 견우 — 넓은 어깨에 둥근 얼굴, 곱슬 앞머리와 짧은 꽁지머리, 소가죽 얼룩 조끼
-  const he = (o = {}) => look(q.folk({ hat: '', arm: [[12, -176], [40, -164], [60, -152]], ...o, extra: P('M-22,-186 L-36,-104 L-8,-104 L-2,-172Z M18,-186 L34,-104 L12,-104 L4,-172Z', `fill="${L}" stroke="${K}" stroke-width="2.5"`) + `<g fill="${K}"><ellipse cx="-20" cy="-140" rx="7" ry="10"/><ellipse cx="-22" cy="-116" rx="8" ry="6"/><ellipse cx="20" cy="-124" rx="6" ry="9"/></g>` }), { face: 'M-23,0 C-24,-20 -10,-27 2,-26 C16,-25 22,-14 21,-6 C27,-6 27,3 21,3 C22,14 12,22 0,22 C-14,22 -23,12 -23,0Z', head: 1.08, x: 1.1, y: 0.98, on: P('M-20,2 C-34,-14 -26,-38 -6,-36 C6,-46 26,-36 22,-18 C16,-26 10,-16 4,-24 C0,-14 -8,-24 -12,-8Z M-20,-6 C-40,-8 -44,8 -36,22 C-32,12 -26,8 -18,8Z') + cut('M-24,-4 l4,8', 4) });
+  const curls = 'M-20,8 C-36,-4 -32,-28 -16,-32 C-8,-44 14,-43 20,-32 C36,-30 38,-8 26,6 C26,-3 24,-9 20,-13 C16,-7 10,-9 8,-15 C4,-7 -3,-8 -5,-14 C-9,-7 -13,-8 -15,-8 C-19,-3 -18,2 -20,8Z';
+  const he = (o = {}) => look(q.folk({ hat: '', hairD: curls, face: 'round', brow: o.mood === 'sad' ? 'sad' : 'thick', blush: true, head: 1.08, behind: P('M-16,-8 C-42,-10 -48,10 -38,26 C-34,16 -26,12 -14,12Z', `fill="${K}"`) + cut('M-27,-8 l3,20', 4), arm: [[12, -176], [40, -164], [60, -152]], ...o, extra: P('M-22,-186 L-36,-104 L-8,-104 L-2,-172Z M18,-186 L34,-104 L12,-104 L4,-172Z', `fill="${L}" stroke="${K}" stroke-width="2.5"`) + `<g fill="${K}"><ellipse cx="-20" cy="-140" rx="7" ry="10"/><ellipse cx="-22" cy="-116" rx="8" ry="6"/><ellipse cx="20" cy="-124" rx="6" ry="9"/></g>` }), 1.1, 0.98);
   // 직녀 — 키 크고 가느다람, 별 비녀를 꽂은 높은 머리, 별무늬 치마, 넓은 소매
   const st = (x, y, r) => P(Array.from({ length: 10 }, (_, i) => { const a = (i * Math.PI) / 5 - Math.PI / 2, d = i % 2 ? r * 0.45 : r; return `${i ? 'L' : 'M'}${(x + Math.cos(a) * d).toFixed(1)},${(y + Math.sin(a) * d).toFixed(1)}`; }).join(' ') + 'Z', `fill="${L}"`);
-  const she = (o = {}) => look(q.folk({ body: 'skirt', hair: 'plain', wide: 34, arm: [[12, -178], [36, -156], [30, -134]], ...o }), { face: 'M-19,-4 C-20,-24 -4,-28 6,-26 C16,-24 18,-14 17,-8 L23,-1 C24,2 20,3 18,3 C21,7 17,9 18,12 C17,20 8,24 2,22 C-10,20 -18,10 -19,-4Z', x: 0.88, y: 1.08, on: P('M-20,-8 C-34,-26 -22,-50 -4,-46 C14,-46 18,-32 12,-22Z') + `<g stroke="${K}" stroke-width="1.5">${st(-14, -34, 11)}</g>` + P('M-20,0 C-40,14 -34,44 -46,62 L-34,60 C-24,44 -28,22 -14,10Z', `fill="${RED}"`), over: o.sit || o.kneel || o.ride ? '' : [[-46, -30, 9], [-20, -74, 7], [10, -34, 9], [30, -88, 7], [48, -42, 8], [6, -112, 6]].map((s) => st(...s)).join('') });
-  const lord = (o = {}) => look(q.skyKing({ fat: 1.35, ...o }), { face: 'M-21,-3 C-22,-21 -7,-26 5,-24 C16,-22 20,-15 20,-8 C30,-12 38,-2 32,5 C28,9 23,8 20,7 C22,9 19,10 20,12 C20,18 13,21 4,21 C-12,21 -21,11 -21,-3Z', head: 1.1 });
+  const topBun = P('M-12,-27 C-24,-44 -10,-56 4,-56 C20,-56 30,-42 18,-27Z', `fill="${K}"`) + cut('M-12,-31 Q3,-37 18,-31', 2.4) + st(3, -44, 9), ribbon = P('M-18,0 C-42,14 -36,44 -48,62 L-36,60 C-24,44 -24,24 -10,12Z', `fill="${RED}"`);
+  const she = (o = {}) => look(q.folk({ body: 'skirt', hair: 'plain', face: 'slim', blush: true, onHead: topBun, behind: ribbon, wide: 34, arm: [[12, -178], [36, -156], [30, -134]], ...o }), 0.9, 1.08).replace(/<\/g>$/, `${o.sit || o.kneel || o.ride ? '' : [[-46, -30, 9], [-20, -74, 7], [10, -34, 9], [30, -88, 7], [48, -42, 8], [6, -112, 6]].map((s) => st(...s)).join('')}</g>`);
+  const lord = (o = {}) => look(q.skyKing({ fat: 1.35, face: 'wide', nose: 'big', old: true, head: 1.08, ...o }));
   const sky = (n = 14) => Array.from({ length: n }, (_, i) => star(60 + ((i * 337) % 1100), 40 + ((i * 149) % 250), 0.55 + (i % 3) * 0.25)).join('');
   const dots = (n, x0, x1, y0, y1) => Array.from({ length: n }, (_, i) => `<circle cx="${(x0 + (x1 - x0) * ((i * 0.618) % 1)).toFixed(0)}" cy="${(y0 + (y1 - y0) * ((i * 0.414 + 0.13) % 1)).toFixed(0)}" r="${3 + (i % 4) * 1.5}" fill="${L}"/>`).join('');
   // 은하수: 별이 흐르는 넓은 강
