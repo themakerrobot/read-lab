@@ -4,4 +4,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'kr2-tiger-brother', 'kr2-rabbit-trial', 'kr2-tree-shade', 'kr2-youth-spring', 'kr2-gold-brothers', 'kr2-lazy-ox', 'kr2-red-blue-fan', 'kr2-ttokbo', 'kr3-luck-journey', 'kr3-persimmon-branch', 'kr3-two-oxen', 'kr3-goblin-hat', 'kr3-goblin-debt', 'kr3-singing-turtle', 'kr3-rice-cake-name', 'kr3-storehouse-key',
   'kr5-little-groom', 'kr5-crab-monkey', 'kr5-osu-dog', 'kr5-kumgang-tiger', 'kr5-uturi', 'kr5-ricegrain-flower', 'kr5-pasqueflower', 'kr5-hundred-days',
   'kr-rabbit-turtle', 'kr-magpie', 'kr-green-frog', 'kr-kongjwi', 'kr-fairy-woodcutter', 'kr-goblin-club', 'kr-good-brothers',
+  'ae2-fox-goat', 'ae2-kid-flute', 'ae2-jay-feathers', 'ae2-frog-king', 'ae2-gnat-lion', 'ae2-wolf-crane', 'ae2-bat', 'ae2-rooster-jewel', 'ae2-tortoise-eagle', 'ae2-nut-jar', 'crow-pitcher', 'bell-cat', 'fox-crow', 'ae2-lion-skin', 'ae2-dove-ant',
 ]);
