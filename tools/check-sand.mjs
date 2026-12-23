@@ -3,6 +3,7 @@
 // - 그림 조각에 undefined·NaN 이 없고 XML 짝이 맞는지, 말풍선 이름이 등장인물 표에 있는지
 import { INDEX } from '../stories/index.js';
 import { SAND } from '../sand/list.js';
+import { existsSync } from 'node:fs';
 import { createKit } from '../sand/kit.js';
 
 let bad = 0;
@@ -54,5 +55,6 @@ for (const id of SAND) {
     });
   }
 }
+for (const id of SAND) if (!existsSync(new URL(`../sand/thumb/${id}.webp`, import.meta.url))) fail(id, '첫 화면 카드 그림 없음(sand/thumb)');
 console.log(bad ? `문제 ${bad}개` : `모래그림 ${SAND.size}편 통과`);
 process.exitCode = bad ? 1 : 0;
