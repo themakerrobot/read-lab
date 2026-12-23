@@ -10,8 +10,8 @@ export default {
       'When did you follow your friends without a reason?',
     ],
     quiz: [
-      { q: 'What does ‘nap’ mean?', c: ['a long walk', 'a big lunch', 'a short sleep', 'a loud song'], a: 2 },
-      { q: 'Why did Rabbit join the line?', c: ['He saw a long line.', 'He wanted to buy food.', 'Turtle called him.', 'A car was coming.'], a: 0 },
+      { q: 'What does ‘nap’ mean?', c: ['a long walk', 'a big lunch', 'a loud song', 'a short sleep'], a: 3 },
+      { q: 'Why did Rabbit join the line?', c: ['He wanted to buy food.', 'He saw a long line.', 'Turtle called him.', 'A car was coming.'], a: 1 },
     ],
     lines: [
       ['해설', 'Many animals stood in a long line.'],
@@ -48,8 +48,8 @@ export default {
       'Who do you ask when you want to know something?',
     ],
     quiz: [
-      { q: 'What does ‘clapped’ mean?', c: ['closed their eyes', 'ran out fast', 'sat on the floor', 'hit their hands together'], a: 3 },
-      { q: 'What do the honeybees do in winter?', c: ['They fly far away with birds.', 'They stay together in their house.', 'They sleep in the palace.', 'They look for flowers every day.'], a: 1 },
+      { q: 'What does ‘clapped’ mean?', c: ['closed their eyes', 'hit their hands together', 'sat on the floor', 'ran out fast'], a: 1 },
+      { q: 'What do the honeybees do in winter?', c: ['They fly far away with birds.', 'They sleep in the palace.', 'They stay together in their house.', 'They look for flowers every day.'], a: 2 },
     ],
     lines: [
       ['해설', 'The animals had a meeting at the palace.'],
@@ -86,8 +86,8 @@ export default {
       'Do you brush your teeth before bed?',
     ],
     quiz: [
-      { q: 'What does ‘noisy’ mean?', c: ['very dark', 'very loud', 'very clean', 'very cold'], a: 1 },
-      { q: 'Sister did not brush last night. Is her advice still good?', c: ['No, because she was sleepy.', 'No, because she ate cookies.', 'Yes, brushing keeps teeth clean.', 'Yes, because she has a beard.'], a: 2 },
+      { q: 'What does ‘noisy’ mean?', c: ['very dark', 'very cold', 'very clean', 'very loud'], a: 3 },
+      { q: 'Sister did not brush last night. Is her advice still good?', c: ['Yes, brushing keeps teeth clean.', 'No, because she ate cookies.', 'No, because she was sleepy.', 'Yes, because she has a beard.'], a: 0 },
     ],
     lines: [
       ['해설', 'It was night. The stars were bright.'],
@@ -124,8 +124,8 @@ export default {
       'Did a friend ever hear your words wrong?',
     ],
     quiz: [
-      { q: 'What does ‘softly’ mean?', c: ['in a quiet way', 'in a fast way', 'in an angry way', 'in a funny way'], a: 0 },
-      { q: 'What did Fox really want?', c: ['no talking at all', 'a bigger library', 'a game for Bear', 'small voices near the reading seats'], a: 3 },
+      { q: 'What does ‘softly’ mean?', c: ['in a fast way', 'in a quiet way', 'in an angry way', 'in a funny way'], a: 1 },
+      { q: 'What did Fox really want?', c: ['no talking at all, forever', 'a bigger library with new books', 'a game for Bear and his brother', 'small voices near the reading seats'], a: 3 },
     ],
     lines: [
       ['해설', 'The animals had a meeting at the library.'],
@@ -163,7 +163,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘loose’ mean?', c: ['very long', 'not tied well', 'very heavy', 'not clean'], a: 1 },
-      { q: 'What was Squirrel’s big point?', c: ['A rope is not a string.', 'He spoke a hundred times.', 'The wind was warm.', 'They must tie the rope.'], a: 3 },
+      { q: 'What was Squirrel’s big point?', c: ['They must tie the rope.', 'He spoke a hundred times.', 'The wind was warm.', 'A rope is not a string.'], a: 0 },
     ],
     lines: [
       ['해설', 'Three friends put up a tent in a field.'],
@@ -201,7 +201,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘both’ mean?', c: ['the two together', 'only one', 'not any', 'a big number'], a: 0 },
-      { q: 'Why did Duck want Otter to pick one?', c: ['He did not like the river.', 'He wanted a new door.', 'He was afraid to be alone.', 'He could not swim.'], a: 2 },
+      { q: 'Why did Duck want Otter to pick one?', c: ['He did not like the river.', 'He was afraid to be alone.', 'He wanted a new door.', 'He could not swim.'], a: 1 },
     ],
     lines: [
       ['해설', 'The sun was bright by the river.'],
@@ -237,8 +237,8 @@ export default {
       'What do you do when a worry gets bigger?',
     ],
     quiz: [
-      { q: 'What does ‘scared’ mean?', c: ['hungry', 'sleepy', 'proud', 'afraid'], a: 3 },
-      { q: 'Which worry could really happen?', c: ['Children may step on the flowers.', 'Elephants may break the palace.', 'Sheep may sleep in the palace.', 'The garden may fly away.'], a: 0 },
+      { q: 'What does ‘scared’ mean?', c: ['hungry', 'sleepy', 'afraid', 'proud'], a: 2 },
+      { q: 'Which worry could really happen?', c: ['Sheep may sleep in the palace.', 'Elephants may break the palace.', 'Children may step on the flowers.', 'The garden may fly away.'], a: 2 },
     ],
     lines: [
       ['해설', 'A palace had a beautiful flower garden.'],
@@ -274,8 +274,8 @@ export default {
       'When did you help a sad friend?',
     ],
     quiz: [
-      { q: 'What does ‘fix’ mean?', c: ['throw something away', 'paint a picture', 'make something good again', 'count one by one'], a: 2 },
-      { q: 'Why was thirteen the wrong answer?', c: ['Squirrel did not sleep.', 'Seven and five make twelve.', 'Rabbit was very sad.', 'The roof was too old.'], a: 1 },
+      { q: 'What does ‘fix’ mean?', c: ['throw something away', 'paint a picture', 'count one by one', 'make something good again'], a: 3 },
+      { q: 'Why was thirteen the wrong answer?', c: ['Squirrel did not sleep.', 'Rabbit was very sad.', 'Seven and five make twelve.', 'The roof was too old.'], a: 2 },
     ],
     lines: [
       ['해설', 'One night, there was a number contest in the forest.'],
@@ -312,8 +312,8 @@ export default {
       'What old thing does your family do?',
     ],
     quiz: [
-      { q: 'What does ‘narrow’ mean?', c: ['not old', 'very bright', 'not wide', 'very high'], a: 2 },
-      { q: 'Why did people ring the bell long ago?', c: ['Only one person could cross.', 'The baby liked the sound.', 'The lamp was broken.', 'The village had a party.'], a: 0 },
+      { q: 'What does ‘narrow’ mean?', c: ['not old', 'very bright', 'very high', 'not wide'], a: 3 },
+      { q: 'Why did people ring the bell long ago?', c: ['The baby liked the sound.', 'Only one person could cross.', 'The lamp was broken.', 'The village had a party.'], a: 1 },
     ],
     lines: [
       ['해설', 'A village had a wide stone bridge.'],
@@ -349,8 +349,8 @@ export default {
       'Why do you like your favorite food?',
     ],
     quiz: [
-      { q: 'What does ‘fresh’ mean?', c: ['very small', 'hot and red', 'hard to cut', 'new and not old'], a: 3 },
-      { q: 'Which was a new reason from Fox?', c: ['The soup is the best.', 'He uses fresh pumpkins.', 'It is the most delicious.', 'Parrot is dizzy.'], a: 1 },
+      { q: 'What does ‘fresh’ mean?', c: ['new and not old', 'hot and red', 'hard to cut', 'very small'], a: 0 },
+      { q: 'Which was a new reason from Fox?', c: ['The soup is the best.', 'It is the most delicious.', 'He uses fresh pumpkins.', 'Parrot is dizzy.'], a: 2 },
     ],
     lines: [
       ['해설', 'Parrot worked for the village news.'],
@@ -387,8 +387,8 @@ export default {
       'What do you do when you don’t know something?',
     ],
     quiz: [
-      { q: 'What does ‘hid’ mean?', c: ['sang a loud song', 'went where no one could see', 'ran up the hill', 'opened the window'], a: 1 },
-      { q: 'What made the loud sound?', c: ['a goblin', 'the flashlight', 'the window cover', 'a big box'], a: 2 },
+      { q: 'What does ‘hid’ mean?', c: ['sang a loud song', 'ran up the hill', 'went where no one could see', 'opened the window'], a: 2 },
+      { q: 'What made the loud sound?', c: ['a goblin', 'the window cover', 'the flashlight', 'a big box'], a: 1 },
     ],
     lines: [
       ['해설', 'It was a dark night. Bang! Bang! Bang!'],
@@ -425,8 +425,8 @@ export default {
       'What would you write about your town?',
     ],
     quiz: [
-      { q: 'What does ‘thirsty’ mean?', c: ['wanting water', 'wanting sleep', 'very angry', 'very tall'], a: 0 },
-      { q: 'What was missing from the first letter?', c: ['There are many berries.', 'The stars are pretty.', 'The sun is warm.', 'The hill is windy.'], a: 3 },
+      { q: 'What does ‘thirsty’ mean?', c: ['very tall', 'wanting sleep', 'very angry', 'wanting water'], a: 3 },
+      { q: 'What was missing from the first letter?', c: ['The hill is windy.', 'The stars are pretty.', 'The sun is warm.', 'There are many berries.'], a: 0 },
     ],
     lines: [
       ['해설', 'The mail carrier brought a letter for Squirrel.'],
@@ -537,8 +537,8 @@ export default {
       'What do you write in your diary?',
     ],
     quiz: [
-      { q: 'What does ‘forget’ mean?', c: ['not like', 'not sleep', 'not walk', 'not remember'], a: 3 },
-      { q: 'How many days did it rain with yellow socks?', c: ['three days', 'seven days', 'ten days', 'twenty days'], a: 0 },
+      { q: 'What does ‘forget’ mean?', c: ['not like', 'not remember', 'not walk', 'not sleep'], a: 1 },
+      { q: 'How many days did it rain with yellow socks?', c: ['ten days', 'seven days', 'three days', 'twenty days'], a: 2 },
     ],
     lines: [
       ['해설', 'Sua opened her diary and wrote.'],
@@ -574,8 +574,8 @@ export default {
       'Do you know a word with two meanings?',
     ],
     quiz: [
-      { q: 'What does ‘reach’ mean?', c: ['eat something sweet', 'look for a word', 'touch something far or high', 'jump into water'], a: 2 },
-      { q: 'Why is she called Big Sister?', c: ['She is the tallest animal.', 'She is the oldest sister.', 'She has a big spoon.', 'She lives in a big house.'], a: 1 },
+      { q: 'What does ‘reach’ mean?', c: ['touch something far or high', 'look for a word', 'eat something sweet', 'jump into water'], a: 0 },
+      { q: 'Why is she called Big Sister?', c: ['She is the tallest animal.', 'She has a big spoon.', 'She is the oldest sister.', 'She lives in a big house.'], a: 2 },
     ],
     lines: [
       ['해설', 'A honey jar was on a high shelf.'],
@@ -597,7 +597,7 @@ export default {
       ['막내토끼', 'We need a tall animal for the honey.'],
       ['키다리', 'That is me!'],
       ['해설', 'Tall Deer took the honey jar down.'],
-      ['해설', 'They ate honey cakes together. Yum!'],
+      ['해설', 'They ate the honey together. Yum!'],
       ['해설', 'When you hear the same word, check the meaning.'],
     ],
   },
@@ -611,7 +611,7 @@ export default {
       'Who listens to your ideas?',
     ],
     quiz: [
-      { q: 'What does ‘upside down’ mean?', c: ['very old and dirty', 'too small to read', 'with the top at the bottom', 'new and clean'], a: 2 },
+      { q: 'What does ‘upside down’ mean?', c: ['very old and dirty', 'too small to read', 'new and clean', 'with the top at the bottom'], a: 3 },
       { q: 'What was Mouse’s reason?', c: ['The letters were upside down.', 'The soup was cold.', 'Mouse was the smallest.', 'The boat was too slow.'], a: 0 },
     ],
     lines: [
@@ -648,7 +648,7 @@ export default {
       'When did you and a friend find a good plan?',
     ],
     quiz: [
-      { q: 'What does ‘worry’ mean in this story?', c: ['a kind of flower', 'a ball game', 'a place to sit', 'a thought about something bad'], a: 3 },
+      { q: 'What does ‘worry’ mean in this story?', c: ['a thought about something bad', 'a game you play with a ball', 'a place where you can sit', 'a flower that grows in spring'], a: 0 },
       { q: 'Why did Minjae say no at first?', c: ['He did not like flowers.', 'He wanted a place to play ball.', 'He was angry at Grandma.', 'He was afraid of butterflies.'], a: 1 },
     ],
     lines: [
@@ -686,8 +686,8 @@ export default {
       'When did you lose and still feel good?',
     ],
     quiz: [
-      { q: 'What does ‘flat’ mean?', c: ['very cold', 'not going up or down', 'full of water', 'hard to find'], a: 1 },
-      { q: 'Why did Goat choose the lake in the end?', c: ['It was higher.', 'Otter was stronger.', 'Everyone could go there.', 'Goat was tired of trees.'], a: 2 },
+      { q: 'What does ‘flat’ mean?', c: ['very cold', 'full of water', 'not going up or down', 'hard to find'], a: 2 },
+      { q: 'Why did Goat choose the lake in the end?', c: ['It was higher.', 'Otter was stronger.', 'Goat was tired of trees.', 'Everyone could go there.'], a: 3 },
     ],
     lines: [
       ['해설', 'The animals had a debate about the fall picnic.'],

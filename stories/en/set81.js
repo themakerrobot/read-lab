@@ -10,8 +10,8 @@ export default {
       'What do you do when a friend visits you?',
     ],
     quiz: [
-      { q: 'What does ‘guest’ mean?', c: ['a person who sells', 'a kind of flower', 'a person who visits', 'a small room'], a: 2 },
-      { q: 'Why did Vincent paint fast?', c: ['The flowers died quickly.', 'He was very cold.', 'It was going to rain.', 'Gauguin told him to.'], a: 0 },
+      { q: 'What does ‘guest’ mean?', c: ['a person who sells', 'a kind of flower', 'a small room', 'a person who visits'], a: 3 },
+      { q: 'Why did Vincent paint fast?', c: ['It was going to rain.', 'He was very cold.', 'The flowers died quickly.', 'Gauguin told him to.'], a: 2 },
     ],
     lines: [
       ['해설', 'It was the summer of 1888 in Arles, France.'],
@@ -49,7 +49,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘peace’ mean?', c: ['a big party', 'a loud song', 'a long trip', 'no war or fighting'], a: 3 },
-      { q: 'What does the name Paloma mean?', c: ['flower', 'dove', 'paint', 'star'], a: 1 },
+      { q: 'What does the name Paloma mean?', c: ['flower', 'star', 'paint', 'dove'], a: 3 },
     ],
     lines: [
       ['해설', 'A pigeon tells this story. We imagined its voice.'],
@@ -86,8 +86,8 @@ export default {
       'Did you ever finish a very hard job?',
     ],
     quiz: [
-      { q: 'What does ‘ceiling’ mean?', c: ['the floor of a room', 'the top of a room', 'a big window', 'a front door'], a: 1 },
-      { q: 'How did Michelangelo paint the ceiling?', c: ['He lay on his back.', 'He sat on a chair.', 'He used a long rope.', 'He stood and looked up.'], a: 3 },
+      { q: 'What does ‘ceiling’ mean?', c: ['the floor of a room', 'a big window', 'the top of a room', 'a front door'], a: 2 },
+      { q: 'How did Michelangelo paint the ceiling?', c: ['He lay on his back.', 'He stood and looked up.', 'He used a long rope.', 'He sat on a chair.'], a: 1 },
     ],
     lines: [
       ['해설', 'Michelangelo lived in Italy long ago.'],
@@ -124,8 +124,8 @@ export default {
       'What would you draw next to your own face?',
     ],
     quiz: [
-      { q: 'What does ‘mirror’ mean?', c: ['glass that shows your face', 'a soft pillow', 'a paint brush', 'a small window'], a: 0 },
-      { q: 'How did Frida go to her show in 1953?', c: ['She rode a bus.', 'She walked with a monkey.', 'She went in her bed.', 'She rode a horse.'], a: 2 },
+      { q: 'What does ‘mirror’ mean?', c: ['a pillow that is very soft', 'glass that shows your face', 'a brush for painting pictures', 'a small window in the roof'], a: 1 },
+      { q: 'How did Frida go to her show in 1953?', c: ['She went in her bed.', 'She walked with a monkey.', 'She rode a bus.', 'She rode a horse.'], a: 0 },
     ],
     lines: [
       ['해설', 'There is a very blue house in Mexico City.'],
@@ -201,8 +201,8 @@ export default {
       'What do you miss when you are far from home?',
     ],
     quiz: [
-      { q: 'What does ‘missed’ mean here?', c: ['painted a picture of it', 'forgot all about it', 'felt sad and wanted it', 'walked on it'], a: 2 },
-      { q: 'Where is Chopin’s heart now?', c: ['in a school in Paris', 'in a garden in London', 'in a ship at sea', 'in a church in Warsaw'], a: 3 },
+      { q: 'What does ‘missed’ mean here?', c: ['painted a picture of it', 'felt sad and wanted it', 'forgot all about it', 'walked on it'], a: 1 },
+      { q: 'Where is Chopin’s heart now?', c: ['in a school in Paris', 'in a garden in London', 'in a church in Warsaw', 'in a ship at sea'], a: 2 },
     ],
     lines: [
       ['해설', 'A girl was playing the piano. Ding, dong, ding.'],
@@ -239,8 +239,8 @@ export default {
       'What song do you sing with your friends?',
     ],
     quiz: [
-      { q: 'What does ‘friend’ mean?', c: ['someone who teaches you', 'someone who sells paper', 'someone you never meet', 'someone you like and know well'], a: 3 },
-      { q: 'What did Spaun give to Franz?', c: ['a new piano', 'a pair of glasses', 'music paper', 'a small mushroom'], a: 2 },
+      { q: 'What does ‘friend’ mean?', c: ['someone who teaches you', 'someone you like and know well', 'someone you never meet', 'someone who sells paper'], a: 1 },
+      { q: 'What did Spaun give to Franz?', c: ['a new piano', 'music paper', 'a pair of glasses', 'a small mushroom'], a: 1 },
     ],
     lines: [
       ['해설', 'Franz Schubert was a boy in Vienna.'],
@@ -277,8 +277,8 @@ export default {
       'What story do you want to write?',
     ],
     quiz: [
-      { q: 'What does ‘poor’ mean?', c: ['having many friends', 'having little money', 'having a loud voice', 'having big feet'], a: 1 },
-      { q: 'What did Hans want to do in Copenhagen?', c: ['work in the theater', 'make shoes', 'sell swans', 'wash clothes'], a: 0 },
+      { q: 'What does ‘poor’ mean?', c: ['having little money', 'having many friends', 'having a loud voice', 'having big feet'], a: 0 },
+      { q: 'What did Hans want to do in Copenhagen?', c: ['make shoes', 'work in the theater', 'sell swans', 'wash clothes'], a: 1 },
     ],
     lines: [
       ['해설', 'In 1805, Hans Christian Andersen was born in Denmark.'],
@@ -316,8 +316,8 @@ export default {
       'Can you make a friend laugh with no words?',
     ],
     quiz: [
-      { q: 'What does ‘tight’ mean?', c: ['big and loose', 'long and red', 'small and close to the body', 'old and dirty'], a: 2 },
-      { q: 'Why did Charlie wear the mustache?', c: ['to look older', 'to look taller', 'to keep warm', 'to hide his face'], a: 0 },
+      { q: 'What does ‘tight’ mean?', c: ['small and close to the body', 'long enough to touch the floor', 'big and loose on the body', 'old and dirty with many holes'], a: 0 },
+      { q: 'Why did Charlie wear the mustache?', c: ['to hide his face', 'to look taller', 'to keep warm', 'to look older'], a: 3 },
     ],
     lines: [
       ['해설', 'It was 1914 in a movie dressing room.'],
@@ -354,7 +354,7 @@ export default {
       'What can you do all by yourself?',
     ],
     quiz: [
-      { q: 'What does ‘light’ mean in this story?', c: ['not clean', 'not pretty', 'not quiet', 'not heavy'], a: 3 },
+      { q: 'What does ‘light’ mean in this story?', c: ['not heavy', 'not pretty', 'not quiet', 'not clean'], a: 0 },
       { q: 'What did the children do when the cupboard was open?', c: ['They ran away.', 'They worked by themselves.', 'They broke the chairs.', 'They fell asleep.'], a: 1 },
     ],
     lines: [
@@ -392,8 +392,8 @@ export default {
       'How can you keep little children safe?',
     ],
     quiz: [
-      { q: 'What does ‘barefoot’ mean?', c: ['with new shoes on', 'with no shoes on', 'with a big hat on', 'with no coat on'], a: 1 },
-      { q: 'What was in the old man’s pocket?', c: ['gold coins', 'candy', 'a small key', 'broken glass'], a: 3 },
+      { q: 'What does ‘barefoot’ mean?', c: ['with no shoes on', 'with new shoes on', 'with a big hat on', 'with no coat on'], a: 0 },
+      { q: 'What was in the old man’s pocket?', c: ['broken glass', 'candy', 'a small key', 'gold coins'], a: 0 },
     ],
     lines: [
       ['해설', 'Haram was at the library.'],
@@ -430,8 +430,8 @@ export default {
       'What do you do when you make a mistake?',
     ],
     quiz: [
-      { q: 'What does ‘borrow’ mean?', c: ['use it and give it back', 'buy it with money', 'make it by hand', 'throw it away'], a: 0 },
-      { q: 'What happened to the book?', c: ['A dog ate it.', 'Abe lost it at school.', 'It got wet in the rain.', 'It fell into a fire.'], a: 2 },
+      { q: 'What does ‘borrow’ mean?', c: ['make it by hand', 'buy it with money', 'use it and give it back', 'throw it away'], a: 2 },
+      { q: 'What happened to the book?', c: ['A dog ate it.', 'Abe lost it at school.', 'It fell into a fire.', 'It got wet in the rain.'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, a boy lived in a log house in America.'],
@@ -444,7 +444,7 @@ export default {
       ['에이브', 'Mr. Crawford, may I borrow this book?'],
       ['크로퍼드', 'Yes, but keep it clean.'],
       ['해설', 'Abe read the book late at night.'],
-      ['해설', 'He put it between the logs in the wall.'],
+      ['해설', 'He put it on a shelf by a crack in the wall.'],
       ['해설', 'That night, it rained and rained.'],
       ['에이브', 'Oh no! The book is all wet!'],
       ['새어머니', 'What will you do, Abe?'],
@@ -468,8 +468,8 @@ export default {
       'What is your dream for the world?',
     ],
     quiz: [
-      { q: 'What does ‘law’ mean?', c: ['a rule for everyone', 'a song for children', 'a kind of bus', 'a place to play'], a: 0 },
-      { q: 'What did the people in Montgomery do?', c: ['They broke the bus.', 'They did not ride the bus.', 'They bought a new bus.', 'They slept on the bus.'], a: 1 },
+      { q: 'What does ‘law’ mean?', c: ['a song for children', 'a rule for everyone', 'a kind of bus', 'a place to play'], a: 1 },
+      { q: 'What did the people in Montgomery do?', c: ['They broke the bus.', 'They slept on the bus.', 'They bought a new bus.', 'They did not ride the bus.'], a: 3 },
     ],
     lines: [
       ['해설', 'Martin was a boy in Atlanta in the 1930s.'],
@@ -478,7 +478,7 @@ export default {
       ['친구', 'I can’t play with you now. My dad said no.'],
       ['마틴', 'Why? Did I do something wrong?'],
       ['친구', 'No. I am white, and you are Black.'],
-      ['해설', 'Martin ran home and cried.'],
+      ['해설', 'Martin was shocked. He asked his parents about it.'],
       ['어머니', 'Martin, you are as good as anyone.'],
       ['해설', 'In those days, there were unfair laws.'],
       ['해설', 'Black children could not go to school with white children.'],
@@ -506,8 +506,8 @@ export default {
       'How can your hands help someone?',
     ],
     quiz: [
-      { q: 'What does ‘ground’ mean?', c: ['the sky over us', 'the roof of a house', 'the earth under our feet', 'a big blackboard'], a: 2 },
-      { q: 'What did Mother Teresa ask in 1979?', c: ['Give me a bigger dinner.', 'Build me a new house.', 'Send me a long letter.', 'Give the dinner money to the poor.'], a: 3 },
+      { q: 'What does ‘ground’ mean?', c: ['the sky over us', 'the roof of a house', 'a big blackboard', 'the earth under our feet'], a: 3 },
+      { q: 'What did Mother Teresa ask in 1979?', c: ['Give me a bigger dinner.', 'Give the dinner money to the poor.', 'Send me a long letter.', 'Build me a new house.'], a: 1 },
     ],
     lines: [
       ['해설', 'It was the winter of 1948 in Kolkata, India.'],
@@ -544,8 +544,8 @@ export default {
       'When did you say sorry to a friend?',
     ],
     quiz: [
-      { q: 'What does ‘forgive’ mean?', c: ['run faster than someone', 'laugh at someone', 'hide from someone', 'stop being angry at someone'], a: 3 },
-      { q: 'Who were the judges?', c: ['policemen', 'kings', 'children', 'old teachers'], a: 2 },
+      { q: 'What does ‘forgive’ mean?', c: ['run faster than someone', 'laugh at someone', 'stop being angry at someone', 'hide from someone'], a: 2 },
+      { q: 'Who were the judges?', c: ['children', 'kings', 'policemen', 'old teachers'], a: 0 },
     ],
     lines: [
       ['해설', 'About a hundred years ago, there was a special home in Warsaw.'],
@@ -583,8 +583,8 @@ export default {
       'When were you very kind to someone?',
     ],
     quiz: [
-      { q: 'What does ‘patient’ mean here?', c: ['a person who cooks food', 'a sick person in a hospital', 'a kind of door', 'a doctor’s house'], a: 1 },
-      { q: 'What did Dr. Jang leave open at night?', c: ['the back door', 'the front window', 'his bag', 'the medicine box'], a: 0 },
+      { q: 'What does ‘patient’ mean here?', c: ['a sick person in a hospital', 'a person who cooks food', 'a kind of door', 'a doctor’s house'], a: 0 },
+      { q: 'What did Dr. Jang leave open at night?', c: ['the medicine box', 'the front window', 'his bag', 'the back door'], a: 3 },
     ],
     lines: [
       ['해설', 'One night, a man was sad in a Busan hospital.'],
@@ -604,7 +604,7 @@ export default {
       ['해설', 'He came south with only one son.'],
       ['해설', 'His wife and other children stayed in the north.'],
       ['장기려', 'I will care for people here. Someone may help my family.'],
-      ['해설', 'In 1951, he opened a free clinic in Busan.'],
+      ['해설', 'In 1951, he began to work at a free clinic in Busan.'],
       ['해설', 'Many sick people came every day.'],
       ['장기려', 'Next, please. Where does it hurt?'],
       ['해설', 'He lived in a small room at the top of the hospital.'],
@@ -623,7 +623,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘trumpet’ mean?', c: ['something you wear on your feet', 'a kind of soup', 'something you blow to make music', 'a small house'], a: 2 },
-      { q: 'Why did Father Lee draw feet on paper?', c: ['to make good shoes', 'to make a big map', 'to teach math', 'to play a game'], a: 0 },
+      { q: 'Why did Father Lee draw feet on paper?', c: ['to teach math', 'to make a big map', 'to make good shoes', 'to play a game'], a: 2 },
     ],
     lines: [
       ['해설', 'Tonj is a town in South Sudan, in Africa.'],
@@ -661,7 +661,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘faraway’ mean?', c: ['very close to home', 'very cheap', 'very easy', 'a long way from here'], a: 3 },
-      { q: 'What did Esther become in 1900?', c: ['a singer', 'a doctor', 'a ship captain', 'a cook'], a: 1 },
+      { q: 'What did Esther become in 1900?', c: ['a singer', 'a ship captain', 'a doctor', 'a cook'], a: 2 },
     ],
     lines: [
       ['해설', 'A girl named Kim Jeomdong lived in Seoul long ago.'],
@@ -699,8 +699,8 @@ export default {
       'What picture would you send to your family?',
     ],
     quiz: [
-      { q: 'What does ‘sent’ mean here?', c: ['kept it in a box', 'made it go to another place', 'lost it on the beach', 'cut it in two'], a: 1 },
-      { q: 'Why did he make the same picture two times?', c: ['for two crabs', 'for two shops', 'for his two teachers', 'for his two sons'], a: 3 },
+      { q: 'What does ‘sent’ mean here?', c: ['kept it in a box', 'cut it in two', 'lost it on the beach', 'made it go to another place'], a: 3 },
+      { q: 'Why did he make the same picture two times?', c: ['for his two sons', 'for two shops', 'for his two teachers', 'for two crabs'], a: 0 },
     ],
     lines: [
       ['해설', 'A crab on Jeju Island tells this story. We imagined it.'],
@@ -738,7 +738,7 @@ export default {
       'What do you see every day in your town?',
     ],
     quiz: [
-      { q: 'What does ‘bare’ mean in this story?', c: ['with no leaves', 'with many birds', 'with red apples', 'with a small house'], a: 0 },
+      { q: 'What does ‘bare’ mean in this story?', c: ['with red apples', 'with many birds', 'with no leaves', 'with a small house'], a: 2 },
       { q: 'What did Soo-keun like to paint?', c: ['kings and queens', 'big ships and planes', 'people at work and trees', 'lions and tigers'], a: 2 },
     ],
     lines: [

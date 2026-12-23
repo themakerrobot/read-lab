@@ -10,8 +10,8 @@ export default {
       'Which table can you go under at home?',
     ],
     quiz: [
-      { q: 'What does ‘hold’ my legs mean?', c: ['take them in your hands', 'paint them', 'count them', 'kick them'], a: 0 },
-      { q: 'What did the children do when the shaking stopped?', c: ['They took the elevator.', 'They stood by the window.', 'They walked down the stairs.', 'They went to sleep.'], a: 2 },
+      { q: 'What does ‘hold’ my legs mean?', c: ['count them one by one', 'paint them with a brush', 'take them in your hands', 'kick them with your foot'], a: 2 },
+      { q: 'What did the children do when the shaking stopped?', c: ['They walked down the stairs.', 'They stood by the window.', 'They took the elevator.', 'They went to sleep.'], a: 0 },
     ],
     lines: [
       ['해설', 'There was an earthquake drill at school today.'],
@@ -46,8 +46,8 @@ export default {
       'Where can your family meet outside?',
     ],
     quiz: [
-      { q: 'What does ‘hide’ mean?', c: ['run very fast', 'sing a song', 'open a door', 'go where no one can see you'], a: 3 },
-      { q: 'What did Yuna do after she went out the door?', c: ['She opened it again.', 'She closed it.', 'She took the elevator.', 'She went back for a hat.'], a: 1 },
+      { q: 'What does ‘hide’ mean?', c: ['go where no one sees you', 'sing a song with friends', 'open a door for someone', 'run very fast in a race'], a: 0 },
+      { q: 'What did Yuna do after she went out the door?', c: ['She opened it again.', 'She went back for a hat.', 'She took the elevator.', 'She closed it.'], a: 3 },
     ],
     lines: [
       ['해설', 'Yuna and her teddy bear visited a fire station.'],
@@ -118,7 +118,7 @@ export default {
       'Who will you check seat belts with?',
     ],
     quiz: [
-      { q: 'What is a ‘market’?', c: ['a place to sleep', 'a place to buy things', 'a kind of car', 'a kind of belt'], a: 1 },
+      { q: 'What is a ‘market’?', c: ['a place to sleep', 'a kind of belt', 'a kind of car', 'a place to buy things'], a: 3 },
       { q: 'What did the seat belt do when the car stopped?', c: ['It broke.', 'It fell on the floor.', 'It got longer.', 'It held Somi.'], a: 3 },
     ],
     lines: [
@@ -154,8 +154,8 @@ export default {
       'What will you take when you go swimming?',
     ],
     quiz: [
-      { q: 'What is a ‘life jacket’ for?', c: ['It keeps you dry.', 'It makes you tall.', 'It helps you float.', 'It helps you sleep.'], a: 2 },
-      { q: 'What did Little Bear throw to Otter?', c: ['a swim ring', 'a big rock', 'a fish', 'a towel'], a: 0 },
+      { q: 'What is a ‘life jacket’ for?', c: ['It keeps you dry.', 'It helps you float.', 'It makes you tall.', 'It helps you sleep.'], a: 1 },
+      { q: 'What did Little Bear throw to Otter?', c: ['a big rock', 'a swim ring', 'a fish', 'a towel'], a: 1 },
     ],
     lines: [
       ['해설', 'It was summer. Teacher Duck had a water class.'],
@@ -190,8 +190,8 @@ export default {
       'When do you wear a helmet?',
     ],
     quiz: [
-      { q: 'What does ‘bored’ mean?', c: ['very hungry', 'very fast', 'very wet', 'having nothing fun to do'], a: 3 },
-      { q: 'How did Chan go over the crosswalk?', c: ['He rode fast.', 'He walked with his bike.', 'He ran without his bike.', 'He rode with Dad.'], a: 1 },
+      { q: 'What does ‘bored’ mean?', c: ['wanting to eat a lot of food', 'moving faster than a car', 'having nothing fun to do', 'wet from the heavy rain'], a: 2 },
+      { q: 'How did Chan go over the crosswalk?', c: ['He rode fast.', 'He rode with Dad.', 'He ran without his bike.', 'He walked with his bike.'], a: 3 },
     ],
     lines: [
       ['해설', 'On Saturday, Chan found a letter.'],
@@ -226,8 +226,8 @@ export default {
       'Where can you get help in your town?',
     ],
     quiz: [
-      { q: 'What is a ‘stranger’?', c: ['a good friend', 'a person you do not know', 'a small dog', 'a kind of candy'], a: 1 },
-      { q: 'Uncle said Mom was hurt. What did Jiho do?', c: ['She got in the car.', 'She took the candy.', 'She looked for a dog.', 'She said no and moved away.'], a: 3 },
+      { q: 'What is a ‘stranger’?', c: ['a good friend', 'a small dog', 'a person you do not know', 'a kind of candy'], a: 2 },
+      { q: 'Uncle said Mom was hurt. What did Jiho do?', c: ['She got in the car.', 'She said no and moved away.', 'She looked for a dog.', 'She took the candy.'], a: 1 },
     ],
     lines: [
       ['해설', 'Jiho’s family did a play at home.'],
@@ -262,7 +262,7 @@ export default {
       'Do you know your mom’s or dad’s phone number?',
     ],
     quiz: [
-      { q: 'What does ‘busy’ mean in this story?', c: ['full of people', 'very dark', 'very quiet', 'closed'], a: 0 },
+      { q: 'What does ‘busy’ mean in this story?', c: ['very dark', 'full of people', 'very quiet', 'closed'], a: 1 },
       { q: 'Who called Sua’s mom?', c: ['a police officer', 'a teacher', 'the baker', 'a friend'], a: 2 },
     ],
     lines: [
@@ -298,7 +298,7 @@ export default {
       'Where is the bell in your elevator?',
     ],
     quiz: [
-      { q: 'What does ‘push’ the bell mean?', c: ['draw the bell', 'break the bell', 'look for the bell', 'press the bell'], a: 3 },
+      { q: 'What does ‘push’ the bell mean?', c: ['draw the bell', 'press the bell', 'look for the bell', 'break the bell'], a: 1 },
       { q: 'What did Seojun and Grandpa do while they waited?', c: ['They played a word game.', 'They opened the door.', 'They jumped.', 'They went to sleep.'], a: 0 },
     ],
     lines: [
@@ -336,7 +336,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘inside’ the line mean?', c: ['far from the line', 'under the line', 'not over the line', 'on top of the line'], a: 2 },
-      { q: 'Who are Lefty and Righty?', c: ['two hands', 'two shoes', 'two balloons', 'two brothers'], a: 1 },
+      { q: 'Who are Lefty and Righty?', c: ['two hands', 'two balloons', 'two shoes', 'two brothers'], a: 2 },
     ],
     lines: [
       ['해설', 'This is a story about two shoes.'],
@@ -372,7 +372,7 @@ export default {
       'Where do you put your scissors?',
     ],
     quiz: [
-      { q: 'What does ‘sharp’ mean?', c: ['very soft', 'very round', 'able to cut things', 'easy to eat'], a: 2 },
+      { q: 'What does ‘sharp’ mean?', c: ['able to cut things', 'very round', 'very soft', 'easy to eat'], a: 0 },
       { q: 'Who can use the knife?', c: ['a child with a grown-up', 'a child alone', 'a baby', 'two children playing'], a: 0 },
     ],
     lines: [
@@ -408,8 +408,8 @@ export default {
       'What things are hot in your kitchen?',
     ],
     quiz: [
-      { q: 'What does ‘careful’ mean here?', c: ['trying to stay safe', 'very hungry', 'very loud', 'going fast'], a: 0 },
-      { q: 'Why does the handle point to the wall?', c: ['It looks pretty.', 'The wall is cold.', 'Dad is tall.', 'No one can hit it.'], a: 3 },
+      { q: 'What does ‘careful’ mean here?', c: ['very hungry', 'trying to stay safe', 'very loud', 'going fast'], a: 1 },
+      { q: 'Why does the handle point to the wall?', c: ['It looks pretty.', 'So no one hits it.', 'Dad is tall.', 'The wall is cold.'], a: 1 },
     ],
     lines: [
       ['해설', 'Daon was a little reporter at home.'],
@@ -445,8 +445,8 @@ export default {
       'What things use electricity in your home?',
     ],
     quiz: [
-      { q: 'What does ‘wet’ mean?', c: ['with no color', 'with water on it', 'with a big smile', 'with a hat on'], a: 1 },
-      { q: 'What did Grandpa put on the empty holes?', c: ['chopsticks', 'pig noses', 'safety covers', 'wet towels'], a: 2 },
+      { q: 'What does ‘wet’ mean?', c: ['with no color', 'with a big smile', 'with water on it', 'with a hat on'], a: 2 },
+      { q: 'What did Grandpa put on the empty holes?', c: ['chopsticks', 'pig noses', 'wet towels', 'safety covers'], a: 3 },
     ],
     lines: [
       ['해설', 'Two little detectives were at home.'],
@@ -481,7 +481,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘share’ mean?', c: ['lose something', 'give some to others', 'wash your hands', 'close a door'], a: 1 },
-      { q: 'Where did Grandma put her medicine?', c: ['on the table', 'in Jun’s bag', 'under the bed', 'in a high drawer'], a: 3 },
+      { q: 'Where did Grandma put her medicine?', c: ['in a high drawer', 'in Jun’s bag', 'under the bed', 'on the table'], a: 0 },
     ],
     lines: [
       ['해설', 'Jun visited Grandma’s house.'],
@@ -517,7 +517,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘dark’ mean?', c: ['with no light', 'with no wind', 'with no water', 'with no people'], a: 0 },
-      { q: 'What did they do when it was dark?', c: ['They went to the river.', 'They opened the window.', 'They made hand shadows.', 'They used a candle.'], a: 2 },
+      { q: 'What did they do when it was dark?', c: ['They went to the river.', 'They opened the window.', 'They used a candle.', 'They made hand shadows.'], a: 3 },
     ],
     lines: [
       ['해설', 'This is Boreum’s diary.'],
@@ -553,8 +553,8 @@ export default {
       'Where do you rest on a hot day?',
     ],
     quiz: [
-      { q: 'What does ‘thirsty’ mean?', c: ['wanting to sleep', 'wanting to play', 'wanting to run', 'wanting to drink'], a: 3 },
-      { q: 'What did Doyun do first?', c: ['He did not drink water.', 'He called 119.', 'He went home.', 'He sat in a car.'], a: 0 },
+      { q: 'What does ‘thirsty’ mean?', c: ['wanting to sleep', 'wanting to play', 'wanting to drink', 'wanting to run'], a: 2 },
+      { q: 'Why did Doyun feel sick?', c: ['He went home.', 'He called 119.', 'He did not drink water.', 'He sat in a car.'], a: 2 },
     ],
     lines: [
       ['해설', 'It was a very hot day.'],
@@ -589,8 +589,8 @@ export default {
       'Where can you play safely in winter?',
     ],
     quiz: [
-      { q: 'What does ‘thin’ mean?', c: ['very hot', 'not thick', 'very old', 'not cold'], a: 1 },
-      { q: 'What did Mr. Bear use to help Fox?', c: ['a boat', 'a blanket', 'a long pole', 'a sled'], a: 2 },
+      { q: 'What does ‘thin’ mean?', c: ['very hot', 'not cold', 'very old', 'not thick'], a: 3 },
+      { q: 'What did Mr. Bear use to help Fox?', c: ['a long pole', 'a blanket', 'a boat', 'a sled'], a: 0 },
     ],
     lines: [
       ['해설', 'It was winter. The pond was white with ice.'],
@@ -625,8 +625,8 @@ export default {
       'How do you want to say hello to a dog?',
     ],
     quiz: [
-      { q: 'What does ‘pet’ the dog mean here?', c: ['touch it softly', 'call it loudly', 'run after it', 'give it a bath'], a: 0 },
-      { q: 'What should you do when a strange dog comes near?', c: ['Run away.', 'Shout at it.', 'Stand still.', 'Give it a snack.'], a: 2 },
+      { q: 'What does ‘pet’ the dog mean here?', c: ['call it loudly', 'touch it softly', 'run after it', 'give it a bath'], a: 1 },
+      { q: 'What should you do when a strange dog comes near?', c: ['Run away.', 'Stand still.', 'Shout at it.', 'Give it a snack.'], a: 1 },
     ],
     lines: [
       ['해설', 'Bori the dog was in the park with Grandma.'],
@@ -662,7 +662,7 @@ export default {
       'What other things should you keep secret?',
     ],
     quiz: [
-      { q: 'What is a ‘secret’?', c: ['a big gate', 'a thing you do not tell others', 'a thing you eat', 'a new friend'], a: 1 },
+      { q: 'What is a ‘secret’?', c: ['a thing you open and close', 'a thing you ride to school', 'a thing you eat for lunch every day', 'a thing you do not tell others'], a: 3 },
       { q: 'What did the traveler want?', c: ['a warm bed', 'some food', 'a new horse', 'the secret word'], a: 3 },
     ],
     lines: [
@@ -698,8 +698,8 @@ export default {
       'Can you say your address slowly?',
     ],
     quiz: [
-      { q: 'What is an ‘address’?', c: ['a warm drink', 'a loud sound', 'the words for where a home is', 'a kind of phone'], a: 2 },
-      { q: 'Why did Jiwoo call 119?', c: ['Grandpa fell and could not get up.', 'Grandpa was hungry.', 'Jiwoo lost her phone.', 'There was a fire at home.'], a: 0 },
+      { q: 'What is an ‘address’?', c: ['the words for where a home is', 'the name of a warm drink', 'the sound that a fire truck makes', 'the music that a phone plays'], a: 0 },
+      { q: 'Why did Jiwoo call 119?', c: ['There was a fire at home.', 'Grandpa was hungry.', 'Jiwoo lost her phone.', 'Grandpa fell and could not get up.'], a: 3 },
     ],
     lines: [
       ['해설', 'One night, Jiwoo was at home with Grandpa.'],

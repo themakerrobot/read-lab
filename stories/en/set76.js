@@ -10,7 +10,7 @@ export default {
       'What things at your home may have gears inside?',
     ],
     quiz: [
-      { q: 'What does ‘teeth’ mean in this story?', c: ['parts of a mouth', 'numbers on a clock', 'small points on a wheel', 'hands of a clock'], a: 2 },
+      { q: 'What does ‘teeth’ mean in this story?', c: ['parts of a mouth', 'numbers on a clock', 'hands of a clock', 'small points on a wheel'], a: 3 },
       { q: 'Big Gear turns once. How many times does Little Gear turn?', c: ['two times', 'one time', 'ten times', 'twenty times'], a: 0 },
     ],
     lines: [
@@ -47,8 +47,8 @@ export default {
       'Where do you sit on a seesaw?',
     ],
     quiz: [
-      { q: 'The rock ‘blocked’ the road. What does ‘blocked’ mean?', c: ['cleaned the way', 'closed the way', 'painted the way', 'found the way'], a: 1 },
-      { q: 'What did they use to lift the rock?', c: ['a strong rope', 'a big wheel', 'a warm wind', 'a long stick'], a: 3 },
+      { q: 'The rock ‘blocked’ the road. What does ‘blocked’ mean?', c: ['cleaned the way', 'found the way', 'painted the way', 'closed the way'], a: 3 },
+      { q: 'What did they use to lift the rock?', c: ['a long stick', 'a big wheel', 'a warm wind', 'a strong rope'], a: 0 },
     ],
     lines: [
       ['해설', 'A big rock rolled down and blocked the forest road.'],
@@ -84,8 +84,8 @@ export default {
       'Where can you see a rope and a wheel?',
     ],
     quiz: [
-      { q: 'What is a ‘well’ in this story?', c: ['a deep hole with water', 'a tall tree', 'a small house', 'a long road'], a: 0 },
-      { q: 'What did the neighbor bring?', c: ['a horse', 'a wheel', 'a lamp', 'a ladder'], a: 1 },
+      { q: 'What is a ‘well’ in this story?', c: ['a small house', 'a tall tree', 'a deep hole with water', 'a long road'], a: 2 },
+      { q: 'What did the neighbor bring?', c: ['a wheel', 'a horse', 'a lamp', 'a ladder'], a: 0 },
     ],
     lines: [
       ['해설', 'A girl sat with her grandma in the yard.'],
@@ -120,8 +120,8 @@ export default {
       'Where do you see ramps in your town?',
     ],
     quiz: [
-      { q: 'What does ‘heavy’ mean?', c: ['easy to break', 'good to eat', 'nice to see', 'hard to lift'], a: 3 },
-      { q: 'What did Turtle put at the door?', c: ['a big book', 'a soft bed', 'a long board', 'a new chair'], a: 2 },
+      { q: 'What does ‘heavy’ mean?', c: ['easy to break', 'hard to lift', 'nice to see', 'good to eat'], a: 1 },
+      { q: 'What did Turtle put at the door?', c: ['a big book', 'a long board', 'a soft bed', 'a new chair'], a: 1 },
     ],
     lines: [
       ['해설', 'Today Elephant moves to a new house.'],
@@ -195,8 +195,8 @@ export default {
       'What do you use electricity for?',
     ],
     quiz: [
-      { q: 'What does ‘narrow’ mean?', c: ['not clean', 'not wide', 'not old', 'not cold'], a: 1 },
-      { q: 'Why did the light go out?', c: ['The bulb was sleepy.', 'The river was high.', 'Battery ran away.', 'A wire came out.'], a: 3 },
+      { q: 'What does ‘narrow’ mean?', c: ['not clean', 'not cold', 'not old', 'not wide'], a: 3 },
+      { q: 'Why did the light go out?', c: ['A wire came out.', 'The river was high.', 'Battery ran away.', 'The bulb was sleepy.'], a: 0 },
     ],
     lines: [
       ['해설', 'There was a small flashlight in a tent by the river.'],
@@ -232,8 +232,8 @@ export default {
       'Do you turn off the light when you go out?',
     ],
     quiz: [
-      { q: 'What are ‘footprints’?', c: ['marks from feet', 'warm shoes', 'songs of birds', 'old pictures'], a: 0 },
-      { q: 'Who pushed Switch last night?', c: ['Lamp', 'Cat', 'Judge Owl', 'the moon'], a: 1 },
+      { q: 'What are ‘footprints’?', c: ['warm shoes', 'marks from feet', 'songs of birds', 'old pictures'], a: 1 },
+      { q: 'Who pushed Switch last night?', c: ['Lamp', 'the moon', 'Judge Owl', 'Cat'], a: 3 },
     ],
     lines: [
       ['해설', 'Bang, bang, bang! There was a trial at the palace.'],
@@ -268,8 +268,8 @@ export default {
       'Can you guess things with your eyes closed?',
     ],
     quiz: [
-      { q: 'What is ‘mud’?', c: ['dry, white snow', 'a green leaf', 'a small stone', 'wet, soft earth'], a: 3 },
-      { q: 'How does Robot know how far a tree is?', c: ['It smells the leaves.', 'It asks the bird.', 'It listens for sound.', 'It reads a book.'], a: 2 },
+      { q: 'What is ‘mud’?', c: ['dry, white snow', 'a green leaf', 'wet, soft earth', 'a small stone'], a: 2 },
+      { q: 'How does Robot know how far a tree is?', c: ['It smells the leaves.', 'It asks the bird.', 'It reads a book.', 'It listens for sound.'], a: 3 },
     ],
     lines: [
       ['해설', 'A small robot came into the forest.'],
@@ -305,8 +305,8 @@ export default {
       'What things in your home go round and round?',
     ],
     quiz: [
-      { q: 'What does ‘dust’ mean?', c: ['cold water', 'sweet bread', 'small, dry dirt', 'a loud song'], a: 2 },
-      { q: 'When does the coil become a magnet?', c: ['when electricity runs', 'when it rains', 'when mice sing', 'when it is dark'], a: 0 },
+      { q: 'What does ‘dust’ mean?', c: ['small, dry dirt', 'sweet bread', 'cold water', 'a loud song'], a: 0 },
+      { q: 'When does the coil become a magnet?', c: ['when it rains', 'when electricity runs', 'when mice sing', 'when it is dark'], a: 1 },
     ],
     lines: [
       ['해설', 'A toy robot was broken. It could not move its arm.'],
@@ -341,8 +341,8 @@ export default {
       'Can you make a secret sign with three lamps?',
     ],
     quiz: [
-      { q: 'What does ‘remember’ mean?', c: ['run very fast', 'keep in your mind', 'clean the floor', 'open a door'], a: 1 },
-      { q: 'What did the robot do with the ball?', c: ['It ate the ball.', 'It hid the ball.', 'It painted the ball.', 'It kicked the ball.'], a: 3 },
+      { q: 'What does ‘remember’ mean?', c: ['keep in your mind', 'run very fast', 'clean the floor', 'open a door'], a: 0 },
+      { q: 'What did the robot do with the ball?', c: ['It kicked the ball.', 'It hid the ball.', 'It painted the ball.', 'It ate the ball.'], a: 0 },
     ],
     lines: [
       ['해설', 'Think of a tiny palace in a robot’s head.'],
@@ -378,8 +378,8 @@ export default {
       'How do you brush your teeth, step by step?',
     ],
     quiz: [
-      { q: 'What does ‘spread’ mean here?', c: ['put jam all over bread', 'cut bread in two', 'wash a dirty spoon', 'close a small jar'], a: 0 },
-      { q: 'What must Robot do first?', c: ['Eat the bread.', 'Open the jar.', 'Look at the sky.', 'Wash the spoon.'], a: 1 },
+      { q: 'What does ‘spread’ mean here?', c: ['wash a dirty spoon', 'cut bread in two', 'put jam all over bread', 'close a small jar'], a: 2 },
+      { q: 'What must Robot do first?', c: ['Open the jar.', 'Eat the bread.', 'Look at the sky.', 'Wash the spoon.'], a: 0 },
     ],
     lines: [
       ['해설', 'Hana and Dad went on a picnic with Robot.'],
@@ -416,7 +416,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘repeat’ mean?', c: ['stop it now', 'do it alone', 'throw it away', 'do it again'], a: 3 },
-      { q: 'How many tulips did they have in spring?', c: ['two', 'four', 'ten', 'eight'], a: 2 },
+      { q: 'How many tulips did they have in spring?', c: ['two', 'ten', 'four', 'eight'], a: 1 },
     ],
     lines: [
       ['해설', 'Grandpa had ten tulip bulbs.'],
@@ -489,7 +489,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘mistake’ mean?', c: ['something sweet', 'something wrong', 'something new', 'something wet'], a: 1 },
-      { q: 'Where did the robot go at first?', c: ['to Grandma’s house', 'to the school', 'to the bakery', 'to the pond'], a: 3 },
+      { q: 'Where did the robot go at first?', c: ['to Grandma’s house', 'to the pond', 'to the bakery', 'to the school'], a: 1 },
     ],
     lines: [
       ['해설', 'The baker ran to Detective Cat.'],
@@ -527,8 +527,8 @@ export default {
       'What will you draw first on a map of your room?',
     ],
     quiz: [
-      { q: 'What does a ‘map’ show?', c: ['where things are', 'how food tastes', 'who is singing', 'what time it is'], a: 0 },
-      { q: 'What did the robot do at the stairs?', c: ['It jumped.', 'It stopped.', 'It fell down.', 'It went to sleep.'], a: 1 },
+      { q: 'What does a ‘map’ show?', c: ['what time it is', 'how food tastes', 'who is singing', 'where things are'], a: 3 },
+      { q: 'What did the robot do at the stairs?', c: ['It jumped.', 'It fell down.', 'It stopped.', 'It went to sleep.'], a: 2 },
     ],
     lines: [
       ['해설', 'The family went out. Beep! A robot woke up.'],
@@ -567,7 +567,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘guess’ mean?', c: ['sing without music', 'walk without shoes', 'eat without a spoon', 'think without being sure'], a: 3 },
-      { q: 'What did Speaker think Sister wanted?', c: ['milk for a cat', 'a book for school', 'flour for a cake', 'a bed for Mom'], a: 2 },
+      { q: 'What did Speaker think Sister wanted?', c: ['milk for a cat', 'flour for a cake', 'a book for school', 'a bed for Mom'], a: 1 },
     ],
     lines: [
       ['해설', 'Crash! Sister hit the block castle by mistake.'],
@@ -605,7 +605,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘safe’ mean?', c: ['not in school', 'not on time', 'not in danger', 'not very big'], a: 2 },
-      { q: 'What color was the light when the car stopped?', c: ['red', 'green', 'blue', 'white'], a: 0 },
+      { q: 'What color was the light when the car stopped?', c: ['green', 'red', 'blue', 'white'], a: 1 },
     ],
     lines: [
       ['해설', 'Today a car takes a test on a test road.'],
@@ -642,8 +642,8 @@ export default {
       'What name will you give your sea robot?',
     ],
     quiz: [
-      { q: 'What does ‘deep’ mean?', c: ['very bright', 'far down', 'near the sky', 'full of fish'], a: 1 },
-      { q: 'What came up from the sea floor?', c: ['cold milk', 'white snow', 'a small boat', 'hot water'], a: 3 },
+      { q: 'What does ‘deep’ mean?', c: ['very bright', 'near the sky', 'far down', 'full of fish'], a: 2 },
+      { q: 'What came up from the sea floor?', c: ['cold milk', 'white snow', 'hot water', 'a small boat'], a: 2 },
     ],
     lines: [
       ['해설', 'A ship was far out at sea.'],
@@ -679,8 +679,8 @@ export default {
       'What one thing will you take to Mars?',
     ],
     quiz: [
-      { q: 'What does ‘slowly’ mean?', c: ['not fast', 'not alone', 'not near', 'not loudly'], a: 0 },
-      { q: 'How many wheels does Rover have?', c: ['two', 'six', 'four', 'ten'], a: 1 },
+      { q: 'What does ‘slowly’ mean?', c: ['not alone', 'not fast', 'not near', 'not loudly'], a: 1 },
+      { q: 'How many wheels does Rover have?', c: ['two', 'ten', 'four', 'six'], a: 3 },
     ],
     lines: [
       ['해설', 'One day, a message came from Mars.'],
@@ -715,8 +715,8 @@ export default {
       'What can you make after you look at a plant?',
     ],
     quiz: [
-      { q: 'What does a ‘hook’ look like?', c: ['a round ball', 'a flat paper', 'a square box', 'a bent finger'], a: 3 },
-      { q: 'What did George use to look at the burr?', c: ['a camera', 'a mirror', 'a microscope', 'a candle'], a: 2 },
+      { q: 'What does a ‘hook’ look like?', c: ['a round ball', 'a flat paper', 'a bent finger', 'a square box'], a: 2 },
+      { q: 'What did George use to look at the burr?', c: ['a camera', 'a mirror', 'a candle', 'a microscope'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, George de Mestral lived in Switzerland.'],
@@ -740,6 +740,7 @@ export default {
       ['조르주', 'It sticks, and it comes off. We did it!'],
       ['해설', 'Now we see it on shoes and bags.'],
       ['강아지', 'Woof! The burrs on me helped the world!'],
+      ['해설', 'George’s words here are made up. But the burrs are true!'],
       ['해설', 'Look closely, and you may find a new idea.'],
     ],
   },

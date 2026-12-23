@@ -10,7 +10,7 @@ export default {
       'Who helped you when you had a hard time?',
     ],
     quiz: [
-      { q: 'What does ‘embroidered’ mean?', c: ['sang a song', 'made a picture with thread', 'ran very fast', 'cooked some food'], a: 1 },
+      { q: 'What does ‘embroidered’ mean?', c: ['sang a song', 'ran very fast', 'made a picture with thread', 'cooked some food'], a: 2 },
       { q: 'Who carried Sukhyang on its back to a big house?', c: ['a tiger', 'a horse', 'a magpie', 'a deer'], a: 3 },
     ],
     lines: [
@@ -49,8 +49,8 @@ export default {
       'What do you do when someone in your family is sick?',
     ],
     quiz: [
-      { q: 'What does ‘wild goose’ mean here?', c: ['a big bird', 'a small boat', 'a kind of fish', 'an old man'], a: 0 },
-      { q: 'Why did Seongui go across the sea?', c: ['to fight a dragon', 'to marry a princess', 'to get medicine for his mother', 'to sell a flute'], a: 2 },
+      { q: 'What does ‘wild goose’ mean here?', c: ['a small boat', 'a big bird', 'a kind of fish', 'an old man'], a: 1 },
+      { q: 'Why did Seongui go across the sea?', c: ['to fight a dragon', 'to get medicine for his mother', 'to marry a princess', 'to sell a flute'], a: 1 },
     ],
     lines: [
       ['해설', 'This is an old Korean novel about a good prince.'],
@@ -88,8 +88,8 @@ export default {
       'Do you like riddles? Which one is the best?',
     ],
     quiz: [
-      { q: 'What does a ‘riddle’ ask you to do?', c: ['run and jump', 'eat something new', 'draw a big picture', 'think and find the answer'], a: 3 },
-      { q: 'Why did Chiwon work in the minister’s house?', c: ['He broke a mirror.', 'He lost a box.', 'He was a cook.', 'He liked chickens.'], a: 0 },
+      { q: 'What does a ‘riddle’ ask you to do?', c: ['think and find the answer', 'eat something new', 'draw a big picture', 'run and jump'], a: 0 },
+      { q: 'Why did Chiwon work in the minister’s house?', c: ['He liked chickens.', 'He lost a box.', 'He was a cook.', 'He broke a mirror.'], a: 3 },
     ],
     lines: [
       ['해설', 'Choe Chiwon was a real scholar from old Korea.'],
@@ -127,8 +127,8 @@ export default {
       'What funny story can you tell your friends?',
     ],
     quiz: [
-      { q: 'What does ‘oldest’ mean?', c: ['having the most food', 'the tallest one', 'having the most years', 'the fastest one'], a: 2 },
-      { q: 'What did Toad’s sons do with their trees?', c: ['They made a boat.', 'They made tools.', 'They built a house.', 'They cooked rice cakes.'], a: 1 },
+      { q: 'What does ‘oldest’ mean?', c: ['having the most years', 'the tallest one', 'having the most food', 'the fastest one'], a: 0 },
+      { q: 'What did Toad’s sons do with their trees?', c: ['They made a boat.', 'They built a house.', 'They made tools.', 'They cooked rice cakes.'], a: 2 },
     ],
     lines: [
       ['해설', 'One morning, Deer had a big party in the forest.'],
@@ -165,7 +165,7 @@ export default {
       'How can you help a friend who is treated badly?',
     ],
     quiz: [
-      { q: 'What does ‘truth’ mean?', c: ['a kind of nest', 'a loud song', 'a big party', 'what really happened'], a: 3 },
+      { q: 'What does ‘truth’ mean?', c: ['a kind of nest', 'what really happened', 'a big party', 'a loud song'], a: 1 },
       { q: 'Why did Pigeon give Toad gifts at night?', c: ['It was Toad’s birthday.', 'Toad was very hungry.', 'He wanted Toad to lie.', 'He wanted a new nest.'], a: 2 },
     ],
     lines: [
@@ -203,7 +203,7 @@ export default {
       'When did you feel that something was not fair?',
     ],
     quiz: [
-      { q: 'What does ‘fair’ mean?', c: ['having a lot of money', 'treating everyone the right way', 'singing very well', 'being very hungry'], a: 1 },
+      { q: 'What does ‘fair’ mean?', c: ['treating everyone the right way', 'having a lot of money', 'singing very well', 'being very hungry'], a: 0 },
       { q: 'What did Ibis give to Stork?', c: ['tasty bugs', 'a gold ring', 'a new nest', 'a red flower'], a: 0 },
     ],
     lines: [
@@ -240,8 +240,8 @@ export default {
       'What job can you do well in your class?',
     ],
     quiz: [
-      { q: 'What does ‘proud’ mean here?', c: ['feeling very sleepy', 'being cold and wet', 'thinking I am the best', 'having no friends'], a: 2 },
-      { q: 'Who said sorry to the lady?', c: ['Granny Thimble', 'Miss Needle', 'Lady Ruler', 'Miss Scissors'], a: 0 },
+      { q: 'What does ‘proud’ mean here?', c: ['feeling very sleepy', 'being cold and wet', 'having no friends', 'thinking I am the best'], a: 3 },
+      { q: 'Who said sorry to the lady?', c: ['Miss Scissors', 'Miss Needle', 'Lady Ruler', 'Granny Thimble'], a: 3 },
     ],
     lines: [
       ['해설', 'Shh! This is a lady’s sewing room long ago.'],
@@ -315,7 +315,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘round’ mean?', c: ['like a box', 'like a ball', 'like a stick', 'like a star'], a: 1 },
-      { q: 'Who gave Kim Won food when he was round?', c: ['the princess', 'the monster', 'the Dragon Prince', 'Okhyang'], a: 3 },
+      { q: 'Who gave Kim Won food when he was round?', c: ['the princess', 'the monster', 'Okhyang', 'the Dragon Prince'], a: 2 },
     ],
     lines: [
       ['해설', 'Long ago, a strange baby was born.'],
@@ -352,8 +352,8 @@ export default {
       'Did you ever say sorry for a wrong idea?',
     ],
     quiz: [
-      { q: 'What does ‘trust’ mean?', c: ['believe someone is honest', 'be angry at someone', 'run after someone', 'forget someone'], a: 0 },
-      { q: 'Who took the money from the shop?', c: ['Gwangmun', 'the house owner', 'the owner’s nephew', 'a hungry child'], a: 2 },
+      { q: 'What does ‘trust’ mean?', c: ['forget someone', 'be angry at someone', 'run after someone', 'believe someone is honest'], a: 3 },
+      { q: 'Who took the money from the shop?', c: ['the owner’s nephew', 'the house owner', 'Gwangmun', 'a hungry child'], a: 0 },
     ],
     lines: [
       ['해설', 'This is an old story by Park Jiwon.'],
@@ -389,8 +389,8 @@ export default {
       'When were you brave?',
     ],
     quiz: [
-      { q: 'What does ‘valley’ mean?', c: ['a tall building', 'a very small room', 'the middle of the sea', 'low land between hills'], a: 3 },
-      { q: 'What did the old monk change into?', c: ['a tiger', 'a rock', 'a bird', 'a king'], a: 0 },
+      { q: 'What does ‘valley’ mean?', c: ['a tall building', 'low land between hills', 'the middle of the sea', 'a very small room'], a: 1 },
+      { q: 'What did the old monk change into?', c: ['a king', 'a rock', 'a bird', 'a tiger'], a: 3 },
     ],
     lines: [
       ['해설', 'This is an old story from the book Yongjae Chonghwa.'],
@@ -427,8 +427,8 @@ export default {
       'How do you share one thing with your friends?',
     ],
     quiz: [
-      { q: 'What does ‘share’ mean?', c: ['run very fast', 'pay a lot of money', 'use something together', 'hide something well'], a: 2 },
-      { q: 'What part of the horse did Mr. Donggyeong buy?', c: ['the head', 'the tail', 'the back', 'the legs'], a: 1 },
+      { q: 'What does ‘share’ mean?', c: ['run very fast', 'use something together', 'pay a lot of money', 'hide something well'], a: 1 },
+      { q: 'What part of the horse did Mr. Donggyeong buy?', c: ['the head', 'the back', 'the tail', 'the legs'], a: 2 },
     ],
     lines: [
       ['해설', 'This is a funny story from an old Korean book.'],
@@ -466,7 +466,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘joke’ mean?', c: ['a kind of bird', 'a long sleep', 'a hard test', 'something you do for fun'], a: 3 },
-      { q: 'Why did the old monk climb the tree?', c: ['to see a fire', 'to sleep there', 'to get a silver spoon', 'to feed a cat'], a: 2 },
+      { q: 'Why did the old monk climb the tree?', c: ['to see a fire', 'to get a silver spoon', 'to sleep there', 'to feed a cat'], a: 1 },
     ],
     lines: [
       ['해설', 'A boy and his grandma sat together.'],
@@ -539,8 +539,8 @@ export default {
       'What did you see in your family’s faces today?',
     ],
     quiz: [
-      { q: 'What does ‘mistake’ mean?', c: ['something sweet', 'a big tree', 'something wrong', 'an old king'], a: 2 },
-      { q: 'What is behind our neck when we look up?', c: ['lines', 'a spoon', 'a flower', 'snow'], a: 0 },
+      { q: 'What does ‘mistake’ mean?', c: ['something wrong', 'a big tree', 'something sweet', 'an old king'], a: 0 },
+      { q: 'What is behind our neck when we look up?', c: ['a spoon', 'lines', 'a flower', 'snow'], a: 1 },
     ],
     lines: [
       ['해설', 'Grandpa was giving rice to the baby.'],
@@ -577,8 +577,8 @@ export default {
       'Who do you want to say thank you to?',
     ],
     quiz: [
-      { q: 'What does ‘silk’ mean here?', c: ['soft, pretty cloth', 'hot soup', 'a kind of paper', 'a small bag'], a: 0 },
-      { q: 'Why was the woman crying?', c: ['She lost her silk.', 'She could not find a horse.', 'She did not like China.', 'She had no money to bury her parents.'], a: 3 },
+      { q: 'What does ‘silk’ mean here?', c: ['a kind of paper', 'hot soup', 'soft, pretty cloth', 'a small bag'], a: 2 },
+      { q: 'Why was the woman crying?', c: ['She lost her silk.', 'She could not find a horse.', 'She had no money to bury her parents.', 'She did not like China.'], a: 2 },
     ],
     lines: [
       ['해설', 'Hong Suneon spoke Chinese for Korean officials.'],
@@ -588,7 +588,7 @@ export default {
       ['여인', 'My parents died here, far from home.'],
       ['여인', 'I have no money to bury them.'],
       ['홍순언', 'How much do you need?'],
-      ['여인', 'It is 300 pieces of silver. It is too much.'],
+      ['여인', 'It is 300 pieces of gold. It is too much.'],
       ['해설', 'Hong gave her all his money.'],
       ['홍순언', 'Take this, and live freely.'],
       ['여인', 'Thank you! Please tell me your name!'],
@@ -615,8 +615,8 @@ export default {
       'When did you try hard to help your family?',
     ],
     quiz: [
-      { q: 'What does ‘blind’ mean?', c: ['not able to walk', 'not able to see', 'very angry', 'very young'], a: 1 },
-      { q: 'How did the young woman get home at night?', c: ['She took a boat.', 'She rode a horse.', 'She ran with her mother.', 'She rode a tiger.'], a: 3 },
+      { q: 'What does ‘blind’ mean?', c: ['not able to see', 'not able to walk', 'very angry', 'very young'], a: 0 },
+      { q: 'How did the young woman get home at night?', c: ['She rode a tiger.', 'She rode a horse.', 'She ran with her mother.', 'She took a boat.'], a: 0 },
     ],
     lines: [
       ['해설', 'A tiger will tell us this old Korean story.'],
@@ -653,7 +653,7 @@ export default {
       'How did you help a friend with a problem?',
     ],
     quiz: [
-      { q: 'What does ‘promise’ mean?', c: ['words you must keep', 'a big party', 'a bowl of rice', 'a new dress'], a: 0 },
+      { q: 'What does ‘promise’ mean?', c: ['a new dress', 'a big party', 'a bowl of rice', 'words you must keep'], a: 3 },
       { q: 'What did the sister cook for the guest?', c: ['fish', 'noodles', 'rice', 'eggs'], a: 2 },
     ],
     lines: [
@@ -691,8 +691,8 @@ export default {
       'When did you stay calm and think well?',
     ],
     quiz: [
-      { q: 'What does ‘calm’ mean?', c: ['loud and angry', 'tired and hungry', 'fast and strong', 'quiet and not afraid'], a: 3 },
-      { q: 'What did one fire mean?', c: ['Everything is fine.', 'The king is here.', 'Many enemies are coming.', 'It is time to eat.'], a: 0 },
+      { q: 'What does ‘calm’ mean?', c: ['loud and angry', 'tired and hungry', 'quiet and not afraid', 'fast and strong'], a: 2 },
+      { q: 'What did one fire mean?', c: ['The king is here.', 'Everything is fine.', 'Many enemies are coming.', 'It is time to eat.'], a: 1 },
     ],
     lines: [
       ['해설', 'This is about a real fight in 1624.'],
@@ -729,7 +729,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘greedy’ mean?', c: ['always sleeping', 'always singing', 'always wanting more', 'always helping'], a: 2 },
-      { q: 'Where was the cicada caught?', c: ['in a bird’s nest', 'in a spider’s web', 'in a deep river', 'in a small box'], a: 1 },
+      { q: 'Where was the cicada caught?', c: ['in a bird’s nest', 'in a small box', 'in a deep river', 'in a spider’s web'], a: 3 },
     ],
     lines: [
       ['해설', 'One summer day, Yi Gyubo walked under a tree.'],

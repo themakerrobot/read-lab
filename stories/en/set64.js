@@ -11,7 +11,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘stiff’ mean?', c: ['very wet', 'not easy to bend', 'very long', 'full of color'], a: 1 },
-      { q: 'Who moves into the empty hole?', c: ['the bug', 'the owl', 'the woodpecker', 'the squirrel'], a: 3 },
+      { q: 'Who moves into the empty hole?', c: ['the squirrel', 'the owl', 'the woodpecker', 'the bug'], a: 0 },
     ],
     lines: [
       ['해설', 'One spring morning, an old oak tree woke up.'],
@@ -49,8 +49,8 @@ export default {
       'Did you ever hear a cuckoo sing?',
     ],
     quiz: [
-      { q: 'What does ‘hatched’ mean?', c: ['came out of an egg', 'fell into the water', 'sang a song', 'went to sleep'], a: 0 },
-      { q: 'What did the small bird bring to the baby?', c: ['leaves', 'bugs', 'blue eggs', 'water'], a: 1 },
+      { q: 'What does ‘hatched’ mean?', c: ['fell into the water', 'came out of an egg', 'sang a song', 'went to sleep'], a: 1 },
+      { q: 'What did the small bird bring to the baby?', c: ['leaves', 'blue eggs', 'bugs', 'water'], a: 2 },
     ],
     lines: [
       ['해설', 'A small bird made a nest in a bush.'],
@@ -88,7 +88,7 @@ export default {
       'What would you do for a bird at your house?',
     ],
     quiz: [
-      { q: 'What does ‘empty’ mean?', c: ['very heavy', 'made of gold', 'nothing inside', 'too noisy'], a: 2 },
+      { q: 'What does ‘empty’ mean?', c: ['very heavy', 'made of gold', 'too noisy', 'nothing inside'], a: 3 },
       { q: 'What did the swallow use to fix the nest?', c: ['mud and straw', 'paper and glue', 'big stones', 'feathers and milk'], a: 0 },
     ],
     lines: [
@@ -126,8 +126,8 @@ export default {
       'What can you hear when it is dark and quiet?',
     ],
     quiz: [
-      { q: 'What does ‘quiet’ mean?', c: ['very bright', 'very hungry', 'with little sound', 'far away'], a: 2 },
-      { q: 'Where are the owl’s real ears?', c: ['on top of its head', 'under its wings', 'on its feet', 'under the feathers on its face'], a: 3 },
+      { q: 'What does ‘quiet’ mean?', c: ['very bright', 'very hungry', 'far away', 'with little sound'], a: 3 },
+      { q: 'Where are the owl’s real ears?', c: ['on top of its head', 'under its feathers', 'on its feet', 'under its wings'], a: 1 },
     ],
     lines: [
       ['해설', 'It was night. Hedgehog had a radio show.'],
@@ -166,8 +166,8 @@ export default {
       'Did you ever mix up two things that look the same?',
     ],
     quiz: [
-      { q: 'What does ‘backward’ mean?', c: ['up to the sky', 'toward the back', 'under the water', 'around and around'], a: 1 },
-      { q: 'Where do real hummingbirds live?', c: ['only in Korea', 'in the sea', 'only in the Americas', 'on the moon'], a: 2 },
+      { q: 'What does ‘backward’ mean?', c: ['up to the sky', 'under the water', 'toward the back', 'around and around'], a: 2 },
+      { q: 'Where do real hummingbirds live?', c: ['only in Korea', 'in the sea', 'on the moon', 'only in the Americas'], a: 3 },
     ],
     lines: [
       ['해설', 'Soeun ran to her grandfather.'],
@@ -206,8 +206,8 @@ export default {
       'Did you ever make something after many tries?',
     ],
     quiz: [
-      { q: 'What does ‘twig’ mean?', c: ['a big rock', 'a small, thin branch', 'a warm blanket', 'a bird’s tail'], a: 1 },
-      { q: 'What happened to the first twig?', c: ['It broke the nest.', 'A bird ate it.', 'It turned blue.', 'It fell to the ground.'], a: 3 },
+      { q: 'What does ‘twig’ mean?', c: ['a big rock', 'a warm blanket', 'a small, thin branch', 'a bird’s tail'], a: 2 },
+      { q: 'What happened to the first twig?', c: ['It fell to the ground.', 'A bird ate it.', 'It turned blue.', 'It broke the nest.'], a: 0 },
     ],
     lines: [
       ['해설', 'It was the end of winter. The wind was cold.'],
@@ -244,7 +244,7 @@ export default {
       'What animal do you want to write to?',
     ],
     quiz: [
-      { q: 'What does ‘shallow’ mean?', c: ['not deep', 'not clean', 'very hot', 'very salty'], a: 0 },
+      { q: 'What does ‘shallow’ mean?', c: ['very salty', 'not clean', 'very hot', 'not deep'], a: 3 },
       { q: 'What do the cranes eat in the field?', c: ['big fish', 'snow', 'grains of rice', 'red hats'], a: 2 },
     ],
     lines: [
@@ -281,7 +281,7 @@ export default {
       'How are you different from when you were a baby?',
     ],
     quiz: [
-      { q: 'What does ‘gray’ mean here?', c: ['a kind of food', 'a kind of dance', 'a color like a rain cloud', 'a sound in the water'], a: 2 },
+      { q: 'What does ‘gray’ mean here?', c: ['a kind of food', 'a kind of dance', 'a sound in the water', 'a color like a rain cloud'], a: 3 },
       { q: 'What makes flamingos pink?', c: ['their food', 'the sunset', 'pink paint', 'cold water'], a: 0 },
     ],
     lines: [
@@ -320,7 +320,7 @@ export default {
       'What birds do you see in your town?',
     ],
     quiz: [
-      { q: 'What does ‘still’ mean in “Its head is still”?', c: ['very big', 'wet with rain', 'not moving', 'full of food'], a: 2 },
+      { q: 'What does ‘still’ mean in “Its head is still”?', c: ['not moving', 'wet with rain', 'very big', 'full of food'], a: 0 },
       { q: 'Where did the kestrel lay her eggs?', c: ['in the grass', 'in a flower pot', 'on a cloud', 'in a tree hole'], a: 1 },
     ],
     lines: [
@@ -358,8 +358,8 @@ export default {
       'Did you ever find a new way to solve a problem?',
     ],
     quiz: [
-      { q: 'What does ‘clever’ mean?', c: ['very smart', 'very sleepy', 'very small', 'very angry'], a: 0 },
-      { q: 'How does the city crow open a walnut?', c: ['It asks a squirrel.', 'It uses hot water.', 'It drops it in a river.', 'A car breaks it.'], a: 3 },
+      { q: 'What does ‘clever’ mean?', c: ['very small', 'very sleepy', 'very smart', 'very angry'], a: 2 },
+      { q: 'How does the city crow open a walnut?', c: ['It asks a squirrel.', 'A car breaks it.', 'It drops it in a river.', 'It uses hot water.'], a: 1 },
     ],
     lines: [
       ['해설', 'Raccoon Dog was the judge in the forest.'],
@@ -397,7 +397,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘itchy’ mean?', c: ['You want to eat.', 'You want to sleep.', 'You want to sing.', 'You want to scratch.'], a: 3 },
-      { q: 'When did Nymph climb out of the water?', c: ['on a rainy day', 'at night', 'at noon', 'in winter'], a: 1 },
+      { q: 'When did Nymph climb out of the water?', c: ['on a rainy day', 'in winter', 'at noon', 'at night'], a: 3 },
     ],
     lines: [
       ['해설', 'Two friends talked at the bottom of a pond.'],
@@ -435,8 +435,8 @@ export default {
       'What is your best place to hide?',
     ],
     quiz: [
-      { q: 'What does ‘missed’ mean in this story?', c: ['did not catch it', 'said hello', 'went to school', 'ate too much'], a: 0 },
-      { q: 'Why couldn’t the sparrow find Little Mantis?', c: ['He was under a rock.', 'It was dark.', 'He looked like a green leaf.', 'He flew away.'], a: 2 },
+      { q: 'What does ‘missed’ mean in this story?', c: ['went to school', 'said hello', 'did not catch it', 'ate too much'], a: 2 },
+      { q: 'Why couldn’t the sparrow find Little Mantis?', c: ['He was under a rock.', 'It was dark.', 'He flew away.', 'He looked like a green leaf.'], a: 3 },
     ],
     lines: [
       ['해설', 'This is the diary of Little Mantis.'],
@@ -474,7 +474,7 @@ export default {
       'What games do you play with your friends?',
     ],
     quiz: [
-      { q: 'What does ‘match’ mean in this story?', c: ['a small fire', 'a game to win', 'a new shirt', 'a sweet drink'], a: 1 },
+      { q: 'What does ‘match’ mean in this story?', c: ['a small fire', 'a sweet drink', 'a new shirt', 'a game to win'], a: 3 },
       { q: 'What did Rhino Beetle eat when he was a grub?', c: ['tree sap', 'other beetles', 'old, soft leaves', 'fresh flowers'], a: 2 },
     ],
     lines: [
@@ -513,7 +513,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘weak’ mean?', c: ['not strong', 'not pretty', 'very loud', 'very sweet'], a: 0 },
-      { q: 'What came out of the yellow eggs?', c: ['aphids', 'ants', 'baby ladybugs', 'roses'], a: 2 },
+      { q: 'What came out of the yellow eggs?', c: ['aphids', 'baby ladybugs', 'ants', 'roses'], a: 1 },
     ],
     lines: [
       ['해설', 'A rose in the garden was sick.'],
@@ -550,8 +550,8 @@ export default {
       'What sound helps you sleep?',
     ],
     quiz: [
-      { q: 'What does ‘rub’ mean?', c: ['cut into two', 'wash with water', 'jump up high', 'move one thing against another'], a: 3 },
-      { q: 'When does the cricket sing slowly?', c: ['when it is hot', 'when it is cool', 'when it is hungry', 'when it is noon'], a: 1 },
+      { q: 'What does ‘rub’ mean?', c: ['move one thing against another', 'wash something with warm water', 'jump up high and land again', 'cut one thing into two parts'], a: 0 },
+      { q: 'When does the cricket sing slowly?', c: ['when it is hot', 'when it is hungry', 'when it is cool', 'when it is noon'], a: 2 },
     ],
     lines: [
       ['해설', 'Seoa was in bed, but she could not sleep.'],
@@ -589,7 +589,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘light’ mean in “I am very light”?', c: ['very bright', 'not heavy', 'very long', 'not dry'], a: 1 },
-      { q: 'What is bad for the water strider?', c: ['tiny hairs', 'small bugs', 'sunny days', 'soap in the pond'], a: 3 },
+      { q: 'What is bad for the water strider?', c: ['tiny hairs', 'small bugs', 'soap in the pond', 'sunny days'], a: 2 },
     ],
     lines: [
       ['해설', 'Ant was on a leaf in the pond.'],
@@ -627,8 +627,8 @@ export default {
       'Can you hold your breath in the water?',
     ],
     quiz: [
-      { q: 'What does ‘dive’ mean?', c: ['go down into water', 'fly over a tree', 'sleep on a leaf', 'sing a loud song'], a: 0 },
-      { q: 'What can Diving Beetle do, but Carp cannot?', c: ['swim', 'eat', 'fly', 'see'], a: 2 },
+      { q: 'What does ‘dive’ mean?', c: ['sing a loud song', 'fly over a tree', 'sleep on a leaf', 'go down into water'], a: 3 },
+      { q: 'What can Diving Beetle do, but Carp cannot?', c: ['fly', 'eat', 'swim', 'see'], a: 0 },
     ],
     lines: [
       ['해설', 'The pond animals had a diving game.'],
@@ -666,8 +666,8 @@ export default {
       'Is there an animal with a scary name?',
     ],
     quiz: [
-      { q: 'What does ‘trap’ mean?', c: ['a soft bed', 'a kind of food', 'a pair of wings', 'a thing to catch animals'], a: 3 },
-      { q: 'How did the ants save Little Ant?', c: ['They made it rain.', 'They used a piece of grass.', 'They fought the antlion.', 'They filled the hole.'], a: 1 },
+      { q: 'What does ‘trap’ mean?', c: ['a soft bed', 'a thing to catch animals', 'a pair of wings', 'a kind of food'], a: 1 },
+      { q: 'How did the ants save Little Ant?', c: ['They used a piece of grass.', 'They made it rain.', 'They fought the antlion.', 'They filled the hole.'], a: 0 },
     ],
     lines: [
       ['해설', 'The ants went to see the sand under a big rock.'],
@@ -705,8 +705,8 @@ export default {
       'What things do we get from animals?',
     ],
     quiz: [
-      { q: 'What does ‘thread’ mean?', c: ['a big green leaf', 'a long, thin string', 'a loud sound', 'a small egg'], a: 1 },
-      { q: 'How many times did the silkworm sleep?', c: ['one time', 'two times', 'four times', 'ten times'], a: 2 },
+      { q: 'What does ‘thread’ mean?', c: ['a long, thin string', 'a big green leaf', 'a loud sound', 'a small egg'], a: 0 },
+      { q: 'How many times did the silkworm sleep?', c: ['one time', 'four times', 'two times', 'ten times'], a: 1 },
     ],
     lines: [
       ['해설', 'Naeun was at her grandmother’s house.'],
@@ -742,8 +742,8 @@ export default {
       'What should you do when you meet a small animal?',
     ],
     quiz: [
-      { q: 'What does ‘wet’ mean?', c: ['with water on it', 'with no color', 'very old', 'very fast'], a: 0 },
-      { q: 'What comes out first on a baby salamander?', c: ['the back legs', 'the wings', 'the scales', 'the front legs'], a: 3 },
+      { q: 'What does ‘wet’ mean?', c: ['with no color', 'with water on it', 'very old', 'very fast'], a: 1 },
+      { q: 'What comes out first on a baby salamander?', c: ['the back legs', 'the wings', 'the front legs', 'the scales'], a: 2 },
     ],
     lines: [
       ['해설', 'It was early spring in the mountains.'],

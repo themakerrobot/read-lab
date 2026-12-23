@@ -10,7 +10,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘embarrassing’ mean in this story?', c: ['making you feel sleepy', 'making you feel ashamed or awkward', 'making you feel safe', 'making you feel hungry'], a: 1 },
-      { q: 'Why did Dabin not reply that night?', c: ['She was angry with Hajun.', 'She had lost her phone.', 'She hated riding bikes.', 'She was waiting for someone else to go first.'], a: 3 },
+      { q: 'Why did Dabin not reply that night?', c: ['She was still angry with Hajun about something.', 'She had lost her phone that evening.', 'She hated riding bikes by the river.', 'She was waiting for someone to go first.'], a: 3 },
     ],
     lines: [
       ['해설', 'At twelve minutes past nine, Hajun posted a message in his class group chat.'],
@@ -49,8 +49,8 @@ export default {
       'When I compare myself with someone, what am I really measuring?',
     ],
     quiz: [
-      { q: 'What are ‘flaws’ in a painting?', c: ['bright colors', 'famous parts', 'weak points or mistakes', 'wooden frames'], a: 2 },
-      { q: 'What was Dain’s notebook full of?', c: ['drawings of hands', 'names of colors', 'letters to a teacher', 'prizes from contests'], a: 0 },
+      { q: 'What are ‘flaws’ in a painting?', c: ['bright colors', 'famous parts', 'wooden frames', 'weak points or mistakes'], a: 3 },
+      { q: 'What was Dain’s notebook full of?', c: ['letters to a teacher', 'names of colors', 'drawings of hands', 'prizes from contests'], a: 2 },
     ],
     lines: [
       ['해설', 'There was one name on the art room board. Gold prize, Lee Dain.'],
@@ -89,8 +89,8 @@ export default {
       'When I have bad news to share, what words would make it easier?',
     ],
     quiz: [
-      { q: 'What does ‘calm’ mean in “He ate with a calm face”?', c: ['angry and red', 'very hungry', 'full of tears', 'relaxed and not worried'], a: 3 },
-      { q: 'What did Dad say they would do the next day?', c: ['Buy a new pot.', 'Throw the papers away.', 'Look for what Hyunwoo did not understand.', 'Take the exam together.'], a: 2 },
+      { q: 'What does ‘calm’ mean in “He ate with a calm face”?', c: ['relaxed and not worried', 'very hungry', 'full of tears', 'angry and red'], a: 0 },
+      { q: 'What did Dad say they would do the next day?', c: ['Buy a new pot.', 'Throw the papers away.', 'Take the exam together.', 'Look for what Hyunwoo did not understand.'], a: 3 },
     ],
     lines: [
       ['해설', 'Hyunwoo spent a whole hour looking for a place to hide his report card.'],
@@ -130,8 +130,8 @@ export default {
       'How much space feels comfortable to me in a friendship?',
     ],
     quiz: [
-      { q: 'What does ‘crooked’ mean in “Her letters are big and crooked”?', c: ['not straight', 'very small', 'neatly printed', 'hard to erase'], a: 0 },
-      { q: 'What did Somin ask for in return for the free Wednesdays?', c: ['a new bag', 'a story about the river path', 'a longer diary', 'a song from Yujin'], a: 1 },
+      { q: 'What does ‘crooked’ mean in “Her letters are big and crooked”?', c: ['hard to erase', 'very small', 'neatly printed', 'not straight'], a: 3 },
+      { q: 'What did Somin ask for in return for the free Wednesdays?', c: ['a new bag', 'a longer diary', 'a story about the river path', 'a song from Yujin'], a: 2 },
     ],
     lines: [
       ['해설', 'A green notebook traveled between two friends. This is one week from it.'],
@@ -154,7 +154,7 @@ export default {
       ['소민', 'I thought close friends had no space between them at all.'],
       ['소민', 'But I hate that you had to fake a smile. Don’t do that anymore.'],
       ['소민', 'Keep your Wednesdays. But on Thursdays, tell me what you saw on the river path.'],
-      ['유진', 'This Wednesday I saw one gray heron. I also played your new song twice.'],
+      ['유진', 'Last Wednesday I saw one gray heron. I also played your new song twice.'],
       ['유진', 'And let’s buy the bags in different colors. I want blue.'],
       ['해설', 'Somin made a face, and then she wrote the word red.'],
       ['해설', 'Many Wednesday pages stay empty now. Somin is still a little sad, but less afraid.'],
@@ -170,8 +170,8 @@ export default {
       'If I retold a recent argument through the other person’s eyes, how would it begin?',
     ],
     quiz: [
-      { q: 'What does ‘unfair’ mean?', c: ['very expensive', 'not right or just', 'hard to hear', 'easy to forget'], a: 1 },
-      { q: 'What did Mom do while Haeun’s phone was off?', c: ['She called the school.', 'She went to sleep early.', 'She cooked a late dinner.', 'She waited at the bus stop.'], a: 3 },
+      { q: 'What does ‘unfair’ mean?', c: ['very expensive', 'easy to forget', 'hard to hear', 'not right or just'], a: 3 },
+      { q: 'What did Mom do while Haeun’s phone was off?', c: ['She called the school.', 'She went to sleep early.', 'She waited at the bus stop.', 'She cooked a late dinner.'], a: 2 },
     ],
     lines: [
       ['해설', 'I will tell the same ten minutes twice. First come Haeun’s ten minutes.'],
@@ -211,8 +211,8 @@ export default {
       'What do respectful words sound like when we cannot return someone’s feelings?',
     ],
     quiz: [
-      { q: 'What does ‘awkward’ mean?', c: ['a little uncomfortable', 'very exciting', 'completely safe', 'far too loud'], a: 0 },
-      { q: 'How did Eunchae answer Doyun?', c: ['She laughed and walked away.', 'She asked for ten days to think.', 'She said she liked him as a friend.', 'She pretended not to hear him.'], a: 2 },
+      { q: 'What does ‘awkward’ mean?', c: ['far too loud', 'very exciting', 'completely safe', 'a little uncomfortable'], a: 3 },
+      { q: 'How did Eunchae answer Doyun?', c: ['She said she liked him as a friend.', 'She asked for ten days to think.', 'She laughed and walked away.', 'She pretended not to hear him.'], a: 0 },
     ],
     lines: [
       ['해설', 'Doyun practiced one sentence for ten days, in the mirror and in the shower.'],
@@ -251,7 +251,7 @@ export default {
       'What have I agreed to lately, even though I did not want to?',
     ],
     quiz: [
-      { q: 'What is an ‘excuse’?', c: ['a true friend', 'a hard math problem', 'a kind of cleaning tool', 'a reason you give to avoid something'], a: 3 },
+      { q: 'What is an ‘excuse’?', c: ['a true friend', 'a hard math problem', 'a reason you give to avoid something', 'a kind of cleaning tool'], a: 2 },
       { q: 'What happened at lunch on the first day Siwoo said no?', c: ['Taekyung brought his notebook.', 'Taekyung did not come.', 'Siwoo gave him the homework.', 'Their teacher helped them.'], a: 1 },
     ],
     lines: [
@@ -293,7 +293,7 @@ export default {
     ],
     quiz: [
       { q: 'What is a ‘correction’ in a newspaper?', c: ['a funny cartoon', 'a photo of the writer', 'a note that fixes a mistake', 'a list of sports scores'], a: 2 },
-      { q: 'Why was there a truck near Sua’s home?', c: ['A neighbor was getting a refrigerator.', 'Sua’s family was moving away.', 'It had broken down there.', 'It was bringing bread to a shop.'], a: 0 },
+      { q: 'Why was there a truck near Sua’s home?', c: ['It had broken down there.', 'Sua’s family was moving away.', 'A neighbor was getting a refrigerator.', 'It was bringing bread to a shop.'], a: 2 },
     ],
     lines: [
       ['해설', 'Narae writes for the school newspaper. This is what her recorder held that week.'],
@@ -333,7 +333,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘creases’ mean in “fold creases on her apron”?', c: ['bright flowers', 'lines made by folding', 'spots of soup', 'metal buttons'], a: 1 },
-      { q: 'Where did Taeo end up when he looked for the restroom again?', c: ['in the cafeteria', 'by the front gate', 'in the library', 'in the science room'], a: 3 },
+      { q: 'Where did Taeo end up when he looked for the restroom again?', c: ['in the science room', 'by the front gate', 'in the library', 'in the cafeteria'], a: 0 },
     ],
     lines: [
       ['해설', 'Taeo had practiced his introduction. His name, his island, his favorite fish.'],
@@ -373,8 +373,8 @@ export default {
       'What did I keep from something that I once gave up?',
     ],
     quiz: [
-      { q: 'What does ‘regret’ mean?', c: ['to feel sorry about a choice', 'to play an instrument', 'to win by a little', 'to forget a promise'], a: 0 },
-      { q: 'What did Junseo agree to do before leaving?', c: ['Play in the concert.', 'Buy new drumsticks.', 'Help for two more weeks.', 'Teach Ria the drums.'], a: 2 },
+      { q: 'What does ‘regret’ mean?', c: ['to play an instrument', 'to feel sorry about a choice', 'to win by a little', 'to forget a promise'], a: 1 },
+      { q: 'What did Junseo agree to do before leaving?', c: ['Play in the concert.', 'Buy new drumsticks.', 'Teach Ria the drums.', 'Help for two more weeks.'], a: 3 },
     ],
     lines: [
       ['해설', 'There was a folded paper in Junseo’s pocket. It was a form for leaving the club.'],
@@ -414,8 +414,8 @@ export default {
       'If someone close began to forget me, what would I like to do with them?',
     ],
     quiz: [
-      { q: 'What does ‘leaned’ mean?', c: ['jumped high', 'fell asleep', 'spoke softly', 'bent to one side'], a: 3 },
-      { q: 'What did Grandfather still remember perfectly?', c: ['Seeun’s age', 'the names of the bus stops', 'what he did yesterday', 'the new nurse'], a: 1 },
+      { q: 'What does ‘leaned’ mean?', c: ['jumped high', 'bent to one side', 'spoke softly', 'fell asleep'], a: 1 },
+      { q: 'What did Grandfather still remember perfectly?', c: ['the names of the bus stops', 'Seeun’s age', 'what he did yesterday', 'the new nurse'], a: 0 },
     ],
     lines: [
       ['해설', 'Grandfather drove a city bus for over thirty years. Now he sits in the living room.'],
@@ -458,8 +458,8 @@ export default {
       'When do I want to be alone, and when do I want company?',
     ],
     quiz: [
-      { q: 'What does ‘lonely’ mean?', c: ['busy with many tasks', 'proud of your work', 'sad because you want company', 'tired after exercise'], a: 2 },
-      { q: 'What did the counselor ask Ian to do?', c: ['Give a name to his feelings.', 'Stop going to the garden.', 'Make three new friends.', 'Plant a tree for the school.'], a: 0 },
+      { q: 'What does ‘lonely’ mean?', c: ['busy with many tasks', 'sad because you want company', 'proud of your work', 'tired after exercise'], a: 1 },
+      { q: 'What did the counselor ask Ian to do?', c: ['Make three new friends.', 'Stop going to the garden.', 'Give a name to his feelings.', 'Plant a tree for the school.'], a: 2 },
     ],
     lines: [
       ['해설', 'In Ian’s desk drawer, there is a diary with nothing written on the cover.'],
@@ -500,7 +500,7 @@ export default {
       'What words must be in an apology that I would want to receive?',
     ],
     quiz: [
-      { q: 'What does ‘lukewarm’ mean?', c: ['freezing cold', 'burning hot', 'wet and dirty', 'neither hot nor cold'], a: 3 },
+      { q: 'What does ‘lukewarm’ mean?', c: ['neither hot nor cold', 'burning hot', 'wet and dirty', 'freezing cold'], a: 0 },
       { q: 'What did Grandfather blame when he dropped the watch?', c: ['the customer', 'the slippery table', 'his old tools', 'the bad light'], a: 1 },
     ],
     lines: [
@@ -542,8 +542,8 @@ export default {
       'When I am nervous, what does the voice inside me usually say?',
     ],
     quiz: [
-      { q: 'What does it mean to learn something ‘by heart’?', c: ['to remember it perfectly', 'to love it deeply', 'to say it quietly', 'to write it quickly'], a: 0 },
-      { q: 'How did Chaewon show the way bees share directions?', c: ['She drew a map on the board.', 'She played a video.', 'She walked in a figure eight.', 'She read from her script.'], a: 2 },
+      { q: 'What does it mean to learn something ‘by heart’?', c: ['to love it deeply', 'to remember it perfectly', 'to say it quietly', 'to write it quickly'], a: 1 },
+      { q: 'How did Chaewon show the way bees share directions?', c: ['She walked in a figure eight.', 'She played a video.', 'She drew a map on the board.', 'She read from her script.'], a: 0 },
     ],
     lines: [
       ['해설', 'Chaewon has a companion no one else can see. Its name is Jitters.'],
@@ -584,7 +584,7 @@ export default {
       'How different are the me I show and the me I do not show?',
     ],
     quiz: [
-      { q: 'What does ‘messy’ hair look like?', c: ['long and golden', 'not neat', 'tied with a ribbon', 'freshly washed'], a: 1 },
+      { q: 'What does ‘messy’ hair look like?', c: ['long and golden', 'tied with a ribbon', 'not neat', 'freshly washed'], a: 2 },
       { q: 'Why did her sister like the small mole on Yuna’s chin?', c: ['It looked good in photos.', 'It was the same as hers.', 'It made Yuna look older.', 'It would help her find Yuna if she got lost.'], a: 3 },
     ],
     lines: [
@@ -668,8 +668,8 @@ export default {
       'What do I most want to protect in a space I share with my family?',
     ],
     quiz: [
-      { q: 'What does ‘permission’ mean?', c: ['a loud noise', 'a sharp turn', 'a kind of tape', 'being allowed to do something'], a: 3 },
-      { q: 'What did Dad offer to do every night at nine?', c: ['Take Chani to the living room for an hour.', 'Build a new room.', 'Clean the floor for them.', 'Read a story to both of them.'], a: 0 },
+      { q: 'What does ‘permission’ mean?', c: ['being too noisy at night', 'being turned away from a place', 'being tied up with tape', 'being allowed to do something'], a: 3 },
+      { q: 'What did Dad offer to do every night at nine?', c: ['Read a story to both of them.', 'Build a new room.', 'Clean the floor for them.', 'Take Chani to the living room for an hour.'], a: 3 },
     ],
     lines: [
       ['해설', 'On Saturday morning, a line of blue tape appeared across the bedroom floor.'],
@@ -711,8 +711,8 @@ export default {
       'When I am afraid to act alone, which adult can I ask for help?',
     ],
     quiz: [
-      { q: 'What does ‘forgive’ mean?', c: ['to remember a date', 'to stop being angry at someone', 'to tell a secret', 'to run away quickly'], a: 1 },
-      { q: 'What did Jeongmin bring to the teachers’ office?', c: ['Sea’s pencil case', 'a textbook', 'a note with the dates of what he saw', 'a letter from the judge'], a: 2 },
+      { q: 'What does ‘forgive’ mean?', c: ['to stop being angry at someone', 'to remember a date', 'to tell a secret', 'to run away quickly'], a: 0 },
+      { q: 'What did Jeongmin bring to the teachers’ office?', c: ['a note with the dates of what he saw', 'a textbook', 'Sea’s pencil case', 'a letter from the judge'], a: 0 },
     ],
     lines: [
       ['해설', 'When Jeongmin cannot sleep, a court opens in his head. Tonight he is on trial.'],
@@ -756,8 +756,8 @@ export default {
       'If I at eleven could see me now, what would that child want to know?',
     ],
     quiz: [
-      { q: 'What does ‘rise’ mean when we talk about bread dough?', c: ['to turn black', 'to become very hard', 'to grow bigger and puff up', 'to break into pieces'], a: 2 },
-      { q: 'What did Yeonwoo realize that he had always liked?', c: ['traveling far away', 'winning difficult tests', 'eating fresh bread', 'watching things change little by little'], a: 3 },
+      { q: 'What does ‘rise’ mean when we talk about bread dough?', c: ['to turn black', 'to grow bigger and puff up', 'to become very hard', 'to break into pieces'], a: 1 },
+      { q: 'What did Yeonwoo realize that he had always liked?', c: ['traveling far away', 'watching things change little by little', 'eating fresh bread', 'winning difficult tests'], a: 1 },
     ],
     lines: [
       ['해설', 'A letter came out of a box buried five years ago. It was for sixteen-year-old Yeonwoo.'],
@@ -797,7 +797,7 @@ export default {
       'If I could leave one thing behind in a place, what would it be?',
     ],
     quiz: [
-      { q: 'What does ‘squeaks’ mean in “My door squeaks”?', c: ['shines in the dark', 'makes a high, sharp sound', 'opens by itself', 'falls to the floor'], a: 1 },
+      { q: 'What does ‘squeaks’ mean in “My door squeaks”?', c: ['shines in the dark', 'opens by itself', 'makes a high, sharp sound', 'falls to the floor'], a: 2 },
       { q: 'Who had put the tangerines in the locker?', c: ['Seungwoo', 'a teacher', 'Nagyeong', 'the next owner'], a: 0 },
     ],
     lines: [

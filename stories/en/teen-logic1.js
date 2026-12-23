@@ -10,7 +10,7 @@ export default {
     ],
     quiz: [
       { q: 'In logic, what is a ‘premise’?', c: ['a loud opinion', 'the final claim', 'a reason that supports a conclusion', 'a question with no answer'], a: 2 },
-      { q: 'Which of these is an argument?', c: ['Close the window now.', 'It snowed, so the road will be slippery.', 'What beautiful snow!', 'The snow began at ten o’clock.'], a: 1 },
+      { q: 'Which of these is an argument?', c: ['It snowed, so the road will be slippery.', 'Close the window now.', 'What beautiful snow!', 'The snow began at ten o’clock.'], a: 0 },
     ],
     lines: [
       ['해설', 'After school in the science room, Minjae and Yuna were arguing beside a model skeleton.'],
@@ -50,8 +50,8 @@ export default {
       'Which of your everyday beliefs did you learn through induction?',
     ],
     quiz: [
-      { q: 'What does ‘induction’ give us?', c: ['a likely conclusion that may be wrong', 'a conclusion that can never be wrong', 'a rule with no evidence', 'a guess about the past only'], a: 0 },
-      { q: 'Which conclusion comes from deduction?', c: ['The bus was late twice, so it will be late today.', 'These oranges were sweet, so the next will be.', 'It is always cold in January, so next January will be cold.', 'It is in one of two boxes, not the left, so the right.'], a: 3 },
+      { q: 'What does ‘induction’ give us?', c: ['a conclusion that can never be wrong', 'a likely conclusion that may be wrong', 'a rule with no evidence', 'a guess about the past only'], a: 1 },
+      { q: 'Which conclusion comes from deduction?', c: ['The bus was late twice, so it will be late today.', 'It is in one of two boxes, not the left, so the right.', 'It is always cold in January, so next January will be cold.', 'These oranges were sweet, so the next will be.'], a: 1 },
     ],
     lines: [
       ['해설', 'In late autumn, Grandmother and Seojin sat among boxes in the persimmon orchard.'],
@@ -92,7 +92,7 @@ export default {
       'When do people put two others in the same group just because they share one feature?',
     ],
     quiz: [
-      { q: 'What does the ‘middle term’ do in a syllogism?', c: ['It appears only in the conclusion.', 'It proves the premises are true.', 'It makes the conclusion negative.', 'It links the two premises.'], a: 3 },
+      { q: 'What does the ‘middle term’ do in a syllogism?', c: ['It appears only in the conclusion.', 'It proves the premises are true.', 'It links the two premises.', 'It makes the conclusion negative.'], a: 2 },
       { q: 'Which conclusion must follow from its premises?', c: ['Roses and lilies are all flowers, so all lilies are roses.', 'All roses are flowers; all flowers are plants; so all roses are plants.', 'All roses are flowers; some flowers are blue; so roses are blue.', 'Roses and mosses are all plants, so all mosses are roses.'], a: 1 },
     ],
     lines: [
@@ -106,17 +106,17 @@ export default {
       ['연출', 'All mammals breathe with lungs.'],
       ['도현', 'Therefore, all whales breathe with lungs!'],
       ['해설', 'Whales and lungs joined hands through the middle hat. It worked perfectly.'],
-      ['해설', 'Scene two. This time the hat said sea animal.'],
-      ['도현', 'All whales are sea animals.'],
-      ['소리', 'All sharks are sea animals. Therefore, all sharks are whales?'],
+      ['해설', 'Scene two. This time the hat said water animal.'],
+      ['도현', 'All whales are water animals.'],
+      ['소리', 'All sharks are water animals. Therefore, all sharks are whales?'],
       ['해설', 'Sori put down her script and shook her head.'],
       ['소리', 'This is strange. Both premises are true, but the conclusion is nonsense.'],
       ['연출', 'Wait. Look at the chairs and find the difference.'],
       ['해설', 'The room went quiet. They both stared at the middle chair.'],
       ['소리', 'In scene one, we said something about every mammal. They all breathe with lungs.'],
       ['소리', 'So it did not matter where the whales were among the mammals.'],
-      ['도현', 'But in scene two, we never said anything about every sea animal.'],
-      ['소리', 'Whales can be in one corner of the sea animals and sharks in another.'],
+      ['도현', 'But in scene two, we never said anything about every water animal.'],
+      ['소리', 'Whales can be in one corner of the water animals and sharks in another.'],
       ['연출', 'Exactly. At least once, the middle term must cover its whole group.'],
       ['연출', 'If not, two actors can hold the same chair and still never meet.'],
       ['도현', 'So even if a conclusion happens to be true, this pattern cannot support it.'],
@@ -133,8 +133,8 @@ export default {
       'Have you ever let a weak argument pass because you agreed with its conclusion?',
     ],
     quiz: [
-      { q: 'In this story, what is a ‘sound’ argument?', c: ['one that is valid and has true premises', 'one that is spoken loudly', 'one with a true conclusion only', 'one that many people like'], a: 0 },
-      { q: 'All fish have legs. A carp is a fish. So a carp has legs. What is this argument?', c: ['valid and sound', 'not valid but sound', 'valid but not sound', 'neither valid nor sound'], a: 2 },
+      { q: 'In this story, what is a ‘sound’ argument?', c: ['one that many people like', 'one that is spoken loudly', 'one with a true conclusion only', 'one that is valid and has true premises'], a: 3 },
+      { q: 'All fish have legs. A carp is a fish. So a carp has legs. What is this argument?', c: ['valid but not sound', 'not valid but sound', 'valid and sound', 'neither valid nor sound'], a: 0 },
     ],
     lines: [
       ['해설', 'Once there was a country with an office that inspected arguments.'],
@@ -175,7 +175,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘attend’ mean in this story?', c: ['pay for', 'go to', 'talk about', 'run away from'], a: 1 },
-      { q: 'Every apple is a fruit. For something to be an apple, being a fruit is what?', c: ['necessary but not sufficient', 'sufficient but not necessary', 'both necessary and sufficient', 'neither necessary nor sufficient'], a: 0 },
+      { q: 'Every apple is a fruit. For something to be an apple, being a fruit is what?', c: ['neither necessary nor sufficient', 'sufficient but not necessary', 'both necessary and sufficient', 'necessary but not sufficient'], a: 3 },
     ],
     lines: [
       ['해설', 'The day after a youth astronomy course ended, a letter came for the manager.'],
@@ -214,8 +214,8 @@ export default {
       'Have you ever misunderstood someone by turning their words around?',
     ],
     quiz: [
-      { q: 'How do you make the ‘contrapositive’ of an if-then sentence?', c: ['Only switch the two parts.', 'Only make both parts negative.', 'Say it twice.', 'Switch the parts and make both negative.'], a: 3 },
-      { q: 'If it rains, the game is canceled. When this is true, what else must be true?', c: ['If the game was canceled, it rained.', 'If it does not rain, the game is played.', 'If the game was not canceled, it did not rain.', 'The game is canceled only when it rains.'], a: 2 },
+      { q: 'How do you make the ‘contrapositive’ of an if-then sentence?', c: ['Only switch the two parts.', 'Only make both parts negative.', 'Switch the parts and make both negative.', 'Say it twice.'], a: 2 },
+      { q: 'If it rains, the game is canceled. When this is true, what else must be true?', c: ['If the game was canceled, it rained.', 'If the game was not canceled, it did not rain.', 'If it does not rain, the game is played.', 'The game is canceled only when it rains.'], a: 1 },
     ],
     lines: [
       ['해설', 'Late one night, Haram got lost in the mirror room of an amusement park.'],
@@ -255,7 +255,7 @@ export default {
     ],
     quiz: [
       { q: 'What is an ‘allergy’?', c: ['a bad reaction of the body to something', 'a kind of snack', 'a rule on a sign', 'a dislike of loud noise'], a: 0 },
-      { q: 'It is false that the door is locked and the light is off. What must be true?', c: ['The door is unlocked and the light is on.', 'The door is unlocked, or the light is on, or both.', 'The door is locked and the light is on.', 'The door is unlocked and the light is off.'], a: 1 },
+      { q: 'It is false that the door is locked and the light is off. What must be true?', c: ['The door is unlocked and the light is on.', 'The door is unlocked and the light is off.', 'The door is locked and the light is on.', 'The door is unlocked, or the light is on, or both.'], a: 3 },
     ],
     lines: [
       ['해설', 'An hour before lunch, Taeo was writing a sign about a new snack.'],
@@ -295,8 +295,8 @@ export default {
       'If you followed one of your own opinions all the way, what surprising result might appear?',
     ],
     quiz: [
-      { q: 'What is a ‘contradiction’?', c: ['a long story', 'saying a thing both is and is not', 'a very small number', 'a promise between friends'], a: 1 },
-      { q: 'To prove by contradiction that there is no largest whole number, what do you assume first?', c: ['Every whole number is even.', 'Whole numbers never end.', 'There is no smallest number.', 'There is a largest whole number.'], a: 3 },
+      { q: 'What is a ‘contradiction’?', c: ['a long story', 'a very small number', 'saying a thing both is and is not', 'a promise between friends'], a: 2 },
+      { q: 'To prove by contradiction that there is no largest whole number, what do you assume first?', c: ['There is a largest whole number.', 'Whole numbers never end.', 'There is no smallest number.', 'Every whole number is even.'], a: 0 },
     ],
     lines: [
       ['해설', 'An old blacksmith was famous for sharpening thoughts even more than knives.'],
@@ -336,7 +336,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘hidden’ mean?', c: ['very old', 'proved', 'not easily seen', 'spoken twice'], a: 2 },
-      { q: 'Hajun wears glasses, so he reads a lot. What is the hidden premise?', c: ['People who wear glasses read a lot.', 'People who read a lot wear glasses.', 'Hajun has good eyes.', 'Hajun sometimes takes his glasses off.'], a: 0 },
+      { q: 'Hajun wears glasses, so he reads a lot. What is the hidden premise?', c: ['Hajun sometimes takes his glasses off.', 'People who read a lot wear glasses.', 'Hajun has good eyes.', 'People who wear glasses read a lot.'], a: 3 },
     ],
     lines: [
       ['해설', 'At ten at night, soft music played on a radio show for teenagers.'],
@@ -375,8 +375,8 @@ export default {
       'When you say always or never, how much have you really checked?',
     ],
     quiz: [
-      { q: 'What is a ‘counterexample’?', c: ['a case that shows a claim is false', 'a case that repeats a claim', 'a prize in a contest', 'a number that is prime'], a: 0 },
-      { q: 'Everyone in this club is left-handed. Who would be a counterexample?', c: ['a left-handed club member', 'a right-handed person outside the club', 'a right-handed club member', 'a left-handed person outside the club'], a: 2 },
+      { q: 'What is a ‘counterexample’?', c: ['a case that repeats a claim', 'a case that shows a claim is false', 'a prize in a contest', 'a number that is prime'], a: 1 },
+      { q: 'Everyone in this club is left-handed. Who would be a counterexample?', c: ['a right-handed club member', 'a right-handed person outside the club', 'a left-handed club member', 'a left-handed person outside the club'], a: 0 },
     ],
     lines: [
       ['해설', 'In the math club room, two students were betting a pizza.'],
@@ -416,7 +416,7 @@ export default {
     ],
     quiz: [
       { q: 'What does it mean that two things are ‘correlated’?', c: ['They tend to change together.', 'One always causes the other.', 'They are the same size.', 'They never happen together.'], a: 0 },
-      { q: 'On days with many snowmen, heating bills are high. What probably raises both?', c: ['cold air from the snowmen', 'the children who make them', 'cold, snowy weather', 'snow melted by heaters'], a: 2 },
+      { q: 'On days with many snowmen, heating bills are high. What probably raises both?', c: ['cold air from the snowmen', 'cold, snowy weather', 'the children who make them', 'snow melted by heaters'], a: 1 },
     ],
     lines: [
       ['해설', 'During summer vacation, Iseo, a school reporter, thought she had a big story.'],
@@ -455,7 +455,7 @@ export default {
       'Have you ever judged a whole town or school by one or two people?',
     ],
     quiz: [
-      { q: 'What does ‘hasty’ mean?', c: ['kind and warm', 'too quick', 'very careful', 'hard to read'], a: 1 },
+      { q: 'What does ‘hasty’ mean?', c: ['too quick', 'kind and warm', 'very careful', 'hard to read'], a: 0 },
       { q: 'You want to know your school’s favorite sport. What is the best way?', c: ['Ask everyone on the soccer team.', 'Ask your two best friends.', 'Ask one student on the field.', 'Ask some students from every class.'], a: 3 },
     ],
     lines: [
@@ -495,8 +495,8 @@ export default {
       'Have you seen someone’s words turned into a straw man in online comments?',
     ],
     quiz: [
-      { q: 'What does it mean to attack a ‘straw man’?', c: ['to make fun of someone’s clothes', 'to leave without a word', 'to agree too quickly', 'to attack a changed version of someone’s claim'], a: 3 },
-      { q: 'Someone says, let’s have a little less homework. Which reply is a straw man?', c: ['How much less do you mean?', 'So you want us to stop studying completely!', 'I think the amount is fine now.', 'Would we still have time to review?'], a: 1 },
+      { q: 'What does it mean to attack a ‘straw man’?', c: ['to make fun of someone’s clothes', 'to leave without a word', 'to attack a changed version of someone’s claim', 'to agree too quickly'], a: 2 },
+      { q: 'Someone says, let’s have a little less homework. Which reply is a straw man?', c: ['How much less do you mean?', 'I think the amount is fine now.', 'So you want us to stop studying completely!', 'Would we still have time to review?'], a: 2 },
     ],
     lines: [
       ['해설', 'In the middle of the school garden stood a scarecrow in an old straw hat.'],
@@ -535,8 +535,8 @@ export default {
       'When does it matter who is speaking, and when does it not?',
     ],
     quiz: [
-      { q: 'What does ‘aim’ mean?', c: ['to point at a target', 'to say sorry', 'to arrive late', 'to write down a score'], a: 0 },
-      { q: 'Which reply is about the claim, not the person?', c: ['Your grades are low, so be quiet.', 'You made a mistake last year.', 'That plan will not work if it rains.', 'You just moved to this school.'], a: 2 },
+      { q: 'What does ‘aim’ mean?', c: ['to write down a score', 'to say sorry', 'to arrive late', 'to point at a target'], a: 3 },
+      { q: 'Which reply is about the claim, not the person?', c: ['Your grades are low, so be quiet.', 'That plan will not work if it rains.', 'You made a mistake last year.', 'You just moved to this school.'], a: 1 },
     ],
     lines: [
       ['해설', 'The archery club held a meeting in the woods. They talked about morning practice.'],
@@ -576,7 +576,7 @@ export default {
       'When someone told you to choose one of two things, did you ever look for a third?',
     ],
     quiz: [
-      { q: 'What is a ‘dilemma’?', c: ['a mountain path', 'a hard choice between two things', 'a kind of thick fog', 'a safe place to rest'], a: 1 },
+      { q: 'What is a ‘dilemma’?', c: ['a hard choice between two things', 'a mountain path', 'a kind of thick fog', 'a safe place to rest'], a: 0 },
       { q: 'Which pair truly leaves no third choice?', c: ['You love me or you hate me.', 'You are first or you are last.', 'We take the bus or we walk.', 'The light is on or it is not on.'], a: 3 },
     ],
     lines: [
@@ -617,8 +617,8 @@ export default {
       'If you keep asking why about something you strongly believe, where do you end up?',
     ],
     quiz: [
-      { q: 'What does ‘doubt’ mean?', c: ['to copy by hand', 'to be unsure that something is true', 'to repeat aloud', 'to promise to follow'], a: 1 },
-      { q: 'Which of these is a circular argument?', c: ['It rained, so the ground is wet.', 'The tickets are sold out, so we can’t go in.', 'He returned a lost wallet, so he is honest.', 'This food is delicious because it tastes very good.'], a: 3 },
+      { q: 'What does ‘doubt’ mean?', c: ['to copy by hand', 'to promise to follow', 'to repeat aloud', 'to be unsure that something is true'], a: 3 },
+      { q: 'Which of these is a circular argument?', c: ['It rained, so the ground is wet.', 'The tickets are sold out, so we can’t go in.', 'This food is delicious because it tastes very good.', 'He returned a lost wallet, so he is honest.'], a: 2 },
     ],
     lines: [
       ['해설', 'In a small kingdom lived a princess who loved to ask why.'],
@@ -658,8 +658,8 @@ export default {
       'We can’t check everything ourselves. Whose words do you trust, and why?',
     ],
     quiz: [
-      { q: 'What is an ‘expert’?', c: ['a person who appears in ads', 'a person who buys a product', 'a person who plays many roles', 'a person who knows a subject very well'], a: 3 },
-      { q: 'You want to know if an old bridge is safe. Whose word is the best evidence?', c: ['a famous photographer who took its picture', 'a singer who sang about it', 'an engineer who inspected it', 'a neighbor who crosses it every day'], a: 2 },
+      { q: 'What is an ‘expert’?', c: ['a person who appears in ads', 'a person who buys a product', 'a person who knows a subject very well', 'a person who plays many roles'], a: 2 },
+      { q: 'You want to know if an old bridge is safe. Whose word is the best evidence?', c: ['an engineer who inspected it', 'a singer who sang about it', 'a famous photographer who took its picture', 'a neighbor who crosses it every day'], a: 0 },
     ],
     lines: [
       ['해설', 'On Saturday morning, Grandfather cut out a newspaper ad and put it on the fridge.'],
@@ -699,8 +699,8 @@ export default {
       'Can you think of a small thing that really led to a big problem, and one that did not?',
     ],
     quiz: [
-      { q: 'What does ‘slippery’ mean?', c: ['easy to slide on', 'warm and dry', 'hard to see', 'full of holes'], a: 0 },
-      { q: 'Each link leads to the next fifty times in a hundred. About how often do both links happen?', c: ['a hundred times in a hundred', 'seventy-five times in a hundred', 'twenty-five times in a hundred', 'fifty times in a hundred'], a: 2 },
+      { q: 'What does ‘slippery’ mean?', c: ['hard to see', 'warm and dry', 'easy to slide on', 'full of holes'], a: 2 },
+      { q: 'Each link leads to the next fifty times in a hundred. About how often do both links happen?', c: ['a hundred times in a hundred', 'twenty-five times in a hundred', 'seventy-five times in a hundred', 'fifty times in a hundred'], a: 1 },
     ],
     lines: [
       ['해설', 'Dad and Surin sat with a sled at the top of a snowy hill.'],

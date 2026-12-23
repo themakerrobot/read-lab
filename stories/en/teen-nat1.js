@@ -10,8 +10,8 @@ export default {
       'In your neighborhood, what could shake many things if it disappeared?',
     ],
     quiz: [
-      { q: 'What does ‘compared’ mean?', c: ['moved to a new place', 'hunted for their fur', 'looked at how things differ', 'covered with water'], a: 2 },
-      { q: 'What covered the sea floor around islands without otters?', c: ['fish', 'crabs', 'clams', 'urchins'], a: 3 },
+      { q: 'What does ‘compared’ mean?', c: ['looked at how things differ', 'hunted for their fur', 'moved to a new place', 'covered with water'], a: 0 },
+      { q: 'What covered the sea floor around islands without otters?', c: ['fish', 'urchins', 'clams', 'crabs'], a: 1 },
     ],
     lines: [
       ['해설', 'The aquarium was closed, but Jiwoo still sat alone in front of the sea otter tank.'],
@@ -22,7 +22,7 @@ export default {
       ['안내원', 'In the 1970s, two scientists studied exactly that in the Aleutian Islands.'],
       ['안내원', 'They compared islands where otters had survived the fur trade with islands where they had not.'],
       ['지우', 'What was different?'],
-      ['안내원', 'Around islands with otters, giant kelp grew like a forest.'],
+      ['안내원', 'Around islands with otters, tall kelp grew like a forest.'],
       ['안내원', 'Around islands without otters, sea urchins covered the floor, and the kelp was almost gone.'],
       ['지우', 'Urchins eat kelp, and otters eat urchins. So the otters were protecting the kelp!'],
       ['안내원', 'Right. And when the kelp disappears, fish and crabs lose their homes too.'],
@@ -53,7 +53,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘crowded’ mean in this story?', c: ['very cold', 'very quiet', 'easy to clean', 'full of living things'], a: 3 },
-      { q: 'How many species were left after about a year without sea stars?', c: ['fifteen', 'eight', 'two', 'thirty'], a: 1 },
+      { q: 'How many species were left after about a year without sea stars?', c: ['fifteen', 'thirty', 'two', 'eight'], a: 3 },
     ],
     lines: [
       ['해설', 'Robert Paine’s experiment was real, but the student’s diary in this story is imagined.'],
@@ -93,8 +93,8 @@ export default {
       'Whose voices should be heard before a lost animal is brought back?',
     ],
     quiz: [
-      { q: 'What does ‘recovery’ mean?', c: ['getting healthy again', 'running away', 'a long argument', 'a kind of tree'], a: 0 },
-      { q: 'Where did the wolves of 1995 and 1996 come from?', c: ['a zoo in Europe', 'southern Mexico', 'Canada', 'Siberia'], a: 2 },
+      { q: 'What does ‘recovery’ mean?', c: ['a long argument', 'running away', 'getting healthy again', 'a kind of tree'], a: 2 },
+      { q: 'Where did the wolves of 1995 and 1996 come from?', c: ['Canada', 'southern Mexico', 'a zoo in Europe', 'Siberia'], a: 0 },
     ],
     lines: [
       ['해설', 'At ten at night, the theme music of a science debate show came on the radio.'],
@@ -135,7 +135,7 @@ export default {
       'Which fruits that you eat need the help of insects?',
     ],
     quiz: [
-      { q: 'What does ‘nectar’ mean?', c: ['a flying insect', 'sweet liquid in a flower', 'a tall stem', 'a cold wind'], a: 1 },
+      { q: 'What does ‘nectar’ mean?', c: ['a flying insect', 'a tall stem', 'sweet liquid in a flower', 'a cold wind'], a: 2 },
       { q: 'What did Darwin predict from the shape of the orchid?', c: ['a moth with a very long tongue', 'a bee that hunts at night', 'a flower without smell', 'a bird that eats petals'], a: 0 },
     ],
     lines: [
@@ -177,7 +177,7 @@ export default {
       'Among people, can help sometimes turn into a burden?',
     ],
     quiz: [
-      { q: 'What does ‘harms’ mean?', c: ['feeds', 'follows', 'hurts', 'protects'], a: 2 },
+      { q: 'What does ‘harms’ mean?', c: ['feeds', 'hurts', 'follows', 'protects'], a: 1 },
       { q: 'What does the clownfish do for the anemone?', c: ['It cleans its teeth.', 'It carries it to new seas.', 'It eats its ticks.', 'It chases away fish that bite it.'], a: 3 },
     ],
     lines: [
@@ -218,8 +218,8 @@ export default {
       'When I meet a popular science story, what can I check?',
     ],
     quiz: [
-      { q: 'What does ‘evidence’ mean?', c: ['a beautiful sentence', 'a kind of mushroom', 'facts that support an idea', 'a speech contest'], a: 2 },
-      { q: 'What does the tree give the fungus?', c: ['sugar', 'water', 'phosphorus', 'pollen'], a: 0 },
+      { q: 'What does ‘evidence’ mean?', c: ['a beautiful sentence', 'facts that support an idea', 'a kind of mushroom', 'a speech contest'], a: 1 },
+      { q: 'What does the tree give the fungus?', c: ['phosphorus', 'water', 'sugar', 'pollen'], a: 2 },
     ],
     lines: [
       ['해설', 'Three days before a speech contest, Haram was reading his speech aloud in the woods.'],
@@ -260,7 +260,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘abandoned’ mean?', c: ['newly planted', 'very wet', 'covered with snow', 'left and no longer used'], a: 3 },
-      { q: 'How did the oak first arrive in the field?', c: ['The owner planted it.', 'A squirrel buried an acorn.', 'The wind blew a branch.', 'A gull dropped it.'], a: 1 },
+      { q: 'How did the oak first arrive in the field?', c: ['The owner planted it.', 'The wind blew a branch.', 'A squirrel buried an acorn.', 'A gull dropped it.'], a: 2 },
     ],
     lines: [
       ['해설', 'There was a field on a mountainside in Gangwon, Korea. One spring, the farmer did not come.'],
@@ -302,8 +302,8 @@ export default {
       'Does setting a pet free in nature really give it freedom?',
     ],
     quiz: [
-      { q: 'What does ‘poison’ mean?', c: ['something harmful to the body', 'a loud voice', 'a sugar plant', 'a wooden box'], a: 0 },
-      { q: 'Why did the toads fail to catch the beetles?', c: ['The beetles were poisonous.', 'The toads slept all year.', 'The beetles were too high or underground.', 'The quolls ate the beetles first.'], a: 2 },
+      { q: 'What does ‘poison’ mean?', c: ['a plant used to make sugar', 'a voice that is too loud', 'something harmful to the body', 'a box made of old wood'], a: 2 },
+      { q: 'Why did the toads fail to catch the beetles?', c: ['The beetles were too high or underground.', 'The toads slept all year.', 'The beetles were poisonous.', 'The quolls ate the beetles first.'], a: 0 },
     ],
     lines: [
       ['해설', 'Imagine a court of animals. A big cane toad climbed slowly into the defendant’s seat.'],
@@ -345,8 +345,8 @@ export default {
       'Why is it more urgent to protect a species that lives on only one island?',
     ],
     quiz: [
-      { q: 'What does ‘ancestor’ mean?', c: ['a museum worker', 'a family member from long ago', 'a high mountain', 'a bird’s nest'], a: 1 },
-      { q: 'What did a black dot beside a name mean?', c: ['The bird had died out.', 'The bird was male.', 'The bird ate seeds.', 'The bird came from Asia.'], a: 0 },
+      { q: 'What does ‘ancestor’ mean?', c: ['a family member from long ago', 'a person who works in a museum', 'a mountain with snow on top', 'a nest built by a sea bird'], a: 0 },
+      { q: 'What did a black dot beside a name mean?', c: ['The bird was male.', 'The bird had died out.', 'The bird ate seeds.', 'The bird came from Asia.'], a: 1 },
     ],
     lines: [
       ['해설', 'In the basement of a museum, Saebyeol pulled open a drawer full of small birds.'],
@@ -388,8 +388,8 @@ export default {
       'Can a strength become a weakness when the situation changes?',
     ],
     quiz: [
-      { q: 'What does ‘drought’ mean?', c: ['a heavy storm', 'a small island', 'a long time without rain', 'a hard seed'], a: 2 },
-      { q: 'Which birds did better after the heavy rains?', c: ['birds with the longest legs', 'birds with rings', 'birds from other islands', 'birds with smaller beaks'], a: 3 },
+      { q: 'What does ‘drought’ mean?', c: ['a heavy storm', 'a small island', 'a hard seed', 'a long time without rain'], a: 3 },
+      { q: 'Which birds did better after the heavy rains?', c: ['birds with the longest legs', 'birds with rings', 'birds with smaller beaks', 'birds from other islands'], a: 2 },
     ],
     lines: [
       ['해설', 'This is Daphne Major, a tiny island in the Galápagos. Let us look through a finch’s eyes.'],
@@ -429,8 +429,8 @@ export default {
       'When real and fake are mixed, what makes us trust something?',
     ],
     quiz: [
-      { q: 'What does ‘warning’ mean?', c: ['a sign of danger', 'a sweet taste', 'a prize for winners', 'a pair of wings'], a: 0 },
-      { q: 'Why is the hoverfly safe from many birds?', c: ['It has a strong sting.', 'It tastes terrible.', 'It looks like a wasp.', 'It lives underground.'], a: 2 },
+      { q: 'What does ‘warning’ mean?', c: ['a sweet taste', 'a sign of danger', 'a prize for winners', 'a pair of wings'], a: 1 },
+      { q: 'Why is the hoverfly safe from many birds?', c: ['It has a strong sting.', 'It looks like a wasp.', 'It tastes terrible.', 'It lives underground.'], a: 1 },
     ],
     lines: [
       ['해설', 'It was the day of the Great Mask Contest in the meadow.'],
@@ -471,8 +471,8 @@ export default {
       'How far can we trust a model that makes the world simple?',
     ],
     quiz: [
-      { q: 'What does ‘prey’ mean?', c: ['a fishing boat', 'animals that are hunted', 'a market record', 'a wave in the sea'], a: 1 },
-      { q: 'What did D’Ancona notice in the wartime fish records?', c: ['No fish were sold at all.', 'Small fish became bigger.', 'Fishermen caught more than before.', 'The share of sharks and rays rose.'], a: 3 },
+      { q: 'What does ‘prey’ mean?', c: ['a fishing boat', 'a market record', 'animals that are hunted', 'a wave in the sea'], a: 2 },
+      { q: 'What did D’Ancona notice in the wartime fish records?', c: ['The share of sharks and rays rose.', 'Small fish became bigger.', 'Fishermen caught more than before.', 'No fish were sold at all.'], a: 0 },
     ],
     lines: [
       ['해설', 'Rome, Italy, in the 1920s. Let us imagine the study of the mathematician Vito Volterra.'],
@@ -513,8 +513,8 @@ export default {
       'Where else can we see new life begin where another life has ended?',
     ],
     quiz: [
-      { q: 'What does ‘banquet’ mean?', c: ['a cold wind', 'an old bone', 'a big, rich meal', 'a long sleep'], a: 2 },
-      { q: 'What do the bacteria inside the clam use to make food?', c: ['a smelly gas', 'sunlight', 'small shrimps', 'the hagfish'], a: 0 },
+      { q: 'What does ‘banquet’ mean?', c: ['a big, rich meal', 'an old bone', 'a cold wind', 'a long sleep'], a: 0 },
+      { q: 'What do the bacteria inside the clam use to make food?', c: ['the hagfish', 'sunlight', 'small shrimps', 'a smelly gas'], a: 3 },
     ],
     lines: [
       ['해설', 'In the deep sea, no sunlight arrives. Only tiny crumbs fall from above like snow.'],
@@ -555,8 +555,8 @@ export default {
       'How do I usually react when I meet something I did not expect?',
     ],
     quiz: [
-      { q: 'What does ‘expected’ mean?', c: ['forgot quickly', 'dug deeply', 'was afraid of', 'thought would happen'], a: 3 },
-      { q: 'What clue made the student think of bacteria?', c: ['a broken thermometer', 'sulfur inside the worm', 'a missing crab', 'a photo of lava'], a: 1 },
+      { q: 'What does ‘expected’ mean?', c: ['forgot quickly', 'thought would happen', 'was afraid of', 'dug deeply'], a: 1 },
+      { q: 'What clue made the student think of bacteria?', c: ['a broken thermometer', 'a photo of lava', 'a missing crab', 'sulfur inside the worm'], a: 3 },
     ],
     lines: [
       ['해설', 'February 1977, the Galápagos Rift in the Pacific. The dive was real, but the talk is imagined.'],
@@ -598,8 +598,8 @@ export default {
       'How is the temperature of a faraway sea connected to my day?',
     ],
     quiz: [
-      { q: 'What does ‘starving’ mean?', c: ['suffering from no food', 'shining brightly', 'swimming away', 'growing fast'], a: 0 },
-      { q: 'What can happen if the water cools in time?', c: ['The coral becomes a fish.', 'The turtle loses its way.', 'The algae can come back.', 'The reef turns to sand.'], a: 2 },
+      { q: 'What does ‘starving’ mean?', c: ['swimming away', 'shining brightly', 'suffering from no food', 'growing fast'], a: 2 },
+      { q: 'What can happen if the water cools in time?', c: ['The coral becomes a fish.', 'The algae can come back.', 'The turtle loses its way.', 'The reef turns to sand.'], a: 1 },
     ],
     lines: [
       ['해설', 'Let us read four letters that a sea turtle carried around a coral reef.'],
@@ -640,8 +640,8 @@ export default {
       'What is the difference between planting many trees and planting the right trees?',
     ],
     quiz: [
-      { q: 'What does ‘shelters’ mean here?', c: ['places to sell fish', 'safe places in a storm', 'small wooden boats', 'roots in the mud'], a: 1 },
-      { q: 'What is special about the young plants hanging from the branches?', c: ['They taste like sugar.', 'They glow at night.', 'They eat small crabs.', 'They have already sprouted.'], a: 3 },
+      { q: 'What does ‘shelters’ mean here?', c: ['places to sell fish', 'roots in the mud', 'small wooden boats', 'safe places in a storm'], a: 3 },
+      { q: 'What is special about the young plants hanging from the branches?', c: ['They taste like sugar.', 'They have already sprouted.', 'They eat small crabs.', 'They glow at night.'], a: 1 },
     ],
     lines: [
       ['해설', 'In southern Bangladesh, a small boat entered the Sundarbans, where rivers and the sea mix.'],
@@ -685,8 +685,8 @@ export default {
       'What have people destroyed as useless and later wanted back?',
     ],
     quiz: [
-      { q: 'What does ‘suspect’ mean?', c: ['a person who may have done it', 'a person who pays the bill', 'a person who tells jokes', 'a person who draws maps'], a: 0 },
-      { q: 'Why does the water drop its soil among the cattails?', c: ['It becomes hot.', 'It slows down.', 'It turns to ice.', 'It meets the sea.'], a: 1 },
+      { q: 'What does ‘suspect’ mean?', c: ['a person who draws maps', 'a person who pays the bill', 'a person who tells jokes', 'a person who may have done it'], a: 3 },
+      { q: 'Why does the water drop its soil among the cattails?', c: ['It becomes hot.', 'It turns to ice.', 'It slows down.', 'It meets the sea.'], a: 2 },
     ],
     lines: [
       ['해설', 'One morning after the rain, a tiny water drop knocked on a detective’s door.'],
@@ -729,8 +729,8 @@ export default {
       'What helps us feel that a change far away is our own business?',
     ],
     quiz: [
-      { q: 'What does ‘tilted’ mean?', c: ['frozen hard', 'covered with flowers', 'very noisy', 'leaning to one side'], a: 3 },
-      { q: 'Who buried the ancient fruit in the ground?', c: ['a Russian farmer', 'a squirrel', 'a reindeer', 'Daon’s sister'], a: 1 },
+      { q: 'What does ‘tilted’ mean?', c: ['leaning to one side', 'covered with flowers', 'very noisy', 'frozen hard'], a: 0 },
+      { q: 'Who buried the ancient fruit in the ground?', c: ['a squirrel', 'a Russian farmer', 'a reindeer', 'Daon’s sister'], a: 0 },
     ],
     lines: [
       ['해설', 'On Friday evening, Daon got a video call from a research station in Alaska.'],
@@ -774,7 +774,7 @@ export default {
       'Do people live differently on different levels of a city too?',
     ],
     quiz: [
-      { q: 'What does ‘giant’ mean?', c: ['very old', 'very quiet', 'very big', 'very thin'], a: 2 },
+      { q: 'What does ‘giant’ mean?', c: ['very old', 'very big', 'very quiet', 'very thin'], a: 1 },
       { q: 'On which floor do the most animals live?', c: ['the canopy', 'the forest floor', 'the understory', 'under the ground'], a: 0 },
     ],
     lines: [
@@ -817,8 +817,8 @@ export default {
       'What rules do people and animals need to live together in my neighborhood?',
     ],
     quiz: [
-      { q: 'What does ‘power cuts’ mean?', c: ['broken windows', 'times when electricity stops', 'heavy traffic', 'loud songs'], a: 1 },
-      { q: 'Why does the raccoon dog say that snacks from people are a problem?', c: ['They are too cold.', 'They attract crows.', 'They block the stream.', 'They make animals lose their fear.'], a: 3 },
+      { q: 'What does ‘power cuts’ mean?', c: ['times when windows break in storms', 'times when music is too loud', 'times when traffic is heavy', 'times when electricity stops'], a: 3 },
+      { q: 'Why does the raccoon dog say that snacks from people are a problem?', c: ['They are too cold.', 'They attract crows.', 'They make animals lose their fear.', 'They block the stream.'], a: 2 },
     ],
     lines: [
       ['해설', 'It is two in the morning. While people sleep, the news begins for the city’s other residents.'],

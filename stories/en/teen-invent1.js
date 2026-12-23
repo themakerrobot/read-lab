@@ -9,8 +9,8 @@ export default {
       'If robots did all the hard work, what would people do with their lives?',
     ],
     quiz: [
-      { q: 'What does ‘spared’ mean in this story?', c: ['did not kill', 'paid well', 'laughed at', 'hired again'], a: 0 },
-      { q: 'What were the robots in the play made of?', c: ['steel and wires', 'wood and clockwork', 'glass and electricity', 'an artificial living material'], a: 3 },
+      { q: 'What does ‘spared’ mean in this story?', c: ['hired again', 'paid well', 'laughed at', 'not killed'], a: 3 },
+      { q: 'What were the robots in the play made of?', c: ['an artificial living material', 'wood and clockwork', 'glass and electricity', 'steel and wires'], a: 0 },
     ],
     lines: [
       ['해설', 'On the night of January 25, 1921, a play ended at the National Theatre in Prague.'],
@@ -45,7 +45,7 @@ export default {
       'What in your life could get better if you checked the result and made small changes?',
     ],
     quiz: [
-      { q: 'In the story, what does ‘wobbling’ mean?', c: ['running straight', 'moving unsteadily from side to side', 'stopping completely', 'making a loud noise'], a: 1 },
+      { q: 'In the story, what does ‘wobbling’ mean?', c: ['running straight at high speed', 'stopping completely and falling silent', 'moving unsteadily from side to side', 'making a loud noise again and again'], a: 2 },
       { q: 'What was wrong with Somin’s robot?', c: ['It could not see the line.', 'Its battery was empty.', 'It turned too sharply for small errors.', 'It was too heavy to move.'], a: 2 },
     ],
     lines: [
@@ -85,7 +85,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘echo’ mean?', c: ['a kind of battery', 'a sudden bright light', 'a very small weight', 'a sound that bounces back'], a: 3 },
-      { q: 'Why must the ultrasonic sensor divide the distance by two?', c: ['The sound travels there and back.', 'The robot has two ears.', 'The wall is moving closer.', 'Two sensors share the work.'], a: 0 },
+      { q: 'Why must the ultrasonic sensor divide the distance by two?', c: ['The wall is moving closer.', 'The robot has two ears.', 'The sound travels there and back.', 'Two sensors share the work.'], a: 2 },
     ],
     lines: [
       ['해설', 'In this imagined story, a school reporter goes inside a cleaning robot to interview its sensors.'],
@@ -123,7 +123,7 @@ export default {
       'Can you find something in daily life where you must give up one thing to gain another?',
     ],
     quiz: [
-      { q: 'What is a ‘hinge’?', c: ['a round handle you pull', 'a cup for hot drinks', 'the part a door turns on', 'a toothed wheel'], a: 2 },
+      { q: 'What is a ‘hinge’?', c: ['the part a door turns on', 'a cup for hot drinks', 'a round handle you pull', 'a toothed wheel'], a: 0 },
       { q: 'How did the students make the arm stronger?', c: ['They bought a bigger motor.', 'They used gears and gave up speed.', 'They made the arm much shorter.', 'They took the water out of the cup.'], a: 1 },
     ],
     lines: [
@@ -162,8 +162,8 @@ export default {
       'Where should a robot look like a human, and where is another shape better?',
     ],
     quiz: [
-      { q: '“Whole buildings may collapse in a disaster.” What does ‘collapse’ mean?', c: ['fall down', 'light up', 'grow taller', 'open early'], a: 0 },
-      { q: 'What was special about the robot that won the 2015 contest?', c: ['It could fly over walls.', 'It had wheels at its knees.', 'It had four legs.', 'It was the smallest robot.'], a: 1 },
+      { q: '“Whole buildings may collapse in a disaster.” What does ‘collapse’ mean?', c: ['light up', 'fall down', 'grow taller', 'open early'], a: 1 },
+      { q: 'What was special about the robot that won the 2015 contest?', c: ['It could fly over walls.', 'It had four legs.', 'It had wheels at its knees.', 'It was the smallest robot.'], a: 2 },
     ],
     lines: [
       ['해설', 'Imagine that the robots in a dark science museum could talk at night.'],
@@ -201,8 +201,8 @@ export default {
       'When people and robots work in the same space, what rule should come first?',
     ],
     quiz: [
-      { q: 'What does ‘stiff’ mean?', c: ['very wet', 'easily broken', 'brightly colored', 'hard to bend'], a: 3 },
-      { q: 'What extra thing can a human arm do because it has seven ways to move?', c: ['turn the elbow while the hand stays still', 'lift a car door alone', 'reach any shelf in the room', 'work without getting tired'], a: 0 },
+      { q: 'What does ‘stiff’ mean?', c: ['very wet', 'hard to bend', 'brightly colored', 'easily broken'], a: 1 },
+      { q: 'What extra thing can a human arm do because it has seven ways to move?', c: ['lift a car door alone', 'turn the elbow while the hand stays still', 'reach any shelf in the room', 'work without getting tired'], a: 1 },
     ],
     lines: [
       ['해설', 'On a visit to a car factory, Seoa got a strange task from her uncle, a robot engineer.'],
@@ -239,8 +239,8 @@ export default {
       'When in life is it wise to slow down because you are not sure?',
     ],
     quiz: [
-      { q: '“Tiny drops of water scatter my light.” What does ‘scatter’ mean?', c: ['make brighter', 'collect in one place', 'send in many directions', 'turn into heat'], a: 2 },
-      { q: 'What did the decision unit do first when it was not sure?', c: ['It turned off the radar.', 'It slowed the car down.', 'It asked the deer to move.', 'It drove faster to pass.'], a: 1 },
+      { q: '“Tiny drops of water scatter my light.” What does ‘scatter’ mean?', c: ['send in many directions', 'collect in one place', 'make brighter', 'turn into heat'], a: 0 },
+      { q: 'What did the decision unit do first when it was not sure?', c: ['It turned off the radar.', 'It drove faster to pass.', 'It asked the deer to move.', 'It slowed the car down.'], a: 3 },
     ],
     lines: [
       ['해설', 'At four in the morning, a car drives through fields in thick fog.'],
@@ -277,7 +277,7 @@ export default {
       'Who should take part in making the rules that machines will follow?',
     ],
     quiz: [
-      { q: 'What does ‘prohibited’ mean?', c: ['not allowed', 'strongly advised', 'often forgotten', 'carefully counted'], a: 0 },
+      { q: 'What does ‘prohibited’ mean?', c: ['often forgotten', 'strongly advised', 'not allowed', 'carefully counted'], a: 2 },
       { q: 'What did Haeun think should come first?', c: ['asking which people matter most', 'letting the majority decide', 'keeping cars from reaching such situations', 'banning all self-driving cars'], a: 2 },
     ],
     lines: [
@@ -316,8 +316,8 @@ export default {
       'How can it help the world when someone writes about things that do not exist yet?',
     ],
     quiz: [
-      { q: 'What does a ‘loom’ make?', c: ['music', 'paper', 'clocks', 'cloth'], a: 3 },
-      { q: 'Why do some researchers question the title of first programmer?', c: ['Ada never studied mathematics.', 'Babbage had written similar steps earlier.', 'The notes were lost for good.', 'Menabrea finished the engine.'], a: 1 },
+      { q: 'What does a ‘loom’ make?', c: ['cloth', 'paper', 'clocks', 'music'], a: 0 },
+      { q: 'Why do some researchers question the title of first programmer?', c: ['Ada never studied mathematics.', 'Menabrea finished the engine.', 'The notes were lost for good.', 'Babbage had written similar steps earlier.'], a: 3 },
     ],
     lines: [
       ['해설', 'It was the summer of 1843 in London, and Ada Lovelace’s desk was covered with paper.'],
@@ -355,7 +355,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘imitation’ mean?', c: ['a long journey', 'copying how someone acts', 'a difficult sum', 'telling only the truth'], a: 1 },
-      { q: 'Why was the wrong sum not good proof that Room A was human?', c: ['The judges could not add.', 'Room B gave the same answer.', 'A machine might make a mistake on purpose.', 'The question was never sent.'], a: 2 },
+      { q: 'Why was the wrong sum not good proof that Room A was human?', c: ['The judges could not add.', 'A machine might make a mistake on purpose.', 'Room B gave the same answer.', 'The question was never sent.'], a: 1 },
     ],
     lines: [
       ['해설', 'A note hung on the science club door. One room has a person, and the other has a machine.'],
@@ -394,7 +394,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘precise’ mean?', c: ['exact and clear', 'long and boring', 'old and broken', 'secret and strange'], a: 0 },
-      { q: 'Why could the water carrier not follow the first note?', c: ['It was written in Greek.', 'The numbers were too big.', 'It did not say clearly when to stop.', 'The tiles were already broken.'], a: 2 },
+      { q: 'Why could the water carrier not follow the first note?', c: ['It was written in Greek.', 'The numbers were too big.', 'The tiles were already broken.', 'It did not say clearly when to stop.'], a: 3 },
     ],
     lines: [
       ['해설', 'In ninth-century Baghdad, a tile master and his student looked at the floor of a new house.'],
@@ -430,8 +430,8 @@ export default {
       'How does the order of search results influence what we think?',
     ],
     quiz: [
-      { q: 'In this story, what does ‘merge’ mean?', c: ['throw away', 'cut in half', 'hide from others', 'join into one'], a: 3 },
-      { q: 'How many looks did binary search need for a thousand cards?', c: ['about two', 'about ten', 'about five hundred', 'about a thousand'], a: 1 },
+      { q: 'In this story, what does ‘merge’ mean?', c: ['throw away', 'join into one', 'hide from others', 'cut in half'], a: 1 },
+      { q: 'How many looks did binary search need for a thousand cards?', c: ['about ten', 'about two', 'about five hundred', 'about a thousand'], a: 0 },
     ],
     lines: [
       ['해설', 'Crash! An old drawer fell in the village library, and a thousand book cards covered the floor.'],
@@ -470,7 +470,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘opponent’ mean?', c: ['a teacher at school', 'a person who fixes machines', 'someone you play against', 'a rule of a game'], a: 2 },
-      { q: 'Why do researchers hide part of their data?', c: ['to test whether the machine really learned', 'to make the computer smaller', 'to keep the game secret', 'to give the machine a rest'], a: 0 },
+      { q: 'Why do researchers hide part of their data?', c: ['to make the computer smaller', 'to test whether the machine really learned', 'to keep the game secret', 'to give the machine a rest'], a: 1 },
     ],
     lines: [
       ['해설', 'It is late at night in the 1950s, in a laboratory full of computers as big as cabinets.'],
@@ -508,8 +508,8 @@ export default {
       'If a machine’s decision harmed you, whom should you be able to ask, and what?',
     ],
     quiz: [
-      { q: 'What does ‘accuracy’ mean?', c: ['how fast something runs', 'how often something is right', 'how much something costs', 'how old something is'], a: 1 },
-      { q: 'Why did the judge not punish the program?', c: ['It had made no mistakes.', 'It had already been deleted.', 'It said that it was sorry.', 'Only people can take responsibility.'], a: 3 },
+      { q: 'What does ‘accuracy’ mean?', c: ['how fast something runs', 'how old something is', 'how much something costs', 'how often something is right'], a: 3 },
+      { q: 'Why did the judge not punish the program?', c: ['Only people can take responsibility.', 'It had already been deleted.', 'It said that it was sorry.', 'It had made no mistakes.'], a: 0 },
     ],
     lines: [
       ['해설', 'This court is imagined, but the studies discussed here are real.'],
@@ -547,8 +547,8 @@ export default {
       'What permission and promises are needed before a machine copies someone’s voice?',
     ],
     quiz: [
-      { q: 'What do ‘bellows’ do?', c: ['print letters', 'record songs', 'cut wood', 'push out air'], a: 3 },
-      { q: 'What secret does the narrator share at the end?', c: ['The narrator’s own voice is made by a machine.', 'The Voder was a recording.', 'The radio show was not live.', 'A person was hiding in the computer.'], a: 0 },
+      { q: 'What do ‘bellows’ do?', c: ['push out air', 'record songs', 'cut wood', 'print letters'], a: 0 },
+      { q: 'What secret does the narrator share at the end?', c: ['The radio show was not live.', 'The Voder was a recording.', 'The narrator’s own voice is made by a machine.', 'A person was hiding in the computer.'], a: 2 },
     ],
     lines: [
       ['해설', 'None of tonight’s radio guests are human. They are talking machines, called here by imagination.'],
@@ -586,8 +586,8 @@ export default {
       'If a rule says do no harm, what should count as harm?',
     ],
     quiz: [
-      { q: 'What does ‘casually’ mean?', c: ['very loudly', 'without seeming serious', 'in a foreign language', 'with great anger'], a: 1 },
-      { q: 'What finally made Speedy leave the circle?', c: ['A new battery was put in.', 'The sun went down.', 'The selenium disappeared.', 'A human was in danger.'], a: 3 },
+      { q: 'What does ‘casually’ mean?', c: ['without seeming serious', 'very loudly', 'in a foreign language', 'with great anger'], a: 0 },
+      { q: 'What finally made Speedy leave the circle?', c: ['A human was in danger.', 'The sun went down.', 'The selenium disappeared.', 'A new battery was put in.'], a: 0 },
     ],
     lines: [
       ['해설', 'On Saturday, a book club met in the park to discuss a short story by Isaac Asimov.'],
@@ -627,8 +627,8 @@ export default {
       'Have you ever used a mistake as a clue instead of blaming yourself?',
     ],
     quiz: [
-      { q: 'What is a ‘flaw’?', c: ['a small fault', 'a flying insect', 'a wooden post', 'a secret message'], a: 0 },
-      { q: 'What had Chaerin’s program counted by mistake?', c: ['the moths', 'the pages of the logbook', 'the spaces instead of the posts', 'the hours until morning'], a: 2 },
+      { q: 'What is a ‘flaw’?', c: ['a wooden post', 'a flying insect', 'a small fault', 'a secret message'], a: 2 },
+      { q: 'What had Chaerin’s program counted by mistake?', c: ['the moths', 'the spaces instead of the posts', 'the pages of the logbook', 'the hours until morning'], a: 1 },
     ],
     lines: [
       ['해설', 'The case began at eleven at night. The victim was a program that was due the next day.'],
@@ -667,8 +667,8 @@ export default {
       'How would the world be different if the Web had not been free for everyone?',
     ],
     quiz: [
-      { q: 'What does ‘crashed’ mean when we talk about a computer?', c: ['became faster', 'was sold', 'suddenly stopped working', 'sent a letter'], a: 2 },
-      { q: 'What is the difference between the internet and the Web?', c: ['The internet is the road, and the Web is one service on it.', 'The Web is much older than the internet.', 'The internet is only for scientists.', 'They are two names for one thing.'], a: 0 },
+      { q: 'What does ‘crashed’ mean when we talk about a computer?', c: ['became much faster than before', 'was sold to another company', 'sent a letter to every user', 'suddenly stopped working'], a: 3 },
+      { q: 'What is the difference between the internet and the Web?', c: ['The Web is much older than the internet.', 'The internet is the road, and the Web is one service on it.', 'The internet is only for scientists.', 'They are two names for one thing.'], a: 1 },
     ],
     lines: [
       ['해설', 'On the night of October 29, 1969, two laboratories in California were talking on the phone.'],
@@ -705,7 +705,7 @@ export default {
       'When the right to secrets conflicts with fighting crime, what should we consider first?',
     ],
     quiz: [
-      { q: 'In this story, what is a ‘spy’?', c: ['someone who makes locks', 'someone who secretly watches others', 'someone who rules a country', 'someone who teaches mathematics'], a: 1 },
+      { q: 'In this story, what is a ‘spy’?', c: ['someone who makes locks', 'someone who teaches mathematics', 'someone who rules a country', 'someone who secretly watches others'], a: 3 },
       { q: 'Why did the general send an open lock without a key?', c: ['He forgot the key.', 'The key was broken.', 'He wanted to sell the lock.', 'Only he needed the key.'], a: 3 },
     ],
     lines: [
@@ -745,8 +745,8 @@ export default {
       'How could the profits from machines be shared with people who lose their jobs?',
     ],
     quiz: [
-      { q: 'What does ‘predictions’ mean?', c: ['guesses about the future', 'letters from the bank', 'old photographs', 'rules for workers'], a: 0 },
-      { q: 'Why did banks open more branches after cash machines appeared?', c: ['Customers stopped using money.', 'The government ordered it.', 'Each branch could be run by fewer people.', 'Machines could build new offices.'], a: 2 },
+      { q: 'What does ‘predictions’ mean?', c: ['old photographs', 'letters from the bank', 'guesses about the future', 'rules for workers'], a: 2 },
+      { q: 'Why did banks open more branches after cash machines appeared?', c: ['Customers stopped using money.', 'The government ordered it.', 'Machines could build new offices.', 'Each branch could be run by fewer people.'], a: 3 },
     ],
     lines: [
       ['해설', 'Geonu and his grandmother are imagined, but the numbers in their story come from real reports.'],

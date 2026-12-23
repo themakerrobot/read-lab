@@ -51,7 +51,7 @@ export default {
     ],
     quiz: [
       { q: 'What is an ‘apprentice’?', c: ['a person who owns a temple', 'a person who guards sheep', 'a person learning a job', 'a person who sells boats'], a: 2 },
-      { q: 'What did most of the early tablets from Uruk record?', c: ['grain, beer, and animals', 'songs about brave heroes', 'letters between two kings', 'maps of distant rivers'], a: 0 },
+      { q: 'What did most of the early tablets from Uruk record?', c: ['songs about brave heroes', 'grain, beer, and animals', 'letters between two kings', 'maps of distant rivers'], a: 1 },
     ],
     lines: [
       ['해설', 'Around 3200 BCE, a very large city called Uruk stood near the Euphrates River.'],
@@ -91,8 +91,8 @@ export default {
       'Which of our laws today might seem strange to people in four thousand years?',
     ],
     quiz: [
-      { q: 'What does ‘careless’ mean?', c: ['not taking enough care', 'very rich and proud', 'kind to one’s neighbors', 'ready to fight a war'], a: 0 },
-      { q: 'Where was the stone of Hammurabi found in 1901?', c: ['at Babylon, in today’s Iraq', 'in a museum in Paris', 'at Susa, in today’s Iran', 'under a river bank in Egypt'], a: 2 },
+      { q: 'What does ‘careless’ mean?', c: ['kind to one’s neighbors', 'very rich and proud', 'not taking enough care', 'ready to fight a war'], a: 2 },
+      { q: 'Where was the stone of Hammurabi found in 1901?', c: ['at Babylon, in today’s Iraq', 'at Susa, in today’s Iran', 'in a museum in Paris', 'under a river bank in Egypt'], a: 1 },
     ],
     lines: [
       ['해설', 'In the Louvre Museum in Paris, two students stop in front of a tall black stone.'],
@@ -169,12 +169,12 @@ export default {
     names: { 해설: 'Narrator', 이집트서기: 'Egyptian Scribe', 히타이트서기: 'Hittite Scribe', 발굴자: 'Excavator' },
     outro: [
       'Why could a war with no winner lead to peace?',
-      'Why did the two scribes finally laugh about the different versions?',
+      'Why did the two scribes agree to leave the two versions different?',
       'If you made a promise after a quarrel with a friend, what rule would you surely include?',
     ],
     quiz: [
-      { q: 'What does ‘treaty’ mean?', c: ['a wall around a palace', 'a written agreement between countries', 'a battle without a winner', 'a letter to a god'], a: 1 },
-      { q: 'What did the treaty say about people who had run away?', c: ['They must be sent back but not punished.', 'They must build new temples.', 'They could choose a new king.', 'They must join the army at once.'], a: 0 },
+      { q: 'What does ‘treaty’ mean?', c: ['a wall around a palace', 'a letter to a god', 'a battle without a winner', 'a written agreement between countries'], a: 3 },
+      { q: 'What did the treaty say about people who had run away?', c: ['They could choose a new king.', 'They must build new temples.', 'They must be sent back but not punished.', 'They must join the army at once.'], a: 2 },
     ],
     lines: [
       ['해설', 'Around 1259 BCE, a silver tablet arrived at the palace of Ramesses the Second in Egypt.'],
@@ -192,9 +192,9 @@ export default {
       ['히타이트서기', 'Third, people who ran away must be sent back home.'],
       ['이집트서기', 'But they must not be punished, and their homes and families must not be harmed.'],
       ['해설', 'For those who had run from the war, that line could mean life itself.'],
-      ['이집트서기', 'Wait. Your text says that we asked for peace first.'],
-      ['히타이트서기', 'And your text says that we did.'],
-      ['이집트서기', 'Then let us leave it. A promise lasts longer when both sides can save face.'],
+      ['히타이트서기', 'Wait. Your text says that we came to beg for peace.'],
+      ['이집트서기', 'We Egyptians always write it that way. Your text does not say it.'],
+      ['히타이트서기', 'Then let us leave it. A promise lasts longer when both sides can save face.'],
       ['해설', 'The tablet carried the seals of King Hattusili the Third and Queen Puduhepa.'],
       ['해설', 'Puduhepa also exchanged letters with Ramesses and helped to lead her country’s diplomacy.'],
       ['해설', 'The silver tablet was lost, but the words stayed on temple walls in Egypt.'],
@@ -210,12 +210,12 @@ export default {
     names: { 해설: 'Narrator', 탐정: 'Detective', 조수: 'Assistant', 고고학자: 'Archaeologist' },
     outro: [
       'How can we learn about a civilization that left no names of kings and no war stories?',
-      'Why did the detective close the notebook without solving the case?',
+      'Why did the detective choose to leave the case unsolved?',
       'Why is it important to say honestly that we do not know?',
     ],
     quiz: [
       { q: 'What does ‘abandoned’ mean?', c: ['left empty by the people', 'built again from new bricks', 'covered with bright paint', 'ruled by a strong king'], a: 0 },
-      { q: 'Why can no one read the Indus signs with certainty?', c: ['All the seals were lost in the river.', 'The signs are hidden inside a palace.', 'The signs are too small to be seen.', 'The texts are short, with no known translation.'], a: 3 },
+      { q: 'Why can no one read the Indus signs with certainty?', c: ['All the seals were lost in the river.', 'The texts are short, with no known translation.', 'The signs are too small to be seen.', 'The signs are hidden inside a palace.'], a: 1 },
     ],
     lines: [
       ['해설', 'Case number one: the lost cities. The place is the Indus River, in today’s Pakistan and northwest India.'],
@@ -254,8 +254,8 @@ export default {
       'When we worry about the future, where do we look for answers?',
     ],
     quiz: [
-      { q: 'What does ‘diviners’ mean?', c: ['people who dig up old tombs', 'people who sell medicine', 'people who read signs to know the future', 'people who lead armies'], a: 2 },
-      { q: 'How were many of the bones used before scholars noticed the writing?', c: ['They were used as farm tools.', 'They were ground up as medicine.', 'They were burned to heat homes.', 'They were hung on palace walls.'], a: 1 },
+      { q: 'What does ‘diviners’ mean?', c: ['people who dig up old tombs', 'people who sell medicine', 'people who lead armies', 'people who read signs to know the future'], a: 3 },
+      { q: 'How were many of the bones used before scholars noticed the writing?', c: ['They were ground up as medicine.', 'They were used as farm tools.', 'They were burned to heat homes.', 'They were hung on palace walls.'], a: 0 },
     ],
     lines: [
       ['해설', 'Welcome to an imaginary interview with a very old guest.'],
@@ -296,7 +296,7 @@ export default {
       'Who still finds it hard to be heard in democracies today?',
     ],
     quiz: [
-      { q: 'What does ‘by lot’ mean?', c: ['by a long public speech', 'by the order of a king', 'by paying a lot of money', 'by chance, like drawing a ticket'], a: 3 },
+      { q: 'What does ‘by lot’ mean?', c: ['by a long public speech', 'by the order of a king', 'by chance, like drawing a ticket', 'by paying a lot of money'], a: 2 },
       { q: 'What happened to a person sent away by votes on broken pottery?', c: ['He became a member of the council.', 'He had to make new pots.', 'He left the city for ten years.', 'He paid for a public feast.'], a: 2 },
     ],
     lines: [
@@ -336,7 +336,7 @@ export default {
       'Today news travels fast through networks. Who gains power from this, and who carries a burden?',
     ],
     quiz: [
-      { q: 'What does ‘rebellion’ mean?', c: ['a meal given to travelers', 'a fight against those in power', 'a race between horses', 'a road through a desert'], a: 1 },
+      { q: 'What does ‘rebellion’ mean?', c: ['a meal given to travelers', 'a road through a desert', 'a race between horses', 'a fight against those in power'], a: 3 },
       { q: 'What did the station keeper write on clay?', c: ['the secrets inside the letters', 'the names of the horses', 'stories told by travelers', 'what food he gave to whom'], a: 3 },
     ],
     lines: [
@@ -376,8 +376,8 @@ export default {
       'Who are the people today who support great things but are rarely noticed?',
     ],
     quiz: [
-      { q: 'What does ‘strait’ mean?', c: ['a narrow stretch of sea', 'a tall wooden fence', 'a heavy bronze weapon', 'a wide sandy beach'], a: 0 },
-      { q: 'What did Themistocles want to do with the silver?', c: ['share it among the citizens', 'pay the Persian king', 'build ships', 'make a wall of silver'], a: 2 },
+      { q: 'What does ‘strait’ mean?', c: ['a heavy bronze weapon', 'a tall wooden fence', 'a narrow stretch of sea', 'a wide sandy beach'], a: 2 },
+      { q: 'What did Themistocles want to do with the silver?', c: ['build ships', 'pay the Persian king', 'share it among the citizens', 'make a wall of silver'], a: 0 },
     ],
     lines: [
       ['해설', 'In Athens, a girl holds her grandfather’s rough hand.'],
@@ -418,7 +418,7 @@ export default {
       'Is there something you admired after hearing only one side of the story?',
     ],
     quiz: [
-      { q: 'What does ‘declared’ mean?', c: ['forgot completely', 'stopped suddenly', 'announced officially', 'wished secretly'], a: 2 },
+      { q: 'What does ‘declared’ mean?', c: ['forgot completely', 'announced officially', 'stopped suddenly', 'wished secretly'], a: 1 },
       { q: 'Who wrote most of what we know about Sparta?', c: ['the kings of Sparta', 'the helots of Messenia', 'young Spartan soldiers', 'people from outside Sparta'], a: 3 },
     ],
     lines: [
@@ -458,8 +458,8 @@ export default {
       'Which food or music that mixes many cultures do you like today?',
     ],
     quiz: [
-      { q: 'What does ‘bargain’ mean in this story?', c: ['sing a song in the street', 'write a letter to a king', 'pray in a temple', 'talk to agree on a price'], a: 3 },
-      { q: 'Why did the stonecutter disagree with the merchant?', c: ['Greek speakers held most of the high places.', 'The merchant had never left the harbor.', 'No one in the market spoke Greek.', 'The library had burned down.'], a: 0 },
+      { q: 'What does ‘bargain’ mean in this story?', c: ['talk to agree on a price', 'write a letter to a king', 'pray in a temple', 'sing a song in the street'], a: 0 },
+      { q: 'Why did the stonecutter disagree with the merchant?', c: ['No one in the market spoke Greek.', 'The merchant had never left the harbor.', 'Greek speakers held most of the high places.', 'The library had burned down.'], a: 2 },
     ],
     lines: [
       ['해설', 'One night in the third century BCE, an old merchant’s ship reached the harbor of Alexandria.'],
@@ -499,8 +499,8 @@ export default {
       'Why is it hard for powerful people to admit their mistakes in public?',
     ],
     quiz: [
-      { q: 'What does ‘conquered’ mean?', c: ['gave back in peace', 'took control by force', 'forgot for many years', 'described in a poem'], a: 1 },
-      { q: 'What was missing from the rocks in Kalinga?', c: ['every word written by Ashoka', 'the saying about his children', 'the words of regret about the war', 'the picture of a lion'], a: 2 },
+      { q: 'What does ‘conquered’ mean?', c: ['took control by force', 'gave back in peace', 'forgot for many years', 'described in a poem'], a: 0 },
+      { q: 'What was missing from the rocks in Kalinga?', c: ['every word written by Ashoka', 'the words of regret about the war', 'the saying about his children', 'the picture of a lion'], a: 1 },
     ],
     lines: [
       ['해설', 'In India, an old rock by the road begins to speak.'],
@@ -541,8 +541,8 @@ export default {
       'What should we ask when we read history written by the winners?',
     ],
     quiz: [
-      { q: 'What does ‘inherited’ mean?', c: ['received from those who came before', 'burned completely in a fire', 'laughed at in public', 'measured with a scale'], a: 0 },
-      { q: 'What did the bamboo strips say about being late for labor service?', c: ['People were always put to death.', 'People had to pay a fine.', 'People became officials.', 'People were sent home with grain.'], a: 1 },
+      { q: 'What does ‘inherited’ mean?', c: ['measured with a scale', 'burned completely in a fire', 'laughed at in public', 'received from those who came before'], a: 3 },
+      { q: 'What did the bamboo strips say about being late for labor service?', c: ['People had to pay a fine.', 'People were always put to death.', 'People became officials.', 'People were sent home with grain.'], a: 0 },
     ],
     lines: [
       ['해설', 'Scene one. It is 221 BCE, in a local office of the Qin state.'],
@@ -581,7 +581,7 @@ export default {
       'Have you ever learned that a famous story was not true?',
     ],
     quiz: [
-      { q: 'What does ‘surrounded’ mean?', c: ['paid with silver coins', 'sent across the sea', 'praised by everyone', 'closed in on every side'], a: 3 },
+      { q: 'What does ‘surrounded’ mean?', c: ['paid with silver coins', 'closed in on every side', 'praised by everyone', 'sent across the sea'], a: 1 },
       { q: 'What does the program say about the story of salt?', c: ['Hannibal wrote about it.', 'Rome made a law about it.', 'No ancient writer mentions it.', 'It was found in a farming book.'], a: 2 },
     ],
     lines: [
@@ -621,8 +621,8 @@ export default {
       'What could help to make society less unequal today?',
     ],
     quiz: [
-      { q: 'What does ‘veto’ mean in this story?', c: ['a piece of public land', 'a speech in the square', 'the power to stop a law', 'a gift of cheap grain'], a: 2 },
-      { q: 'Why did the neighbor oppose giving more rights to the Italian allies?', c: ['He feared that his own share would shrink.', 'He wanted to become a tribune himself.', 'He was born in Spain.', 'He had already lost his land.'], a: 0 },
+      { q: 'What does ‘veto’ mean in this story?', c: ['the power to stop a law', 'a speech in the square', 'a piece of public land', 'a gift of cheap grain'], a: 0 },
+      { q: 'Why did the neighbor oppose giving more rights to the Italian allies?', c: ['He was born in Spain.', 'He wanted to become a tribune himself.', 'He feared that his own share would shrink.', 'He had already lost his land.'], a: 2 },
     ],
     lines: [
       ['해설', 'It is the summer of 133 BCE. In a small rented room in Rome, an old soldier ties his sandals.'],
@@ -648,7 +648,7 @@ export default {
       ['딸', 'Sir, that is just what the rich men said ten years ago.'],
       ['해설', 'In 121 BCE the Senate gave an emergency order, and Gaius died like his brother.'],
       ['해설', 'Scholars still argue about whether the brothers were true reformers or ambitious men.'],
-      ['딸', 'Before we lost our land for good, we lost the habit of arguing with words.'],
+      ['딸', 'We lost something worse than our land. We lost the habit of arguing with words.'],
     ],
   },
 
@@ -661,8 +661,8 @@ export default {
       'If you had to give up a little peace or a little freedom, what would you think about?',
     ],
     quiz: [
-      { q: 'What does ‘civil war’ mean?', c: ['a war fought only at sea', 'a war between people of one country', 'a polite talk between generals', 'a war against a far empire'], a: 1 },
-      { q: 'What was strange about the coin of Brutus?', c: ['It showed the face of a goddess.', 'It had no picture at all.', 'It was made of clay.', 'It showed his own face.'], a: 3 },
+      { q: 'What does ‘civil war’ mean?', c: ['a war between people of one country', 'a war fought only at sea', 'a polite talk between generals', 'a war against a far empire'], a: 0 },
+      { q: 'What was strange about the coin of Brutus?', c: ['It showed the face of a goddess.', 'It showed his own face.', 'It was made of clay.', 'It had no picture at all.'], a: 1 },
     ],
     lines: [
       ['해설', 'In a corner of the Roman Forum, an old money changer put silver coins in a line.'],
@@ -702,8 +702,8 @@ export default {
       'When only one side left records, what other evidence can help us to be fair?',
     ],
     quiz: [
-      { q: 'What does ‘nomads’ mean?', c: ['people who move with their animals', 'people who build long walls', 'people who sell salt and iron', 'people who write history books'], a: 0 },
-      { q: 'How did Emperor Wu pay for his wars?', c: ['by selling the Great Wall', 'by state control of salt and iron', 'by taking money from Zhang Qian', 'by growing grapes in the west'], a: 1 },
+      { q: 'What does ‘nomads’ mean?', c: ['people who write history books', 'people who build long walls', 'people who sell salt and iron', 'people who move with their animals'], a: 3 },
+      { q: 'How did Emperor Wu pay for his wars?', c: ['by state control of salt and iron', 'by selling the Great Wall', 'by taking money from Zhang Qian', 'by growing grapes in the west'], a: 0 },
     ],
     lines: [
       ['해설', 'At a border market below the Great Wall, a Han soldier yawns beside his spear.'],
@@ -744,7 +744,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘removed’ mean in this story?', c: ['put on a golden crown', 'wrote about in a book', 'invited to a meeting', 'took away from a position'], a: 3 },
-      { q: 'How many reasons for the fall did Demandt collect?', c: ['two hundred and ten', 'four hundred and seventy-six', 'one thousand', 'fifteen'], a: 0 },
+      { q: 'How many reasons for the fall did Demandt collect?', c: ['four hundred and seventy-six', 'two hundred and ten', 'one thousand', 'fifteen'], a: 1 },
     ],
     lines: [
       ['해설', 'Welcome to a history debate. Today there is only one question. Why did the Western Roman Empire fall?'],
@@ -783,8 +783,8 @@ export default {
       'What should be done with objects that were taken from other countries?',
     ],
     quiz: [
-      { q: 'What does ‘tribute’ mean?', c: ['a tall tower of stone', 'a kind of small pyramid', 'payment to a stronger power', 'a song for a dead king'], a: 2 },
-      { q: 'What appeared on the coins of Aksum after King Ezana became Christian?', c: ['an elephant', 'a cross', 'a pyramid', 'a Roman emperor'], a: 1 },
+      { q: 'What does ‘tribute’ mean?', c: ['payment to a stronger power', 'a kind of small pyramid', 'a tall tower of stone', 'a song for a dead king'], a: 0 },
+      { q: 'What appeared on the coins of Aksum after King Ezana became Christian?', c: ['an elephant', 'a pyramid', 'a cross', 'a Roman emperor'], a: 2 },
     ],
     lines: [
       ['해설', 'When the museum lights went out, a bronze head behind the glass opened its shining eyes.'],

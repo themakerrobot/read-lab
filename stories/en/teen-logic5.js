@@ -9,8 +9,8 @@ export default {
       'When I have few chances, what do I usually check first?',
     ],
     quiz: [
-      { q: 'The scale stayed ‘level’. What does ‘level’ mean here?', c: ['leaning to the left', 'broken and stuck', 'completely empty', 'not tilting to either side'], a: 3 },
-      { q: 'If you could use the scale only twice, how many different results would be possible?', c: ['three', 'six', 'nine', 'twelve'], a: 2 },
+      { q: 'The scale stayed ‘level’. What does ‘level’ mean here?', c: ['leaning to the left', 'not tilting to either side', 'completely empty', 'broken and stuck'], a: 1 },
+      { q: 'If you could use the scale only twice, how many different results would be possible?', c: ['three', 'six', 'twelve', 'nine'], a: 3 },
     ],
     lines: [
       ['해설', 'In a museum storeroom, twelve old coins and a balance scale sat in front of Doyun.'],
@@ -51,8 +51,8 @@ export default {
       'Where in daily life do we use only yes and no to tell many things apart?',
     ],
     quiz: [
-      { q: 'What does ‘banquet’ mean?', c: ['a heavy punishment', 'a room for storing wine', 'a test of a medicine', 'a large formal dinner'], a: 3 },
-      { q: 'If only paper 2 and paper 8 turned red, which bottle was poisoned?', c: ['number 6', 'number 10', 'number 16', 'number 28'], a: 1 },
+      { q: 'What does ‘banquet’ mean?', c: ['a heavy punishment', 'a room for storing wine', 'a large formal dinner', 'a test of a medicine'], a: 2 },
+      { q: 'If only paper 2 and paper 8 turned red, which bottle was poisoned?', c: ['number 10', 'number 6', 'number 16', 'number 28'], a: 0 },
     ],
     lines: [
       ['해설', 'In an imaginary palace, one day before a great banquet, a note from the wine cellar shocked everyone.'],
@@ -93,8 +93,8 @@ export default {
       'If an old method ever failed me, what had changed?',
     ],
     quiz: [
-      { q: 'What does ‘trick’ mean in this story?', c: ['a cruel lie to a friend', 'a bright light for hiking', 'a clever way to do something', 'a price for crossing'], a: 2 },
-      { q: 'For which group is it faster to send the two slowest together?', c: ['1, 5, 6 and 9 minutes', '2, 6, 7 and 9 minutes', '1, 4, 5 and 7 minutes', '1, 2, 8 and 9 minutes'], a: 3 },
+      { q: 'What does ‘trick’ mean in this story?', c: ['a cruel lie to a friend', 'a bright light for hiking', 'a price for crossing', 'a clever way to do something'], a: 3 },
+      { q: 'For which group is it faster to send the two slowest together?', c: ['1, 5, 6 and 9 minutes', '1, 2, 8 and 9 minutes', '1, 4, 5 and 7 minutes', '2, 6, 7 and 9 minutes'], a: 1 },
     ],
     lines: [
       ['해설', 'At a night hiking camp, two groups of four stood before an old wooden bridge.'],
@@ -135,8 +135,8 @@ export default {
       'Have I ever solved a problem using only the few things I knew for sure?',
     ],
     quiz: [
-      { q: 'What does ‘unevenly’ mean?', c: ['always in the same way', 'not at the same rate', 'faster and faster', 'without any movement'], a: 1 },
-      { q: 'With two cords that each burn for 40 minutes, how long would the same method measure?', c: ['20 minutes', '30 minutes', '40 minutes', '45 minutes'], a: 1 },
+      { q: 'What does ‘unevenly’ mean?', c: ['not at the same rate', 'always in the same way', 'faster and faster', 'without any movement'], a: 0 },
+      { q: 'With two cords that each burn for 40 minutes, how long would the same method measure?', c: ['20 minutes', '45 minutes', '40 minutes', '30 minutes'], a: 3 },
     ],
     lines: [
       ['해설', 'On a film set in a field, the effects director and a trainee named Gaon had a problem.'],
@@ -217,8 +217,8 @@ export default {
       'Before I repeat that someone said something, what can I check?',
     ],
     quiz: [
-      { q: 'What is the ‘source’ of a story?', c: ['the person who read it fastest', 'the place it first came from', 'the picture on the front page', 'the box that hides the answer'], a: 1 },
-      { q: 'Why couldn’t the second house be blue?', c: ['The cat lived there.', 'The fish lived there.', 'The blue house was on the far left.', 'The green house was to its left.'], a: 0 },
+      { q: 'What is the ‘source’ of a story?', c: ['the person who read it fastest', 'the box that hides the answer', 'the picture on the front page', 'the place it first came from'], a: 3 },
+      { q: 'Why couldn’t the second house be blue?', c: ['The blue house was on the far left.', 'The fish lived there.', 'The cat lived there.', 'The green house was to its left.'], a: 2 },
     ],
     lines: [
       ['해설', 'The day before the school paper’s deadline, Eunho ran into the office waving a page.'],
@@ -259,8 +259,8 @@ export default {
       'To get good information, which matters more: whom to ask, or how to ask?',
     ],
     quiz: [
-      { q: 'What does ‘fickle’ mean?', c: ['never changing one’s mind', 'kind and ready to help', 'good at finding the way', 'often changing one’s mind'], a: 3 },
-      { q: 'If the first answer had been no, whom should the traveler ask next?', c: ['the first guard', 'the second guard', 'the third guard', 'no one at all'], a: 1 },
+      { q: 'What does ‘fickle’ mean?', c: ['never changing one’s mind', 'often changing one’s mind', 'good at finding the way', 'kind and ready to help'], a: 1 },
+      { q: 'If the first answer had been no, whom should the traveler ask next?', c: ['the second guard', 'the first guard', 'the third guard', 'no one at all'], a: 0 },
     ],
     lines: [
       ['해설', 'At sunset, three guards sat side by side where a forest road split in two.'],
@@ -302,8 +302,8 @@ export default {
       'What should we agree on in advance in case we can’t talk later?',
     ],
     quiz: [
-      { q: 'What is a ‘signal’?', c: ['a sign that people agree to use', 'a very strong lamp', 'a written list of mistakes', 'a punishment for being late'], a: 0 },
-      { q: 'If the lamp is surely off at first and five people train, how many times must the counter turn it off?', c: ['three', 'four', 'five', 'eight'], a: 1 },
+      { q: 'What is a ‘signal’?', c: ['a punishment for being late', 'a very strong lamp', 'a written list of mistakes', 'a sign that people agree to use'], a: 3 },
+      { q: 'Five people train, and the lamp is off at the start. How many times must the counter turn it off?', c: ['three', 'five', 'four', 'eight'], a: 2 },
     ],
     lines: [
       ['해설', 'At a space base, ten trainees stood in a circle. Their exercise was based on the famous puzzle of prisoners and a light bulb.'],
@@ -344,8 +344,8 @@ export default {
       'What other problems can be solved without finding out everything?',
     ],
     quiz: [
-      { q: 'What is a ‘blindfold’?', c: ['a bag that holds coins', 'a sheet that covers a table', 'a cloth that covers the eyes', 'a glove for the hand'], a: 2 },
-      { q: 'If a pile has six heads, what always makes the heads in both groups equal?', c: ['Take any six coins and leave them.', 'Split the pile in half and flip one half.', 'Take three coins and flip them all.', 'Take any six coins and flip them all.'], a: 3 },
+      { q: 'What is a ‘blindfold’?', c: ['a bag that holds coins', 'a sheet that covers a table', 'a glove for the hand', 'a cloth that covers the eyes'], a: 3 },
+      { q: 'If a pile has six heads, what always makes the heads in both groups equal?', c: ['Take any six coins and leave them.', 'Take any six coins and flip them all.', 'Take three coins and flip them all.', 'Split the pile in half and flip one half.'], a: 1 },
     ],
     lines: [
       ['해설', 'After a show, in a small theater’s dressing room, a magician sat Gyuri down at a table.'],
@@ -387,8 +387,8 @@ export default {
       'If a result follows the rules, can we always call it fair?',
     ],
     quiz: [
-      { q: 'What is a ‘proposal’?', c: ['a thing taken by force', 'a promise broken in secret', 'a plan offered to others', 'a change in a ship’s course'], a: 2 },
-      { q: 'With three pirates left, why would the youngest accept just one coin?', c: ['With only two left, the youngest gets all ten.', 'With only two left, the youngest gets nothing.', 'The youngest is afraid of the second pirate.', 'The youngest wants the ship, not the gold.'], a: 1 },
+      { q: 'What is a ‘proposal’?', c: ['a plan offered to others', 'a promise broken in secret', 'a thing taken by force', 'a change in a ship’s course'], a: 0 },
+      { q: 'With three pirates left, why would the youngest accept just one coin?', c: ['With only two left, the youngest gets all ten.', 'The youngest is afraid of the second pirate.', 'With only two left, the youngest gets nothing.', 'The youngest wants the ship, not the gold.'], a: 2 },
     ],
     lines: [
       ['해설', 'This is a tale of four imaginary pirates who think only in numbers. Ten gold coins lay on the deck.'],
@@ -430,8 +430,8 @@ export default {
       'Is there a kind of fairness I would protect even at a cost?',
     ],
     quiz: [
-      { q: 'What is an ‘ultimatum’?', c: ['a final demand with no more bargaining', 'a kind letter to end a fight', 'a promise to share equally', 'a plan rewritten many times'], a: 0 },
-      { q: 'How would someone who counts only money answer an offer of 1,000 won?', c: ['Accept, because it is better than nothing.', 'Refuse, because it is less than half.', 'Give more money to the proposer.', 'Wait for a second offer.'], a: 0 },
+      { q: 'What is an ‘ultimatum’?', c: ['a plan rewritten many times', 'a kind letter to end a fight', 'a promise to share equally', 'a final demand with no more bargaining'], a: 3 },
+      { q: 'How would someone who counts only money answer an offer of 1,000 won?', c: ['Refuse, because it is less than half.', 'Accept, because it is better than nothing.', 'Give more money to the proposer.', 'Wait for a second offer.'], a: 1 },
     ],
     lines: [
       ['해설', 'The red light came on in the school radio studio. Today’s topic was a choice you can make only once.'],
@@ -473,8 +473,8 @@ export default {
       'Have I ever stepped back without really losing?',
     ],
     quiz: [
-      { q: 'What does ‘give way’ mean here?', c: ['hold on until the very end', 'let the other side have it', 'tell others a secret', 'keep two things at once'], a: 1 },
-      { q: 'If the other side will surely never give way, which choice scores higher?', c: ['holding on for 0 points', 'holding on for 3 points', 'giving way for 1 point', 'giving way for 2 points'], a: 2 },
+      { q: 'What does ‘give way’ mean here?', c: ['hold on until the very end', 'keep two things at once', 'tell others a secret', 'let the other side have it'], a: 3 },
+      { q: 'If the other side will surely never give way, which choice scores higher?', c: ['holding on for 0 points', 'giving way for 1 point', 'holding on for 3 points', 'giving way for 2 points'], a: 1 },
     ],
     lines: [
       ['해설', 'Three days before the town festival, two clubs asked for the same evening slot on the only outdoor stage.'],
@@ -513,8 +513,8 @@ export default {
       'Can I find a rule around me that helps people be honest?',
     ],
     quiz: [
-      { q: 'In an auction, what is a ‘bid’?', c: ['a thing that falls and breaks', 'a day when the shop is closed', 'a photo of the goods', 'a price someone offers to pay'], a: 3 },
-      { q: 'The bids are 90,000, 60,000 and 40,000 won. How much does the winner pay?', c: ['40,000 won', '60,000 won', '90,000 won', '130,000 won'], a: 1 },
+      { q: 'In an auction, what is a ‘bid’?', c: ['a thing that falls and breaks', 'a price someone offers to pay', 'a photo of the goods', 'a day when the shop is closed'], a: 1 },
+      { q: 'The bids are 90,000, 60,000 and 40,000 won. How much does the winner pay?', c: ['40,000 won', '130,000 won', '90,000 won', '60,000 won'], a: 3 },
     ],
     lines: [
       ['해설', 'In a used bookstore at the end of an alley, there was a small auction for an old camera.'],
@@ -557,8 +557,8 @@ export default {
       'In my own group, whom does our way of deciding help, and whom does it hurt?',
     ],
     quiz: [
-      { q: 'What is a ‘paradox’ here?', c: ['a claim repeated very loudly', 'a ballot filled in upside down', 'a tale from long ago', 'something reasonable that leads to a strange contradiction'], a: 3 },
-      { q: 'If the sea and the museum compete first, and the winner then faces the mountain, where do they go?', c: ['the mountain', 'the sea', 'the museum', 'nowhere, because it is a tie'], a: 0 },
+      { q: 'What is a ‘paradox’ here?', c: ['a claim repeated loudly until people believe it', 'a ballot filled in upside down by mistake', 'something reasonable that leads to a contradiction', 'a tale from long ago with a moral lesson'], a: 2 },
+      { q: 'If the sea and the museum compete first, and the winner then faces the mountain, where do they go?', c: ['nowhere, because it is a tie', 'the sea', 'the museum', 'the mountain'], a: 3 },
     ],
     lines: [
       ['해설', 'Thirty students looked at three words on the board: mountain, sea, museum. They had to choose a class trip.'],
@@ -600,7 +600,7 @@ export default {
       'When I choose, do I look for the best, or for something good enough?',
     ],
     quiz: [
-      { q: 'What is a ‘standard’ in this story?', c: ['a ticket that lowers the price', 'something to compare other things with', 'a request to change places', 'regret about the past'], a: 1 },
+      { q: 'What is a ‘standard’ in this story?', c: ['a ticket that lowers the price', 'a request to change places', 'something to compare other things with', 'regret about the past'], a: 2 },
       { q: 'The first three bikes score 6, 4 and 7. Next come 5, 8 and 9. Which one does this method choose?', c: ['the 5', 'the 7', 'the 8', 'the 9'], a: 2 },
     ],
     lines: [
@@ -687,8 +687,8 @@ export default {
       'If I drew my own busy day as dots and lines, what shape would it have?',
     ],
     quiz: [
-      { q: 'What shape is a ‘ring’ here?', c: ['a long straight line', 'a star with many arms', 'a loop whose end meets its start', 'dots with no links at all'], a: 2 },
-      { q: 'If six clubs were linked in the same kind of ring, what is the fewest time slots needed?', c: ['two', 'three', 'four', 'six'], a: 0 },
+      { q: 'What shape is a ‘ring’ here?', c: ['a loop whose end meets its start', 'a star with many arms', 'a long straight line', 'dots with no links at all'], a: 0 },
+      { q: 'If six clubs were linked in the same kind of ring, what is the fewest time slots needed?', c: ['three', 'two', 'four', 'six'], a: 1 },
     ],
     lines: [
       ['해설', 'On the student council wall, the club timetable was black with eraser marks.'],
@@ -731,10 +731,10 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘opposite’ mean in ‘opposite corners’?', c: ['facing each other across the board', 'right next to each other', 'painted in the same way', 'hidden under the floor'], a: 0 },
-      { q: 'Why can’t these tiles exactly cover a board of five by five squares?', c: ['It has an even number of squares.', 'Its corners are round.', 'The tiles are too hard.', 'It has an odd number of squares.'], a: 3 },
+      { q: 'Why can’t these tiles exactly cover a board of five by five squares?', c: ['It has an even number of squares.', 'Its corners are round.', 'It has an odd number of squares.', 'The tiles are too hard.'], a: 2 },
     ],
     lines: [
-      ['해설', 'In an imaginary palace, a courtyard floor had eight rows of eight squares. Trees stood on two opposite corners.'],
+      ['해설', 'In an imaginary palace, a courtyard floor had eight rows of eight squares. Trees stood on two corners diagonally opposite each other.'],
       ['관리', 'Leave out the two squares with trees, and cover the rest with tiles that are two squares long. Don’t cut any tile.'],
       ['제자', 'Sixty-four minus two is sixty-two. Thirty-one tiles will fit exactly. Easy!'],
       ['해설', 'But late into the night, the apprentice kept laying tiles and lifting them. Two squares were always left.'],
@@ -772,8 +772,8 @@ export default {
       'What else around me can I be sure of without checking every case?',
     ],
     quiz: [
-      { q: 'What is an ‘objection’?', c: ['a greeting for a new guest', 'a reason given against a claim', 'a way of counting quickly', 'a job of feeding birds'], a: 1 },
-      { q: 'How many people do we need to be sure that two were born in the same month?', c: ['two', 'twelve', 'thirteen', 'twenty-four'], a: 2 },
+      { q: 'What is an ‘objection’?', c: ['a reason given against a claim', 'a greeting for a new guest', 'a way of counting quickly', 'a job of feeding birds'], a: 0 },
+      { q: 'How many people do we need to be sure that two were born in the same month?', c: ['two', 'thirteen', 'twelve', 'twenty-four'], a: 1 },
     ],
     lines: [
       ['해설', 'On the roof, Grandpa was feeding his pigeons. Ten birds flapped home to their boxes.'],
@@ -816,7 +816,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘symmetry’ mean here?', c: ['always leaning to one side', 'things piled up high', 'matching parts on opposite sides of a center', 'things spread without any rule'], a: 2 },
-      { q: 'Chaea holds the center. Her rival has just played at the far upper left. Where should she play?', c: ['the far upper right', 'the far lower right', 'the far lower left', 'right beside the center'], a: 1 },
+      { q: 'Chaea holds the center. Her rival has just played at the far upper left. Where should she play?', c: ['the far lower right', 'the far upper right', 'the far lower left', 'right beside the center'], a: 0 },
     ],
     lines: [
       ['해설', 'At a rooftop cafe, a bag of identical coins was poured onto a round table. The sunset was just beginning.'],

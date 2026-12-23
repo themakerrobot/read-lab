@@ -49,7 +49,7 @@ export default {
       'Which stars do you want to find at night?',
     ],
     quiz: [
-      { q: '“It is my fault.” What does ‘fault’ mean?', c: ['a pretty dress', 'a high rock', 'a mistake someone made', 'a big wave'], a: 2 },
+      { q: '“It is my fault.” What does ‘fault’ mean?', c: ['a pretty dress', 'a mistake someone made', 'a high rock', 'a big wave'], a: 1 },
       { q: 'Who saved Andromeda from the monster?', c: ['the sea god', 'Perseus', 'the king', 'the sea nymphs'], a: 1 },
     ],
     lines: [
@@ -88,8 +88,8 @@ export default {
       'Where would you go on a flying horse?',
     ],
     quiz: [
-      { q: 'What is a ‘hero’?', c: ['a clear spring', 'a lazy horse', 'a small insect', 'a very brave person'], a: 3 },
-      { q: 'What did Athena give to Bellerophon?', c: ['a golden bridle', 'a white wing', 'a small fly', 'a lion'], a: 0 },
+      { q: 'What is a ‘hero’?', c: ['a clear spring', 'a lazy horse', 'a very brave person', 'a small insect'], a: 2 },
+      { q: 'What did Athena give to Bellerophon?', c: ['a white wing', 'a golden bridle', 'a small fly', 'a lion'], a: 1 },
     ],
     lines: [
       ['해설', 'Pegasus was a white horse with big wings.'],
@@ -128,7 +128,7 @@ export default {
     ],
     quiz: [
       { q: 'What is a ‘cave’?', c: ['a big hole in a rock or hill', 'a warm coat', 'a kind of arrow', 'a party with friends'], a: 0 },
-      { q: 'Where did the king hide?', c: ['in a cave', 'in a tree', 'under a bed', 'in a big jar'], a: 3 },
+      { q: 'Where did the king hide?', c: ['in a cave', 'in a tree', 'in a big jar', 'under a bed'], a: 2 },
     ],
     lines: [
       ['해설', 'An old man waited for a young man.'],
@@ -166,8 +166,8 @@ export default {
       'When do you ask for help?',
     ],
     quiz: [
-      { q: 'What is a ‘partner’?', c: ['a big snake', 'someone who works with you', 'a kind of fire', 'a place with water'], a: 1 },
-      { q: 'Why did the king say no?', c: ['The Hydra ran away.', 'It was too late.', 'Heracles lost his fire.', 'Iolaus helped Heracles.'], a: 3 },
+      { q: 'What is a ‘partner’?', c: ['a big snake', 'a place with water', 'a kind of fire', 'someone who works with you'], a: 3 },
+      { q: 'Why did the king say no?', c: ['Iolaus helped Heracles.', 'It was too late.', 'Heracles lost his fire.', 'The Hydra ran away.'], a: 0 },
     ],
     lines: [
       ['해설', 'Iolaus was the nephew of Heracles.'],
@@ -187,7 +187,7 @@ export default {
       ['이올라오스', 'Look! No new heads!'],
       ['헤라클레스', 'Great! Let’s do it again. One, two, three!'],
       ['해설', 'At last, only the middle head was left.'],
-      ['해설', 'It could not die, so they put it under a big rock.'],
+      ['해설', 'It could not die, so he put it under a big rock.'],
       ['이올라오스', 'We did it together!'],
       ['왕', 'Your nephew helped you. This job does not count.'],
       ['헤라클레스', 'That is fine. I have a great partner.'],
@@ -204,8 +204,8 @@ export default {
       'Do you always keep your promises?',
     ],
     quiz: [
-      { q: 'What does ‘truth’ mean?', c: ['a dirty place', 'a big river', 'something that is real', 'a kind of cow'], a: 2 },
-      { q: 'What washed the stables?', c: ['two rivers', 'heavy rain', 'many cows', 'the prince'], a: 0 },
+      { q: 'What does ‘truth’ mean?', c: ['a dirty place', 'a big river', 'a kind of cow', 'something that is real'], a: 3 },
+      { q: 'What washed the stables?', c: ['the prince', 'heavy rain', 'many cows', 'two rivers'], a: 3 },
     ],
     lines: [
       ['해설', 'Many people came to see the judge.'],
@@ -243,7 +243,7 @@ export default {
       'What is the heaviest thing you can hold?',
     ],
     quiz: [
-      { q: 'What does ‘heavy’ mean?', c: ['easy to break', 'far away', 'hard to lift', 'good to eat'], a: 2 },
+      { q: 'What does ‘heavy’ mean?', c: ['easy to break', 'hard to lift', 'far away', 'good to eat'], a: 1 },
       { q: 'How many golden apples did Atlas bring?', c: ['one', 'two', 'ten', 'three'], a: 3 },
     ],
     lines: [
@@ -283,7 +283,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘borrow’ mean?', c: ['use it and give it back', 'break it into two', 'sell it to a friend', 'keep it forever'], a: 0 },
-      { q: 'What did Heracles use to catch the dog?', c: ['his bow', 'a long rope', 'his arms', 'a piece of meat'], a: 2 },
+      { q: 'What did Heracles use to catch the dog?', c: ['his bow', 'a long rope', 'a piece of meat', 'his arms'], a: 3 },
     ],
     lines: [
       ['해설', 'Deep under the ground, there was a gate.'],
@@ -321,8 +321,8 @@ export default {
       'Did you ever get lost?',
     ],
     quiz: [
-      { q: 'What is a ‘maze’?', c: ['a warm coat for winter', 'a boat with many people', 'a party at the palace', 'a place where you get lost easily'], a: 3 },
-      { q: 'What did Ariadne give Theseus?', c: ['a sword', 'a ball of thread', 'a bright lamp', 'a bull'], a: 1 },
+      { q: 'What is a ‘maze’?', c: ['a warm coat for winter', 'a boat with many people', 'a place where you get lost easily', 'a party at the palace'], a: 2 },
+      { q: 'What did Ariadne give Theseus?', c: ['a ball of thread', 'a sword', 'a bright lamp', 'a bull'], a: 0 },
     ],
     lines: [
       ['해설', 'A boat went to the island of Crete.'],
@@ -360,8 +360,8 @@ export default {
       'Who makes you smile when you are sad?',
     ],
     quiz: [
-      { q: 'What does ‘alone’ mean?', c: ['with many friends', 'with no other people', 'very happy', 'full of light'], a: 1 },
-      { q: 'What did Dionysus give Ariadne to eat?', c: ['bread', 'fish', 'grapes', 'apples'], a: 2 },
+      { q: 'What does ‘alone’ mean?', c: ['with many friends', 'full of light', 'very happy', 'with no other people'], a: 3 },
+      { q: 'What did Dionysus give Ariadne to eat?', c: ['bread', 'grapes', 'fish', 'apples'], a: 1 },
     ],
     lines: [
       ['해설', 'Look at the night sky. Can you see a ring of stars?'],
@@ -399,7 +399,7 @@ export default {
       'What are you good at?',
     ],
     quiz: [
-      { q: 'What does a ‘leader’ do?', c: ['makes shoes', 'sings to sleep', 'hides in a box', 'guides the group'], a: 3 },
+      { q: 'What does a ‘leader’ do?', c: ['guides the group', 'sings to sleep', 'hides in a box', 'makes shoes'], a: 0 },
       { q: 'What was Orpheus good at?', c: ['cooking', 'music', 'building ships', 'running'], a: 1 },
     ],
     lines: [
@@ -438,7 +438,7 @@ export default {
     ],
     quiz: [
       { q: 'What is a ‘dove’?', c: ['a big rock', 'a kind of ship', 'a white bird', 'an angry bull'], a: 2 },
-      { q: 'What did Jason throw at the soldiers?', c: ['a rock', 'an apple', 'a shoe', 'a tooth'], a: 0 },
+      { q: 'What did Jason throw at the soldiers?', c: ['a shoe', 'an apple', 'a rock', 'a tooth'], a: 2 },
     ],
     lines: [
       ['해설', 'The Argo came to two big rocks.'],
@@ -477,7 +477,7 @@ export default {
       'What song makes you think of someone?',
     ],
     quiz: [
-      { q: 'What does ‘followed’ mean?', c: ['went behind someone', 'sang very loudly', 'fell into the water', 'closed the door'], a: 0 },
+      { q: 'What does ‘followed’ mean?', c: ['sang very loudly', 'went behind someone', 'fell into the water', 'closed the door'], a: 1 },
       { q: 'Why did Orpheus look back?', c: ['He heard a dog.', 'He was hungry.', 'He lost his way.', 'He was worried.'], a: 3 },
     ],
     lines: [
@@ -516,8 +516,8 @@ export default {
       'What is your trick to win a game?',
     ],
     quiz: [
-      { q: 'What does ‘the finish line’ mean?', c: ['where you buy apples', 'where a race ends', 'where bears live', 'where people sleep'], a: 1 },
-      { q: 'How many apples did Hippomenes roll?', c: ['three', 'one', 'five', 'none'], a: 0 },
+      { q: 'What does ‘the finish line’ mean?', c: ['where a race ends', 'where you buy apples', 'where bears live', 'where people sleep'], a: 0 },
+      { q: 'How many apples did Hippomenes roll?', c: ['one', 'three', 'five', 'none'], a: 1 },
     ],
     lines: [
       ['해설', 'It was a big race day in Greece.'],
@@ -556,8 +556,8 @@ export default {
       'Is it hard for you to choose one thing?',
     ],
     quiz: [
-      { q: 'What does ‘choose’ mean?', c: ['run away', 'pick one', 'break it', 'cry loudly'], a: 1 },
-      { q: 'Why was Eris angry?', c: ['She lost her sheep.', 'She did not like apples.', 'Nobody invited her.', 'She was too sleepy.'], a: 2 },
+      { q: 'What does ‘choose’ mean?', c: ['run away', 'break it', 'pick one', 'cry loudly'], a: 2 },
+      { q: 'Why was Eris angry?', c: ['She lost her sheep.', 'She did not like apples.', 'She was too sleepy.', 'Nobody invited her.'], a: 3 },
     ],
     lines: [
       ['해설', 'The gods had a big party.'],
@@ -594,8 +594,8 @@ export default {
       'Did anyone ever trick you?',
     ],
     quiz: [
-      { q: 'What does ‘hide’ mean?', c: ['sing and dance', 'go where no one can see you', 'open a big gate', 'make a gift'], a: 1 },
-      { q: 'Who told the people about the danger?', c: ['Sinon', 'the king', 'a soldier', 'Cassandra'], a: 3 },
+      { q: 'What does ‘hide’ mean?', c: ['sing and dance with your friends', 'open a big gate for someone', 'go where no one sees you', 'make a gift for a king'], a: 2 },
+      { q: 'Who told the people about the danger?', c: ['Cassandra', 'the king', 'a soldier', 'Sinon'], a: 0 },
     ],
     lines: [
       ['해설', 'The Greeks and Troy had a long war.'],
@@ -634,7 +634,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘held on to’ mean?', c: ['kept hands tightly on', 'looked for', 'cooked and ate', 'shouted at'], a: 0 },
-      { q: 'What name did Odysseus tell the giant?', c: ['Giant', 'King', 'Nobody', 'Sheep'], a: 2 },
+      { q: 'What name did Odysseus tell the giant?', c: ['Giant', 'King', 'Sheep', 'Nobody'], a: 3 },
     ],
     lines: [
       ['해설', 'Odysseus told a story at a party.'],
@@ -672,8 +672,8 @@ export default {
       'Who helps you keep your promises?',
     ],
     quiz: [
-      { q: 'What does ‘quiet’ mean?', c: ['very windy', 'full of fish', 'too hot', 'with no noise'], a: 3 },
-      { q: 'What did the sailors put in their ears?', c: ['rope', 'wax', 'water', 'sand'], a: 1 },
+      { q: 'What does ‘quiet’ mean?', c: ['with no noise', 'full of fish', 'too hot', 'very windy'], a: 0 },
+      { q: 'What was in the sailors’ ears?', c: ['rope', 'water', 'wax', 'sand'], a: 2 },
     ],
     lines: [
       ['해설', 'This is a sailor’s story.'],
@@ -711,8 +711,8 @@ export default {
       'Did you ever wait a long time for someone?',
     ],
     quiz: [
-      { q: 'What is a ‘secret’?', c: ['a big bed', 'a long war', 'something you don’t tell others', 'a gift for a king'], a: 2 },
-      { q: 'What could the guests not do?', c: ['use the bow', 'eat the food', 'open the door', 'find a chair'], a: 0 },
+      { q: 'What is a ‘secret’?', c: ['something you sleep in every night', 'something you win in a war', 'something you don’t tell others', 'something you give to a king'], a: 2 },
+      { q: 'What could the guests not do?', c: ['eat the food', 'use the bow', 'open the door', 'find a chair'], a: 1 },
     ],
     lines: [
       ['해설', 'It was night. Penelope sat by her cloth.'],
@@ -738,7 +738,7 @@ export default {
       ['페넬로페', 'Shall we move our bed outside?'],
       ['나그네', 'We can’t! I made it from a living olive tree.'],
       ['페넬로페', 'Only you know that! You are my Odysseus!'],
-      ['해설', 'After twenty years, they hugged. True love waits.'],
+      ['해설', 'After twenty years, they hugged. Her long wait was over.'],
     ],
   },
 
@@ -751,8 +751,8 @@ export default {
       'How do you welcome a guest?',
     ],
     quiz: [
-      { q: 'What does ‘kind’ mean here?', c: ['very rich', 'very tall', 'very noisy', 'nice to others'], a: 3 },
-      { q: 'What did the old man and woman become?', c: ['two trees', 'two birds', 'two gods', 'two rocks'], a: 0 },
+      { q: 'What does ‘kind’ mean here?', c: ['very rich', 'nice to others', 'very noisy', 'very tall'], a: 1 },
+      { q: 'What did the old man and woman become?', c: ['two rocks', 'two birds', 'two gods', 'two trees'], a: 3 },
     ],
     lines: [
       ['해설', 'Two trees stand together on a hill.'],

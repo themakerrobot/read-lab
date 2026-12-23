@@ -11,11 +11,11 @@ export default {
     ],
     quiz: [
       { q: '“He never came back from the expedition.” What does ‘expedition’ mean?', c: ['a public debate', 'a long trip to explore', 'a science magazine', 'a summer holiday'], a: 1 },
-      { q: 'What finally convinced Heezen?', c: ['Wegener sent him a letter.', 'Greenland moved thirty meters.', 'A new ship sank there.', 'Earthquakes lined up with the valley.'], a: 3 },
+      { q: 'What finally convinced Heezen?', c: ['Earthquakes lined up with the valley.', 'Greenland moved thirty meters.', 'A new ship sank there.', 'Wegener sent him a letter.'], a: 0 },
     ],
     lines: [
       ['해설', 'New York, 1926. Oil geologists held a symposium about the idea of one German scientist.'],
-      ['해설', 'He was Alfred Wegener, a weather scientist. The words here are imagined, but the arguments are real.'],
+      ['해설', 'He was Alfred Wegener, a weather scientist. The scene and the words are imagined, but the arguments are real.'],
       ['베게너', 'Put the coasts of South America and Africa together. The fossils and the rocks match too.'],
       ['베게너', 'If a torn newspaper fits and the lines of print also match, it was once one sheet.'],
       ['지질학자', 'That sounds good. But what pushed the continents?'],
@@ -51,7 +51,7 @@ export default {
       'Have you ever seen someone’s name left out of shared work?',
     ],
     quiz: [
-      { q: 'What does ‘embarrassing’ mean?', c: ['making you feel ashamed', 'making you feel sleepy', 'very hard to find', 'worth a lot of money'], a: 0 },
+      { q: 'What does ‘embarrassing’ mean?', c: ['making you feel sleepy', 'making you feel ashamed', 'very hard to find', 'worth a lot of money'], a: 1 },
       { q: 'What was wrong with the first model in 1951?', c: ['The phosphates were on the inside.', 'It had only one strand.', 'It was made from paper.', 'It left out the photograph.'], a: 0 },
     ],
     lines: [
@@ -92,8 +92,8 @@ export default {
       'Have you ever moved forward by finding out that something was not there?',
     ],
     quiz: [
-      { q: 'What does ‘precise’ mean?', c: ['very heavy', 'very old', 'very cheap', 'very exact'], a: 3 },
-      { q: 'Why did they float the stone on mercury?', c: ['To keep it cold', 'To turn it smoothly', 'To make light brighter', 'To melt the ether'], a: 1 },
+      { q: 'What does ‘precise’ mean?', c: ['very exact', 'very old', 'very cheap', 'very heavy'], a: 0 },
+      { q: 'Why did they float the stone on mercury?', c: ['To keep it cold', 'To melt the ether', 'To make light brighter', 'To turn it smoothly'], a: 3 },
     ],
     lines: [
       ['해설', 'It is late at night in a living room. We imagine Albert Michelson as an old man, talking with his granddaughter.'],
@@ -114,7 +114,7 @@ export default {
       ['마이컬슨', 'Mirrors make the light path eleven meters long. This time the pattern has to move.'],
       ['몰리', 'We will measure at noon and again in the evening. Ready? I am reading now.'],
       ['해설', 'They walked slowly around the stone. The pattern should have moved by four tenths of a stripe.'],
-      ['몰리', 'It hardly moves. Any shift is less than one fortieth of what we expected.'],
+      ['몰리', 'It hardly moves. Any shift is probably less than one fortieth of what we expected.'],
       ['마이컬슨', 'Do it again. It must be there.'],
       ['해설', 'The answer was the same. Their very precise device said that there was no wind.'],
       ['손녀', 'So you found out that there is no ether!'],
@@ -134,8 +134,8 @@ export default {
       'Is there something you drew in a simple way and then believed was the real thing?',
     ],
     quiz: [
-      { q: 'What does ‘collapse’ mean?', c: ['to shine brightly', 'to grow slowly', 'to fall down suddenly', 'to stay the same'], a: 2 },
-      { q: 'What surprised Rutherford’s team?', c: ['The metal turned to gas.', 'All particles disappeared.', 'Some particles bounced back.', 'Electrons were heavy.'], a: 2 },
+      { q: 'What does ‘collapse’ mean?', c: ['to fall down suddenly', 'to grow slowly', 'to shine brightly', 'to stay the same'], a: 0 },
+      { q: 'What surprised Rutherford’s team?', c: ['Some particles bounced back.', 'All particles disappeared.', 'The metal turned to gas.', 'Electrons were heavy.'], a: 0 },
     ],
     lines: [
       ['해설', 'Imagine a museum where portraits talk at night. This room is called Portraits of the Atom.'],
@@ -175,8 +175,8 @@ export default {
       'Have you ever kept doing something after the reason for it was gone?',
     ],
     quiz: [
-      { q: 'What is a ‘petition’?', c: ['a kind of weapon', 'a written request signed by people', 'a secret laboratory', 'a prize for peace'], a: 1 },
-      { q: 'Why did Rotblat leave Los Alamos?', c: ['Germany had given up its bomb project.', 'He was not paid enough.', 'His experiments had failed.', 'He wanted to join the army.'], a: 0 },
+      { q: 'What is a ‘petition’?', c: ['a kind of weapon', 'a prize for peace', 'a secret laboratory', 'a written request signed by people'], a: 3 },
+      { q: 'Why did Rotblat leave Los Alamos?', c: ['His experiments had failed.', 'He was not paid enough.', 'Germany had given up its bomb project.', 'He wanted to join the army.'], a: 2 },
     ],
     lines: [
       ['해설', 'An old physicist stands on a stage. This scene is imagined from the memories of Joseph Rotblat.'],
@@ -258,12 +258,12 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘vague’ mean?', c: ['very loud', 'quite new', 'easy to see', 'not clear'], a: 3 },
-      { q: 'Which rule did Pluto fail?', c: ['It did not go around the Sun.', 'It was not round.', 'It had not cleared its orbit.', 'It had no moon.'], a: 2 },
+      { q: 'Which rule did Pluto fail?', c: ['It had not cleared its orbit.', 'It was not round.', 'It did not go around the Sun.', 'It had no moon.'], a: 0 },
     ],
     lines: [
       ['해설', 'Today the courtroom is space itself. This trial is imagined. A small, cold world sits in the dock.'],
       ['재판장', 'This is the case of Pluto. Is it a planet? Prosecutor, please begin.'],
-      ['검사', 'It began with a mistake. The astronomer Lowell believed a large planet was pulling on others beyond Neptune.'],
+      ['검사', 'It began with a mistake. The astronomer Lowell believed a large planet beyond Neptune was pulling on the others.'],
       ['검사', 'In 1930, after his death, young Clyde Tombaugh found a moving dot at Lowell’s observatory. That was Pluto.'],
       ['명왕성', 'An eleven-year-old girl in England suggested my name. Everyone was happy!'],
       ['검사', 'But look at the weight. First people thought it was as heavy as Earth. Then the number kept shrinking.'],
@@ -298,13 +298,13 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘faint’ mean?', c: ['bright and colorful', 'loud and sudden', 'weak and hard to see', 'warm and soft'], a: 2 },
-      { q: 'What happened after Wood took the prism away?', c: ['The room became bright.', 'The rays became stronger.', 'The machine stopped.', 'Blondlot still saw the lines.'], a: 3 },
+      { q: 'What happened after Wood took the prism away?', c: ['The room became bright.', 'Blondlot still saw the lines.', 'The machine stopped.', 'The rays became stronger.'], a: 1 },
     ],
     lines: [
       ['해설', 'Autumn, 1904. A reporter visits the American physicist Robert Wood. The meeting is imagined, but Wood described these events himself.'],
       ['기자', 'I hear France has a new kind of ray. First X-rays, and now N-rays?'],
       ['우드', 'Professor Blondlot of Nancy announced them in 1903. The N stands for Nancy.'],
-      ['우드', 'He said they came from sunlight, metal, even human muscles. There were soon about three hundred papers.'],
+      ['우드', 'People reported them from sunlight, metal, even the human body. There were soon about three hundred papers.'],
       ['기자', 'Wonderful! So why do you look unhappy?'],
       ['우드', 'I could never see them. Famous scientists in Britain and Germany could not see them either.'],
       ['기자', 'How do you see such a ray?'],
@@ -338,8 +338,8 @@ export default {
       'Have you ever believed something without checking because you wanted it to be true?',
     ],
     quiz: [
-      { q: 'What is a ‘forgery’?', c: ['an old kind of tool', 'a fake made to fool people', 'a museum safe', 'a deep hole in the ground'], a: 1 },
-      { q: 'What did the microscope show on the teeth?', c: ['Bits of old food', 'Marks made by a file', 'Tiny living shells', 'The name of the maker'], a: 1 },
+      { q: 'What is a ‘forgery’?', c: ['an old kind of tool', 'a deep hole in the ground', 'a museum safe', 'a fake made to fool people'], a: 3 },
+      { q: 'What did the microscope show on the teeth?', c: ['Bits of old food', 'Tiny living shells', 'Marks made by a file', 'The name of the maker'], a: 2 },
     ],
     lines: [
       ['해설', 'London, summer 1953. In the Natural History Museum, three men take brown bones from a safe. Their talk is imagined.'],
@@ -348,7 +348,7 @@ export default {
       ['관장', 'People called it the missing link. It fit the idea that big brains came first.'],
       ['와이너', 'That worries me. It is exactly what everyone wanted.'],
       ['해설', 'Others had doubted it before. In 1913, one expert wrote that a human skull and an ape jaw were mixed.'],
-      ['해설', 'But Dawson reported a second find nearby, and the doubts grew quiet. He died in 1916.'],
+      ['해설', 'Dawson died in 1916. The next year a second find of his was announced, and the doubts grew quiet.'],
       ['오클리', 'In 1949 I measured fluorine. Buried bones slowly take it in from water.'],
       ['관장', 'And the result?'],
       ['오클리', 'There was very little. The bones were much younger than we thought.'],
@@ -379,8 +379,8 @@ export default {
       'Have you ever been right for the wrong reason?',
     ],
     quiz: [
-      { q: 'What is a ‘hypothesis’?', c: ['an idea not yet proved', 'a kind of telescope', 'a church building', 'a prison sentence'], a: 0 },
-      { q: 'Which of Galileo’s arguments was wrong?', c: ['Jupiter has moons.', 'Venus shows phases.', 'The tides prove Earth moves.', 'Earth goes around the Sun.'], a: 2 },
+      { q: 'What is a ‘hypothesis’?', c: ['a church building', 'a kind of telescope', 'an idea not yet proved', 'a prison sentence'], a: 2 },
+      { q: 'Which of Galileo’s arguments was wrong?', c: ['Jupiter has moons.', 'The tides prove Earth moves.', 'Venus shows phases.', 'Earth goes around the Sun.'], a: 1 },
     ],
     lines: [
       ['해설', 'People often say that science was right and religion was wrong. The records tell a more complex story.'],
@@ -405,7 +405,7 @@ export default {
       ['해설', 'His prison sentence was changed to house arrest. He was never set free.'],
       ['갈릴레이', 'My body is locked in, but I can still study how things move. That will be my last book.'],
       ['해설', 'It was printed in the Netherlands, and it became a foundation of physics.'],
-      ['해설', 'Strong direct evidence, the tiny shift of stars, was measured in 1838. His Dialogue left the banned list in 1835.'],
+      ['해설', 'The tiny shift of stars that shows Earth moves was not measured until 1838. His Dialogue left the banned list in 1835.'],
       ['해설', 'In 1992, Pope John Paul II said that the theologians of that time had been wrong.'],
       ['해설', 'Galileo got one reason wrong. The Church closed the road to questions. Debate can fix the first mistake, but not the second.'],
     ],
@@ -419,8 +419,8 @@ export default {
       'Have you ever added excuse after excuse when the facts did not fit?',
     ],
     quiz: [
-      { q: 'What does ‘ash’ mean?', c: ['a drink made from fruit', 'a tool for weighing', 'a cloud full of rain', 'powder left after burning'], a: 3 },
-      { q: 'Which fact was a big problem for phlogiston?', c: ['Wood leaves little ash.', 'Candles go out in jars.', 'Charcoal burns well.', 'Burned metal became heavier.'], a: 3 },
+      { q: 'What does ‘ash’ mean?', c: ['a drink made from fruit', 'a tool for weighing', 'powder left after burning', 'a cloud full of rain'], a: 2 },
+      { q: 'Which fact was a big problem for phlogiston?', c: ['Wood leaves little ash.', 'Candles go out in jars.', 'Burned metal became heavier.', 'Charcoal burns well.'], a: 2 },
     ],
     lines: [
       ['해설', 'Tonight’s guest on our show is a retired theory. Of course, this is imagined.'],
@@ -461,8 +461,8 @@ export default {
       'Have you ever used a pattern to guess something not yet found?',
     ],
     quiz: [
-      { q: 'What does ‘predict’ mean?', c: ['to weigh something twice', 'to clean a metal', 'to say what will be found', 'to write a letter'], a: 2 },
-      { q: 'What sets the true order of the elements?', c: ['The charge of the nucleus', 'The year of discovery', 'The color of the metal', 'The first letter'], a: 0 },
+      { q: 'What does ‘predict’ mean?', c: ['to weigh something twice', 'to say what will be found', 'to clean a metal', 'to write a letter'], a: 1 },
+      { q: 'What sets the true order of the elements?', c: ['The color of the metal', 'The year of discovery', 'The charge of the nucleus', 'The first letter'], a: 2 },
     ],
     lines: [
       ['해설', 'A student takes down an old periodic table and hears a voice behind it. From here, this is imagined.'],
@@ -503,8 +503,8 @@ export default {
       'Have you ever thought one thing caused another just because they changed together?',
     ],
     quiz: [
-      { q: 'What is a ‘reservoir’?', c: ['a report about deaths', 'a place where water is stored', 'a hill near a river', 'a kind of hospital'], a: 1 },
-      { q: 'How did Farr divide his map in 1866?', c: ['by height only', 'by age of the people', 'by water company', 'by street names'], a: 2 },
+      { q: 'What is a ‘reservoir’?', c: ['a report about deaths', 'a hill near a river', 'a place where water is stored', 'a kind of hospital'], a: 2 },
+      { q: 'How did Farr divide his map in 1866?', c: ['by water company', 'by age of the people', 'by height only', 'by street names'], a: 0 },
     ],
     lines: [
       ['해설', 'Many people know John Snow’s map. This is the story of a man who disagreed with him. The talk is imagined.'],
@@ -545,7 +545,7 @@ export default {
       'When people praise a result, do you ever think of those who helped quietly?',
     ],
     quiz: [
-      { q: 'What does ‘infection’ mean?', c: ['illness caused by germs', 'a broken arm', 'a kind of melon', 'a glass bottle'], a: 0 },
+      { q: 'What does ‘infection’ mean?', c: ['a broken arm', 'illness caused by germs', 'a kind of melon', 'a glass bottle'], a: 1 },
       { q: 'Why did the policeman die in the end?', c: ['The medicine was poison.', 'He refused the medicine.', 'The doctors gave him water.', 'The medicine ran out.'], a: 3 },
     ],
     lines: [
@@ -587,8 +587,8 @@ export default {
       'How does admitting a mistake change people’s trust?',
     ],
     quiz: [
-      { q: 'What does ‘paralyzed’ mean?', c: ['very excited', 'deeply asleep', 'full of hope', 'unable to move'], a: 3 },
-      { q: 'What did Eddy’s test show?', c: ['Live virus was still in some vaccine.', 'The vaccine was only water.', 'The monkeys were too old.', 'All the vaccines were safe.'], a: 0 },
+      { q: 'What does ‘paralyzed’ mean?', c: ['very excited', 'deeply asleep', 'unable to move', 'full of hope'], a: 2 },
+      { q: 'What did Eddy’s test show?', c: ['The vaccine was only water.', 'Live virus was still in some vaccine.', 'The monkeys were too old.', 'All the vaccines were safe.'], a: 1 },
     ],
     lines: [
       ['해설', 'April 12, 1955. American radios were full of excitement. The conversations in this story are imagined.'],
@@ -628,8 +628,8 @@ export default {
       'Have you ever needed to ask one more question when everyone said it was fine?',
     ],
     quiz: [
-      { q: 'What does ‘pregnant’ mean?', c: ['feeling very sleepy', 'working in a factory', 'having a baby growing inside', 'living far from home'], a: 2 },
-      { q: 'Why did Kelsey refuse to approve the drug?', c: ['The pills were too expensive.', 'There was not enough proof of safety.', 'It tasted bad.', 'A rival company paid her.'], a: 1 },
+      { q: 'What does ‘pregnant’ mean?', c: ['feeling very sleepy', 'having a baby growing inside', 'working in a factory', 'living far from home'], a: 1 },
+      { q: 'Why did Kelsey refuse to approve the drug?', c: ['The pills were too expensive.', 'A rival company paid her.', 'It tasted bad.', 'There was not enough proof of safety.'], a: 3 },
     ],
     lines: [
       ['해설', 'Germany, 2012. A young man, an imagined character, looks at photographs of people much older than he is.'],
@@ -651,7 +651,7 @@ export default {
       ['해설', 'He asked again and again, and one name kept coming back.'],
       ['렌츠', 'If we wait until we are certain, more babies will be harmed. The drug must be taken away now.'],
       ['해설', 'In Australia, Dr. McBride also gave a warning. In November 1961, West Germany took the drug off the market.'],
-      ['해설', 'In March 1962, the American company gave up too. More than ten thousand babies were harmed around the world.'],
+      ['해설', 'In March 1962, the American company gave up too. About ten thousand babies were harmed around the world.'],
       ['청년', 'So America was safe?'],
       ['켈시', 'No. The company had already given test pills to many doctors. Some babies were harmed there too.'],
       ['해설', 'In 1962 Kelsey received an award from President Kennedy. A new law said drugs must be proved safe and effective.'],
@@ -672,7 +672,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘stiff’ mean?', c: ['easy to burn', 'hard to bend', 'wet and warm', 'light in color'], a: 1 },
-      { q: 'Which points were missing at first?', c: ['Flights by night', 'Flights with no crew', 'Flights to the Moon', 'Flights with no damage'], a: 3 },
+      { q: 'Which points were missing at first?', c: ['Flights with no damage', 'Flights with no crew', 'Flights to the Moon', 'Flights by night'], a: 0 },
     ],
     lines: [
       ['해설', 'In a science club, a teacher draws seven dots. The class is imagined, but the data are from the official report.'],
@@ -714,8 +714,8 @@ export default {
       'Have you ever waited a long time for an answer?',
     ],
     quiz: [
-      { q: 'What does ‘rejected’ mean?', c: ['not accepted', 'printed twice', 'translated', 'made shorter'], a: 0 },
-      { q: 'What did Higgs add to his paper?', c: ['A new particle should exist.', 'The machine would break.', 'Hawking would lose his bet.', 'Light is very heavy.'], a: 0 },
+      { q: 'What does ‘rejected’ mean?', c: ['translated', 'printed twice', 'not accepted', 'made shorter'], a: 2 },
+      { q: 'What did Higgs add to his paper?', c: ['Light is very heavy.', 'The machine would break.', 'Hawking would lose his bet.', 'A new particle should exist.'], a: 3 },
     ],
     lines: [
       ['해설', 'In his grandmother’s attic, Junho finds an old T-shirt with 2012 on it. They are both imagined characters.'],
@@ -757,7 +757,7 @@ export default {
     ],
     quiz: [
       { q: '“It was a fake signal.” What does ‘fake’ mean?', c: ['very old', 'quite loud', 'very far', 'not real'], a: 3 },
-      { q: 'How did Einstein’s conclusion change in the published paper?', c: ['He said space is empty.', 'He said the waves could exist.', 'He said Weber was right.', 'He said light has no speed.'], a: 1 },
+      { q: 'How did Einstein’s conclusion change in the published paper?', c: ['He said the waves could exist.', 'He said space is empty.', 'He said Weber was right.', 'He said light has no speed.'], a: 0 },
     ],
     lines: [
       ['해설', 'This story has four pieces of news. The first three were wrong or false. The conversations are imagined.'],
@@ -799,8 +799,8 @@ export default {
       'Have you ever thought bigger numbers mean better, and then changed your mind?',
     ],
     quiz: [
-      { q: 'What is a ‘draft’?', c: ['a gold prize', 'a secret code', 'an early version, not finished', 'a kind of animal'], a: 2 },
-      { q: 'What surprised the scientists about human genes?', c: ['There were over a million.', 'Each person has only one.', 'There were far fewer than expected.', 'Worms have none at all.'], a: 2 },
+      { q: 'What is a ‘draft’?', c: ['a gold prize for a scientist', 'a secret code used by spies', 'an animal used in experiments', 'an early version, not finished'], a: 3 },
+      { q: 'What surprised the scientists about human genes?', c: ['There were over a million.', 'Each person has only one.', 'Worms have none at all.', 'There were far fewer than expected.'], a: 3 },
     ],
     lines: [
       ['해설', 'Spring, 2003. In a laboratory cafeteria, scientists gather around an old notebook. The scene is imagined from real events.'],

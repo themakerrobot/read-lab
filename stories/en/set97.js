@@ -10,8 +10,8 @@ export default {
       'What big job can you break into small jobs?',
     ],
     quiz: [
-      { q: 'What does ‘pile’ mean?', c: ['a small wet hole', 'many things on top of each other', 'a very quiet room', 'a kind of cake'], a: 1 },
-      { q: 'How did the children finish the big job?', c: ['They hid the books.', 'They made it into small jobs.', 'They went home early.', 'They asked a robot.'], a: 1 },
+      { q: 'What does ‘pile’ mean?', c: ['a small hole full of water', 'a cake with cream on top', 'a room where no one talks', 'many things on top of each other'], a: 3 },
+      { q: 'How did the children finish the big job?', c: ['They hid the books.', 'They asked a robot.', 'They went home early.', 'They made it into small jobs.'], a: 3 },
     ],
     lines: [
       ['해설', 'A small library had new bookshelves.'],
@@ -46,7 +46,7 @@ export default {
       'When do you need to count time backward?',
     ],
     quiz: [
-      { q: 'What does ‘melted’ mean here?', c: ['became very big', 'became hard like ice', 'became dark blue', 'became soft and runny'], a: 3 },
+      { q: 'What does ‘melted’ mean here?', c: ['became soft and runny', 'became hard like ice', 'became dark blue', 'became very big'], a: 0 },
       { q: 'When did Bear start to make the cake?', c: ['at one thirty', 'at two thirty', 'at three', 'at noon'], a: 0 },
     ],
     lines: [
@@ -83,7 +83,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘free’ mean here?', c: ['very angry', 'very far', 'not busy', 'too small'], a: 2 },
-      { q: 'Which day was good for all three friends?', c: ['Monday', 'Wednesday', 'Thursday', 'Friday'], a: 2 },
+      { q: 'Which day was good for all three friends?', c: ['Monday', 'Thursday', 'Wednesday', 'Friday'], a: 1 },
     ],
     lines: [
       ['해설', 'Three friends wanted to practice a play.'],
@@ -119,8 +119,8 @@ export default {
       'What is important to you when you choose?',
     ],
     quiz: [
-      { q: 'What does ‘choose’ mean?', c: ['to pick one', 'to run away', 'to sleep well', 'to sing loudly'], a: 0 },
-      { q: 'Why did Hedgehog not live by the river?', c: ['Otter was mean.', 'It was too quiet.', 'It had no window.', 'Water could come in.'], a: 3 },
+      { q: 'What does ‘choose’ mean?', c: ['to sleep well', 'to run away', 'to pick one', 'to sing loudly'], a: 2 },
+      { q: 'Why did Hedgehog not live by the river?', c: ['Water could come in.', 'It was too quiet.', 'It had no window.', 'Otter was mean.'], a: 0 },
     ],
     lines: [
       ['해설', 'Winter was coming. Hedgehog looked for a new home.'],
@@ -156,8 +156,8 @@ export default {
       'What do you share at home, and how?',
     ],
     quiz: [
-      { q: 'What does ‘share’ mean?', c: ['hide it in a box', 'give some to each person', 'eat it all alone', 'throw it far away'], a: 1 },
-      { q: 'Who got the gloves?', c: ['Grandpa', 'Little Sister', 'Taeo', 'Chaewon'], a: 1 },
+      { q: 'What does ‘share’ mean?', c: ['give some to each person', 'hide it in a box', 'eat it all alone', 'throw it far away'], a: 0 },
+      { q: 'Who got the gloves?', c: ['Grandpa', 'Taeo', 'Little Sister', 'Chaewon'], a: 2 },
     ],
     lines: [
       ['해설', 'Three children went to Grandpa’s apple farm.'],
@@ -193,8 +193,8 @@ export default {
       'What can you share in this way?',
     ],
     quiz: [
-      { q: 'What are ‘twins’?', c: ['two cakes on a plate', 'two old friends', 'two red shoes', 'two children born together'], a: 3 },
-      { q: 'Who chose a piece first?', c: ['Bomi', 'Oni', 'Aunt', 'a neighbor'], a: 0 },
+      { q: 'What are ‘twins’?', c: ['two cakes on a plate', 'two children born together', 'two red shoes', 'two old friends'], a: 1 },
+      { q: 'Who chose a piece first?', c: ['Aunt', 'Oni', 'Bomi', 'a neighbor'], a: 2 },
     ],
     lines: [
       ['해설', 'Oni and Bomi were twins. Aunt gave them a cake.'],
@@ -229,8 +229,8 @@ export default {
       'What rule do you have in your class, and why?',
     ],
     quiz: [
-      { q: 'What does ‘bumped’ mean?', c: ['sang together', 'ate quickly', 'hit each other', 'slept deeply'], a: 2 },
-      { q: 'Why did they not keep the rule about songs?', c: ['Frog could not sing.', 'Turtle was sleeping.', 'There was no reason for it.', 'The slide was broken.'], a: 2 },
+      { q: 'What does ‘bumped’ mean?', c: ['sang together', 'hit each other', 'ate quickly', 'slept deeply'], a: 1 },
+      { q: 'Why did they not keep the rule about songs?', c: ['Frog could not sing.', 'There was no reason for it.', 'Turtle was sleeping.', 'The slide was broken.'], a: 1 },
     ],
     lines: [
       ['해설', 'There was a new leaf slide at the pond.'],
@@ -265,7 +265,7 @@ export default {
       'What rule do you want to change, and why?',
     ],
     quiz: [
-      { q: 'What does ‘safe’ mean?', c: ['not in danger', 'very funny', 'too late', 'not clean'], a: 0 },
+      { q: 'What does ‘safe’ mean?', c: ['not clean', 'very funny', 'too late', 'not in danger'], a: 3 },
       { q: 'Why did the school make the old rule?', c: ['The ball was lost.', 'Teachers did not like games.', 'It rained every day.', 'Balls broke the windows.'], a: 3 },
     ],
     lines: [
@@ -302,7 +302,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘shakes’ mean?', c: ['shines like gold', 'moves from side to side', 'smells good', 'falls asleep'], a: 1 },
-      { q: 'Why did Little Deer trust Turtle most?', c: ['He was the biggest animal.', 'He crossed the bridge that morning.', 'He had a nice boat.', 'He heard it from a bird.'], a: 1 },
+      { q: 'Why did Little Deer trust Turtle most?', c: ['He was the biggest animal.', 'He heard it from a bird.', 'He had a nice boat.', 'He crossed the bridge that morning.'], a: 3 },
     ],
     lines: [
       ['해설', 'Little Deer was going to Grandma’s house.'],
@@ -338,8 +338,8 @@ export default {
       'What should you ask before you tell a story again?',
     ],
     quiz: [
-      { q: 'What does ‘guess’ mean?', c: ['to clean the house', 'to cook in a pot', 'to move far away', 'to think without being sure'], a: 3 },
-      { q: 'What was Grandpa Bear really doing?', c: ['cleaning his house', 'moving far away', 'sleeping all day', 'making a boat'], a: 0 },
+      { q: 'What does ‘guess’ mean?', c: ['to think without being sure', 'to cook in a pot', 'to move far away', 'to clean the house'], a: 0 },
+      { q: 'What was Grandpa Bear really doing?', c: ['sleeping all day', 'moving far away', 'cleaning his house', 'making a boat'], a: 2 },
     ],
     lines: [
       ['해설', 'Squirrel was sad.'],
@@ -375,8 +375,8 @@ export default {
       'When were you wrong about a picture?',
     ],
     quiz: [
-      { q: 'What does ‘fell’ mean?', c: ['felt very happy', 'flew up high', 'dropped down to the ground', 'filled a cup'], a: 2 },
-      { q: 'What was Minjae doing in the photo?', c: ['He was pushing Sua.', 'He was eating lunch.', 'He was helping Sua.', 'He was running away.'], a: 2 },
+      { q: 'What does ‘fell’ mean?', c: ['dropped down to the ground', 'flew up high', 'felt very happy', 'filled a cup'], a: 0 },
+      { q: 'What was Minjae doing in the photo?', c: ['He was pushing Sua.', 'He was helping Sua.', 'He was eating lunch.', 'He was running away.'], a: 1 },
     ],
     lines: [
       ['해설', 'A photo came to the school newspaper room.'],
@@ -411,8 +411,8 @@ export default {
       'What broken thing do you want to fix?',
     ],
     quiz: [
-      { q: 'What is a ‘bulb’?', c: ['the part that gives light', 'a round ball for games', 'a small red bag', 'a book about stars'], a: 0 },
-      { q: 'Which part was broken?', c: ['the old battery', 'the new bulb', 'the new battery', 'the old bulb'], a: 3 },
+      { q: 'What is a ‘bulb’?', c: ['a book about stars', 'a round ball for games', 'a small red bag', 'the part that gives light'], a: 3 },
+      { q: 'Which part was broken?', c: ['the old battery', 'the new bulb', 'the old bulb', 'the new battery'], a: 2 },
     ],
     lines: [
       ['해설', 'It was night. Hyunwoo ran to Grandpa’s repair shop.'],
@@ -447,7 +447,7 @@ export default {
       'What fair test do you want to do?',
     ],
     quiz: [
-      { q: 'What does ‘melt’ mean?', c: ['to put on warm socks', 'to change from ice to water', 'to run very fast', 'to hide in the snow'], a: 1 },
+      { q: 'What does ‘melt’ mean?', c: ['to put on warm socks', 'to hide in the snow', 'to run very fast', 'to change from ice to water'], a: 3 },
       { q: 'In the fair test, which ice was gone first?', c: ['the ice in the sock', 'the ice with no sock', 'the ice in the snow', 'the ice in Grandma’s cup'], a: 1 },
     ],
     lines: [
@@ -484,8 +484,8 @@ export default {
       'What will surely happen tomorrow?',
     ],
     quiz: [
-      { q: 'What does ‘never’ mean?', c: ['every single day', 'only on Sunday', 'very soon', 'not at any time'], a: 3 },
-      { q: 'What did Little Bat learn to say when he is not sure?', c: ['maybe', 'never', 'must', 'goodbye'], a: 0 },
+      { q: 'What does ‘never’ mean?', c: ['every single day', 'only on Sunday', 'not at any time', 'very soon'], a: 2 },
+      { q: 'What did Little Bat learn to say when he is not sure?', c: ['never', 'maybe', 'must', 'goodbye'], a: 1 },
     ],
     lines: [
       ['해설', 'Little Bat was the new weather reporter.'],
@@ -522,7 +522,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘remember’ mean?', c: ['to wash the dishes', 'to throw a ball', 'to keep in your mind', 'to lose a game'], a: 2 },
-      { q: 'Tails came three times. What will come next?', c: ['Always heads', 'Always tails', 'Heads or tails, half and half', 'No side at all'], a: 2 },
+      { q: 'Tails came three times. What will come next?', c: ['Heads, because tails came too much', 'Heads or tails, half and half', 'Tails, because the coin likes tails', 'The coin will stand on its side'], a: 1 },
     ],
     lines: [
       ['해설', 'Lia and Siwoo had to wash the dishes.'],
@@ -557,8 +557,8 @@ export default {
       'When did you choose well but feel sad?',
     ],
     quiz: [
-      { q: 'What does ‘prize’ mean?', c: ['something you win', 'something you lose', 'a kind of weather', 'a dark room'], a: 0 },
-      { q: 'Why was the blue box better?', c: ['It had more tickets.', 'Its color was pretty.', 'It had no losing tickets.', 'Half of its tickets were winning tickets.'], a: 3 },
+      { q: 'What does ‘prize’ mean?', c: ['something you lose', 'something you win', 'a kind of weather', 'a dark room'], a: 1 },
+      { q: 'Why was the blue box better?', c: ['Half of its tickets were winning tickets.', 'Its color was pretty.', 'It had no losing tickets.', 'It had more tickets.'], a: 0 },
     ],
     lines: [
       ['해설', 'It was market day. Raccoon had two boxes.'],
@@ -593,8 +593,8 @@ export default {
       'What do you want to count in your room?',
     ],
     quiz: [
-      { q: 'What is a ‘layer’?', c: ['a sweet rice cake', 'one flat level in a pile', 'a glass window', 'a long street'], a: 1 },
-      { q: 'One row has ten children. There are five rows. How many children?', c: ['ten', 'fifteen', 'fifty', 'five hundred'], a: 2 },
+      { q: 'What is a ‘layer’?', c: ['a sweet rice cake', 'a long street', 'a glass window', 'one flat level in a pile'], a: 3 },
+      { q: 'One row has ten children. There are five rows. How many children?', c: ['ten', 'fifteen', 'five hundred', 'fifty'], a: 3 },
     ],
     lines: [
       ['해설', 'Shop Grandma had a big glass jar of beans.'],
@@ -629,8 +629,8 @@ export default {
       'What do you want to ask someone today?',
     ],
     quiz: [
-      { q: 'What does an ‘anchor’ do?', c: ['It catches the wind.', 'It cooks fish.', 'It gives light.', 'It stops the boat.'], a: 3 },
-      { q: 'What did Bau do when he did not know?', c: ['He said yes and did not ask.', 'He asked Maru at once.', 'He went to sleep.', 'He read a book.'], a: 0 },
+      { q: 'What does an ‘anchor’ do?', c: ['It catches the wind.', 'It cooks fish.', 'It stops the boat.', 'It gives light.'], a: 2 },
+      { q: 'What did Bau do when he did not know?', c: ['He read a book.', 'He asked Maru at once.', 'He went to sleep.', 'He said yes and did not ask.'], a: 3 },
     ],
     lines: [
       ['해설', 'Bau was a new sailor on a small boat.'],
@@ -665,7 +665,7 @@ export default {
       'When did you fix something and do better?',
     ],
     quiz: [
-      { q: 'What does ‘tear’ a page mean here?', c: ['to paint it', 'to read it aloud', 'to rip it out', 'to give it away'], a: 2 },
+      { q: 'What does ‘tear’ a page mean here?', c: ['to rip it out', 'to read it aloud', 'to paint it', 'to give it away'], a: 0 },
       { q: 'What did Little Fox learn about the moon?', c: ['It comes at the same time.', 'It never moves.', 'It comes a little later each day.', 'It hides in the tree.'], a: 2 },
     ],
     lines: [
@@ -701,7 +701,7 @@ export default {
     ],
     quiz: [
       { q: 'What does a ‘thermometer’ tell us?', c: ['how hot or cold it is', 'what time it is', 'how tall we are', 'which way is north'], a: 0 },
-      { q: 'Why did the water feel warm to Yunseul first?', c: ['Her hands were warm.', 'She had a hot drink.', 'She wore a coat.', 'Her hands were cold.'], a: 3 },
+      { q: 'Why did the water feel warm to Yunseul first?', c: ['Her hands were cold.', 'She had a hot drink.', 'She wore a coat.', 'Her hands were warm.'], a: 0 },
     ],
     lines: [
       ['해설', 'Yunseul made a snowman and came home.'],

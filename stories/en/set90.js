@@ -10,8 +10,8 @@ export default {
       'What would you put in your train lunch box?',
     ],
     quiz: [
-      { q: 'What does ‘island’ mean?', c: ['a very long train', 'land with water around it', 'a hot mountain', 'a small lunch box'], a: 1 },
-      { q: 'What do the monkeys do on cold days?', c: ['They sit in warm water.', 'They wear straw hats.', 'They ride the train.', 'They eat hot noodles.'], a: 0 },
+      { q: 'What does ‘island’ mean?', c: ['land with water around it', 'a very long train', 'a hot mountain', 'a small lunch box'], a: 0 },
+      { q: 'What do the monkeys do on cold days?', c: ['They wear straw hats.', 'They sit in warm water.', 'They ride the train.', 'They eat hot noodles.'], a: 1 },
     ],
     lines: [
       ['해설', 'Jungwoo is on a train in snowy Japan.'],
@@ -49,7 +49,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘monster’ mean in this story?', c: ['a kind cook', 'a red lamp', 'a scary creature', 'a sweet cake'], a: 2 },
-      { q: 'What did Jungwoo find in his dumpling?', c: ['a bean', 'a red paper', 'a small stone', 'a coin'], a: 3 },
+      { q: 'What did Jungwoo find in his dumpling?', c: ['a bean', 'a red paper', 'a coin', 'a small stone'], a: 2 },
     ],
     lines: [
       ['해설', 'It is the night before New Year in China.'],
@@ -86,8 +86,8 @@ export default {
       'Who would you live with on the wide grassland?',
     ],
     quiz: [
-      { q: 'What does ‘wild’ horses mean?', c: ['horses that people do not keep', 'horses made of wood', 'horses that wear hats', 'horses that live in houses'], a: 0 },
-      { q: 'What did explorers find at the red cliffs in 1923?', c: ['gold coins', 'a white tent', 'dinosaur eggs', 'baby camels'], a: 2 },
+      { q: 'What does ‘wild’ horses mean?', c: ['horses that live in houses', 'horses made of wood', 'horses that wear hats', 'horses that people do not keep'], a: 3 },
+      { q: 'What did explorers find at the red cliffs in 1923?', c: ['dinosaur eggs', 'a white tent', 'gold coins', 'baby camels'], a: 0 },
     ],
     lines: [
       ['해설', 'Two boys are riding a horse on the green grassland.'],
@@ -124,8 +124,8 @@ export default {
       'What would you sell from your own boat?',
     ],
     quiz: [
-      { q: 'What does ‘pole’ mean in this story?', c: ['a round boat', 'a hot soup', 'a big hat', 'a long stick'], a: 3 },
-      { q: 'What does Linh’s pointed hat stop?', c: ['the sun and the rain', 'the wind and the snow', 'the bees and the birds', 'the noise and the dust'], a: 0 },
+      { q: 'What does ‘pole’ mean in this story?', c: ['a long stick', 'a hot soup', 'a big hat', 'a round boat'], a: 0 },
+      { q: 'What does Linh’s pointed hat stop?', c: ['the noise and the dust', 'the wind and the snow', 'the bees and the birds', 'the sun and the rain'], a: 3 },
     ],
     lines: [
       ['해설', 'It is early morning. Many boats are on the river.'],
@@ -162,8 +162,8 @@ export default {
       'When would you ring a bell like that?',
     ],
     quiz: [
-      { q: 'What does ‘hung’ mean in ‘The king hung a big bell’?', c: ['broke it', 'put it up high', 'sold it', 'painted it red'], a: 1 },
-      { q: 'What did the elephant ask the king for?', c: ['a new bell', 'a long rest', 'more bananas', 'a gray hat'], a: 2 },
+      { q: 'What does ‘hung’ mean in ‘The king hung a big bell’?', c: ['broke it', 'sold it', 'put it up high', 'painted it red'], a: 2 },
+      { q: 'What did the elephant ask the king for?', c: ['a new bell', 'more bananas', 'a long rest', 'a gray hat'], a: 1 },
     ],
     lines: [
       ['해설', 'Children are getting ready for a play in Thailand.'],
@@ -201,8 +201,8 @@ export default {
       'What animal can you make with your hand shadow?',
     ],
     quiz: [
-      { q: 'What does ‘leather’ mean?', c: ['a kind of rice', 'a bright lamp', 'a loud song', 'animal skin used to make things'], a: 3 },
-      { q: 'How many temples were ready before the rooster cried?', c: ['nine', 'ninety', 'nine hundred ninety-nine', 'one thousand'], a: 2 },
+      { q: 'What does ‘leather’ mean?', c: ['rice cooked in a big leaf', 'animal skin used to make things', 'a song that people sing', 'a lamp that is very bright'], a: 1 },
+      { q: 'How many temples were ready before the rooster cried?', c: ['nine hundred ninety-nine', 'nine hundred ninety', 'nine hundred', 'one thousand'], a: 0 },
     ],
     lines: [
       ['해설', 'It is night. A lamp shines on a white cloth.'],
@@ -239,8 +239,8 @@ export default {
       'What would you write to a friend far away?',
     ],
     quiz: [
-      { q: 'What does ‘neighbors’ mean?', c: ['people who live near you', 'people who sell ice', 'birds in a trap', 'hills of brown grass'], a: 0 },
-      { q: 'Why do the hills look like chocolate?', c: ['They are very sweet.', 'The grass turns brown.', 'Giants painted them.', 'The rain is brown.'], a: 1 },
+      { q: 'What does ‘neighbors’ mean?', c: ['birds in a trap', 'people who sell ice', 'people who live near you', 'hills of brown grass'], a: 2 },
+      { q: 'Why do the hills look like chocolate?', c: ['They are very sweet.', 'Giants painted them.', 'The grass turns brown.', 'The rain is brown.'], a: 2 },
     ],
     lines: [
       ['해설', 'It is a rainy day. A letter comes for Jungwoo.'],
@@ -277,7 +277,7 @@ export default {
       'What would you play with a friend from India?',
     ],
     quiz: [
-      { q: 'What does ‘languages’ mean?', c: ['games with a ball', 'boxes for lunch', 'colors of a bird', 'the words people of a place speak'], a: 3 },
+      { q: 'What does ‘languages’ mean?', c: ['the games children play with a ball', 'the boxes people use for lunch', 'the colors on a bird’s tail', 'the words people of a place speak'], a: 3 },
       { q: 'What must you not do when you play kabaddi?', c: ['run', 'breathe in', 'touch a player', 'say kabaddi'], a: 1 },
     ],
     lines: [
@@ -315,8 +315,8 @@ export default {
       'What day of the week were you born on?',
     ],
     quiz: [
-      { q: 'What does ‘hairy’ mean?', c: ['very slow', 'with a lot of hair', 'very small', 'with a loud bell'], a: 1 },
-      { q: 'What does the name Pasang mean?', c: ['mountain', 'wind', 'Friday', 'tiger'], a: 2 },
+      { q: 'What does ‘hairy’ mean?', c: ['very slow', 'very small', 'with a lot of hair', 'with a loud bell'], a: 2 },
+      { q: 'What does the name Pasang mean?', c: ['mountain', 'Friday', 'wind', 'tiger'], a: 1 },
     ],
     lines: [
       ['해설', 'Jungwoo is walking up a mountain in Nepal.'],
@@ -353,8 +353,8 @@ export default {
       'What would you give to someone going far away?',
     ],
     quiz: [
-      { q: 'What does ‘bite’ mean in ‘take one bite’?', c: ['a little food you cut with your teeth', 'a long walk to a city', 'a stamp on the bread', 'a very hot oven'], a: 0 },
-      { q: 'Where does the baker put the dough?', c: ['on the roof', 'under a melon', 'in a school bag', 'on the oven wall'], a: 3 },
+      { q: 'What does ‘bite’ mean in ‘take one bite’?', c: ['a very hot oven', 'a long walk to a city', 'a stamp on the bread', 'a little food you cut with your teeth'], a: 3 },
+      { q: 'Where does the baker put the dough?', c: ['on the oven wall', 'under a melon', 'in a school bag', 'on the roof'], a: 0 },
     ],
     lines: [
       ['해설', 'A good smell fills a street in Uzbekistan.'],
@@ -392,7 +392,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘guests’ mean?', c: ['people who visit you', 'stars in the sky', 'animals of the desert', 'trees with sweet fruit'], a: 0 },
-      { q: 'What does this country not have?', c: ['a sea with fish', 'a warm fire', 'a river that always flows', 'a fox with big ears'], a: 2 },
+      { q: 'What does this country not have?', c: ['a sea with fish', 'a warm fire', 'a fox with big ears', 'a river that always flows'], a: 3 },
     ],
     lines: [
       ['해설', 'The sun went down behind the sand hills.'],
@@ -429,8 +429,8 @@ export default {
       'What would you put on your New Year table?',
     ],
     quiz: [
-      { q: 'What does ‘nest’ mean?', c: ['a table for food', 'a home that a bird makes', 'a book of old poems', 'a coat of white hair'], a: 1 },
-      { q: 'What did the bird give to Zal?', c: ['an apple', 'new money', 'a green plant', 'a feather'], a: 3 },
+      { q: 'What does ‘nest’ mean?', c: ['a table for food', 'a book of old poems', 'a home that a bird makes', 'a coat of white hair'], a: 2 },
+      { q: 'What did the bird give to Zal?', c: ['an apple', 'a feather', 'a green plant', 'new money'], a: 1 },
     ],
     lines: [
       ['해설', 'It was the first day of spring in Iran.'],
@@ -468,8 +468,8 @@ export default {
       'Where would you fly in a balloon?',
     ],
     quiz: [
-      { q: 'What does ‘basket’ mean in this story?', c: ['a big rock', 'a hot fire', 'a round lake', 'the part people stand in'], a: 3 },
-      { q: 'What did a man find behind his wall?', c: ['the way to an underground city', 'a lake of yogurt', 'a house for birds', 'a box of honey'], a: 0 },
+      { q: 'What does ‘basket’ mean in this story?', c: ['the rock people sit on', 'the fire that heats the air', 'the part people stand in', 'the lake down below'], a: 2 },
+      { q: 'What did a man find behind his wall?', c: ['a lake of yogurt', 'the way to an underground city', 'a house for birds', 'a box of honey'], a: 1 },
     ],
     lines: [
       ['해설', 'Jungwoo got into the big basket of a balloon.'],
@@ -507,8 +507,8 @@ export default {
       'What old thing do you want to keep safe?',
     ],
     quiz: [
-      { q: 'What does ‘flood’ mean in this story?', c: ['The wind stops.', 'The river water covers the land.', 'The sun goes down.', 'The boat goes fast.'], a: 1 },
-      { q: 'What picture is over the door in Nour’s village?', c: ['a lion', 'a camel', 'a crocodile', 'a boat'], a: 2 },
+      { q: 'What does ‘flood’ mean in this story?', c: ['The wind stops.', 'The sun goes down.', 'The river water covers the land.', 'The boat goes fast.'], a: 2 },
+      { q: 'What picture is over the door in Nour’s village?', c: ['a lion', 'a crocodile', 'a camel', 'a boat'], a: 1 },
     ],
     lines: [
       ['해설', 'A boat with a white sail is on the Nile.'],
@@ -546,7 +546,7 @@ export default {
       'What color is your town?',
     ],
     quiz: [
-      { q: 'What does ‘notebook’ mean?', c: ['a pot of tea', 'a hill of sand', 'a book you write or draw in', 'a goat on a tree'], a: 2 },
+      { q: 'What does ‘notebook’ mean?', c: ['a pot of tea', 'a hill of sand', 'a goat on a tree', 'a book you write or draw in'], a: 3 },
       { q: 'What was on the page for day two?', c: ['many bright circles', 'three black goats', 'a white mountain', 'a blue wall'], a: 0 },
     ],
     lines: [
@@ -585,8 +585,8 @@ export default {
       'Who do you like to run with?',
     ],
     quiz: [
-      { q: 'What does ‘valley’ mean?', c: ['a very fast runner', 'a cup of sweet tea', 'low land between high land', 'a group of zebras'], a: 2 },
-      { q: 'What does pole pole mean?', c: ['Slowly, slowly.', 'Good morning.', 'I am hungry.', 'We are first.'], a: 0 },
+      { q: 'What does ‘valley’ mean?', c: ['a very fast runner', 'a cup of sweet tea', 'a group of zebras', 'low land between high land'], a: 3 },
+      { q: 'What does pole pole mean?', c: ['We are first.', 'Good morning.', 'I am hungry.', 'Slowly, slowly.'], a: 3 },
     ],
     lines: [
       ['해설', 'Many children stand on a red road in Kenya.'],
@@ -623,8 +623,8 @@ export default {
       'What would you do in a thirteenth month?',
     ],
     quiz: [
-      { q: 'What does ‘late’ mean?', c: ['after the right time', 'before the sun comes up', 'very happy', 'full of food'], a: 0 },
-      { q: 'What did the goats eat in the legend?', c: ['flat bread', 'white popcorn', 'green grass', 'red berries'], a: 3 },
+      { q: 'What does ‘late’ mean?', c: ['very happy', 'before the sun comes up', 'after the right time', 'full of food'], a: 2 },
+      { q: 'What did the goats eat in the legend?', c: ['flat bread', 'red berries', 'green grass', 'white popcorn'], a: 1 },
     ],
     lines: [
       ['해설', 'Jungwoo is at a friend’s house in Ethiopia.'],
@@ -662,8 +662,8 @@ export default {
       'What game can you teach to new friends?',
     ],
     quiz: [
-      { q: 'What does ‘cloth’ mean?', c: ['a big drum', 'something we use to make clothes', 'a sweet yellow fruit', 'a high kick'], a: 1 },
-      { q: 'Why is Kofi called Kofi?', c: ['He likes coffee.', 'He plays soccer.', 'He was born on a Friday.', 'He lives by the sea.'], a: 2 },
+      { q: 'What does ‘cloth’ mean?', c: ['something we use to make clothes', 'a big drum', 'a sweet yellow fruit', 'a high kick'], a: 0 },
+      { q: 'Why is Kofi called Kofi?', c: ['He likes coffee.', 'He was born on a Friday.', 'He plays soccer.', 'He lives by the sea.'], a: 1 },
     ],
     lines: [
       ['해설', 'Children are playing soccer in Ghana.'],
@@ -701,7 +701,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘vote’ mean?', c: ['to dance in boots', 'to sing on the radio', 'to swim in the sea', 'to choose a leader together'], a: 3 },
-      { q: 'What animal made the first sound?', c: ['a donkey', 'a penguin', 'a lion', 'a whale'], a: 1 },
+      { q: 'What animal made the first sound?', c: ['a penguin', 'a donkey', 'a lion', 'a whale'], a: 0 },
     ],
     lines: [
       ['해설', 'A radio show for children is starting.'],
@@ -762,7 +762,7 @@ export default {
       ['하리', 'She helps every flower by hand.'],
       ['해설', 'In the morning, a strange song woke Jungwoo.'],
       ['하리', 'That is an indri. It is a big lemur. It sings!'],
-      ['해설', 'On the way back, they saw giant baobab trees.'],
+      ['해설', 'A few days later, they saw giant baobab trees in the west.'],
       ['정우', 'They look like upside-down trees!'],
       ['정우', 'Hary, please take care of this forest.'],
       ['해설', 'Tap, tap, tap! The forest still has many secrets.'],

@@ -10,7 +10,7 @@ export default {
       'Have you ever found the one fact you needed without knowing everything else?',
     ],
     quiz: [
-      { q: 'In this story, what is a ‘fork’ in the road?', c: ['a tool for eating', 'a place where a road splits', 'a small wooden bridge', 'a sign with a map'], a: 1 },
+      { q: 'In this story, what is a ‘fork’ in the road?', c: ['a tool for eating', 'a small wooden bridge', 'a place where a road splits', 'a sign with a map'], a: 2 },
       { q: 'An islander says, we brothers are both knaves. What are he and his brother?', c: ['Both are knaves.', 'Both are knights.', 'He is a knight, and his brother is a knave.', 'He is a knave, and his brother is a knight.'], a: 3 },
     ],
     lines: [
@@ -51,8 +51,8 @@ export default {
       'Have you ever used a short signal that worked because you had agreed on it before?',
     ],
     quiz: [
-      { q: 'What does ‘even’ mean when we talk about numbers?', c: ['It divides into pairs with none left.', 'It is less than zero.', 'It is always bigger than ten.', 'It leaves one when put in pairs.'], a: 0 },
-      { q: 'Eunho says black, and Seojin sees one black hat ahead. What color is Seojin’s hat?', c: ['It must be black.', 'It could be either color.', 'It must be white.', 'The plan does not work here.'], a: 2 },
+      { q: 'What does ‘even’ mean when we talk about numbers?', c: ['It is always bigger than ten.', 'It is less than zero.', 'It divides into pairs with none left.', 'It leaves one when put in pairs.'], a: 2 },
+      { q: 'Eunho says black, and Seojin sees one black hat ahead. What color is Seojin’s hat?', c: ['It must be black.', 'It could be either color.', 'The plan does not work here.', 'It must be white.'], a: 3 },
     ],
     lines: [
       ['해설', 'It was the last challenge of the year for the puzzle club.'],
@@ -93,8 +93,8 @@ export default {
       'Has something changed after a person said aloud what everyone already knew in private?',
     ],
     quiz: [
-      { q: 'What does ‘at least one’ mean?', c: ['exactly one', 'fewer than one', 'nearly one', 'one or more'], a: 3 },
-      { q: 'With the same rules but five blue-eyed people, on which night would they leave?', c: ['the first night', 'the fifth night', 'the third night', 'the tenth night'], a: 1 },
+      { q: 'What does ‘at least one’ mean?', c: ['exactly one', 'one or more', 'nearly one', 'fewer than one'], a: 1 },
+      { q: 'With the same rules but five blue-eyed people, on which night would they leave?', c: ['the first night', 'the third night', 'the fifth night', 'the tenth night'], a: 2 },
     ],
     lines: [
       ['해설', 'A retired captain opened an old logbook for his granddaughter. The island in it was made up, of course.'],
@@ -102,7 +102,7 @@ export default {
       ['손녀', 'Couldn’t they just look in a mirror?'],
       ['선장', 'There were no mirrors, and nobody was allowed to talk about eye color.'],
       ['선장', 'They could see everyone’s eyes but their own.'],
-      ['선장', 'They were all perfect at reasoning, and they all knew that about one another.'],
+      ['선장', 'They were all perfect at reasoning, and they all knew it. Each morning, everyone knew who had left.'],
       ['선장', 'Exactly three people had blue eyes, and the rest had brown eyes. But nobody knew the numbers.'],
       ['손녀', 'And then you said something, didn’t you?'],
       ['선장', 'I said goodbye in front of everyone. I said, at least one of you has blue eyes.'],
@@ -119,7 +119,7 @@ export default {
       ['손녀', 'But they don’t! So on the third day all three realize that their own eyes are blue.'],
       ['해설', 'One person, first night. Two people, second night. Three people, third night. It climbs like stairs.'],
       ['손녀', 'But everyone knew there were blue eyes. What did your words really change?'],
-      ['선장', 'Everyone knowing a thing is not the same as everyone knowing that everyone knows it.'],
+      ['선장', 'Everyone knowing a thing is not the same as everyone knowing that everyone knows it, layer after layer.'],
       ['해설', 'When a group hears something together, the layers of guessing are filled in. This is called common knowledge.'],
       ['손녀', 'And each quiet night was a clue. Even silence can speak.'],
       ['선장', 'Since then, I have been careful with what I say, even when everyone knows it.'],
@@ -136,7 +136,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘impossible’ mean?', c: ['not able to happen', 'not very useful', 'not known by many', 'not finished yet'], a: 0 },
-      { q: 'On which day did the teacher actually give the exam?', c: ['Monday', 'Tuesday', 'Wednesday', 'Friday'], a: 2 },
+      { q: 'On which day did the teacher actually give the exam?', c: ['Monday', 'Wednesday', 'Tuesday', 'Friday'], a: 1 },
     ],
     lines: [
       ['해설', 'It was the end of class, and the teacher had an announcement.'],
@@ -162,7 +162,7 @@ export default {
       ['선생님', 'Some people explain it this way. Hearing an announcement is not the same as knowing it is true.'],
       ['선생님', 'By Thursday night, you might have begun to doubt me, so even Friday would not be certain.'],
       ['선생님', 'Others say the trouble is that the announcement talks about what you can know from it.'],
-      ['해설', 'The puzzle appeared in a philosophy journal in 1948, and nearly a hundred papers followed.'],
+      ['해설', 'The puzzle appeared in a philosophy journal in 1948. By 1998, nearly a hundred papers had followed.'],
       ['해설', 'There is still no solution that everyone accepts.'],
       ['수아', 'So, Doyun, how was the exam?'],
       ['도윤', 'Bad. Next time I prove something, I will open my book anyway.'],
@@ -177,7 +177,7 @@ export default {
       'What tasks become easier when you start from the goal and work backward?',
     ],
     quiz: [
-      { q: 'What does ‘take turns’ mean?', c: ['play as one team', 'go around in a circle', 'do something one after another', 'stop and rest'], a: 2 },
+      { q: 'What does ‘take turns’ mean?', c: ['play as one team', 'go around in a circle', 'stop and rest', 'do something one after another'], a: 3 },
       { q: 'With seventeen stones and the same rules, how many should the first player take to be sure to win?', c: ['two', 'one', 'three', 'four'], a: 0 },
     ],
     lines: [
@@ -221,7 +221,7 @@ export default {
       'When would you like to prove one thing about yourself without showing everything?',
     ],
     quiz: [
-      { q: 'What does ‘convinced’ mean?', c: ['confused about something', 'angry with someone', 'late for something', 'sure that something is true'], a: 3 },
+      { q: 'What does ‘convinced’ mean?', c: ['confused about something', 'angry with someone', 'sure that something is true', 'late for something'], a: 2 },
       { q: 'What is the chance of passing this test three times without knowing the code?', c: ['one in three', 'one in eight', 'one in six', 'one in two'], a: 1 },
     ],
     lines: [
@@ -234,7 +234,7 @@ export default {
       ['해설', 'From the entrance, the basement hall splits into two paths, left and right.'],
       ['해설', 'Deep inside, the two paths meet at one door, and it opens only with the code.'],
       ['사서', 'Junseo, wait outside. Hayul, go in by either path, and do not tell him which one.'],
-      ['사서', 'Then, Junseo, stand at the split and shout, come out on the left, or on the right.'],
+      ['사서', 'Then, Junseo, pick a side at random and shout, come out on the left, or on the right.'],
       ['해설', 'Hayul went in by the left path. Junseo did not see it.'],
       ['준서', 'Come out on the right!'],
       ['해설', 'There were some beeps, and Hayul walked out of the right path.'],
@@ -265,7 +265,7 @@ export default {
     ],
     quiz: [
       { q: 'What is a ‘counterexample’?', c: ['a case that shows a rule is wrong', 'a case that fits a rule well', 'a list of numbers to count', 'a second copy of a card'], a: 0 },
-      { q: 'The rule is, if you buy bread, you get a receipt. Whom must you check?', c: ['bread buyers and people with receipts', 'people without bread and people with receipts', 'bread buyers and people without receipts', 'people without bread and people without receipts'], a: 2 },
+      { q: 'The rule is, if you buy bread, you get a receipt. Whom must you check?', c: ['bread buyers and people with receipts', 'bread buyers and people without receipts', 'people without bread and people with receipts', 'people without bread and people without receipts'], a: 1 },
     ],
     lines: [
       ['해설', 'Siwoo’s older sister laid four cards on the kitchen table.'],
@@ -307,8 +307,8 @@ export default {
       'When you hear a surprising number, do you ask how many people there were in all?',
     ],
     quiz: [
-      { q: 'What does ‘rare’ mean?', c: ['very painful', 'easy to cure', 'not common', 'spreading fast'], a: 2 },
-      { q: 'How many healthy people out of ten thousand got a wrong positive result?', c: ['nine hundred ninety', 'ninety', 'one hundred', 'one thousand eighty'], a: 0 },
+      { q: 'What does ‘rare’ mean?', c: ['not common', 'easy to cure', 'very painful', 'spreading fast'], a: 0 },
+      { q: 'How many healthy people out of ten thousand got a wrong positive result?', c: ['ninety', 'nine hundred ninety', 'one hundred', 'one thousand eighty'], a: 1 },
     ],
     lines: [
       ['해설', 'Haeun sat in the doctor’s office, and the phone in her hand was shaking a little.'],
@@ -349,8 +349,8 @@ export default {
       'When a number may decide someone’s life, what else should we ask?',
     ],
     quiz: [
-      { q: 'What does ‘innocent’ mean?', c: ['having no money', 'having done nothing wrong', 'being hard to find', 'being very careful'], a: 1 },
-      { q: 'If the city had two hundred thousand people, about how many would match by chance?', c: ['about two', 'about one hundred', 'about two thousand', 'about twenty'], a: 3 },
+      { q: 'What does ‘innocent’ mean?', c: ['having done nothing wrong', 'having no money', 'being hard to find', 'being very careful'], a: 0 },
+      { q: 'If the city had two hundred thousand people, about how many would match by chance?', c: ['about two', 'about one hundred', 'about twenty', 'about two thousand'], a: 2 },
     ],
     lines: [
       ['해설', 'In a city of one million people, a painting was stolen. This trial is a made-up story.'],
@@ -391,8 +391,8 @@ export default {
       'When we hear only from successful people, whose stories are missing?',
     ],
     quiz: [
-      { q: 'What does ‘returned’ mean?', c: ['came back', 'broke down', 'flew higher', 'got lost'], a: 0 },
-      { q: 'You study only shops that lasted ten years to learn the secret of success. What is missing?', c: ['the oldest shops', 'the shops with many customers', 'the shops that closed', 'the shops that shared their secrets'], a: 2 },
+      { q: 'What does ‘returned’ mean?', c: ['got lost', 'broke down', 'flew higher', 'came back'], a: 3 },
+      { q: 'You study only shops that lasted ten years to learn the secret of success. What is missing?', c: ['the shops that closed', 'the shops with many customers', 'the oldest shops', 'the shops that shared their secrets'], a: 0 },
     ],
     lines: [
       ['해설', 'In the last room of an aviation museum hung a drawing of a plane covered with red dots.'],
@@ -433,8 +433,8 @@ export default {
       'When the news gives only a total, how could you divide it to see another story?',
     ],
     quiz: [
-      { q: 'What does ‘combined’ mean?', c: ['checked twice', 'put together', 'made smaller', 'written down'], a: 1 },
-      { q: 'One hospital beats another at easy and at hard surgery but does worse in total. What explains this?', c: ['It did only easy surgery.', 'It did very little surgery.', 'It wrote the numbers backward.', 'It did far more hard surgery.'], a: 3 },
+      { q: 'What does ‘combined’ mean?', c: ['checked twice', 'written down', 'made smaller', 'put together'], a: 3 },
+      { q: 'One hospital beats another at easy and at hard surgery but does worse in total. What explains this?', c: ['It did far more hard surgery.', 'It did very little surgery.', 'It wrote the numbers backward.', 'It did only easy surgery.'], a: 0 },
     ],
     lines: [
       ['해설', 'The class had to choose one person for the quiz contest. Two practice records were on the board.'],
@@ -475,8 +475,8 @@ export default {
       'When the math looks right but the result looks wrong, what do you check first?',
     ],
     quiz: [
-      { q: 'What does ‘switch’ mean in this story?', c: ['turn on a light', 'open a letter', 'trade one for the other', 'count the money'], a: 2 },
-      { q: 'You know Uncle’s method, and you see forty thousand won. What is the better choice?', c: ['Keep it.', 'Switch.', 'Either one is the same.', 'Mix the envelopes again.'], a: 0 },
+      { q: 'What does ‘switch’ mean in this story?', c: ['turn on a light', 'open a letter', 'count the money', 'trade one for the other'], a: 3 },
+      { q: 'You know Uncle’s method, and you see forty thousand won. What is the better choice?', c: ['Switch.', 'Keep it.', 'Either one is the same.', 'Mix the envelopes again.'], a: 1 },
     ],
     lines: [
       ['해설', 'On a holiday evening, Uncle took out two envelopes that looked exactly the same.'],
@@ -518,8 +518,8 @@ export default {
       'When you test a belief, where can you find the strongest evidence?',
     ],
     quiz: [
-      { q: 'What does ‘evidence’ mean?', c: ['a wild guess', 'a kind of bird', 'a rule of a club', 'facts that support an idea'], a: 3 },
-      { q: 'Which sentence means the same as, all whales are mammals?', c: ['All mammals are whales.', 'If it is not a mammal, it is not a whale.', 'If it is not a whale, it is not a mammal.', 'Some mammals are not whales.'], a: 1 },
+      { q: 'What does ‘evidence’ mean?', c: ['facts that support an idea', 'a kind of bird', 'a rule of a club', 'a wild guess'], a: 0 },
+      { q: 'Which sentence means the same as, all whales are mammals?', c: ['All mammals are whales.', 'If it is not a whale, it is not a mammal.', 'If it is not a mammal, it is not a whale.', 'Some mammals are not whales.'], a: 2 },
     ],
     lines: [
       ['해설', 'On Saturday, two members of the bird club were counting ravens on a hill.'],
@@ -561,13 +561,13 @@ export default {
       'What do you trust and act on, even though it is not completely certain?',
     ],
     quiz: [
-      { q: 'What does ‘contradiction’ mean?', c: ['a statement that cannot possibly be true', 'a long and boring speech', 'a promise about tomorrow', 'a law of science'], a: 0 },
+      { q: 'What does ‘contradiction’ mean?', c: ['a long and boring speech', 'a statement that cannot possibly be true', 'a promise about tomorrow', 'a law of science'], a: 1 },
       { q: 'What does Russell’s chicken show us?', c: ['Chickens can count the days.', 'Food should be given in the morning.', 'Repeated experience does not guarantee the future.', 'Trusting someone is always safe.'], a: 2 },
     ],
     lines: [
       ['해설', 'It was still dark on the beach. Minho and his aunt were sharing a blanket and facing east.'],
       ['민호', 'How long until sunrise?'],
-      ['이모', 'About thirty minutes. But tell me, how do you know the sun will rise?'],
+      ['이모', 'About an hour. But tell me, how do you know the sun will rise?'],
       ['민호', 'Because it has risen every day. Yesterday, the day before, even in the time of the dinosaurs.'],
       ['이모', 'It was so until now, so it will be so again. That kind of reasoning is called induction.'],
       ['이모', 'In the eighteenth century, the Scottish philosopher Hume looked hard at that step.'],
@@ -591,7 +591,7 @@ export default {
       ['해설', 'Near the North and South Poles, there are winter days when it never comes up.'],
       ['민호', 'So we live without being certain.'],
       ['이모', 'Yes, but some beliefs deserve more trust than others. I would bet my lunch on tomorrow’s sunrise.'],
-      ['해설', 'Just then the edge of the sea turned red, and a thin slice of sun appeared.'],
+      ['해설', 'While they talked, the edge of the sea turned red, and a thin slice of sun appeared.'],
       ['민호', 'There it is! It isn’t a proof, but I’m glad we waited.'],
     ],
   },
@@ -604,8 +604,8 @@ export default {
       'What would have to happen for you to admit that a strong belief of yours is wrong?',
     ],
     quiz: [
-      { q: 'What does ‘prediction’ mean?', c: ['a story about the past', 'a statement about what will happen', 'a tool for watching stars', 'a mistake in a book'], a: 1 },
-      { q: 'By Popper’s standard, which sentence takes the clearest risk of being wrong?', c: ['It will rain someday.', 'Tomorrow it will rain or not rain.', 'If it does not rain, you did not hope enough.', 'It will rain here at noon tomorrow.'], a: 3 },
+      { q: 'What does ‘prediction’ mean?', c: ['a story about the past', 'a mistake in a book', 'a tool for watching stars', 'a statement about what will happen'], a: 3 },
+      { q: 'By Popper’s standard, which sentence takes the clearest risk of being wrong?', c: ['It will rain someday.', 'It will rain here at noon tomorrow.', 'If it does not rain, you did not hope enough.', 'Tomorrow it will rain or not rain.'], a: 1 },
     ],
     lines: [
       ['해설', 'It was ten at night, and a radio show for curious people was just starting.'],
@@ -646,8 +646,8 @@ export default {
       'Have you ever believed something because it was simple, and then found it was wrong?',
     ],
     quiz: [
-      { q: 'What does ‘patrol’ mean?', c: ['a group of wild cats', 'a light on a wall', 'a regular walk to check for safety', 'a secret meeting at night'], a: 2 },
-      { q: 'Why did the friends block the hole in the fence?', c: ['to test the cat explanation', 'to protect the cat', 'to stop the ghost', 'to help the guard'], a: 0 },
+      { q: 'What does ‘patrol’ mean?', c: ['a group of wild cats', 'a regular walk to check for safety', 'a light on a wall', 'a secret meeting at night'], a: 1 },
+      { q: 'Why did the friends block the hole in the fence?', c: ['to stop the ghost', 'to protect the cat', 'to test the cat explanation', 'to help the guard'], a: 2 },
     ],
     lines: [
       ['해설', 'Every night at eleven, a light came on by the empty sports shed and then went off.'],
@@ -689,8 +689,8 @@ export default {
       'If we cannot prove everything, is that a reason to give up studying?',
     ],
     quiz: [
-      { q: 'What does ‘incompleteness’ mean?', c: ['being full of lies', 'being easy to repair', 'being very old', 'having something missing'], a: 3 },
-      { q: 'Why can the truth machine never print the aunt’s sentence?', c: ['The sentence has no meaning.', 'Printing it would make it false.', 'The sentence is too long.', 'The machine has no paper.'], a: 1 },
+      { q: 'What does ‘incompleteness’ mean?', c: ['having something missing', 'being easy to repair', 'being very old', 'being full of lies'], a: 0 },
+      { q: 'Why can the truth machine never print the aunt’s sentence?', c: ['The sentence has no meaning.', 'The machine has no paper.', 'The sentence is too long.', 'Printing it would make it false.'], a: 3 },
     ],
     lines: [
       ['해설', 'Raon loved to invent things. In the attic, he told his aunt about an imaginary machine.'],
@@ -747,8 +747,8 @@ export default {
       ['조사관', 'The father, who got out, said it began on the sofa. But the authorities suspected gasoline.'],
       ['조사관', 'There were pour-like marks on the floor, and the fire seemed too fast. He was charged with murder.'],
       ['수습', 'The marks and the speed. That’s two pieces of evidence.'],
-      ['조사관', 'The house next door was empty and built almost the same way. So experts decided to run a test there.'],
-      ['해설', 'They brought in a similar sofa, curtains, and carpet. They lit only the sofa, without any gasoline.'],
+      ['조사관', 'A house close by was empty and built almost the same way. So experts decided to run a test there.'],
+      ['해설', 'They found the same kind of sofa and made the rooms look alike. They lit only the sofa, without any gasoline.'],
       ['해설', 'Wait a moment. If the arson theory was right, what should be different in this test?'],
       ['수습', 'The fire should spread slowly, and there should be no such marks.'],
       ['조사관', 'But the flames filled the house in a little over four minutes. People had expected it to take much longer.'],
@@ -776,8 +776,8 @@ export default {
       'Which of your guesses today was really a choice of the best explanation?',
     ],
     quiz: [
-      { q: 'What does ‘valid’ mean when we talk about the form of an argument?', c: ['The speaker is famous.', 'If the premises are true, the conclusion must be true.', 'The argument is short and clear.', 'Everyone likes the conclusion.'], a: 1 },
-      { q: 'You see a wet umbrella and guess that it is raining outside. What kind of reasoning is closest?', c: ['deduction', 'a proof in mathematics', 'circular reasoning', 'abduction'], a: 3 },
+      { q: 'What does ‘valid’ mean when we talk about the form of an argument?', c: ['The speaker is famous.', 'Everyone likes the conclusion.', 'The argument is short and clear.', 'If the premises are true, the conclusion must be true.'], a: 3 },
+      { q: 'You see a wet umbrella and guess that it is raining outside. What kind of reasoning is closest?', c: ['deduction', 'a proof in mathematics', 'abduction', 'circular reasoning'], a: 2 },
     ],
     lines: [
       ['해설', 'The book club was choosing its topic for the month.'],
@@ -819,8 +819,8 @@ export default {
       'Has someone’s rebuttal ever made your own idea stronger?',
     ],
     quiz: [
-      { q: 'In this story, what is a ‘target’?', c: ['a kind of chalk', 'a loud voice', 'the thing you aim at', 'the winner of a debate'], a: 2 },
-      { q: 'This path has lots of shade, so let’s take it. Which rebuttal attacks the premise?', c: ['There are hardly any trees on this path.', 'You always get lost.', 'Even with shade, it takes too long.', 'I don’t like summer.'], a: 0 },
+      { q: 'In this story, what is a ‘target’?', c: ['a kind of chalk', 'the thing you aim at', 'a loud voice', 'the winner of a debate'], a: 1 },
+      { q: 'This path has lots of shade, so let’s take it. Which rebuttal attacks the premise?', c: ['I don’t like summer.', 'You always get lost.', 'Even with shade, it takes too long.', 'There are hardly any trees on this path.'], a: 3 },
     ],
     lines: [
       ['해설', 'A big target was drawn on the board in the debate room.'],

@@ -9,8 +9,8 @@ export default {
       'If something of us can remain after we are gone, what would you like to leave behind?',
     ],
     quiz: [
-      { q: 'What does ‘mortal’ mean?', c: ['stronger than a god', 'unable to feel fear', 'sure to die one day', 'born to be a king'], a: 2 },
-      { q: 'Why does Gilgamesh lose the plant from the sea?', c: ['A snake carries it away.', 'He gives it to an old man.', 'The old man takes it back.', 'It falls into the sea.'], a: 0 },
+      { q: 'What does ‘mortal’ mean?', c: ['stronger than a god', 'sure to die one day', 'unable to feel fear', 'born to be a king'], a: 1 },
+      { q: 'Why does Gilgamesh lose the plant from the sea?', c: ['It falls into the sea.', 'He gives it to an old man.', 'The old man takes it back.', 'A snake carries it away.'], a: 3 },
     ],
     lines: [
       ['해설', 'More than four thousand years ago, people began to tell stories of Gilgamesh, king of Uruk.'],
@@ -52,8 +52,8 @@ export default {
       'Have you ever seen your own sadness in someone you disliked?',
     ],
     quiz: [
-      { q: 'What does ‘ransom’ mean here?', c: ['treasure paid to get someone back', 'armor lent to a friend', 'a promise between two kings', 'food for a long journey'], a: 0 },
-      { q: 'Why does Achilles weep in front of Priam?', c: ['He is afraid of losing the war.', 'He wants a larger treasure.', 'He has lost his new armor.', 'He thinks of his own old father.'], a: 3 },
+      { q: 'What does ‘ransom’ mean here?', c: ['armor lent to a friend', 'treasure paid to get someone back', 'a promise between two kings', 'food for a long journey'], a: 1 },
+      { q: 'Why does Achilles weep in front of Priam?', c: ['He is afraid of losing the war.', 'He thinks of his own old father.', 'He has lost his new armor.', 'He wants a larger treasure.'], a: 1 },
     ],
     lines: [
       ['해설', 'Late at night, an old king drove a wagon of treasure into the enemy camp.'],
@@ -95,8 +95,8 @@ export default {
       'If you met someone after many years apart, how would you prove who you are?',
     ],
     quiz: [
-      { q: 'What are ‘suitors’ in this story?', c: ['sailors lost at sea', 'servants who weave cloth', 'guards of the palace gate', 'men who want to marry the queen'], a: 3 },
-      { q: 'How does Penelope make sure the man is her husband?', c: ['She asks the dog to find him.', 'She tests him about their bed.', 'She looks at his old ring.', 'She makes him weave a cloth.'], a: 1 },
+      { q: 'What are ‘suitors’ in this story?', c: ['men who want to marry the queen', 'servants who weave cloth', 'guards of the palace gate', 'sailors lost at sea'], a: 0 },
+      { q: 'How does Penelope make sure the man is her husband?', c: ['She asks the dog to find him.', 'She makes him weave a cloth.', 'She looks at his old ring.', 'She tests him about their bed.'], a: 3 },
     ],
     lines: [
       ['해설', 'By day, Queen Penelope of Ithaca wove a cloth. By night, she secretly pulled it apart.'],
@@ -113,8 +113,8 @@ export default {
       ['오디세우스', 'Quiet, nurse. Do not tell anyone yet.'],
       ['해설', 'The next day, Penelope brought out her husband’s great bow.'],
       ['페넬로페', 'I will marry the man who strings this bow and shoots through twelve axes.'],
-      ['안티노오스', 'That is easy. Wait, why is it so stiff?'],
-      ['해설', 'No one could bend it. Then the old beggar held out his hand.'],
+      ['안티노오스', 'It will not be easy. But surely one of us can bend it.'],
+      ['해설', 'One after another, the suitors tried and failed. Then the old beggar held out his hand.'],
       ['해설', 'He strung it as easily as a musician strings a lyre, and shot through every axe.'],
       ['오디세우스', 'You thought I would never return. You ate up my home and hurt my people.'],
       ['해설', 'With his son Telemachus, he struck down all the suitors. It was a heavy revenge without mercy.'],
@@ -138,7 +138,7 @@ export default {
       'When duty and desire pull you in different directions, how do you choose?',
     ],
     quiz: [
-      { q: 'What does ‘spare’ mean in “Spare those who surrender”?', c: ['fight against', 'show mercy to', 'search for', 'give orders to'], a: 1 },
+      { q: 'What does ‘spare’ mean in “Spare those who surrender”?', c: ['fight against', 'search for', 'show mercy to', 'give orders to'], a: 2 },
       { q: 'What makes Aeneas kill Turnus in the end?', c: ['Turnus attacks him again.', 'Dido begs him to do it.', 'He sees the belt of Pallas.', 'His father gives a new order.'], a: 2 },
     ],
     lines: [
@@ -182,7 +182,7 @@ export default {
       'Should we search for the truth even when it will hurt us?',
     ],
     quiz: [
-      { q: 'What does ‘plague’ mean?', c: ['a deadly disease that spreads', 'a long war between cities', 'a strict law of a king', 'a festival for the gods'], a: 0 },
+      { q: 'What does ‘plague’ mean?', c: ['a festival for the gods', 'a long war between cities', 'a strict law of a king', 'a deadly disease that spreads'], a: 3 },
       { q: 'Why did the shepherd not leave the baby to die?', c: ['He wanted gold from the queen.', 'He knew the baby would be king.', 'He felt sorry for the baby.', 'He could not find the mountain.'], a: 2 },
     ],
     lines: [
@@ -225,8 +225,8 @@ export default {
       'Is there a principle you would keep even if you stood alone?',
     ],
     quiz: [
-      { q: 'What does ‘stubborn’ mean?', c: ['quick to forgive others', 'full of wise advice', 'afraid of the gods', 'unwilling to change one’s mind'], a: 3 },
-      { q: 'Why did Creon refuse to bury Polynices?', c: ['He had led an army against the city.', 'He had broken a promise to Haemon.', 'He had stolen from the temple.', 'He had refused to become king.'], a: 0 },
+      { q: 'What does ‘stubborn’ mean?', c: ['quick to forgive others', 'unwilling to change one’s mind', 'afraid of the gods', 'full of wise advice'], a: 1 },
+      { q: 'Why did Creon refuse to bury Polynices?', c: ['He had stolen from the temple.', 'He had broken a promise to Haemon.', 'He had led an army against the city.', 'He had refused to become king.'], a: 2 },
     ],
     lines: [
       ['해설', 'Before the palace of Thebes, a guard led a girl to the king. A very short trial began.'],
@@ -268,8 +268,8 @@ export default {
       'What can a community do to help a stranger who has no one to turn to?',
     ],
     quiz: [
-      { q: 'What does ‘oath’ mean?', c: ['a golden crown', 'a sudden journey', 'a serious promise', 'a secret enemy'], a: 2 },
-      { q: 'How did Medea use the extra day that Creon gave her?', c: ['to make peace with Jason', 'to carry out her revenge', 'to sail back to Colchis', 'to find a doctor for the princess'], a: 1 },
+      { q: 'What does ‘oath’ mean?', c: ['a golden crown', 'a serious promise', 'a sudden journey', 'a secret enemy'], a: 1 },
+      { q: 'How did Medea use the extra day that Creon gave her?', c: ['to make peace with Jason', 'to sail back to Colchis', 'to carry out her revenge', 'to find a doctor for the princess'], a: 2 },
     ],
     lines: [
       ['해설', 'I am an ordinary woman of Corinth. That day, I saw everything from outside the house.'],
@@ -291,7 +291,7 @@ export default {
       ['해설', 'With a safe place to go, Medea changed. She called Jason back and pretended to be sorry.'],
       ['메데이아', 'I was foolish. Let our boys carry gifts to your bride.'],
       ['해설', 'There was poison on the lovely dress and the golden crown. The princess died, and so did the king.'],
-      ['해설', 'Then Medea told us something worse. She would take everything away from Jason.'],
+      ['해설', 'But Medea had told us of a worse plan. She would take everything away from Jason.'],
       ['이웃여인', 'No! It will hurt you most of all. The children have done nothing wrong!'],
       ['메데이아', 'I know how evil it is. But my anger is stronger than my reason.'],
       ['해설', 'We knocked on the door, but we could not stop her. The two boys never came out.'],
@@ -311,7 +311,7 @@ export default {
       'How much responsibility should people take for the new technology they give to others?',
     ],
     quiz: [
-      { q: 'What does ‘descendants’ mean?', c: ['enemies in a war', 'later members of a family', 'teachers of a science', 'people who guard a road'], a: 1 },
+      { q: 'What does ‘descendants’ mean?', c: ['enemies in a war', 'people who guard a road', 'teachers of a science', 'later members of a family'], a: 3 },
       { q: 'What secret did Hermes want from Prometheus?', c: ['where the fire had been hidden', 'how to turn Io back into a girl', 'who had made the strong chains', 'which marriage would cost Zeus his throne'], a: 3 },
     ],
     lines: [
@@ -354,7 +354,7 @@ export default {
       'How would it feel to tell the truth when no one believes you?',
     ],
     quiz: [
-      { q: 'What does ‘curse’ mean in this story?', c: ['a gift for a brave soldier', 'a song about the past', 'a fire used as a sign', 'harm sent by a god or magic'], a: 3 },
+      { q: 'What does ‘curse’ mean in this story?', c: ['harm sent by a god or magic', 'a song about the past', 'a fire used as a sign', 'a gift for a brave soldier'], a: 0 },
       { q: 'What had Agamemnon done to get wind for his ships?', c: ['He had burned a temple in Troy.', 'He had promised Cassandra a crown.', 'He had sacrificed his daughter.', 'He had given up his kingdom.'], a: 2 },
     ],
     lines: [
@@ -366,7 +366,7 @@ export default {
       ['파수꾼', 'I will say no more. If these walls had a mouth, they would tell you everything.'],
       ['해설', 'Queen Clytemnestra made offerings and prepared to welcome her husband.'],
       ['해설', 'The old men of the city remembered what had happened ten years before.'],
-      ['해설', 'To get wind for his ships, the king had sacrificed his own daughter, Iphigenia. He had lied to her mother.'],
+      ['해설', 'To get wind for his ships, the king had sacrificed his own daughter, Iphigenia, though she cried out to him.'],
       ['해설', 'At last his chariot came. Behind him sat Cassandra, a captive princess of Troy.'],
       ['왕비', 'Welcome. The feet that stepped on Troy must not touch bare ground. Walk on this red cloth.'],
       ['아가멤논', 'Such honor is for gods. If a man walks there, he will make them jealous.'],
@@ -398,7 +398,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘ashes’ mean here?', c: ['what is left after a body is burned', 'a letter from a lost brother', 'a ring with a royal seal', 'the dust on an old road'], a: 0 },
-      { q: 'How did Orestes prove who he was?', c: ['He sang an old family song.', 'He showed their father’s ring.', 'He called his old teacher.', 'He opened the palace gate.'], a: 1 },
+      { q: 'How did Orestes prove who he was?', c: ['He sang an old family song.', 'He called his old teacher.', 'He showed their father’s ring.', 'He opened the palace gate.'], a: 2 },
     ],
     lines: [
       ['해설', 'The urn was light. Electra believed that her brother was inside it.'],
@@ -439,7 +439,7 @@ export default {
       'Why should we ask new questions about very old stories?',
     ],
     quiz: [
-      { q: 'What does ‘exile’ mean?', c: ['being chosen as king', 'being sent away from home', 'a long prayer in a temple', 'a secret message'], a: 1 },
+      { q: 'What does ‘exile’ mean?', c: ['being chosen as king', 'a secret message', 'a long prayer in a temple', 'being sent away from home'], a: 3 },
       { q: 'How did the army cross the sea to Lanka?', c: ['They built a bridge.', 'They rode on giant birds.', 'They waited for the sea to freeze.', 'They borrowed the king’s ships.'], a: 0 },
     ],
     lines: [
@@ -483,8 +483,8 @@ export default {
       'Is there someone you would stay with even if you gained nothing from it?',
     ],
     quiz: [
-      { q: 'What does ‘abandon’ mean?', c: ['speak to', 'look after', 'leave behind', 'run toward'], a: 2 },
-      { q: 'Who was the dog in the end?', c: ['Krishna, the driver', 'a cousin in disguise', 'the king of the snakes', 'Dharma, the god of justice'], a: 3 },
+      { q: 'What does ‘abandon’ mean?', c: ['leave behind', 'look after', 'speak to', 'run toward'], a: 0 },
+      { q: 'Who was the dog in the end?', c: ['Krishna, the driver', 'Dharma, the god of justice', 'the king of the snakes', 'a cousin in disguise'], a: 1 },
     ],
     lines: [
       ['해설', 'An old man was climbing the snowy Himalayas. A dog walked behind him.'],
@@ -526,8 +526,8 @@ export default {
       'What is the problem if love is believed only when there is proof?',
     ],
     quiz: [
-      { q: 'What does ‘forgive’ mean?', c: ['forget someone’s name', 'ask for a reward', 'walk away in silence', 'stop being angry with someone'], a: 3 },
-      { q: 'What would break the curse on the king?', c: ['hearing a song from the forest', 'seeing a token of their love', 'catching a golden fish', 'fighting beside the gods'], a: 1 },
+      { q: 'What does ‘forgive’ mean?', c: ['forget someone’s name', 'ask for a reward', 'stop being angry with someone', 'walk away in silence'], a: 2 },
+      { q: 'What would break the curse on the king?', c: ['hearing a song from the forest', 'fighting beside the gods', 'catching a golden fish', 'seeing a token of their love'], a: 3 },
     ],
     lines: [
       ['해설', 'One day in the capital, guards were questioning a fisherman.'],
@@ -535,10 +535,10 @@ export default {
       ['어부', 'I did not steal it! I cut open a fish, and there it was, shining.'],
       ['해설', 'The guards laughed. But when the king saw the ring, he rewarded the man and turned pale.'],
       ['두샨타', 'Shakuntala! What have I done?'],
-      ['해설', 'Our story goes back a few years. King Dushyanta chased a deer into a quiet forest village of holy people.'],
-      ['해설', 'There he met Shakuntala, the daughter of a heavenly nymph, who cared for the trees and a young deer.'],
-      ['샤쿤탈라', 'I love these trees like brothers. If you are our guest, please do not aim at the deer.'],
-      ['해설', 'He lowered his bow. They fell in love and married in secret.'],
+      ['해설', 'Our story goes back in time. King Dushyanta was chasing a deer, but a holy man asked him to spare it.'],
+      ['해설', 'There he met Shakuntala, a heavenly nymph’s daughter, who cared for the trees and a young deer.'],
+      ['샤쿤탈라', 'I love these trees like brothers. You are our guest, so please rest here.'],
+      ['해설', 'The king could not look away. They fell in love and married in secret.'],
       ['두샨타', 'I will send for you soon. Think of this ring as me.'],
       ['해설', 'After he left, Shakuntala was lost in thought and did not greet Durvasa, a hot-tempered holy man.'],
       ['해설', 'He cursed her. The one you are thinking of will forget you, he said.'],
@@ -569,7 +569,7 @@ export default {
       'Has pride ever stopped you from saying something important?',
     ],
     quiz: [
-      { q: 'What does ‘pride’ mean in this story?', c: ['a love of beautiful songs', 'a strong sense of one’s own honor', 'a wish to travel far away', 'a fear of wild horses'], a: 1 },
+      { q: 'What does ‘pride’ mean in this story?', c: ['a love of beautiful songs', 'a fear of wild horses', 'a wish to travel far away', 'a strong sense of one’s own honor'], a: 3 },
       { q: 'How did Rostam learn who the young man was?', c: ['He saw the jewel on his arm.', 'He read a letter from the princess.', 'He heard it from the king of Turan.', 'He knew the young man’s horse.'], a: 0 },
     ],
     lines: [
@@ -612,8 +612,8 @@ export default {
       'When you need to persuade someone, what methods do you use?',
     ],
     quiz: [
-      { q: 'What does ‘sealed’ mean?', c: ['closed tightly', 'made of gold', 'broken in half', 'full of holes'], a: 0 },
-      { q: 'Why did Scheherazade stop her story at dawn?', c: ['because she forgot the ending', 'because her sister fell asleep', 'so that the king would let her live', 'so that the fisherman could escape'], a: 2 },
+      { q: 'What does ‘sealed’ mean?', c: ['full of holes', 'made of gold', 'broken in half', 'closed tightly'], a: 3 },
+      { q: 'Why did Scheherazade stop her story at dawn?', c: ['so that the king would let her live', 'because her sister fell asleep', 'because she forgot the ending', 'so that the fisherman could escape'], a: 0 },
     ],
     lines: [
       ['해설', 'The hours until dawn were the length of her life.'],
@@ -641,7 +641,7 @@ export default {
       ['해설', 'Little by little, the king learned to laugh and cry for others. The morning order was put off again and again.'],
       ['해설', 'When a thousand and one nights had passed, he gave the order no more.'],
       ['왕', 'You did not save only one life. You saved the daughters of this city, and me as well.'],
-      ['해설', 'The ending differs a little from version to version. The tales grew as they traveled through India, Persia, and the Arab world.'],
+      ['해설', 'In the book, the fisherman comes on the third night, and endings differ. The tales grew in India, Persia, and the Arab world.'],
       ['해설', 'We do not know who told them first. But in the story we know, one voice lasted longer than the sword.'],
     ],
   },
@@ -655,8 +655,8 @@ export default {
       'Have you ever noticed too late that someone close to you was hurt?',
     ],
     quiz: [
-      { q: 'What does ‘mansion’ mean?', c: ['a small boat', 'a winter garden', 'a large, grand house', 'a box for letters'], a: 2 },
-      { q: 'What did Murasaki ask for when she was ill?', c: ['to return to the seaside at Suma', 'to meet the Third Princess', 'to have her letters burned', 'to live quietly as a Buddhist nun'], a: 3 },
+      { q: 'What does ‘mansion’ mean?', c: ['a large, grand house', 'a winter garden', 'a small boat', 'a box for letters'], a: 0 },
+      { q: 'What did Murasaki ask for when she was ill?', c: ['to return to the seaside at Suma', 'to live quietly as a Buddhist nun', 'to have her letters burned', 'to meet the Third Princess'], a: 1 },
     ],
     lines: [
       ['해설', 'From deep inside a box, Genji took out a bundle of letters. The ink looked as fresh as yesterday.'],
@@ -698,8 +698,8 @@ export default {
       'How would your heart change if you saw yourself in someone you called an enemy?',
     ],
     quiz: [
-      { q: 'What does ‘arrogant’ mean?', c: ['weak and tired', 'too proud of oneself', 'kind to strangers', 'very musical'], a: 1 },
-      { q: 'What did Kumagai find on the young warrior?', c: ['a letter from his father', 'a map of the castle', 'a bell from a temple', 'a flute in a silk bag'], a: 3 },
+      { q: 'What does ‘arrogant’ mean?', c: ['weak and tired', 'very musical', 'kind to strangers', 'too proud of oneself'], a: 3 },
+      { q: 'What did Kumagai find on the young warrior?', c: ['a flute in a silk bag', 'a map of the castle', 'a bell from a temple', 'a letter from his father'], a: 0 },
     ],
     lines: [
       ['해설', 'A blind priest placed a lute on his knees. He touched one string, and the garden fell silent.'],
@@ -741,8 +741,8 @@ export default {
       'What does it mean to stay beside someone at a frightening moment?',
     ],
     quiz: [
-      { q: 'What does ‘mound’ mean?', c: ['a ship with a dragon’s head', 'a cup made of gold', 'a hall for feasts', 'a hill of earth over a grave'], a: 3 },
-      { q: 'What did most of Beowulf’s warriors do in the dragon fight?', c: ['They ran away to the woods.', 'They attacked from behind.', 'They went to call another king.', 'They hid the golden cup.'], a: 0 },
+      { q: 'What does ‘mound’ mean?', c: ['a hill of earth over a grave', 'a cup made of gold', 'a hall for feasts', 'a ship with a dragon’s head'], a: 0 },
+      { q: 'What did most of Beowulf’s warriors do in the dragon fight?', c: ['They went to call another king.', 'They attacked from behind.', 'They ran away to the woods.', 'They hid the golden cup.'], a: 2 },
     ],
     lines: [
       ['해설', 'Wood was piled high on a hill by the sea. Young Wiglaf watched the funeral fire and remembered.'],
@@ -784,7 +784,7 @@ export default {
       'What questions should we ask when loyalty and conscience clash?',
     ],
     quiz: [
-      { q: 'What does ‘loyalty’ mean?', c: ['being jealous of someone', 'hiding from an enemy', 'staying faithful to someone', 'winning a contest'], a: 2 },
+      { q: 'What does ‘loyalty’ mean?', c: ['being jealous of someone', 'staying faithful to someone', 'hiding from an enemy', 'winning a contest'], a: 1 },
       { q: 'Why did Hagen sink the treasure in the Rhine?', c: ['to pay for a new castle', 'to take away Kriemhild’s power', 'to protect it from a dragon', 'to give it to King Etzel'], a: 1 },
     ],
     lines: [
@@ -827,8 +827,8 @@ export default {
       'Have you ever been too ashamed to ask for help?',
     ],
     quiz: [
-      { q: 'What does ‘traitor’ mean?', c: ['a person who betrays his own side', 'a singer of old songs', 'the leader of an army', 'a guard on a mountain road'], a: 0 },
-      { q: 'Why did Roland refuse to blow the horn at first?', c: ['He had left the horn at home.', 'He thought the enemy were friends.', 'He feared losing his good name.', 'He was angry with the king.'], a: 2 },
+      { q: 'What does ‘traitor’ mean?', c: ['the leader of an army', 'a singer of old songs', 'a person who betrays his own side', 'a guard on a mountain road'], a: 2 },
+      { q: 'Why did Roland refuse to blow the horn at first?', c: ['He had left the horn at home.', 'He feared losing his good name.', 'He thought the enemy were friends.', 'He was angry with the king.'], a: 1 },
     ],
     lines: [
       ['해설', 'Two papers lie on a desk. One is history, and the other is a song. Both hold the name Roland.'],

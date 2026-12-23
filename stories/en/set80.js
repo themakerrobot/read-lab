@@ -6,8 +6,8 @@ export default {
     names: { 해설: 'Narrator', 뉴턴: 'Newton', 스터클리: 'Stukeley' },
     outro: ['Did you like the story under the apple tree?', 'What would you ask when you see a falling apple?', 'What is one thing you wonder about?'],
     quiz: [
-      { q: 'What does ‘pull’ mean?', c: ['paint a thing', 'draw a thing closer', 'break a thing', 'hide a thing'], a: 1 },
-      { q: 'What did Newton think about after the apple?', c: ['the moon', 'the sea', 'a dog', 'a cake'], a: 0 },
+      { q: 'What does ‘pull’ mean?', c: ['draw a thing closer', 'paint a thing', 'break a thing', 'hide a thing'], a: 0 },
+      { q: 'What did Newton think about after the apple?', c: ['a cake', 'the sea', 'a dog', 'the moon'], a: 3 },
     ],
     lines: [
       ['해설', 'It was a spring day in England, in 1726.'],
@@ -38,8 +38,8 @@ export default {
     names: { 해설: 'Narrator', 테슬라: 'Tesla', 어머니: 'Mother', 아버지: 'Father', 에디슨: 'Edison' },
     outro: ['Did you like Tesla and his cat?', 'What would you say if your cat made sparks?', 'When did you feel a little electric shock?'],
     quiz: [
-      { q: 'What are ‘sparks’?', c: ['big wet clouds', 'soft cat toys', 'loud songs', 'tiny bits of fire or light'], a: 3 },
-      { q: 'What power made the electricity in 1896?', c: ['a windy hill', 'a hot fire', 'a big waterfall', 'a strong horse'], a: 2 },
+      { q: 'What are ‘sparks’?', c: ['tiny bits of fire or light', 'soft toys for a cat', 'loud songs about winter', 'big clouds full of rain'], a: 0 },
+      { q: 'What power made the electricity in 1896?', c: ['a windy hill', 'a big waterfall', 'a hot fire', 'a strong horse'], a: 1 },
     ],
     lines: [
       ['해설', 'Tesla was a great inventor.'],
@@ -104,7 +104,7 @@ export default {
     outro: ['Did you like the story of little Albert?', 'What would you do with a compass?', 'What thing do you want to look at for a long time?'],
     quiz: [
       { q: 'What does ‘hidden’ mean?', c: ['easy to eat', 'very noisy', 'not easy to see', 'very cold'], a: 2 },
-      { q: 'Which story about Einstein is not true?', c: ['He had a sister.', 'He was bad at math.', 'He played the violin.', 'He saw a compass.'], a: 1 },
+      { q: 'Which story about Einstein is not true?', c: ['He had a sister.', 'He played the violin.', 'He was bad at math.', 'He saw a compass.'], a: 2 },
     ],
     lines: [
       ['해설', 'Little Albert was sick in bed.'],
@@ -135,8 +135,8 @@ export default {
     names: { 해설: 'Narrator', 제인: 'Jane', 엄마: 'Mom', 리키박사: 'Dr. Leakey' },
     outro: ['Did you like Jane and the chimps?', 'What name would you give a chimp?', 'What animal do you want to watch?'],
     quiz: [
-      { q: 'What is a ‘tool’?', c: ['a kind of fruit', 'a small animal', 'a warm bed', 'a thing that helps you work'], a: 3 },
-      { q: 'Where was little Jane hiding?', c: ['in a hen house', 'in a school', 'in a boat', 'in a tall tree'], a: 0 },
+      { q: 'What is a ‘tool’?', c: ['a fruit that grows on trees', 'a thing that helps you work', 'a warm bed made of leaves', 'a small animal that climbs'], a: 1 },
+      { q: 'Where was little Jane hiding?', c: ['in a boat', 'in a school', 'in a hen house', 'in a tall tree'], a: 2 },
     ],
     lines: [
       ['해설', 'Four-year-old Jane was missing!'],
@@ -168,8 +168,8 @@ export default {
     names: { 해설: 'Narrator', 레이철: 'Rachel', 엄마: 'Mom', 친구: 'Friend', 회사사람: 'Company Man' },
     outro: ['Did you like the story of Rachel Carson?', 'What would you write if the birds were gone?', 'What sounds of nature did you hear today?'],
     quiz: [
-      { q: 'What does ‘silent’ mean?', c: ['very green', 'with no sound', 'very warm', 'full of birds'], a: 1 },
-      { q: 'What did Rachel tell people about the sprays?', c: ['Use them with care.', 'Use more of them.', 'Drink them.', 'Sell them to friends.'], a: 0 },
+      { q: 'What does ‘silent’ mean?', c: ['very green', 'very warm', 'with no sound', 'full of birds'], a: 2 },
+      { q: 'What did Rachel tell people about the sprays?', c: ['Sell them to friends.', 'Use more of them.', 'Drink them.', 'Use them with care.'], a: 3 },
     ],
     lines: [
       ['해설', 'Listen! Tweet, tweet. It is spring.'],
@@ -233,8 +233,8 @@ export default {
     names: { 해설: 'Narrator', 아이: 'Child', 안내원: 'Guide', 노벨: 'Nobel' },
     outro: ['Did you like the story of the Nobel Prize?', 'What would you do with a lot of money?', 'Who would you give a prize to?'],
     quiz: [
-      { q: 'What is a ‘will’ in this story?', c: ['a letter about what to do after I die', 'a gold medal from a king', 'a map of a museum', 'a song for a big party'], a: 0 },
-      { q: 'What did Nobel make?', c: ['the telephone', 'dynamite', 'the bicycle', 'a hot air balloon'], a: 1 },
+      { q: 'What is a ‘will’ in this story?', c: ['a gold medal from a king', 'a letter about what to do after I die', 'a map of a museum', 'a song for a big party'], a: 1 },
+      { q: 'What did Nobel make?', c: ['dynamite', 'the telephone', 'the bicycle', 'a hot air balloon'], a: 0 },
     ],
     lines: [
       ['해설', 'A child looked at a gold medal in a museum.'],
@@ -264,8 +264,8 @@ export default {
     names: { 해설: 'Narrator', 벨: 'Bell', 어머니: 'Mother', 방앗간주인: 'Mill Owner', 왓슨: 'Watson' },
     outro: ['Did you hear the story well?', 'What would you do if a machine talked to you?', 'Who do you want to call today?'],
     quiz: [
-      { q: 'What does ‘useful’ mean?', c: ['very loud', 'very small', 'good and helpful', 'hard to hear'], a: 2 },
-      { q: 'What did Watson hear from the machine?', c: ['a dog', 'a song', 'the rain', 'Bell’s voice'], a: 3 },
+      { q: 'What does ‘useful’ mean?', c: ['very loud', 'very small', 'hard to hear', 'good and helpful'], a: 3 },
+      { q: 'What did Watson hear from the machine?', c: ['a dog', 'a song', 'Bell’s voice', 'the rain'], a: 2 },
     ],
     lines: [
       ['해설', 'Bell was born in Scotland in 1847.'],
@@ -297,12 +297,12 @@ export default {
     outro: ['Did you get Marconi’s signal?', 'How would you feel on the other side of the hill?', 'How can you send a signal without words?'],
     quiz: [
       { q: 'What is a ‘hill’?', c: ['high land', 'deep water', 'a long wire', 'a small boat'], a: 0 },
-      { q: 'What held up the wire by the sea?', c: ['a bird', 'a kite', 'a tall tree', 'a horse'], a: 1 },
+      { q: 'What held up the wire by the sea?', c: ['a bird', 'a horse', 'a tall tree', 'a kite'], a: 3 },
     ],
     lines: [
       ['해설', 'It was night in Italy. Marconi was awake.'],
       ['마르코니', 'Mother, wake up! Look at this!'],
-      ['해설', 'He pushed a button. A bell rang far away.'],
+      ['해설', 'He pushed a button. A bell rang across the room.'],
       ['어머니', 'There is no wire! How did it ring?'],
       ['마르코니', 'Radio waves went through the air.'],
       ['해설', 'Ships at sea could not call for help then.'],
@@ -329,7 +329,7 @@ export default {
     outro: ['Did you enjoy the flower walk?', 'What name would you give a new flower?', 'What flowers do you know near your home?'],
     quiz: [
       { q: 'What is a ‘field’?', c: ['a tall building', 'a deep lake', 'a small room', 'open land with grass'], a: 3 },
-      { q: 'What was wrong with the old plant names?', c: ['They were too short.', 'They were too long.', 'They were secret.', 'They were only numbers.'], a: 1 },
+      { q: 'What was wrong with the old plant names?', c: ['They were too long.', 'They were too short.', 'They were secret.', 'They were only numbers.'], a: 0 },
     ],
     lines: [
       ['해설', 'Let’s imagine a summer field in Sweden.'],
@@ -361,7 +361,7 @@ export default {
     outro: ['Did you like Mary the fossil hunter?', 'Would you be scared of the big bones?', 'What did you find at the beach?'],
     quiz: [
       { q: 'What does ‘poor’ mean?', c: ['having little money', 'having many friends', 'very tall', 'very sleepy'], a: 0 },
-      { q: 'What did Mary find in 1823?', c: ['a gold ring', 'a lost dog', 'a sea animal with a long neck', 'an old ship'], a: 2 },
+      { q: 'What did Mary find in 1823?', c: ['a gold ring in the sand', 'a lost dog on the cliff', 'an old ship under the sea', 'an animal with a long neck'], a: 3 },
     ],
     lines: [
       ['해설', 'Mary lived by the sea in England.'],
@@ -393,8 +393,8 @@ export default {
     names: { 해설: 'Narrator', 누나: 'Sister', 동생: 'Brother', 사서: 'Librarian' },
     outro: ['Did you like the story of Stephen Hawking?', 'Would you go to a time travel party?', 'What do you wonder about the night sky?'],
     quiz: [
-      { q: 'What do you do when you ‘travel’?', c: ['sleep all day', 'go from place to place', 'cook dinner', 'close the door'], a: 1 },
-      { q: 'How many people came to the time travel party?', c: ['ten', 'two', 'a hundred', 'none'], a: 3 },
+      { q: 'What do you do when you ‘travel’?', c: ['go from place to place', 'sleep all day', 'cook dinner', 'close the door'], a: 0 },
+      { q: 'How many people came to the time travel party?', c: ['ten', 'none', 'a hundred', 'two'], a: 1 },
     ],
     lines: [
       ['해설', 'A sister and a brother were at the library.'],
@@ -426,8 +426,8 @@ export default {
     names: { 해설: 'Narrator', 나방: 'Moth', 그레이스: 'Grace', 엄마: 'Mom', 기술자: 'Worker' },
     outro: ['Did you like the moth’s story?', 'Would you open a clock to look inside?', 'What did you try to fix?'],
     quiz: [
-      { q: 'What is a ‘bug’ in a computer?', c: ['a new game', 'a big screen', 'a problem', 'a warm light'], a: 2 },
-      { q: 'What did little Grace take apart?', c: ['clocks', 'shoes', 'books', 'cars'], a: 0 },
+      { q: 'What is a ‘bug’ in a computer?', c: ['a new game', 'a problem', 'a big screen', 'a warm light'], a: 1 },
+      { q: 'What did little Grace take apart?', c: ['books', 'shoes', 'clocks', 'cars'], a: 2 },
     ],
     lines: [
       ['해설', 'Listen! A moth is talking to us.'],
@@ -459,7 +459,7 @@ export default {
     names: { 해설: 'Narrator', 캐서린: 'Katherine', 아버지: 'Father', 기술자: 'Engineer', 글렌: 'John Glenn' },
     outro: ['Did you like the story of Katherine?', 'How would you feel if an astronaut asked you for help?', 'What do you want to count today?'],
     quiz: [
-      { q: '“Katherine checked the numbers.” What does ‘checked’ mean?', c: ['threw them away', 'sang them', 'hid them', 'looked to see if they were right'], a: 3 },
+      { q: '“Katherine checked the numbers.” What does ‘checked’ mean?', c: ['threw them into a box', 'made sure they were right', 'hid them from the others', 'sang them like a song'], a: 1 },
       { q: 'How many times did Glenn go around the Earth?', c: ['one', 'three', 'ten', 'a hundred'], a: 1 },
     ],
     lines: [
@@ -555,7 +555,7 @@ export default {
     names: { 해설: 'Narrator', 코페르니쿠스: 'Copernicus', 레티쿠스: 'Rheticus', 마을사람: 'Neighbor' },
     outro: ['Did you like the story of Copernicus?', 'What would you say to help him?', 'When did you have a different idea from others?'],
     quiz: [
-      { q: 'What does ‘laugh at’ me mean here?', c: ['sing with me', 'run after me', 'make fun of me', 'give me food'], a: 2 },
+      { q: 'What does ‘laugh at’ me mean here?', c: ['sing with me', 'make fun of me', 'run after me', 'give me food'], a: 1 },
       { q: 'What did Copernicus think?', c: ['The Sun is cold.', 'The Earth goes around the Sun.', 'The Moon is a ship.', 'The Earth never moves.'], a: 1 },
     ],
     lines: [
@@ -587,7 +587,7 @@ export default {
     names: { 해설: 'Narrator', 선원: 'Sailor', 섀클턴: 'Shackleton', 허시: 'Hussey' },
     outro: ['Was the story exciting?', 'What would you do while you waited?', 'Who helped you when things were hard?'],
     quiz: [
-      { q: 'What does ‘stuck’ mean?', c: ['very happy', 'not able to move', 'very warm', 'ready to fly'], a: 1 },
+      { q: 'What does ‘stuck’ mean?', c: ['very happy', 'very warm', 'not able to move', 'ready to fly'], a: 2 },
       { q: 'How many people on the ship came home?', c: ['only one', 'six', 'ten', 'all of them'], a: 3 },
     ],
     lines: [
@@ -619,8 +619,8 @@ export default {
     names: { 해설: 'Narrator', 꼬마나무: 'Little Tree', 왕가리: 'Wangari', 어머니: 'Mother', 공무원: 'Officer' },
     outro: ['Did you like the little tree’s story?', 'What would you do for a dry stream?', 'Where do you want to plant a tree?'],
     quiz: [
-      { q: 'What is a ‘stream’?', c: ['a small river', 'a tall hill', 'a big city', 'a loud song'], a: 0 },
-      { q: 'How many trees did they plant first?', c: ['one', 'three', 'seven', 'a million'], a: 2 },
+      { q: 'What is a ‘stream’?', c: ['a big city', 'a tall hill', 'a small river', 'a loud song'], a: 2 },
+      { q: 'How many trees did they plant first?', c: ['one', 'seven', 'three', 'a million'], a: 1 },
     ],
     lines: [
       ['해설', 'A little tree in Kenya wants to talk to you.'],

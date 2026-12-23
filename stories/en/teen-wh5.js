@@ -10,8 +10,8 @@ export default {
       'When do alliances protect peace, and when do they make a conflict bigger?',
     ],
     quiz: [
-      { q: 'What is an ‘ultimatum’?', c: ['a gift between two rulers', 'a map of a new border', 'a final demand with a threat', 'a party for soldiers'], a: 2 },
-      { q: 'Why did the car stop in front of Princip?', c: ['The car had run out of fuel.', 'The archduke wanted to buy food.', 'A bomb had broken the bridge.', 'The driver had taken a wrong turn.'], a: 3 },
+      { q: 'What is an ‘ultimatum’?', c: ['a gift between two rulers', 'a final demand with a threat', 'a map of a new border', 'a party for soldiers'], a: 1 },
+      { q: 'Why did the car stop in front of Princip?', c: ['The driver had taken a wrong turn.', 'The archduke wanted to buy food.', 'A bomb had broken the bridge.', 'The car had run out of fuel.'], a: 0 },
     ],
     lines: [
       ['해설', 'A family stopped at a street corner near the Latin Bridge in Sarajevo.'],
@@ -53,7 +53,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘truce’ mean?', c: ['a pause in fighting', 'a new weapon', 'a long march', 'a secret letter'], a: 0 },
-      { q: 'What did Tom keep in his pocket after the war?', c: ['a medal from a general', 'a photo of Hamburg', 'a key to the bakery', 'a German soldier’s button'], a: 3 },
+      { q: 'What did Tom keep in his pocket after the war?', c: ['a medal from a general', 'a photo of Hamburg', 'a German soldier’s button', 'a key to the bakery'], a: 2 },
     ],
     lines: [
       ['해설', 'These letters are imagined, but soldiers in the First World War really lived through such things.'],
@@ -97,7 +97,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘abdicated’ mean?', c: ['won a battle', 'opened a factory', 'left on a holiday', 'gave up the throne'], a: 3 },
-      { q: 'Who led the march on March 8, 1917?', c: ['officers of the royal guard', 'women from the textile mills', 'rich owners of the land', 'printers from the newspapers'], a: 1 },
+      { q: 'Who led the march on March 8, 1917?', c: ['officers of the royal guard', 'rich owners of the land', 'women from the textile mills', 'printers from the newspapers'], a: 2 },
     ],
     lines: [
       ['해설', 'It was March 8, 1917, in Petrograd, the capital of Russia. A long line stood outside a bakery.'],
@@ -139,7 +139,7 @@ export default {
       'During an epidemic, who should decide the line between freedom and safety, and how?',
     ],
     quiz: [
-      { q: 'What does ‘neutral’ mean here?', c: ['ready to attack', 'not taking either side', 'afraid of doctors', 'rich and powerful'], a: 1 },
+      { q: 'What does ‘neutral’ mean here?', c: ['not taking either side', 'ready to attack', 'afraid of doctors', 'rich and powerful'], a: 0 },
       { q: 'What did St. Louis do when the flu came?', c: ['It held a parade for 200,000 people.', 'It hid the news from the papers.', 'It closed schools and canceled its parade.', 'It sent its patients to Spain.'], a: 2 },
     ],
     lines: [
@@ -183,8 +183,8 @@ export default {
       'How can we hold wrongdoers responsible and still leave a way to live together again?',
     ],
     quiz: [
-      { q: 'What are ‘reparations’?', c: ['prizes for brave soldiers', 'payments for damage done', 'songs of victory', 'repairs to a palace'], a: 1 },
-      { q: 'Why did the economist Keynes criticize the treaty?', c: ['He thought the payments could ruin Europe.', 'He wanted Germany to keep its colonies.', 'He thought the palace was too small.', 'He believed the war should continue.'], a: 0 },
+      { q: 'What are ‘reparations’?', c: ['payments for damage done', 'prizes for brave soldiers', 'songs of victory', 'repairs to a palace'], a: 0 },
+      { q: 'Why did the economist Keynes criticize the treaty?', c: ['He believed the war should continue.', 'He wanted Germany to keep its colonies.', 'He thought the palace was too small.', 'He thought the payments could ruin Europe.'], a: 3 },
     ],
     lines: [
       ['해설', 'On June 28, 1919, a young clerk was laying out pens in the Hall of Mirrors at Versailles.'],
@@ -224,8 +224,8 @@ export default {
       'When a country changes fast, how should we listen to people who find it hard to follow?',
     ],
     quiz: [
-      { q: 'What does ‘republic’ mean?', c: ['a school for soldiers', 'a very old empire', 'a country without a king', 'a book of prayers'], a: 2 },
-      { q: 'Why did the grandmother refuse to throw away the old letters?', c: ['The teacher had paid for them.', 'They were written in the new alphabet.', 'Her son had sent them from the war.', 'A neighbor had asked for them back.'], a: 2 },
+      { q: 'What does ‘republic’ mean?', c: ['a school for soldiers', 'a country without a king', 'a very old empire', 'a book of prayers'], a: 1 },
+      { q: 'Why did the grandmother refuse to throw away the old letters?', c: ['The teacher had paid for them.', 'Her son had sent them from the war.', 'They were written in the new alphabet.', 'A neighbor had asked for them back.'], a: 1 },
     ],
     lines: [
       ['해설', 'In the winter of 1928, the lights came on in a village school in Anatolia.'],
@@ -266,8 +266,8 @@ export default {
       'Who should help people who have lost their jobs, and how?',
     ],
     quiz: [
-      { q: 'What is a ‘tariff’?', c: ['a tax on goods from abroad', 'a ticket for a train', 'a loan from a friend', 'a prize for farmers'], a: 0 },
-      { q: 'What was Frank’s job in the forest?', c: ['selling stocks to workers', 'planting trees and making roads', 'guarding a closed bank', 'building car engines'], a: 1 },
+      { q: 'What is a ‘tariff’?', c: ['a prize for farmers', 'a ticket for a train', 'a loan from a friend', 'a tax on goods from abroad'], a: 3 },
+      { q: 'What was Frank’s job in the forest?', c: ['planting trees and making roads', 'selling stocks to workers', 'guarding a closed bank', 'building car engines'], a: 0 },
     ],
     lines: [
       ['해설', 'A radio crackled on. This imagined program is set in America in the 1930s.'],
@@ -309,7 +309,7 @@ export default {
       'What can stop an elected leader from destroying democracy?',
     ],
     quiz: [
-      { q: 'What is a ‘coalition’?', c: ['a secret police force', 'a speech on the radio', 'a tax on bread', 'parties governing together'], a: 3 },
+      { q: 'What is a ‘coalition’?', c: ['a secret police force', 'a speech on the radio', 'parties governing together', 'a tax on bread'], a: 2 },
       { q: 'How did Hitler become chancellor?', c: ['The king gave him the crown.', 'He won over half the votes.', 'Foreign armies chose him.', 'The president appointed him.'], a: 3 },
     ],
     lines: [
@@ -352,7 +352,7 @@ export default {
       'If art cannot stop a war, why do people still paint and sing about war?',
     ],
     quiz: [
-      { q: 'What is a ‘civil war’?', c: ['a war on the sea', 'a polite argument', 'a contest for painters', 'a war inside one country'], a: 3 },
+      { q: 'What is a ‘civil war’?', c: ['a war inside one country', 'a polite argument', 'a contest for painters', 'a war on the sea'], a: 0 },
       { q: 'What small thing did the boy find in the painting?', c: ['a plane above the town', 'a ship in the harbor', 'a clock on the wall', 'a flower beside a broken sword'], a: 3 },
     ],
     lines: [
@@ -396,7 +396,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘discrimination’ mean?', c: ['cleaning the street', 'treating a group unfairly', 'choosing the best student', 'learning a new language'], a: 1 },
-      { q: 'What did the old neighbor bring to the house?', c: ['a brass key', 'a white rose', 'an old photo', 'a new window'], a: 1 },
+      { q: 'What did the old neighbor bring to the house?', c: ['a white rose', 'a brass key', 'an old photo', 'a new window'], a: 0 },
     ],
     lines: [
       ['해설', 'It was a Sunday morning after rain in a German town. Lena was cleaning a small brass stone in the street.'],
@@ -438,15 +438,15 @@ export default {
       'Can we trust a peace that depends on fear?',
     ],
     quiz: [
-      { q: 'What is ‘radiation’ in this story?', c: ['a loud temple bell', 'a summer rain', 'invisible, harmful energy', 'a kind of paper'], a: 2 },
-      { q: 'Why did the old woman bring water to the monument?', c: ['Many victims had begged for water.', 'The flowers there were dying.', 'Jiho had asked her for a drink.', 'The park had no fountain.'], a: 0 },
+      { q: 'What is ‘radiation’ in this story?', c: ['a loud temple bell', 'a summer rain', 'a kind of paper', 'invisible, harmful energy'], a: 3 },
+      { q: 'Why did the old woman bring water to the monument?', c: ['The flowers there were dying.', 'Many victims had begged for water.', 'Jiho had asked her for a drink.', 'The park had no fountain.'], a: 1 },
     ],
     lines: [
       ['해설', 'It was August in the Hiroshima Peace Park. A bell rang, and then the cicadas began again.'],
       ['해설사', 'It is 8:15. At this moment on August 6, 1945, the atomic bomb exploded.'],
       ['지호', 'I can’t imagine one bomb destroying a city.'],
       ['해설사', 'Terrible heat and wind came first. Invisible radiation stayed behind.'],
-      ['해설사', 'Three days later, another fell on Nagasaki. By the end of 1945, about 140,000 and 70,000 people had died.'],
+      ['해설사', 'Three days later, another fell on Nagasaki. By the end of 1945, an estimated 140,000 and 70,000 people had died.'],
       ['해설', 'Jiho stopped in front of a stone with Korean letters on it.'],
       ['지호', 'A monument to Korean victims? Were there Koreans here?'],
       ['피폭자', 'There were. I was one of them.'],
@@ -523,8 +523,8 @@ export default {
       'Can you think of another place where a line on a map changed how people lived together?',
     ],
     quiz: [
-      { q: 'What does ‘partition’ mean here?', c: ['dividing a country into parts', 'a party for children', 'a long train journey', 'a law about salt'], a: 0 },
-      { q: 'Who helped Raj’s family reach the station?', c: ['a British lawyer', 'Raj’s granddaughter', 'the soldiers of Delhi', 'Azim’s father'], a: 3 },
+      { q: 'What does ‘partition’ mean here?', c: ['a law about salt', 'a party for children', 'a long train journey', 'dividing a country into parts'], a: 3 },
+      { q: 'Who helped Raj’s family reach the station?', c: ['Azim’s father', 'Raj’s granddaughter', 'the soldiers of Delhi', 'a British lawyer'], a: 0 },
     ],
     lines: [
       ['해설', 'An envelope arrived at an apartment in Delhi. It came from Lahore, across the border in Pakistan.'],
@@ -566,8 +566,8 @@ export default {
       'Why do we call it a war when the two sides did not fight each other directly?',
     ],
     quiz: [
-      { q: 'What is a ‘blockade’?', c: ['building new houses', 'a dance for children', 'closing the roads into a place', 'a gift of candy'], a: 2 },
-      { q: 'How did the children know which plane had candy?', c: ['It rang a bell.', 'It wiggled its wings.', 'It was painted yellow.', 'It came only at night.'], a: 1 },
+      { q: 'What is a ‘blockade’?', c: ['building new houses', 'closing the roads into a place', 'a dance for children', 'a gift of candy'], a: 1 },
+      { q: 'How did the children know which plane had candy?', c: ['It rang a bell.', 'It came only at night.', 'It was painted yellow.', 'It wiggled its wings.'], a: 3 },
     ],
     lines: [
       ['해설', 'When Ingrid heard a plane, she hid under her desk. Her body still remembered the war.'],
@@ -609,8 +609,8 @@ export default {
       'What kind of courage does it take to say stop when everyone is excited?',
     ],
     quiz: [
-      { q: 'What does ‘invade’ mean?', c: ['send a secret letter', 'enter a country by force', 'take a photo from a plane', 'repair a ship'], a: 1 },
-      { q: 'What did the officer on the submarine advise?', c: ['to fire the torpedo at once', 'to come up and check first', 'to sail back to Cuba', 'to turn off the radio'], a: 1 },
+      { q: 'What does ‘invade’ mean?', c: ['send a secret letter', 'take a photo from a plane', 'enter a country by force', 'repair a ship'], a: 2 },
+      { q: 'What did the officer on the submarine advise?', c: ['to fire the torpedo at once', 'to sail back to Cuba', 'to come up and check first', 'to turn off the radio'], a: 2 },
     ],
     lines: [
       ['해설', 'Day one, October 16, 1962. In Washington, an analyst had placed a magnifying glass over a photograph.'],
@@ -652,8 +652,8 @@ export default {
       'What do people need to build one nation inside borders drawn by others?',
     ],
     quiz: [
-      { q: 'What does ‘independent’ mean?', c: ['rich in gold and copper', 'famous for its music', 'divided by a river', 'free from another country’s rule'], a: 3 },
-      { q: 'What did Lumumba speak about on June 30?', c: ['the price of a new radio', 'the beauty of the Belgian palace', 'the insults and forced labor of colonial rule', 'a plan to move the border'], a: 2 },
+      { q: 'What does ‘independent’ mean?', c: ['rich in gold and copper', 'free from another country’s rule', 'divided by a river', 'famous for its music'], a: 1 },
+      { q: 'What did Lumumba speak about on June 30?', c: ['the price of a new radio', 'the beauty of the Belgian palace', 'a plan to move the border', 'the insults and forced labor of colonial rule'], a: 3 },
     ],
     lines: [
       ['해설', 'Boom, boom. A drum opens the show. This imagined radio special is set on the last night of 1960.'],
@@ -696,7 +696,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘segregated’ mean here?', c: ['full of passengers', 'painted in two colors', 'separated by race', 'free for everyone'], a: 2 },
-      { q: 'Why did the grandmother send the car to someone else first?', c: ['She did not trust the driver.', 'She had no money for the ride.', 'The car was going the wrong way.', 'That woman was carrying a baby.'], a: 3 },
+      { q: 'Why did the grandmother send the car to someone else first?', c: ['That woman was carrying a baby.', 'She had no money for the ride.', 'The car was going the wrong way.', 'She did not trust the driver.'], a: 0 },
     ],
     lines: [
       ['해설', 'It was dawn on December 5, 1955, in Montgomery, Alabama. An empty bus went by.'],
@@ -710,7 +710,7 @@ export default {
       ['루비', 'The older girls say it happened in spring, too. Claudette Colvin was only fifteen.'],
       ['할머니', 'Yes. There is always someone who stood firm before.'],
       ['해설', 'An old car stopped beside them.'],
-      ['운전사', 'Get in, ma’am. The church is sharing cars. No charge.'],
+      ['운전사', 'Get in, ma’am. Neighbors are sharing cars today. No charge.'],
       ['할머니', 'Thank you, but take that woman ahead of us first. She is carrying a baby.'],
       ['해설', 'Every week the churches were full. A young minister named Martin Luther King Jr. spoke to the crowd.'],
       ['루비', 'He told us to resist, but never with our fists. That sounded harder to me.'],
@@ -739,8 +739,8 @@ export default {
       'Why is it necessary to learn about the harm one’s own country has done to others?',
     ],
     quiz: [
-      { q: 'What are ‘civilians’?', c: ['officers in the army', 'leaders of a country', 'workers in a tea house', 'people who are not soldiers'], a: 3 },
-      { q: 'What does Lan say about forgiveness?', c: ['She believes it takes only one day.', 'She thinks nobody needs it.', 'She has already forgotten the war.', 'She does not speak of it easily.'], a: 3 },
+      { q: 'What are ‘civilians’?', c: ['officers in the army', 'people who are not soldiers', 'workers in a tea house', 'leaders of a country'], a: 1 },
+      { q: 'What does Lan say about forgiveness?', c: ['She believes it takes only one day.', 'She thinks nobody needs it.', 'She does not speak of it easily.', 'She has already forgotten the war.'], a: 2 },
     ],
     lines: [
       ['해설', 'Three old people sat in a tea house in Hanoi. They came from different countries but had lived through the same war.'],
@@ -828,8 +828,8 @@ export default {
       'Besides opening a gate, what do two divided societies need to live together again?',
     ],
     quiz: [
-      { q: 'What is a ‘checkpoint’?', c: ['a place where guards inspect travelers', 'a school for young drivers', 'a shop for hammers', 'a room for TV news'], a: 0 },
-      { q: 'Why was the guard surprised by the news on television?', c: ['He had expected a storm.', 'He knew the speaker well.', 'He had received no orders.', 'He was planning to leave the city.'], a: 2 },
+      { q: 'What is a ‘checkpoint’?', c: ['a shop for hammers', 'a school for young drivers', 'a place where guards inspect travelers', 'a room for TV news'], a: 2 },
+      { q: 'Why was the guard surprised by the news on television?', c: ['He had expected a storm.', 'He knew the speaker well.', 'He was planning to leave the city.', 'He had received no orders.'], a: 3 },
     ],
     lines: [
       ['해설', 'It was the evening of November 9, 1989, at the Bornholmer Street checkpoint in East Berlin.'],

@@ -48,8 +48,8 @@ export default {
       'What did you not like at first, but like now?',
     ],
     quiz: [
-      { q: 'What does ‘ugly’ mean?', c: ['very tall and thin', 'very old and small', 'not nice to look at', 'made of wood'], a: 2 },
-      { q: 'Why did people keep the tower?', c: ['It could send radio messages.', 'It was made of gold.', 'It was a school.', 'It was very small.'], a: 0 },
+      { q: 'What does ‘ugly’ mean?', c: ['not nice to look at', 'very old and small', 'very tall and thin', 'made of wood'], a: 0 },
+      { q: 'Why did people keep the tower?', c: ['It was a school.', 'It was made of gold.', 'It could send radio messages.', 'It was very small.'], a: 2 },
     ],
     lines: [
       ['해설', 'Today a very tall friend tells a story.'],
@@ -86,14 +86,14 @@ export default {
       'What will you pack for a long trip?',
     ],
     quiz: [
-      { q: 'What does a ‘sled’ do?', c: ['It moves over snow.', 'It flies in the sky.', 'It swims in the sea.', 'It cooks food.'], a: 0 },
-      { q: 'What did Amundsen leave at the South Pole?', c: ['a big ship', 'a stone house', 'a small tent and letters', 'a warm fire'], a: 2 },
+      { q: 'What does a ‘sled’ do?', c: ['It swims in the sea.', 'It flies in the sky.', 'It moves over snow.', 'It cooks food.'], a: 2 },
+      { q: 'What did Amundsen leave at the South Pole?', c: ['a small tent with letters', 'a stone house with food', 'a big ship with sails', 'a warm fire with a big pot'], a: 0 },
     ],
     lines: [
       ['해설', 'Imagine that a sled dog tells this story.'],
       ['썰매개', 'Woof! I pulled a sled in Antarctica.'],
       ['썰매개', 'Our leader was Amundsen, from Norway.'],
-      ['해설', 'In 1911, no one knew the way to the South Pole.'],
+      ['해설', 'In 1911, no one had been to the South Pole yet.'],
       ['해설', 'Scott, from Britain, wanted to go there too.'],
       ['대원', 'Why do we wear fur clothes?'],
       ['아문센', 'I learned it from the Inuit in the north.'],
@@ -124,8 +124,8 @@ export default {
       'How do you make up with a friend?',
     ],
     quiz: [
-      { q: 'What is a ‘trench’ in this story?', c: ['a small Christmas tree', 'a kind of song', 'a warm coat', 'a long hole in the ground'], a: 3 },
-      { q: 'What did the soldiers hear on Christmas Eve?', c: ['a train', 'a song', 'a lion', 'a school bell'], a: 1 },
+      { q: 'What is a ‘trench’ in this story?', c: ['a small Christmas tree', 'a kind of song', 'a long hole in the ground', 'a warm coat'], a: 2 },
+      { q: 'What did the soldiers hear on Christmas Eve?', c: ['a song', 'a train', 'a lion', 'a school bell'], a: 0 },
     ],
     lines: [
       ['해설', 'Imagine a letter came to a house in England in 1914.'],
@@ -144,7 +144,7 @@ export default {
       ['해설', 'First, they buried the soldiers who had died.'],
       ['해설', 'Then they shared buttons, food, and family photos.'],
       ['독일병사', 'I have a child like your little sister.'],
-      ['톰', 'Some men even kicked a ball.'],
+      ['톰', 'Some say men even kicked a ball.'],
       ['해설', 'The fighting did not stop everywhere.'],
       ['해설', 'And soon the guns started again.'],
       ['해설', 'The war ended in 1918. Many people never came home.'],
@@ -162,8 +162,8 @@ export default {
       'Did you ever find something good by chance?',
     ],
     quiz: [
-      { q: 'What are ‘germs’?', c: ['small plates for food', 'tiny things that can make us sick', 'doctors in a hospital', 'green leaves on a tree'], a: 1 },
-      { q: 'What did Fleming see around the mold?', c: ['The germs were gone.', 'There was a flower.', 'The water was ice.', 'There was a small bird.'], a: 0 },
+      { q: 'What are ‘germs’?', c: ['tiny things that can make us sick', 'small plates for food', 'doctors in a hospital', 'green leaves on a tree'], a: 0 },
+      { q: 'What did Fleming see around the mold?', c: ['The water was ice.', 'There was a flower.', 'The germs were gone.', 'There was a small bird.'], a: 2 },
     ],
     lines: [
       ['해설', 'It was 1928 in London. Someone was talking softly.'],
@@ -200,11 +200,11 @@ export default {
       'How can you share your idea without fighting?',
     ],
     quiz: [
-      { q: 'What does ‘march’ mean in this story?', c: ['a long walk together', 'a loud song', 'a salty soup', 'a big ship'], a: 0 },
-      { q: 'How long did Gandhi walk to the sea?', c: ['one day', 'two years', 'one hour', 'twenty-four days'], a: 3 },
+      { q: 'What does ‘march’ mean in this story?', c: ['a big ship', 'a loud song', 'a salty soup', 'a long walk together'], a: 3 },
+      { q: 'How long did Gandhi walk to the sea?', c: ['twenty-four days', 'two years', 'one hour', 'one day'], a: 0 },
     ],
     lines: [
-      ['해설', 'This is a story from India in 1930.'],
+      ['해설', 'Imagine a small village in India in 1930.'],
       ['소녀', 'Grandma, this soup has no taste.'],
       ['할머니', 'Salt costs a lot, so I used only a little.'],
       ['해설', 'At that time, Britain ruled India.'],
@@ -239,7 +239,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘alone’ mean?', c: ['with many friends', 'very quickly', 'with no other people', 'in the morning'], a: 2 },
-      { q: 'Where did Earhart land in 1932?', c: ['on a big ship', 'in a green field', 'on a high mountain', 'in a busy street'], a: 1 },
+      { q: 'Where did Earhart land in 1932?', c: ['on a big ship', 'in a busy street', 'on a high mountain', 'in a green field'], a: 3 },
     ],
     lines: [
       ['해설', 'It was May 1932 in Northern Ireland.'],
@@ -276,8 +276,8 @@ export default {
       'Who do you talk to when you are sad?',
     ],
     quiz: [
-      { q: 'What does ‘hide’ mean?', c: ['run in a big park', 'sing a happy song', 'buy a new book', 'go where no one can see you'], a: 3 },
-      { q: 'What did Anne call her diary?', c: ['Miep', 'Otto', 'Kitty', 'Amsterdam'], a: 2 },
+      { q: 'What does ‘hide’ mean?', c: ['go where no one can see you', 'sing a happy song', 'buy a new book', 'run in a big park'], a: 0 },
+      { q: 'What did Anne call her diary?', c: ['Miep', 'Kitty', 'Otto', 'Amsterdam'], a: 1 },
     ],
     lines: [
       ['해설', 'This is a museum in Amsterdam.'],
@@ -352,8 +352,8 @@ export default {
       'Did you ever see something that was not fair?',
     ],
     quiz: [
-      { q: 'What does ‘fair’ mean in this story?', c: ['the same for all people', 'very fast and new', 'cold and rainy', 'only for one person'], a: 0 },
-      { q: 'What did the people do for 381 days?', c: ['They slept on buses.', 'They made shoes.', 'They walked.', 'They sailed a ship.'], a: 2 },
+      { q: 'What does ‘fair’ mean in this story?', c: ['very fast and new', 'the same for all people', 'cold and rainy', 'only for one person'], a: 1 },
+      { q: 'What did the people do for 381 days?', c: ['They slept on buses.', 'They walked.', 'They made shoes.', 'They sailed a ship.'], a: 1 },
     ],
     lines: [
       ['해설', 'Imagine a mom and her daughter in America in 1955.'],
@@ -390,8 +390,8 @@ export default {
       'Who does important work that people do not see?',
     ],
     quiz: [
-      { q: 'What does ‘giant’ mean?', c: ['very quiet', 'very old', 'very big', 'very cold'], a: 2 },
-      { q: 'What did Armstrong and Aldrin bring back?', c: ['moon flowers', 'a small star', 'a green tree', 'moon rocks'], a: 3 },
+      { q: 'What does ‘giant’ mean?', c: ['very quiet', 'very old', 'very cold', 'very big'], a: 3 },
+      { q: 'What did the astronauts bring back?', c: ['moon flowers', 'a small star', 'moon rocks', 'a green tree'], a: 2 },
     ],
     lines: [
       ['해설', 'In July 1969, a giant rocket went up.'],
@@ -428,7 +428,7 @@ export default {
       'Who do you miss?',
     ],
     quiz: [
-      { q: 'What is a ‘piece’ of the wall?', c: ['a picture of it', 'a song about it', 'a door in it', 'a small part of it'], a: 3 },
+      { q: 'What is a ‘piece’ of the wall?', c: ['a picture of it', 'a song about it', 'a small part of it', 'a door in it'], a: 2 },
       { q: 'When did the wall go up in the story?', c: ['in 1961', 'in 1989', 'in 1990', 'last week'], a: 0 },
     ],
     lines: [
@@ -468,7 +468,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘cheer’ mean?', c: ['sit and sleep', 'shout to help a team', 'run away fast', 'cook a big dinner'], a: 1 },
-      { q: 'How long was Mandela in prison?', c: ['one year', 'three days', 'twenty-seven years', 'two months'], a: 2 },
+      { q: 'How long was Mandela in prison?', c: ['seventeen years', 'thirty-three years', 'forty-two years', 'twenty-seven years'], a: 3 },
     ],
     lines: [
       ['해설', 'It was 1995 in South Africa. A big game began.'],
@@ -505,7 +505,7 @@ export default {
       'What rule does your class need?',
     ],
     quiz: [
-      { q: 'What does ‘peace’ mean?', c: ['a time with no war', 'a very big war', 'a long lesson', 'a blue flag'], a: 0 },
+      { q: 'What does ‘peace’ mean?', c: ['a long lesson', 'a very big war', 'a time with no war', 'a blue flag'], a: 2 },
       { q: 'Why did Hajun say sorry?', c: ['He lost the flag.', 'He crossed into Jiwoo’s space.', 'He was late for school.', 'He broke a window.'], a: 1 },
     ],
     lines: [
@@ -543,7 +543,7 @@ export default {
       'What is a day like with no clocks?',
     ],
     quiz: [
-      { q: 'What does ‘shadow’ mean?', c: ['a drop of water', 'a loud bell', 'a small wheel', 'a dark shape made by light'], a: 3 },
+      { q: 'What does ‘shadow’ mean?', c: ['a dark shape made by light', 'a loud bell', 'a small wheel', 'a drop of water'], a: 0 },
       { q: 'What does the water clock use?', c: ['the sun', 'a moving wheel', 'falling water', 'a warm fire'], a: 2 },
     ],
     lines: [
@@ -580,8 +580,8 @@ export default {
       'What thing helps your body every day?',
     ],
     quiz: [
-      { q: 'What does ‘clear’ mean?', c: ['hard to see', 'very heavy', 'easy to see', 'very old'], a: 2 },
-      { q: 'What was the problem with the first glasses?', c: ['They had no arms.', 'They were too loud.', 'They were made of ice.', 'They had no glass.'], a: 0 },
+      { q: 'What does ‘clear’ mean?', c: ['easy to see', 'very heavy', 'hard to see', 'very old'], a: 0 },
+      { q: 'What was the problem with the first glasses?', c: ['They were too loud.', 'They had no arms.', 'They were made of ice.', 'They had no glass.'], a: 1 },
     ],
     lines: [
       ['해설', 'Imagine an old monk in Italy 700 years ago.'],
@@ -656,7 +656,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘cheap’ mean?', c: ['not a lot of money', 'very far away', 'too heavy to carry', 'black and white'], a: 0 },
-      { q: 'How did people cut the first stamps?', c: ['with a saw', 'with scissors', 'with their teeth', 'with a stone'], a: 1 },
+      { q: 'How did people cut the first stamps?', c: ['with a saw', 'with a stone', 'with their teeth', 'with scissors'], a: 3 },
     ],
     lines: [
       ['해설', 'A small black stamp tells this story.'],
@@ -694,7 +694,7 @@ export default {
     ],
     quiz: [
       { q: 'What do you do with ‘pedals’?', c: ['hold them in your hands', 'wear them on your head', 'put them in your bag', 'push them with your feet'], a: 3 },
-      { q: 'What did Dunlop put in the tire?', c: ['air', 'sand', 'water', 'wood'], a: 0 },
+      { q: 'What did Dunlop put in the tire?', c: ['water', 'sand', 'air', 'wood'], a: 2 },
     ],
     lines: [
       ['해설', 'Imagine many old bikes in one room.'],
@@ -730,7 +730,7 @@ export default {
       'What food can we keep for a long time?',
     ],
     quiz: [
-      { q: 'What does ‘prize’ mean?', c: ['something you lose', 'a kind of bread', 'something you win', 'a glass bottle'], a: 2 },
+      { q: 'What does ‘prize’ mean?', c: ['something you lose', 'a kind of bread', 'a glass bottle', 'something you win'], a: 3 },
       { q: 'What did Appert put food in first?', c: ['paper bags', 'glass bottles', 'wooden boxes', 'metal cans'], a: 1 },
     ],
     lines: [

@@ -10,8 +10,8 @@ export default {
       'Whose smile makes you happy?',
     ],
     quiz: [
-      { q: 'What does ‘stole’ mean?', c: ['cleaned with care', 'took and did not ask', 'painted again', 'looked at for long'], a: 1 },
-      { q: 'When did people find the painting?', c: ['the next day', 'ten years later', 'about two years later', 'a week later'], a: 2 },
+      { q: 'What does ‘stole’ mean?', c: ['cleaned with care', 'looked at for long', 'painted again', 'took and did not ask'], a: 3 },
+      { q: 'When did people find the painting?', c: ['the next day', 'about two years later', 'ten years later', 'a week later'], a: 1 },
     ],
     lines: [
       ['해설', 'Many people stand in front of one painting in Paris.'],
@@ -48,8 +48,8 @@ export default {
       'Do you like to look at the night sky?',
     ],
     quiz: [
-      { q: 'What does ‘quiet’ mean?', c: ['very bright', 'very tall', 'full of stars', 'with no noise'], a: 3 },
-      { q: 'Where was Van Gogh when he painted this?', c: ['on a ship', 'in a school', 'in a hospital', 'on a mountain'], a: 2 },
+      { q: 'What does ‘quiet’ mean?', c: ['very bright', 'very tall', 'with no noise', 'full of stars'], a: 2 },
+      { q: 'Where was Van Gogh when he painted this?', c: ['on a ship', 'in a school', 'on a mountain', 'in a hospital'], a: 3 },
     ],
     lines: [
       ['해설', 'Grandpa and his granddaughter sat by the window.'],
@@ -89,7 +89,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘hidden’ mean?', c: ['not easy to see', 'very expensive', 'painted in blue', 'made of stone'], a: 0 },
-      { q: 'What was behind the girl at first?', c: ['a blue sea', 'a white wall', 'a big window', 'a green curtain'], a: 3 },
+      { q: 'What was behind the girl at first?', c: ['a green curtain', 'a white wall', 'a big window', 'a blue sea'], a: 0 },
     ],
     lines: [
       ['해설', 'Some art detectives meet in a museum in the Netherlands.'],
@@ -104,7 +104,7 @@ export default {
       ['연구원', 'He painted the light. Our eyes do the rest.'],
       ['해설', 'They used a special camera to look for hidden things. Click!'],
       ['조수', 'Look! She has thin eyelashes!'],
-      ['연구원', 'The color faded, so we could not see them.'],
+      ['연구원', 'Most of the paint is gone, so we could not see them.'],
       ['조수', 'And there is something in the dark behind her.'],
       ['연구원', 'It was a green curtain. It was not black at first.'],
       ['연구원', 'The blue paint came from a special stone.'],
@@ -128,8 +128,8 @@ export default {
       'Did you ever make a big thing from small things?',
     ],
     quiz: [
-      { q: 'What does ‘far away’ mean?', c: ['very close', 'a long way off', 'under water', 'in a box'], a: 1 },
-      { q: 'What does the monkey tell us to do?', c: ['go close, then go back', 'eat the grass', 'ride the boat', 'count to three'], a: 0 },
+      { q: 'What does ‘far away’ mean?', c: ['very close', 'under water', 'a long way off', 'in a box'], a: 2 },
+      { q: 'What does the monkey tell us to do?', c: ['eat the grass', 'go close, then go back', 'ride the boat', 'count to three'], a: 1 },
     ],
     lines: [
       ['해설', 'Tap! An orange dot landed on a white cloth.'],
@@ -167,8 +167,8 @@ export default {
       'Does your favorite place look different in the evening?',
     ],
     quiz: [
-      { q: 'What is a ‘pond’?', c: ['a tall tree', 'a long road', 'a small lake', 'a round room'], a: 2 },
-      { q: 'What did the gardener clean?', c: ['the pond', 'the train', 'the museum', 'the frog’s feet'], a: 0 },
+      { q: 'What is a ‘pond’?', c: ['a small lake', 'a long road', 'a tall tree', 'a round room'], a: 0 },
+      { q: 'What did the gardener clean?', c: ['the museum', 'the train', 'the pond', 'the frog’s feet'], a: 2 },
     ],
     lines: [
       ['해설', 'This is a pond in Giverny, a village in France.'],
@@ -207,8 +207,8 @@ export default {
       'What do you do when you are scared?',
     ],
     quiz: [
-      { q: 'What does ‘scared’ mean?', c: ['hungry', 'sleepy', 'proud', 'afraid'], a: 3 },
-      { q: 'What did the boy do in the morning?', c: ['He drew the night.', 'He went to the bridge.', 'He hid the painting.', 'He called a thief.'], a: 0 },
+      { q: 'What does ‘scared’ mean?', c: ['hungry', 'afraid', 'proud', 'sleepy'], a: 1 },
+      { q: 'What did the boy do in the morning?', c: ['He hid the painting.', 'He went to the bridge.', 'He drew the night.', 'He called a thief.'], a: 2 },
     ],
     lines: [
       ['해설', 'A boy and his big sister stood in a museum.'],
@@ -247,8 +247,8 @@ export default {
       'What games do you play with your friends?',
     ],
     quiz: [
-      { q: 'What does ‘empty’ mean?', c: ['with many colors', 'with nothing in it', 'with loud noise', 'with sweet candy'], a: 1 },
-      { q: 'Who is not watching the match?', c: ['the little kid', 'the man with a fan', 'the candy seller', 'the wrestler'], a: 2 },
+      { q: 'What does ‘empty’ mean?', c: ['with many colors', 'with sweet candy', 'with loud noise', 'with nothing in it'], a: 3 },
+      { q: 'Who is not watching the match?', c: ['the little kid', 'the man with a fan', 'the wrestler', 'the candy seller'], a: 3 },
     ],
     lines: [
       ['해설', 'This is a painting by Kim Hongdo, an old Korean painter.'],
@@ -287,8 +287,8 @@ export default {
       'How do you feel on a high swing?',
     ],
     quiz: [
-      { q: 'What is a ‘stream’?', c: ['a small river', 'a tall tree', 'a red skirt', 'a big rock'], a: 0 },
-      { q: 'What color is the big sister’s skirt?', c: ['blue', 'white', 'green', 'red'], a: 3 },
+      { q: 'What is a ‘stream’?', c: ['a tall tree', 'a small river', 'a red skirt', 'a big rock'], a: 1 },
+      { q: 'What color is the big sister’s skirt?', c: ['red', 'white', 'green', 'blue'], a: 0 },
     ],
     lines: [
       ['해설', 'It is Dano, a holiday in early summer.'],
@@ -326,7 +326,7 @@ export default {
       'What place do you want to draw?',
     ],
     quiz: [
-      { q: 'What does ‘pointed’ mean?', c: ['soft and wet', 'round and flat', 'with a sharp end', 'very far away'], a: 2 },
+      { q: 'What does ‘pointed’ mean?', c: ['soft and wet', 'round and flat', 'very far away', 'with a sharp end'], a: 3 },
       { q: 'How did he fit all the mountains on one paper?', c: ['He drew them like a bird sees.', 'He used a small stone.', 'He asked a king.', 'He drew only one tree.'], a: 0 },
     ],
     lines: [
@@ -366,8 +366,8 @@ export default {
       'What good news do you want this year?',
     ],
     quiz: [
-      { q: 'What is a ‘gate’?', c: ['a big tree', 'a door outside a house', 'a kind of bird', 'a New Year cake'], a: 1 },
-      { q: 'What does the magpie bring?', c: ['bad dreams', 'cold snow', 'a new brush', 'good news'], a: 3 },
+      { q: 'What is a ‘gate’?', c: ['a big tree', 'a kind of bird', 'a door outside a house', 'a New Year cake'], a: 2 },
+      { q: 'What does the magpie bring?', c: ['good news', 'cold snow', 'a new brush', 'bad dreams'], a: 0 },
     ],
     lines: [
       ['해설', 'On New Year’s Day, a picture was on a gate.'],
@@ -406,7 +406,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘magnet’ mean here?', c: ['a long brush', 'a kind of TV show', 'a tall building', 'a thing that pulls metal'], a: 3 },
-      { q: 'What did the workers do with the old TVs?', c: ['They fixed many of them.', 'They sold them all.', 'They painted them blue.', 'They hid them.'], a: 0 },
+      { q: 'What did the workers do with the old TVs?', c: ['They hid them.', 'They sold them all.', 'They painted them blue.', 'They fixed many of them.'], a: 3 },
     ],
     lines: [
       ['해설', 'In a museum in Gwacheon, there is a tall tower of TVs.'],
@@ -445,8 +445,8 @@ export default {
       'What sound makes your heart beat fast?',
     ],
     quiz: [
-      { q: 'What does ‘giant’ mean?', c: ['a very big person', 'a small bird', 'a cold night', 'a new song'], a: 0 },
-      { q: 'How does the music begin?', c: ['with a long song', 'with a bird call', 'with three short sounds and one long', 'with a big bell'], a: 2 },
+      { q: 'What does ‘giant’ mean?', c: ['a small bird', 'a very big person', 'a cold night', 'a new song'], a: 1 },
+      { q: 'How does the music begin?', c: ['with one long and slow song', 'with three short sounds and one long', 'with the soft call of a bird', 'with a big bell and three drums'], a: 1 },
     ],
     lines: [
       ['해설', 'It was a cold winter night in Vienna, in 1808.'],
@@ -486,7 +486,7 @@ export default {
     ],
     quiz: [
       { q: 'What is a ‘storm’?', c: ['a warm fire', 'a small dog', 'strong wind and rain', 'a short poem'], a: 2 },
-      { q: 'What did Vivaldi put with the music?', c: ['a map', 'short poems', 'a toy bird', 'a clock'], a: 1 },
+      { q: 'What did Vivaldi put with the music?', c: ['a map', 'a clock', 'a toy bird', 'short poems'], a: 3 },
     ],
     lines: [
       ['해설', 'Grandma and her grandson played a sound game.'],
@@ -566,7 +566,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘slowly’ mean?', c: ['not fast', 'very loudly', 'with friends', 'in the water'], a: 0 },
-      { q: 'Who wrote this music?', c: ['Monet', 'Saint-Saëns', 'Beethoven', 'Vivaldi'], a: 1 },
+      { q: 'Who wrote this music?', c: ['Monet', 'Beethoven', 'Saint-Saëns', 'Vivaldi'], a: 2 },
     ],
     lines: [
       ['해설', 'The animals had a concert in the forest.'],
@@ -605,8 +605,8 @@ export default {
       'Did you ever keep a happy secret?',
     ],
     quiz: [
-      { q: 'What does ‘secret’ mean?', c: ['something many people sing', 'something very sweet', 'something you don’t tell others', 'something made of snow'], a: 2 },
-      { q: 'What did Clara throw?', c: ['her shoe', 'a nut', 'a candy', 'a clock'], a: 0 },
+      { q: 'What does ‘secret’ mean?', c: ['something many people sing', 'something you don’t tell others', 'something very sweet', 'something made of snow'], a: 1 },
+      { q: 'What did Clara throw?', c: ['a nut', 'her shoe', 'a candy', 'a clock'], a: 1 },
     ],
     lines: [
       ['해설', 'Let’s imagine that an instrument can talk.'],
@@ -645,7 +645,7 @@ export default {
     ],
     quiz: [
       { q: 'What is a ‘hammer’?', c: ['a thing for cutting', 'a thing for writing', 'a thing for drinking', 'a thing for hitting'], a: 3 },
-      { q: 'What does ‘piano’ mean in Italian?', c: ['loud', 'soft', 'old', 'long'], a: 1 },
+      { q: 'What does ‘piano’ mean in Italian?', c: ['soft', 'loud', 'old', 'long'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, Cristofori made instruments in Florence, Italy.'],
@@ -683,8 +683,8 @@ export default {
       'What instrument do you want to learn?',
     ],
     quiz: [
-      { q: 'What does ‘shake’ mean here?', c: ['to move a little, again and again', 'to cut in two', 'to paint a color', 'to go to sleep'], a: 0 },
-      { q: 'How many songs did the students make from twelve?', c: ['two songs', 'three songs', 'twenty songs', 'five songs'], a: 3 },
+      { q: 'What does ‘shake’ mean here?', c: ['to paint wood with a dark color', 'to cut a string in two', 'to move a little, again and again', 'to close your eyes and go to sleep'], a: 2 },
+      { q: 'How many songs did the students make from twelve?', c: ['two songs', 'five songs', 'twenty songs', 'three songs'], a: 1 },
     ],
     lines: [
       ['해설', 'Haneul came to her first gayageum lesson.'],
@@ -697,7 +697,7 @@ export default {
       ['선생님', 'An old book says they are like twelve months.'],
       ['해설', 'About 1,500 years ago, there was a land called Gaya.'],
       ['해설', 'A king asked the musician Ureuk to write songs.'],
-      ['우륵', 'Each town has its own words. Each town needs its own song.'],
+      ['해설', 'The king said each land needs its own music.'],
       ['해설', 'Ureuk wrote twelve songs.'],
       ['해설', 'Later, he took his gayageum and went to Silla.'],
       ['해설', 'The king of Silla sent him three students.'],
@@ -705,7 +705,7 @@ export default {
       ['우륵', 'What? You changed my songs?'],
       ['해설', 'Ureuk was angry. But then he listened.'],
       ['해설', 'He cried and nodded his head.'],
-      ['우륵', 'It is happy, but not too much. It is sad, but beautiful.'],
+      ['우륵', 'It is happy, but not too much. It is sad, but it does not hurt.'],
       ['하늘', 'I want to make a sad sound, too.'],
       ['선생님', 'Pull with your right hand. Press and shake with your left.'],
       ['해설', 'Doo-oong! The sound moved like water.'],
@@ -722,8 +722,8 @@ export default {
       'What fun thing did you do with your friends?',
     ],
     quiz: [
-      { q: 'What is ‘thunder’?', c: ['a loud sound in the sky', 'a soft white cloud', 'a farmer’s song', 'a small stage'], a: 0 },
-      { q: 'Which sound is like the wind?', c: ['the janggu', 'the buk', 'the jing', 'the kkwaenggwari'], a: 2 },
+      { q: 'What is ‘thunder’?', c: ['a farmer’s song', 'a soft white cloud', 'a loud sound in the sky', 'a small stage'], a: 2 },
+      { q: 'Which sound is like the wind?', c: ['the janggu', 'the jing', 'the buk', 'the kkwaenggwari'], a: 1 },
     ],
     lines: [
       ['해설', 'Four Korean instruments were fighting.'],
@@ -761,8 +761,8 @@ export default {
       'Did you ever do a small but important job?',
     ],
     quiz: [
-      { q: 'What does ‘clear’ mean here?', c: ['dark and heavy', 'easy to hear', 'very old', 'not finished'], a: 1 },
-      { q: 'Where does Triangle sit?', c: ['in the front', 'next to Violin', 'in the middle', 'at the back'], a: 3 },
+      { q: 'What does ‘clear’ mean here?', c: ['easy to hear', 'dark and heavy', 'very old', 'not finished'], a: 0 },
+      { q: 'Where does Triangle sit?', c: ['at the back', 'next to Violin', 'in the middle', 'in the front'], a: 0 },
     ],
     lines: [
       ['해설', 'One hour before the concert, the stage was full of chairs.'],

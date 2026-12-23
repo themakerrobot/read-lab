@@ -11,7 +11,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘throne’ mean here?', c: ['a mountain path', 'the position of king', 'a kind of wild plant', 'a funeral song'], a: 1 },
-      { q: 'Why did the brothers go to Mount Shouyang?', c: ['They wanted to find gold.', 'They were looking for King Wen.', 'They refused to eat the grain of Zhou.', 'They planned to attack the king.'], a: 2 },
+      { q: 'Why did the brothers go to Mount Shouyang?', c: ['They wanted to find gold.', 'They refused to eat the grain of Zhou.', 'They were looking for King Wen.', 'They planned to attack the king.'], a: 1 },
     ],
     lines: [
       ['해설', 'After a spring rain, a grandmother and her grandson were picking wild greens on a hillside.'],
@@ -48,7 +48,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘profits’ mean?', c: ['money earned from business', 'weapons used in war', 'letters between friends', 'rules made by a ruler'], a: 0 },
-      { q: 'What did Bao Shu ask Duke Huan to do?', c: ['send Guan Zhong far away', 'give the throne to Guan Zhong', 'start a war at sea', 'use Guan Zhong in the government'], a: 3 },
+      { q: 'What did Bao Shu ask Duke Huan to do?', c: ['send Guan Zhong far away', 'give the throne to Guan Zhong', 'use Guan Zhong in the government', 'start a war at sea'], a: 2 },
     ],
     lines: [
       ['해설', 'A cart carrying a prisoner stopped in front of the palace of Qi.'],
@@ -83,7 +83,7 @@ export default {
       'When is it wise to accept one loss in order to win overall?',
     ],
     quiz: [
-      { q: 'What does ‘ambush’ mean?', c: ['a long race for horses', 'a book about war', 'a friendly meeting', 'a surprise attack from hiding'], a: 3 },
+      { q: 'What does ‘ambush’ mean?', c: ['a long race for horses', 'a surprise attack from hiding', 'a friendly meeting', 'a book about war'], a: 1 },
       { q: 'How did Sun Bin help Tian Ji win the races?', c: ['He bought faster horses.', 'He changed the order of the horses.', 'He rode a horse himself.', 'He made the track shorter.'], a: 1 },
     ],
     lines: [
@@ -120,8 +120,8 @@ export default {
       'What happens to a society that pushes away people who give hard advice?',
     ],
     quiz: [
-      { q: 'What does ‘revenge’ mean?', c: ['hurting someone who hurt you', 'crossing a wide river', 'telling the truth to a king', 'giving food to a stranger'], a: 0 },
-      { q: 'Why did Wu Zixu tell his brother not to go to the king?', c: ['The road was too long.', 'His brother was ill.', 'He knew the promise was a trap.', 'He wanted the reward.'], a: 2 },
+      { q: 'What does ‘revenge’ mean?', c: ['giving food to a stranger', 'crossing a wide river', 'telling the truth to a king', 'hurting someone who hurt you'], a: 3 },
+      { q: 'Why did Wu Zixu tell his brother not to go to the king?', c: ['The road was too long.', 'His brother was ill.', 'He wanted the reward.', 'He knew the promise was a trap.'], a: 3 },
     ],
     lines: [
       ['해설', 'Imagine this story told by a boatman who has no name in the Shiji.'],
@@ -156,8 +156,8 @@ export default {
       'Which rules around us work because people trust them?',
     ],
     quiz: [
-      { q: 'What does ‘reward’ mean?', c: ['a hard punishment', 'something given for doing something', 'a secret message', 'a gate in a city wall'], a: 1 },
-      { q: 'Why did the innkeeper turn Shang Yang away?', c: ['The inn was full of soldiers.', 'He recognized the famous minister.', 'The law punished hosts of unknown guests.', 'Shang Yang could not pay enough.'], a: 2 },
+      { q: 'What does ‘reward’ mean?', c: ['something given for doing something', 'a hard punishment', 'a secret message', 'a gate in a city wall'], a: 0 },
+      { q: 'Why did the innkeeper turn Shang Yang away?', c: ['The inn was full of soldiers.', 'He recognized the famous minister.', 'Shang Yang could not pay enough.', 'The law punished hosts of unknown guests.'], a: 3 },
     ],
     lines: [
       ['해설', 'In an imaginary court, people from history are called to speak. Today it is Shang Yang of Qin.'],
@@ -179,7 +179,7 @@ export default {
       ['상앙', 'I ran away and asked for a room at an inn near the border.'],
       ['해설', 'The innkeeper said no. By Shang Yang’s law, hosts were punished for taking guests without proof of identity.'],
       ['상앙', 'So the harm of my own law has reached even me.'],
-      ['해설', 'He was put to death, but many say his reforms helped Qin unite China later.'],
+      ['해설', 'The soldiers of Qin killed him, but many say his reforms helped Qin unite China later.'],
       ['재판장', 'I will not give one judgment today. I leave it to all of you who are listening.'],
     ],
   },
@@ -192,8 +192,8 @@ export default {
       'What would you say to a family member who came home after failing?',
     ],
     quiz: [
-      { q: 'What does ‘alliance’ mean?', c: ['a long journey home', 'a group of states working together', 'a debt that cannot be paid', 'a secret way into a city'], a: 1 },
-      { q: 'Why did the sister-in-law bow to Su Qin later?', c: ['He had paid for her house.', 'She was afraid of the king.', 'He was older than she was.', 'He now had a high position and money.'], a: 3 },
+      { q: 'What does ‘alliance’ mean?', c: ['a long journey home', 'a secret way into a city', 'a debt that cannot be paid', 'a group of states working together'], a: 3 },
+      { q: 'Why did the sister-in-law bow to Su Qin later?', c: ['He had paid for her house.', 'She was afraid of the king.', 'He now had a high position and money.', 'He was older than she was.'], a: 2 },
     ],
     lines: [
       ['해설', 'Imagine that Su Qin’s sister-in-law, who appears briefly in the Shiji, tells her story.'],
@@ -228,8 +228,8 @@ export default {
       'When an offer looks too good, what should you check first?',
     ],
     quiz: [
-      { q: 'What does ‘envoy’ mean?', c: ['a person sent to speak for a ruler', 'a person who guards a prison', 'a thief who steals jewels', 'a doctor in the palace'], a: 0 },
-      { q: 'How much land did Zhang Yi offer in the end?', c: ['six hundred li', 'sixty li', 'six li', 'one hundred li'], a: 2 },
+      { q: 'What does ‘envoy’ mean?', c: ['a thief who steals jewels', 'a person who guards a prison', 'a person sent to speak for a ruler', 'a doctor in the palace'], a: 2 },
+      { q: 'How much land did Zhang Yi offer in the end?', c: ['six hundred li', 'sixty li', 'one hundred li', 'six li'], a: 3 },
     ],
     lines: [
       ['해설', 'Zhang Yi was a poor traveler who wanted to advise kings. One day he came home badly beaten.'],
@@ -264,7 +264,7 @@ export default {
       'If friends who left you in hard times came back, how would you greet them?',
     ],
     quiz: [
-      { q: 'What does ‘debts’ mean?', c: ['rooms for guests', 'songs about home', 'gifts from a king', 'money that people owe'], a: 3 },
+      { q: 'What does ‘debts’ mean?', c: ['money that people owe', 'songs about home', 'gifts from a king', 'rooms for guests'], a: 0 },
       { q: 'When did the gate at the pass open?', c: ['when a rooster crowed', 'when the king gave an order', 'when the soldiers arrived', 'when someone paid money'], a: 0 },
     ],
     lines: [
@@ -302,8 +302,8 @@ export default {
       'When have you raised your hand first, or when would you like to?',
     ],
     quiz: [
-      { q: 'What does ‘recommend’ mean?', c: ['to laugh at someone quietly', 'to say someone is right for a job', 'to forget someone’s name', 'to fight against a king'], a: 1 },
-      { q: 'What did Mao Sui ask Lord Pingyuan to do?', c: ['pay him more money', 'stop the war with Chu', 'take him along to Chu', 'find nineteen more guests'], a: 2 },
+      { q: 'What does ‘recommend’ mean?', c: ['to laugh at someone quietly', 'to fight against a king', 'to forget someone’s name', 'to say someone is right for a job'], a: 3 },
+      { q: 'What did Mao Sui ask Lord Pingyuan to do?', c: ['take him along to Chu', 'stop the war with Chu', 'pay him more money', 'find nineteen more guests'], a: 0 },
     ],
     lines: [
       ['해설', 'This story is told by an unnamed guest of Lord Pingyuan, as we imagine him.'],
@@ -338,8 +338,8 @@ export default {
       'Have you ever looked down on someone because of their clothes or job?',
     ],
     quiz: [
-      { q: 'What does ‘humble’ mean?', c: ['rich and proud', 'quick and strong', 'afraid of fighting', 'not thinking you are better than others'], a: 3 },
-      { q: 'Which soldiers did Lord Xinling send home?', c: ['only sons, and fathers with sons there', 'men who were tired and hungry', 'soldiers who came from Zhao', 'everyone who feared the enemy'], a: 0 },
+      { q: 'What does ‘humble’ mean?', c: ['showing everyone how rich you are', 'being quick and strong in battle', 'not thinking you are above others', 'being afraid of fighting with others'], a: 2 },
+      { q: 'Which soldiers did Lord Xinling send home?', c: ['soldiers who came from Zhao', 'men who were tired and hungry', 'only sons, and fathers with sons there', 'everyone who feared the enemy'], a: 2 },
     ],
     lines: [
       ['해설', 'One day, the market in the capital of Wei was full of whispers.'],
@@ -375,8 +375,8 @@ export default {
       'How should countries treat their close neighbors and their distant ones?',
     ],
     quiz: [
-      { q: 'What does ‘strategy’ mean?', c: ['a warm winter coat', 'a plan for reaching a goal', 'a gift for a guest', 'a promise to a friend'], a: 1 },
-      { q: 'Why did Xu Jia think Fan Ju had sold secrets?', c: ['The king of Qi had sent him gifts.', 'He had changed his name.', 'He had left for Qin at night.', 'He had attacked a neighbor.'], a: 0 },
+      { q: 'What does ‘strategy’ mean?', c: ['a warm winter coat', 'a promise to a friend', 'a gift for a guest', 'a plan for reaching a goal'], a: 3 },
+      { q: 'Why did Xu Jia think Fan Ju had sold secrets?', c: ['He had changed his name.', 'The king of Qi had sent him gifts.', 'He had left for Qin at night.', 'He had attacked a neighbor.'], a: 1 },
     ],
     lines: [
       ['해설', 'This is an imaginary interview with a man from the Shiji.'],
@@ -412,8 +412,8 @@ export default {
       'In your team or club, what is more important than your pride?',
     ],
     quiz: [
-      { q: 'What does ‘apologize’ mean?', c: ['to ask for more money', 'to hide from an enemy', 'to say you are sorry', 'to play an instrument'], a: 2 },
-      { q: 'What did Lin Xiangru say he would do in front of the pillar?', c: ['play music for the king', 'break the jade', 'sell the jade for fifteen cities', 'fight General Lian Po'], a: 1 },
+      { q: 'What does ‘apologize’ mean?', c: ['to ask for more money', 'to say you are sorry', 'to hide from an enemy', 'to play an instrument'], a: 1 },
+      { q: 'What did Lin Xiangru say he would do in front of the pillar?', c: ['break the jade', 'play music for the king', 'sell the jade for fifteen cities', 'fight General Lian Po'], a: 0 },
     ],
     lines: [
       ['해설', 'After school, a drama club is practicing a play based on the Shiji.'],
@@ -448,8 +448,8 @@ export default {
       'When we write about a war, whose stories should we tell besides the winner’s?',
     ],
     quiz: [
-      { q: 'What does ‘surrender’ mean?', c: ['to stop fighting and give up', 'to build a high wall', 'to run faster than others', 'to dress up for a party'], a: 0 },
-      { q: 'What did Tian Dan tie to the tails of the oxen?', c: ['gold from rich people', 'sharp knives', 'small bells', 'reeds with oil on them'], a: 3 },
+      { q: 'What does ‘surrender’ mean?', c: ['to run faster than others', 'to build a high wall', 'to stop fighting and give up', 'to dress up for a party'], a: 2 },
+      { q: 'What did Tian Dan tie to the tails of the oxen?', c: ['gold from rich people', 'sharp knives', 'reeds with oil on them', 'small bells'], a: 2 },
     ],
     lines: [
       ['해설', 'Let’s imagine one night through the eyes of a boy in Jimo, a city of Qi.'],
@@ -485,7 +485,7 @@ export default {
       'Have you ever changed someone’s mind with words when something was unfair?',
     ],
     quiz: [
-      { q: 'What does ‘servant’ mean?', c: ['a person who writes letters', 'a person who leads an army', 'a person who sails the sea', 'a person who works for a master'], a: 3 },
+      { q: 'What does ‘servant’ mean?', c: ['a person who writes letters', 'a person who works for a master', 'a person who sails the sea', 'a person who leads an army'], a: 1 },
       { q: 'How did Lu Zhonglian send his letter into the city?', c: ['by a small boat', 'with Lord Pingyuan’s guest', 'on an arrow', 'inside a fish'], a: 2 },
     ],
     lines: [
@@ -523,8 +523,8 @@ export default {
       'If you could speak to Qu Yuan, what would you say?',
     ],
     quiz: [
-      { q: 'What does ‘poet’ mean?', c: ['a person who catches fish', 'a person who writes poems', 'a person who makes rice cakes', 'a person who rules a state'], a: 1 },
-      { q: 'What does the grandmother say about the rice story?', c: ['It was written by Qu Yuan.', 'It is in the first part of the Shiji.', 'It comes from much later books.', 'It was told by the fisherman.'], a: 2 },
+      { q: 'What does ‘poet’ mean?', c: ['a person who catches fish', 'a person who rules a state', 'a person who makes rice cakes', 'a person who writes poems'], a: 3 },
+      { q: 'What does the grandmother say about the rice story?', c: ['It was written by Qu Yuan.', 'It is in the first part of the Shiji.', 'It was told by the fisherman.', 'It comes from much later books.'], a: 3 },
     ],
     lines: [
       ['해설', 'On the fifth day of the fifth lunar month, a grandmother and a girl are making rice cakes.'],
@@ -560,7 +560,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘dagger’ mean?', c: ['a short, sharp knife', 'a long map', 'a stone pillar', 'a bag of medicine'], a: 0 },
-      { q: 'Who threw a medicine bag at Jing Ke?', c: ['Prince Dan', 'the king of Qin', 'Gao Jianli', 'the court doctor'], a: 3 },
+      { q: 'Who threw a medicine bag at Jing Ke?', c: ['the court doctor', 'the king of Qin', 'Gao Jianli', 'Prince Dan'], a: 0 },
     ],
     lines: [
       ['해설', 'Imagine that the musician Gao Jianli is remembering his lost friend.'],
@@ -598,7 +598,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘emperor’ mean?', c: ['a teacher of history', 'a guard in a prison', 'the ruler of an empire', 'a person who grows trees'], a: 2 },
-      { q: 'What did young Li Si learn from the rats?', c: ['Your place decides how you live.', 'Books should be burned.', 'Dogs are better hunters.', 'Friends are more important than money.'], a: 0 },
+      { q: 'What did young Li Si learn from the rats?', c: ['Books should be burned.', 'Your place decides how you live.', 'Dogs are better hunters.', 'Friends are more important than money.'], a: 1 },
     ],
     lines: [
       ['해설', 'Old Li Si, once the chief minister of Qin, is sitting in a dark prison.'],
@@ -635,8 +635,8 @@ export default {
       'Have you ever met someone who draws people in without many words?',
     ],
     quiz: [
-      { q: 'What does ‘saddles’ mean?', c: ['bags for water', 'roads across a desert', 'songs of soldiers', 'seats put on horses for riders'], a: 3 },
-      { q: 'What did Li Guang’s arrow go into?', c: ['a tiger', 'a rock', 'a tree', 'a wall'], a: 1 },
+      { q: 'What does ‘saddles’ mean?', c: ['seats put on horses for riders', 'roads across a desert', 'songs of soldiers', 'bags for water'], a: 0 },
+      { q: 'What did Li Guang’s arrow go into?', c: ['a rock', 'a tiger', 'a tree', 'a wall'], a: 0 },
     ],
     lines: [
       ['해설', 'If a soldier of the Han general Li Guang had kept a diary, it might read like this.'],
@@ -673,8 +673,8 @@ export default {
       'Have you ever been sorry that you did not listen to someone’s worry?',
     ],
     quiz: [
-      { q: 'What does ‘skin’ mean?', c: ['the center of a bone', 'the outside covering of the body', 'a kind of medicine', 'a sound in the ear'], a: 1 },
-      { q: 'What did Bian Que say about the prince of Guo?', c: ['He had raised him from the dead.', 'He could not help him at all.', 'He only helped someone who could still live.', 'He should have come five days earlier.'], a: 2 },
+      { q: 'What does ‘skin’ mean?', c: ['the center of a bone', 'a sound in the ear', 'a kind of medicine', 'the outside covering of the body'], a: 3 },
+      { q: 'What did Bian Que say about the prince of Guo?', c: ['He had raised him from the dead.', 'He only helped someone who could still live.', 'He could not help him at all.', 'He should have come five days earlier.'], a: 1 },
     ],
     lines: [
       ['해설', 'At dinner, a mother who is a doctor looks at her daughter with worry.'],
@@ -711,7 +711,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘harvest’ mean?', c: ['a small cart', 'a mine for metal', 'crops gathered from the fields', 'a tax paid to a king'], a: 2 },
-      { q: 'Why did Mr. Zhuo ask to go farther away?', c: ['The officials paid him to go.', 'He wanted to be a soldier.', 'His wife was born there.', 'He heard the land there was rich.'], a: 3 },
+      { q: 'Why did Mr. Zhuo ask to go farther away?', c: ['The officials paid him to go.', 'He heard the land there was rich.', 'His wife was born there.', 'He wanted to be a soldier.'], a: 1 },
     ],
     lines: [
       ['해설', 'It is lunchtime at school, and the history club is on the air.'],

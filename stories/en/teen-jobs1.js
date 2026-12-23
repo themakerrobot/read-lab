@@ -10,8 +10,8 @@ export default {
       'In a place where everyone feels urgent, what should fairness look like?',
     ],
     quiz: [
-      { q: '“A cold sweat had broken out on his forehead.” What is a ‘forehead’?', c: ['the back of the hand', 'the part of the face above the eyes', 'the front of the neck', 'the skin around the lips'], a: 1 },
-      { q: 'What did the nurse do after she checked the old man again?', c: ['She called the doctor at once.', 'She sent him home to rest.', 'She gave him some ice.', 'She asked him to wait longer.'], a: 0 },
+      { q: '“A cold sweat had broken out on his forehead.” What is a ‘forehead’?', c: ['the part of the face above the eyes', 'the back of the hand', 'the front of the neck', 'the skin around the lips'], a: 0 },
+      { q: 'What did the nurse do after she checked the old man again?', c: ['She sent him home to rest.', 'She called the doctor at once.', 'She gave him some ice.', 'She asked him to wait longer.'], a: 1 },
     ],
     lines: [
       ['해설', 'At eight in the evening, Seoyun, a school newspaper reporter, opened the door of an emergency room.'],
@@ -94,8 +94,8 @@ export default {
       'When we build machines to help people, whose voice should we hear first?',
     ],
     quiz: [
-      { q: 'What does ‘slipped’ mean in this story?', c: ['slid out of the grip', 'broke into pieces', 'became very hot', 'turned around quickly'], a: 0 },
-      { q: 'Why was it hard for the robot to find a glass cup?', c: ['The cup was too heavy.', 'Light passed through the glass.', 'The room was too dark.', 'The cup was always moving.'], a: 1 },
+      { q: 'What does ‘slipped’ mean in this story?', c: ['broke into pieces', 'slid out of the grip', 'became very hot', 'turned around quickly'], a: 1 },
+      { q: 'Why was it hard for the robot to find a glass cup?', c: ['The cup was too heavy.', 'The room was too dark.', 'Light passed through the glass.', 'The cup was always moving.'], a: 2 },
     ],
     lines: [
       ['해설', 'On a shelf in a lab, there is an old notebook with a worn cover. Its title is Failure Notebook.'],
@@ -135,7 +135,7 @@ export default {
       'Why does society need people to defend someone who may have done wrong?',
     ],
     quiz: [
-      { q: '“The prosecutor must prove that a person is guilty.” What does ‘prove’ mean?', c: ['to hide a fact', 'to feel sorry', 'to show that something is true', 'to ask for help'], a: 2 },
+      { q: '“The prosecutor must prove that a person is guilty.” What does ‘prove’ mean?', c: ['to hide a fact from the police', 'to feel sorry for someone', 'to show that something is true', 'to ask someone for help'], a: 2 },
       { q: 'What did the old man think about the bicycle?', c: ['It was a gift for him.', 'It belonged to his friend.', 'It was brand new.', 'Someone had thrown it away.'], a: 3 },
     ],
     lines: [
@@ -178,7 +178,7 @@ export default {
       'What can we do before we pass on news that nobody has checked?',
     ],
     quiz: [
-      { q: 'What does ‘rumor’ mean?', c: ['a story people spread without proof', 'an official report', 'a letter to an editor', 'a law about rivers'], a: 0 },
+      { q: 'What does ‘rumor’ mean?', c: ['a law about rivers', 'an official report', 'a letter to an editor', 'a story people spread without proof'], a: 3 },
       { q: 'What did the reporter write in two separate columns?', c: ['names and phone numbers', 'things seen and things heard', 'good news and bad news', 'questions and prices'], a: 1 },
     ],
     lines: [
@@ -220,8 +220,8 @@ export default {
       'Who around us does work that is needed but not easily seen?',
     ],
     quiz: [
-      { q: '“A pale light followed her shoulders.” What does ‘pale’ mean?', c: ['very loud', 'burning hot', 'moving in circles', 'weak and soft in color'], a: 3 },
-      { q: 'Why did the actor walk to the left?', c: ['She wanted to leave the stage.', 'She remembered the warm lights there.', 'The script told her to do so.', 'Someone in the audience called her.'], a: 1 },
+      { q: '“A pale light followed her shoulders.” What does ‘pale’ mean?', c: ['very loud', 'burning hot', 'weak and soft in color', 'moving in circles'], a: 2 },
+      { q: 'Why did the actor walk to the left?', c: ['She wanted to leave the stage.', 'Someone in the audience called her.', 'The script told her to do so.', 'She remembered the warm lights there.'], a: 3 },
     ],
     lines: [
       ['해설', 'One minute before the show, a voice came through the headphones.'],
@@ -248,7 +248,7 @@ export default {
       ['배우', 'In practice, the lights on the left always felt warm. So I went there.'],
       ['배우', 'But people talk only about the acting. Doesn’t that hurt?'],
       ['조명감독', 'A little. But if they forgot the lights and saw the dawn, I did my job.'],
-      ['해설', 'When everyone had gone, she put up a ladder and began to look for the bad wire.'],
+      ['해설', 'When the audience had gone, she turned off the power. The stage manager held the ladder while she looked for the bad wire.'],
       ['해설', 'After all, the moon had to rise again tomorrow night.'],
     ],
   },
@@ -262,8 +262,8 @@ export default {
       'When should we make things fast, and when should we make them last?',
     ],
     quiz: [
-      { q: 'What does ‘shrinks’ mean?', c: ['becomes smaller', 'becomes brighter', 'turns into stone', 'starts to smell'], a: 0 },
-      { q: 'How did the carpenter get the old scar on his hand?', c: ['He fell off a ladder.', 'He dropped a heavy chair.', 'He reached into a machine too soon.', 'He burned it with hot glue.'], a: 2 },
+      { q: 'What does ‘shrinks’ mean?', c: ['starts to smell', 'becomes brighter', 'turns into stone', 'becomes smaller'], a: 3 },
+      { q: 'How did the carpenter get the old scar on his hand?', c: ['He fell off a ladder.', 'He reached into a machine too soon.', 'He dropped a heavy chair.', 'He burned it with hot glue.'], a: 1 },
     ],
     lines: [
       ['해설', 'At the end of an alley stood a workshop that smelled of sawdust. A customer came in with a creaking chair.'],
@@ -304,7 +304,7 @@ export default {
       'Why is it important to watch something for years even when no answer comes quickly?',
     ],
     quiz: [
-      { q: 'What is a ‘sieve’ used for in this story?', c: ['measuring the wind', 'washing mud away to keep small animals', 'catching large fish', 'drawing a map'], a: 1 },
+      { q: 'What is a ‘sieve’ used for in this story?', c: ['washing mud away to keep small animals', 'measuring how strong the wind is', 'catching large fish from a deep river', 'drawing a map of the whole area'], a: 0 },
       { q: 'Why did they leave one spot uncounted?', c: ['They lost the notebook.', 'The fisherman told them to stop.', 'There were no crabs there.', 'The tide was coming back.'], a: 3 },
     ],
     lines: [
@@ -327,7 +327,7 @@ export default {
       ['해설', 'The scientist marked the place on her map.'],
       ['연구자', 'My records cover only four years. Your memory helps me ask better questions.'],
       ['조수', 'So can we write that soft mud made the crabs disappear?'],
-      ['연구자', 'Not yet. It could be the water temperature, or more birds. We can’t tell from one year.'],
+      ['연구자', 'Not yet. It could be the season, the water temperature, or more birds. We can’t tell from these records alone.'],
       ['해설', 'The assistant looked disappointed. After such a long morning, the answer was that they did not know.'],
       ['연구자', 'It is frustrating. Saying I don’t know to people who want quick results is the hardest part for me.'],
       ['해설', 'Far away, the sea began to shine and return.'],
@@ -346,7 +346,7 @@ export default {
       'In an age of translation machines, what does it mean for a person to carry words?',
     ],
     quiz: [
-      { q: '“She raised her hand to correct the number.” What does ‘correct’ mean here?', c: ['to hide', 'to repeat', 'to make right', 'to write down'], a: 2 },
+      { q: '“She raised her hand to correct the number.” What does ‘correct’ mean here?', c: ['to hide', 'to make right', 'to repeat', 'to write down'], a: 1 },
       { q: 'What was hard for the interpreter on her first day of training?', c: ['finding the right Korean words', 'staying awake at night', 'understanding the foreign language', 'meeting her partner'], a: 0 },
     ],
     lines: [
@@ -388,8 +388,8 @@ export default {
       'What responsibility do we have when something we made affects someone’s life?',
     ],
     quiz: [
-      { q: 'What is a ‘reminder’ in this story?', c: ['a letter of thanks', 'a kind of medicine', 'a list of phone numbers', 'an alert that helps you remember'], a: 3 },
-      { q: 'How did the developer finally find the problem?', c: ['by buying a new phone', 'by explaining the code aloud', 'by asking the user again', 'by reading a math book'], a: 1 },
+      { q: 'What is a ‘reminder’ in this story?', c: ['an alert that helps you remember', 'a kind of medicine', 'a list of phone numbers', 'a letter of thanks'], a: 0 },
+      { q: 'How did the developer finally find the problem?', c: ['by buying a new phone', 'by asking the user again', 'by explaining the code aloud', 'by reading a math book'], a: 2 },
     ],
     lines: [
       ['해설', 'On the first morning of May, a message reached a team that made a reminder app.'],
@@ -431,8 +431,8 @@ export default {
       'What responsibility do people who create fun have for the time of players?',
     ],
     quiz: [
-      { q: '“The tree was only a decoration.” What does ‘decoration’ mean?', c: ['a secret message', 'something added to look nice', 'a difficult question', 'a tool for opening doors'], a: 1 },
-      { q: 'Why did the boy think something was in the tree?', c: ['It was the biggest thing there.', 'Someone told him the answer.', 'It shone like gold.', 'It was the only thing moving.'], a: 3 },
+      { q: '“The tree was only a decoration.” What does ‘decoration’ mean?', c: ['a secret message', 'a tool for opening doors', 'a difficult question', 'something added to look nice'], a: 3 },
+      { q: 'Why did the boy think something was in the tree?', c: ['It was the biggest thing there.', 'It was the only thing moving.', 'It shone like gold.', 'Someone told him the answer.'], a: 1 },
     ],
     lines: [
       ['해설', 'Dozens of notes with questions covered the wall of a game designer’s room.'],
@@ -474,7 +474,7 @@ export default {
       'What do we need so that the helper and the helped can stand side by side?',
     ],
     quiz: [
-      { q: 'What does ‘refused’ mean?', c: ['said no to something', 'asked for more', 'forgot a promise', 'waited quietly'], a: 0 },
+      { q: 'What does ‘refused’ mean?', c: ['forgot a promise', 'asked for more', 'said no to something', 'waited quietly'], a: 2 },
       { q: 'What did the old woman want to change first?', c: ['her lunch menu', 'the color of her gate', 'the dark stairs', 'the plants in her yard'], a: 2 },
     ],
     lines: [
@@ -518,7 +518,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘missing’ mean in this story?', c: ['very expensive', 'broken in two', 'just cleaned', 'not in its place'], a: 3 },
-      { q: 'What did the chief do when he heard about the wrench?', c: ['He stopped the plane from leaving.', 'He shouted at the new mechanic.', 'He bought a new wrench.', 'He went home early.'], a: 0 },
+      { q: 'What did the chief do when he heard about the wrench?', c: ['He went home early.', 'He shouted at the new mechanic.', 'He bought a new wrench.', 'He stopped the plane from leaving.'], a: 3 },
     ],
     lines: [
       ['해설', 'At three in the morning, a plane stood under bright lights in a hangar.'],
@@ -559,8 +559,8 @@ export default {
       'What do we gain, and what must we endure, when we turn something we love into a job?',
     ],
     quiz: [
-      { q: '“The burned cook cooled his wrist under running water.” What does ‘cooled’ mean?', c: ['washed with soap', 'covered with cloth', 'made less hot', 'held up high'], a: 2 },
-      { q: 'Who could not eat peanuts?', c: ['the chef', 'a guest at table three', 'the trainee', 'the last customer'], a: 1 },
+      { q: '“The burned cook cooled his wrist under running water.” What does ‘cooled’ mean?', c: ['washed with soap', 'made less hot', 'covered with cloth', 'held up high'], a: 1 },
+      { q: 'Who could not eat peanuts?', c: ['the chef', 'the trainee', 'a guest at table three', 'the last customer'], a: 2 },
     ],
     lines: [
       ['해설', 'In the kitchen of a small restaurant, a trainee was crying over a cutting board.'],
@@ -604,7 +604,7 @@ export default {
     ],
     quiz: [
       { q: 'What is a ‘deadline’?', c: ['a black line in a drawing', 'the last scene of a story', 'a place to buy paper', 'the time when work must be finished'], a: 3 },
-      { q: 'What did the artist draw in the new scene?', c: ['two pairs of shoes and empty space', 'forty people at a station', 'a father’s large tears', 'a house with one light'], a: 0 },
+      { q: 'What did the artist draw in the new scene?', c: ['a father’s large tears', 'forty people at a station', 'two pairs of shoes and empty space', 'a house with one light'], a: 2 },
     ],
     lines: [
       ['해설', 'Three days before the deadline.'],
@@ -644,8 +644,8 @@ export default {
       'What should we say, and not say, to someone who is slowly getting better?',
     ],
     quiz: [
-      { q: 'What does ‘weak’ mean?', c: ['very long', 'freshly washed', 'without much strength', 'full of joy'], a: 2 },
-      { q: 'What did Minjae do on the day of the tournament?', c: ['He played for one minute.', 'He cheered from the bench.', 'He stayed home and slept.', 'He visited the old man.'], a: 1 },
+      { q: 'What does ‘weak’ mean?', c: ['without much strength', 'freshly washed', 'very long', 'full of joy'], a: 0 },
+      { q: 'What did Minjae do on the day of the tournament?', c: ['He cheered from the bench.', 'He played for one minute.', 'He stayed home and slept.', 'He visited the old man.'], a: 0 },
     ],
     lines: [
       ['해설', 'Minjae, a high school basketball player, hurt a ligament in his knee during a game and had surgery.'],
@@ -656,7 +656,7 @@ export default {
       ['해설', 'But no strength came. His own leg felt like someone else’s.'],
       ['민재', 'It’s my leg. Why won’t it listen to me?'],
       ['치료사', 'That muscle becomes weak very quickly after an injury and surgery. It’s not because you are lazy.'],
-      ['해설', 'On the next bed, an old man who had had a stroke was picking up small wooden blocks.'],
+      ['해설', 'Nearby, an old man who had had a stroke was picking up small wooden blocks in occupational therapy.'],
       ['할아버지', 'It took me two months to pick up one of these. Yesterday I closed one button.'],
       ['해설', 'Minjae could not answer. He just looked at the ceiling.'],
       ['해설', 'A few weeks later, walking became easier, and Minjae grew impatient.'],
@@ -688,8 +688,8 @@ export default {
       'When we can’t please everyone, what is a fair way to decide?',
     ],
     quiz: [
-      { q: 'What is a ‘curb’ in this story?', c: ['a small raised step along the street', 'a kind of market truck', 'a meeting for neighbors', 'a tall old tree'], a: 0 },
-      { q: 'How did the new plan use the street in the early morning?', c: ['as a playground', 'as a flower garden', 'as a place for trucks to stop', 'as a road for buses only'], a: 2 },
+      { q: 'What is a ‘curb’ in this story?', c: ['a kind of market truck', 'a small raised step along the street', 'a meeting for neighbors', 'a tall old tree'], a: 1 },
+      { q: 'How did the new plan use the street in the early morning?', c: ['as a place for trucks to stop', 'as a flower garden', 'as a playground', 'as a road for buses only'], a: 0 },
     ],
     lines: [
       ['해설', 'On the second floor of the community center, almost all forty folding chairs were taken.'],
@@ -711,7 +711,7 @@ export default {
       ['해설', 'Back at her office, she opened the plan again and used up a lot of her eraser.'],
       ['설계자', 'I was wrong to think a street has only one use. The street at dawn and the street at noon are different.'],
       ['해설', 'At the second meeting, a new plan appeared on the screen.'],
-      ['설계자', 'Trucks can stop for two hours at dawn. After that, it is for walking. There is not one curb.'],
+      ['설계자', 'Trucks can stop for two hours at dawn. After that, it is for walking. There is not one curb, and raised blocks will guide people who can’t see.'],
       ['설계자', 'But we lost half of the trees. I’m sorry to those who wanted shade.'],
       ['상인', 'Two hours is tight. It takes longer on rainy days.'],
       ['해설', 'Not everyone clapped. The meeting went on late, and the plan changed four more times.'],
@@ -732,8 +732,8 @@ export default {
       'What should we keep in mind when we film other people and post it?',
     ],
     quiz: [
-      { q: 'What are ‘passengers’?', c: ['people who repair roads', 'people who make films', 'people who sell candy', 'people who ride in a vehicle'], a: 3 },
-      { q: 'What was the last scene of the finished film?', c: ['the driver crying alone', 'grandmothers with their bags', 'three candies beside the empty driver’s seat', 'flowers on a hill'], a: 2 },
+      { q: 'What are ‘passengers’?', c: ['people who repair roads', 'people who ride in a vehicle', 'people who sell candy', 'people who make films'], a: 1 },
+      { q: 'What was the last scene of the finished film?', c: ['the driver crying alone', 'three candies beside the empty driver’s seat', 'grandmothers with their bags', 'flowers on a hill'], a: 1 },
     ],
     lines: [
       ['해설', 'On the screen, a small bus travels to a mountain village and back, four times a day.'],
@@ -775,7 +775,7 @@ export default {
       'When machines do so much, what should people still check for themselves?',
     ],
     quiz: [
-      { q: 'What does ‘damp’ mean?', c: ['bright and noisy', 'slightly wet', 'dry and hot', 'empty and cold'], a: 1 },
+      { q: 'What does ‘damp’ mean?', c: ['slightly wet', 'bright and noisy', 'dry and hot', 'empty and cold'], a: 0 },
       { q: 'What was wrong with the sensor?', c: ['It was covered with thick dust.', 'It had fallen into water.', 'The neighbor had moved it.', 'It had run out of power.'], a: 0 },
     ],
     lines: [
@@ -819,7 +819,7 @@ export default {
     ],
     quiz: [
       { q: '“Doyun lifted his head and chuckled.” What does ‘chuckled’ mean?', c: ['cried loudly', 'fell asleep', 'laughed quietly', 'ran away'], a: 2 },
-      { q: 'What did the teacher ask Chaeeun to write?', c: ['the jobs her friends chose', 'a letter to her parents', 'the name of her best friend', 'moments when she forgot the time'], a: 3 },
+      { q: 'What did the teacher ask Chaeeun to write?', c: ['moments when she forgot the time', 'a letter to her parents', 'the name of her best friend', 'the jobs her friends chose'], a: 0 },
     ],
     lines: [
       ['해설', 'It was a survey about future jobs. The name box said Jeong Chaeeun. The job box was empty.'],

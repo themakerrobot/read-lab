@@ -9,11 +9,11 @@ export default {
       'When does being asked questions help me more than being told the answer?',
     ],
     quiz: [
-      { q: 'What does a ‘midwife’ do?', c: ['measures fields', 'teaches geometry', 'speaks for people in court', 'helps mothers give birth'], a: 3 },
-      { q: 'Why did the boy give up the answer three?', c: ['It made an area of nine, not eight.', 'It made an area of sixteen, not eight.', 'Socrates said he was wrong.', 'Meno told him the right answer.'], a: 0 },
+      { q: 'What does a ‘midwife’ do?', c: ['measures fields', 'teaches geometry', 'helps mothers give birth', 'speaks for people in court'], a: 2 },
+      { q: 'Why did the boy give up the answer three?', c: ['Meno told him the right answer.', 'It made an area of sixteen, not eight.', 'Socrates said he was wrong.', 'It made an area of nine, not eight.'], a: 3 },
     ],
     lines: [
-      ['해설', 'Plato’s dialogue Meno has a famous scene with shapes drawn in the sand.'],
+      ['해설', 'Plato’s dialogue Meno has a famous scene about shapes drawn on the spot.'],
       ['해설', 'Facing Socrates is a boy enslaved in Meno’s household. The text never gives his name.'],
       ['메논', 'He has never studied geometry. Ask him anything, and he will not know.'],
       ['소크라테스', 'I will not teach. I will only ask. Boy, this square has sides of two. What is its area?'],
@@ -27,8 +27,8 @@ export default {
       ['소년', 'Nine. That is wrong too. I really do not know.'],
       ['해설', 'Socrates never said the boy was wrong. He accepted each answer and asked what followed from it.'],
       ['해설', 'Suppose an idea is true, and follow it to the end. If it leads to a conflict, drop the idea.'],
-      ['메논', 'Now he is confused. Have you not harmed him?'],
-      ['소크라테스', 'Before, he thought he knew. Now he knows that he does not. Will he not want to search?'],
+      ['메논', 'Now he is confused. He has no answer at all.'],
+      ['소크라테스', 'Have we harmed him? Before, he thought he knew. Now he knows that he does not. Will he not want to search?'],
       ['해설', 'Socrates drew four small squares joined into one big square, with an area of sixteen.'],
       ['해설', 'Then he cut each small square in half with a slanting line from corner to corner.'],
       ['소크라테스', 'Those four lines make a new square inside. How many halves does it hold?'],
@@ -51,7 +51,7 @@ export default {
     ],
     quiz: [
       { q: 'What are ‘gills’?', c: ['holes on top of a dolphin’s head', 'bones inside a bird’s wing', 'parts fish use to breathe in water', 'nets used to catch fish'], a: 2 },
-      { q: 'All fish live in water. What surely follows?', c: ['Something that never lives in water is not a fish.', 'Everything that lives in water is a fish.', 'Nothing but fish lives in water.', 'Something that is not a fish never lives in water.'], a: 0 },
+      { q: 'All fish live in water. What surely follows?', c: ['Something that is not a fish never lives in water.', 'Everything that lives in water is a fish.', 'Nothing but fish lives in water.', 'Something that never lives in water is not a fish.'], a: 3 },
     ],
     lines: [
       ['해설', 'In the fourth century BC, Aristotle is thought to have studied sea animals on the island of Lesbos.'],
@@ -91,8 +91,8 @@ export default {
       'When I say two cases are the same, do I check how far they are really alike?',
     ],
     quiz: [
-      { q: 'What is a ‘comparison’?', c: ['refusing to answer a question', 'an order given by a king', 'showing how one thing is like another', 'a long list of numbers'], a: 2 },
-      { q: 'What did the cart example show?', c: ['Carts are never made of wood.', 'Sentences with the same shape can lead to different results.', 'Comparisons should never be used.', 'Riding a white horse is not riding a horse.'], a: 1 },
+      { q: 'What is a ‘comparison’?', c: ['showing how one thing is like another', 'an order given by a king', 'refusing to answer a question', 'a long list of numbers'], a: 0 },
+      { q: 'What did the cart example show?', c: ['Sentences with the same shape can lead to different results.', 'Carts are never made of wood.', 'Comparisons should never be used.', 'Riding a white horse is not riding a horse.'], a: 0 },
     ],
     lines: [
       ['해설', 'In China’s Warring States period, some thinkers traveled around and competed with words.'],
@@ -112,7 +112,7 @@ export default {
       ['해설', 'A white horse is one kind of horse. But a cart is not a kind of wood. It is made of wood.'],
       ['혜시', 'So two sentences may stand side by side and still walk to different places.'],
       ['묵가제자', 'Yes. Things alike in one way are not alike in every way. We must ask how far it goes.'],
-      ['해설', 'The Mohists used this idea on hard questions. Robbers are people, they said, but hating robbers is not hating people.'],
+      ['해설', 'The Mohists used this idea on hard questions. Robbers are people, they said, but disliking many robbers is not disliking many people.'],
       ['해설', 'They even argued that killing robbers is not killing people. The thinker Xunzi strongly objected.'],
       ['해설', 'He said this confused people with names, because a robber is clearly a person.'],
       ['임금', 'Then how do we know who wins a debate?'],
@@ -133,7 +133,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘admit’ mean here?', c: ['let someone enter a school', 'hide a secret', 'ask for money', 'agree that something is true'], a: 3 },
-      { q: 'In which sentence does ‘is’ mean two names are for exactly the same thing?', c: ['A rose is a flower.', 'A whale is an animal.', 'A white horse is a horse.', 'The morning star is Venus.'], a: 3 },
+      { q: 'In which sentence does ‘is’ mean two names are for exactly the same thing?', c: ['A rose is a flower.', 'A whale is an animal.', 'The morning star is Venus.', 'A white horse is a horse.'], a: 2 },
     ],
     lines: [
       ['해설', 'Gongsun Long was a master of argument in ancient China. One story says he rode to a border gate.'],
@@ -174,7 +174,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘track’ mean in this story?', c: ['run in a race', 'follow by smell', 'write down', 'call loudly'], a: 1 },
-      { q: 'If the bell rings, the door opens. The door did not open. What follows?', c: ['The bell rang.', 'The bell is broken.', 'The bell did not ring.', 'The door never opens.'], a: 2 },
+      { q: 'If the bell rings, the door opens. The door did not open. What follows?', c: ['The bell did not ring.', 'The bell is broken.', 'The bell rang.', 'The door never opens.'], a: 0 },
     ],
     lines: [
       ['해설', 'Athens had a long painted porch. In Greek it was called a stoa, and it gave the Stoics their name.'],
@@ -186,7 +186,7 @@ export default {
       ['청년', 'Oh! It must be one of three. Not the first, not the second. So it is the third!'],
       ['해설', 'An old book says Chrysippus saw the shape of a real argument in what the dog did.'],
       ['제자', 'But what if there was a hidden fourth road?'],
-      ['크리시포스', 'Good. This shape gives a true conclusion only if we have counted every road.'],
+      ['크리시포스', 'Good. We can trust the conclusion only if we have counted every road.'],
       ['해설', 'The Stoics studied how whole sentences connect. They thought five basic shapes needed no proof.'],
       ['크리시포스', 'Here is one. If it is day, there is light. It is day. So?'],
       ['제자', 'There is light.'],
@@ -216,7 +216,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘persuade’ mean?', c: ['make someone believe by giving reasons', 'order someone to be quiet', 'follow someone in secret', 'repeat what someone said'], a: 0 },
-      { q: 'What did the hot iron show?', c: ['There can be smoke without fire.', 'Mist always comes from fire.', 'There can be fire without smoke.', 'A kitchen has no fire.'], a: 2 },
+      { q: 'What did the hot iron show?', c: ['There can be smoke without fire.', 'There can be fire without smoke.', 'Mist always comes from fire.', 'A kitchen has no fire.'], a: 1 },
     ],
     lines: [
       ['해설', 'On a mountain path in ancient India, a teacher and a student are walking with a merchant. The scene is imagined.'],
@@ -257,7 +257,7 @@ export default {
     ],
     quiz: [
       { q: 'What is a ‘postulate’?', c: ['something accepted as a starting point', 'the last line of a proof', 'a tool for drawing circles', 'a claim shown to be false'], a: 0 },
-      { q: 'What happened when mathematicians changed the fifth postulate?', c: ['All the other postulates became false.', 'Triangles could not be drawn anymore.', 'Euclid’s book was written.', 'They got a different geometry without contradiction.'], a: 3 },
+      { q: 'What happened when mathematicians changed the fifth postulate?', c: ['All the other postulates became false.', 'Triangles could not be drawn anymore.', 'They got a different geometry without contradiction.', 'Euclid’s book was written.'], a: 2 },
     ],
     lines: [
       ['해설', 'Welcome to an imaginary interview. Our guest is Euclid, who worked in Alexandria around 300 BC.'],
@@ -278,7 +278,7 @@ export default {
       ['해설', 'He never explained why the circles must meet. In the drawing, it simply looked obvious.'],
       ['기자', 'People also argued about your fifth postulate, the one about parallel lines.'],
       ['해설', 'Many tried to prove it from the other four. In the eighteenth century, Saccheri assumed it was false and looked for a contradiction.'],
-      ['해설', 'In the nineteenth century, Lobachevsky and Bolyai changed it and found another geometry that worked.'],
+      ['해설', 'In the nineteenth century, Lobachevsky and Bolyai changed it and built another geometry. Later it was shown to be free of contradiction.'],
       ['기자', 'So were you wrong?'],
       ['유클리드', 'No. If you accept these postulates, these results follow. Change a stone, and you build a different house.'],
       ['유클리드', 'I put my agreements in the open, so later people could test them. Hidden ones cannot be tested.'],
@@ -295,8 +295,8 @@ export default {
       'What is the strongest objection to something I firmly believe?',
     ],
     quiz: [
-      { q: 'What is an ‘objection’?', c: ['a final decision', 'a reason against an idea', 'a long book', 'a quiet room for study'], a: 1 },
-      { q: 'In Thomas’s order, what comes right after the question?', c: ['his final answer', 'reasons against his own view', 'replies to each objection', 'a list of famous books'], a: 1 },
+      { q: 'What is an ‘objection’?', c: ['a reason against an idea', 'a final decision', 'a long book', 'a quiet room for study'], a: 0 },
+      { q: 'In Thomas’s order, what comes right after the question?', c: ['his final answer', 'replies to each objection', 'reasons against his own view', 'a list of famous books'], a: 2 },
     ],
     lines: [
       ['해설', 'Paris, the thirteenth century. At the university, debate was as important as reading.'],
@@ -336,7 +336,7 @@ export default {
       'How do I check whether my own idea might be wrong?',
     ],
     quiz: [
-      { q: 'What does ‘prejudice’ mean?', c: ['a fact tested many times', 'a spot of light', 'a gift from a teacher', 'an unfair opinion formed too early'], a: 3 },
+      { q: 'What does ‘prejudice’ mean?', c: ['a fact tested many times', 'an unfair opinion formed too early', 'a gift from a teacher', 'a spot of light'], a: 1 },
       { q: 'What happened when one lamp was covered?', c: ['Only its own spot went out.', 'All five spots grew dim.', 'The spots joined into one.', 'A sixth spot appeared.'], a: 0 },
     ],
     lines: [
@@ -378,8 +378,8 @@ export default {
       'Which of today’s questions cannot be settled by scores or rankings alone?',
     ],
     quiz: [
-      { q: 'What is a ‘prime’ number?', c: ['any number that is even', 'any number below zero', 'one divided evenly only by one and itself', 'the largest number in a list'], a: 2 },
-      { q: 'Animal is two, winged is five, and winged animal is ten. Which sentence is true by this method?', c: ['Every winged animal is an animal.', 'Every animal is a winged animal.', 'Every animal has wings.', 'No winged animal is an animal.'], a: 0 },
+      { q: 'What is a ‘prime’ number?', c: ['any number that is even', 'one divided evenly only by one and itself', 'any number below zero', 'the largest number in a list'], a: 1 },
+      { q: 'Animal is two, winged is five, and winged animal is ten. Which sentence is true by this method?', c: ['No winged animal is an animal.', 'Every animal is a winged animal.', 'Every animal has wings.', 'Every winged animal is an animal.'], a: 3 },
     ],
     lines: [
       ['해설', 'Around 1679, Leibniz worked at the court of Hanover. His desk was covered with pages of numbers.'],
@@ -418,7 +418,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘summit’ mean?', c: ['the bottom of a tube', 'a garden wall', 'the top of a mountain', 'a church bell'], a: 2 },
-      { q: 'Suppose the mercury in the garden tube had fallen by the same amount. What would we suspect?', c: ['Mercury may be lighter than water.', 'The weather, not the height, may be the cause.', 'The mountain may not be real.', 'The tube on the mountain was empty.'], a: 1 },
+      { q: 'Suppose the mercury in the garden tube had fallen by the same amount. What would we suspect?', c: ['Mercury may be lighter than water.', 'The mountain may not be real.', 'The weather, not the height, may be the cause.', 'The tube on the mountain was empty.'], a: 2 },
     ],
     lines: [
       ['해설', 'September 19, 1648. In a monastery garden in Clermont, France, Florin Périer sets up two glass tubes.'],
@@ -458,7 +458,7 @@ export default {
       'What do I do when I find a case that does not fit my idea?',
     ],
     quiz: [
-      { q: 'What is an ‘exception’?', c: ['a mark on a map', 'a very common event', 'the first day of an illness', 'a case that does not follow the pattern'], a: 3 },
+      { q: 'What is an ‘exception’?', c: ['a case that does not follow the pattern', 'a very common event', 'the first day of an illness', 'a mark on a map'], a: 0 },
       { q: 'Why did Snow think the brewery workers stayed safe?', c: ['They lived far from the pump.', 'They breathed cleaner air.', 'They had taken medicine early.', 'They did not drink from that pump.'], a: 3 },
     ],
     lines: [
@@ -487,7 +487,7 @@ export default {
       ['해설', 'In homes using water from upstream, the number was 37. Scholars later found weak points, but the method was clear.'],
       ['목사', 'Cases were already falling when the pump handle was removed. That alone proves little.'],
       ['스노', 'Exactly. That is why we need evidence from many places.'],
-      ['해설', 'The dots on the map are famous. But asking why some dots were missing carried the reasoning further.'],
+      ['해설', 'The marks on the map are famous. But asking why some places had no marks carried the reasoning further.'],
     ],
   },
 
@@ -500,8 +500,8 @@ export default {
       'What would I do if the evidence pointed to me as the cause?',
     ],
     quiz: [
-      { q: 'What is a ‘hypothesis’?', c: ['a law that is fully proven', 'a possible explanation to be tested', 'a list of patients', 'a kind of medicine'], a: 1 },
-      { q: 'Why was crowding crossed out as the cause?', c: ['Both wards were always empty.', 'The two wards had different weather.', 'The more crowded ward had fewer deaths.', 'The priest rang his bell there.'], a: 2 },
+      { q: 'What is a ‘hypothesis’?', c: ['a possible explanation to be tested', 'a law that is fully proven', 'a list of patients', 'a kind of medicine'], a: 0 },
+      { q: 'Why was crowding crossed out as the cause?', c: ['Both wards were always empty.', 'The more crowded ward had fewer deaths.', 'The two wards had different weather.', 'The priest rang his bell there.'], a: 1 },
     ],
     lines: [
       ['해설', 'Vienna General Hospital, 1846. Dr. Semmelweis is looking at two numbers, eleven and three.'],
@@ -542,8 +542,8 @@ export default {
       'When I suspect someone, do I know what would change my mind?',
     ],
     quiz: [
-      { q: 'What does ‘disguise’ mean here?', c: ['hide what something really is', 'copy something very exactly', 'throw something away', 'read something aloud'], a: 0 },
-      { q: 'What was the biggest problem with Bertillon’s argument?', c: ['He looked at too few letters.', 'He spoke after the trial was over.', 'Any handwriting at all would lead to guilt.', 'He blamed Esterhazy by mistake.'], a: 2 },
+      { q: 'What does ‘disguise’ mean here?', c: ['read something aloud', 'copy something very exactly', 'throw something away', 'hide what something really is'], a: 3 },
+      { q: 'What was the biggest problem with Bertillon’s argument?', c: ['He looked at too few letters.', 'Any handwriting at all would lead to guilt.', 'He spoke after the trial was over.', 'He blamed Esterhazy by mistake.'], a: 1 },
     ],
     lines: [
       ['해설', 'Paris, July 1906. In a newspaper office, a young reporter runs in with a pile of papers. Both characters are imagined.'],
@@ -583,8 +583,8 @@ export default {
       'If I sort my friends with three circles, which space might be empty?',
     ],
     quiz: [
-      { q: 'What does ‘overlap’ mean?', c: ['cover part of the same space', 'move far apart', 'break into pieces', 'become smaller'], a: 0 },
-      { q: 'All whales are mammals, and all dogs are mammals. What do these two sentences alone tell us?', c: ['All whales are dogs.', 'Every mammal is a whale or a dog.', 'No mammal is a dog.', 'They do not tell us whether whales and dogs overlap.'], a: 3 },
+      { q: 'What does ‘overlap’ mean?', c: ['move far apart', 'cover part of the same space', 'break into pieces', 'become smaller'], a: 1 },
+      { q: 'All whales are mammals, and all dogs are mammals. What do these two sentences alone tell us?', c: ['All whales are dogs.', 'Every mammal is a whale or a dog.', 'They do not tell us whether whales and dogs overlap.', 'No mammal is a dog.'], a: 2 },
     ],
     lines: [
       ['해설', 'Cambridge, England, around 1880. John Venn, a teacher of logic, is drawing circles. The talk is imagined.'],
@@ -625,8 +625,8 @@ export default {
       'Can I think of a sentence that can be heard in two ways?',
     ],
     quiz: [
-      { q: 'What is a ‘contradiction’?', c: ['a very long calculation', 'two claims that cannot both be true', 'a letter from a friend', 'a sign for the word all'], a: 1 },
-      { q: 'One key opens every lock. What surely follows?', c: ['Each lock has a different key.', 'For each lock, there is a key that opens it.', 'Each key opens only one lock.', 'One of the locks cannot be opened.'], a: 1 },
+      { q: 'What is a ‘contradiction’?', c: ['a very long calculation', 'a letter from a friend', 'two claims that cannot both be true', 'a sign for the word all'], a: 2 },
+      { q: 'One key opens every lock. What surely follows?', c: ['Each lock has a different key.', 'One of the locks cannot be opened.', 'Each key opens only one lock.', 'For each lock, there is a key that opens it.'], a: 3 },
     ],
     lines: [
       ['해설', 'In Jena, Germany, a student visits the mathematician Frege with a thin book from 1879. The scene is imagined.'],
@@ -667,7 +667,7 @@ export default {
     ],
     quiz: [
       { q: 'What is a ‘paradox’?', c: ['an old story about a village', 'a punishment for breaking a rule', 'a simple and clear answer', 'a reasonable path that ends in contradiction'], a: 3 },
-      { q: 'How did Hana say the sign could work without trouble?', c: ['Bring a barber from the next village.', 'Let the barber shave twice a day.', 'Write the sign in larger letters.', 'Let everyone grow a beard.'], a: 0 },
+      { q: 'How did Hana say the sign could work without trouble?', c: ['Let the barber shave twice a day.', 'Bring a barber from the next village.', 'Write the sign in larger letters.', 'Let everyone grow a beard.'], a: 1 },
     ],
     lines: [
       ['해설', 'A new barbershop opens in a village, and the village head puts up a big sign. The village is made up, of course.'],
@@ -708,8 +708,8 @@ export default {
       'How is not knowing an answer different from knowing that there is none?',
     ],
     quiz: [
-      { q: 'What does ‘impossible’ mean?', c: ['not yet started', 'done many times', 'not able to be done', 'very easy to forget'], a: 2 },
-      { q: 'How did Hilbert’s tenth problem end?', c: ['It was proved that no such method exists.', 'A method for all equations was found.', 'Everyone forgot about it.', 'Hilbert solved it in Paris.'], a: 0 },
+      { q: 'What does ‘impossible’ mean?', c: ['not able to be done', 'done many times', 'not yet started', 'very easy to forget'], a: 0 },
+      { q: 'How did Hilbert’s tenth problem end?', c: ['Hilbert solved it in Paris.', 'A method for all equations was found.', 'Everyone forgot about it.', 'It was proved that no such method exists.'], a: 3 },
     ],
     lines: [
       ['해설', 'In a cemetery in Göttingen, Germany, a grandfather and two children stand at a gravestone. The family is imagined.'],
@@ -730,7 +730,7 @@ export default {
       ['할아버지', 'And is there a machine-like method to decide whether any sentence can be proved?'],
       ['할아버지', 'The words on this stone come from a speech in Königsberg in September 1930. But the day before, in the same city...'],
       ['해설', 'Kurt Gödel, only twenty-four, spoke quietly at a meeting.'],
-      ['해설', 'If a system for arithmetic has no contradiction, he said, some truths cannot be proved inside it.'],
+      ['해설', 'If a system for arithmetic has clear rules and no contradiction, he said, some truths cannot be proved inside it.'],
       ['손녀', 'Just one day before!'],
       ['해설', 'A few years later, Church and Turing answered the other question. No such deciding method exists.'],
       ['손자', 'So are the words on the stone wrong?'],
@@ -749,8 +749,8 @@ export default {
       'If someone predicted my next action and told me, could I make it wrong?',
     ],
     quiz: [
-      { q: 'What does ‘forever’ mean?', c: ['very quickly', 'only one time', 'without ever ending', 'in the wrong order'], a: 2 },
-      { q: 'What was proved in this story?', c: ['No program ever stops.', 'No Predictor can be right about every program.', 'Computers cannot add numbers.', 'We can never know if any program stops.'], a: 1 },
+      { q: 'What does ‘forever’ mean?', c: ['very quickly', 'without ever ending', 'only one time', 'in the wrong order'], a: 1 },
+      { q: 'What was proved in this story?', c: ['No program ever stops.', 'Computers cannot add numbers.', 'No Predictor can be right about every program.', 'We can never know if any program stops.'], a: 2 },
     ],
     lines: [
       ['해설', 'It is nine at night in the computer club. Seoyun’s program has been running for thirty minutes.'],
@@ -793,7 +793,7 @@ export default {
     ],
     quiz: [
       { q: 'What is a ‘verdict’?', c: ['a list of stolen things', 'a person watching a trial', 'a card for opening doors', 'the decision of a jury'], a: 3 },
-      { q: 'What was wrong with Dohyun’s first argument?', c: ['He never looked at the card record.', 'He copied another juror’s note.', 'He forgot the judge’s name.', 'He turned an if sentence around.'], a: 3 },
+      { q: 'What was wrong with Dohyun’s first argument?', c: ['He never looked at the card record.', 'He turned an if sentence around.', 'He forgot the judge’s name.', 'He copied another juror’s note.'], a: 1 },
     ],
     lines: [
       ['해설', 'On Saturday, citizens hold a practice trial. The case is made up, but the three jurors think hard.'],

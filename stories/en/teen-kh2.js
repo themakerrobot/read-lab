@@ -9,8 +9,8 @@ export default {
       'Where are the names of people who build today’s bridges and towers kept?',
     ],
     quiz: [
-      { q: 'What does ‘overseers’ mean in this story?', c: ['people who sell cloth', 'people who study the sky', 'people in charge of the work', 'people who travel by sea'], a: 2 },
-      { q: 'Why did builders carve the names of towns on the stones?', c: ['To show who had to repair a broken part.', 'To help travelers find an inn.', 'To mark the price of each stone.', 'To honor the king’s family.'], a: 0 },
+      { q: 'What does ‘earthen’ mean in this story?', c: ['painted in gold', 'covered with cloth', 'made of soil', 'built by the sea'], a: 2 },
+      { q: 'Why did builders carve the names of towns on the stones?', c: ['To help travelers find an inn.', 'To show who had to repair a broken part.', 'To mark the price of each stone.', 'To honor the king’s family.'], a: 1 },
     ],
     lines: [
       ['해설', 'In early 1396, a farmer from Gyeongsang Province walked for days to reach Hanyang.'],
@@ -21,7 +21,7 @@ export default {
       ['해설', 'The line of the wall was divided into ninety-seven sections.'],
       ['석수', 'Each section is named after a character in the Thousand Character Classic. The first is Heaven.'],
       ['농부', 'So we are building a wall out of a schoolbook.'],
-      ['석수', 'Each town takes its own sections. We carve the names of towns and overseers on the stones.'],
+      ['석수', 'Each town takes its own sections. We carve the names of sections and towns on the stones.'],
       ['농부', 'Is that to make us proud?'],
       ['석수', 'No. If the wall falls, that town must come back and fix it.'],
       ['해설', 'The winter work lasted forty-nine days. The ground was frozen and the wind was cruel.'],
@@ -50,8 +50,8 @@ export default {
       'How is a country that depends on good leaders different from one that depends on good systems?',
     ],
     quiz: [
-      { q: 'What does ‘exile’ mean?', c: ['a feast for a new king', 'being sent far from home as punishment', 'a school for young officials', 'a journey to sell goods'], a: 1 },
-      { q: 'What did the farmer finally decide was Jeong’s crime?', c: ['stealing money', 'losing a battle', 'begging for a high post', 'speaking honestly without knowing his limits'], a: 3 },
+      { q: 'What does ‘exile’ mean?', c: ['being sent far from home as punishment', 'a feast for a new king', 'a school for young officials', 'a journey to sell goods'], a: 0 },
+      { q: 'What did the farmer finally decide was Jeong’s crime?', c: ['stealing money from the government', 'losing a battle against an enemy', 'begging powerful men for a high post', 'speaking honestly without knowing his limits'], a: 3 },
     ],
     lines: [
       ['해설', 'In 1375, a young official was sent away to Naju, in the far southwest of Goryeo.'],
@@ -93,8 +93,8 @@ export default {
       'What problems can appear when even a good reform is pushed too fast?',
     ],
     quiz: [
-      { q: 'What does ‘drafts’ mean in this story?', c: ['cold winds in a room', 'soldiers called to war', 'first written versions', 'gifts for a teacher'], a: 2 },
-      { q: 'What does the story say about the letters on the leaves?', c: ['The king carved them himself.', 'The tale comes from a later record.', 'Many officials saw them being made.', 'Insects can easily be taught to do it.'], a: 1 },
+      { q: 'What does ‘drafts’ mean in this story?', c: ['first written versions', 'soldiers called to war', 'cold winds in a room', 'gifts for a teacher'], a: 0 },
+      { q: 'What does the story say about the letters on the leaves?', c: ['The king carved them himself.', 'Insects can easily be taught to do it.', 'Many officials saw them being made.', 'The tale comes from a later record.'], a: 3 },
     ],
     lines: [
       ['해설', 'Let us imagine a night in the 1500s. Two court historians are sorting old records.'],
@@ -103,7 +103,7 @@ export default {
       ['해설', 'That year was 1498, during the reign of Yeonsangun.'],
       ['선배', 'The historian Kim Ilson put an essay by his teacher into his drafts of history.'],
       ['신입', 'The essay that mourned a young emperor of ancient China?'],
-      ['선배', 'Yes. Some ministers said it secretly blamed King Sejo for taking the throne from young Danjong.'],
+      ['선배', 'Yes. Some ministers said it secretly blamed King Sejo for taking the throne from his young nephew.'],
       ['해설', 'Kim Ilson and other scholars were killed or sent into exile.'],
       ['신입', 'All that for one essay? Then how can we trust our brushes?'],
       ['선배', 'That is why even the king should not freely read our drafts.'],
@@ -135,8 +135,8 @@ export default {
       'How can a society protect good people from false suspicion?',
     ],
     quiz: [
-      { q: 'What does ‘marshes’ mean?', c: ['wet, soft lands', 'high stone walls', 'busy markets', 'royal gardens'], a: 0 },
-      { q: 'What happened to Kim Deongnyeong?', c: ['He became king.', 'He moved to Japan.', 'He was falsely accused and died in prison.', 'He lived quietly by a river.'], a: 2 },
+      { q: 'What does ‘marshes’ mean?', c: ['busy markets', 'high stone walls', 'wet, soft lands', 'royal gardens'], a: 2 },
+      { q: 'What happened to Kim Deongnyeong?', c: ['He was falsely accused and died in prison.', 'He moved to Japan.', 'He became king.', 'He lived quietly by a river.'], a: 0 },
     ],
     lines: [
       ['해설', 'These letters are imagined, but the battles in them really happened.'],
@@ -175,8 +175,8 @@ export default {
       'What do we miss when we judge a person in history with a single word?',
     ],
     quiz: [
-      { q: 'What does ‘surrounded’ mean?', c: ['given a reward', 'closed in on every side', 'taught a new skill', 'sent home early'], a: 1 },
-      { q: 'What did the Critic blame Gwanghaegun for?', c: ['sending no troops at all', 'giving up the throne', 'burning Yi Minhwan’s diary', 'building palaces in a time of hardship'], a: 3 },
+      { q: 'What does ‘surrounded’ mean?', c: ['closed in on every side', 'given a reward', 'taught a new skill', 'sent home early'], a: 0 },
+      { q: 'What did the Critic blame Gwanghaegun for?', c: ['sending no troops at all', 'giving up the throne', 'building palaces in a time of hardship', 'burning Yi Minhwan’s diary'], a: 2 },
     ],
     lines: [
       ['해설', 'Welcome to an imaginary court of history. Today we look at Gwanghaegun, a king of Joseon.'],
@@ -217,8 +217,8 @@ export default {
       'How does blaming victims still happen in our own time?',
     ],
     quiz: [
-      { q: 'What does ‘ransom’ mean?', c: ['a warm winter coat', 'a letter from the king', 'a song about home', 'money paid to free a captive'], a: 3 },
-      { q: 'What did Han Igyeom ask the court to do?', c: ['stop his son-in-law from leaving his daughter', 'send another army north', 'let his son marry again', 'punish Choe Myeonggil'], a: 0 },
+      { q: 'What does ‘ransom’ mean?', c: ['money paid to free a captive', 'a letter from the king', 'a song about home', 'a warm winter coat'], a: 0 },
+      { q: 'What did Han Igyeom ask the court to do?', c: ['let his son divorce and marry again', 'send another army north to attack the Qing', 'stop his son-in-law from leaving his daughter', 'punish Choe Myeonggil for his letter'], a: 2 },
     ],
     lines: [
       ['해설', 'When the war ended in early 1637, many people of Joseon were taken to Shenyang.'],
@@ -260,7 +260,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘tribute’ mean here?', c: ['local goods given to the state', 'a letter between friends', 'a festival by the sea', 'a school for farmers'], a: 0 },
-      { q: 'Where was the stone monument to Kim Yuk raised?', c: ['in front of the king’s palace', 'on Jeju Island', 'on the way into Chungcheong Province', 'in the city of Beijing'], a: 2 },
+      { q: 'Where was the stone monument to Kim Yuk raised?', c: ['in front of the king’s palace', 'on the way into Chungcheong Province', 'on Jeju Island', 'in the city of Beijing'], a: 1 },
     ],
     lines: [
       ['해설', 'In Joseon, each district had to send its special products to the state as tribute.'],
@@ -342,13 +342,13 @@ export default {
       'How can we make a fair decision when people want different things?',
     ],
     quiz: [
-      { q: 'What does ‘factions’ mean?', c: ['groups that compete for power', 'pieces of cotton cloth', 'songs sung at a palace', 'taxes on fish and salt'], a: 0 },
-      { q: 'Why did the plan to tax noble houses equally fail?', c: ['The king forgot about it.', 'Farmers refused to weave cloth.', 'The nobles strongly opposed it.', 'There was too much fish and salt.'], a: 2 },
+      { q: 'What does ‘factions’ mean?', c: ['taxes on fish and salt', 'pieces of cotton cloth', 'songs sung at a palace', 'groups that compete for power'], a: 3 },
+      { q: 'Why did the plan to tax noble houses equally fail?', c: ['The king forgot about it.', 'The nobles strongly opposed it.', 'Farmers refused to weave cloth.', 'There was too much fish and salt.'], a: 1 },
     ],
     lines: [
       ['해설', 'One morning in 1750, a crowd gathered at Honghwamun, a gate of Changgyeonggung Palace.'],
       ['해설', 'The king himself was coming out to ask the people about taxes.'],
-      ['해설', 'The words of the crowd are imagined, but the meeting really took place.'],
+      ['해설', 'The words are imagined. Two real meetings that summer are joined into one here.'],
       ['농부', 'I never thought I would see even the king’s shadow. What should I say?'],
       ['유생', 'It must be about the army cloth. Men pay it every year instead of serving.'],
       ['영조', 'What troubles you most? Speak and hide nothing.'],
@@ -385,8 +385,8 @@ export default {
       'What can happen when people who face discrimination have no way to speak?',
     ],
     quiz: [
-      { q: 'What does ‘famine’ mean?', c: ['a time of great hunger', 'a strong stone wall', 'a promise between friends', 'a royal examination'], a: 0 },
-      { q: 'How did the government troops break the fortress?', c: ['They flooded it with river water.', 'They waited until the gate was opened.', 'They paid a guard inside.', 'They blew up the wall with gunpowder.'], a: 3 },
+      { q: 'What does ‘famine’ mean?', c: ['a strong stone wall', 'a time of great hunger', 'a promise between friends', 'a royal examination'], a: 1 },
+      { q: 'How did the government troops break the fortress?', c: ['They flooded it with river water.', 'They waited until the gate was opened.', 'They blew up the wall with gunpowder.', 'They paid a guard inside.'], a: 2 },
     ],
     lines: [
       ['해설', 'In 1862, news from the south reached a small house in Pyeongan Province.'],
@@ -429,8 +429,8 @@ export default {
       'How can book knowledge and life experience help each other?',
     ],
     quiz: [
-      { q: 'What does ‘drifted’ mean?', c: ['was carried along by wind and water', 'counted very carefully', 'sold goods at a market', 'climbed to the top'], a: 0 },
-      { q: 'What did Changdae count to compare herring?', c: ['their teeth', 'the bones of the spine', 'their eggs', 'the scales near the tail'], a: 1 },
+      { q: 'What does ‘drifted’ mean?', c: ['counted very carefully', 'was carried along by wind and water', 'sold goods at a market', 'climbed to the top'], a: 1 },
+      { q: 'What did Changdae count to compare herring?', c: ['the bones of the spine', 'their teeth', 'their eggs', 'the scales near the tail'], a: 0 },
     ],
     lines: [
       ['해설', 'This story is imagined through the voice of Changdae, a young man of Heuksando.'],
@@ -449,7 +449,7 @@ export default {
       ['정약전', 'How many?'],
       ['창대', 'Seventy-four in the east, and fifty-three in the west.'],
       ['해설', 'Jeong wrote this down together with Changdae’s name.'],
-      ['해설', 'Later studies found different numbers. Still, counting bones to compare fish was a remarkable idea.'],
+      ['해설', 'Later studies did not support the number seventy-four. Still, counting bones to compare fish was a remarkable idea.'],
       ['창대', 'I also told him about a fish that carries a fishing rod on its head.'],
       ['정약전', 'A fish that goes fishing! Then let us call it the angler.'],
       ['해설', 'Jeong also wrote down the adventure of Mun Sundeuk, a merchant who sold skate.'],
@@ -471,7 +471,7 @@ export default {
       'How does our view change if we call the same event a revolt, a movement, or a revolution?',
     ],
     quiz: [
-      { q: 'What does ‘magistrate’ mean here?', c: ['an official who ruled a district', 'a soldier from abroad', 'a farmer without land', 'a doctor in the city'], a: 0 },
+      { q: 'What does ‘magistrate’ mean here?', c: ['a soldier from abroad', 'an official who ruled a district', 'a farmer without land', 'a doctor in the city'], a: 1 },
       { q: 'What did Jeon say when asked if the Daewongun was behind the uprising?', c: ['He refused to speak.', 'He asked for a new trial.', 'He said it was not so.', 'He blamed the governor.'], a: 2 },
     ],
     lines: [
@@ -491,7 +491,7 @@ export default {
       ['해설', 'The court asked Qing China for soldiers. Then Japan sent soldiers too.'],
       ['해설', 'With foreign armies in the country, the farmers and the government made peace at Jeonju.'],
       ['해설', 'Farmers set up local offices in Jeolla Province and tried to correct old wrongs.'],
-      ['심문관', 'You had gone home. Why did you rise again in autumn?'],
+      ['심문관', 'Why did you rise again in autumn?'],
       ['전봉준', 'I heard that Japanese troops had broken into the palace at night and frightened the king.'],
       ['전봉준', 'I was worried for my country, so I gathered people to demand an answer.'],
       ['해설', 'That winter at Ugeumchi, the farmers lost badly to Japanese and government troops with modern weapons.'],
@@ -501,7 +501,7 @@ export default {
       ['해설', 'Even a Japanese consul questioned him, but he said the responsibility was his own.'],
       ['해설', 'He was executed in April 1895. No one can count all the farmers who died.'],
       ['해설', 'Some call these events a peasant movement. Others call them a revolution or a war.'],
-      ['해설', 'Their call to end class discrimination pointed the same way as the reforms begun that year.'],
+      ['해설', 'It is said that they also called for an end to class discrimination, as did the reforms begun in 1894.'],
       ['해설', 'The record is closed now, but the answers have outlived the questions.'],
     ],
   },
@@ -514,8 +514,8 @@ export default {
       'Is it right to use wrong methods for a good goal?',
     ],
     quiz: [
-      { q: 'What does ‘coup’ mean?', c: ['a dinner for guests', 'a letter from abroad', 'a sudden seizing of power', 'a new post office'], a: 2 },
-      { q: 'What happened on the afternoon of the third day?', c: ['Qing troops entered the palace.', 'The king left for Japan.', 'A new hospital opened.', 'The post office held a party.'], a: 0 },
+      { q: 'What does ‘coup’ mean?', c: ['a dinner for guests', 'a sudden seizing of power', 'a letter from abroad', 'a new post office'], a: 1 },
+      { q: 'What happened on the afternoon of the third day?', c: ['A new hospital opened.', 'The king left for Japan.', 'Qing troops entered the palace.', 'The post office held a party.'], a: 2 },
     ],
     lines: [
       ['해설', 'Day one. On the night of December 4, 1884, a party celebrated the new post office.'],
@@ -535,7 +535,7 @@ export default {
       ['해설', 'Day three. In the morning, the reformers announced their plans for the country.'],
       ['김옥균', 'End the privilege of great families. Give people equal rights. Choose officials by ability.'],
       ['김옥균', 'Put the nation’s money under one office, and stop sending tribute to Qing.'],
-      ['해설', 'Fourteen of these points survive in a journal that Kim wrote later.'],
+      ['해설', 'These plans survive as fourteen points in a journal said to be Kim’s.'],
       ['해설', 'At about three in the afternoon, Qing troops pushed into the palace.'],
       ['해설', 'The Japanese soldiers, who had promised to help, soon withdrew.'],
       ['궁녀', 'Some followed the king, and some climbed the walls. The new papers lay in the yard.'],
@@ -556,8 +556,8 @@ export default {
       'When we bring in new technology, what should we check besides convenience?',
     ],
     quiz: [
-      { q: 'What does ‘drought’ mean?', c: ['a crowded street', 'a long time without rain', 'a bright electric light', 'an unfair contract'], a: 1 },
-      { q: 'Why did angry people burn the streetcar?', c: ['The fare was raised.', 'It was too slow.', 'It had killed a child.', 'It ran only at night.'], a: 2 },
+      { q: 'What does ‘drought’ mean?', c: ['a long time without rain', 'a crowded street', 'a bright electric light', 'an unfair contract'], a: 0 },
+      { q: 'Why did angry people burn the streetcar?', c: ['The fare was raised.', 'It was too slow.', 'It ran only at night.', 'It had killed a child.'], a: 3 },
     ],
     lines: [
       ['해설', 'In May 1899, a streetcar ran through Jongno for the first time. This family is imagined.'],
@@ -598,8 +598,8 @@ export default {
       'What does a weaker nation need so that the world will listen?',
     ],
     quiz: [
-      { q: 'What does ‘envoys’ mean?', c: ['people who own hotels', 'soldiers who guard a gate', 'people sent to speak for a country', 'writers of old stories'], a: 2 },
-      { q: 'What did Yi Wijong do on July 9?', c: ['He gave a speech to journalists.', 'He signed a new treaty.', 'He sailed back to Korea.', 'He met the emperor.'], a: 0 },
+      { q: 'What does ‘envoys’ mean?', c: ['people sent to speak for a country', 'soldiers who guard a gate', 'people who own hotels', 'writers of old stories'], a: 0 },
+      { q: 'What did Yi Wijong do on July 9?', c: ['He met the emperor.', 'He signed a new treaty.', 'He sailed back to Korea.', 'He gave a speech to journalists.'], a: 3 },
     ],
     lines: [
       ['해설', 'It is the summer of 1907 in The Hague. Many nations are holding a peace conference.'],
@@ -641,11 +641,11 @@ export default {
       'How should we remember people who resisted when victory seemed almost impossible?',
     ],
     quiz: [
-      { q: 'What does ‘commoner’ mean?', c: ['a person without noble rank', 'a teacher of art', 'a foreign reporter', 'the captain of a ship'], a: 0 },
+      { q: 'What does ‘commoner’ mean?', c: ['a foreign reporter', 'a teacher of art', 'a person without noble rank', 'the captain of a ship'], a: 2 },
       { q: 'What order did Sin give his men about grain?', c: ['Burn it before the enemy comes.', 'Sell it at the harbor.', 'Send it to Seoul.', 'Never take it without asking.'], a: 3 },
     ],
     lines: [
-      ['해설', 'In a seaside village in North Gyeongsang Province, a commoner’s son grew up. His name was Sin Dolseok.'],
+      ['해설', 'In a seaside district of North Gyeongsang Province, a commoner’s son grew up. His name was Sin Dolseok.'],
       ['해설', 'The messenger boy is imagined, but the battles and dates follow the records.'],
       ['소년', 'Captain, several Japanese boats are tied up on the coast at Uljin.'],
       ['신돌석', 'How many? How many guards? And when does the moon go down?'],
@@ -727,7 +727,7 @@ export default {
       'Which words around you are disappearing today?',
     ],
     quiz: [
-      { q: 'What does ‘evidence’ mean?', c: ['a train ticket', 'something used to prove a claim', 'a word from the countryside', 'a holiday for students'], a: 1 },
+      { q: 'What does ‘evidence’ mean?', c: ['a train ticket', 'a word from the countryside', 'something used to prove a claim', 'a holiday for students'], a: 2 },
       { q: 'What happened to Yi Yunjae and Han Jing?', c: ['They ran the printing house.', 'They found the lost papers.', 'They became judges.', 'They died in prison before the trial ended.'], a: 3 },
     ],
     lines: [
@@ -769,8 +769,8 @@ export default {
       'What can we do when someone cannot smile on a happy day?',
     ],
     quiz: [
-      { q: 'What does ‘surrender’ mean?', c: ['changing a name', 'turning on a radio', 'going back to school', 'giving up in a war'], a: 3 },
-      { q: 'Why did many people crowd near Seodaemun Prison on August 16?', c: ['To listen to a radio.', 'To get food.', 'To see prisoners set free.', 'To meet American soldiers.'], a: 2 },
+      { q: 'What does ‘surrender’ mean?', c: ['changing a name', 'giving up in a war', 'going back to school', 'turning on a radio'], a: 1 },
+      { q: 'Why did many people crowd near Seodaemun Prison on August 16?', c: ['To see prisoners set free.', 'To get food.', 'To listen to a radio.', 'To meet American soldiers.'], a: 0 },
     ],
     lines: [
       ['해설', 'At noon on August 15, 1945, people stood around a radio in front of a shop in Seoul.'],
@@ -813,8 +813,8 @@ export default {
       'What does school mean to children living through war or disaster today?',
     ],
     quiz: [
-      { q: 'What does ‘armistice’ mean?', c: ['an apple box', 'an agreement to stop fighting', 'a thin schoolbook', 'a boat for refugees'], a: 1 },
-      { q: 'What did the girl do when her desk mate fell asleep?', c: ['She told the teacher.', 'She pinched him hard.', 'She wrote notes for both of them.', 'She sold his newspapers.'], a: 2 },
+      { q: 'What does ‘armistice’ mean?', c: ['an apple box', 'a boat for refugees', 'a thin schoolbook', 'an agreement to stop fighting'], a: 3 },
+      { q: 'What did the girl do when her desk mate fell asleep?', c: ['She told the teacher.', 'She pinched him hard.', 'She sold his newspapers.', 'She wrote notes for both of them.'], a: 3 },
     ],
     lines: [
       ['해설', 'It is the spring of 1951 in Busan. On a hillside, a girl writes a diary with a short pencil.'],

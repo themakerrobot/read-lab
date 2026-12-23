@@ -47,7 +47,7 @@ export default {
       'Who helps you when you are afraid?',
     ],
     quiz: [
-      { q: 'What does ‘hut’ mean?', c: ['a big hat', 'a small house', 'a long road', 'a hot soup'], a: 1 },
+      { q: 'What does ‘hut’ mean?', c: ['a big hat', 'a long road', 'a small house', 'a hot soup'], a: 2 },
       { q: 'What did Vasilisa want from Baba Yaga?', c: ['bread', 'a doll', 'a cat', 'fire'], a: 3 },
     ],
     lines: [
@@ -84,8 +84,8 @@ export default {
       'When were you kind to someone?',
     ],
     quiz: [
-      { q: 'What do you do with a ‘comb’?', c: ['fix your hair', 'cut bread', 'open a door', 'drink water'], a: 0 },
-      { q: 'What did the girl give to the cat?', c: ['a ribbon', 'some oil', 'a towel', 'some meat'], a: 3 },
+      { q: 'What do you do with a ‘comb’?', c: ['open a door', 'cut bread', 'fix your hair', 'drink water'], a: 2 },
+      { q: 'What did the girl give to the cat?', c: ['a ribbon', 'some meat', 'a towel', 'some oil'], a: 1 },
     ],
     lines: [
       ['해설', 'In an old Russian story, a cat begins to talk.'],
@@ -121,8 +121,8 @@ export default {
       'What can you do well for your team?',
     ],
     quiz: [
-      { q: '“They were all asleep.” What does ‘asleep’ mean?', c: ['very angry', 'not awake', 'far away', 'very hungry'], a: 1 },
-      { q: 'What was the princess on the first night?', c: ['a ring', 'a bird', 'an acorn', 'a jewel'], a: 2 },
+      { q: '“They were all asleep.” What does ‘asleep’ mean?', c: ['very angry', 'very hungry', 'far away', 'not awake'], a: 3 },
+      { q: 'What was the princess on the first night?', c: ['a ring', 'an acorn', 'a bird', 'a jewel'], a: 1 },
     ],
     lines: [
       ['해설', 'This is an old story from the Czech lands.'],
@@ -159,8 +159,8 @@ export default {
       'Did you ever see a rock that looks like an animal?',
     ],
     quiz: [
-      { q: 'What is a ‘captain’?', c: ['the cook of a house', 'a kind of fish', 'a big mountain', 'the leader of a ship'], a: 3 },
-      { q: 'What did the king throw?', c: ['an arrow', 'a stone', 'his hat', 'his shoe'], a: 2 },
+      { q: 'What is a ‘captain’?', c: ['the cook of a house', 'the leader of a ship', 'a big mountain', 'a kind of fish'], a: 1 },
+      { q: 'What did the king throw?', c: ['his hat', 'a stone', 'an arrow', 'his shoe'], a: 0 },
     ],
     lines: [
       ['해설', 'A ship sailed along the sea in Norway.'],
@@ -195,7 +195,7 @@ export default {
     ],
     quiz: [
       { q: '“She swept the floor with a broom.” What does ‘swept’ mean?', c: ['painted', 'cleaned', 'broke', 'jumped on'], a: 1 },
-      { q: 'What did the family hold at the new door?', c: ['bread and salt', 'milk and honey', 'a sock and shoes', 'flowers and a hat'], a: 0 },
+      { q: 'What did the family hold at the new door?', c: ['a sock and shoes', 'milk and honey', 'bread and salt', 'flowers and a hat'], a: 2 },
     ],
     lines: [
       ['해설', 'In Russia, people told stories about a house spirit.'],
@@ -231,8 +231,8 @@ export default {
       'Did someone ever trick you in a funny way?',
     ],
     quiz: [
-      { q: 'What does ‘promise’ mean?', c: ['to run away fast', 'to look for gold', 'to say you will do it', 'to make small shoes'], a: 2 },
-      { q: 'Why did Tom go home?', c: ['to eat lunch', 'to get a spade', 'to feed his cows', 'to hide the gold'], a: 1 },
+      { q: 'What does ‘promise’ mean?', c: ['to say you will do it', 'to look for gold', 'to run away fast', 'to make small shoes'], a: 0 },
+      { q: 'Why did Tom go home?', c: ['to get a spade', 'to eat lunch', 'to feed his cows', 'to hide the gold'], a: 0 },
     ],
     lines: [
       ['해설', 'Tap, tap, tap! Tom heard a sound in Ireland.'],
@@ -268,8 +268,8 @@ export default {
       'Do you have a funny idea for a hard problem?',
     ],
     quiz: [
-      { q: 'Ellen was a ‘wise’ old woman. What does ‘wise’ mean?', c: ['knowing many things', 'very sleepy', 'very tall', 'always hungry'], a: 0 },
-      { q: 'How old was the fairy?', c: ['twelve years old', 'one year old', 'fifty years old', 'fifteen hundred years old'], a: 3 },
+      { q: 'Ellen was a ‘wise’ old woman. What does ‘wise’ mean?', c: ['always hungry', 'very sleepy', 'very tall', 'knowing many things'], a: 3 },
+      { q: 'How old was the fairy?', c: ['twelve years old', 'one year old', 'fifteen hundred years old', 'fifty years old'], a: 2 },
     ],
     lines: [
       ['해설', 'In old Irish stories, fairies sometimes play tricks with babies.'],
@@ -307,7 +307,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘give up’ mean?', c: ['go up a hill', 'stop trying', 'give a present', 'wake up early'], a: 1 },
-      { q: 'What was under the castle?', c: ['a pot of gold', 'a big tree', 'a pool with two dragons', 'an old king'], a: 2 },
+      { q: 'What was under the castle?', c: ['a pot of gold', 'a big tree', 'an old king', 'a pool with two dragons'], a: 3 },
     ],
     lines: [
       ['해설', 'This is an old story from Wales.'],
@@ -343,8 +343,8 @@ export default {
       'What is something very important to you?',
     ],
     quiz: [
-      { q: 'The farmer ‘hid’ the skin. What does ‘hid’ mean?', c: ['washed it', 'gave it back', 'cut it', 'put it in a secret place'], a: 3 },
-      { q: 'Who found the skin first?', c: ['the youngest girl', 'the oldest boy', 'another seal', 'a fisherman'], a: 0 },
+      { q: 'The farmer ‘hid’ the skin. What does ‘hid’ mean?', c: ['washed it in the sea', 'put it in a secret place', 'cut it into small pieces', 'gave it back to her'], a: 1 },
+      { q: 'Who found the skin first?', c: ['the oldest boy', 'the youngest girl', 'another seal', 'a fisherman'], a: 1 },
     ],
     lines: [
       ['해설', 'This story comes from the Orkney Islands in Scotland.'],
@@ -378,8 +378,8 @@ export default {
       'What does your name mean?',
     ],
     quiz: [
-      { q: 'What does ‘guess’ mean?', c: ['try to find the answer', 'build a wall', 'sing a song', 'run very fast'], a: 0 },
-      { q: 'How did the saint learn the name?', c: ['He read a book.', 'He asked a king.', 'He heard a song.', 'He saw a letter.'], a: 2 },
+      { q: 'What does ‘guess’ mean?', c: ['run very fast', 'build a wall', 'sing a song', 'try to find the answer'], a: 3 },
+      { q: 'How did the saint learn the name?', c: ['He heard a song.', 'He asked a king.', 'He read a book.', 'He saw a letter.'], a: 0 },
     ],
     lines: [
       ['해설', 'We are under a big old church in Lund, Sweden.'],
@@ -416,7 +416,7 @@ export default {
       'Is it hard for you to wait?',
     ],
     quiz: [
-      { q: 'Ivan ‘burned’ the frog skin. What did he do?', c: ['He washed it.', 'He wore it.', 'He sold it.', 'He put it in the fire.'], a: 3 },
+      { q: 'Ivan ‘burned’ the frog skin. What did he do?', c: ['He put it in the fire.', 'He wore it.', 'He sold it.', 'He washed it.'], a: 0 },
       { q: 'What did Vasilisa become when she left?', c: ['a frog', 'a white swan', 'a bear', 'a big fish'], a: 1 },
     ],
     lines: [
@@ -454,8 +454,8 @@ export default {
       'What can you do by yourself now?',
     ],
     quiz: [
-      { q: 'Emelya was very ‘lazy’. What does ‘lazy’ mean?', c: ['very fast and strong', 'kind to fish', 'not wanting to work', 'good at cooking'], a: 2 },
-      { q: 'What did the fish want?', c: ['to go free', 'to eat bread', 'to see the king', 'to ride a stove'], a: 0 },
+      { q: 'Emelya was very ‘lazy’. What does ‘lazy’ mean?', c: ['very fast and strong', 'kind to fish', 'good at cooking', 'not wanting to work'], a: 3 },
+      { q: 'What did the fish want?', c: ['to ride a stove', 'to eat bread', 'to see the king', 'to go free'], a: 3 },
     ],
     lines: [
       ['해설', 'Emelya lived in Russia. He was very lazy.'],
@@ -493,7 +493,7 @@ export default {
     ],
     quiz: [
       { q: 'The pig was ‘full’. What does ‘full’ mean?', c: ['very cold', 'not hungry', 'very small', 'not clean'], a: 1 },
-      { q: 'What did Lady Carcas do when the army left?', c: ['She ate the pig.', 'She closed the gate.', 'She made some bread.', 'She rang the bells.'], a: 3 },
+      { q: 'What did Lady Carcas do when the army left?', c: ['She ate the pig.', 'She closed the gate.', 'She rang the bells.', 'She made some bread.'], a: 2 },
     ],
     lines: [
       ['해설', 'This is an old legend from the south of France.'],
@@ -529,8 +529,8 @@ export default {
       'When did you solve a problem with friends?',
     ],
     quiz: [
-      { q: 'What does ‘cross’ a river mean?', c: ['drink from it', 'swim in circles', 'go to the other side', 'look at it'], a: 2 },
-      { q: 'What did the devil want to break the bridge with?', c: ['a goat', 'a big rock', 'a long rope', 'strong water'], a: 1 },
+      { q: 'What does ‘cross’ a river mean?', c: ['drink from it', 'go to the other side', 'swim in circles', 'look at it'], a: 1 },
+      { q: 'What did the devil want to break the bridge with?', c: ['a goat', 'a long rope', 'a big rock', 'strong water'], a: 2 },
     ],
     lines: [
       ['해설', 'In Switzerland, a wild river ran between high rocks.'],
@@ -566,7 +566,7 @@ export default {
       'What do you wish for your family?',
     ],
     quiz: [
-      { q: 'Wunzh ‘took care of’ the ground. What does that mean?', c: ['ran away from it', 'forgot it', 'jumped over it', 'looked after it'], a: 3 },
+      { q: 'Wunzh ‘took care of’ the ground. What does that mean?', c: ['looked after it', 'forgot it', 'jumped over it', 'ran away from it'], a: 0 },
       { q: 'What did Wunzh want?', c: ['food for his people', 'a new green coat', 'a big house', 'a strong horse'], a: 0 },
     ],
     lines: [
@@ -603,8 +603,8 @@ export default {
       'How can you help a river near you?',
     ],
     quiz: [
-      { q: 'What does ‘giant’ mean?', c: ['very big', 'very old', 'very cold', 'very quiet'], a: 0 },
-      { q: 'What did the snake’s old skin become?', c: ['clouds', 'fish', 'trees', 'sand'], a: 2 },
+      { q: 'What does ‘giant’ mean?', c: ['very cold', 'very old', 'very big', 'very quiet'], a: 2 },
+      { q: 'What did the snake’s old skin become?', c: ['clouds', 'fish', 'sand', 'trees'], a: 3 },
     ],
     lines: [
       ['해설', 'The Noongar people live in the southwest of Australia.'],
@@ -639,7 +639,7 @@ export default {
       'What would you do with a longer day?',
     ],
     quiz: [
-      { q: 'What is a ‘rope’?', c: ['a deep hole', 'a thick, strong string', 'a hot stone', 'a small boat'], a: 1 },
+      { q: 'What is a ‘rope’?', c: ['a thick, strong string', 'a deep hole in the ground', 'a hot stone from a fire', 'a small boat for the sea'], a: 0 },
       { q: 'What did the Sun do in the end?', c: ['It ran faster.', 'It went to sleep.', 'It fell into the sea.', 'It walked slowly.'], a: 3 },
     ],
     lines: [
@@ -662,7 +662,7 @@ export default {
       ['해설', 'Māui opened the ropes. The Sun walked slowly.'],
       ['어머니', 'It is warm! My clothes are dry now.'],
       ['해설', 'People had time to fish, work, and play.'],
-      ['해설', 'In Hawaii, people tell a story like this, too.'],
+      ['해설', 'The wet clothes come from a Māui story told in Hawaii.'],
       ['맏형', 'I am sorry I laughed. You did it, Māui!'],
       ['해설', 'Work together, and you can do big things.'],
     ],
@@ -676,8 +676,8 @@ export default {
       'Did a stranger ever help you?',
     ],
     quiz: [
-      { q: '“He climbed down.” What does ‘down’ mean here?', c: ['to a high place', 'to a hot place', 'to a low place', 'to a dark place'], a: 2 },
-      { q: 'What did the boy bring home?', c: ['cooked meat', 'a baby bird', 'a big stone', 'a jaguar'], a: 0 },
+      { q: '“He climbed down.” What does ‘down’ mean here?', c: ['to a low place', 'to a hot place', 'to a high place', 'to a dark place'], a: 0 },
+      { q: 'What did the boy bring home?', c: ['a big stone', 'a baby bird', 'cooked meat', 'a jaguar'], a: 2 },
     ],
     lines: [
       ['해설', 'The Kayapo people of Brazil tell this story.'],
@@ -714,8 +714,8 @@ export default {
       'What small good thing can you do today?',
     ],
     quiz: [
-      { q: '“She took one drop of water.” How much is a ‘drop’?', c: ['a big bowl', 'a full river', 'a heavy bag', 'a very little bit'], a: 3 },
-      { q: 'What did the big animals do?', c: ['They carried water.', 'They just watched.', 'They went to sleep.', 'They ate the fruit.'], a: 1 },
+      { q: '“She took one drop of water.” How much is a ‘drop’?', c: ['a big bowl', 'a full river', 'a very little bit', 'a heavy bag'], a: 2 },
+      { q: 'What did the big animals do?', c: ['They carried water.', 'They ate the fruit.', 'They went to sleep.', 'They just watched.'], a: 3 },
     ],
     lines: [
       ['해설', 'A hummingbird is a very small bird.'],
@@ -738,7 +738,7 @@ export default {
       ['벌새', 'I am doing what I can.'],
       ['해설', 'All the animals were quiet.'],
       ['해설', 'The little bird flew up again with one more drop.'],
-      ['해설', 'The old story stops here. What will happen next?'],
+      ['해설', 'The story stops here. What will happen next?'],
       ['해설', 'We can all bring one small drop.'],
     ],
   },

@@ -10,8 +10,8 @@ export default {
       'Did you ever find a lost thing by thinking?',
     ],
     quiz: [
-      { q: 'Only ‘crumbs’ were on the plate. What are crumbs?', c: ['big cups', 'new cookies', 'very small pieces', 'cold drinks'], a: 2 },
-      { q: 'What if Squirrel and Turtle were at the river? Who took the cookies?', c: ['Cat', 'Rabbit', 'Turtle', 'Squirrel'], a: 0 },
+      { q: 'Only ‘crumbs’ were on the plate. What are crumbs?', c: ['very small pieces', 'new cookies', 'big cups', 'cold drinks'], a: 0 },
+      { q: 'What if Squirrel and Turtle were at the river? Who took the cookies?', c: ['Rabbit', 'Cat', 'Turtle', 'Squirrel'], a: 1 },
     ],
     lines: [
       ['해설', 'Granny Owl baked cookies in her tree house.'],
@@ -47,8 +47,8 @@ export default {
       'Did you ever say sorry for a mistake?',
     ],
     quiz: [
-      { q: 'Raccoon was ‘scared’. What does ‘scared’ mean?', c: ['hungry', 'afraid', 'sleepy', 'proud'], a: 1 },
-      { q: 'Who said the one true thing?', c: ['Fox', 'Raccoon', 'Teacher Bear', 'Rabbit'], a: 3 },
+      { q: 'Raccoon was ‘scared’. What does ‘scared’ mean?', c: ['afraid', 'hungry', 'sleepy', 'proud'], a: 0 },
+      { q: 'Who said the one true thing?', c: ['Fox', 'Raccoon', 'Rabbit', 'Teacher Bear'], a: 2 },
     ],
     lines: [
       ['해설', 'Crash! A window broke at the animal school.'],
@@ -84,8 +84,8 @@ export default {
       'Did you ever hear words that did not make sense?',
     ],
     quiz: [
-      { q: '“They always tell lies.” What does ‘lies’ mean?', c: ['funny songs', 'old stories', 'loud words', 'words that are not true'], a: 3 },
-      { q: 'What can a truth teller never say?', c: ['I tell the truth.', 'I am a liar.', 'My friend is a liar.', 'The well is on the left.'], a: 1 },
+      { q: '“They always tell lies.” What does ‘lies’ mean?', c: ['words that are not true', 'stories that are very old', 'words that are very loud', 'songs that are funny'], a: 0 },
+      { q: 'What can a truth teller never say?', c: ['I tell the truth.', 'The well is on the left.', 'My friend is a liar.', 'I am a liar.'], a: 3 },
     ],
     lines: [
       ['해설', 'A ship stopped at a strange island.'],
@@ -123,7 +123,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘label’ mean in this story?', c: ['a small paper with a name', 'a round red button', 'a box with no top', 'a long thread'], a: 0 },
-      { q: 'What if Juni took a blue button? What is in the “Red” box?', c: ['only red buttons', 'only blue buttons', 'mixed buttons', 'no buttons'], a: 2 },
+      { q: 'What if the button from “Mixed” was blue? What is in the “Red” box?', c: ['only red buttons', 'only blue buttons', 'mixed buttons', 'no buttons'], a: 2 },
     ],
     lines: [
       ['해설', 'Juni’s grandma had three closed boxes of buttons.'],
@@ -159,7 +159,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘cross’ the river mean?', c: ['swim under it', 'go to the other side', 'drink the water', 'look at it'], a: 1 },
-      { q: 'Why did the farmer bring Chick back?', c: ['Chick was hungry.', 'The boat was too light.', 'The seeds were wet.', 'Cat and Chick cannot stay alone.'], a: 3 },
+      { q: 'Why did the farmer bring Chick back?', c: ['Chick was hungry.', 'Cat and Chick cannot stay alone.', 'The seeds were wet.', 'The boat was too light.'], a: 1 },
     ],
     lines: [
       ['해설', 'A farmer had a cat, a chick, and a bag of seeds.'],
@@ -195,8 +195,8 @@ export default {
       'Did you ever learn something by listening well?',
     ],
     quiz: [
-      { q: 'The magician ‘hid’ the last hat. What does ‘hid’ mean?', c: ['washed it', 'sold it', 'put it out of sight', 'wore it'], a: 2 },
-      { q: 'What if Byeol said, “I know my color”? What color is San’s hat?', c: ['yellow', 'green', 'red', 'blue'], a: 0 },
+      { q: 'The magician ‘hid’ the last hat. What does ‘hid’ mean?', c: ['put it out of sight', 'sold it to a friend', 'washed it with water', 'wore it all day'], a: 0 },
+      { q: 'What if Byeol said, “I know my color”? What color is San’s hat?', c: ['red', 'green', 'yellow', 'blue'], a: 2 },
     ],
     lines: [
       ['해설', 'A magician called two children, Byeol and San.'],
@@ -232,8 +232,8 @@ export default {
       'What things look the same but are different?',
     ],
     quiz: [
-      { q: 'The bead is ‘light’ here. What does ‘light’ mean?', c: ['very bright', 'not heavy', 'very big', 'not round'], a: 1 },
-      { q: 'Three beads and three beads are the same. Where is the light bead?', c: ['on the left side', 'on the right side', 'in the king’s hand', 'in the group not on the scale'], a: 3 },
+      { q: 'The bead is ‘light’ here. What does ‘light’ mean?', c: ['very bright', 'very big', 'not heavy', 'not round'], a: 2 },
+      { q: 'Three beads on each side, and the scale stays still. Where is the light bead?', c: ['in the group not on the scale', 'on the right side', 'in the king’s hand', 'on the left side'], a: 0 },
     ],
     lines: [
       ['해설', 'A king had nine beads. They looked the same.'],
@@ -269,7 +269,7 @@ export default {
       'Did you ever see footprints in snow or sand?',
     ],
     quiz: [
-      { q: 'Ducks have skin ‘between’ their toes. Where is the skin?', c: ['in the middle of two toes', 'under the wings', 'on top of the head', 'far from the feet'], a: 0 },
+      { q: 'Ducks have skin ‘between’ their toes. Where is the skin?', c: ['on top of the head', 'under the wings', 'in the middle of two toes', 'far from the feet'], a: 2 },
       { q: 'The prints are round but have no claw marks. Who is it?', c: ['Duck', 'Dog', 'Cat', 'Deer'], a: 2 },
     ],
     lines: [
@@ -306,8 +306,8 @@ export default {
       'Where do you like to sit with your friends?',
     ],
     quiz: [
-      { q: 'The chairs were ‘in a row’. What does ‘in a row’ mean?', c: ['in a circle', 'on a table', 'under a tree', 'in a line'], a: 3 },
-      { q: 'Who sat on the two sides of Fox?', c: ['Bear and Duck', 'Bear and Rabbit', 'Rabbit and Duck', 'Bear and Squirrel'], a: 1 },
+      { q: 'The chairs were ‘in a row’. What does ‘in a row’ mean?', c: ['in a circle', 'in a line', 'under a tree', 'on a table'], a: 1 },
+      { q: 'Who sat on the two sides of Fox?', c: ['Bear and Rabbit', 'Bear and Duck', 'Rabbit and Duck', 'Bear and Squirrel'], a: 0 },
     ],
     lines: [
       ['해설', 'Four friends went to a concert in the forest.'],
@@ -342,8 +342,8 @@ export default {
       'How do you share the last piece of food?',
     ],
     quiz: [
-      { q: 'What does ‘the fewest’ mean?', c: ['the smallest number', 'the biggest number', 'the best taste', 'the first turn'], a: 0 },
-      { q: 'Sandeul eats the last piece, too. How many pieces is that?', c: ['one', 'two', 'three', 'four'], a: 2 },
+      { q: 'What does ‘the fewest’ mean?', c: ['the first turn', 'the biggest number', 'the best taste', 'the smallest number'], a: 3 },
+      { q: 'Sandeul eats the last piece, too. How many pieces did Sandeul eat in all?', c: ['one', 'two', 'four', 'three'], a: 3 },
     ],
     lines: [
       ['해설', 'There was one rice cake left on the plate.'],
@@ -379,17 +379,18 @@ export default {
       'Did a good question ever help you?',
     ],
     quiz: [
-      { q: 'Lion and Tiger ‘guard’ the doors. What does ‘guard’ mean?', c: ['paint', 'break', 'sell', 'watch and keep'], a: 3 },
-      { q: 'What if Lion said, “Tiger will say the blue door”? Which door goes home?', c: ['the red door', 'the blue door', 'both doors', 'no door'], a: 0 },
+      { q: 'Lion and Tiger ‘guard’ the doors. What does ‘guard’ mean?', c: ['paint and clean', 'watch and keep', 'buy and sell', 'break and burn'], a: 1 },
+      { q: 'What if Lion said, “Tiger will say the blue door”? Which door goes home?', c: ['no door', 'the blue door', 'both doors', 'the red door'], a: 3 },
     ],
     lines: [
       ['해설', 'In a dream, Dani was in a castle.'],
       ['해설', 'She saw a red door and a blue door.'],
-      ['사자', 'We guard the doors. Only one door goes home.'],
-      ['호랑이', 'We both know the right door.'],
-      ['사자', 'One of us always tells the truth. One always lies.'],
-      ['단이', 'Who tells the truth?'],
-      ['호랑이', 'That is a secret! Ask one of us one question.'],
+      ['해설', 'Lion and Tiger were there to guard the doors.'],
+      ['단이', 'Here is a sign. It says only one door goes home.'],
+      ['단이', 'Lion and Tiger both know the right door.'],
+      ['단이', 'One of them always tells the truth. One always lies.'],
+      ['단이', 'But who? And I can ask only one of them, one time.'],
+      ['호랑이', 'Roar! What will you ask?'],
       ['해설', 'Dani thought for a long time.'],
       ['단이', 'Lion, what if I ask Tiger for the door home?'],
       ['단이', 'Which door will Tiger say?'],
@@ -401,7 +402,7 @@ export default {
       ['단이', 'Then Lion changed Tiger’s answer. Red is wrong again!'],
       ['단이', 'So the blue door goes home!'],
       ['해설', 'Dani opened the blue door.'],
-      ['호랑이', 'You did it, and you still don’t know the liar!'],
+      ['해설', 'She never found the liar, but she found the way!'],
       ['해설', 'Dani woke up in her own bed.'],
       ['해설', 'One good question can open a door.'],
     ],
@@ -416,8 +417,8 @@ export default {
       'Did you ever find a new way to do something?',
     ],
     quiz: [
-      { q: 'What does ‘pour’ water mean?', c: ['make it cold', 'let it run out of a bottle', 'look for it', 'drink it fast'], a: 1 },
-      { q: 'You fill the small bottle from the full big one. What stays in the big bottle?', c: ['three cups', 'two cups', 'one cup', 'no water'], a: 2 },
+      { q: 'What does ‘pour’ water mean?', c: ['make it cold in the ice', 'let it run out of a bottle', 'look for it under the ground', 'drink it fast from a cup'], a: 1 },
+      { q: 'Fill the empty small bottle from the full big one. What stays in the big bottle?', c: ['three cups', 'one cup', 'two cups', 'no water'], a: 1 },
     ],
     lines: [
       ['해설', 'A little sprout grew in Grandma’s garden.'],
@@ -453,7 +454,7 @@ export default {
     ],
     quiz: [
       { q: 'Grandpa took a ‘nap’. What is a nap?', c: ['a short sleep', 'a long walk', 'a big lunch', 'a warm bath'], a: 0 },
-      { q: 'Keep clues one and two, but there is no school. What day is it?', c: ['Tuesday', 'Wednesday', 'Sunday', 'Saturday'], a: 3 },
+      { q: 'Keep clues one and two, but there is no school. What day is it?', c: ['Tuesday', 'Saturday', 'Sunday', 'Wednesday'], a: 1 },
     ],
     lines: [
       ['해설', 'Grandpa took a nap in his chair.'],
@@ -488,8 +489,8 @@ export default {
       'Did you ever do a kind thing in secret?',
     ],
     quiz: [
-      { q: 'What does ‘secret’ mean?', c: ['very loud', 'other people do not know it', 'very old', 'everyone can see it'], a: 1 },
-      { q: 'What if the note said, “No glasses, blue shirt”? Who wrote it?', c: ['Eunwoo', 'Seohyun', 'Chaewon', 'Jimin'], a: 3 },
+      { q: 'What does ‘secret’ mean?', c: ['very loud', 'everyone can see it', 'very old', 'other people do not know it'], a: 3 },
+      { q: 'What if the note said, “No glasses, blue shirt”? Who wrote it?', c: ['Jimin', 'Seohyun', 'Chaewon', 'Eunwoo'], a: 0 },
     ],
     lines: [
       ['해설', 'The teacher looked at the flower in the classroom.'],
@@ -524,8 +525,8 @@ export default {
       'What are you proud of?',
     ],
     quiz: [
-      { q: 'What does ‘tallest’ mean?', c: ['most sweet', 'most old', 'most high from foot to top', 'most near the river'], a: 2 },
-      { q: 'Which tree is the third tallest?', c: ['Persimmon Tree', 'Pine Tree', 'Ginkgo Tree', 'Jujube Tree'], a: 0 },
+      { q: 'What does ‘tallest’ mean?', c: ['the sweetest', 'the oldest', 'the highest from foot to top', 'the nearest to the river'], a: 2 },
+      { q: 'Which tree is the third tallest?', c: ['Ginkgo Tree', 'Pine Tree', 'Persimmon Tree', 'Jujube Tree'], a: 2 },
     ],
     lines: [
       ['해설', 'One day, Magpie flew to a small village.'],
@@ -562,7 +563,7 @@ export default {
     ],
     quiz: [
       { q: 'Turtle was not ‘last’. What does ‘last’ mean?', c: ['before everyone', 'in the middle', 'very tired', 'after everyone'], a: 3 },
-      { q: 'How many animals finished before Turtle?', c: ['none', 'one', 'two', 'three'], a: 2 },
+      { q: 'How many animals finished before Turtle?', c: ['none', 'one', 'three', 'two'], a: 3 },
     ],
     lines: [
       ['해설', 'Mole writes for the forest newspaper.'],
@@ -597,8 +598,8 @@ export default {
       'What would you keep in your own box?',
     ],
     quiz: [
-      { q: 'The room was ‘dusty’. What does ‘dusty’ mean?', c: ['very bright', 'covered with fine dirt', 'full of water', 'warm and new'], a: 1 },
-      { q: 'What if the middle is smallest, and the first is bigger than the last?', c: ['three, one, two', 'one, two, three', 'two, one, three', 'three, two, one'], a: 0 },
+      { q: 'The room was ‘dusty’. What does ‘dusty’ mean?', c: ['covered with fine dirt', 'very bright', 'full of water', 'warm and new'], a: 0 },
+      { q: 'What if the middle is smallest, and the first is bigger than the last?', c: ['three, two, one', 'one, two, three', 'two, one, three', 'three, one, two'], a: 3 },
     ],
     lines: [
       ['해설', 'Haesol and her brother were in a dusty room.'],
@@ -633,8 +634,8 @@ export default {
       'What gift do you remember the most?',
     ],
     quiz: [
-      { q: 'What do you do with a ‘kite’?', c: ['play a song on it', 'eat it', 'fly it in the wind', 'wear it'], a: 2 },
-      { q: 'What if clue three said, “Danbi’s gift is not the top”? What is Danbi’s gift?', c: ['the kite', 'the flute', 'the top', 'the letter'], a: 0 },
+      { q: 'What do you do with a ‘kite’?', c: ['play a song on it', 'fly it in the wind', 'eat it', 'wear it'], a: 1 },
+      { q: 'What if clue three said, “Danbi’s gift is not the top”? What is Danbi’s gift?', c: ['the letter', 'the flute', 'the top', 'the kite'], a: 3 },
     ],
     lines: [
       ['해설', 'The mail carrier had three gifts in a wet bag.'],
@@ -669,8 +670,8 @@ export default {
       'Do you have a secret sign with a friend?',
     ],
     quiz: [
-      { q: 'What is a ‘code’ in this story?', c: ['a warm snack', 'a tall tree', 'a night song', 'a secret way to write'], a: 3 },
-      { q: 'Use the same rule. What does “sun, flower” mean?', c: ['star, moon', 'moon, sun', 'flower, star', 'moon, flower'], a: 1 },
+      { q: 'What is a ‘code’ in this story?', c: ['a warm snack', 'a secret way to write', 'a night song', 'a tall tree'], a: 1 },
+      { q: 'Use the same rule. What does “sun, flower” mean?', c: ['star, moon', 'flower, star', 'moon, sun', 'moon, flower'], a: 2 },
     ],
     lines: [
       ['해설', 'Three friends met in a tree house at night.'],
@@ -705,8 +706,8 @@ export default {
       'Do you ever take away wrong answers first?',
     ],
     quiz: [
-      { q: 'Aunt will ‘pick’ one card. What does ‘pick’ mean?', c: ['choose', 'lose', 'draw', 'wash'], a: 0 },
-      { q: '“I am a bird, but I cannot fly.” Which animal is it?', c: ['the sparrow', 'the bat', 'the penguin', 'the rabbit'], a: 2 },
+      { q: 'Aunt will ‘pick’ one card. What does ‘pick’ mean?', c: ['draw', 'lose', 'choose', 'wash'], a: 2 },
+      { q: '“I am a bird, but I cannot fly.” Which animal is it?', c: ['the sparrow', 'the bat', 'the rabbit', 'the penguin'], a: 3 },
     ],
     lines: [
       ['해설', 'Gaon and Raon were on a long train ride.'],

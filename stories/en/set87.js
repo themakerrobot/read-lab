@@ -11,7 +11,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘north’ mean here?', c: ['a kind of soup', 'a direction', 'a kind of rice', 'a holiday'], a: 1 },
-      { q: 'What did Minho put into his soup?', c: ['an oyster', 'a chicken', 'a dumpling', 'an apple'], a: 2 },
+      { q: 'What did Minho put into his soup?', c: ['a dumpling', 'a chicken', 'an oyster', 'an apple'], a: 0 },
     ],
     lines: [
       ['해설', 'It was the night before Seollal, the Lunar New Year.'],
@@ -48,7 +48,7 @@ export default {
     ],
     quiz: [
       { q: 'Buni bit a nut. The shell was ‘hard’. What does ‘hard’ mean?', c: ['not soft', 'not old', 'not big', 'not sweet'], a: 0 },
-      { q: 'What did Buni draw on her paper?', c: ['a big moon', 'a rice bowl', 'a bamboo tree', 'her family’s smiling faces'], a: 3 },
+      { q: 'What did Buni draw on her paper?', c: ['a big moon over a hill', 'a rice bowl with nuts', 'her smiling family', 'a bamboo tree on fire'], a: 2 },
     ],
     lines: [
       ['해설', 'It was the first full moon day of the year.'],
@@ -85,7 +85,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘afraid’ mean?', c: ['tired', 'hungry', 'scared', 'happy'], a: 2 },
-      { q: 'Who rode the swing with Suni?', c: ['her mom', 'her big sister', 'the fan seller', 'her grandma'], a: 1 },
+      { q: 'Who rode the swing with Suni?', c: ['her big sister', 'her mom', 'the fan seller', 'her grandma'], a: 0 },
     ],
     lines: [
       ['해설', 'Dano is the fifth day of the fifth lunar month.'],
@@ -121,7 +121,7 @@ export default {
     ],
     quiz: [
       { q: '“They are clear.” What does ‘clear’ mean?', c: ['You can see through it.', 'It is very sweet.', 'It is very cold.', 'You can hear it.'], a: 0 },
-      { q: 'Why were Uncle’s rice cakes green?', c: ['He used green peas.', 'He used pine needles.', 'He used paint.', 'He used ramie leaves.'], a: 3 },
+      { q: 'Why were Uncle’s rice cakes green?', c: ['He used green peas.', 'He used ramie leaves.', 'He used paint.', 'He used pine needles.'], a: 1 },
     ],
     lines: [
       ['해설', 'It was the day before Chuseok. The family sat together.'],
@@ -158,7 +158,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘share’ mean?', c: ['hide something', 'break something', 'sell something', 'give some to others'], a: 3 },
-      { q: 'How many rice balls did Dari want?', c: ['five', 'six', 'seven', 'eight'], a: 2 },
+      { q: 'How many rice balls did Dari want?', c: ['five', 'six', 'eight', 'seven'], a: 3 },
     ],
     lines: [
       ['해설', 'White rice balls sat on a tray.'],
@@ -195,7 +195,7 @@ export default {
     ],
     quiz: [
       { q: 'What is a ‘neighbor’?', c: ['a person who sells fish', 'a person who lives near you', 'a kind of cabbage', 'a big jar'], a: 1 },
-      { q: 'Where did people keep kimchi jars long ago?', c: ['on the roof', 'in the river', 'under the ground', 'in a tree'], a: 2 },
+      { q: 'Where did people keep kimchi jars long ago?', c: ['on the roof', 'in the river', 'in a tree', 'under the ground'], a: 3 },
     ],
     lines: [
       ['해설', 'Yuna wrote a letter to her friend far away.'],
@@ -231,8 +231,8 @@ export default {
       'What thing helps you every day?',
     ],
     quiz: [
-      { q: 'What does ‘rest’ mean?', c: ['stop working for a while', 'run very fast', 'cook some rice', 'climb a mountain'], a: 0 },
-      { q: 'What did the king give to people?', c: ['cold rice', 'a small tree', 'spring flowers', 'new fire'], a: 3 },
+      { q: 'What does ‘rest’ mean?', c: ['run very fast', 'stop working for a while', 'cook some rice', 'climb a mountain'], a: 1 },
+      { q: 'What did the king give to people?', c: ['cold rice', 'a small tree', 'new fire', 'spring flowers'], a: 2 },
     ],
     lines: [
       ['해설', 'Little Fire lived in the kitchen of Dori’s house.'],
@@ -267,8 +267,8 @@ export default {
       'What do you want to do better?',
     ],
     quiz: [
-      { q: 'What does ‘once a year’ mean?', c: ['every day', 'every week', 'one time in twelve months', 'two times in a month'], a: 2 },
-      { q: 'Who made the mark on the tray?', c: ['Baby Magpie', 'the scholar', 'Dad Magpie', 'Ogi’s mother'], a: 0 },
+      { q: 'What does ‘once a year’ mean?', c: ['every day', 'one time in twelve months', 'every week', 'two times in a month'], a: 1 },
+      { q: 'Who made the mark on the tray?', c: ['the scholar', 'Baby Magpie', 'Dad Magpie', 'Ogi’s mother'], a: 1 },
     ],
     lines: [
       ['해설', 'It was the seventh day of the seventh lunar month.'],
@@ -303,8 +303,8 @@ export default {
       'What food do you want to take on a picnic?',
     ],
     quiz: [
-      { q: 'What does ‘poison’ do?', c: ['It makes food sweet.', 'It makes flowers grow.', 'It keeps you warm.', 'It makes you sick.'], a: 3 },
-      { q: 'What did Yeoni put on the white dough?', c: ['green leaves', 'pink petals', 'red beans', 'small nuts'], a: 1 },
+      { q: 'What does ‘poison’ do?', c: ['It makes you sick.', 'It makes flowers grow.', 'It keeps you warm.', 'It makes food sweet.'], a: 0 },
+      { q: 'What did Yeoni put on the white dough?', c: ['green leaves', 'red beans', 'pink petals', 'small nuts'], a: 2 },
     ],
     lines: [
       ['해설', 'It was the third day of the third lunar month.'],
@@ -339,8 +339,8 @@ export default {
       'What do you do on very hot days?',
     ],
     quiz: [
-      { q: 'What does ‘root’ mean?', c: ['a part of a plant in the ground', 'a part of a chicken', 'a big bowl', 'a hot day'], a: 0 },
-      { q: 'What did Grandpa eat in the valley long ago?', c: ['ice cream', 'chicken', 'watermelon', 'noodles'], a: 2 },
+      { q: 'What does ‘root’ mean?', c: ['a hot day', 'a part of a chicken', 'a big bowl', 'a part of a plant in the ground'], a: 3 },
+      { q: 'What did Grandpa eat in the valley long ago?', c: ['ice cream', 'chicken', 'noodles', 'watermelon'], a: 3 },
     ],
     lines: [
       ['해설', 'It was a very hot day at school.'],
@@ -375,8 +375,8 @@ export default {
       'What did you learn after a lot of practice?',
     ],
     quiz: [
-      { q: 'What does ‘mirror’ mean?', c: ['a long ribbon', 'a yellow jacket', 'a glass that shows your face', 'a pair of shoes'], a: 2 },
-      { q: 'How many loops does a hanbok ribbon need?', c: ['one', 'two', 'three', 'four'], a: 0 },
+      { q: 'What does ‘mirror’ mean?', c: ['a ribbon to tie your hair', 'a jacket for a cold day', 'a glass that shows your face', 'a pair of shoes for a party'], a: 2 },
+      { q: 'How many loops does a hanbok ribbon need?', c: ['four', 'two', 'three', 'one'], a: 3 },
     ],
     lines: [
       ['해설', 'It was a holiday morning. Yerin stood at the mirror.'],
@@ -412,8 +412,8 @@ export default {
       'Where is the warmest place in your home?',
     ],
     quiz: [
-      { q: 'What is a ‘chimney’ for?', c: ['Rice cooks in it.', 'People sleep in it.', 'Water comes in through it.', 'Smoke goes out through it.'], a: 3 },
-      { q: 'What did Grandpa put under the blanket?', c: ['a stone', 'a bowl of rice', 'some wood', 'his shoes'], a: 1 },
+      { q: 'What is a ‘chimney’ for?', c: ['Rice cooks in it.', 'People sleep in it.', 'Smoke goes out through it.', 'Water comes in through it.'], a: 2 },
+      { q: 'What did Grandpa put under the blanket?', c: ['a stone', 'his shoes', 'some wood', 'a bowl of rice'], a: 3 },
     ],
     lines: [
       ['해설', 'It was a snowy evening. Grandpa made a fire.'],
@@ -450,7 +450,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘lid’ mean?', c: ['the top cover of a jar', 'a block of beans', 'a sunny yard', 'a paper sock'], a: 0 },
-      { q: 'What did Grandma put into Little Jar?', c: ['red pepper', 'soy sauce', 'soybean paste', 'salt'], a: 2 },
+      { q: 'What did Grandma put into Little Jar?', c: ['red pepper', 'soy sauce', 'salt', 'soybean paste'], a: 3 },
     ],
     lines: [
       ['해설', 'Many jars stood in a sunny yard.'],
@@ -464,7 +464,7 @@ export default {
       ['해설', 'She put in black charcoal and red peppers, too.'],
       ['할머니', 'Bad luck, go away! Good taste, come in!'],
       ['해설', 'Then she put a paper sock on Big Jar, upside down.'],
-      ['큰독', 'It means, good taste, please come back.'],
+      ['큰독', 'People think it keeps bad luck away, too.'],
       ['해설', 'On sunny days, Grandma opened the lid.'],
       ['할머니', 'Oh, it is raining! Close the lid!'],
       ['꼬마항아리', 'Is it ready? One day has passed!'],
@@ -485,8 +485,8 @@ export default {
       'What did you pick on your first birthday?',
     ],
     quiz: [
-      { q: 'The baby ‘crawled’ to the table. How did he move?', c: ['He jumped high.', 'He used his hands and knees.', 'He rode a bike.', 'He ran fast.'], a: 1 },
-      { q: 'What does the thread mean?', c: ['a lot of money', 'good writing', 'a brave heart', 'a long life'], a: 3 },
+      { q: 'The baby ‘crawled’ to the table. How did he move?', c: ['He jumped up and down.', 'He rode on his father’s back.', 'He used his hands and knees.', 'He ran as fast as he could.'], a: 2 },
+      { q: 'What does the thread mean?', c: ['a long life', 'good writing', 'a brave heart', 'a lot of money'], a: 0 },
     ],
     lines: [
       ['해설', 'Jian held a toy microphone like a reporter.'],
@@ -523,7 +523,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘throw’ mean here?', c: ['send sticks into the air', 'hide sticks in a box', 'break sticks in two', 'paint sticks red'], a: 0 },
-      { q: 'How many steps does a mo give?', c: ['two', 'three', 'four', 'five'], a: 3 },
+      { q: 'How many steps does a mo give?', c: ['two', 'five', 'four', 'three'], a: 1 },
     ],
     lines: [
       ['해설', 'It was Seollal. The family played a yut game.'],
@@ -559,8 +559,8 @@ export default {
       'What worry do you want to send away?',
     ],
     quiz: [
-      { q: 'What does ‘worries’ mean?', c: ['happy songs', 'new toys', 'winter winds', 'things you fear'], a: 3 },
-      { q: 'What was in the middle of the kite?', c: ['a bell', 'a hole', 'a red button', 'a feather'], a: 1 },
+      { q: 'What does ‘worries’ mean?', c: ['happy songs', 'new toys', 'things you fear', 'winter winds'], a: 2 },
+      { q: 'What was in the middle of the kite?', c: ['a hole', 'a bell', 'a red button', 'a feather'], a: 0 },
     ],
     lines: [
       ['해설', 'It was a cold and windy New Year season.'],
@@ -596,7 +596,7 @@ export default {
       'What game do you play hand in hand?',
     ],
     quiz: [
-      { q: 'What shape is a ‘circle’?', c: ['long and thin', 'like a star', 'round', 'like a box'], a: 2 },
+      { q: 'What shape is a ‘circle’?', c: ['long and thin', 'round', 'like a star', 'like a box'], a: 1 },
       { q: 'Why did Mirae not dance at first?', c: ['She did not know the song.', 'She was sleepy.', 'It was raining.', 'Her foot hurt.'], a: 0 },
     ],
     lines: [
@@ -633,8 +633,8 @@ export default {
       'When did you look far away from a high place?',
     ],
     quiz: [
-      { q: 'Chorong was too ‘light’. What does ‘light’ mean here?', c: ['very bright', 'not heavy', 'very tall', 'not kind'], a: 1 },
-      { q: 'What did Chorong see over the wall?', c: ['a market', 'a big ship', 'children with kites', 'a snowman'], a: 2 },
+      { q: 'Chorong was too ‘light’. What does ‘light’ mean here?', c: ['very bright', 'not kind', 'very tall', 'not heavy'], a: 3 },
+      { q: 'What did Chorong see over the wall?', c: ['a market with many people', 'a big ship on the sea', 'children with kites', 'a snowman in the road'], a: 2 },
     ],
     lines: [
       ['해설', 'It was Seollal morning in an old house.'],
@@ -670,8 +670,8 @@ export default {
       'What did a friend help you learn?',
     ],
     quiz: [
-      { q: 'What does ‘finished’ mean?', c: ['lost something', 'forgot something', 'started something', 'came to the end'], a: 3 },
-      { q: 'What did Manbok’s mother bring?', c: ['new brushes', 'straw shoes', 'rice cakes and noodles', 'a big book'], a: 2 },
+      { q: 'What does ‘finished’ mean?', c: ['lost something', 'came to the end', 'started something', 'forgot something'], a: 1 },
+      { q: 'What did Manbok’s mother bring?', c: ['new brushes and ink', 'rice cakes and noodles', 'straw shoes for the children', 'a big book with pictures'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago, Makdong went to a village school.'],
@@ -707,8 +707,8 @@ export default {
       'What do you want to see first at a market?',
     ],
     quiz: [
-      { q: 'What does ‘worn out’ mean?', c: ['old and full of holes', 'new and clean', 'big and heavy', 'sweet and sticky'], a: 0 },
-      { q: 'What did Bogi buy with his coin?', c: ['some candy', 'straw shoes', 'ten eggs', 'a comb'], a: 1 },
+      { q: 'What does ‘worn out’ mean?', c: ['sweet and sticky', 'new and clean', 'big and heavy', 'old and full of holes'], a: 3 },
+      { q: 'What did Bogi buy with his coin?', c: ['some candy', 'ten eggs', 'straw shoes', 'a comb'], a: 2 },
     ],
     lines: [
       ['해설', 'Bogi jumped out of bed early in the morning.'],

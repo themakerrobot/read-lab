@@ -10,8 +10,8 @@ export default {
       'When we learn about the faults of someone we respect, how can we see that person again fairly?',
     ],
     quiz: [
-      { q: 'What does ‘whispered’ mean?', c: ['shouted in anger', 'spoke in a very soft voice', 'sang a holy song', 'wrote a short note'], a: 1 },
-      { q: 'What fell from the sky and made Brown lose hope?', c: ['a black snake', 'a maple branch', 'a pink ribbon', 'a burning leaf'], a: 2 },
+      { q: 'What does ‘whispered’ mean?', c: ['shouted in anger', 'wrote a short note', 'sang a holy song', 'spoke in a very soft voice'], a: 3 },
+      { q: 'What fell from the sky and made Brown lose hope?', c: ['a pink ribbon', 'a maple branch', 'a black snake', 'a burning leaf'], a: 0 },
     ],
     lines: [
       ['해설', 'At sunset in Salem village, young Goodman Brown stepped out of his door and turned back to kiss his wife.'],
@@ -54,8 +54,8 @@ export default {
       'How does the wish for a perfect appearance push people today?',
     ],
     quiz: [
-      { q: 'What does it mean if a flower ‘withered’?', c: ['It opened in the sun.', 'It smelled very sweet.', 'It grew taller.', 'It dried up and died.'], a: 3 },
-      { q: 'What happened when the birthmark was completely gone?', c: ['Georgiana died.', 'Aylmer gave up science.', 'Aminadab ran away.', 'The mark came back.'], a: 0 },
+      { q: 'What does it mean if a flower ‘withered’?', c: ['It opened in the sun.', 'It dried up and died.', 'It grew taller.', 'It smelled very sweet.'], a: 1 },
+      { q: 'What happened when the birthmark was completely gone?', c: ['The mark came back.', 'Aylmer gave up science.', 'Aminadab ran away.', 'Georgiana died.'], a: 3 },
     ],
     lines: [
       ['해설', 'Near the end of the last century lived a great scientist named Aylmer. He believed he could master all of nature.'],
@@ -97,8 +97,8 @@ export default {
       'When someone near us quietly gives up, what could we ask them?',
     ],
     quiz: [
-      { q: 'What did a ‘scrivener’ do in this story?', c: ['copied papers by hand', 'guarded a prison', 'sold old letters', 'built office walls'], a: 0 },
-      { q: 'What did people say about Bartleby’s old job?', c: ['He had been a prison guard.', 'He had been a famous lawyer.', 'He had worked with letters that never arrived.', 'He had painted walls for a living.'], a: 2 },
+      { q: 'What did a ‘scrivener’ do in this story?', c: ['sold old letters', 'guarded a prison', 'copied papers by hand', 'built office walls'], a: 2 },
+      { q: 'What did people say about Bartleby’s old job?', c: ['He had been a prison guard.', 'He had worked with letters that never arrived.', 'He had been a famous lawyer.', 'He had painted walls for a living.'], a: 1 },
     ],
     lines: [
       ['해설', 'An elderly lawyer on Wall Street tells us about the strangest man he ever met.'],
@@ -141,8 +141,8 @@ export default {
       'Where is the line between things money can buy and things it cannot?',
     ],
     quiz: [
-      { q: 'What does ‘engaged’ mean here?', c: ['busy with work at home', 'having agreed to marry', 'late for a play', 'tired of the city'], a: 1 },
-      { q: 'How did old Anthony help his son?', c: ['He bought the theater.', 'He gave him a new ring.', 'He stopped the ship to Europe.', 'He paid people to block the street.'], a: 3 },
+      { q: 'What does ‘engaged’ mean here?', c: ['busy with work at home', 'tired of the city', 'late for a play', 'having agreed to marry'], a: 3 },
+      { q: 'How did old Anthony help his son?', c: ['He bought the theater.', 'He gave him a new ring.', 'He paid people to block the street.', 'He stopped the ship to Europe.'], a: 2 },
     ],
     lines: [
       ['해설', 'Anthony Rockwall had become rich by selling soap. One day he called his son into his library on Fifth Avenue.'],
@@ -186,8 +186,8 @@ export default {
       'What small thing or smell tells you that spring has come?',
     ],
     quiz: [
-      { q: 'What is a ‘menu’?', c: ['a letter from a farmer', 'a crown made of flowers', 'a list of food in a restaurant', 'a machine for writing'], a: 2 },
-      { q: 'What did Sarah type by mistake instead of dandelions?', c: ['Dearest Walter', 'Boiled cabbage', 'Happy spring', 'Sunny farm'], a: 0 },
+      { q: 'What is a ‘menu’?', c: ['a letter from a farmer', 'a list of food in a restaurant', 'a crown made of flowers', 'a machine for writing'], a: 1 },
+      { q: 'What did Sarah type by mistake instead of dandelions?', c: ['Boiled cabbage', 'Dearest Walter', 'Happy spring', 'Sunny farm'], a: 1 },
     ],
     lines: [
       ['해설', 'It was a day in March. Never, never begin a story this way. But this time, please allow it.'],
@@ -231,8 +231,8 @@ export default {
       'When we face something we cannot control, how can the people beside us help?',
     ],
     quiz: [
-      { q: 'What did the oiler and the correspondent do when they ‘rowed’?', c: ['cooked a warm meal', 'called for help', 'moved the boat with oars', 'slept in the boat'], a: 2 },
-      { q: 'Why did the people on the shore fail to help on the first day?', c: ['They were afraid of the shark.', 'They were looking for gold.', 'They could not swim.', 'They thought the men were having fun.'], a: 3 },
+      { q: 'What did the oiler and the correspondent do when they ‘rowed’?', c: ['moved the boat with oars', 'called for help', 'cooked a warm meal', 'slept in the boat'], a: 0 },
+      { q: 'Why did the people on the shore fail to help on the first day?', c: ['They were afraid of the shark.', 'They were looking for gold.', 'They thought the men were having fun.', 'They could not swim.'], a: 2 },
     ],
     lines: [
       ['해설', 'None of them knew the color of the sky. Their eyes were fixed on the waves that came toward them.'],
@@ -275,7 +275,7 @@ export default {
       'What should society do for people who have worked with their bodies and grown old?',
     ],
     quiz: [
-      { q: 'What does ‘borrowed’ mean?', c: ['bought at a high price', 'took for a time and must give back', 'cooked with great care', 'threw away because it was old'], a: 1 },
+      { q: 'What does ‘borrowed’ mean?', c: ['bought at a high price', 'cooked with great care', 'took for a time and must give back', 'threw away because it was old'], a: 2 },
       { q: 'How did Tom feel about Stowsher Bill at the end?', c: ['He finally understood why Bill had cried.', 'He was angry that Bill had won.', 'He wanted to fight Bill again.', 'He could not remember Bill at all.'], a: 0 },
     ],
     lines: [
@@ -319,8 +319,8 @@ export default {
       'Why do some people find they cannot cry when their sorrow is too great?',
     ],
     quiz: [
-      { q: 'What does ‘lonely’ mean?', c: ['brave in a fight', 'without other people around', 'rich and famous', 'old and broken'], a: 1 },
-      { q: 'What was broken on the wife’s body in the morning?', c: ['her gold ring', 'a wooden comb', 'a glass cup', 'the ribbon on her wrists'], a: 3 },
+      { q: 'What does ‘lonely’ mean?', c: ['brave in a fight', 'old and broken', 'rich and famous', 'without other people around'], a: 3 },
+      { q: 'What was broken on the wife’s body in the morning?', c: ['the gold ring on her finger', 'the wooden comb in her hair', 'the ribbon on her wrists', 'the glass beads around her neck'], a: 2 },
     ],
     lines: [
       ['해설', 'In 1830, a great forest stood a few miles from what is now Cincinnati. It seemed to have no end.'],
@@ -363,8 +363,8 @@ export default {
       'The house belongs to an English family in colonial India. How does knowing this change your reading?',
     ],
     quiz: [
-      { q: 'What is a ‘nest’?', c: ['a home that a bird makes', 'a hole where rats live', 'a bed of melons', 'a song of victory'], a: 0 },
-      { q: 'How did Rikki make Nagaina turn away from Teddy?', c: ['He sang a loud song.', 'He broke a water jar.', 'He showed her the last egg.', 'He called the other birds.'], a: 2 },
+      { q: 'What is a ‘nest’?', c: ['a hole where rats live', 'a home that a bird makes', 'a bed of melons', 'a song of victory'], a: 1 },
+      { q: 'How did Rikki make Nagaina turn away from Teddy?', c: ['He showed her the last egg.', 'He broke a water jar.', 'He sang a loud song.', 'He called the other birds.'], a: 0 },
     ],
     lines: [
       ['해설', 'One summer a flood washed a young mongoose out of his home. He lay in the garden of an English family in India.'],
@@ -409,7 +409,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘wisdom’ mean?', c: ['great strength', 'good understanding of life', 'a large amount of gold', 'a beautiful voice'], a: 1 },
-      { q: 'Where did the strange white flowers come from?', c: ['from the bottom of the sea', 'from the garden of a merchant', 'from the place where the two were buried', 'from the mountain of the witches'], a: 2 },
+      { q: 'Where did the strange white flowers come from?', c: ['from the place where the two were buried', 'from the garden of a merchant', 'from the bottom of the sea', 'from the mountain of the witches'], a: 0 },
     ],
     lines: [
       ['해설', 'One evening a young Fisherman’s net was very heavy. In it, instead of fish, lay a little Mermaid, fast asleep.'],
@@ -453,8 +453,8 @@ export default {
       'What makes people compare their lives with others today?',
     ],
     quiz: [
-      { q: 'What does ‘promise’ mean?', c: ['a long trip by sea', 'a letter without a name', 'a gift for a wedding', 'words saying you will surely do something'], a: 3 },
-      { q: 'Why did Shadrach take his sons to sea?', c: ['They wanted to leave their mother.', 'He could earn much more with their help.', 'Emily asked him to teach them.', 'The church sent them away.'], a: 1 },
+      { q: 'What does ‘promise’ mean?', c: ['a long trip by sea', 'words saying you will surely do something', 'a gift for a wedding', 'a letter without a name'], a: 1 },
+      { q: 'Why did Shadrach take his sons to sea?', c: ['He could earn much more with their help.', 'They wanted to leave their mother.', 'Emily asked him to teach them.', 'The church sent them away.'], a: 0 },
     ],
     lines: [
       ['해설', 'One winter afternoon, a sailor walked into the church in the port of Havenpool and knelt before the altar.'],
@@ -499,7 +499,7 @@ export default {
     ],
     quiz: [
       { q: '‘Escape’ means which of these?', c: ['to clean a room', 'to keep a secret', 'to get away from something', 'to wait for a letter'], a: 2 },
-      { q: 'What did Eveline do at the end?', c: ['She stayed behind and held the railing.', 'She sailed away with Frank.', 'She went to live with Harry.', 'She threw her letters into the sea.'], a: 0 },
+      { q: 'What did Eveline do at the end?', c: ['She threw her letters into the sea.', 'She sailed away with Frank.', 'She went to live with Harry.', 'She stayed behind and held the railing.'], a: 3 },
     ],
     lines: [
       ['해설', 'Eveline sat at the window and watched the evening come down on the street. The curtains smelled of dust. She was tired.'],
@@ -544,7 +544,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘brave’ mean here?', c: ['not giving up in danger', 'very small and weak', 'covered with ink', 'easy to forget'], a: 0 },
-      { q: 'What did the boss plan to do when he was alone?', c: ['read the newspaper', 'visit Belgium', 'weep for his son', 'clean his desk'], a: 2 },
+      { q: 'What did the boss plan to do when he was alone?', c: ['read the newspaper', 'visit Belgium', 'clean his desk', 'weep for his son'], a: 3 },
     ],
     lines: [
       ['해설', 'Every Tuesday, old Mr. Woodifield visited his friend, the boss. Since his illness, it was the only day he could go out.'],
@@ -589,8 +589,8 @@ export default {
       'Have you ever imagined the story of a stranger who passed you in a park?',
     ],
     quiz: [
-      { q: 'What does ‘transparent’ mean?', c: ['full of bright flowers', 'easy to see through', 'very hot and dry', 'far from home'], a: 1 },
-      { q: 'How did the snail pass the dead leaf?', c: ['It climbed over it.', 'It went around it.', 'It waited for the wind.', 'It crept under it.'], a: 3 },
+      { q: 'What does ‘transparent’ mean?', c: ['full of bright flowers', 'very hot and dry', 'easy to see through', 'far from home'], a: 2 },
+      { q: 'How did the snail pass the dead leaf?', c: ['It climbed over it.', 'It crept under it.', 'It waited for the wind.', 'It went around it.'], a: 1 },
     ],
     lines: [
       ['해설', 'It was July in Kew Gardens. About a hundred flowers moved in the summer wind.'],
@@ -634,7 +634,7 @@ export default {
       'Is there a green door in your life that you passed because you were too busy?',
     ],
     quiz: [
-      { q: 'What is a ‘garden’?', c: ['a place where plants and flowers grow', 'a road through a city', 'a room full of books', 'a hole under a building'], a: 0 },
+      { q: 'What is a ‘garden’?', c: ['a room full of books', 'a road through a city', 'a place where plants and flowers grow', 'a hole under a building'], a: 2 },
       { q: 'Where was Wallace found at the end?', c: ['in his father’s house', 'behind the school', 'in the Parliament building', 'in a deep hole at a railway site'], a: 3 },
     ],
     lines: [
@@ -670,15 +670,15 @@ export default {
   },
   'wsa-blind': {
     title: 'The Country of the Blind',
-    names: { 해설: 'Narrator', 누녜스: 'Nunez', 페드로: 'Pedro', 촌장: 'Yacob', 메디나: 'Medina', 의사: 'Doctor' },
+    names: { 해설: 'Narrator', 누녜스: 'Nunez', 페드로: 'Pedro', 야코브: 'Yacob', 메디나: 'Medina', 의사: 'Doctor' },
     outro: [
       'Why did the people of the valley think Nunez was foolish and sick?',
       'Where do you see pride in Nunez at the beginning? Does he change later?',
       'Are there people today who are told to change only because they are different from most others?',
     ],
     quiz: [
-      { q: 'What is a ‘valley’?', c: ['low land between mountains', 'a house without windows', 'a tall wall of ice', 'a road to the sea'], a: 0 },
-      { q: 'What did the doctor want to do to Nunez?', c: ['teach him to farm', 'send him back to his city', 'remove his eyes', 'make him a king'], a: 2 },
+      { q: 'What is a ‘valley’?', c: ['a road to the sea', 'a house without windows', 'a tall wall of ice', 'low land between mountains'], a: 3 },
+      { q: 'What did the doctor want to do to Nunez?', c: ['teach him to farm', 'remove his eyes', 'send him back to his city', 'make him a king'], a: 1 },
     ],
     lines: [
       ['해설', 'Deep in the Andes there was a valley cut off from the world. A disease had made everyone blind, and their children never learned what seeing was.'],
@@ -700,9 +700,9 @@ export default {
       ['해설', 'Then he fell in love with Medina, the youngest daughter of Yacob. The village did not think her pretty, because of her long eyelashes.'],
       ['누녜스', 'You shine like silver in the moonlight. Let me tell you about the stars.'],
       ['메디나', 'Your words are like poetry. I do not understand them, but I love to hear them.'],
-      ['촌장', 'My dear, he has strange ideas, and he can’t do anything right. You cannot marry him.'],
+      ['야코브', 'My dear, he has strange ideas, and he can’t do anything right. You cannot marry him.'],
       ['의사', 'I can cure him. Those sick things called eyes are troubling his brain. We only need to take them out.'],
-      ['촌장', 'Thank Heaven for science!'],
+      ['야코브', 'Thank Heaven for science!'],
       ['누녜스', 'You do not want me to lose my sight, do you?'],
       ['메디나', 'Sometimes I wish you would not talk like that. If you would do this for me...'],
       ['해설', 'She wept, and he agreed. For a week before the operation, he could not sleep at all.'],
@@ -722,8 +722,8 @@ export default {
       'How should we think about giving our hearts to machines that talk like people?',
     ],
     quiz: [
-      { q: 'What does ‘telescope’ mean?', c: ['a tool for seeing far things', 'a tool for measuring time', 'a glass for drinking wine', 'a lamp for a dark room'], a: 0 },
-      { q: 'What was the truth about Olympia?', c: ['She was Clara’s lost sister.', 'She was a famous singer.', 'She was a doll moved by a machine.', 'She was a student of physics.'], a: 2 },
+      { q: 'What does ‘telescope’ mean?', c: ['a glass for drinking wine', 'a tool for measuring time', 'a tool for seeing far things', 'a lamp for a dark room'], a: 2 },
+      { q: 'What was the truth about Olympia?', c: ['She was a doll moved by a machine.', 'She was a famous singer.', 'She was Clara’s lost sister.', 'She was a student of physics.'], a: 0 },
     ],
     lines: [
       ['해설', 'Nathaniel, a student, wrote a letter to his friend Lothaire. By mistake, he sent it to Clara, the girl he was going to marry.'],
@@ -767,8 +767,8 @@ export default {
       'After a great disaster, people often want to blame someone. How can a society control that feeling?',
     ],
     quiz: [
-      { q: 'What does ‘survived’ mean?', c: ['ran very fast', 'asked for food', 'stayed alive', 'built a house'], a: 2 },
-      { q: 'Why was little Juan killed?', c: ['The crowd thought he was Jeronimo’s child.', 'A wall of the church fell on him.', 'He was lost in the burning city.', 'He had no food in the valley.'], a: 0 },
+      { q: 'What does ‘survived’ mean?', c: ['ran very fast', 'asked for food', 'built a house', 'stayed alive'], a: 3 },
+      { q: 'Why was little Juan killed?', c: ['A wall of the church fell on him.', 'The crowd thought he was Jeronimo’s child.', 'He was lost in the burning city.', 'He had no food in the valley.'], a: 1 },
     ],
     lines: [
       ['해설', 'It was 1647, in Santiago, the capital of Chile. Jeronimo, a young teacher, and Josephe, a nobleman’s daughter, were in love.'],
@@ -811,8 +811,8 @@ export default {
       'Have you ever judged someone wrongly by clothes? Has anyone judged you that way?',
     ],
     quiz: [
-      { q: 'What does a ‘tailor’ do?', c: ['drives a coach', 'keeps an inn', 'looks after horses', 'makes clothes'], a: 3 },
-      { q: 'What did the lawyer show about Wenzel?', c: ['He had stolen the coach.', 'He had never signed his name as a count.', 'He was really a rich nobleman.', 'He had already married in Seldwyla.'], a: 1 },
+      { q: 'What does a ‘tailor’ do?', c: ['makes clothes', 'keeps an inn', 'looks after horses', 'drives a coach'], a: 0 },
+      { q: 'What did the lawyer show about Wenzel?', c: ['He had stolen the coach.', 'He had already married in Seldwyla.', 'He was really a rich nobleman.', 'He had never signed his name as a count.'], a: 3 },
     ],
     lines: [
       ['해설', 'On a gray November day, a poor tailor named Wenzel was walking to the town of Goldach. He had only a thimble in his pocket.'],
@@ -855,8 +855,8 @@ export default {
       'What can happen when people close their eyes to the wrongs of the powerful?',
     ],
     quiz: [
-      { q: 'What does it mean to be ‘proud’ in a bad way?', c: ['to feel tired all day', 'to think you are better than others', 'to be afraid of the dark', 'to be kind to animals'], a: 1 },
-      { q: 'Why did Yoshihide ask the lord to burn a carriage?', c: ['He was angry with the lord.', 'He wanted to free his daughter.', 'He wanted to frighten the priest.', 'He could only paint what he had seen.'], a: 3 },
+      { q: 'What does it mean to be ‘proud’ in a bad way?', c: ['to feel tired all day', 'to be afraid of the dark', 'to think you are better than others', 'to be kind to animals'], a: 2 },
+      { q: 'Why did Yoshihide ask the lord to burn a carriage?', c: ['He could only paint what he had seen.', 'He wanted to free his daughter.', 'He wanted to frighten the priest.', 'He was angry with the lord.'], a: 0 },
     ],
     lines: [
       ['해설', 'I served the great Lord of Horikawa for more than twenty years. Let me tell you about a terrible painted screen.'],

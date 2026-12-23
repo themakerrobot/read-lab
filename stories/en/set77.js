@@ -11,7 +11,7 @@ export default {
     ],
     quiz: [
       { q: 'Grandma was ‘greedy’. What does ‘greedy’ mean?', c: ['wanting too much', 'very sleepy', 'kind to all', 'good at cooking'], a: 0 },
-      { q: 'What came out of the big box?', c: ['gold and jewels', 'rice and soup', 'monsters and snakes', 'little sparrows'], a: 2 },
+      { q: 'What came out of the big box?', c: ['gold and jewels', 'monsters and snakes', 'rice and soup', 'little sparrows'], a: 1 },
     ],
     lines: [
       ['해설', 'This is an old story from Japan.'],
@@ -48,8 +48,8 @@ export default {
       'What brings you good luck?',
     ],
     quiz: [
-      { q: 'The monk ‘shared’ his food. What did he do?', c: ['He hid it.', 'He sold it.', 'He cooked it again.', 'He gave some to the cat.'], a: 3 },
-      { q: 'What did the cat do when the lord came?', c: ['It ran away.', 'It waved its paw.', 'It climbed a tree.', 'It ate his fish.'], a: 1 },
+      { q: 'The monk ‘shared’ his food. What did he do?', c: ['He gave some to the cat.', 'He sold it.', 'He cooked it again.', 'He hid it.'], a: 0 },
+      { q: 'What did the cat do when the lord came?', c: ['It waved its paw.', 'It ran away.', 'It climbed a tree.', 'It ate his fish.'], a: 0 },
     ],
     lines: [
       ['해설', 'This story comes from a temple in Tokyo, Japan.'],
@@ -86,8 +86,8 @@ export default {
       'Who listens to you when you are sad?',
     ],
     quiz: [
-      { q: 'Ye Xian felt ‘lonely’ no more. What does ‘lonely’ mean?', c: ['hungry and cold', 'sad and alone', 'big and strong', 'happy and loud'], a: 1 },
-      { q: 'Where did the shoe go?', c: ['to a king on an island', 'to the old man', 'into the pond', 'under the fruit tree'], a: 0 },
+      { q: 'Ye Xian felt ‘lonely’ no more. What does ‘lonely’ mean?', c: ['hungry and cold', 'happy and loud', 'big and strong', 'sad and alone'], a: 3 },
+      { q: 'Where did the shoe go?', c: ['to the old man', 'to a king on an island', 'into the pond', 'under the fruit tree'], a: 1 },
     ],
     lines: [
       ['해설', 'China has a very old story like Cinderella.'],
@@ -125,8 +125,8 @@ export default {
       'Did you ever share an umbrella with someone?',
     ],
     quiz: [
-      { q: 'What does ‘lend’ mean in “I will lend you my umbrella”?', c: ['to break it', 'to throw it away', 'to let someone use it', 'to paint it'], a: 2 },
-      { q: 'Who opened the way out of the tower?', c: ['the monk', 'the doctor', 'the umbrella', 'her son'], a: 3 },
+      { q: 'What does ‘lend’ mean in “I will lend you my umbrella”?', c: ['to break it', 'to throw it away', 'to paint it', 'to let someone use it'], a: 3 },
+      { q: 'Who opened the way out of the tower?', c: ['her son', 'the doctor', 'the umbrella', 'the monk'], a: 0 },
     ],
     lines: [
       ['해설', 'This is a famous old love story from China.'],
@@ -164,8 +164,8 @@ export default {
       'Is it easy or hard for you to keep a secret?',
     ],
     quiz: [
-      { q: 'What does ‘promise’ mean?', c: ['to say you will surely do it', 'to ask a question', 'to forget something', 'to run very fast'], a: 0 },
-      { q: 'Who told the deer to wake up?', c: ['the queen', 'the crow', 'the traveler', 'the child'], a: 1 },
+      { q: 'What does ‘promise’ mean?', c: ['to forget something', 'to ask a question', 'to say you will surely do it', 'to run very fast'], a: 2 },
+      { q: 'Who told the deer to wake up?', c: ['the crow', 'the queen', 'the traveler', 'the child'], a: 0 },
     ],
     lines: [
       ['해설', 'In Dunhuang, China, there are many caves with old pictures.'],
@@ -202,8 +202,8 @@ export default {
       'What makes a good leader?',
     ],
     quiz: [
-      { q: 'The mangoes were ‘sweet’. Which food is sweet?', c: ['salt', 'ice', 'plain rice', 'honey'], a: 3 },
-      { q: 'How did the king find the mango tree?', c: ['A crow told him.', 'He saw it in a dream.', 'A mango came down the river.', 'The monkeys called him.'], a: 2 },
+      { q: 'The mangoes were ‘sweet’. Which food is sweet?', c: ['salt', 'ice', 'honey', 'plain rice'], a: 2 },
+      { q: 'How did the king find the mango tree?', c: ['A crow told him.', 'He saw it in a dream.', 'The monkeys called him.', 'A mango came down the river.'], a: 3 },
     ],
     lines: [
       ['해설', 'This is an old Buddhist story from India.'],
@@ -242,7 +242,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘steal’ mean?', c: ['to make a new thing', 'to clean a thing', 'to take what is not yours', 'to give a gift'], a: 2 },
-      { q: 'What did Father Crow take from the queen?', c: ['a necklace', 'a ring', 'a shoe', 'an egg'], a: 0 },
+      { q: 'What did Father Crow take from the queen?', c: ['a ring', 'a necklace', 'a shoe', 'an egg'], a: 1 },
     ],
     lines: [
       ['해설', 'This is from an old Indian book, the Panchatantra.'],
@@ -280,8 +280,8 @@ export default {
       'What can you do well with your friends?',
     ],
     quiz: [
-      { q: 'Deer lay ‘still’. What does ‘still’ mean here?', c: ['singing', 'not moving', 'running', 'very angry'], a: 1 },
-      { q: 'Who cut the net and the rope?', c: ['Crow', 'Turtle', 'Hunter', 'Mouse'], a: 3 },
+      { q: 'Deer lay ‘still’. What does ‘still’ mean here?', c: ['singing', 'very angry', 'running', 'not moving'], a: 3 },
+      { q: 'Who cut the net and the rope?', c: ['Crow', 'Mouse', 'Hunter', 'Turtle'], a: 1 },
     ],
     lines: [
       ['해설', 'In India, four friends met by a lake every day.'],
@@ -318,8 +318,8 @@ export default {
       'What do you do when something is not fair?',
     ],
     quiz: [
-      { q: 'What is a ‘prize’?', c: ['something you win', 'a cold pond', 'a kind of soup', 'a long night'], a: 0 },
-      { q: 'What did the worker look at all night?', c: ['a big fire', 'the moon', 'a lamp far away', 'a pot of soup'], a: 2 },
+      { q: 'What is a ‘prize’?', c: ['a long night', 'a cold pond', 'a kind of soup', 'something you win'], a: 3 },
+      { q: 'What did the worker look at all night?', c: ['a big fire', 'the moon', 'a pot of soup', 'a lamp far away'], a: 3 },
     ],
     lines: [
       ['해설', 'King Akbar of India had a wise man named Birbal.'],
@@ -356,8 +356,8 @@ export default {
       'When is a little bit enough for you?',
     ],
     quiz: [
-      { q: 'What does ‘heavy’ mean?', c: ['very pretty', 'easy to eat', 'full of holes', 'hard to carry'], a: 3 },
-      { q: 'What did the bird pay for the fruit?', c: ['a house', 'gold', 'a new tree', 'feathers'], a: 1 },
+      { q: 'What does ‘heavy’ mean?', c: ['very pretty', 'easy to eat', 'hard to carry', 'full of holes'], a: 2 },
+      { q: 'What did the bird pay for the fruit?', c: ['a house', 'a new tree', 'gold', 'feathers'], a: 2 },
     ],
     lines: [
       ['해설', 'A girl and her grandma cut some fruit.'],
@@ -395,8 +395,8 @@ export default {
       'Is it hard to tell the truth sometimes?',
     ],
     quiz: [
-      { q: 'What does ‘proud’ mean?', c: ['very sleepy', 'feeling good about something', 'afraid of snakes', 'lost in a garden'], a: 1 },
-      { q: 'What did the hen say about the lost ring?', c: ['A rooster took it.', 'It was too small.', 'She gave it to a chick.', 'She ran from a snake.'], a: 3 },
+      { q: 'What does ‘proud’ mean?', c: ['very sleepy', 'lost in a garden', 'afraid of snakes', 'feeling good about something'], a: 3 },
+      { q: 'What did the hen say about the lost ring?', c: ['A rooster took it.', 'It was too small.', 'She ran from a snake.', 'She gave it to a chick.'], a: 2 },
     ],
     lines: [
       ['해설', 'This story comes from the Philippines.'],
@@ -433,8 +433,8 @@ export default {
       'What do you want to say thank you to?',
     ],
     quiz: [
-      { q: 'The boats ‘float’ on the river. What does ‘float’ mean?', c: ['fall into a hole', 'burn fast', 'stay on top of water', 'fly in the sky'], a: 2 },
-      { q: 'Why did Noppamas make a boat?', c: ['to thank the river', 'to catch fish', 'to go home', 'to win a race'], a: 0 },
+      { q: 'The boats ‘float’ on the river. What does ‘float’ mean?', c: ['fall into a hole', 'stay on top of water', 'burn fast', 'fly in the sky'], a: 1 },
+      { q: 'Why did Noppamas make a boat?', c: ['to go home', 'to catch fish', 'to thank the river', 'to win a race'], a: 2 },
     ],
     lines: [
       ['해설', 'It is a full moon night in Thailand.'],
@@ -470,8 +470,8 @@ export default {
       'Did you ever look for something that was very near?',
     ],
     quiz: [
-      { q: 'What does ‘count’ mean?', c: ['to feed animals', 'to ride a donkey', 'to go to a market', 'to say one, two, three'], a: 3 },
-      { q: 'How many donkeys did Hodja really have?', c: ['seven', 'eight', 'nine', 'ten'], a: 1 },
+      { q: 'What does ‘count’ mean?', c: ['to feed animals', 'to say one, two, three', 'to go to a market', 'to ride a donkey'], a: 1 },
+      { q: 'How many donkeys did Hodja really have?', c: ['eight', 'seven', 'nine', 'ten'], a: 0 },
     ],
     lines: [
       ['해설', 'People in Türkiye love funny stories about Hodja.'],
@@ -509,8 +509,8 @@ export default {
       'What is the most important thing you have?',
     ],
     quiz: [
-      { q: 'What does ‘cheaper’ mean?', c: ['costing less money', 'much bigger', 'more beautiful', 'a little older'], a: 0 },
-      { q: 'What did the traveler bring home?', c: ['a new camel', 'a bag of gold', 'only two shoes', 'a lot of food'], a: 2 },
+      { q: 'What does ‘cheaper’ mean?', c: ['a little older', 'much bigger', 'more beautiful', 'costing less money'], a: 3 },
+      { q: 'What did the traveler bring home?', c: ['a new camel', 'only two shoes', 'a bag of gold', 'a lot of food'], a: 1 },
     ],
     lines: [
       ['해설', 'This is an old Arab story from Iraq.'],
@@ -549,7 +549,7 @@ export default {
     ],
     quiz: [
       { q: 'The wise man said, “Be ‘patient’.” What does it mean?', c: ['Run very fast.', 'Wait and do not hurry.', 'Speak loudly.', 'Go to a doctor.'], a: 1 },
-      { q: 'What did the stepmother give the lion?', c: ['milk', 'a blanket', 'medicine', 'meat'], a: 3 },
+      { q: 'What did the stepmother give the lion?', c: ['meat', 'a blanket', 'medicine', 'milk'], a: 0 },
     ],
     lines: [
       ['해설', 'This story comes from Ethiopia in Africa.'],
@@ -587,8 +587,8 @@ export default {
       'When did you keep a promise to a friend?',
     ],
     quiz: [
-      { q: 'What is a ‘secret’?', c: ['a loud song', 'a small animal', 'something you do not tell others', 'a place in the forest'], a: 2 },
-      { q: 'What did Tortoise do in front of the people?', c: ['She stayed quiet.', 'She sang three songs.', 'She danced.', 'She ran away.'], a: 0 },
+      { q: 'What is a ‘secret’?', c: ['a loud song', 'something you do not tell others', 'a small animal', 'a place in the forest'], a: 1 },
+      { q: 'What did Tortoise do in front of the people?', c: ['She danced.', 'She sang three songs.', 'She stayed quiet.', 'She ran away.'], a: 2 },
     ],
     lines: [
       ['해설', 'This is an old story from West Africa.'],
@@ -627,7 +627,7 @@ export default {
     ],
     quiz: [
       { q: 'Little Monkey said, “I ‘miss’ my mom.” What does it mean?', c: ['He is angry at her.', 'He cannot hear her.', 'He forgot her.', 'He wants to see her.'], a: 3 },
-      { q: 'When did Little Monkey hit the drum?', c: ['before he left the moon', 'on the way down', 'after he met the girl', 'when he was asleep'], a: 1 },
+      { q: 'When did Little Monkey hit the drum?', c: ['before he left the moon', 'when he was asleep', 'after he met the girl', 'on the way down'], a: 3 },
     ],
     lines: [
       ['해설', 'This story is told in Guinea-Bissau, in West Africa.'],
@@ -643,7 +643,7 @@ export default {
       ['해설', 'But after some time, he was sad.'],
       ['꼬마원숭이', 'I miss my mom. I want to go home.'],
       ['달님', 'Go down on this rope. Take the drum, too.'],
-      ['달님', 'Hit the drum on the ground. Then I will let go.'],
+      ['달님', 'Hit the drum when you are home. Then I will let go.'],
       ['해설', 'He went down slowly. But he was bored.'],
       ['꼬마원숭이', 'Just one little hit. Boom!'],
       ['달님', 'Oh, he is home now. I will let go.'],
@@ -665,8 +665,8 @@ export default {
       'When is it good to be small?',
     ],
     quiz: [
-      { q: 'What is a ‘contest’?', c: ['a game to see who wins', 'a big river', 'a long sleep', 'a kind of bird'], a: 0 },
-      { q: 'What did Rooster really do in the river?', c: ['He swam in it.', 'He drank all of it.', 'He only put his beak in.', 'He looked for fish.'], a: 2 },
+      { q: 'What is a ‘contest’?', c: ['a long sleep', 'a big river', 'a game to see who wins', 'a kind of bird'], a: 2 },
+      { q: 'What did Rooster really do in the river?', c: ['He only put his beak in.', 'He drank all of it.', 'He swam in it.', 'He looked for fish.'], a: 0 },
     ],
     lines: [
       ['해설', 'This story comes from Gambela in Ethiopia.'],
@@ -726,7 +726,7 @@ export default {
       ['코끼리', 'Thank you! You are a kind tree.'],
       ['해설', 'He gave fruit to animals and homes to birds.'],
       ['바오밥', 'Then I was happier than before.'],
-      ['해설', 'Real baobabs keep a lot of water inside, too.'],
+      ['해설', 'We added the sharing part, but real baobabs do hold water.'],
       ['꼬마새', 'I like you this way. Can I live here?'],
       ['바오밥', 'Of course! Welcome, little neighbor.'],
     ],
@@ -741,8 +741,8 @@ export default {
       'What work do you do together with your family?',
     ],
     quiz: [
-      { q: 'What does ‘sticky’ mean?', c: ['cold and wet', 'very loud', 'like glue', 'light and soft'], a: 2 },
-      { q: 'What did Lion have in his paw at the end?', c: ['a stone', 'some water', 'a flower', 'only fur'], a: 3 },
+      { q: 'What does ‘sticky’ mean?', c: ['like glue', 'very loud', 'cold and wet', 'light and soft'], a: 0 },
+      { q: 'What did Lion have in his paw at the end?', c: ['a stone', 'some water', 'only fur', 'a flower'], a: 2 },
     ],
     lines: [
       ['해설', 'This is an old story from South Africa.'],

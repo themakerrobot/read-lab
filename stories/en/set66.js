@@ -10,8 +10,8 @@ export default {
       'Have you ever walked in the fog?',
     ],
     quiz: [
-      { q: 'What does ‘tiny’ mean?', c: ['very small', 'very hot', 'very loud', 'very old'], a: 0 },
-      { q: 'When did the fog go away?', c: ['when it rained', 'when night came', 'when the duck swam', 'when the sun came up'], a: 3 },
+      { q: 'What does ‘tiny’ mean?', c: ['very loud', 'very hot', 'very small', 'very old'], a: 2 },
+      { q: 'When did the fog go away?', c: ['when it rained', 'when night came', 'when the sun came up', 'when the duck swam'], a: 2 },
     ],
     lines: [
       ['해설', 'It was early morning by the river.'],
@@ -49,8 +49,8 @@ export default {
       'Have you ever seen white frost in the morning?',
     ],
     quiz: [
-      { q: '“I am ice, and I feel rough.” What does ‘rough’ mean?', c: ['soft and wet', 'warm and sweet', 'not smooth', 'not heavy'], a: 2 },
-      { q: 'Where did the ladybug go for the winter?', c: ['into the river', 'under the leaves', 'up to the clouds', 'into a cup'], a: 1 },
+      { q: '“I am ice, and I feel rough.” What does ‘rough’ mean?', c: ['not smooth', 'warm and sweet', 'soft and wet', 'not heavy'], a: 0 },
+      { q: 'Where did the ladybug go for the winter?', c: ['into the river', 'into a cup', 'up to the clouds', 'under the leaves'], a: 3 },
     ],
     lines: [
       ['해설', 'Grass had a guest every morning.'],
@@ -88,8 +88,8 @@ export default {
       'What would you look for on the beach at low tide?',
     ],
     quiz: [
-      { q: 'What does ‘pull’ mean here?', c: ['to push away', 'to wash well', 'to look at', 'to bring closer'], a: 3 },
-      { q: 'What did Little Crab do at low tide?', c: ['He looked for food.', 'He slept in the sky.', 'He swam to the Moon.', 'He broke a rock.'], a: 0 },
+      { q: 'What does ‘pull’ mean here?', c: ['to push away', 'to bring closer', 'to look at', 'to wash well'], a: 1 },
+      { q: 'What did Little Crab do at low tide?', c: ['He slept in the sky.', 'He looked for food.', 'He swam to the Moon.', 'He broke a rock.'], a: 1 },
     ],
     lines: [
       ['해설', 'Little Crab lived in the rocks by the sea.'],
@@ -126,7 +126,7 @@ export default {
       'Do you like to play in the waves?',
     ],
     quiz: [
-      { q: '“The sea was calm.” What does ‘calm’ mean?', c: ['dark and cold', 'quiet and still', 'deep and salty', 'high and strong'], a: 1 },
+      { q: '“The sea was calm.” What does ‘calm’ mean?', c: ['quiet and still', 'dark and cold', 'deep and salty', 'high and strong'], a: 0 },
       { q: 'What made the wave?', c: ['a big fish', 'a seagull', 'the wind', 'a boat'], a: 2 },
     ],
     lines: [
@@ -164,8 +164,8 @@ export default {
       'What animal do you want to see on a mudflat?',
     ],
     quiz: [
-      { q: 'What does ‘empty’ mean?', c: ['with nothing in it', 'with much water', 'with many trees', 'with a lot of noise'], a: 0 },
-      { q: 'What did the seagull eat yesterday?', c: ['a flower', 'some mud', 'a clam', 'a small bird'], a: 2 },
+      { q: 'What does ‘empty’ mean?', c: ['with a lot of noise', 'with much water', 'with many trees', 'with nothing in it'], a: 3 },
+      { q: 'What did the seagull eat yesterday?', c: ['a flower', 'a clam', 'some mud', 'a small bird'], a: 1 },
     ],
     lines: [
       ['해설', 'Bang, bang! There was a trial at the beach.'],
@@ -203,8 +203,8 @@ export default {
       'What animals can you see near a pond?',
     ],
     quiz: [
-      { q: 'What does ‘muddy’ mean?', c: ['full of light', 'full of fish', 'full of wet dirt', 'full of flowers'], a: 2 },
-      { q: 'What does the wetland do when it rains a lot?', c: ['It holds the water.', 'It makes snow.', 'It sends the birds away.', 'It turns into a mountain.'], a: 0 },
+      { q: 'What does ‘muddy’ mean?', c: ['full of light', 'full of wet dirt', 'full of fish', 'full of flowers'], a: 1 },
+      { q: 'What does the wetland do when it rains a lot?', c: ['It turns into a mountain.', 'It makes snow.', 'It sends the birds away.', 'It holds the water.'], a: 3 },
     ],
     lines: [
       ['해설', 'Good morning! This is the wetland news.'],
@@ -241,8 +241,8 @@ export default {
       'Did you ever wait for something for a long time?',
     ],
     quiz: [
-      { q: 'What does ‘touch’ mean?', c: ['to look up at', 'to draw with a pen', 'to listen to', 'to put your hand on'], a: 3 },
-      { q: 'How do the stones in the cave grow?', c: ['very fast', 'very slowly', 'only in the sun', 'only in one day'], a: 1 },
+      { q: 'What does ‘touch’ mean?', c: ['to look up at', 'to draw with a pen', 'to put your hand on', 'to listen to'], a: 2 },
+      { q: 'How do the stones in the cave grow?', c: ['very fast', 'only in the sun', 'very slowly', 'only in one day'], a: 2 },
     ],
     lines: [
       ['해설', 'Jiwoo and the leader stood in front of a cave.'],
@@ -280,8 +280,8 @@ export default {
       'What name would you give to a new island?',
     ],
     quiz: [
-      { q: 'What does ‘smoke’ look like?', c: ['a gray cloud from a fire', 'a small green plant', 'a round white stone', 'a cold blue river'], a: 0 },
-      { q: 'How did the first plants come to the island?', c: ['A sailor planted them.', 'A giant brought them.', 'Seeds came by sea.', 'A scientist bought them.'], a: 2 },
+      { q: 'What is ‘smoke’?', c: ['a cold blue river', 'a small green plant', 'a round white stone', 'a gray cloud from a fire'], a: 3 },
+      { q: 'How did the first plants come to the island?', c: ['Seeds came by sea.', 'A giant brought them.', 'A sailor planted them.', 'A scientist bought them.'], a: 0 },
     ],
     lines: [
       ['해설', 'This story comes from a real event near Iceland in 1963.'],
@@ -317,8 +317,8 @@ export default {
       'Do you like to play with sand?',
     ],
     quiz: [
-      { q: 'What is a ‘desert’?', c: ['a cold mountain', 'a deep sea', 'a dry land with little rain', 'a big green forest'], a: 2 },
-      { q: 'What can stop the dune?', c: ['the lizard', 'the grass', 'the rock', 'the moon'], a: 1 },
+      { q: 'What is a ‘desert’?', c: ['a cold mountain', 'a dry land with little rain', 'a deep sea', 'a big green forest'], a: 1 },
+      { q: 'What can stop the dune?', c: ['the lizard', 'the moon', 'the rock', 'the grass'], a: 3 },
     ],
     lines: [
       ['해설', 'A big sand dune lived in the desert.'],
@@ -355,8 +355,8 @@ export default {
       'What can you do to help the Earth?',
     ],
     quiz: [
-      { q: 'What does ‘heavy’ mean?', c: ['easy to break', 'hard to see', 'easy to melt', 'hard to lift'], a: 3 },
-      { q: 'What was the glacier at first?', c: ['snow', 'a big rock', 'a river', 'sand'], a: 0 },
+      { q: 'What does ‘heavy’ mean?', c: ['easy to break', 'hard to lift', 'easy to melt', 'hard to see'], a: 1 },
+      { q: 'What was the glacier at first?', c: ['sand', 'a big rock', 'a river', 'snow'], a: 3 },
     ],
     lines: [
       ['해설', 'Yuna lived near a high mountain.'],
@@ -393,7 +393,7 @@ export default {
       'Is there a river near your home?',
     ],
     quiz: [
-      { q: 'What does ‘wide’ mean?', c: ['small from side to side', 'big from side to side', 'dark at night', 'hot to touch'], a: 1 },
+      { q: 'What does ‘wide’ mean?', c: ['big from side to side', 'small from side to side', 'dark at night', 'hot to touch'], a: 0 },
       { q: 'How did the water taste near the sea?', c: ['sweet', 'sour', 'spicy', 'salty'], a: 3 },
     ],
     lines: [
@@ -432,7 +432,7 @@ export default {
       'What is the best thing you saw in the night sky?',
     ],
     quiz: [
-      { q: 'What does ‘bright’ mean?', c: ['cold and wet', 'sad and quiet', 'full of light', 'far from home'], a: 2 },
+      { q: 'What does ‘bright’ mean?', c: ['cold and wet', 'full of light', 'sad and quiet', 'far from home'], a: 1 },
       { q: 'In the old story, who made the lights?', c: ['a fox', 'a bear', 'the Moon', 'a king'], a: 0 },
     ],
     lines: [
@@ -472,7 +472,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘kind’ mean?', c: ['nice to others', 'angry at others', 'very loud', 'very tall'], a: 0 },
-      { q: 'Hajun counted two seconds. What did he find out?', c: ['how old the mountain was', 'how far the rock wall was', 'how cold the wind was', 'how high the sky was'], a: 1 },
+      { q: 'Hajun counted two seconds. What did he find out?', c: ['how old the mountain was', 'how high the sky was', 'how cold the wind was', 'how far the rock wall was'], a: 3 },
     ],
     lines: [
       ['해설', 'Hajun went to a valley with his grandpa.'],
@@ -511,8 +511,8 @@ export default {
       'What colors do you see in the evening sky?',
     ],
     quiz: [
-      { q: 'What does ‘race’ mean here?', c: ['a warm coat', 'a night song', 'a big cloud', 'a running game'], a: 3 },
-      { q: 'Why is the sky blue at noon?', c: ['Red goes to sleep.', 'Blue goes all over the sky.', 'The sea is in the sky.', 'The Sun turns blue.'], a: 1 },
+      { q: 'What does ‘race’ mean here?', c: ['a running game', 'a night song', 'a big cloud', 'a warm coat'], a: 0 },
+      { q: 'Why is the sky blue at noon?', c: ['Red goes to sleep.', 'The sea is in the sky.', 'Blue goes all over the sky.', 'The Sun turns blue.'], a: 2 },
     ],
     lines: [
       ['해설', 'Welcome to the race of the colors!'],
@@ -549,8 +549,8 @@ export default {
       'What should we do when a typhoon comes?',
     ],
     quiz: [
-      { q: 'What does ‘strong’ mean here?', c: ['full of power', 'full of colors', 'very quiet', 'very short'], a: 0 },
-      { q: 'What was it like in the eye of the typhoon?', c: ['dark and noisy', 'cold and snowy', 'calm and sunny', 'wet and windy'], a: 2 },
+      { q: 'What does ‘strong’ mean here?', c: ['full of colors', 'full of power', 'very quiet', 'very short'], a: 1 },
+      { q: 'What was it like in the eye of the typhoon?', c: ['dark and noisy', 'calm and sunny', 'cold and snowy', 'wet and windy'], a: 1 },
     ],
     lines: [
       ['해설', 'A special plane flew over the sea.'],
@@ -588,8 +588,8 @@ export default {
       'What do you like to do on a snowy day?',
     ],
     quiz: [
-      { q: 'What is an ‘icicle’?', c: ['a long piece of hanging ice', 'a warm winter hat', 'a snowman with a carrot', 'a small house on a hill'], a: 0 },
-      { q: 'Why did Grandma say, “Stop”?', c: ['The soup was hot.', 'The snow was deep.', 'The dog was sleeping.', 'The icicle could fall.'], a: 3 },
+      { q: 'What is an ‘icicle’?', c: ['a snowman with a carrot', 'a warm winter hat', 'a long piece of hanging ice', 'a small house on a hill'], a: 2 },
+      { q: 'Why did Grandma say, “Stop”?', c: ['The soup was hot.', 'The snow was deep.', 'The icicle could fall.', 'The dog was sleeping.'], a: 2 },
     ],
     lines: [
       ['해설', 'It snowed a lot. The next day was sunny.'],
@@ -626,8 +626,8 @@ export default {
       'What small animals can you find under a leaf?',
     ],
     quiz: [
-      { q: 'What does ‘count’ mean?', c: ['to eat leaves', 'to run away', 'to find how many', 'to dig a hole'], a: 2 },
-      { q: 'What do the animals in the soil eat?', c: ['old leaves', 'fresh fish', 'sweet candy', 'small stones'], a: 0 },
+      { q: 'What does ‘count’ mean?', c: ['to find how many', 'to run away', 'to eat leaves', 'to dig a hole'], a: 0 },
+      { q: 'What do the animals in the soil eat?', c: ['sweet candy', 'fresh fish', 'old leaves', 'small stones'], a: 2 },
     ],
     lines: [
       ['해설', 'There was dark soil under a big tree.'],
@@ -664,8 +664,8 @@ export default {
       'What kind of stone do you like?',
     ],
     quiz: [
-      { q: 'What does ‘sharp’ mean?', c: ['round like a ball', 'warm like the Sun', 'with an edge that can cut', 'soft like bread'], a: 2 },
-      { q: 'What did Daon do with the pebble at the end?', c: ['She put it back by the sea.', 'She took it home.', 'She threw it at a tree.', 'She gave it to her grandma.'], a: 0 },
+      { q: 'What does ‘sharp’ mean?', c: ['round like a ball', 'with an edge that can cut', 'warm like the Sun', 'soft like bread'], a: 1 },
+      { q: 'What did Daon do with the pebble at the end?', c: ['She gave it to her grandma.', 'She took it home.', 'She threw it at a tree.', 'She put it back by the sea.'], a: 3 },
     ],
     lines: [
       ['해설', 'Daon found a smooth stone on the beach.'],
@@ -702,8 +702,8 @@ export default {
       'What happens when you put ice in water?',
     ],
     quiz: [
-      { q: 'What does ‘float’ mean?', c: ['to break in two', 'to stay on top of water', 'to fall to the bottom', 'to turn into snow'], a: 1 },
-      { q: 'Where was the water less cold?', c: ['on the ice', 'in the snow', 'near the grass', 'at the bottom'], a: 3 },
+      { q: 'What does ‘float’ mean?', c: ['to stay on top of water', 'to break in two', 'to fall to the bottom', 'to turn into snow'], a: 0 },
+      { q: 'Where was the water less cold?', c: ['on the ice', 'in the snow', 'at the bottom', 'near the grass'], a: 2 },
     ],
     lines: [
       ['해설', 'It was a cold winter night at the lake.'],
@@ -740,7 +740,7 @@ export default {
       'How do you feel in a warm bath?',
     ],
     quiz: [
-      { q: 'In the story, what does ‘hurt’ mean?', c: ['very clean', 'long and thin', 'in pain', 'white as snow'], a: 2 },
+      { q: 'In the story, what does ‘hurt’ mean?', c: ['very clean', 'long and thin', 'white as snow', 'in pain'], a: 3 },
       { q: 'What was the hot spring water at first?', c: ['rain', 'milk', 'sea water', 'snow in a cup'], a: 0 },
     ],
     lines: [

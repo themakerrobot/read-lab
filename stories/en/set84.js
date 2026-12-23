@@ -6,8 +6,8 @@ export default {
     names: { 해설: 'Narrator', 하린: 'Harin', 할머니: 'Grandma', 선생님: 'Teacher' },
     outro: ['Did you like Harin’s parachute?', 'What would you learn from the old kite?', 'What old game do you know?'],
     quiz: [
-      { q: 'What does ‘on purpose’ mean?', c: ['by mistake', 'very slowly', 'because she wanted to', 'with a friend'], a: 2 },
-      { q: 'What did Grandma’s old kite have?', c: ['a hole in the middle', 'a very long tail', 'a picture of an egg', 'two small wheels'], a: 0 },
+      { q: 'What does ‘on purpose’ mean?', c: ['by mistake', 'because she wanted to', 'very slowly', 'with a friend'], a: 1 },
+      { q: 'What did Grandma’s old kite have?', c: ['a picture of an egg', 'a very long tail', 'a hole in the middle', 'two small wheels'], a: 2 },
     ],
     lines: [
       ['해설', 'Harin made a parachute for an egg.'],
@@ -37,8 +37,8 @@ export default {
     names: { 해설: 'Narrator', 항우: 'Xiang Yu', 신하: 'Adviser', 유방: 'Liu Bang', 아이: 'Child' },
     outro: ['Did you enjoy the story?', 'Would you stay, or would you go home?', 'Who do you tell first about good news?'],
     quiz: [
-      { q: 'What does ‘hometown’ mean?', c: ['a big palace', 'the place where you grew up', 'a dark road', 'a new market'], a: 1 },
-      { q: 'What did Liu Bang teach the children?', c: ['how to ride', 'how to sew', 'how to cook', 'a song'], a: 3 },
+      { q: 'What does ‘hometown’ mean?', c: ['a palace where a king lives', 'a road with no lights', 'the place where you grew up', 'a market that opens at night'], a: 2 },
+      { q: 'What did Liu Bang teach the children?', c: ['how to ride', 'a song', 'how to cook', 'how to sew'], a: 1 },
     ],
     lines: [
       ['해설', 'Long ago in China, there was a strong general.'],
@@ -69,8 +69,8 @@ export default {
     names: { 해설: 'Narrator', 두예: 'General Du Yu', 장수: 'Officer', 병사: 'Soldier' },
     outro: ['Did you like the bamboo story?', 'Would you stop, or would you keep going?', 'What was hard at first, but easy later?'],
     quiz: [
-      { q: 'What does ‘split’ mean?', c: ['cut into parts', 'grow tall', 'wash with water', 'paint green'], a: 0 },
-      { q: 'When did the officer want to come back?', c: ['in the morning', 'in spring', 'in winter', 'the next day'], a: 2 },
+      { q: 'What does ‘split’ mean?', c: ['paint green', 'grow tall', 'wash with water', 'cut into parts'], a: 3 },
+      { q: 'When did the officer want to come back?', c: ['in winter', 'in spring', 'in the morning', 'the next day'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago in China, two countries were at war.'],
@@ -100,8 +100,8 @@ export default {
     names: { 해설: 'Narrator', 한신: 'Han Xin', 병사: 'Soldier', 진여: 'Chen Yu', 부하장수: 'Officer' },
     outro: ['Was the story exciting?', 'How would you feel with a river behind you?', 'When did you try your very best?'],
     quiz: [
-      { q: 'What does ‘empty’ mean?', c: ['very noisy', 'very high', 'full of flags', 'with nobody inside'], a: 3 },
-      { q: 'Where did Han Xin’s soldiers stand?', c: ['on a mountain', 'with a river behind them', 'inside a forest', 'on the castle wall'], a: 1 },
+      { q: 'What does ‘empty’ mean?', c: ['very noisy', 'with nobody inside', 'full of flags', 'very high'], a: 1 },
+      { q: 'Where did Han Xin’s soldiers stand?', c: ['on a mountain', 'inside a forest', 'with a river behind them', 'on the castle wall'], a: 2 },
     ],
     lines: [
       ['해설', 'General Han Xin had a small army.'],
@@ -132,7 +132,7 @@ export default {
     outro: ['What did you think of Zhao Gao?', 'What would you say, a deer or a horse?', 'Were you ever brave and honest?'],
     quiz: [
       { q: 'What does ‘honest’ mean?', c: ['telling the truth', 'feeling afraid', 'being strong', 'looking angry'], a: 0 },
-      { q: 'What animal did Zhao Gao bring?', c: ['a horse', 'a cow', 'a deer', 'a tiger'], a: 2 },
+      { q: 'What animal did Zhao Gao bring?', c: ['a horse', 'a cow', 'a tiger', 'a deer'], a: 3 },
     ],
     lines: [
       ['해설', 'Long ago, a Chinese emperor only liked to play.'],
@@ -163,8 +163,8 @@ export default {
     names: { 해설: 'Narrator', 제갈량: 'Zhuge Liang', 마속: 'Ma Su', 왕평: 'Wang Ping', 신하: 'Adviser' },
     outro: ['How did you feel about the story?', 'What would you do for Ma Su?', 'What rule is important to you?'],
     quiz: [
-      { q: 'What does ‘fair’ mean?', c: ['very sad', 'the same for everyone', 'full of water', 'hard to climb'], a: 1 },
-      { q: 'Where did Ma Su take his soldiers?', c: ['to the top of a mountain', 'to a river', 'to a palace', 'to a small island'], a: 0 },
+      { q: 'What does ‘fair’ mean?', c: ['very sad', 'hard to climb', 'full of water', 'the same for everyone'], a: 3 },
+      { q: 'Where did Ma Su take his soldiers?', c: ['to a palace', 'to a river', 'to the top of a mountain', 'to a small island'], a: 2 },
     ],
     lines: [
       ['해설', 'Zhuge Liang was the leader of a country named Shu.'],
@@ -194,8 +194,8 @@ export default {
     names: { 해설: 'Narrator', 제갈량: 'Zhuge Liang', 맹획: 'Meng Huo', 장수: 'Officer' },
     outro: ['Did you count to seven?', 'When would you open your heart?', 'Who waits for you with a smile?'],
     quiz: [
-      { q: 'What does ‘let him go’ mean?', c: ['tie him up', 'shout at him', 'run after him', 'make him free'], a: 3 },
-      { q: 'What did Zhuge Liang want to win?', c: ['a big horse', 'much gold', 'Meng Huo’s heart', 'a new castle'], a: 2 },
+      { q: 'What does ‘let him go’ mean?', c: ['tie him up', 'shout at him', 'make him free', 'run after him'], a: 2 },
+      { q: 'What did Zhuge Liang want to win?', c: ['a big horse', 'Meng Huo’s heart', 'much gold', 'a new castle'], a: 1 },
     ],
     lines: [
       ['해설', 'Zhuge Liang of Shu caught a man named Meng Huo.'],
@@ -227,7 +227,7 @@ export default {
     outro: ['Did you like the autumn story?', 'What would you do in the old village?', 'What do you like to do in autumn?'],
     quiz: [
       { q: 'What does ‘autumn’ mean?', c: ['the season after summer', 'the first day of spring', 'a very cold night', 'a green field'], a: 0 },
-      { q: 'What did the soldier worry about?', c: ['a big fire', 'heavy rain', 'a lost horse', 'riders from the north'], a: 3 },
+      { q: 'What did the soldier worry about?', c: ['a big fire', 'heavy rain', 'riders from the north', 'a lost horse'], a: 2 },
     ],
     lines: [
       ['해설', 'It was autumn. Juni was at Grandpa’s farm.'],
@@ -257,7 +257,7 @@ export default {
     names: { 해설: 'Narrator', 정숭: 'Zheng Chong', 황제: 'Emperor', 조창: 'Zhao Chang', 백성: 'Visitor' },
     outro: ['What did you think of the story?', 'Would you believe Zheng Chong?', 'Where do you see many people?'],
     quiz: [
-      { q: 'What does ‘crowded’ mean?', c: ['very clean', 'far away', 'full of people', 'made of wood'], a: 2 },
+      { q: 'What does ‘crowded’ mean?', c: ['very clean', 'far away', 'made of wood', 'full of people'], a: 3 },
       { q: 'Why did the emperor call Zheng Chong?', c: ['He wanted new shoes.', 'He believed bad words about him.', 'He wanted to give him gold.', 'He was sick.'], a: 1 },
     ],
     lines: [
@@ -288,8 +288,8 @@ export default {
     names: { 해설: 'Narrator', 호랑이: 'Tiger', 여우: 'Fox', 곰: 'Bear', 부엉이: 'Owl' },
     outro: ['Did you like Fox and Bear?', 'Who would you give the key to?', 'Who helps you without big words?'],
     quiz: [
-      { q: 'What does ‘roof’ mean?', c: ['the floor', 'the top of a house', 'a small key', 'a bag of nuts'], a: 1 },
-      { q: 'What did Bear do in the rain?', c: ['He moved the acorns.', 'He slept at home.', 'He took a big bag.', 'He sang for Tiger.'], a: 0 },
+      { q: 'What does ‘roof’ mean?', c: ['the top of a house', 'the floor', 'a small key', 'a bag of nuts'], a: 0 },
+      { q: 'What did Bear do in the rain?', c: ['He sang for Tiger.', 'He slept at home.', 'He took a big bag.', 'He moved the acorns.'], a: 3 },
     ],
     lines: [
       ['해설', 'Tiger needed someone to guard the acorns for winter.'],
@@ -320,7 +320,7 @@ export default {
     outro: ['How did you feel about Wu Zixu?', 'Would you help a new person?', 'Who understands your heart?'],
     quiz: [
       { q: 'What does ‘pain’ mean?', c: ['a warm coat', 'a long trip', 'a funny song', 'a hurt feeling'], a: 3 },
-      { q: 'What happened to Wu Zixu before?', c: ['He lost his shoes.', 'He lost his father and brother.', 'He became a king.', 'He found gold.'], a: 1 },
+      { q: 'What happened to Wu Zixu before?', c: ['He lost his shoes.', 'He became a king.', 'He lost his father and brother.', 'He found gold.'], a: 2 },
     ],
     lines: [
       ['해설', 'On a rainy day, a man came to Wu.'],
@@ -352,8 +352,8 @@ export default {
     names: { 해설: 'Narrator', 소금장수: 'Salt Seller', 할머니: 'Old Woman', 이웃: 'Neighbor' },
     outro: ['Did this story warm your heart?', 'How would you thank the old woman?', 'Who do you want to thank?'],
     quiz: [
-      { q: 'What does ‘forget’ mean?', c: ['to thank someone', 'to not remember', 'to eat together', 'to fix a wall'], a: 1 },
-      { q: 'What did the old woman cook?', c: ['a big fish', 'sweet cake', 'rice soup', 'hot corn'], a: 2 },
+      { q: 'What does ‘forget’ mean?', c: ['to thank someone', 'to fix a wall', 'to eat together', 'to not remember'], a: 3 },
+      { q: 'What did the old woman cook?', c: ['rice soup', 'sweet cake', 'a big fish', 'hot corn'], a: 0 },
     ],
     lines: [
       ['해설', 'One winter night, a salt seller walked in deep snow.'],
@@ -384,8 +384,8 @@ export default {
     names: { 해설: 'Narrator', 달래: 'Dallae', 돌이: 'Dori', 스승님: 'Master' },
     outro: ['Did you like the jade rabbits?', 'What would you learn from Dori?', 'What did you learn from a mistake?'],
     quiz: [
-      { q: 'What does ‘smooth’ mean?', c: ['not rough', 'not old', 'very heavy', 'very loud'], a: 0 },
-      { q: 'What broke when Dori worked too fast?', c: ['the master’s cup', 'the rough stone', 'the rabbit’s tail', 'the rabbit’s ear'], a: 3 },
+      { q: 'What does ‘smooth’ mean?', c: ['very loud', 'not old', 'very heavy', 'not rough'], a: 3 },
+      { q: 'What broke when Dori worked too fast?', c: ['the rabbit’s ear', 'the rough stone', 'the rabbit’s tail', 'the master’s cup'], a: 0 },
     ],
     lines: [
       ['해설', 'Dallae and Dori learned to work with jade.'],
@@ -415,8 +415,8 @@ export default {
     names: { 해설: 'Narrator', 사마천: 'Sima Qian', 아버지: 'Father', 황제: 'Emperor' },
     outro: ['What did you think of Sima Qian?', 'Would you keep writing the book?', 'What do you want to finish?'],
     quiz: [
-      { q: 'What does ‘finish’ mean?', c: ['start again', 'throw away', 'do it to the end', 'ask for help'], a: 2 },
-      { q: 'What kind of book did Sima Qian write?', c: ['a history book', 'a cook book', 'a song book', 'a book about cows'], a: 0 },
+      { q: 'What does ‘finish’ mean?', c: ['do it to the end', 'throw away', 'start again', 'ask for help'], a: 0 },
+      { q: 'What kind of book did Sima Qian write?', c: ['a cook book', 'a history book', 'a song book', 'a book about cows'], a: 1 },
     ],
     lines: [
       ['해설', 'Late at night, Sima Qian wrote a letter.'],
@@ -447,7 +447,7 @@ export default {
     names: { 해설: 'Narrator', 산이: 'Sani', 할아버지: 'Grandpa', 선왕: 'King Xuan', 맹자: 'Mencius' },
     outro: ['Was Sani funny in the tree?', 'What would you do as the king?', 'When did you try a new way?'],
     quiz: [
-      { q: 'What does ‘climb’ mean?', c: ['go up', 'fall down', 'swim fast', 'sit still'], a: 0 },
+      { q: 'What does ‘climb’ mean?', c: ['swim fast', 'fall down', 'go up', 'sit still'], a: 2 },
       { q: 'What did Mencius tell the king to do?', c: ['catch many fish', 'start a war', 'help his people live well', 'plant tall trees'], a: 2 },
     ],
     lines: [
@@ -480,7 +480,7 @@ export default {
     outro: ['What did you think of the duke?', 'How would you feel, if you were the duke?', 'What can you do first for others?'],
     quiz: [
       { q: 'What does ‘copy’ mean?', c: ['sell something', 'do the same thing', 'stop a game', 'tell a lie'], a: 1 },
-      { q: 'What did Yan Ying’s shop have on the door?', c: ['a horse’s tail', 'a long belt', 'a red flag', 'a cow’s head'], a: 3 },
+      { q: 'What did Yan Ying’s shop have on the door?', c: ['a horse’s tail', 'a cow’s head', 'a red flag', 'a long belt'], a: 1 },
     ],
     lines: [
       ['해설', 'Duke Ling of Qi liked a strange game.'],
@@ -511,7 +511,7 @@ export default {
     names: { 해설: 'Narrator', 자공: 'Zigong', 공자: 'Confucius', 장인: 'Jade Worker' },
     outro: ['Did you enjoy this story?', 'What would you ask Confucius?', 'What do you want to do better?'],
     quiz: [
-      { q: 'What does ‘polite’ mean?', c: ['having much money', 'being very fast', 'being kind and good to others', 'being hungry'], a: 2 },
+      { q: 'What does ‘polite’ mean?', c: ['being kind and good to others', 'being very fast', 'having much money', 'being hungry'], a: 0 },
       { q: 'How did Confucius feel at the end?', c: ['happy', 'angry', 'sleepy', 'afraid'], a: 0 },
     ],
     lines: [
@@ -542,7 +542,7 @@ export default {
     names: { 해설: 'Narrator', 조조: 'Cao Cao', 양수: 'Yang Xiu', 병사: 'Soldier', 장수: 'Officer' },
     outro: ['Was the password funny?', 'Would you stay, or would you go home?', 'What old thing do you still keep?'],
     quiz: [
-      { q: 'What does ‘pack’ mean?', c: ['cook dinner', 'stand guard', 'walk in the dark', 'put things in a bag'], a: 3 },
+      { q: 'What does ‘pack’ mean?', c: ['cook dinner', 'put things in a bag', 'walk in the dark', 'stand guard'], a: 1 },
       { q: 'Who understood the password?', c: ['the soldier', 'Yang Xiu', 'the officer', 'Liu Bei'], a: 1 },
     ],
     lines: [
@@ -574,8 +574,8 @@ export default {
     names: { 해설: 'Narrator', 민우: 'Minu', 할머니: 'Grandma', 장공: 'Duke Zhuang', 신하: 'Officer' },
     outro: ['Did you like Minu’s star pants?', 'How would you fix the hole?', 'When did you do something two times?'],
     quiz: [
-      { q: 'What does ‘sew’ mean?', c: ['wash clothes', 'fix with a needle and thread', 'cut with a knife', 'wear new pants'], a: 1 },
-      { q: 'What shape did Grandma put on the pants?', c: ['a star', 'a heart', 'a moon', 'a flower'], a: 0 },
+      { q: 'What does ‘sew’ mean?', c: ['wash clothes', 'cut with a knife', 'fix with a needle and thread', 'wear new pants'], a: 2 },
+      { q: 'What shape did Grandma put on the pants?', c: ['a flower', 'a heart', 'a moon', 'a star'], a: 3 },
     ],
     lines: [
       ['해설', 'Rip! Minu got a hole in his pants.'],
@@ -607,7 +607,7 @@ export default {
     outro: ['Did you like the two brothers?', 'What would you tell the two boys?', 'Who is as good as you at a game?'],
     quiz: [
       { q: 'What does ‘cousins’ mean?', c: ['two old teachers', 'boys in one class', 'guests from far away', 'children of brothers or sisters'], a: 3 },
-      { q: 'What happened to the rice?', c: ['The guest ate it all.', 'A dog took it.', 'It became soft rice soup.', 'It fell on the floor.'], a: 2 },
+      { q: 'What happened to the rice?', c: ['It became soft rice soup.', 'A dog took it.', 'The guest ate it all.', 'It fell on the floor.'], a: 0 },
     ],
     lines: [
       ['해설', 'Two boys were cousins. Their fathers were brothers.'],

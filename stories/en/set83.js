@@ -10,8 +10,8 @@ export default {
       'What round things can you find near you?',
     ],
     quiz: [
-      { q: 'The asteroid says, “I am bumpy.” What does ‘bumpy’ mean?', c: ['not smooth', 'very bright', 'very cold', 'not heavy'], a: 0 },
-      { q: 'What made the Earth round?', c: ['wind', 'rain', 'the Moon', 'gravity'], a: 3 },
+      { q: 'The asteroid says, “I am bumpy.” What does ‘bumpy’ mean?', c: ['very bright', 'not smooth', 'very cold', 'not heavy'], a: 1 },
+      { q: 'What made the Earth round?', c: ['wind', 'gravity', 'the Moon', 'rain'], a: 1 },
     ],
     lines: [
       ['해설', 'A small asteroid flew through space.'],
@@ -46,8 +46,8 @@ export default {
       'What would happen at home with no gravity?',
     ],
     quiz: [
-      { q: 'What does ‘drop’ mean here?', c: ['draw a picture', 'let something fall', 'read a book', 'eat an apple'], a: 1 },
-      { q: 'Why did the flat paper fall slowly?', c: ['It was heavy.', 'Grandma held it.', 'Air pushed up on it.', 'It had no gravity.'], a: 2 },
+      { q: 'What does ‘drop’ mean here?', c: ['draw a picture', 'read a book', 'let something fall', 'eat an apple'], a: 2 },
+      { q: 'Why did the flat paper fall slowly?', c: ['It was heavy.', 'Air pushed up on it.', 'Grandma held it.', 'It had no gravity.'], a: 1 },
     ],
     lines: [
       ['해설', 'An apple rolled and fell to the floor.'],
@@ -63,7 +63,7 @@ export default {
       ['도윤', 'One, two, three! They fell almost together!'],
       ['할머니', 'Air pushed up on the flat paper.'],
       ['할머니', 'So it fell slowly.'],
-      ['도윤', 'Why don’t people under the Earth fall into space?'],
+      ['도윤', 'Why don’t people on the bottom of the Earth fall into space?'],
       ['할머니', 'Gravity pulls everyone to the center of the Earth.'],
       ['할머니', 'Down is always under your feet.'],
       ['할머니', 'The Moon has gravity, too. But it is weak.'],
@@ -82,7 +82,7 @@ export default {
       'What thing do you want to look inside?',
     ],
     quiz: [
-      { q: 'The crust is like the ‘shell’ of an egg. Where is a shell?', c: ['in the middle', 'under the table', 'on the outside', 'in the water'], a: 2 },
+      { q: 'The crust is like the ‘shell’ of an egg. Where is a shell?', c: ['on the outside', 'under the table', 'in the middle', 'in the water'], a: 0 },
       { q: 'What is the outer core made of?', c: ['cold ice', 'melted metal', 'soft sand', 'salty water'], a: 1 },
     ],
     lines: [
@@ -119,7 +119,7 @@ export default {
     ],
     quiz: [
       { q: '“Cover your head!” What does ‘cover’ mean?', c: ['wash it', 'shake it', 'turn it around', 'put something over it'], a: 3 },
-      { q: 'How fast do the plates move?', c: ['as slowly as nails grow', 'as fast as a bike', 'as fast as a bird', 'as fast as a train'], a: 0 },
+      { q: 'How fast do the plates move?', c: ['as fast as a bike', 'as slowly as nails grow', 'as fast as a bird', 'as fast as a train'], a: 1 },
     ],
     lines: [
       ['해설', 'It was earthquake practice day at school.'],
@@ -154,14 +154,14 @@ export default {
       'What would you like to leave for the future?',
     ],
     quiz: [
-      { q: 'The ammonite sank to the ‘bottom’ of the sea. Where is it?', c: ['the top part', 'the lowest part', 'the beach', 'the sky'], a: 1 },
-      { q: 'Where did the child find the ammonite?', c: ['in a fish', 'in a shop', 'in a boat', 'in a rock'], a: 3 },
+      { q: 'The ammonite sank to the ‘bottom’ of the sea. Where is it?', c: ['the top part', 'the beach', 'the lowest part', 'the sky'], a: 2 },
+      { q: 'Where did the child find the ammonite?', c: ['in a fish', 'in a rock', 'in a boat', 'in a shop'], a: 1 },
     ],
     lines: [
       ['해설', 'This is the story of an ammonite.'],
       ['암모나이트', 'I lived in the sea in the time of dinosaurs.'],
       ['암모나이트', 'I look like a snail. But squid are my family.'],
-      ['해설', 'One day, its long life ended.'],
+      ['해설', 'One day, its life ended.'],
       ['해설', 'It sank to the bottom of the sea.'],
       ['파도', 'Step one! You need a blanket of mud.'],
       ['해설', 'Soft mud covered the ammonite.'],
@@ -226,8 +226,8 @@ export default {
       'Who do you want to watch the stars with?',
     ],
     quiz: [
-      { q: 'Starlight went ‘straight’ through space. How did it go?', c: ['in a circle', 'up and down', 'very slowly', 'in one line, with no turns'], a: 3 },
-      { q: 'What makes the stars twinkle?', c: ['moving air', 'a big fire', 'the Moon', 'rain clouds'], a: 0 },
+      { q: 'Starlight went ‘straight’ through space. How did it go?', c: ['around in a big circle', 'up and down like a wave', 'in one line, with no turns', 'slowly, with many stops'], a: 2 },
+      { q: 'What makes the stars twinkle?', c: ['rain clouds', 'a big fire', 'the Moon', 'moving air'], a: 3 },
     ],
     lines: [
       ['해설', 'Listen! A little light is talking.'],
@@ -263,8 +263,8 @@ export default {
       'When did sunshine make you happy?',
     ],
     quiz: [
-      { q: 'The Sun has a hot ‘center’. Where is the center?', c: ['on the outside', 'far away', 'in the middle', 'on the ground'], a: 2 },
-      { q: 'How long does sunlight take to reach the Earth?', c: ['about eight days', 'about eight minutes', 'about eight years', 'about eight hours'], a: 1 },
+      { q: 'The Sun has a hot ‘center’. Where is the center?', c: ['on the outside', 'far away', 'on the ground', 'in the middle'], a: 3 },
+      { q: 'How long does sunlight take to reach the Earth?', c: ['about eight minutes', 'about eight days', 'about eight years', 'about eight hours'], a: 0 },
     ],
     lines: [
       ['해설', 'Welcome to Sky Radio!'],
@@ -299,7 +299,7 @@ export default {
       'What would you draw on the Moon?',
     ],
     quiz: [
-      { q: 'The Moon was very ‘quiet’. What does ‘quiet’ mean?', c: ['full of people', 'with no noise', 'with much rain', 'very warm'], a: 1 },
+      { q: 'The Moon was very ‘quiet’. What does ‘quiet’ mean?', c: ['full of people', 'with much rain', 'with no noise', 'very warm'], a: 2 },
       { q: 'How many people walked on the Moon?', c: ['two', 'five', 'one hundred', 'twelve'], a: 3 },
     ],
     lines: [
@@ -335,8 +335,8 @@ export default {
       'What do you want to tell yourself in 2061?',
     ],
     quiz: [
-      { q: 'Minho made a ‘promise’ to the comet. What is a promise?', c: ['words that say, “I will do it.”', 'a kind of ice', 'a long tail', 'a loud song'], a: 0 },
-      { q: 'What is the comet made of?', c: ['fire and gold', 'wood and glass', 'ice and dust', 'milk and sugar'], a: 2 },
+      { q: 'Minho made a ‘promise’ to the comet. What is a promise?', c: ['words that say, “Where are you?”', 'words that say, “I am very cold.”', 'words that say, “I will do it.”', 'words that say, “I do not know.”'], a: 2 },
+      { q: 'What is the comet made of?', c: ['ice and dust', 'wood and glass', 'fire and gold', 'milk and sugar'], a: 0 },
     ],
     lines: [
       ['해설', 'Minho wrote a letter to Halley’s Comet.'],
@@ -371,8 +371,8 @@ export default {
       'What did you see in the night sky?',
     ],
     quiz: [
-      { q: 'Some space bits are ‘tiny’. What does ‘tiny’ mean?', c: ['very loud', 'very old', 'very small', 'very wet'], a: 2 },
-      { q: 'What do we call a space rock that lands on the ground?', c: ['a meteorite', 'a comet', 'a planet', 'a cloud'], a: 0 },
+      { q: 'Some space bits are ‘tiny’. What does ‘tiny’ mean?', c: ['very small', 'very old', 'very loud', 'very wet'], a: 0 },
+      { q: 'What do we call a space rock that lands on the ground?', c: ['a comet', 'a meteorite', 'a planet', 'a cloud'], a: 1 },
     ],
     lines: [
       ['해설', 'It was a dark night in August.'],
@@ -408,7 +408,7 @@ export default {
       'What new name can you give the Milky Way?',
     ],
     quiz: [
-      { q: 'The lily leaf was ‘flat’. Which thing is flat?', c: ['a ball', 'a sheet of paper', 'an egg', 'a mountain'], a: 1 },
+      { q: 'The lily leaf was ‘flat’. Which thing is flat?', c: ['a ball', 'a mountain', 'an egg', 'a sheet of paper'], a: 3 },
       { q: 'What did Frog see in the telescope?', c: ['a river', 'some milk', 'a big fish', 'many stars'], a: 3 },
     ],
     lines: [
@@ -481,8 +481,8 @@ export default {
       'Were you ever afraid of something, and then not?',
     ],
     quiz: [
-      { q: 'The big star ‘fell in’ on itself. What happened to it?', c: ['It fell to the ground.', 'It became very small.', 'It flew away.', 'It got wet.'], a: 1 },
-      { q: 'What did the picture in 2019 look like?', c: ['a blue river', 'a white bird', 'a green leaf', 'an orange donut'], a: 3 },
+      { q: 'The big star ‘fell in’ on itself. What happened to it?', c: ['It fell to the ground.', 'It got wet.', 'It flew away.', 'It became very small.'], a: 3 },
+      { q: 'What did the picture in 2019 look like?', c: ['a blue river', 'an orange donut', 'a green leaf', 'a white bird'], a: 1 },
     ],
     lines: [
       ['해설', 'Today, the children put on a space play.'],
@@ -557,7 +557,7 @@ export default {
     ],
     quiz: [
       { q: 'Blue light ‘spreads’ the most. What does ‘spread’ mean?', c: ['go out in every way', 'stop and sleep', 'turn into water', 'get very heavy'], a: 0 },
-      { q: 'What color is the sky on the Moon in the day?', c: ['blue', 'yellow', 'black', 'green'], a: 2 },
+      { q: 'What color is the sky on the Moon in the day?', c: ['blue', 'yellow', 'green', 'black'], a: 3 },
     ],
     lines: [
       ['해설', 'Yuna was drawing a big sky.'],
@@ -592,8 +592,8 @@ export default {
       'What do you want to do first at the sea?',
     ],
     quiz: [
-      { q: 'Grandpa ‘boiled’ the sea water. What did he do?', c: ['He froze it.', 'He drank it.', 'He threw it away.', 'He made it very hot.'], a: 3 },
-      { q: 'What was left in the pot?', c: ['a fish', 'white salt', 'black sand', 'a small rock'], a: 1 },
+      { q: 'Grandpa ‘boiled’ the sea water. What did he do?', c: ['He froze it.', 'He drank it.', 'He made it very hot.', 'He threw it away.'], a: 2 },
+      { q: 'What was left in the pot?', c: ['white salt', 'a fish', 'black sand', 'a small rock'], a: 0 },
     ],
     lines: [
       ['해설', 'Bora was on Grandpa’s boat.'],
@@ -628,8 +628,8 @@ export default {
       'What is important but cannot be seen?',
     ],
     quiz: [
-      { q: 'The ball got ‘heavier’. What does ‘heavier’ mean?', c: ['It was prettier.', 'It had more weight.', 'It was smaller.', 'It had a new color.'], a: 1 },
-      { q: 'What did the horses try to do?', c: ['carry a big ball', 'eat some grass', 'run to the school', 'pull two metal cups apart'], a: 3 },
+      { q: 'The ball got ‘heavier’. What does ‘heavier’ mean?', c: ['It was prettier.', 'It had a new color.', 'It was smaller.', 'It had more weight.'], a: 3 },
+      { q: 'What did the horses try to do?', c: ['carry a big ball', 'pull two copper cups apart', 'run to the school', 'eat some grass'], a: 1 },
     ],
     lines: [
       ['해설', 'A proud scale lived in a school.'],
@@ -646,7 +646,7 @@ export default {
       ['하늘이', 'Then why doesn’t the air crush us?'],
       ['공기', 'I push from every side. Your body pushes back.'],
       ['공기', 'Long ago in Germany, a man did a famous test.'],
-      ['해설', 'He put two big metal cups together.'],
+      ['해설', 'He put two big copper cups together.'],
       ['해설', 'Then he took the air out from inside.'],
       ['공기', 'I pushed hard from the outside.'],
       ['해설', 'Many horses pulled. But the cups did not open!'],
@@ -665,7 +665,7 @@ export default {
       'Did you ever slip on something?',
     ],
     quiz: [
-      { q: 'The fairy says, “Now rub your hands.” What does ‘rub’ mean?', c: ['wash them in water', 'put them in your pockets', 'move them against each other', 'hold them up high'], a: 2 },
+      { q: 'The fairy says, “Now rub your hands.” What does ‘rub’ mean?', c: ['wash them in water', 'put them in your pockets', 'hold them up high', 'move them against each other'], a: 3 },
       { q: 'Why did Juni stop on the slide?', c: ['His rubber boots touched it.', 'He was too tired.', 'It was raining.', 'Seoyeon held his arm.'], a: 0 },
     ],
     lines: [
@@ -701,8 +701,8 @@ export default {
       'Can you stand on one foot? How do you do it?',
     ],
     quiz: [
-      { q: 'Dad moved to the ‘middle’. Where is the middle?', c: ['at the end', 'under the ground', 'on the top of a tree', 'the same way from both ends'], a: 3 },
-      { q: 'What did Seoa use for a seesaw at home?', c: ['a spoon and a cup', 'a ruler and a pencil', 'a book and a ball', 'a box and a hat'], a: 1 },
+      { q: 'Dad moved to the ‘middle’. Where is the middle?', c: ['halfway between both ends', 'under the ground', 'on the top of a tree', 'at the end'], a: 0 },
+      { q: 'What did Seoa use for a seesaw at home?', c: ['a spoon and a cup', 'a book and a ball', 'a ruler and a pencil', 'a box and a hat'], a: 2 },
     ],
     lines: [
       ['해설', 'Seoa and Dad sat on a seesaw.'],

@@ -11,7 +11,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘bowed’ mean?', c: ['ran away fast', 'jumped very high', 'fell asleep', 'put its head down'], a: 3 },
-      { q: 'What did people in Nara call the deer?', c: ['kings of the park', 'helpers of the gods', 'friends of the sea', 'children of the moon'], a: 1 },
+      { q: 'What did people in Nara call the deer?', c: ['kings of the park', 'friends of the sea', 'helpers of the gods', 'children of the moon'], a: 2 },
     ],
     lines: [
       ['해설', 'A deer pulled at Jungwoo’s shirt.'],
@@ -48,8 +48,8 @@ export default {
       'What food would you sell at your own stall?',
     ],
     quiz: [
-      { q: 'What does ‘neighbor’ mean?', c: ['someone who sells food', 'someone who drives a ship', 'someone who lives near', 'someone who is very old'], a: 2 },
-      { q: 'What is the name of the big train station?', c: ['Busan Station', 'Ohori Station', 'Kushida Station', 'Hakata Station'], a: 3 },
+      { q: 'What does ‘neighbor’ mean?', c: ['someone who lives near', 'someone who drives a ship', 'someone who sells food', 'someone who is very old'], a: 0 },
+      { q: 'What is the name of the big train station?', c: ['Busan Station', 'Ohori Station', 'Hakata Station', 'Kushida Station'], a: 2 },
     ],
     lines: [
       ['해설', 'Jungwoo took a ship from Busan to Fukuoka.'],
@@ -86,7 +86,7 @@ export default {
       'What do you eat for breakfast with your family?',
     ],
     quiz: [
-      { q: 'What does ‘steam’ mean?', c: ['hot, wet air from food', 'cold ice from a river', 'a small wooden chair', 'a song about tea'], a: 0 },
+      { q: 'What does ‘steam’ mean?', c: ['a small wooden chair', 'cold ice from a river', 'hot, wet air from food', 'a song about tea'], a: 2 },
       { q: 'What did the goats carry in their mouths?', c: ['tea cups', 'rice plants', 'gold coins', 'small fish'], a: 1 },
     ],
     lines: [
@@ -125,8 +125,8 @@ export default {
       'What do you like to do on a slow day?',
     ],
     quiz: [
-      { q: 'What does ‘yawning’ mean?', c: ['eating very fast', 'climbing up a tree', 'crying for help', 'opening the mouth when sleepy'], a: 3 },
-      { q: 'What did people in Chengdu use long ago for heavy coins?', c: ['paper money', 'tea leaves', 'bamboo sticks', 'silk hats'], a: 0 },
+      { q: 'What does ‘yawning’ mean?', c: ['eating very fast', 'climbing up a tree', 'opening the mouth when sleepy', 'crying for help'], a: 2 },
+      { q: 'What did people in Chengdu use long ago for heavy coins?', c: ['tea leaves', 'paper money', 'bamboo sticks', 'silk hats'], a: 1 },
     ],
     lines: [
       ['해설', 'Crunch, crunch, crunch. Who is eating?'],
@@ -165,7 +165,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘stairs’ mean?', c: ['a wide window', 'steps to go up', 'a warm drink', 'white clouds'], a: 1 },
-      { q: 'What do people eat at the summer party in Lhasa?', c: ['pizza', 'ice cream', 'yogurt', 'fish'], a: 2 },
+      { q: 'What do people eat at the summer party in Lhasa?', c: ['pizza', 'ice cream', 'fish', 'yogurt'], a: 3 },
     ],
     lines: [
       ['해설', 'Jungwoo wrote a postcard by the window.'],
@@ -202,8 +202,8 @@ export default {
       'What picture would you paint on your jeepney?',
     ],
     quiz: [
-      { q: 'What does ‘passed’ mean when people passed the money?', c: ['gave it to the next person', 'hid it in a bag', 'threw it away', 'counted it again'], a: 0 },
-      { q: 'What does halo-halo mean?', c: ['cold cold', 'run run', 'sweet home', 'mix mix'], a: 3 },
+      { q: 'What does ‘passed’ mean when people passed the money?', c: ['counted it again', 'hid it in a bag', 'threw it away', 'gave it to the next person'], a: 3 },
+      { q: 'What does halo-halo mean?', c: ['mix mix', 'run run', 'sweet home', 'cold cold'], a: 0 },
     ],
     lines: [
       ['해설', 'A bright, colorful bus stopped in front of Jungwoo.'],
@@ -239,7 +239,7 @@ export default {
       'What would you do on a big road with no cars?',
     ],
     quiz: [
-      { q: 'What does ‘giant’ mean?', c: ['very, very old', 'very quiet', 'very, very big', 'very sleepy'], a: 2 },
+      { q: 'What does ‘giant’ mean?', c: ['very, very old', 'very, very big', 'very quiet', 'very sleepy'], a: 1 },
       { q: 'When are there no cars on the big road?', c: ['on Monday night', 'on Sunday morning', 'on Friday morning', 'on Saturday night'], a: 1 },
     ],
     lines: [
@@ -277,8 +277,8 @@ export default {
       'Where would your train stop in your town?',
     ],
     quiz: [
-      { q: 'What does ‘circle’ mean?', c: ['a tall tower', 'a straight line', 'a round shape', 'a long skirt'], a: 2 },
-      { q: 'What do people in Yangon eat for breakfast?', c: ['fish soup with noodles', 'bread with jam', 'egg and rice cake', 'cold ice cream'], a: 0 },
+      { q: 'What does ‘circle’ mean?', c: ['a round shape', 'a straight line', 'a tall tower', 'a long skirt'], a: 0 },
+      { q: 'What do people in Yangon eat for breakfast?', c: ['egg and rice cake', 'bread with jam', 'fish soup with noodles', 'cold ice cream'], a: 2 },
     ],
     lines: [
       ['해설', 'Clack, clack. The train went very slowly.'],
@@ -315,8 +315,8 @@ export default {
       'Who would you like to share food with?',
     ],
     quiz: [
-      { q: 'What does ‘share’ mean?', c: ['keep it all', 'give some to others', 'cook it again', 'throw it away'], a: 1 },
-      { q: 'What is the river snack made from?', c: ['small red beans', 'elephant milk', 'orange leaves', 'plants from the river'], a: 3 },
+      { q: 'What does ‘share’ mean?', c: ['keep it all', 'throw it away', 'cook it again', 'give some to others'], a: 3 },
+      { q: 'What is the river snack made from?', c: ['small red beans', 'plants from the river', 'orange leaves', 'elephant milk'], a: 1 },
     ],
     lines: [
       ['해설', 'It was early morning. The street was still dark.'],
@@ -355,7 +355,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘flat’ mean?', c: ['not round or tall', 'very heavy', 'full of water', 'red and white'], a: 0 },
-      { q: 'What did many ships come to Colombo to buy?', c: ['gold', 'rice', 'cinnamon', 'wool'], a: 2 },
+      { q: 'What did many ships come to Colombo to buy?', c: ['cinnamon', 'rice', 'gold', 'wool'], a: 0 },
     ],
     lines: [
       ['해설', 'Smack! A ball flew high and fell near Jungwoo.'],
@@ -392,8 +392,8 @@ export default {
       'What color would you paint your town?',
     ],
     quiz: [
-      { q: 'What does ‘shadow’ mean?', c: ['a bright red star', 'a small round window', 'a tall stone gate', 'a dark shape made by light'], a: 3 },
-      { q: 'Why did people paint the city pink?', c: ['They spilled milk.', 'A prince came to visit.', 'The king lost a game.', 'It was very hot.'], a: 1 },
+      { q: 'What does ‘shadow’ mean?', c: ['a bright red star', 'a small round window', 'a dark shape made by light', 'a tall stone gate'], a: 2 },
+      { q: 'Why did people paint the city pink?', c: ['They spilled milk.', 'It was very hot.', 'The king lost a game.', 'A prince came to visit.'], a: 3 },
     ],
     lines: [
       ['해설', 'Priya met Jungwoo at the gate of Jaipur, India.'],
@@ -430,8 +430,8 @@ export default {
       'What wish would you make with a little light?',
     ],
     quiz: [
-      { q: 'What does ‘floated’ mean?', c: ['fell down the stairs', 'burned very fast', 'moved on the water', 'sang a song'], a: 2 },
-      { q: 'What must people do when a cow is in the street?', c: ['ride on the cow', 'call the police', 'give the cow a hat', 'let the cow go first'], a: 3 },
+      { q: 'What does ‘floated’ mean?', c: ['fell down the stairs', 'moved on the water', 'burned very fast', 'sang a song'], a: 1 },
+      { q: 'What must people do when a cow is in the street?', c: ['ride on the cow', 'call the police', 'let the cow go first', 'give the cow a hat'], a: 2 },
     ],
     lines: [
       ['해설', 'Splash, splash. A small boat moved on the river.'],
@@ -468,8 +468,8 @@ export default {
       'What do you love most about your town?',
     ],
     quiz: [
-      { q: 'What does ‘clapped’ mean?', c: ['hit two hands together', 'closed both eyes', 'jumped up and down', 'sat on the floor'], a: 0 },
-      { q: 'What does the name of the big square mean?', c: ['House of the King', 'Picture of the World', 'Bridge of Songs', 'Garden of Horses'], a: 1 },
+      { q: 'What does ‘clapped’ mean?', c: ['jumped up and down', 'closed both eyes', 'hit two hands together', 'sat on the floor'], a: 2 },
+      { q: 'What does the name of the big square mean?', c: ['Picture of the World', 'House of the King', 'Bridge of Songs', 'Garden of Horses'], a: 0 },
     ],
     lines: [
       ['해설', 'Jungwoo asked the Guide a question.'],
@@ -507,7 +507,7 @@ export default {
       'What place is special to you?',
     ],
     quiz: [
-      { q: 'What does ‘peace’ mean?', c: ['a big noise', 'a long wall', 'a fast train', 'no fighting'], a: 3 },
+      { q: 'What does ‘peace’ mean?', c: ['a big noise', 'no fighting', 'a fast train', 'a long wall'], a: 1 },
       { q: 'What are the buildings in Jerusalem made of?', c: ['light stone', 'red wood', 'blue glass', 'black iron'], a: 0 },
     ],
     lines: [
@@ -546,8 +546,8 @@ export default {
       'What would you shout from the top of a hill?',
     ],
     quiz: [
-      { q: 'What does ‘huge’ mean?', c: ['very old', 'very big', 'very cold', 'very soft'], a: 1 },
-      { q: 'Which things in the museum are about nine thousand years old?', c: ['stone seats', 'gold crowns', 'statues with big eyes', 'wooden doors'], a: 2 },
+      { q: 'What does ‘huge’ mean?', c: ['very big', 'very old', 'very cold', 'very soft'], a: 0 },
+      { q: 'Which things in the museum are about nine thousand years old?', c: ['stone seats', 'statues with big eyes', 'gold crowns', 'wooden doors'], a: 1 },
     ],
     lines: [
       ['해설', 'Jungwoo and Omar climbed up and up.'],
@@ -585,7 +585,7 @@ export default {
       'What stories do your grandparents tell you?',
     ],
     quiz: [
-      { q: 'What does ‘breath’ mean?', c: ['air we take in', 'a stone in the sea', 'a small boat', 'a white pearl'], a: 0 },
+      { q: 'What does ‘breath’ mean?', c: ['a white pearl', 'a stone in the sea', 'a small boat', 'air we take in'], a: 3 },
       { q: 'What does the National Museum look like?', c: ['a big fish', 'a sleeping camel', 'a tall ship', 'a desert rose'], a: 3 },
     ],
     lines: [
@@ -623,8 +623,8 @@ export default {
       'What color would you paint your front door?',
     ],
     quiz: [
-      { q: 'What does ‘knocked’ mean?', c: ['closed the door', 'painted the door', 'hit the door to make a sound', 'ran away from the door'], a: 2 },
-      { q: 'What did Queen Dido cut into long strips?', c: ['a red hat', 'a cow skin', 'a blue door', 'a ship'], a: 1 },
+      { q: 'What does ‘knocked’ mean?', c: ['hit the door to make a sound', 'painted the door', 'closed the door', 'ran away from the door'], a: 0 },
+      { q: 'What did Queen Dido cut into long strips?', c: ['a red hat', 'a blue door', 'a cow skin', 'a ship'], a: 2 },
     ],
     lines: [
       ['해설', 'Knock, knock! Jungwoo knocked on a blue door.'],
@@ -662,7 +662,7 @@ export default {
       'What would you do with one more month?',
     ],
     quiz: [
-      { q: 'What does ‘capital’ mean?', c: ['a very high mountain', 'a kind of bread', 'the main city of a country', 'the first day of the year'], a: 2 },
+      { q: 'What does ‘capital’ mean?', c: ['a very high mountain', 'a kind of bread', 'the first day of the year', 'the main city of a country'], a: 3 },
       { q: 'How many months are in a year in Ethiopia?', c: ['thirteen', 'ten', 'eleven', 'twenty'], a: 0 },
     ],
     lines: [
@@ -675,7 +675,7 @@ export default {
       ['안내인', 'It is high up, so the air is cool.'],
       ['안내인', 'The city began in 1886. Its name means new flower.'],
       ['해설', 'They went to the National Museum.'],
-      ['리디야', 'This is Lucy. She is our very old grandmother!'],
+      ['리디야', 'This is a copy of Lucy’s bones. She is our very old grandmother!'],
       ['안내인', 'She walked on two feet more than three million years ago.'],
       ['정우', 'She was smaller than me!'],
       ['해설', 'At noon, they went to Lidiya’s house.'],
@@ -701,8 +701,8 @@ export default {
       'How do you welcome guests at your home?',
     ],
     quiz: [
-      { q: 'What does ‘guests’ mean?', c: ['people who fish', 'people who visit', 'people who drive', 'people who teach'], a: 1 },
-      { q: 'What is in the big bowl of Senegal’s famous dish?', c: ['bread and cheese', 'noodles and egg', 'beans and ice', 'rice and fish'], a: 3 },
+      { q: 'What does ‘guests’ mean?', c: ['people who fish', 'people who teach', 'people who drive', 'people who visit'], a: 3 },
+      { q: 'What is in the big bowl of Senegal’s famous dish?', c: ['bread and cheese', 'noodles and egg', 'rice and fish', 'beans and ice'], a: 2 },
     ],
     lines: [
       ['해설', 'A strong wind came from the sea.'],
@@ -739,8 +739,8 @@ export default {
       'What day of the week were you born?',
     ],
     quiz: [
-      { q: 'What does ‘hunger’ mean?', c: ['needing food', 'loving music', 'being very tall', 'being born'], a: 0 },
-      { q: 'What day was Jungwoo born?', c: ['Friday', 'Saturday', 'Wednesday', 'Sunday'], a: 2 },
+      { q: 'What does ‘hunger’ mean?', c: ['loving music', 'needing food', 'being very tall', 'being born'], a: 1 },
+      { q: 'What day was Jungwoo born?', c: ['Friday', 'Saturday', 'Sunday', 'Wednesday'], a: 3 },
     ],
     lines: [
       ['해설', 'A boy ran up to Jungwoo with a big smile.'],

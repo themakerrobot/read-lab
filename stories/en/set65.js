@@ -10,8 +10,8 @@ export default {
       'Have you ever seen water drops on a leaf?',
     ],
     quiz: [
-      { q: 'What does ‘tiny’ mean?', c: ['very cold', 'very dark', 'very small', 'very loud'], a: 2 },
-      { q: 'What does the drop carry away from the leaf?', c: ['a frog', 'a flower', 'a fish', 'dust'], a: 3 },
+      { q: 'What does ‘tiny’ mean?', c: ['very cold', 'very dark', 'very loud', 'very small'], a: 3 },
+      { q: 'What does the drop carry away from the leaf?', c: ['dust', 'a flower', 'a fish', 'a frog'], a: 0 },
     ],
     lines: [
       ['해설', 'Plop! A drop of rain fell on a pond.'],
@@ -48,7 +48,7 @@ export default {
       'What plants have you seen near water?',
     ],
     quiz: [
-      { q: 'What does ‘sticky’ mean?', c: ['like glue', 'like ice', 'like sand', 'like a stone'], a: 0 },
+      { q: 'What does ‘sticky’ mean?', c: ['like a stone', 'like ice', 'like sand', 'like glue'], a: 3 },
       { q: 'Why does the sundew catch bugs?', c: ['It wants to play.', 'It has no sunlight.', 'It hates bugs.', 'The soil has little food.'], a: 3 },
     ],
     lines: [
@@ -86,8 +86,8 @@ export default {
       'When do you check something two times?',
     ],
     quiz: [
-      { q: 'What does ‘touch’ mean here?', c: ['look at it from far away', 'sing a song to it', 'give water to it', 'put a hand or leg on it'], a: 3 },
-      { q: 'How many touches close the leaf?', c: ['one', 'two', 'ten', 'none'], a: 1 },
+      { q: 'What does ‘touch’ mean here?', c: ['look at it from far away', 'sing a song to it', 'put a hand or leg on it', 'give water to it'], a: 2 },
+      { q: 'How many touches close the leaf?', c: ['one', 'ten', 'two', 'none'], a: 2 },
     ],
     lines: [
       ['해설', 'An ant reporter came to a plant by the window.'],
@@ -125,7 +125,7 @@ export default {
     ],
     quiz: [
       { q: 'What does ‘shy’ mean?', c: ['always very angry', 'a little afraid of others', 'good at running', 'hungry all day'], a: 1 },
-      { q: 'What moves out when the leaf folds?', c: ['sand', 'milk', 'water', 'light'], a: 2 },
+      { q: 'What moves out when the leaf folds?', c: ['sand', 'water', 'milk', 'light'], a: 1 },
     ],
     lines: [
       ['해설', 'It was the boy’s birthday. Grandma brought a small plant.'],
@@ -163,8 +163,8 @@ export default {
       'Did you ever change your mind about someone?',
     ],
     quiz: [
-      { q: 'What is a ‘desert’?', c: ['a big, deep sea', 'a dry land with little rain', 'a cold, icy river', 'a town with tall houses'], a: 1 },
-      { q: 'What are the spines of a cactus?', c: ['changed leaves', 'old roots', 'small bugs', 'dry flowers'], a: 0 },
+      { q: 'What is a ‘desert’?', c: ['a dry land with little rain', 'a big, deep sea', 'a cold, icy river', 'a town with tall houses'], a: 0 },
+      { q: 'What are the spines of a cactus?', c: ['dry flowers', 'old roots', 'small bugs', 'changed leaves'], a: 3 },
     ],
     lines: [
       ['해설', 'The animals opened a court in the hot desert.'],
@@ -201,8 +201,8 @@ export default {
       'How much did you grow this year?',
     ],
     quiz: [
-      { q: 'What does ‘hard’ mean here?', c: ['sweet and juicy', 'long and thin', 'strong, not soft', 'wet and cold'], a: 2 },
-      { q: 'Who sends food to the bamboo shoot?', c: ['the little boy', 'the grandpa', 'the older bamboo', 'the wind'], a: 2 },
+      { q: 'What does ‘hard’ mean here?', c: ['strong, not soft', 'long and thin', 'sweet and juicy', 'wet and cold'], a: 0 },
+      { q: 'Who sends food to the bamboo shoot?', c: ['the little boy', 'the older bamboo', 'the grandpa', 'the wind'], a: 1 },
     ],
     lines: [
       ['해설', 'One spring morning, a small shoot came up.'],
@@ -238,8 +238,8 @@ export default {
       'Did you ever pick up a pretty leaf?',
     ],
     quiz: [
-      { q: 'What does ‘hide’ mean?', c: ['be where no one can see you', 'be the tallest of all', 'be tired and hungry', 'be loud and happy'], a: 0 },
-      { q: 'When is Red made?', c: ['in spring', 'in fall', 'in summer', 'in winter'], a: 1 },
+      { q: 'What does ‘hide’ mean?', c: ['be loud and happy', 'be the tallest of all', 'be tired and hungry', 'be where no one can see you'], a: 3 },
+      { q: 'When is Red made?', c: ['in spring', 'in summer', 'in fall', 'in winter'], a: 2 },
     ],
     lines: [
       ['해설', 'Little colors live in a leaf.'],
@@ -276,8 +276,8 @@ export default {
       'What fun test did you do at home?',
     ],
     quiz: [
-      { q: 'What does ‘dry’ mean?', c: ['with a sweet smell', 'with many colors', 'with a lot of rain', 'with no water in it'], a: 3 },
-      { q: 'What is inside the pine cone?', c: ['bugs', 'small stones', 'flowers', 'seeds'], a: 3 },
+      { q: 'What does ‘dry’ mean?', c: ['with no water in it', 'with many colors', 'with a lot of rain', 'with a sweet smell'], a: 0 },
+      { q: 'What is inside the pine cone?', c: ['bugs', 'small stones', 'seeds', 'flowers'], a: 2 },
     ],
     lines: [
       ['해설', 'A girl brought home some pine cones.'],
@@ -314,8 +314,8 @@ export default {
       'What are you waiting for these days?',
     ],
     quiz: [
-      { q: 'What does ‘wait’ mean?', c: ['run away very fast', 'open a big door', 'eat a lot of food', 'stay until something comes'], a: 3 },
-      { q: 'What is inside the winter bud?', c: ['a baby sparrow', 'a letter', 'a snowball', 'a small flower or leaf'], a: 3 },
+      { q: 'What does ‘wait’ mean?', c: ['run away very fast', 'open a big door', 'stay until something comes', 'eat a lot of food'], a: 2 },
+      { q: 'What is inside the winter bud?', c: ['a baby sparrow', 'a small flower or leaf', 'a snowball', 'a letter'], a: 1 },
     ],
     lines: [
       ['해설', 'It was a cold winter night. A child wrote a letter.'],
@@ -352,8 +352,8 @@ export default {
       'What part of a plant do you like to eat?',
     ],
     quiz: [
-      { q: 'What does ‘safe to eat’ mean?', c: ['too hot to eat', 'good and not bad for you', 'very hard to find', 'green and tall'], a: 1 },
-      { q: 'Which part of the plant is a potato?', c: ['a root', 'a stem', 'a leaf', 'a flower'], a: 1 },
+      { q: 'What does ‘safe to eat’ mean?', c: ['too hot to eat', 'very hard to find', 'good and not bad for you', 'green and tall'], a: 2 },
+      { q: 'Which part of the plant is a potato?', c: ['a stem', 'a root', 'a leaf', 'a flower'], a: 0 },
     ],
     lines: [
       ['해설', 'A potato and a sweet potato sat in a basket.'],
@@ -389,8 +389,8 @@ export default {
       'What do you share with your friends?',
     ],
     quiz: [
-      { q: 'What does ‘share’ mean?', c: ['keep it all', 'throw it away', 'give some to others', 'hide it in a box'], a: 2 },
-      { q: 'Where do the bacteria live?', c: ['in the bean’s roots', 'on the cabbage leaf', 'in the farmer’s house', 'in the clouds'], a: 0 },
+      { q: 'What does ‘share’ mean?', c: ['keep it all', 'throw it away', 'hide it in a box', 'give some to others'], a: 3 },
+      { q: 'Where do the bacteria live?', c: ['on the cabbage leaf', 'in the bean’s roots', 'in the farmer’s house', 'in the clouds'], a: 1 },
     ],
     lines: [
       ['해설', 'Knock, knock! Someone came to the bean’s root.'],
@@ -427,8 +427,8 @@ export default {
       'Who do you want to thank for your food?',
     ],
     quiz: [
-      { q: '‘The rice is heavy.’ What does ‘heavy’ mean?', c: ['hard to lift', 'easy to break', 'fun to play with', 'good to smell'], a: 0 },
-      { q: 'What color is the rice field in fall?', c: ['blue', 'white', 'gold', 'pink'], a: 2 },
+      { q: '‘The rice is heavy.’ What does ‘heavy’ mean?', c: ['good to smell', 'easy to break', 'fun to play with', 'hard to lift'], a: 3 },
+      { q: 'What color is the rice field in fall?', c: ['blue', 'white', 'pink', 'gold'], a: 3 },
     ],
     lines: [
       ['해설', 'Ring, ring! It was spring. Grandpa called.'],
@@ -466,7 +466,7 @@ export default {
     ],
     quiz: [
       { q: 'What is a ‘diary’?', c: ['a book about your days', 'a tall flower', 'a kind of clock', 'a summer game'], a: 0 },
-      { q: 'When did the boy see the flower open?', c: ['at lunch time', 'in the evening', 'at midnight', 'early in the morning'], a: 3 },
+      { q: 'When did the boy see the flower open?', c: ['early in the morning', 'in the evening', 'at midnight', 'at lunch time'], a: 0 },
     ],
     lines: [
       ['해설', 'It was summer vacation. A boy started a flower diary.'],
@@ -503,8 +503,8 @@ export default {
       'What did you do little by little?',
     ],
     quiz: [
-      { q: 'What does ‘climb’ mean?', c: ['fall asleep', 'look down', 'go up', 'run around'], a: 2 },
-      { q: 'How does the ivy hold on to the wall?', c: ['with big white teeth', 'with small sticky pads', 'with a long rope', 'with the cat’s help'], a: 1 },
+      { q: 'What does ‘climb’ mean?', c: ['fall asleep', 'go up', 'look down', 'run around'], a: 1 },
+      { q: 'How does the ivy hold on to the wall?', c: ['with small sticky pads', 'with big white teeth', 'with a long rope', 'with the cat’s help'], a: 0 },
     ],
     lines: [
       ['해설', 'A little ivy lived under a tall gray wall.'],
@@ -542,7 +542,7 @@ export default {
     ],
     quiz: [
       { q: 'What does a ‘detective’ do?', c: ['drives a big bus', 'finds answers from clues', 'sells new pants', 'grows tall flowers'], a: 1 },
-      { q: 'Why do the seeds stick to animals?', c: ['They want to sleep.', 'They want to travel.', 'They are hungry.', 'They are cold.'], a: 1 },
+      { q: 'Why do the seeds stick to animals?', c: ['They want to travel.', 'They want to sleep.', 'They are hungry.', 'They are cold.'], a: 0 },
     ],
     lines: [
       ['해설', 'A boy detective came home from a walk.'],
@@ -618,8 +618,8 @@ export default {
       'Where can you see moss near your home?',
     ],
     quiz: [
-      { q: 'What does ‘soft’ mean?', c: ['very loud', 'hot and dry', 'nice to touch, not hard', 'far away'], a: 2 },
-      { q: 'What does the moss do in the rain?', c: ['It runs away.', 'It turns red.', 'It grows into a tree.', 'It holds the water.'], a: 3 },
+      { q: 'What does ‘soft’ mean?', c: ['very loud, not quiet', 'hot and dry, not wet', 'nice to touch, not hard', 'far away, not near'], a: 2 },
+      { q: 'What does the moss do in the rain?', c: ['It runs away.', 'It holds the water.', 'It grows into a tree.', 'It turns red.'], a: 1 },
     ],
     lines: [
       ['해설', 'An ant and a ladybug stood by a big rock.'],
@@ -656,8 +656,8 @@ export default {
       'Did you see any green plants in winter?',
     ],
     quiz: [
-      { q: 'What does ‘hungry’ mean?', c: ['wanting to sleep', 'able to fly', 'full of snow', 'wanting to eat'], a: 3 },
-      { q: 'How do the seeds get to a new tree?', c: ['A river carries them.', 'The oak throws them.', 'The snow moves them.', 'A bird carries them.'], a: 3 },
+      { q: 'What does ‘hungry’ mean?', c: ['wanting to eat', 'able to fly', 'full of snow', 'wanting to sleep'], a: 0 },
+      { q: 'How do the seeds get to a new tree?', c: ['A river carries them.', 'A bird carries them.', 'The snow moves them.', 'The oak throws them.'], a: 1 },
     ],
     lines: [
       ['해설', 'It was winter. A hungry bird came to the forest.'],
@@ -693,8 +693,8 @@ export default {
       'What do you save for later?',
     ],
     quiz: [
-      { q: 'What does ‘save’ mean here?', c: ['spend right now', 'keep for later', 'give a new name', 'make very hot'], a: 1 },
-      { q: 'Who comes to the baobab flowers at night?', c: ['the lion', 'the bat', 'the fish', 'the baby elephant'], a: 1 },
+      { q: 'What does ‘save’ mean here?', c: ['spend right now', 'give a new name', 'keep for later', 'make very hot'], a: 2 },
+      { q: 'Who comes to the baobab flowers at night?', c: ['the lion', 'the baby elephant', 'the fish', 'the bat'], a: 3 },
     ],
     lines: [
       ['해설', 'A hot wind blew in Africa.'],
@@ -730,8 +730,8 @@ export default {
       'When did you grow the most?',
     ],
     quiz: [
-      { q: 'What does ‘wide’ mean?', c: ['big from side to side', 'very old', 'dark in color', 'cold to touch'], a: 0 },
-      { q: 'What can the rings tell us?', c: ['the name of the child', 'the color of the leaves', 'the age of the tree', 'the price of the chair'], a: 2 },
+      { q: 'What does ‘wide’ mean?', c: ['dark in color', 'very old', 'big from side to side', 'cold to touch'], a: 2 },
+      { q: 'What can the rings tell us?', c: ['the name of the child', 'the age of the tree', 'the color of the leaves', 'the price of the chair'], a: 1 },
     ],
     lines: [
       ['해설', 'A child visited a carpenter in the village.'],
