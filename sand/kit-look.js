@@ -58,7 +58,7 @@
 // ■ 지킬 것: 코·턱·몸집 같은 생김새를 어느 겨레의 표나 못된 사람의 표로 쓰지 않음(cast 는 나라마다 굳은 편견이 있는 옆모습을 빼고 뽑음). 나쁜 역할은 mood·자세·짙기로 나타냄.
 //   깃 머리띠·isicholo 처럼 뜻이 있는 쓰개는 그 고장 이야기에서만 씀.
 // 살빛의 기본값: 'dark' 짙은 모래 얼굴 / 'light' 모래를 긁어낸 밝은 얼굴. 여기만 바꾸면 이 부품을 쓰는 모든 장면이 바뀜
-const SKIN = 'dark';
+const SKIN = 'light';
 
 export default (k) => {
   const { K, L, RED, A, G, P, limb, cut } = k;
