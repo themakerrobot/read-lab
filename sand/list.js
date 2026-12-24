@@ -99,4 +99,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'robinson-1', 'robinson-2', 'robinson-3', 'robinson-4', 'robinson-5', 'two-years-1', 'two-years-2', 'two-years-3', 'two-years-4', 'two-years-5',
   'huck-1', 'huck-2', 'huck-3', 'huck-4', 'huck-5',
   'wh-curie', 'wh-edison', 'wh-wright', 'wh-keller', 'wh-nightingale', 'wh-davinci', 'wh-beethoven', 'wh-braille',
+  'pp3-tesla', 'pp3-pasteur', 'pp3-einstein', 'pp3-goodall', 'pp3-carson', 'pp3-mendel', 'pp3-nobel', 'pp3-bell',
 ]);
