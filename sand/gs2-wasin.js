@@ -1,5 +1,5 @@
 // 와신상담(중국 옛 책 사기·오월춘추, 춘추 시대 오나라와 월나라). ko·en: 단계마다 시작하는 본문 줄 번호
-// 부차(오) — 젊고 어깨가 벌어짐, 네모진 얼굴에 굵은 눈썹, 짙은 옷에 붉은 띠, 넓적한 관    구천(월) — 비쩍 마름, 홀쭉한 볼, 짧게 자른 뻗친 머리에 흰 머리띠(월나라 풍속), 듬성한 수염
+// 부차(오) — 젊고 어깨가 벌어짐, 네모진 얼굴에 굵은 눈썹, 짙은 옷에 붉은 띠, 넓적한 관    구천(월) — 비쩍 마름, 홀쭉한 볼, 짧게 자른 단발에 흰 머리띠(월나라 풍속), 듬성한 수염
 // 신하 — 오나라: 배 나오고 목청 큰 흰 수염 노인, 월나라: 젊고 껑충, 걷어붙인 소매    오나라는 붉은 세모 깃발, 월나라는 흰 네모 깃발
 import stage from './kit-stage.js';
 export default (k) => {
@@ -9,6 +9,7 @@ export default (k) => {
   const line = (d, sw = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" ${x}`);
   const ink = (c, sw = 3) => `fill="${c}" stroke="${K}" stroke-width="${sw}" stroke-linejoin="round"`;
   const dot = (x, y, r, c = L, x2 = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${x2}/>`;
+  const oval = (x, y, rx, ry, c = L, sw = 3) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" ${ink(c, sw)}/>`;
   const earth = (y = 580, c = K) => P(`M-40,${y} C240,${y - 12} 440,${y + 8} 660,${y} C880,${y - 8} 1060,${y + 8} 1240,${y - 6} V715 H-40Z`, `fill="${c}"`);
   const floor = (y = 590, c = MID) => P(`M-40,${y} H1240 V715 H-40Z`, `fill="${c}"`);
   const wall = (c = TAN, o = 0.5) => P('M-40,-40 H1240 V715 H-40Z', `fill="${c}" opacity="${o}"`);
@@ -48,7 +49,7 @@ export default (k) => {
   const flat = P('M-16,-26 V-42 H22 V-26 C10,-32 -4,-32 -16,-26Z', ink(TAN, 2.4)) + P('M-32,-52 H38 L34,-41 H-28Z', ink(K, 2)) + line('M-18,-28 C-6,-34 12,-34 24,-28', 4.4, RED);
   const SQ = 'M-22,-10 C-20,-24 -8,-26 3,-26 C16,-26 27,-22 28,-8 L27,12 C24,24 14,29 4,29 C-8,29 -19,22 -21,10Z';
   const bu = (o = {}) => doll({ w: 1.26, h: 1.08, c: K, c2: MID, wide: true, face: SQ, bro: 'thick', hair: 'up', hat: flat, deco: collar(L) + line('M-24,-101 H26', 11, RED), low: o.sit || o.kneel ? '' : hem(K, 1.26), ...o });
-  const crop = P('M-21,4 C-30,-10 -26,-22 -30,-30 L-18,-28 L-18,-42 L-6,-32 L2,-46 L10,-32 L24,-40 L22,-26 L34,-24 C30,-14 32,-6 28,4 C24,-8 18,-16 6,-18 C-8,-16 -16,-8 -21,4Z', ink(K, 1.4)) + line('M-23,-12 C-8,-22 16,-22 30,-12', 7) + line('M-23,-12 C-8,-22 16,-22 30,-12', 4.6, L);
+  const crop = P('M-22,16 L-33,18 L-27,6 L-36,2 C-36,-24 -18,-37 4,-37 C26,-37 42,-22 40,2 L32,6 L38,18 L27,14 C28,4 27,-2 24,-7 L17,-3 L13,-9 L6,-4 L0,-9 L-6,-4 L-12,-9 C-17,-2 -20,6 -22,16Z', ink(K, 1.4)) + line('M-33,-12 C-14,-22 20,-22 37,-12', 8) + line('M-33,-12 C-14,-22 20,-22 37,-12', 5.4, L) + P('M-33,-14 L-52,-22 L-50,-8Z M-33,-12 L-50,2 L-40,8Z', ink(L, 2));
   const thinB = line('M0,24 l-3,12 M5,26 l1,16 M11,25 l4,12 M-6,21 l-6,8 M17,22 l6,8', 2.6);
   const gu = (o = {}) => doll({ w: 0.92, h: 1.06, c: L, c2: TAN, face: 'hollow', bro: 'soft', hair: 'none', hat: crop, front: thinB, deco: collar(MID) + line('M-18,-101 H20', 9, K), low: o.sit || o.kneel ? '' : line('M-16,-60 l14,2 M12,-30 l14,-2', 3), ...o });
   const work = { skirt: false, c: TAN, c2: L, deco: collar(L) };
@@ -59,7 +60,7 @@ export default (k) => {
   const sol = (u, o = {}) => doll({ skirt: false, w: 1.1, h: 0.92, c: u ? K : L, c2: u ? MID : TAN, face: u ? 'round' : 'slim', mood: 'smile', bro: 'thick', mouth: 'flat', hat: u ? P('M-23,-4 C-28,-40 34,-40 30,-4 L20,-14 H-12Z', ink(MID, 2.4)) + line('M4,-34 V-48', 6, RED) : P('M-22,-10 C-24,-34 32,-34 28,-10 C14,-20 -8,-20 -22,-10Z', ink(K, 1.6)) + line('M-22,-13 C-8,-22 14,-22 28,-13', 5, L), deco: P('M-22,-146 H24 L29,-72 H-28Z', ink(u ? MID : TAN, 3)) + line('M-24,-122 H27 M-26,-98 H28', 3), arm: [50, -110], hold: spear, ...o });
   const pal = (c = MID) => `${wall(TAN, 0.42)}${[80, 1120].map((x) => P(`M${x - 34},-20 H${x + 34} V600 H${x - 34}Z`, ink(c, 5))).join('')}${floor(590, MID)}`;
   // 장작 침대: 바닥 원점, 폭 약 560
-  const logs = (n = 9) => G(0, 0, Array.from({ length: n }, (_, i) => { const x = -250 + (i * 500) / (n - 1); return P(`M${x - 30},-52 L${x + 6},${-70 - (i % 3) * 9} L${x + 34},${-52 + (i % 2) * 6} L${x + 16},4 H${x - 22}Z`, ink(i % 2 ? TAN : MID, 4)) + line(`M${x - 8},-44 l4,34 M${x + 12},-46 l-2,28`, 3) + line(`M${x + 6},${-68 - (i % 3) * 9} l${i % 2 ? 12 : -10},-16`, 6); }).join('') + line('M-290,-8 H290', 12));
+  const logs = (n = 9) => { const d = 500 / (n - 1); return Array.from({ length: n }, (_, i) => { const x = -250 + i * d, r = d * (0.42 + (i % 3) * 0.06); return line(`M${x},${-r * 1.6} l${i % 2 ? 14 : -16},-26 M${x + 14},${-r * 1.5} l${i % 2 ? -4 : 12},-18`, 6) + oval(x, -r, r, r, i % 2 ? TAN : L, 5) + `<circle cx="${x}" cy="${-r}" r="${(r * 0.55).toFixed(1)}" fill="none" stroke="${MID}" stroke-width="4"/>` + dot(x + 2, -r, 4, K) + line(`M${x - r * 0.9},${-r * 1.5} l-8,-8 M${x + r * 0.4},${-r * 1.95} l6,-10`, 5); }).join('') + line('M-300,2 H300', 10); };
   // 누운 사람: 머리는 왼쪽
   const lying = (o = {}) => G(150, -66, bu({ low: '', wide: false, arm: [30, -96], arm2: [-30, -96], ...o }), 1.45, 1, -90);
   const gall = (s = 1) => `<g transform="scale(${s})">${line('M0,-400 V-52', 5)}${line('M-8,-56 H10', 7, RED)}${P('M-4,-52 C-10,-30 -38,-14 -36,18 C-34,46 34,50 38,18 C40,-12 12,-30 8,-52Z', ink(MID, 6))}${line('M-20,12 q2,18 14,22', 5, L)}</g>`;
@@ -85,9 +86,9 @@ export default (k) => {
       () => `${wall(MID, 0.35)}${floor(610, K)}${G(560, 640, logs(9), 1.45)}${W('부차', 560, 610, bu({ kneel: true, mood: 'angry', mouth: 'laugh', arm: [70, -180], arm2: [-60, -96] }), 2.05, 1, 225)}${N('부차', 560, 110)}`),
     SC([10, 11], [9, 9], 'day', [0.5, 0.35],
       () => `${st.mtRidge({ op: 0.25, y: 430 })}${P('M-40,430 H1240 V715 H-40Z', `fill="${TAN}"`)}${[0, 1, 2].map((r) => Array.from({ length: 6 - r }, (_, i) => G(470 + r * 40 + i * (112 + r * 22), 480 + r * 70, sol(1, { arm: [66, -150], hold: G(0, 0, spear, 0.8, 1, 60) }), 0.66 + r * 0.16)).join('')).join('')}${G(210, 680, bu({ mood: 'smile', bro: 'angry', mouth: 'open', arm: [84, -186], arm2: [-60, -100] }), 1.7)}`,
-      () => `${st.mtRidge({ op: 0.3, y: 470 })}${P('M-40,620 C200,600 380,470 600,430 C760,410 880,480 1000,570 C1080,610 1160,620 1240,620 V715 H-40Z', `fill="${K}"`)}${flagW(RED, 700, 440, 1.5)}${G(590, 446, bu({ mood: 'happy', mouth: 'laugh', arm: [60, -200], arm2: [-60, -110] }), 1.15)}${G(1060, 640, line('M0,10 L100,-60', 8) + P('M100,-60 L150,0 L88,24Z', ink(L, 4)), 1)}${[180, 300].map((x, i) => G(x, 622 - i * 20, sol(1, { mood: 'laugh', mouth: undefined, arm: [40, -200], hold: '' }), 0.8)).join('')}${N('구천', 1060, 520)}`),
+      () => `${st.mtRidge({ op: 0.3, y: 470 })}${P('M-40,620 C200,600 380,470 600,430 C760,410 880,480 1000,570 C1080,610 1160,620 1240,620 V715 H-40Z', `fill="${K}"`)}${flagW(RED, 700, 440, 1.5)}${G(590, 446, bu({ mood: 'happy', mouth: 'laugh', arm: [60, -200], arm2: [-60, -110] }), 1.15)}${G(980, 610, line('M0,10 L100,-60', 8) + P('M100,-60 L150,0 L88,24Z', ink(L, 4)), 1)}${[180, 300].map((x, i) => G(x, 622 - i * 20, sol(1, { mood: 'laugh', mouth: undefined, arm: [40, -200], hold: '' }), 0.8)).join('')}${N('구천', 1010, 480)}`),
     SC([12, 13], [10, 11], 'dusk', [0.5, 0.35],
-      () => `${st.mtRidge({ op: 0.3, y: 480 })}${earth(620)}${G(900, 640, line('M0,10 L150,-70', 10) + P('M150,-70 L210,10 L126,34Z', ink(L, 5)), 1.1)}${W('구천', 460, 700, gu({ kneel: true, mood: 'sad', eyes: 'shut', hd: 10, lean: 10, arm: [44, -72], arm2: [-36, -76] }), 2.3, 1, 215)}`,
+      () => `${st.mtRidge({ op: 0.3, y: 480 })}${earth(620)}${G(860, 610, line('M0,10 L150,-70', 10) + P('M150,-70 L210,10 L126,34Z', ink(L, 5)), 1.1)}${W('구천', 460, 700, gu({ kneel: true, mood: 'sad', eyes: 'shut', hd: 10, lean: 10, arm: [44, -72], arm2: [-36, -76] }), 2.3, 1, 215)}`,
       () => `${glow(600, 340, 330)}${G(600, 850, gu({ mood: 'angry', mouth: 'flat', arm: [44, -140], arm2: [-46, -110] }), 2.65)}`),
     SC([14, 15, 16], [12, 13, 14], 'day', [0.5, 0.35],
       () => `${wall(TAN, 0.4)}${floor(600, MID)}${line('M-40,50 H1240', 26, MID)}${line('M-40,50 H1240', 18, K)}${G(720, 330, gall(1.5))}${G(480, 660, P('M-70,0 V-90 H70 V0Z', ink(TAN, 5)) + line('M-70,-45 H70', 4), 1)}${G(480, 570, gu({ mood: 'smile', mouth: 'flat', arm: [80, -196], arm2: [54, -170], hd: -10 }), 1.25)}`,
@@ -99,7 +100,7 @@ export default (k) => {
       () => { const p = (x, c, g) => `${P(`M${x},-20 h400 v735 h-400Z`, `fill="${c}" opacity=".45"`)}${P(`M${x},590 h400 v130 h-400Z`, `fill="${K}"`)}${g}`; return `${p(0, L, G(290, 594, st.treeCherry({}), 0.7) + G(140, 640, gu({ ...work, lean: 12, arm: [60, -110], arm2: [50, -100], hold: line('M0,60 V-70', 8, MID) + P('M-4,58 H30 V70 H-4Z', ink(K, 2)) }), 1.1))}${p(400, TAN, G(690, 330, gall(0.75)) + G(540, 640, gu({ kneel: true, mood: 'sad', eyes: 'tight', mouth: 'flat' }), 1.3))}${p(800, L, G(1110, 594, line('M0,0 V-150 M0,-90 L-50,-140 M0,-110 L46,-170', 11), 1.1) + G(940, 640, gu({ mood: 'smile', bro: 'angry', arm: [70, -160], hold: line('M0,30 V-90', 7) + P('M-7,-86 L0,-120 L7,-86Z', ink(L, 2.4)) }), 1.15))}${line('M400,-20 V715 M800,-20 V715', 12, L)}`; }),
     SC([20, 21], [17, 18], 'dawn', [0.5, 0.35],
       () => `${dot(620, 330, 150, RED, 'opacity=".5"')}${st.mtRidge({ op: 0.3, y: 480 })}${P('M-40,620 C240,600 420,480 620,450 C800,440 980,540 1240,600 V715 H-40Z', `fill="${K}"`)}${flagW(L, 760, 464, 1.6)}${G(620, 470, gu({ mood: 'happy', mouth: 'open', arm: [60, -200], arm2: [-60, -110] }), 1.2)}${[230, 350, 940, 1060].map((x, i) => G(x, 640 - (i % 2) * 14, sol(0, { mood: 'laugh', mouth: undefined, arm: [50, -190], hold: '' }), 0.95, i > 1 ? -1 : 1)).join('')}`,
-      () => `${glow(600, 340, 330)}${W('구천', 480, 850, gu({ mood: 'happy', eyes: 'happy', mouth: 'laugh', arm: [90, -150], arm2: [-50, -100], hold: '' }), 2.6, 1, 262)}${G(860, 330, gall(1.2))}`),
+      () => `${glow(600, 340, 330)}${W('구천', 480, 850, gu({ mood: 'happy', eyes: 'happy', mouth: 'laugh', arm: [62, -186], arm2: [-60, -186], hold: '' }), 2.6, 1, 262)}${G(860, 330, gall(1.2))}`),
     SC([22, 23, 24], [20, 21, 22], 'day', [0.5, 0.4],
       () => st.split(`${wall(MID, 0.3)}${G(300, 600, logs(7), 0.85)}${G(320, 594, lying({ mood: 'sleep' }), 0.72)}`, `${G(980, 260, gall(1.05))}${G(810, 640, gu({ mood: 'sad', eyes: 'tight', mouth: 'flat', arm: [72, -170] }), 1.5)}`),
       () => `${P('M-40,640 L200,640 L200,570 L380,570 L380,500 L560,500 L560,430 L740,430 L740,360 L920,360 L920,290 H1240 V715 H-40Z', `fill="${K}"`)}${flagW(RED, 1070, 280, 1.1)}${G(480, 502, gu({ walk: true, skirt: false, c2: L, lean: 14, sweat: true, mood: 'smile', arm: [56, -110], arm2: [-40, -100], cape: '' }), 1.15)}${G(424, 420, blob([[0, 0, 40], [-14, -34, 30]], MID, 4))}`,
