@@ -35,4 +35,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'nt9-river', 'nt9-aurora', 'nt9-echo', 'nt9-sunset', 'nt9-typhoon', 'nt9-icicle', 'nt9-soil', 'nt9-pebble', 'nt9-lake-ice', 'nt9-hot-spring',
   'sci-moon-shape', 'sci-day-night', 'sci-planets', 'sci-north-star', 'sci-astronaut', 'sci-heart', 'sci-bones', 'sci-teeth',
   'cl-happy-prince', 'cl-selfish-giant', 'cl-what-men-live-by', 'cl-ivan-fool', 'cl-two-old-men', 'cl-elephant-nose', 'cl-camel-hump', 'cl-leopard-spots',
+  'wd-giant-turnip', 'wd-ali-baba', 'wd-monkey-crocodile', 'wd-stone-soup', 'wd-mitten', 'wd-grateful-crane', 'wd-momotaro', 'wd-pied-piper',
 ]);
