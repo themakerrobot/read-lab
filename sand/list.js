@@ -123,4 +123,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'sf1-earthquake', 'sf1-fire', 'sf1-crosswalk', 'sf1-seatbelt', 'sf1-swimming', 'sf1-helmet', 'sf1-stranger', 'sf1-lost',
   'sf1-elevator', 'sf1-escalator', 'sf1-scissors', 'sf1-hot-pot', 'sf1-outlet', 'sf1-medicine', 'sf1-typhoon', 'sf1-heat',
   'fs1-hwajeon', 'fs1-boknal', 'fs1-hanbok', 'fs1-ondol', 'fs1-jangdok', 'fs1-doljabi', 'fs1-yut', 'fs1-yeon',
+  'fs1-tteokguk', 'fs1-daljip', 'fs1-geune', 'fs1-songpyeon', 'fs1-patjuk', 'fs1-gimjang', 'fs1-hansik', 'fs1-chilseok',
 ]);
