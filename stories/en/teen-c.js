@@ -187,7 +187,7 @@ export default {
 
   'tc-twenty-years': {
     title: 'After Twenty Years',
-    names: { 해설: 'Narrator', 순경: 'Policeman', 밥: 'Bob', 형사: 'Detective' },
+    names: { 해설: 'Narrator', 순경: 'Policeman', 밥: 'Bob', 사나이: 'Tall Man' },
     outro: [
       'How does O. Henry show the conflict between friendship and duty through Jimmy’s choice?',
       'How does the twist, that the first policeman was Jimmy, change the earlier conversation?',
@@ -212,14 +212,14 @@ export default {
       ['밥', 'I did very well out West. Jimmy was a good guy but slow. He couldn’t have done as well as me.'],
       ['순경', 'I hope your friend comes. Good night.'],
       ['해설', 'About twenty minutes later, a tall man crossed the street. The collar of his long coat was turned up to his ears.'],
-      ['형사', 'Is that you, Bob?'],
+      ['사나이', 'Is that you, Bob?'],
       ['밥', 'Jimmy Wells! You came! Twenty years is a long time. The restaurant’s gone, but here we are.'],
       ['해설', 'They walked arm in arm. Bob talked on and on about his success in the West.'],
       ['해설', 'But at a brightly lit drugstore, Bob suddenly stopped and pulled his arm away.'],
       ['밥', 'You’re not Jimmy Wells. Twenty years is long, but not long enough to change a man’s nose from Roman to pug.'],
-      ['형사', 'It sometimes changes a good man into a bad one. You’ve been under arrest for ten minutes, Silky Bob.'],
-      ['형사', 'Chicago police thought you might come this way. You’d better come quietly.'],
-      ['형사', 'Before we go to the station, here’s a note for you. Patrolman Wells asked me to give it to you.'],
+      ['사나이', 'It sometimes changes a good man into a bad one. You’ve been under arrest for ten minutes, Silky Bob.'],
+      ['사나이', 'Chicago police thought you might come this way. You’d better come quietly.'],
+      ['사나이', 'Before we go to the station, here’s a note for you. Patrolman Wells asked me to give it to you.'],
       ['해설', 'Bob opened the note. His hand was steady when he began, but it trembled a little by the end.'],
       ['순경', 'Bob, I was at the place on time. When you struck the match, I saw the face of the man wanted in Chicago.'],
       ['순경', 'Somehow I couldn’t arrest you myself. So I went and got a plainclothes man to do the job. Jimmy.'],
