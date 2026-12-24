@@ -3,7 +3,7 @@
 // ■ 사람: folk('이름', { hb 몸 뒤로 늘어지는 머리(머리 가운데 원점), hat 머리카락·모자, over 옷 무늬, … }) → kit-city 의 person 과 같음(어른 기본 다리 58·몸통 82, 어깨 y -140, 머리 가운데 y -178)
 //   한 사람의 나이만 바꿀 때: const me = (v) => folk('이름', { …같은 얼굴, ...v }) 로 묶고 머리·옷·주름만 바꿈
 //   wear.suit({ Y, tie bow·long·cravat·none, vest, lc 선 색, deep }) 윗옷 깃 · wear.gown({ Y, collar, n 단추 수, lc }) 옷깃과 단추 · wear.apron(Y, w, h) 앞치마 · dress(색) 긴 치마 옵션(다리 58)
-//   hairs.side·crop·bun·long·wavy·braids(폭, 색) 머리카락, tash·beard(색, 길이) 수염, topHat·capF·bonnet·scarf 쓰개, crowd(수, x0, x1, y, 크기, { m 표정, cheer, era: 'old'|'now', back }) 여러 사람
+//   hairs.side·crop·bun·long·wavy·braids(폭, 색) 머리카락, tash·beard(색, 길이) 수염, topHat·capF·bonnet·scarf 쓰개, crowd(수, x0, x1, y, 크기, { m 표정, cheer, men 남자만, era: 'old'|'now', back }) 여러 사람
 // ■ 방: room(벽 색, 바닥 y, 마루 색) · win(x, y, w, h, { night, snow, rain, g 밖 그림 }) · door · shelf 책장 · desk(x, y, w, h) · chair · bed(x, y, s, { who, c }) · frame(x, y, w, h, 그림) · board 칠판 · stove
 // ■ 물건: book(x, y, s, c) 덮은 책 · tome(x, y, s, 왼쪽 그림, 오른쪽 그림) 펼친 큰 책 · sheet 종이 · scrib(x, y, w, n) 글 대신 물결줄 · candle · oil 석유 등 · flask · jar · bucket · medal · flower · split(왼쪽, 오른쪽, x) 둘로 나눈 화면
 // ■ 손: point(x, y, s, 소매 색, 방향) 가리키는 손(손끝 원점) · palm(x, y, s, 소매 색) 위를 본 손바닥(손바닥 가운데 원점) · pinch(x, y, s, 소매 색, 회전) 집은 손(집은 자리 원점)
@@ -33,7 +33,7 @@ export default (k) => {
   const bonnet = (c = L) => `${box('M-44,18 C-62,-66 62,-66 44,18 C40,-16 26,-26 0,-26 C-26,-26 -40,-16 -44,18Z', c, 5)}${line('M-46,-12 C-34,-38 34,-38 46,-12', 3)}`;
   const scarf = (Y = -140, c = RED) => `${box(`M-24,${Y - 10} Q0,${Y + 4} 24,${Y - 10} V${Y + 7} Q0,${Y + 20} -24,${Y + 7}Z`, c, 4)}${box(`M8,${Y + 10} L14,${Y + 48} H30 L22,${Y + 6}Z`, c, 4)}`;
   const FACES = [[37, 40, 0.5], [41, 36, 0.8], [34, 43, 0.5], [40, 38, 0.65]];
-  const crowd = (n, x0, x1, y, s = 1, { m = 'laugh', cheer = 0, era = 'old', back = 0, seed = 0, hats = 1 } = {}) => list(n, (i) => { const j = i + seed, fem = j % 2, kid = j % 5 === 4, [fw, fc, sq] = FACES[j % 4], c = [MID, TAN, L, K, PALE][(j * 3) % 5], hc = [K, MID, K, TAN][(j * 2 + 1) % 4], old = era === 'old';
+  const crowd = (n, x0, x1, y, s = 1, { m = 'laugh', cheer = 0, era = 'old', back = 0, seed = 0, hats = 1, men = 0 } = {}) => list(n, (i) => { const j = i + seed, fem = !men && j % 2, kid = j % 5 === 4, [fw, fc, sq] = FACES[j % 4], c = [MID, TAN, L, K, PALE][(j * 3) % 5], hc = [K, MID, K, TAN][(j * 2 + 1) % 4], old = era === 'old';
     const hat = fem ? (old && hats && j % 4 === 3 ? hairs.side(fw, hc) + bonnet(j % 3 ? L : TAN) : hairs.bun(fw, hc)) : old && hats && j % 4 === 2 ? hairs.side(fw, hc) + (j % 3 ? topHat : capF(TAN)) : j % 3 ? hairs.side(fw, hc) : hairs.crop(fw, hc);
     const v = { fw, fc, sq, hat, tache: !fem && !kid && j % 4 === 0, tc: hc, c, c2: K, foot: K, w: fem ? 25 : 29, ...(fem ? dress(c) : {}), ...(kid ? { leg: 38, tor: 52, hs: 0.95, over: '' } : { over: fem ? wear.gown({ lc: c === K ? L : K }) : wear.suit({ lc: c === K ? L : K, tie: j % 4 ? 'bow' : 'long' }) }), ...(kid && fem ? { skirt: 14 } : {}) };
     return folk('', v)(x0 + ((x1 - x0) * i) / Math.max(1, n - 1), y + (j % 2) * 6, s, { mood: Array.isArray(m) ? m[j % m.length] : m, back, ...(cheer ? { arm: [44, -40 - (j % 3) * 8], arm2: j % 3 ? [-44, -44] : undefined } : {}) }); });
