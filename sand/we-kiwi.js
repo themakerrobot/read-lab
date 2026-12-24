@@ -4,6 +4,7 @@
 import stage from './kit-stage.js';
 export default (k) => {
   const { K, L, RED, A, N, G, P, cut, at, fist, feat } = k;
+  const SKIN = '#b8874c'; // 이 나라 사람의 살빛
   const TAN = '#c8a05a', MID = '#7d5a30', st = stage(k);
   const line = (d, sw = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" ${x}`);
   const ink = (c, sw = 3) => `fill="${c}" stroke="${K}" stroke-width="${sw}" stroke-linejoin="round"`;
@@ -20,12 +21,12 @@ export default (k) => {
   const drops = (l) => A(l.map((a) => drop(...a)).join(''), { t: [[0, 0], [0, 12]] });
   // 사람 하나: 발끝 원점. skirt 치마/바지, c 윗옷·c2 아래옷 짙기, w 너비, h 몸 길이, sit·kneel·walk, arm·arm2 손끝, hold·hold2 든 것, back·front·hat 머리 뒤·얼굴 위·쓰개, deco 몸 위 장식
   const doll = (o = {}) => {
-    const { skirt = true, c = K, c2 = c, w = 1, h = 1, arm = [44, -92], arm2 = [-44, -92], hold = '', hold2 = '', hd = 0, lean = 0, walk = false, sit = false, kneel = false, big = 1.5, back = '', front = '', hat = '', deco = '', low = '', ruff = '', hose = L, ...f } = o;
+    const { skirt = true, c = K, c2 = c, w = 1, h = 1, arm = [44, -92], arm2 = [-44, -92], hold = '', hold2 = '', hd = 0, lean = 0, walk = false, sit = false, kneel = false, big = 1.5, back = '', front = '', hat = '', deco = '', low = '', ruff = '', hose = L, sk = L, ...f } = o;
     const ed = (q) => (q === K ? `fill="${K}" stroke="${L}" stroke-width="2" stroke-linejoin="round"` : ink(q, 3.2)), sm = (q) => (q === K ? L : K);
     const limbO = (s, e, hd2, it) => {
       const [dx, dy] = [e[0] - s[0], e[1] - s[1]], d = Math.hypot(dx, dy) || 1, b = Math.sqrt(Math.max(0, 74 * 74 - d * d)) * 0.6, q = (Math.abs(dx / d) < 0.35 ? s[0] * -dy > 0 : dx > 0) ? 1 : -1, m = [s[0] + dx / 2 - (dy / d) * b * q, s[1] + dy / 2 + (dx / d) * b * q];
       const r = `M${s} Q${m[0].toFixed(1)},${m[1].toFixed(1)} ${e}`;
-      return `${it ? G(e[0], e[1], it) : ''}${line(r, 21, c === K ? L : K)}${line(r, c === K ? 17 : 15, c)}${fist(e[0], e[1], 9.5)}`;
+      return `${it ? G(e[0], e[1], it) : ''}${line(r, 21, c === K ? L : K)}${line(r, c === K ? 17 : 15, c)}${fist(e[0], e[1], 9.5).replaceAll(L, sk)}`;
     };
     const dn = sit || kneel ? 42 : 0, W = (x) => +(x * w).toFixed(1);
     const shoe = (x, y = 0) => P(`M${x - 9},${y - 12} H${x + 8} C${x + 18},${y - 10} ${x + 24},${y - 6} ${x + 22},${y} H${x - 10}Z`, ed(K));
@@ -38,7 +39,7 @@ export default (k) => {
           : leg(-14, [-16, 14]) + leg(14, [14, -16]);
     const top = skirt ? P(`M${W(-20)},-150 C${W(-28)},-130 ${W(-22)},-110 ${W(-18)},-96 H${W(20)} C${W(24)},-110 ${W(30)},-130 ${W(22)},-150 C10,-157 -8,-157 ${W(-20)},-150Z`, ed(c))
       : P(`M${W(-22)},-150 C${W(-32)},-126 ${W(-34)},-96 ${W(-42)},${dn ? -78 : -52} H${W(44)} C${W(36)},-96 ${W(34)},-126 ${W(24)},-150 C10,-157 -8,-157 ${W(-22)},-150Z`, ed(c)) + line(`M2,-146 V${dn ? -82 : -56}`, 2.6, sm(c)) + [-134, -116, -98].map((y) => dot(9, y, 2.8, sm(c))).join('');
-    return `<g transform="scale(1,${h})">${under}${low}<g transform="translate(0,${dn}) rotate(${lean},0,-98)">${limbO([W(-17), -140], arm2, 0, hold2)}${top}${deco}<g transform="translate(-2,-187) scale(${big},${+(big / h).toFixed(3)}) rotate(${hd - lean * 0.5})">${k.head({ view: 'front', hair: 'none', ...f }, { back, front, hat })}</g>${ruff}${limbO([W(18), -140], arm, 0, hold)}</g></g>`;
+    return `<g transform="scale(1,${h})">${under}${low}<g transform="translate(0,${dn}) rotate(${lean},0,-98)">${limbO([W(-17), -140], arm2, 0, hold2)}${top}${deco}<g transform="translate(-2,-187) scale(${big},${+(big / h).toFixed(3)}) rotate(${hd - lean * 0.5})">${k.head({ view: 'front', hair: 'none', ...f }, { back: '<!--b-->', front: '<!--f-->', hat: '<!--h-->' }).replaceAll(L, sk).replace('<!--b-->', () => back).replace('<!--f-->', () => front).replace('<!--h-->', () => hat)}</g>${ruff}${limbO([W(18), -140], arm, 0, hold)}</g></g>`;
   };
   const eyes = (l, look, c = K) => (look === 'happy' ? line(l.map(([x, y]) => `M${x - 6},${y + 2} q6,-9 12,0`).join(' '), 3.6, c) : look === 'shut' ? line(l.map(([x, y]) => `M${x - 6},${y} q6,7 12,0`).join(' '), 3.6, c) : l.map(([x, y]) => oval(x, y, look === 'wide' ? 9 : 7.5, look === 'wide' ? 10 : 8, L, 2.4) + dot(x + (look === 'side' ? 3 : 1), y + (look === 'sad' ? 2 : look === 'up' ? -3 : 0), 4, K)).join('') + (look === 'sad' ? line(`M${l[0][0] - 8},${l[0][1] - 12} l13,-6 M${l[1][0] + 8},${l[1][1] - 12} l-13,-6`, 3, c) : ''));
   // 날개: 어깨 원점, 오른쪽으로 뻗음
@@ -66,7 +67,7 @@ export default (k) => {
   const crown = P('M-8,-28 C-16,-44 -8,-56 3,-56 C15,-56 22,-44 14,-28Z', ink(K, 2)) + P('M-20,46 C-38,50 -30,36 -36,24 C-40,14 -32,8 -34,-4 C-34,-24 -16,-34 3,-34 C24,-34 42,-24 41,-4 C39,8 47,14 43,24 C37,36 45,50 27,46 C34,30 32,10 27,-6 C18,-18 -10,-18 -20,-6 C-25,10 -27,30 -20,46Z', ink(K, 2.4)) + line('M-28,4 q-4,12 -1,22 M36,4 q4,12 1,22 M-10,-28 q-10,4 -14,12 M16,-28 q10,4 14,12 M3,-50 V-40', 2, TAN) + line('M-23,-7 C-12,-19 18,-19 30,-7', 7, L) + line('M-23,-7 C-12,-19 18,-19 30,-7', 2.6, RED) + G(-26, -14, line('M0,0 C-8,-14 -10,-30 -6,-46', 3) + line('M-4,-10 l-11,-3 M-7,-20 l-11,-4 M-8,-30 l-9,-6 M-4,-10 l9,-7 M-7,-20 l9,-8 M-8,-30 l8,-8', 4.4, MID), 1, 1, -14);
   const beardL = P('M-19,2 C-23,32 -8,46 5,46 C20,46 30,32 26,2 C25,14 20,20 14,22 H-4 C-12,20 -17,14 -19,2Z', ink(K, 2)) + line('M-6,30 q2,8 4,10 M6,30 v11 M16,29 q-2,8 -4,10', 2, TAN);
   const cloak = P('M-24,-152 C-60,-128 -74,-60 -78,-12 L-62,-22 L-50,-8 L-36,-20 L-24,-6 L-10,-18 L4,-6 L18,-18 L30,-6 L44,-20 L56,-8 L68,-22 L82,-12 C78,-60 64,-128 28,-152 C12,-142 -8,-142 -24,-152Z', ink(TAN, 3.4)) + line('M-46,-96 l-3,14 M-30,-90 l-2,14 M34,-90 l2,14 M50,-96 l3,14 M-56,-64 l-3,14 M-38,-60 l-2,14 M-18,-58 v14 M22,-58 v14 M42,-60 l2,14 M60,-64 l3,14 M-10,-88 v14 M14,-88 v14', 3.4) + P('M-30,-146 C-10,-132 14,-132 34,-146 L38,-130 C16,-114 -12,-114 -34,-130Z', ink(L, 2.6)) + [-20, -7, 6, 19].map((x) => P(`M${x},-131 l6,-6 l6,6 l-6,6Z`, `fill="${RED}"`)).join('');
-  const tane = ({ open = false, ...o } = {}) => doll({ c: TAN, c2: MID, w: 1.16, h: 1.08, hair: 'plain', face: 'egg', brow: 'thick', mouth: open ? 'open' : undefined, onFace: beardL, hat: crown, deco: cloak, ...o });
+  const tane = ({ open = false, ...o } = {}) => doll({ sk: SKIN, c: SKIN, c2: MID, w: 1.16, h: 1.08, hair: 'plain', face: 'egg', brow: 'thick', mouth: open ? 'open' : undefined, onFace: beardL, hat: crown, deco: cloak, ...o });
   // ── 숲 ── 나무고사리(은고사리), 아름드리 카우리
   // 나무고사리 잎: 톱니 진 잎 한 장(끝으로 갈수록 가늘게)
   const frond = (r, s = 1, c = MID) => { const n = 6, y = (x) => -26 * Math.sin((x / 150) * Math.PI) + x * 0.06, h = (x) => 21 * Math.sin((x / 170) * Math.PI) + 3, pt = (x, q) => `${x.toFixed(0)},${(y(x) + q).toFixed(0)}`; const up = [], dn = []; for (let i = 0; i < n; i++) { const x = 8 + i * 23; up.push(pt(x, -h(x) * 0.45), pt(x + 24, -h(x + 14))); dn.unshift(pt(x + 24, h(x + 14)), pt(x, h(x) * 0.45)); } return G(0, 0, P(`M0,0 L${up.join(' L')} L158,10 L${dn.join(' L')}Z`, ink(c, 3)) + line(`M8,-4 C46,-30 96,-28 138,2`, 3, c === MID ? L : K), s, 1, r); };

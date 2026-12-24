@@ -4,6 +4,7 @@
 import stage from './kit-stage.js';
 export default (k) => {
   const { K, L, RED, A, N, G, P, cut, at, fist, feat } = k;
+  const SKIN = '#b8874c'; // 이 나라 사람의 살빛
   const TAN = '#c8a05a', MID = '#7d5a30', st = stage(k);
   const line = (d, sw = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" ${x}`);
   const ink = (c, sw = 3) => `fill="${c}" stroke="${K}" stroke-width="${sw}" stroke-linejoin="round"`;
@@ -19,13 +20,15 @@ export default (k) => {
   const drop = (x, y, s = 1, c = L) => G(x, y, P('M0,-16 C10,-2 10,12 0,12 C-10,12 -10,-2 0,-16Z', ink(c, 3)), s);
   const drops = (l) => A(l.map((a) => drop(...a)).join(''), { t: [[0, 0], [0, 12]] });
   // 사람 하나: 발끝 원점. skirt 치마/바지, c 윗옷·c2 아래옷 짙기, w 너비, h 몸 길이, sit·kneel·walk, arm·arm2 손끝, hold·hold2 든 것, back·front·hat 머리 뒤·얼굴 위·쓰개, deco 몸 위 장식
+  // 얼굴 살빛만 갈색으로(흰머리는 그대로 둠)
+  const face = (f) => { const h = (x) => k.head({ view: 'front', ...f, ...x }, { back: '<!--b-->', front: '<!--f-->', hat: '<!--h-->' }); let n = h({ hair: 'none' }).split(L).length - 1; return h({ hair: f.hair || 'none' }).replaceAll(L, () => (n-- > 0 ? SKIN : L)); };
   const doll = (o = {}) => {
-    const { skirt = true, c = K, c2 = c, w = 1, h = 1, arm = [44, -92], arm2 = [-44, -92], hold = '', hold2 = '', hd = 0, lean = 0, walk = false, sit = false, kneel = false, big = 1.5, back = '', front = '', hat = '', deco = '', low = '', ruff = '', hose = L, ...f } = o;
+    const { skirt = true, c = K, c2 = c, w = 1, h = 1, arm = [44, -92], arm2 = [-44, -92], hold = '', hold2 = '', hd = 0, lean = 0, walk = false, sit = false, kneel = false, big = 1.5, back = '', front = '', hat = '', deco = '', low = '', ruff = '', hose = TAN, ...f } = o;
     const ed = (q) => (q === K ? `fill="${K}" stroke="${L}" stroke-width="2" stroke-linejoin="round"` : ink(q, 3.2)), sm = (q) => (q === K ? L : K);
     const limbO = (s, e, hd2, it) => {
       const [dx, dy] = [e[0] - s[0], e[1] - s[1]], d = Math.hypot(dx, dy) || 1, b = Math.sqrt(Math.max(0, 74 * 74 - d * d)) * 0.6, q = (Math.abs(dx / d) < 0.35 ? s[0] * -dy > 0 : dx > 0) ? 1 : -1, m = [s[0] + dx / 2 - (dy / d) * b * q, s[1] + dy / 2 + (dx / d) * b * q];
       const r = `M${s} Q${m[0].toFixed(1)},${m[1].toFixed(1)} ${e}`;
-      return `${it ? G(e[0], e[1], it) : ''}${line(r, 21, c === K ? L : K)}${line(r, c === K ? 17 : 15, c)}${fist(e[0], e[1], 9.5)}`;
+      return `${it ? G(e[0], e[1], it) : ''}${line(r, 21, c === K ? L : K)}${line(r, c === K ? 17 : 15, c)}${fist(e[0], e[1], 9.5).replaceAll(L, SKIN)}`;
     };
     const dn = sit || kneel ? 42 : 0, W = (x) => +(x * w).toFixed(1);
     const shoe = (x, y = 0) => P(`M${x - 9},${y - 12} H${x + 8} C${x + 18},${y - 10} ${x + 24},${y - 6} ${x + 22},${y} H${x - 10}Z`, ed(K));
@@ -38,7 +41,7 @@ export default (k) => {
           : leg(-14, [-16, 14]) + leg(14, [14, -16]);
     const top = skirt ? P(`M${W(-20)},-150 C${W(-28)},-130 ${W(-22)},-110 ${W(-18)},-96 H${W(20)} C${W(24)},-110 ${W(30)},-130 ${W(22)},-150 C10,-157 -8,-157 ${W(-20)},-150Z`, ed(c))
       : P(`M${W(-22)},-150 C${W(-32)},-126 ${W(-34)},-96 ${W(-42)},${dn ? -78 : -52} H${W(44)} C${W(36)},-96 ${W(34)},-126 ${W(24)},-150 C10,-157 -8,-157 ${W(-22)},-150Z`, ed(c)) + line(`M2,-146 V${dn ? -82 : -56}`, 2.6, sm(c)) + [-134, -116, -98].map((y) => dot(9, y, 2.8, sm(c))).join('');
-    return `<g transform="scale(1,${h})">${under}${low}<g transform="translate(0,${dn}) rotate(${lean},0,-98)">${limbO([W(-17), -140], arm2, 0, hold2)}${top}${deco}<g transform="translate(-2,-187) scale(${big},${+(big / h).toFixed(3)}) rotate(${hd - lean * 0.5})">${k.head({ view: 'front', hair: 'none', ...f }, { back, front, hat })}</g>${ruff}${limbO([W(18), -140], arm, 0, hold)}</g></g>`;
+    return `<g transform="scale(1,${h})">${under}${low}<g transform="translate(0,${dn}) rotate(${lean},0,-98)">${limbO([W(-17), -140], arm2, 0, hold2)}${top}${deco}<g transform="translate(-2,-187) scale(${big},${+(big / h).toFixed(3)}) rotate(${hd - lean * 0.5})">${face(f).replace('<!--b-->', () => back).replace('<!--f-->', () => front).replace('<!--h-->', () => hat)}</g>${ruff}${limbO([W(18), -140], arm, 0, hold)}</g></g>`;
   };
   const bhead = (t, { mood = 'smile', open = false, mouth, front = '', hat = '', ...o } = {}) => {
     const T = TYPES[t], mo = T.wide ? (mouth === 'flat' || mood === 'sad' ? line('M-14,18 Q7,10 28,18', 3) : open || mouth === 'open' || mouth === 'laugh' ? P('M-20,11 Q7,20 34,11 Q28,28 7,28 Q-14,28 -20,11Z', `fill="${K}"`) : line('M-20,12 Q7,24 34,12', 3)) : '';
@@ -115,7 +118,7 @@ export default (k) => {
       () => `${sky(0.55)}${snow(610)}${G(520, 760, gran({ mood: 'happy', hd: 8, arm: [84, -90], arm2: [-44, -84] }), 2.1)}${G(760, 740, boy({ mood: 'happy', hd: -10, arm: [60, -120] }), 1.6)}${N('할머니', 520, 190)}`),
     // 이제 밤이 무섭지 않아요
     S([18, 19, 20], [16, 16, 17], 'night', [0.5, 0.45],
-      () => `${P('M-40,-20 H1240 V715 H-40Z', `fill="${L}"`)}${P('M-40,-20 H1240 V150 C1100,70 960,130 860,80 C760,140 640,70 540,120 C420,70 260,140 -40,110Z', `fill="${K}"`)}${oval(360, 330, 106, 114, L, 9)}${dot(360, 330, 92, K)}${line('M292,300 q18,-26 36,0 q18,26 36,0 q18,-26 36,0 q14,18 28,4', 15, L)}${line('M312,262 q16,-22 32,0 q16,22 32,0 q16,-22 32,0', 11, RED)}${dot(390, 385, 16)}${dot(326, 372, 9)}${oval(840, 330, 106, 114, L, 9)}${dot(840, 330, 92, K)}${line('M772,300 q18,-26 36,0 q18,26 36,0 q18,-26 36,0 q14,18 28,4', 15, L)}${line('M792,262 q16,-22 32,0 q16,22 32,0 q16,-22 32,0', 11, RED)}${dot(870, 385, 16)}${dot(806, 372, 9)}${line('M250,166 q100,-40 210,0 M740,166 q100,-40 210,0', 13)}${line('M586,470 q22,18 44,0', 9)}${line('M500,580 q100,56 200,0', 11)}${dot(210, 545, 60, RED, 'opacity=".45"')}${dot(990, 545, 60, RED, 'opacity=".45"')}`,
+      () => `${P('M-40,-20 H1240 V715 H-40Z', `fill="${SKIN}"`)}${P('M-40,-20 H1240 V150 C1100,70 960,130 860,80 C760,140 640,70 540,120 C420,70 260,140 -40,110Z', `fill="${K}"`)}${oval(360, 330, 106, 114, L, 9)}${dot(360, 330, 92, K)}${line('M292,300 q18,-26 36,0 q18,26 36,0 q18,-26 36,0 q14,18 28,4', 15, L)}${line('M312,262 q16,-22 32,0 q16,22 32,0 q16,-22 32,0', 11, RED)}${dot(390, 385, 16)}${dot(326, 372, 9)}${oval(840, 330, 106, 114, L, 9)}${dot(840, 330, 92, K)}${line('M772,300 q18,-26 36,0 q18,26 36,0 q18,-26 36,0 q14,18 28,4', 15, L)}${line('M792,262 q16,-22 32,0 q16,22 32,0 q16,-22 32,0', 11, RED)}${dot(870, 385, 16)}${dot(806, 372, 9)}${line('M250,166 q100,-40 210,0 M740,166 q100,-40 210,0', 13)}${line('M586,470 q22,18 44,0', 9)}${line('M500,580 q100,56 200,0', 11)}${dot(210, 545, 60, RED, 'opacity=".45"')}${dot(990, 545, 60, RED, 'opacity=".45"')}`,
       () => `${sky(0.7)}${snow(600)}${G(600, 760, boy({ mood: 'smile', mouth: 'grin', brow: 'up', arm: [30, -92], arm2: [-30, -92] }), 2.3)}${N('아기크', 600, 160)}`,
       () => `${stars}${[[200, 180, 0.8, 0], [430, 130, 0.75, 0], [700, 140, 0.9, 1], [960, 190, 0.8, 0]].map(([x, y, s, g]) => G(x, y + 40, spirit({ gp: !!g, op: 0.75, a: [40, 10], b: [-40, 10] }), s)).join('')}${snow(560)}${G(520, 700, gran({ mouth: 'open', eyes: 'happy', arm: [70, -200], arm2: [-50, -90] }), 1.45)}${G(740, 700, boy({ mood: 'happy' }), 1.2)}${N('할머니', 515, 320)}`),
     // 집으로, 오로라
