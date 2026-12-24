@@ -107,4 +107,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'pp4-chopin', 'pp4-schubert', 'pp4-andersen', 'pp4-chaplin', 'pp4-montessori', 'pp4-pestalozzi', 'pp4-lincoln', 'pp4-king',
   'na1-nepal', 'na1-uzbekistan', 'na1-saudi', 'na1-iran', 'na1-turkiye', 'na1-egypt', 'na1-morocco', 'na1-kenya',
   'wh1-fire', 'wh1-altamira', 'wh1-seed', 'wh1-wheel', 'wh1-cuneiform', 'wh1-hammurabi', 'wh1-nile', 'wh1-papyrus', 'wh1-tutankhamun', 'wh1-mohenjodaro', 'wh1-oraclebone', 'wh1-phoenicia', 'wh1-crete', 'wh1-olympia', 'wh1-marathon', 'wh1-bucephalus',
+  'wh2-maya', 'wh2-angkor', 'wh2-moai', 'wh2-mansa', 'wh2-yam', 'wh2-marcopolo', 'wh2-ibnbattuta', 'wh2-zhenghe',
 ]);
