@@ -92,4 +92,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'ct-santiago-1', 'ct-santiago-2', 'ct-incheon-1', 'ct-incheon-2', 'ct-suwon-1', 'ct-suwon-2', 'ct-jeonju-1', 'ct-jeonju-2', 'ct-andong-1', 'ct-andong-2', 'ct-gangneung-1', 'ct-gangneung-2', 'cq-nara', 'cq-fukuoka', 'cq-guangzhou', 'cq-chengdu', 'cr-quito', 'cr-lapaz', 'cr-daegu', 'cr-yeosu', 'cq-isfahan', 'cq-jerusalem', 'cq-amman', 'cq-doha', 'cq-tunis', 'cq-addis-ababa', 'cq-dakar', 'cq-accra',
   'cr-krakow', 'cr-tallinn', 'cr-dubrovnik', 'cr-bucharest', 'cr-losangeles', 'cr-seattle', 'cr-neworleans', 'cr-bogota',
   'sr-pinocchio-1', 'sr-pinocchio-2', 'sr-pinocchio-3', 'sr-pinocchio-4', 'sr-pinocchio-5', 'sr-alice-1', 'sr-alice-2', 'sr-alice-3', 'sr-alice-4',
+  'sb-peterpan-1', 'sb-peterpan-2', 'sb-peterpan-3', 'sb-peterpan-4', 'sc-garden-1', 'sc-garden-2', 'sc-garden-3', 'sc-garden-4', 'sr-oz-1', 'sr-oz-2', 'sr-oz-3', 'sr-oz-4', 'sr-oz-5', 'sb-jungle-1', 'sb-jungle-2', 'sb-jungle-3',
 ]);
