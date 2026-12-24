@@ -8,7 +8,7 @@ import look from './kit-look.js';
 export default (k) => {
   const { K, L, RED, A, when, N, G, P, cut } = k;
   const n = nature(k), { cast, who, bust, hand } = look(k), list = n.list;
-  const FAB = cast('nt-fabre', { sex: 'm', age: 60, land: 'euro', old: true, face: 'gentle', hat: 'straw', hatC: 'dark', hair: 'ring', hairC: 'light', beard: 'none', brow: 'thin', eyes: 'moon', mouth: 'smile', scarf: true, wear: 'coat', topC: 'dark', lowC: 'mid', body: 'norm', pattern: 'none', cape: false, shawl: false, belt: false, prop: null });
+  const FAB = cast('nt-fabre', { sex: 'm', age: 60, land: 'euro', old: true, face: 'gentle', hat: 'straw', hatC: 'dark', hair: 'ring', hairC: 'light', beard: 'none', brow: 'thin', eyes: 'moon', mouth: 'smile', scarf: true, wear: 'suit', topC: 'mid', lowC: 'dark', body: 'norm', pattern: 'none', cape: false, shawl: false, belt: false, prop: null });
   const st = (d, w = 9, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${w}" ${x}`);
   const land = (d, o = 1) => P(`${d} V715 H-40Z`, `fill="${K}" opacity="${o}"`);
   const dark = (o = 0.46) => `<rect x="-40" y="-40" width="1280" height="755" fill="${K}" opacity="${o}"/>`; // 깜깜한 밤

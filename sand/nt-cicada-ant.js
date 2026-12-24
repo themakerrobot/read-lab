@@ -9,7 +9,7 @@ import stage from './kit-stage.js';
 export default (k) => {
   const { K, L, A, when, N, G, P, cut } = k;
   const n = nature(k), S = stage(k), { cast, who, bust } = look(k);
-  const FAB = cast('nt-fabre', { sex: 'm', age: 60, land: 'euro', old: true, face: 'gentle', hat: 'straw', hatC: 'dark', hair: 'ring', hairC: 'light', beard: 'none', brow: 'thin', eyes: 'moon', mouth: 'smile', scarf: true, wear: 'coat', topC: 'dark', lowC: 'mid', body: 'norm', pattern: 'none', cape: false, shawl: false, belt: false, prop: null });
+  const FAB = cast('nt-fabre', { sex: 'm', age: 60, land: 'euro', old: true, face: 'gentle', hat: 'straw', hatC: 'dark', hair: 'ring', hairC: 'light', beard: 'none', brow: 'thin', eyes: 'moon', mouth: 'smile', scarf: true, wear: 'suit', topC: 'mid', lowC: 'dark', body: 'norm', pattern: 'none', cape: false, shawl: false, belt: false, prop: null });
   const st = (d, w = 9, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${w}" ${x}`);
   const land = (d, o = 1) => P(`${d} V715 H-40Z`, `fill="${K}" opacity="${o}"`);
   const tuft = (x, y, s = 1, h = 90) => G(x, y, n.blades(-50, 50, 0, h, 6), s);
