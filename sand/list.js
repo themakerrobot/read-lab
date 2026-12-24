@@ -102,4 +102,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'wh-carver', 'wh-ibnsina', 'wh-darwin', 'wh-mozart', 'wh-galileo', 'wh-schweitzer', 'wh-fabre', 'pp3-newton', 'pp3-tesla', 'pp3-pasteur', 'pp3-einstein', 'pp3-goodall', 'pp3-carson', 'pp3-mendel', 'pp3-nobel', 'pp3-bell',
   'pp3-marconi', 'pp3-linnaeus', 'pp3-anning', 'pp3-hawking', 'pp3-hopper', 'pp3-johnson', 'pp3-archimedes', 'pp3-euclid',
   'pp3-copernicus', 'pp3-shackleton', 'pp3-maathai', 'pp4-gogh', 'pp4-picasso', 'pp4-michelangelo', 'pp4-frida', 'pp4-bach',
+  'wh1-library', 'wh1-terracotta', 'wh1-greatwall', 'wh1-ashoka', 'wh2-roads', 'wh2-aqueduct', 'wh2-pompeii', 'wh2-hannibal',
 ]);
