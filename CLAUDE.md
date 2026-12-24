@@ -1,6 +1,6 @@
 # CLAUDE.md — Read Lab
 
-어린이·청소년용 이야기(탈무드, 이솝우화, 전래동화, 세계 명작 등)를 그림책처럼 보여 주고, 등장인물마다 다른 AI 목소리로 읽어 주는 정적 웹앱입니다. 음성은 기기 안(브라우저)에서 합성합니다. 서버나 빌드 단계는 없습니다.
+어린이·청소년용 이야기(탈무드, 이솝우화, 전래동화, 세계 명작 등)를 그림책처럼 보여 주고, 등장인물마다 다른 AI 목소리로 읽어 주는 정적 웹앱입니다. 음성은 미리 만든 파일을 받아 쓰고, 목소리를 바꾸면 기기 안(브라우저)에서 합성합니다. 서버나 빌드 단계는 없습니다.
 
 - 표시 이름: **Read Lab** (한글·영문 모드 공통)
 - 페이지: https://themakerrobot.github.io/read-lab/
@@ -21,7 +21,7 @@
 
 | 항목 | 받는 곳 | 비고 |
 |---|---|---|
-| `index.html`, `app.js`, `style.css`, `tts*.js` | Pages | 약 130KB |
+| `index.html`, `app.js`, `style.css`, `tts*.js`, `voice.js` | Pages | 약 130KB |
 | `stories/index.js`(색인) | Pages | 약 850KB(압축 전송 약 170KB), 처음에 이것만 받음 |
 | 이야기 본문 `stories/*.js` | Pages | 열 때 그 파일 하나만 받음 |
 | 글꼴 `vendor/fonts/` (`Noto Sans KR`, `Jua`) | Pages | `unicode-range` 조각, 쓰인 글자 조각만 받음 |
@@ -34,7 +34,8 @@
 | 영상(MP4) 저장 `video.js`, `vendor/mp4-muxer/` | Pages | 약 20KB + 32KB. 상단 "영상 저장" 단추를 누를 때만 받음. 만든 영상은 기기에 내려받기(서버로 안 보냄) |
 | 3D 배경 `scene3d-worlds.js` | Pages | 약 80KB 코드. 이야기를 처음 열 때 받음(3D를 끄면 안 받음) |
 | onnxruntime-web 1.22.0 | jsDelivr 먼저 → 실패 시 `vendor/ort/` | wasm 약 21.9MB. 서비스 워커가 기기에 보관 |
-| 음성 모델 `.onnx` | Hugging Face | Pages 사용량 없음 |
+| 미리 만든 목소리 `voice/<ko\|en>/<id>.mp3`·`.json` | Hugging Face(`leeyunjai/read-lab-voice`) | 이야기를 열 때 그 편만(한 편 1MB 안팎). 최근 60편은 기기에 보관 |
+| 음성 모델 `.onnx` | Hugging Face | Pages 사용량 없음. 미리 만든 목소리가 없거나 목소리를 바꿨을 때만 받음 |
 | PiBrain 묶음 `pibrain/<id>.zip`, `pibrain/list.json` | Pages | 이야기마다 약 160KB(대본 한/영 + 문장마다 그림), 모두 약 250MB(추정). 받을 때만 |
 
 - 모델 후보 순서(`tts.js` `modelSources`): `./assets`(자체 호스팅, 현재 없음) → `leeyunjai/edge-lab`(8비트 `tts-int8` 고정 리비전 / 32비트 `tts`) → `supertone-oss-archive/supertonic-3` 고정 리비전.
@@ -47,6 +48,7 @@
 - 화면: 표지(이어 듣기·오늘의 이야기 카드, 모음 책 선반) → 책장 또는 이야기 쪽. 언어·3D·반복·목소리 품질·AI 안내는 설정 창, 재생·진행 막대·배경음악·효과음은 재생바
 - `app.js` — 화면·재생 로직, 한/영 문구(`app` 키가 제목)
 - `tts.js` / `tts-worker.js` / `tts-client.js` — 음성 엔진(onnxruntime-web, WebGPU/WASM)
+- `voice.js` — 미리 만든 목소리. 문장마다 지문(목소리·빠르기·읽는 글)이 위치표와 같으면 받은 소리를, 다르면 그 문장만 기기에서 합성. 이야기 글·인물 목소리·빠르기 규칙(`castOf`, `speechOf`, `buildSeq`)을 바꾸면 그 편의 소리를 다시 만들어 올려야 함(안 올려도 합성으로 넘어가 동작은 함). 만드는 도구는 Dataset의 `tool/`
 - `bgm.js` — 배경음악(배경 8종 × 3곡, 무작위로 돌림, 목소리 나올 때 줄임). 기본 꺼짐. 모음마다 악기 묶음이 다름(`SET_OF`: 한국 전통 가야금·거문고·장구 10곡, 동아시아 고쟁 8곡, 서양 옛이야기 하프 6곡, 세계 이야기 칼림바·기타 5곡, 근현대·지식 피아노·기타 5곡. 뒤의 셋은 배경 곡과 번갈아 나옴). 새 모음을 넣으면 `SET_OF`에도 넣음
 - `sfx.js` — 효과음(문장의 "쿵"·"풍덩" 같은 낱말에 맞춰)과 배경별 자연 소리(바람·물·새·풀벌레·장작), 빗소리, 쪽 넘기는 소리. 기본 켬(🔔)
 - `app.js` 실감 효과: 말하는 인물 이모지가 목소리 크기만큼 들썩이고 이름 말풍선, 읽는 낱말 밝히기(CSS Custom Highlight), 문장 따라 날씨(비·눈·낙엽·꽃잎·반딧불이)와 때(밤·저녁 덧칠), 깊이감(배경·인물 시차, 발밑 그림자, 비네팅), 말투(외침·속삭임), 극장 모드, 아주 넓은 가로 화면(책 칸 1050px 이상)과 낮은 가로 화면(휴대폰 가로)은 펼친 책, 재생 중 그림 천천히 움직이기
