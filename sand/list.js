@@ -77,4 +77,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'ct-mexicocity-1', 'ct-mexicocity-2', 'ct-cusco-1', 'ct-cusco-2', 'ct-rio-1', 'ct-rio-2', 'ct-sydney-1', 'ct-sydney-2',
   'ct-busan-1', 'ct-busan-2', 'ct-jeju-1', 'ct-jeju-2', 'ct-shanghai-1', 'ct-shanghai-2', 'ct-osaka-1', 'ct-osaka-2', 'ct-marrakech-1', 'ct-marrakech-2', 'ct-nairobi-2', 'ct-amsterdam-1', 'ct-amsterdam-2', 'ct-vienna-1', 'ct-vienna-2',
   'ct-nairobi-1',
+  'ct-prague-1', 'ct-prague-2', 'ct-venice-1', 'ct-venice-2', 'ct-lisbon-1', 'ct-lisbon-2', 'ct-vancouver-1', 'ct-vancouver-2',
 ]);
