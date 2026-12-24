@@ -218,7 +218,7 @@ export default {
       ['할아버지', 'No. Bamboo is one of the fastest plants.'],
       ['꼬마', 'How can it grow so fast?'],
       ['할아버지', 'Look at the stem. It has many parts.'],
-      ['할아버지', 'Each part grows at the same time.'],
+      ['할아버지', 'Each part grows longer and longer.'],
       ['죽순', 'The older bamboo sends me food under the ground.'],
       ['꼬마', 'Will you grow up to the clouds?'],
       ['죽순', 'No. I stop in one or two months.'],
