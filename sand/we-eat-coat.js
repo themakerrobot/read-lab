@@ -18,14 +18,14 @@ export default (k) => {
   const S = (ko, en, sky, light, ...f) => ({ ko, en, sky, light, draw: () => f[at.step]() });
   const drop = (x, y, s = 1, c = L) => G(x, y, P('M0,-16 C10,-2 10,12 0,12 C-10,12 -10,-2 0,-16Z', ink(c, 3)), s);
   const drops = (l) => A(l.map((a) => drop(...a)).join(''), { t: [[0, 0], [0, 12]] });
-  // 사람 하나: 발끝 원점. ab 앞팔을 얼굴 뒤로, sc 신발 색. skirt 치마/바지, c 윗옷·c2 아래옷 짙기, w 너비, h 몸 길이, sit·kneel·walk, arm·arm2 손끝, hold·hold2 든 것, back·front·hat 머리 뒤·얼굴 위·쓰개, deco 몸 위 장식
+  // 사람 하나: 발끝 원점. ab 앞팔을 얼굴 뒤로, sc 신발 색, fc 손 색. skirt 치마/바지, c 윗옷·c2 아래옷 짙기, w 너비, h 몸 길이, sit·kneel·walk, arm·arm2 손끝, hold·hold2 든 것, back·front·hat 머리 뒤·얼굴 위·쓰개, deco 몸 위 장식
   const doll = (o = {}) => {
-    const { skirt = true, sc = K, ab = false, c = K, c2 = c, w = 1, h = 1, arm = [44, -92], arm2 = [-44, -92], hold = '', hold2 = '', hd = 0, lean = 0, walk = false, sit = false, kneel = false, big = 1.5, back = '', front = '', hat = '', deco = '', low = '', ruff = '', hose = L, ...f } = o;
+    const { skirt = true, sc = K, ab = false, fc = L, c = K, c2 = c, w = 1, h = 1, arm = [44, -92], arm2 = [-44, -92], hold = '', hold2 = '', hd = 0, lean = 0, walk = false, sit = false, kneel = false, big = 1.5, back = '', front = '', hat = '', deco = '', low = '', ruff = '', hose = L, ...f } = o;
     const ed = (q) => (q === K ? `fill="${K}" stroke="${L}" stroke-width="2" stroke-linejoin="round"` : ink(q, 3.2)), sm = (q) => (q === K ? L : K);
     const limbO = (s, e, hd2, it) => {
       const [dx, dy] = [e[0] - s[0], e[1] - s[1]], d = Math.hypot(dx, dy) || 1, b = Math.sqrt(Math.max(0, 74 * 74 - d * d)) * 0.6, q = (Math.abs(dx / d) < 0.35 ? s[0] * -dy > 0 : dx > 0) ? 1 : -1, m = [s[0] + dx / 2 - (dy / d) * b * q, s[1] + dy / 2 + (dx / d) * b * q];
       const r = `M${s} Q${m[0].toFixed(1)},${m[1].toFixed(1)} ${e}`;
-      return `${it ? G(e[0], e[1], it) : ''}${line(r, 21, c === K ? L : K)}${line(r, c === K ? 17 : 15, c)}${fist(e[0], e[1], 9.5)}`;
+      return `${it ? G(e[0], e[1], it) : ''}${line(r, 21, c === K ? L : K)}${line(r, c === K ? 17 : 15, c)}${fc === L ? fist(e[0], e[1], 9.5) : dot(e[0], e[1], 9.5, fc, `stroke="${K}" stroke-width="3"`)}`;
     };
     const dn = sit || kneel ? 42 : 0, W = (x) => +(x * w).toFixed(1);
     const shoe = (x, y = 0) => P(`M${x - 9},${y - 12} H${x + 8} C${x + 18},${y - 10} ${x + 24},${y - 6} ${x + 22},${y} H${x - 10}Z`, ed(sc));
@@ -61,7 +61,7 @@ export default (k) => {
   const town = (y, o = 0.5) => `<g opacity="${o}">${dome(250, y, 0.9)}${minaret(360, y, 0.9)}${dome(900, y, 0.75)}${minaret(810, y, 0.75)}${flat(560, y, 0.7, TAN)}${flat(1080, y, 0.8, TAN)}${flat(70, y, 0.8, TAN)}</g>`;
   // 방: 뾰족 아치 벽감, 무늬 띠, 양탄자
   const arch = (x, y, w, h, c) => P(`M${x - w},${y} V${y - h * 0.6} C${x - w},${y - h * 0.85} ${x - w * 0.3},${y - h * 0.9} ${x},${y - h} C${x + w * 0.3},${y - h * 0.9} ${x + w},${y - h * 0.85} ${x + w},${y - h * 0.6} V${y}Z`, ink(c, 6));
-  const rug = (y = 560) => P(`M-40,${y} H1240 V715 H-40Z`, ink(MID, 6)) + P(`M-40,${y + 16} H1240 V${y + 34} H-40Z`, `fill="${TAN}"`) + Array.from({ length: 13 }, (_, i) => P(`M${i * 100 - 0},${y + 92} l34,-34 l34,34 l-34,34Z`, ink(TAN, 3))).join('');
+  const rug = (y = 560) => P(`M-40,${y} H1240 V715 H-40Z`, ink(MID, 6)) + P(`M-40,${y + 16} H1240 V${y + 34} H-40Z`, `fill="${TAN}"`) + Array.from({ length: 13 }, (_, i) => P(`M${i * 100},${y + 92} l34,-34 l34,34 l-34,34Z`, ink(TAN, 3))).join('');
   const hall = ({ xs = [170, 600, 1030], y = 560, c = TAN } = {}) => `${xs.map((x) => arch(x, y, 120, 400, c)).join('')}${line('M-40,70 H1240 M-40,110 H1240', 5, MID)}${Array.from({ length: 21 }, (_, i) => P(`M${i * 60},90 l14,-14 l14,14 l-14,14Z`, `fill="${MID}"`)).join('')}${rug(y)}`;
   const bowl = (x, y, s, c = L) => G(x, y, P('M-60,-34 H60 C56,8 30,20 0,20 C-30,20 -56,8 -60,-34Z', ink(c, 5)) + `<ellipse cx="0" cy="-34" rx="60" ry="15" ${ink(TAN, 5)}/>` + line('M-44,-6 q11,10 22,0 t22,0 t22,0 t22,0', 3.4, MID), s);
   const hen = (x, y, s) => G(x, y, `<ellipse cx="0" cy="6" rx="86" ry="18" ${ink(L, 5)}/>` + P('M-56,0 C-66,-44 -20,-62 14,-54 C50,-48 64,-20 52,2 C20,12 -30,12 -56,0Z', ink(MID, 5)) + P('M36,-30 L74,-56 M-20,-20 C-6,-36 20,-34 28,-14', `fill="none" stroke="${K}" stroke-width="5"`) + tube('M44,-30 L74,-52', 10, L) + dot(80, -58, 9, L, `stroke="${K}" stroke-width="4"`), s);
@@ -107,7 +107,7 @@ export default (k) => {
       () => `${hall({ xs: [200, 1000] })}${G(780, 690, host({ m: 'open', mood: 'surprise', arm: [82, -200], arm2: [-82, -200] }), 1.9, -1)}${G(300, 700, nas({ robe: 'fine', sit: true, m: 'smile', arm: [92, -76] }), 1.7)}${sini(520, 740, 1, bowl(-20, -80, 1.1))}${line('M640,130 l-24,-20 M930,130 l24,-20 M780,70 v-30', 9)}${N('주인', 780, 100)}${N('나스레딘', 290, 250)}`),
     // 나스레딘의 말
     S([17, 18, 19], [15, 16, 17], 'dusk', [0.5, 0.4],
-      () => `${G(300, 780, nas({ robe: 'fine', m: 'open', eyes: 'dot', brow: 'up', arm: [50, -180] }), 2.1)}${st.thought(`${P('M620,430 H1080 V500 H620Z', ink(MID, 4))}${G(730, 440, nas({ robe: 'old', sit: true, m: 'sad', brow: 'sad' }), 0.95)}${G(900, 440, guests[0]({ eyes: 'shut' }).replace(/x/, 'x'), 0.8)}${G(1000, 440, guests[2]({ eyes: 'shut' }), 0.8)}`, { x: 860, y: 300, r: 250, ry: 200, from: [440, 200] })}${N('나스레딘', 300, 150)}`,
+      () => `${G(300, 780, nas({ robe: 'fine', m: 'open', eyes: 'dot', brow: 'up', arm: [50, -180] }), 2.1)}${st.thought(`${P('M620,430 H1080 V500 H620Z', ink(MID, 4))}${G(730, 440, nas({ robe: 'old', sit: true, m: 'sad', brow: 'sad' }), 0.95)}${G(900, 440, guests[0]({ eyes: 'shut' }), 0.8)}${G(1000, 440, guests[2]({ eyes: 'shut' }), 0.8)}`, { x: 860, y: 300, r: 250, ry: 200, from: [440, 200] })}${N('나스레딘', 300, 150)}`,
       () => `${G(600, 760, nas({ robe: 'fine', m: 'open', eyes: 'dot', arm: [84, -110], arm2: [-84, -110] }), 2.3)}${A(bowl(210, 260, 1.2) + hen(980, 250, 1.2) + bread(240, 480, 1.4) + bowl(980, 480, 1), { t: [[0, 0], [0, -16]] })}${line('M320,300 L390,340 M340,470 L400,450 M860,280 L800,330 M880,470 L810,450', 8, MID)}${N('나스레딘', 600, 90)}`,
       () => `${G(560, 830, nas({ robe: 'fine', m: 'laugh', mood: 'happy', ab: false, arm: [22, -106], arm2: [-76, -180] }), 2.7)}${N('나스레딘', 560, 70)}`),
     // 얼굴이 빨개진 주인

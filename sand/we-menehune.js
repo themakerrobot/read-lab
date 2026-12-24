@@ -18,14 +18,14 @@ export default (k) => {
   const S = (ko, en, sky, light, ...f) => ({ ko, en, sky, light, draw: () => f[at.step]() });
   const drop = (x, y, s = 1, c = L) => G(x, y, P('M0,-16 C10,-2 10,12 0,12 C-10,12 -10,-2 0,-16Z', ink(c, 3)), s);
   const drops = (l) => A(l.map((a) => drop(...a)).join(''), { t: [[0, 0], [0, 12]] });
-  // 사람 하나: 발끝 원점. ab 앞팔을 얼굴 뒤로, sc 신발 색. skirt 치마/바지, c 윗옷·c2 아래옷 짙기, w 너비, h 몸 길이, sit·kneel·walk, arm·arm2 손끝, hold·hold2 든 것, back·front·hat 머리 뒤·얼굴 위·쓰개, deco 몸 위 장식
+  // 사람 하나: 발끝 원점. ab 앞팔을 얼굴 뒤로, sc 신발 색, fc 손 색. skirt 치마/바지, c 윗옷·c2 아래옷 짙기, w 너비, h 몸 길이, sit·kneel·walk, arm·arm2 손끝, hold·hold2 든 것, back·front·hat 머리 뒤·얼굴 위·쓰개, deco 몸 위 장식
   const doll = (o = {}) => {
-    const { skirt = true, sc = K, ab = false, c = K, c2 = c, w = 1, h = 1, arm = [44, -92], arm2 = [-44, -92], hold = '', hold2 = '', hd = 0, lean = 0, walk = false, sit = false, kneel = false, big = 1.5, back = '', front = '', hat = '', deco = '', low = '', ruff = '', hose = L, ...f } = o;
+    const { skirt = true, sc = K, ab = false, fc = L, c = K, c2 = c, w = 1, h = 1, arm = [44, -92], arm2 = [-44, -92], hold = '', hold2 = '', hd = 0, lean = 0, walk = false, sit = false, kneel = false, big = 1.5, back = '', front = '', hat = '', deco = '', low = '', ruff = '', hose = L, ...f } = o;
     const ed = (q) => (q === K ? `fill="${K}" stroke="${L}" stroke-width="2" stroke-linejoin="round"` : ink(q, 3.2)), sm = (q) => (q === K ? L : K);
     const limbO = (s, e, hd2, it) => {
       const [dx, dy] = [e[0] - s[0], e[1] - s[1]], d = Math.hypot(dx, dy) || 1, b = Math.sqrt(Math.max(0, 74 * 74 - d * d)) * 0.6, q = (Math.abs(dx / d) < 0.35 ? s[0] * -dy > 0 : dx > 0) ? 1 : -1, m = [s[0] + dx / 2 - (dy / d) * b * q, s[1] + dy / 2 + (dx / d) * b * q];
       const r = `M${s} Q${m[0].toFixed(1)},${m[1].toFixed(1)} ${e}`;
-      return `${it ? G(e[0], e[1], it) : ''}${line(r, 21, c === K ? L : K)}${line(r, c === K ? 17 : 15, c)}${fist(e[0], e[1], 9.5)}`;
+      return `${it ? G(e[0], e[1], it) : ''}${line(r, 21, c === K ? L : K)}${line(r, c === K ? 17 : 15, c)}${fc === L ? fist(e[0], e[1], 9.5) : dot(e[0], e[1], 9.5, fc, `stroke="${K}" stroke-width="3"`)}`;
     };
     const dn = sit || kneel ? 42 : 0, W = (x) => +(x * w).toFixed(1);
     const shoe = (x, y = 0) => P(`M${x - 9},${y - 12} H${x + 8} C${x + 18},${y - 10} ${x + 24},${y - 6} ${x + 22},${y} H${x - 10}Z`, ed(sc));
@@ -73,7 +73,7 @@ export default (k) => {
     // 추장의 걱정
     S([3, 4, 5], [3, 3, 4], 'day', [0.6, 0.35],
       () => `${sea(400)}${wv([[120, 450], [500, 470], [860, 440], [1040, 490]])}${earth(560, TAN)}${palm(150, 620, 1.1)}${G(620, 760, chief({ mood: 'sad', arm: [26, -166], arm2: [-54, -96], hd: 8 }), 2.2)}${line('M860,200 q20,-24 40,0 t40,0 M880,250 q14,-16 28,0 t28,0', 7)}${N('추장', 620, 130)}`,
-      () => `${earth(610, TAN)}${rock(800, 460, 190)}${G(430, 640, chief({ mood: 'angry', eyes: 'tight', brow: 'sad', mouth: 'flat', sweat: true, lean: 18, arm: [92, -140], arm2: [70, -100] }), 1.6)}${drops([[330, 200, 1.4], [290, 280, 1.2]])}${line('M250,600 h-50 M260,560 h-70', 7)}${st.thought(`${sea(130).replace('M-40', 'M860').replace('H-40Z', 'H860Z').slice(0, 0)}${wall(890, 170, 5, 1, 20)}${fish(960, 120, 0.9)}`, { x: 970, y: 140, r: 130, ry: 100, from: [560, 190] })}${N('추장', 470, 170)}`,
+      () => `${earth(610, TAN)}${rock(800, 460, 190)}${G(430, 640, chief({ mood: 'angry', eyes: 'tight', brow: 'sad', mouth: 'flat', sweat: true, lean: 18, arm: [92, -140], arm2: [70, -100] }), 1.6)}${drops([[330, 200, 1.4], [290, 280, 1.2]])}${line('M250,600 h-50 M260,560 h-70', 7)}${st.thought(`${wall(890, 170, 5, 1, 20)}${fish(960, 120, 0.9)}`, { x: 970, y: 140, r: 130, ry: 100, from: [560, 190] })}${N('추장', 470, 170)}`,
       () => `${sea(440)}${earth(600, TAN)}${hale(1010, 600, 0.9)}${palm(90, 610, 1)}${G(420, 650, folk({ mouth: 'open', brow: 'up', arm: [70, -190], arm2: [-44, -90] }), 1.6)}${G(780, 650, chief({ mood: 'surprise', arm: [44, -92] }), 1.6, -1)}${line('M560,220 l20,-24 M580,260 h34', 8)}${N('마을사람', 420, 180)}${N('추장', 780, 170)}`),
     // 숲 앞의 부탁과 약속
     S([6, 8, 9, 10], [5, 6, 7, 8], 'dusk', [0.35, 0.4],
@@ -96,7 +96,7 @@ export default (k) => {
     // 아침의 연못
     S([18, 19], [15, 16], 'day', [0.5, 0.35],
       () => `${st.sunRays(960, 120, 46, 10)}${pali(330, 0.4)}${pond(340)}${fish(430, 440, 1)}${fish(700, 420, 1.1, -1)}${fish(580, 485, 0.8)}${fish(850, 460, 0.7, -1)}${wv([[60, 580], [1010, 590], [300, 640], [760, 640]])}${palm(90, 370, 0.7)}`,
-      () => `${pond(380)}${P('M-40,560 H1240 V715 H-40Z', ink(TAN, 5)).slice(0, 0)}${G(600, 720, chief({ mood: 'laugh', arm: [84, -206], arm2: [-84, -206] }), 2)}${A(fish(290, 450, 1.1), { t: [[0, 20], [20, -30]], r: [0, -20], o: [290, 450] })}${A(fish(920, 450, 1.1, -1), { t: [[0, -20], [-10, 20]] })}${G(1090, 700, folk({ mood: 'laugh', arm: [60, -200], arm2: [-60, -200] }), 1.3, -1)}${N('추장', 600, 170)}`),
+      () => `${pond(380)}${G(600, 720, chief({ mood: 'laugh', arm: [84, -206], arm2: [-84, -206] }), 2)}${A(fish(290, 450, 1.1), { t: [[0, 20], [20, -30]], r: [0, -20], o: [290, 450] })}${A(fish(920, 450, 1.1, -1), { t: [[0, -20], [-10, 20]] })}${G(1090, 700, folk({ mood: 'laugh', arm: [60, -200], arm2: [-60, -200] }), 1.3, -1)}${N('추장', 600, 170)}`),
     // 새우 선물
     S([20, 21], [17, 18], 'dusk', [0.4, 0.4],
       () => `${earth(600, TAN)}${G(330, 650, chief({ kneel: true, mood: 'happy', arm: [80, -96], arm2: [66, -70] }), 1.7)}${[[610, 440, 0], [670, 420, 30], [730, 440, -20], [570, 470, 10], [760, 480, 40], [640, 470, -30], [700, 475, 12]].map(([x, y, r]) => shrimp(x, y, 1.5, r)).join('')}${P('M510,500 H830 C820,590 760,620 670,620 C580,620 520,590 510,500Z', ink(TAN, 6))}${line('M516,530 H824 M530,565 H810 M560,502 L590,612 M620,502 L635,618 M680,502 V618 M740,502 L720,616 M790,502 L760,606', 4)}${bush(980, 680, 1.35)}${bush(1160, 680, 1.1)}`,

@@ -18,14 +18,14 @@ export default (k) => {
   const S = (ko, en, sky, light, ...f) => ({ ko, en, sky, light, draw: () => f[at.step]() });
   const drop = (x, y, s = 1, c = L) => G(x, y, P('M0,-16 C10,-2 10,12 0,12 C-10,12 -10,-2 0,-16Z', ink(c, 3)), s);
   const drops = (l) => A(l.map((a) => drop(...a)).join(''), { t: [[0, 0], [0, 12]] });
-  // 사람 하나: 발끝 원점. ab 앞팔을 얼굴 뒤로, sc 신발 색. skirt 치마/바지, c 윗옷·c2 아래옷 짙기, w 너비, h 몸 길이, sit·kneel·walk, arm·arm2 손끝, hold·hold2 든 것, back·front·hat 머리 뒤·얼굴 위·쓰개, deco 몸 위 장식
+  // 사람 하나: 발끝 원점. ab 앞팔을 얼굴 뒤로, sc 신발 색, fc 손 색. skirt 치마/바지, c 윗옷·c2 아래옷 짙기, w 너비, h 몸 길이, sit·kneel·walk, arm·arm2 손끝, hold·hold2 든 것, back·front·hat 머리 뒤·얼굴 위·쓰개, deco 몸 위 장식
   const doll = (o = {}) => {
-    const { skirt = true, sc = K, ab = false, c = K, c2 = c, w = 1, h = 1, arm = [44, -92], arm2 = [-44, -92], hold = '', hold2 = '', hd = 0, lean = 0, walk = false, sit = false, kneel = false, big = 1.5, back = '', front = '', hat = '', deco = '', low = '', ruff = '', hose = L, ...f } = o;
+    const { skirt = true, sc = K, ab = false, fc = L, c = K, c2 = c, w = 1, h = 1, arm = [44, -92], arm2 = [-44, -92], hold = '', hold2 = '', hd = 0, lean = 0, walk = false, sit = false, kneel = false, big = 1.5, back = '', front = '', hat = '', deco = '', low = '', ruff = '', hose = L, ...f } = o;
     const ed = (q) => (q === K ? `fill="${K}" stroke="${L}" stroke-width="2" stroke-linejoin="round"` : ink(q, 3.2)), sm = (q) => (q === K ? L : K);
     const limbO = (s, e, hd2, it) => {
       const [dx, dy] = [e[0] - s[0], e[1] - s[1]], d = Math.hypot(dx, dy) || 1, b = Math.sqrt(Math.max(0, 74 * 74 - d * d)) * 0.6, q = (Math.abs(dx / d) < 0.35 ? s[0] * -dy > 0 : dx > 0) ? 1 : -1, m = [s[0] + dx / 2 - (dy / d) * b * q, s[1] + dy / 2 + (dx / d) * b * q];
       const r = `M${s} Q${m[0].toFixed(1)},${m[1].toFixed(1)} ${e}`;
-      return `${it ? G(e[0], e[1], it) : ''}${line(r, 21, c === K ? L : K)}${line(r, c === K ? 17 : 15, c)}${fist(e[0], e[1], 9.5)}`;
+      return `${it ? G(e[0], e[1], it) : ''}${line(r, 21, c === K ? L : K)}${line(r, c === K ? 17 : 15, c)}${fc === L ? fist(e[0], e[1], 9.5) : dot(e[0], e[1], 9.5, fc, `stroke="${K}" stroke-width="3"`)}`;
     };
     const dn = sit || kneel ? 42 : 0, W = (x) => +(x * w).toFixed(1);
     const shoe = (x, y = 0) => P(`M${x - 9},${y - 12} H${x + 8} C${x + 18},${y - 10} ${x + 24},${y - 6} ${x + 22},${y} H${x - 10}Z`, ed(sc));
@@ -93,7 +93,7 @@ export default (k) => {
       () => `${dune(460, 0.4)}${sand(590)}${G(630, 610, camel({}), 1.05)}${G(960, 640, camel({ c: MID }), 1.05)}${G(370, 670, three({ mood: 'laugh', arm: [70, -200], arm2: [-70, -200] }), 1.6)}${G(150, 670, old({ m: 'open', arm: [70, -180] }), 1.45)}${N('노인', 150, 250)}${N('막내', 370, 330)}`),
     // 남은 한 마리
     S([17, 18, 19], [16, 17, 18], 'day', [0.5, 0.4],
-      () => `${P('M-40,-20 H1240 V715 H-40Z', `fill="${TAN}" opacity=".5"`)}${ring(270, 280, 250, 230)}${ring(740, 280, 200, 200)}${ring(1080, 280, 110, 160)}${herd(9, 130, 210, 135, 0.46, { per: 3, dy: 125 })}${herd(6, 660, 270, 150, 0.5, { per: 2, dy: 0 }).slice(0, 0)}${Array.from({ length: 6 }, (_, i) => G(660 + (i % 2) * 150, 220 + Math.floor(i / 2) * 118, camel({ c: i % 3 === 1 ? MID : TAN }), 0.46)).join('')}${G(1070, 260, camel({}), 0.5)}${G(1070, 400, camel({ c: MID }), 0.5)}${G(270, 690, one({ mood: 'happy' }), 0.75)}${G(740, 690, two({ mood: 'happy' }), 0.8)}${G(1080, 690, three({ mood: 'happy' }), 0.9)}`,
+      () => `${P('M-40,-20 H1240 V715 H-40Z', `fill="${TAN}" opacity=".5"`)}${ring(270, 280, 250, 230)}${ring(740, 280, 200, 200)}${ring(1080, 280, 110, 160)}${herd(9, 130, 210, 135, 0.46, { per: 3, dy: 125 })}${Array.from({ length: 6 }, (_, i) => G(660 + (i % 2) * 150, 220 + Math.floor(i / 2) * 118, camel({ c: i % 3 === 1 ? MID : TAN }), 0.46)).join('')}${G(1070, 260, camel({}), 0.5)}${G(1070, 400, camel({ c: MID }), 0.5)}${G(270, 690, one({ mood: 'happy' }), 0.75)}${G(740, 690, two({ mood: 'happy' }), 0.8)}${G(1080, 690, three({ mood: 'happy' }), 0.9)}`,
       () => `${dune(480, 0.4)}${sand(600)}${G(380, 690, three({ mood: 'surprise', mouth: 'open', arm: [92, -160], arm2: [-60, -120] }), 2.2)}${G(910, 650, camel({ mine: true }), 1.45, -1)}${line('M550,150 q0,-40 34,-40 q34,0 34,32 q0,26 -34,40 v22', 11)}${dot(584, 236, 8, K)}${N('막내', 380, 220)}`,
       () => `${sand(620)}${G(840, 670, camel({ mine: true }), 1.65, -1)}${G(330, 720, old({ m: 'laugh', mood: 'happy', arm: [96, -200], arm2: [-60, -110], hold2: stick }), 2)}${A(G(470, 130, P('M0,14 C-22,-4 -16,-20 0,-10 C16,-20 22,-4 0,14Z', ink(RED, 3)), 2), { t: [[0, 0], [0, -14]] })}${N('노인', 330, 130)}`),
     // 휘파람
