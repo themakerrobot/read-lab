@@ -291,7 +291,7 @@ export default {
       ['해설', 'The goose in front got tired.'],
       ['해설', 'So it went to the back. Another goose led.'],
       ['꼬마기러기', 'We take turns! That is so cool!'],
-      ['해설', 'The geese in the back honked to cheer.'],
+      ['해설', 'The geese honked to talk to each other.'],
       ['꼬마기러기', 'Papa, how do we find the way?'],
       ['아빠기러기', 'We look at the sun in the day.'],
       ['아빠기러기', 'At night, we look at the stars.'],
