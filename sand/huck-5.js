@@ -2,7 +2,9 @@
 // 짐이 붙잡힌 일은 빈 뗏목에 남은 나무 인형과 창 하나 난 통나무집으로 담담하게 보임
 import hk from './kit-huck.js';
 export default (k) => {
-  const { K, L, RED, A, N, G, P, TAN, MID, PALE, BR, line, box, cap, rect, dot, oval, list, fluff, SC, rays, think, wall, glow, dim, cloud, sun, star, stars, tree, trunk, win, boards, barrel, halo, lant, candle, fire, far, river, steam, cott, grass, doc, folk, kid, tom, huck, jim, dolls, wat, sal, duke, king, bagC, nite, milky, moonL, glit, ripple, fog, willow, canoe, paddle, tent, rig, cabin, logs, bush, pick, rail, rowsF, farm, gateL, dog, tears } = hk(k);
+  const { K, L, RED, A, N, G, P, TAN, MID, PALE, BR, line, box, cap, rect, dot, oval, list, fluff, SC, rays, think, wall, glow, dim, cloud, sun, star, stars, tree, trunk, win, boards, barrel, halo, lant, candle, fire, far, river, steam, cott, grass, doc, folk, kid, tom, huck, jim, dolls, wat, sal: sal0, duke, king, bagC, nite, milky, moonL, glit, ripple, fog, willow, canoe, paddle, tent, rig, cabin, logs, bush, pick, rail, rowsF, farm, gateL, dog, tears } = hk(k);
+  // 옷이 살빛과 헷갈리지 않게 한 단계 짙은 옷감
+  const sal = (x, y, s, o = {}, f = 1) => sal0(x, y, s, { c: TAN, c2: TAN, ...o }, f);
   const water = (y = 330, c = MID) => box(`M-20,${y} H1220 V720 H-20Z`, c, 5);
   // 사람들 등불 줄
   const lights = (pts) => pts.map(([x, y, s = 1]) => `${lant(x + 34 * s, y - 60 * s, 0.5 * s)}${G(x, y, `${dot(0, -96, 18)}${cap('M-26,-116 Q0,-126 26,-116 Q0,-104 -26,-116Z M-18,-78 H18 L22,-30 H-22Z M-18,-34 h14 v34 h-16Z M4,-34 h14 l2,34 h-16Z')}${line('M14,-70 L34,-52', 9)}`, s)}`).join('');

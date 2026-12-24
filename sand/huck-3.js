@@ -51,7 +51,7 @@ export default (k) => {
       () => `${far(260)}${water(270, TAN)}${ripple(180, 330, 1, PALE)}${rig(600, 560, 1.85, { mess: 1, lamp: 0 })}${jim(690, 590, 1.6, { mood: 'flat', brow: 'sad', look: [1, 1], arm: [30, 34], arm2: [-30, 34], hold: `${line('M-20,20 L50,-40 M20,-14 L20,-44', 8)}${lf(56, -44, 40)}` })}${huck(900, 600, 1.5, { sit: 'floor', mood: 'wow', mouth: 'flat', look: [-1, 1] })}`),
     SC([17, 18, 19], [14, 14, 15], 'dusk', [0.5, 0.35],
       // 말없이 깊은 짐의 얼굴
-      () => `${wall(TAN, 0.4)}${far(300)}${water(310)}${jim(600, 1010, 2.75, { n: 1, mood: 'sad', eyes: 'dot', mouth: 'open', ms: 0.8, look: [0, 0], arm: [10, 34], arm2: [-34, 60] })}`,
+      () => `${wall(TAN, 0.4)}${far(300)}${water(310)}${jim(600, 1010, 2.75, { n: 1, mood: 'sad', eyes: 'dot', mouth: 'oh', ms: 0.7, look: [0, 0], arm: [10, 34], arm2: [-34, 60] })}`,
       () => `${wall(TAN, 0.4)}${far(300)}${water(310)}${huck(960, 780, 1.7, { mood: 'sad', look: [0, 1], arm: [24, 40], arm2: [-24, 40] })}${jim(400, 960, 2.4, { n: 1, mood: 'sad', eyes: 'half', mouth: 'flat', look: [-1, 1], hd: -7, arm: [40, 50], arm2: [-40, 50] })}`,
       // 닫힌 천막과 홀로 남은 아이
       () => `${wall(MID, 0.5)}${far(300, K, 0.6)}${water(310)}${rig(560, 540, 1.7, { t: -80, lamp: 0 })}${dim(G(400, 520, `${cap('M-30,0 C-40,-60 -30,-90 0,-94 C30,-90 40,-60 30,0Z')}${dot(0, -112, 24)}`, 0.95), 0.55)}${huck(790, 560, 1.4, { sit: 'floor', mood: 'sad', look: [-1, 1] })}`),
