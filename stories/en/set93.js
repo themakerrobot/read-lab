@@ -208,7 +208,7 @@ export default {
       ['안내인', 'Long ago, there was a town called Portus Cale.'],
       ['안내인', 'The name slowly became Portugal.'],
       ['티아고', 'Now, look at that bridge. It has two floors!'],
-      ['안내인', 'It is made of iron. It opened in 1886.'],
+      ['안내인', 'It is made of iron. The top opened in 1886.'],
       ['정우', 'It is so high! The people look like beans.'],
       ['안내인', 'See the flat wooden boats? They carried wine barrels.'],
       ['해설', 'Next, they walked into a train station.'],
