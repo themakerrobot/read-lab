@@ -128,4 +128,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'wc1-diwali', 'wc1-muertos', 'wc1-songkran', 'wc1-carnival', 'wc1-chunjie', 'wc1-koinobori', 'wc1-eid', 'wc1-christmas',
   'wc1-thanks', 'wc1-pizza', 'wc1-sushi', 'wc1-tortilla', 'wc1-injera', 'wc1-baguette', 'wc1-ger', 'wc1-iglu',
   'at1-mona-lisa', 'at1-starry-night', 'at1-pearl-girl', 'at1-dots', 'at1-water-lilies', 'at1-scream', 'at1-ssireum', 'at1-swing',
+  'lg1-all-some', 'lg1-not', 'lg1-and-or', 'lg1-if', 'lg1-converse', 'lg1-reason', 'lg1-really', 'lg1-compare',
 ]);
