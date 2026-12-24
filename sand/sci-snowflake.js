@@ -21,7 +21,7 @@ export default (k) => {
   const floor = (y = 590, c = SOIL) => fill(`M-40,${y} C300,${y - 8} 800,${y + 6} 1240,${y - 2} V715 H-40Z`, c);
   const SCARF = `${line('M-27,-104 Q0,-92 27,-104', 15, RED)}${line('M17,-98 L22,-72', 13, RED)}`;
   const jw = (x, y, s = 1, o = {}) => `${G(x, y, who({ wear: 'stripe', over: SCARF, ...o }), s)}${N('정우', x, y - 218 * s)}`;
-  const gp = (x, y, s = 1, o = {}) => `${G(x, y, who({ H: 56, hair: 'gramps', c: SOIL, wear: 'vest', ...o }), s)}${N('할아버지', x, y - 262 * s)}`;
+  const gp = (x, y, s = 1, o = {}) => `${G(x, y, who({ H: 66, hair: 'gramps', c: SOIL, wear: 'vest', ...o }), s)}${N('할아버지', x, y - 276 * s)}`;
   const flakes = (m = 34, y1 = 560, r = 15) => list(m, (i) => G((i * 173 + (k.at.line % 2) * 16) % 1200, (i * 119 + 30 + (k.at.line % 2) * 12) % y1, `${dot(0, 0, r + 2, L)}${n.snowflake({ kind: 'star', r, w: 2.6, c: SOIL })}`));
   const flake = (x, y, r, kind = 'fern', a = 0, c = L, w = 8) => G(x, y, kind === 'plate' && c === L ? n.snowflake({ kind, r, w, c: L }).replace(`fill="${L}"`, 'fill="none"') : n.snowflake({ kind, r, w, c }), 1, 1, a);
   // 여섯 모 기둥(가운데 원점)

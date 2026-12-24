@@ -12,7 +12,6 @@ export default (k) => {
   const glow = (x, y, r, o = 0.5) => dot(x, y, r, L, `opacity="${o}"`);
   const blob = (l, c, sw = 2.6) => l.map(([x, y, r]) => dot(x, y, r, c, `stroke="${K}" stroke-width="${sw * 2}"`)).join('') + l.map(([x, y, r]) => dot(x, y, r, c)).join('');
   const rays = (x, y, r, n = 7, a0 = -160, a1 = -20, l = 40, c = K, sw = 8) => A(Array.from({ length: n }, (_, i) => { const a = ((a0 + ((a1 - a0) * i) / Math.max(1, n - 1)) * Math.PI) / 180, C = Math.cos(a), S = Math.sin(a); return line(`M${(x + r * C).toFixed(1)},${(y + r * S).toFixed(1)} L${(x + (r + l) * C).toFixed(1)},${(y + (r + l) * S).toFixed(1)}`, sw, c); }).join(''), { s: [1, 1.05], o: [x, y] });
-  const sleeve = (c) => P('M-30,-12 L10,-10 L8,40 C-6,44 -20,42 -28,36Z', ink(c, 3));
   const face = (x, y, s, o = {}) => G(x, y, feat({ view: 'front', ...o }), s);
   // 염소: 발끝 원점, 몸은 오른쪽을 보고 얼굴은 살짝 앞을 봄. low 고개를 낮춰 뿔을 내밂
   const HD = { s: [58, -122], m: [84, -196], b: [104, -196] };
