@@ -25,7 +25,7 @@ export default {
       ['안내인', 'Let’s learn about the history of Mumbai.'],
       ['안내인', 'Long ago, Koli fishing people lived on the islands.'],
       ['안내인', 'In 1534, Portugal took control of the islands.'],
-      ['안내인', 'In 1661, the islands went to the king of England.'],
+      ['안내인', 'In 1661, the islands were promised to the king of England.'],
       ['안내인', 'In 1853, India’s first passenger train left from here.'],
       ['안내인', 'The city was called Bombay. In 1995, it became Mumbai.'],
       ['아디티', 'First, the Gateway of India! It is a big stone arch.'],
