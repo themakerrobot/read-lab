@@ -18,9 +18,10 @@ export default (k) => {
   const collar = (c = L) => P('M-14,-153 L8,-112 L0,-106 L-20,-146Z M18,-153 L-6,-104 L2,-98 L24,-146Z', ink(c, 2.4));
   const slv = (c) => P('M-30,-12 L10,-10 L8,38 C-6,44 -22,40 -30,34Z', c === K ? `fill="${K}" stroke="${L}" stroke-width="2"` : ink(c, 3));
   const doll = (o = {}) => {
-    const { skirt = true, c = K, c2 = c, w = 1, h = 1, arm = [44, -92], arm2 = [-44, -92], hold = '', hold2 = '', hd = 0, lean = 0, walk = false, sit = false, kneel = false, out = false, splint = '', big = 1.5, back = '', front = '', hat = '', deco = '', low = '', ruff = '', hose = L, sc = c, ...f } = o;
+    const { skirt = true, c = K, c2 = c, w = 1, h = 1, arm = [44, -92], arm2 = [-44, -92], hold = '', hold2 = '', hd = 0, lean = 0, walk = false, sit = false, kneel = false, out = false, splint = '', big = 1.5, back = '', front = '', hat = '', deco = '', low = '', ruff = '', hose = L, sc = c, noarm = false, ...f } = o;
     const ed = (q) => (q === K ? `fill="${K}" stroke="${L}" stroke-width="2" stroke-linejoin="round"` : ink(q, 3.2)), sm = (q) => (q === K ? L : K);
     const limbO = (s, e, hd2, it) => {
+      if (noarm) return '';
       const [dx, dy] = [e[0] - s[0], e[1] - s[1]], d = Math.hypot(dx, dy) || 1, b = Math.sqrt(Math.max(0, 74 * 74 - d * d)) * 0.6, q = dy > 20 && dx * s[0] > 0 && Math.abs(dx) < 45 ? (s[0] > 0 ? -1 : 1) : (Math.abs(dx / d) < 0.35 ? s[0] * -dy > 0 : dx > 0) ? 1 : -1, m = [s[0] + dx / 2 - (dy / d) * b * q, s[1] + dy / 2 + (dx / d) * b * q];
       const r = `M${s} Q${m[0].toFixed(1)},${m[1].toFixed(1)} ${e}`;
       return `${it ? G(e[0], e[1], it) : ''}${line(r, 21, sc === K ? L : K)}${line(r, sc === K ? 17 : 15, sc)}${fist(e[0], e[1], 9.5)}`;
@@ -60,7 +61,7 @@ export default (k) => {
   const brook = (y = 560) => `${P(`M-40,${y} Q120,${y - 14} 280,${y} T600,${y} T920,${y} T1240,${y} V715 H-40Z`, `fill="${TAN}"`)}${cut(`M90,${y + 40} q50,-14 110,0 M420,${y + 70} q50,-14 110,0 M760,${y + 40} q50,-14 110,0 M1000,${y + 80} q50,-14 110,0`, 7)}`;
   const scrape = (x, y) => A(line(`M${x},${y} q30,-16 60,0 M${x + 10},${y - 24} q30,-16 60,0 M${x + 20},${y - 48} q30,-16 60,0`, 7, RED), { t: [[0, 0], [16, 0]] });
   // 할머니가 바위에 도끼를 가는 모습: 바위 바닥이 원점
-  const grind = (o = {}, ax = axe(0.62)) => `${G(-215, 24, gran({ kneel: true, lean: 20, arm: [40, -90], arm2: [30, -86], ...o }), 1.5)}${rockT(70, 24, 1.1)}${A(G(118, -88, ax) + line('M-128,-104 Q-70,-100 -8,-134 M-120,-124 Q-50,-140 26,-138', 26) + line('M-128,-104 Q-70,-100 -8,-134 M-120,-124 Q-50,-140 26,-138', 19, TAN) + fist(-8, -138, 13) + fist(24, -139, 13), { t: [[-24, 2], [24, -2]] })}`;
+  const grind = (o = {}, ax = axe(0.62)) => `${G(-215, 24, gran({ kneel: true, lean: 20, noarm: true, ...o }), 1.5)}${rockT(70, 24, 1.1)}${A(G(118, -88, ax) + line('M-172,-82 Q-80,-62 -8,-134 M-164,-90 Q-50,-84 26,-136', 26) + line('M-172,-82 Q-80,-62 -8,-134 M-164,-90 Q-50,-84 26,-136', 19, TAN) + fist(-8, -138, 13) + fist(24, -139, 13), { t: [[-24, 2], [24, -2]] })}`;
   const camp = (s = 1) => `<g transform="scale(${s})">${P('M-150,0 V-110 H150 V0Z', ink(TAN, 5))}${P('M-200,-96 C-160,-108 -110,-160 -96,-184 H96 C110,-160 160,-108 200,-96 L190,-84 C120,-102 -120,-102 -190,-84Z', `fill="${K}" stroke="${L}" stroke-width="2"`)}${cut('M-110,-108 L-80,-172 M-50,-110 L-38,-172 M10,-112 V-172 M60,-110 L46,-172 M116,-108 L84,-172', 4)}${P('M-90,0 V-84 H60 V0Z', ink(L, 5))}${line('M-15,-84 V0', 4)}</g>`;
   const slope = P('M-40,640 C160,620 300,560 460,470 C640,370 760,250 900,220 C1020,200 1120,210 1240,216 V715 H-40Z', `fill="${K}"`);
   const pathCut = line('M80,690 C260,650 420,600 520,520 C640,420 760,320 900,250', 26, TAN, 'opacity=".9"');
