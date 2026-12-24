@@ -17,4 +17,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'kr5-afterlife-barn', 'kr5-clever-servant', 'kr5-three-lies', 'kr5-emille-bell', 'kr5-first-mirror', 'kr5-gyeonhwon-worm', 'kr5-maisan', 'kr5-samsin', 'kr5-ulsanbawi', 'kr5-yeongdeung', 'kr5-zodiac',
   'gm1-arachne', 'gm1-dionysus', 'gm1-hephaestus', 'gm1-psyche', 'gm1-echo', 'gm1-midas-gold', 'gm1-midas-ears', 'gm1-flood', 'gm1-phaethon', 'gm1-icarus', 'gm1-pygmalion', 'gm1-bears', 'gm2-perseus', 'gm2-andromeda', 'gm2-pegasus', 'gm2-lion',
   'nt6-clownfish', 'nt6-seahorse', 'nt6-starfish', 'nt6-jellyfish', 'nt6-coral-reef', 'nt6-shark-teeth', 'nt6-dolphin', 'nt6-hermit-crab', 'nt6-fiddler-crab', 'nt6-pufferfish', 'gm2-orpheus', 'gm2-atalanta', 'gm2-goldenapple', 'gm2-trojan', 'gm2-cyclops', 'gm2-sirens', 'gm2-penelope', 'gm2-baucis',
+  'gm2-hydra', 'gm2-stables', 'gm2-atlas', 'gm2-cerberus', 'gm2-theseus', 'gm2-crown', 'gm2-argo', 'gm2-fleece', 'nt5-panda', 'nt5-lion', 'nt5-cheetah', 'nt5-wolf', 'nt5-fennec', 'nt5-polar-bear', 'nt5-reindeer', 'nt5-pangolin', 'nt5-otter', 'nt5-rhino',
 ]);
