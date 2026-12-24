@@ -1,11 +1,10 @@
 // 정글북 3화. ko·en: 단계마다 시작하는 본문 줄 번호
 import jungle from './kit-jungle.js';
 export default (k) => {
-  const J = jungle(k), { K, L, RED, A, G, N, P, TAN, MID, PALE, GRAY, SK, line, box, cap, rect, dot, oval, list, rays, SC, stars, hump, mow, ma, wolf, wolf2, cub, akela, baloo, bagh, khan, fern, canopy, palm, bamboo, jungleBg, rock, moon, hut, flame, pot, torch, think } = J;
+  const J = jungle(k), { K, L, RED, A, G, N, P, TAN, MID, PALE, GRAY, SK, line, box, cap, rect, dot, oval, list, rays, SC, stars, hump, mow, ma, wolf, wolf2, cub, akela, backs, baloo, bagh, khan, fern, canopy, palm, bamboo, jungleBg, rock, moon, hut, flame, pot, torch, think } = J;
   const old = (x, y, s, o = {}, f = 1) => akela(x, y, s, { eyes: ['sad', 'flat', 'sleepy'].includes(o.mood) ? 'half' : undefined, ...o }, f);
   const night = (y = 480) => `${stars(26, 280)}${hump(150, y + 6, 380, 130, MID)}${hump(1080, y + 6, 380, 120, MID)}${box(`M-20,${y} H1220 V720 H-20Z`, TAN, 5)}`;
   const glow = (x, y, r, o = 0.45) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${L}" opacity="${o}"/>`;
-  const backs = (y, s, xs) => xs.map((x, i) => G(x, y, `${line('M30,-14 C70,-8 84,-30 74,-52', 13)}${box('M-44,0 C-58,-60 -36,-104 0,-106 C36,-104 58,-60 44,0Z', [MID, K, GRAY][i % 3], 5)}${box('M-38,-108 L-44,-172 L-16,-142 H16 L44,-172 L38,-108 Q0,-84 -38,-108Z', [MID, K, GRAY][i % 3], 5)}`, s)).join('');
   const deer = (x, y, s = 1, f = 1) => G(x, y, `${A(line('M-60,-70 L-96,-30 L-120,-44 M-50,-66 L-74,-20 L-100,-24 M52,-74 L92,-44 L120,-54 M44,-66 L76,-26 L104,-30', 11), { t: [[0, 0], [4, -5]] })}${box('M-72,-92 C-40,-116 30,-112 62,-104 C78,-92 72,-62 50,-58 C10,-50 -40,-52 -66,-60 C-82,-68 -84,-84 -72,-92Z', TAN, 5)}${[[-40, -92], [-14, -98], [12, -90], [-26, -74], [34, -84]].map(([a, b]) => dot(a, b, 5, L)).join('')}${box('M48,-98 C60,-130 72,-146 84,-156 L108,-140 C96,-118 84,-90 66,-76Z', TAN, 5)}${box('M76,-160 C92,-178 116,-168 136,-146 C132,-132 110,-130 92,-134 C78,-140 70,-150 76,-160Z', TAN, 5)}${dot(102, -154, 4)}${dot(134, -146, 4)}${line('M88,-168 C70,-200 80,-220 72,-240 M78,-204 l-22,-14 M98,-170 C104,-200 120,-210 122,-236 M108,-200 l24,-6', 7)}`, s, f);
   return [
     SC([0, 1], [0, 0], 'day', [0.5, 0.3],

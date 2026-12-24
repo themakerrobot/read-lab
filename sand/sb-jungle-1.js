@@ -1,13 +1,12 @@
 // 정글북 1화. ko·en: 단계마다 시작하는 본문 줄 번호
 import jungle from './kit-jungle.js';
 export default (k) => {
-  const J = jungle(k), { K, L, RED, A, G, N, P, TAN, MID, PALE, GRAY, line, box, cap, rect, dot, oval, list, rays, SC, stars, hump, mow, babe, ma, wolf, wolf2, cub, cub2, akela, baloo, bagh, khan, ape, fern, canopy, banyan, palm, bamboo, jungleBg, den, hillDen, rock, moon, think, glow } = J;
+  const J = jungle(k), { K, L, RED, A, G, N, P, TAN, MID, PALE, GRAY, line, box, cap, rect, dot, oval, list, rays, SC, stars, hump, mow, babe, ma, wolf, wolf2, cub, cub2, akela, backs, baloo, bagh, khan, ape, fern, canopy, banyan, palm, bamboo, jungleBg, den, hillDen, rock, moon, think, glow } = J;
   // 굴 안에서 본 밤 정글
   const outside = (c = 1) => `${moon(690, 330, 34)}${c ? `${J.dim(palm(500, 600, 0.6), 0.8)}${fern(720, 600, 0.5)}` : ''}`;
   const cave = (x = 600, w = 190, h = 340, extra = '') => `${outside()}${extra}${den(x, w, h, 590)}`;
   const night = (y = 520) => `${stars(22, 260)}${hump(230, y + 6, 420, 150, MID)}${hump(980, y + 6, 420, 120, MID)}${box(`M-20,${y} H1220 V720 H-20Z`, TAN, 5)}`;
   // 회의 바위와 둘러앉은 늑대들의 뒷모습
-  const backs = (y, s, xs) => xs.map((x, i) => G(x, y, `${line('M30,-14 C70,-8 84,-30 74,-52', 13)}${box('M-44,0 C-58,-60 -36,-104 0,-106 C36,-104 58,-60 44,0Z', [MID, K, GRAY][i % 3], 5)}${box('M-38,-108 L-44,-172 L-16,-142 H16 L44,-172 L38,-108 Q0,-84 -38,-108Z', [MID, K, GRAY][i % 3], 5)}`, s)).join('');
   const council = (x = 600, y = 560, s = 1) => `${stars(26, 300)}${moon(950, 130, 62)}${hump(120, 480, 340, 130, MID)}${hump(1100, 480, 340, 110, MID)}${box('M-20,470 H1220 V720 H-20Z', TAN, 5)}${rock(x, y, s)}`;
   
   return [

@@ -4,7 +4,7 @@
 //   { era: 0 } 젊은 때 흰 셔츠와 조끼(1화) · 1 해진 셔츠와 짧은 수염(2화) · 2 염소 가죽 옷·높은 가죽 모자·허리의 톱과 손도끼·콧수염과 턱수염(3화~) · 3 희끗해진 수염(5화) · 4 고향의 긴 외투
 // umb 염소 가죽 우산(손에 듦)   dad 아빠 — 흰 긴 머리, 발을 받침에 올린 안락의자 { chair: 1 }
 // cap1 1화 선장 — 굵은 목, 덥수룩한 검은 수염, 세모꼴 모자   cap5 5화 선장 — 마른 얼굴, 콧수염, 뒤로 묶은 머리, 은단추 외투   sail(i) 선원들
-// fri 프라이데이 — 갈색 살빛, 훤한 이마와 어깨까지 곧은 검은 머리, 둥근 얼굴, 조개 목걸이, 무늬 짠 옷 { vest: 1 } 가죽 조끼 { coat: 1 } 외투. 키는 로빈슨보다 조금 큼
+// fri 프라이데이 — 갈색 살빛, 턱까지 곧은 검은 머리에 무늬 짠 머리띠, 넓은 어깨, 조개 목걸이, 짠 웃옷과 짧은 바지 { vest: 1 } 가죽 조끼 { coat: 1 } 외투. 키는 로빈슨보다 조금 큼
 // poll 앵무새 폴 { fly, open, wing } · goat 흰 염소 · kidg 새끼 염소 · dog · cats
 // 곳: sea · storm · bigw 큰 파도 · ship 큰 배 · wreck 부서진 배 · boat 작은 배 · shore 모래밭 · palm · isle 섬 · jungle 숲 · cliff 바위 · tent · fence 말뚝 울타리 · fort 집 · post 날짜 기둥 · barley 보리 · canoe 통나무배
 import city from './kit-city.js';
@@ -63,14 +63,15 @@ export default (k) => {
   const SAIL = SV.map((v) => person('선원', { tall: 262, hair: 'short', ft: 36, w: 28, hw: 31, leg: 54, tor: 64, sleeve: 92, pants: 100, foot: K, hy: -34, ...v }));
   const sail = (i, x, y, s = 1, o = {}, f = 1) => SAIL[i % 4](x, y, s, o, f);
   // ── 프라이데이 ──
-  const fHair = `${[-1, 1].map((q) => box(`M${q * 34},-34 C${q * 54},-22 ${q * 50},20 ${q * 54},62 Q${q * 44},70 ${q * 34},62 C${q * 40},30 ${q * 38},0 ${q * 34},-34Z`, K, 3)).join('')}${box('M-40,-4 C-52,-62 52,-62 40,-4 C38,-22 26,-35 0,-39 C-26,-35 -38,-22 -40,-4Z', K, 3)}${line('M-24,-44 q-12,8 -15,22 M24,-44 q12,8 15,22', 3, PALE)}`;
-  const fBack = box('M-43,-4 C-54,-62 54,-62 43,-4 C50,20 48,44 52,66 Q0,80 -52,66 C-48,44 -50,20 -43,-4Z', K, 3) + line('M-26,-30 q-6,46 -4,92 M0,-40 V70 M26,-30 q6,46 4,92', 3, MID);
+  const fBand = `${box('M-42,-14 Q0,-40 42,-14 L42,-26 Q0,-52 -42,-26Z', PALE, 3.6)}${line('M-34,-24 l7,-7 l7,2 l7,-7 l7,2 l7,-3 l7,3 l7,-2 l7,6 l7,0', 3, MID)}`;
+  const fHair = `${[-1, 1].map((q) => box(`M${q * 36},-20 C${q * 50},-10 ${q * 49},14 ${q * 50},36 Q${q * 44},42 ${q * 37},36 C${q * 41},18 ${q * 40},0 ${q * 36},-20Z`, K, 3)).join('')}${box('M-42,-10 C-52,-64 52,-64 42,-10 C38,-24 26,-34 0,-37 C-26,-34 -38,-24 -42,-10Z', K, 3)}${fBand}`;
+  const fBack = box('M-43,-4 C-54,-64 54,-64 43,-4 C50,14 48,26 50,38 Q0,54 -50,38 C-48,26 -50,14 -43,-4Z', K, 3) + line('M-20,0 q-4,24 -2,42 M4,0 v44 M26,0 q4,20 2,40', 3, MID) + fBand;
   const neck = `${line('M-22,-130 Q0,-96 22,-130', 3)}${[[-18, -122], [-10, -113], [0, -109], [10, -113], [18, -122]].map(([x, y]) => oval(x, y, 5.4, 6.4, L, 3)).join('')}`;
-  const weaveP = `${line('M-30,-86 l8,-9 l8,9 l8,-9 l8,9 l8,-9 l8,9 l8,-9 l8,9', 4, MID)}${line('M-32,-60 H32', 7, MID)}${line('M-38,-34 l9,-9 l9,9 l10,-9 l10,9 l10,-9 l9,9 l9,-9 l9,9 M-40,-22 H40', 4, MID)}`;
-  const vestF = `${box('M-31,-130 L-13,-134 L-11,-64 L-20,-52 L-28,-62 L-38,-52Z M31,-130 L13,-134 L11,-64 L20,-52 L28,-62 L38,-52Z', TAN, 4)}${line('M-24,-108 l-3,9 M-22,-84 l-3,9 M24,-108 l3,9 M22,-84 l3,9', 3, MID)}`;
-  const friV = { tall: 300, fw: 41, ft: 41, fc: 39, sq: 0.68, skin: SKIN, hair: 'none', hc: K, hat: fHair, hatB: fBack, my: 22, ey: 5, nose: 'M-6,10 q6,7 12,0', c: PALE, c2: PALE, skirt: 22, sleeve: 16, pants: 0, foot: SKIN, w: 30, hw: 32, leg: 66, tor: 72, aw: 19, lw: 20, hy: -37 };
-  const fri0 = person('프라이데이', { ...friV, over: weaveP + neck, overB: weaveP }), friVe = person('프라이데이', { ...friV, over: weaveP + vestF + neck, overB: box('M-31,-130 Q0,-142 31,-130 L38,-52 L20,-60 L0,-50 L-20,-60 L-38,-52Z', TAN, 4) });
-  const friC = person('프라이데이', { ...friV, skirt: 0, c: TAN, c2: MID, sleeve: 90, pants: 60, foot: K, over: `${box('M-15,-136 L-12,-56 H12 L15,-136Z', PALE, 3.4)}${line('M-10,-84 l5,-7 l5,7 l5,-7 l5,7', 3.4, MID)}${line('M-20,-52 L-24,-20 M20,-52 L24,-20', 3)}${neck}`, overB: line('M0,-52 V-20', 4) });
+  const weaveP = `${line('M-30,-86 l8,-9 l8,9 l8,-9 l8,9 l8,-9 l8,9 l8,-9 l6,7', 4, MID)}${line('M-34,-64 H34', 8, MID)}`;
+  const vestF = `${box('M-34,-130 L-14,-134 L-12,-64 L-21,-52 L-30,-62 L-40,-52Z M34,-130 L14,-134 L12,-64 L21,-52 L30,-62 L40,-52Z', TAN, 4)}${line('M-25,-108 l-3,9 M-23,-84 l-3,9 M25,-108 l3,9 M23,-84 l3,9', 3, MID)}`;
+  const friV = { tall: 300, fw: 40, ft: 40, fc: 43, sq: 0.84, skin: SKIN, hair: 'none', hc: K, brow2: 1, hat: fHair, hatB: fBack, my: 23, ey: 5, nose: 'M-6,11 q6,7 12,0', c: PALE, c2: TAN, sleeve: 14, pants: 46, foot: SKIN, w: 33, hw: 33, leg: 68, tor: 72, aw: 20, lw: 21, hy: -38 };
+  const fri0 = person('프라이데이', { ...friV, over: weaveP + neck, overB: weaveP }), friVe = person('프라이데이', { ...friV, over: weaveP + vestF + neck, overB: box('M-34,-130 Q0,-142 34,-130 L40,-52 L20,-60 L0,-50 L-20,-60 L-40,-52Z', TAN, 4) });
+  const friC = person('프라이데이', { ...friV, c: TAN, c2: MID, sleeve: 90, pants: 60, foot: K, over: `${box('M-16,-138 L-13,-56 H13 L16,-138Z', PALE, 3.4)}${line('M-11,-84 l5,-7 l5,7 l5,-7 l6,7', 3.4, MID)}${neck}`, overB: line('M0,-62 V-20', 4) });
   const fri = (x, y, s = 1, o = {}, f = 1) => (o.coat ? friC : o.vest ? friVe : fri0)(x, y, s, o, f);
   // ── 폴 ── 발끝이 원점, 오른쪽을 봄
   const poll = (x, y, s = 1, o = {}, f = 1) => {
