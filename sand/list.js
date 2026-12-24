@@ -144,4 +144,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'tm-buckwheat-1', 'tm-buckwheat-2', 'tm2-binche-1', 'tm2-binche-2', 'tm2-binche-3', 'tm2-binche-4', 'tm2-sul-1', 'tm2-sul-2',
   'tm2-sul-3', 'tm2-bsagam-1', 'tm2-bsagam-2', 'tm2-gohyang-1', 'tm2-gohyang-2', 'tm2-talchul-1', 'tm2-talchul-2', 'tm2-talchul-3',
   'tc-cop-anthem', 'tc-red-chief', 'tc-purloined', 'tc-tell-tale', 'tc-how-much-land', 'tc-metamorphosis-1', 'tc-metamorphosis-2', 'wsr-overcoat',
+  'wsr-three-questions', 'wsr-god-truth', 'wsr-vanka', 'wsr-misery', 'wsr-man-case', 'wsr-darling', 'wsr-mumu', 'wsr-stationmaster',
 ]);
