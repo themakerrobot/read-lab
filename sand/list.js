@@ -46,4 +46,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'we-wawel-dragon', 'we-rooster-coin', 'we-twelve-months', 'we-owl-raven', 'we-aurora-ball', 'we-sun-reindeer', 'we-kiwi', 'we-tiddalik',
   'sc4-round-earth', 'sc4-gravity-hand', 'sc4-inside-earth', 'sc4-earthquake', 'sc4-fossil-road', 'sc4-dino-detective', 'sc4-twinkle-star', 'sc4-sun-power',
   'sc4-salty-sea', 'sc4-air-weight', 'sc4-slide-friction', 'sc4-seesaw-balance',
+  'sc4-moon-footprint', 'sc4-comet-letter', 'sc4-shooting-star', 'sc4-milky-way', 'sc4-station-day', 'sc4-black-hole', 'sc4-eclipse-trial', 'sc4-blue-sky', 'wd2-sparrow', 'wd2-luckycat', 'wd2-yexian', 'wd2-whitesnake', 'wd2-ninedeer', 'wd2-mango', 'wd2-crowsnake',
 ]);
