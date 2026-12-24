@@ -74,7 +74,7 @@ export default (k) => {
   const lady = (o = {}) => doll({ w: 1.16, h: 0.94, flare: 1, c: L, c2: MID, face: 'wide', mole: true, brow: 'soft', back: V.back, hat: V.hat + [[-16, -20], [-4, -30], [12, -29], [24, -18]].map(([x, y]) => dot(x, y, 2.8, K)).join(''), low: P('M-20,-96 L-32,-22 H34 L22,-96Z', ink(L, 2.6)), ...o });
   const mop = blob([[-22, 2, 9], [-25, -11, 10], [-16, -24, 11], [-3, -31, 12], [12, -31, 12], [25, -23, 11], [32, -10, 10], [29, 3, 9], [-8, -21, 7], [4, -23, 7], [16, -21, 7]], K, 0);
   const teeth = P('M-1,9 H17 Q15,21 8,21 Q1,21 -1,9Z', `fill="${K}"`) + P('M3,9 h4 v4 h-4Z M10,9 h4 v4 h-4Z', `fill="${L}"`);
-  const kid = ({ grin = false, ...o } = {}) => doll({ skirt: false, btn: false, bare: true, w: 0.92, h: 0.66, c: L, c2: TAN, face: 'kid', blush: false, hat: mop, deco: line('M-34,-92 H38', 5, TAN), ...o, ...(grin ? { mouth: 'none', front: teeth } : {}) });
+  const kid = ({ grin = false, ...o } = {}) => doll({ tuck: true, skirt: false, btn: false, bare: true, w: 0.92, h: 0.66, c: L, c2: TAN, face: 'kid', blush: false, hat: mop, deco: line('M-34,-92 H38', 5, TAN), ...o, ...(grin ? { mouth: 'none', front: teeth } : {}) });
   // 이웃들
   const FOLK = [
     { c: MID, c2: TAN, w: 1.2, h: 1, face: 'round', hair: 'none', front: P('M-20,8 C-16,28 -4,32 4,32 C14,32 24,26 26,8 C16,17 -10,17 -20,8Z', `fill="${K}"`), mouth: 'none', hat: P('M-23,-10 C-22,-34 28,-34 29,-10 Q4,-22 -23,-10Z', ink(L, 2.6)), beard: 1 },
