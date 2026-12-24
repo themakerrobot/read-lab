@@ -25,25 +25,25 @@ export default (k) => {
   // ── 두더지 ──
   const knit = (y = -92, h = 58, w = 25) => `${box(`M${-w},${y + 6} L-9,${y} L0,${y + 18} L9,${y} L${w},${y + 6} L${w + 4},${y + h} H${-w - 4}Z`, PALE, 4)}${line(`M${-w},${y + 28} l6,6 l6,-6 l6,6 l6,-6 M${w},${y + 28} l-6,6 l-6,-6 l-6,6 l-6,-6 M${-w - 2},${y + 44} l6,6 l6,-6 l6,6 l6,-6 M${w + 2},${y + 44} l-6,6 l-6,-6 l-6,6 l-6,-6`, 3, MID)}${line(`M0,${y + 18} V${y + h}`, 3.4)}`;
   const mole = beast('두더지', 184, (o) => `${skull(42, 37, 34, 0.75, INKY)}${line('M-28,-26 q6,-8 14,-9 M-34,-14 q1,-5 4,-8', 3, BRN)}${el(0, 20, 24, 20, PALE, 4)}${face(o, { e: 21, ey: -8, r: 8, my: 28, ec: PALE, c: INKY })}${whisk(18, 50, PALE)}${el(0, 11, 11, 8, RED, 3.6)}${o.hat || ''}`,
-    (o) => skull(42, 37, 34, 0.75, INKY) + line('M-14,-18 q4,8 0,16 M12,-20 q-4,8 0,16 M0,4 q4,8 0,14', 3, BRN) + (o.hat || ''),
+    (o) => skull(42, 37, 34, 0.75, INKY) + line('M-4,-26 q5,6 0,12 M8,-24 q5,6 0,12 M-2,2 q5,6 0,12', 3, BRN) + (o.hat || ''),
     { w: 26, hw: 30, leg: 32, tor: 62, aw: 17, lw: 19, c: INKY, c2: INKY, cl: INKY, hand: PALE, foot: PALE, hy: -30, sleeve: 100, over: knit(), overB: `${box('M-26,-88 Q0,-98 26,-88 L30,-34 H-30Z', PALE, 4)}${line('M-24,-66 l8,7 l8,-7 l8,7 l8,-7 l8,7 l8,-7 M-26,-50 l8,7 l9,-7 l9,7 l9,-7 l9,7 l8,-7', 3, MID)}` });
   // ── 물쥐 ──
   const rTail = line('M16,-26 C74,0 112,-40 88,-84 C78,-104 94,-122 110,-110', 14) + line('M16,-26 C74,0 112,-40 88,-84 C78,-104 94,-122 110,-110', 6, TAN);
   const rSit = line('M20,-44 C76,-40 106,-58 88,-94 C80,-108 92,-124 108,-114', 14) + line('M20,-44 C76,-40 106,-58 88,-94 C80,-108 92,-124 108,-114', 6, TAN);  // 앉을 때
   const kerch = (y) => `${box(`M-22,${y} Q0,${y + 14} 22,${y} L2,${y + 28}Z`, RED, 3.6)}`;
-  const rEar = [-1, 1].map((q) => el(q * 35, -24, 9, 11, BRN, 4) + dot(q * 36, -23, 4, PALE, 1)).join('');
+  const rEar = [-1, 1].map((q) => el(q * 35, -20, 7, 9, BRN, 4)).join('');
   // 귀는 털에 묻히게 작고, 얼굴은 주둥이로 갈수록 뾰족함
-  const rHead = box('M-36,-6 C-38,-50 38,-50 36,-6 C36,10 27,16 20,28 C14,42 8,47 0,47 C-8,47 -14,42 -20,28 C-27,16 -36,10 -36,-6Z', BRN);
+  const rHead = box('M-39,-4 C-40,-49 40,-49 39,-4 C39,14 31,20 24,31 C18,41 10,45 0,45 C-10,45 -18,41 -24,31 C-31,20 -39,14 -39,-4Z', BRN);
   const rBack = `${box('M-23,-96 Q0,-104 23,-96 L28,-34 Q0,-28 -28,-34Z', L, 4)}${line('M-24,-52 Q0,-46 25,-52', 6, MID)}${box('M-22,-100 H22 L0,-76Z', RED, 3.6)}`;
-  const ratA = beast('물쥐', 206, (o) => `${rEar}${rHead}${line('M-5,-37 l-3,-9 M2,-38 l2,-10', 4)}${box('M0,6 C10,8 15,18 13,28 C10,40 6,44 0,44 C-6,44 -10,40 -13,28 C-15,18 -10,8 0,6Z', PALE, 3)}${face(o, { e: 17, ey: -8, r: 8, my: 27, c: BRN, ms: 0.86 })}${whisk(20, 60)}${(o.mood || 'smile') === 'smile' || o.mood === 'kind' || o.mood === 'talk' ? box('M-5,30 H5 V42 H-5Z', L, 3) + line('M0,31 V41', 2.6) : ''}${cap('M-9,9 Q0,4 9,9 Q7,18 0,20 Q-7,18 -9,9Z')}${o.hat || ''}`,
-    (o) => `${rEar}${skull(36, 36, 36, 0.6, BRN)}${line('M-10,-16 q4,8 0,16 M10,-16 q-4,8 0,16', 3.4)}${o.hat || ''}`,
+  const ratA = beast('물쥐', 206, (o) => `${rEar}${rHead}${line('M-5,-37 l-3,-9 M2,-38 l2,-10', 4)}${[-1, 1].map((q) => el(q * 11, 21, 14, 11, L, 3)).join('')}${face(o, { e: 17, ey: -8, r: 8, my: 27, c: BRN, ms: 0.86 })}${whisk(20, 60)}${(o.mood || 'smile') === 'smile' || o.mood === 'kind' || o.mood === 'talk' ? box('M-8,31 H8 L7,45 H-7Z', L, 3.4) + line('M0,32 V44', 3) : ''}${cap('M-9,8 Q0,3 9,8 Q7,16 0,18 Q-7,16 -9,8Z')}${o.hat || ''}`,
+    (o) => `${rEar}${skull(36, 36, 36, 0.6, BRN)}${line('M-4,-27 l-3,-9 M4,-28 l2,-10 M-3,14 q5,6 0,12 M7,12 q5,6 0,12', 3.4)}${o.hat || ''}`,
     { w: 23, hw: 26, leg: 42, tor: 62, aw: 14, lw: 15, c: BRN, c2: BRN, cl: BRN, foot: PALE, hy: -32, sleeve: 100, under: rTail, over: `${box('M-23,-96 Q0,-104 23,-96 L28,-34 Q0,-28 -28,-34Z', L, 4)}${line('M-24,-52 Q0,-46 25,-52', 6, MID)}${line('M-12,-50 l-3,14 M-6,-49 l1,12', 4, MID)}${kerch(-98)}`, overB: rBack });
   const rat = (x, y, s = 1, o = {}, f = 1) => ratA(x, y, s, o.back ? { over: `${o.sit ? rSit : rTail}${rBack}`, ...o } : { under: o.sit ? rSit : rTail, ...o }, f);
   rat.head = ratA.head;
   // ── 오소리 ──
   const bEar = [-1, 1].map((q) => el(q * 38, -30, 12, 13, K) + dot(q * 39, -34, 6, L)).join('');
   const bgr = beast('오소리', 270, (o) => `${bEar}${skull(44, 40, 46, 0.55, L)}${[-1, 1].map((q) => cap(`M${q * 32},-33 C${q * 14},-34 ${q * 8},-12 ${q * 8},14 C${q * 14},22 ${q * 22},18 ${q * 27},8 C${q * 40},0 ${q * 44},-18 ${q * 32},-33Z`, INKY)).join('')}${face(o, { e: 20, ey: -5, r: 8.5, my: 33, ec: L, c: INKY, by: 2 })}${line('M-26,28 L-34,40 M26,28 L34,40 M-36,18 L-46,26 M36,18 L46,26', 3.4, MID)}${cap('M-14,14 Q0,6 14,14 Q10,27 0,28 Q-10,27 -14,14Z')}${o.hat || ''}`,
-    (o) => `${bEar}${skull(44, 40, 44, 0.6, '#a58a62')}${line('M-16,-20 q4,10 0,22 M16,-20 q-4,10 0,22 M0,-6 v22', 3.6)}${o.hat || ''}`,
+    (o) => `${bEar}${skull(44, 40, 44, 0.6, '#a58a62')}${line('M-5,-30 q4,7 0,14 M7,-28 q4,7 0,14 M-6,14 q4,7 0,14 M6,16 q4,7 0,14', 3.6)}${o.hat || ''}`,
     { w: 36, hw: 42, leg: 40, tor: 96, aw: 21, lw: 22, c: MID, c2: MID, cl: INKY, foot: INKY, hy: -36, sleeve: 90, pants: 0, skirt: 24, over: `${box('M-16,-140 L0,-82 L16,-140 L30,-136 L6,-64 H-6 L-30,-136Z', TAN, 4)}${box('M-10,-138 H10 L0,-92Z', L, 3)}${line('M-39,-66 Q0,-58 39,-66', 10)}${line('M-39,-66 Q0,-58 39,-66', 4, PALE)}${line('M6,-62 l6,30 M-2,-62 l-2,24', 6)}${box('M-36,-44 l20,-3 l3,18 l-20,4Z', TAN, 3)}${line('M0,-58 V-10', 3.4)}`, overB: `${line('M-39,-66 Q0,-58 39,-66', 10)}${line('M-39,-66 Q0,-58 39,-66', 4, PALE)}${box('M12,-50 l22,-3 l3,20 l-22,4Z', TAN, 3)}` });
   const slippers = [-1, 1].map((q) => box(`M${q * 10},2 V-9 q${q * 18},-10 ${q * 34},2 q${q * 6},8 -2,8Z`, PALE, 4) + dot(q * 32, -8, 6, RED, 3)).join('');
   const badger = (x, y, s = 1, o = {}, f = 1) => `${bgr(x, y, s, o, f)}${o.slip ? G(x, y, slippers, s, f) : ''}`;

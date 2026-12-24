@@ -7,7 +7,7 @@
 // ■ 방: room(벽 색, 바닥 y, 마루 색) · win(x, y, w, h, { night, snow, rain, g 밖 그림 }) · door · shelf 책장 · desk(x, y, w, h) · chair · bed(x, y, s, { who, c }) · frame(x, y, w, h, 그림) · board 칠판 · stove
 // ■ 물건: book(x, y, s, c) 덮은 책 · tome(x, y, s, 왼쪽 그림, 오른쪽 그림) 펼친 큰 책 · sheet 종이 · scrib(x, y, w, n) 글 대신 물결줄 · candle · oil 석유 등 · flask · jar · bucket · medal · flower · split(왼쪽, 오른쪽, x) 둘로 나눈 화면
 // ■ 손: point(x, y, s, 소매 색, 방향) 가리키는 손(손끝 원점) · palm(x, y, s, 소매 색) 위를 본 손바닥(손바닥 가운데 원점) · pinch(x, y, s, 소매 색, 회전) 집은 손(집은 자리 원점, 팔은 오른쪽 위로. f -1 이면 왼쪽)
-// ■ 바깥: house(x, y, w, h, { c, roof, gable, n }) 서양 집 · clap(x, y, s) 미국 널집 · lamp(x, y, s, lit) 가로등 · fence · bush · bird(x, y, s) · note(x, y, s, 2) 음표 · rain · snow · cart
+// ■ 바깥: house(x, y, w, h, { c, roof, gable, n }) 서양 집 · clap(x, y, s) 미국 널집 · lamp(x, y, s, lit) 가로등 · fence · bush · bird(x, y, s) · note(x, y, s, 2) 음표 · rain · snow · bike(x, y, s, 덧그림, 틀 색)
 import city from './kit-city.js';
 export default (k) => {
   const C = city(k), { K, L, RED, A, N, G, P, TAN, MID, PALE, line, box, cap, rect, dot, oval, list, dim, person, blocks, stars } = C;
@@ -77,5 +77,6 @@ export default (k) => {
   const note = (x, y, s = 1, two = 0, c = K) => G(x, y, two ? `<ellipse cx="-14" cy="0" rx="12" ry="9" fill="${c}"/><ellipse cx="28" cy="-6" rx="12" ry="9" fill="${c}"/>${line('M-4,-2 V-50 L38,-56 V-8', 6, c)}${line('M-4,-44 L38,-50', 10, c)}` : `<ellipse cx="0" cy="0" rx="12" ry="9" fill="${c}"/>${line('M10,-2 V-50 q4,16 20,20', 6, c)}`, s);
   const rain = (n = 30, c = MID, y1 = 560) => line(list(n, (i) => `M${(i * 197 + 40) % 1200},${20 + ((i * 113) % y1)} l-10,30 `), 5, c);
   const snow = (n = 40, c = L, y1 = 600) => list(n, (i) => dot((i * 191 + 40) % 1200, 20 + ((i * 127) % y1), 5 + (i % 3) * 1.6, c));
-  return { ...C, folk, wear, dress, hairs, tash, beard, topHat, capF, bonnet, scarf, crowd, room, win, door, shelf, desk, chair, bed, frame, board, stove, book, tome, scrib, sheet, flame, candle, oil, flask, jar, bucket, medal, flower, split, point, palm, pinch, house, clap, lamp, fence, bush, bird, note, rain, snow };
+  const bike = (x, y, s = 1, g = '', c = K) => G(x, y, `${g}${[-62, 62].map((q) => `<circle cx="${q}" cy="-42" r="40" fill="none" stroke="${K}" stroke-width="8"/>${line(`M${q - 38},-42 h76 M${q},-80 v76`, 2.6)}`).join('')}${line('M-62,-42 L-24,-100 H40 L62,-42 M-24,-100 L6,-42 H-62 M6,-42 L40,-100', 8, c)}${line('M40,-100 L34,-124 H62 M-24,-100 L-30,-118 M-46,-120 H-14', 8)}`, s);
+  return { ...C, bike, folk, wear, dress, hairs, tash, beard, topHat, capF, bonnet, scarf, crowd, room, win, door, shelf, desk, chair, bed, frame, board, stove, book, tome, scrib, sheet, flame, candle, oil, flask, jar, bucket, medal, flower, split, point, palm, pinch, house, clap, lamp, fence, bush, bird, note, rain, snow };
 };
