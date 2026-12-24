@@ -40,4 +40,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'wd-aladdin', 'wd-anansi-stories', 'wd-tortoise-swans', 'wd-billy-goats', 'wa-urashima', 'wa-hanasaka', 'wa-omusubi', 'wa-zodiac-race',
   'sci-sound', 'sci-snowflake', 'sci-lungs', 'sci-scab', 'sc3-eye', 'sc3-ear', 'sc3-smell', 'sc3-tongue',
   'wa-houyi-suns', 'wa-change-moon', 'wa-lion-rabbit', 'wa-tiger-brahman', 'wa-blind-elephant', 'wa-moon-rabbit', 'wa-watermelon', 'wa-banh-chung', 'cl-flanders-dog', 'cl-christmas-carol', 'cl-forever-shirt', 'star-child', 'young-king', 'remarkable-rocket', 'rhino-skin', 'cat-alone', 'armadillo',
+  'wa-horsehead-fiddle', 'wa-kancil', 'wa-monkey-turtle', 'wf-anansi-wisdom-pot', 'wf-anansi-turtle', 'wf-mosquito-buzz', 'wf-sun-moon-sky', 'wf-tortoise-shell',
 ]);
