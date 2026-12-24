@@ -10,7 +10,8 @@ export default (k) => {
   const B0 = { top: 'blouse', c: PALE, c2: TAN, bottom: 'slim', leg: 70, tor: 96, bw: 23, hair: 'shag', hc: TAN, thin: 1, w: 20, ch: 28, foot: MID };
   const ba = doll('바르나베', { ...B0, hat: HOODJ, over: MOT });
   const baN = ba.with({ hat: '' });
-  const TONS = (c, w) => box(`M${-w - 2},9 C${-w - 5},-14 ${-w + 4},-22 0,-22 C${w - 4},-22 ${w + 5},-14 ${w + 2},3 L${w - 3},-5 Q${w - 7},-12 11,-9 Q4,-14 -3,-9 Q-12,-12 -14,-4 L-15,9 Q${-w + 1},14 ${-w - 2},9Z`, c, 3);
+  // 가운데를 깎은 머리: 정수리는 맨살, 귀 위로 짧은 머리칼만 둥글게 남음
+  const TONS = (c, w) => `${box(`M${-w - 2},11 C${-w - 7},4 ${-w - 6},-10 ${-w},-17 Q1,-8 ${w - 1},-17 C${w + 6},-12 ${w + 5},-2 ${w + 2},4 L${w - 3},-6 L${w - 7},-9 L10,-6 L4,-9 L-3,-6 L-8,-8 L-13,-3 L-15,9 Q${-w + 1},14 ${-w - 2},11Z`, c, 2.6)}${line(`M${-w - 1},-8 l3,8 M${-w + 4},-12 l1,14 M${-w + 9},-11 l-1,7 M${w},-10 l0,7`, 1.8, c === K ? TAN : MID)}${line(`M-6,-24 q6,-3 11,0`, 1.8, MID)}`;
   const cowl = (c, lc = K) => `${box('M-20,-102 Q2,-84 22,-102 C34,-94 32,-74 24,-68 Q2,-56 -22,-68 C-32,-76 -30,-94 -20,-102Z', c, 3.4)}${line('M-27,-8 H29', 6, L)}${line('M14,-6 C18,20 12,40 16,64', 5, L)}`;
   const monk = (name, v) => { const c = v.c || TAN; return doll(name, { top: 'coat', c2: c, bottom: 'slim', foot: K, ...v, hair: 'bald', c, over: `${rect(-14, -100, 32, 106, c, 0.1).replace(/stroke="[^"]*"/g, '')}${cowl(c)}${v.over || ''}`, hat: TONS(v.hc, v.w || 22) }); };
   const bm = monk('바르나베', { c: PALE, leg: 70, tor: 96, bw: 23, hair: 'shag', hc: TAN, thin: 1, w: 20, ch: 28 });
