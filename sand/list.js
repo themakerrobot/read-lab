@@ -70,4 +70,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'hs-seohui', 'hs-choemuseon', 'hs-jeongjo', 'hs-seokjumyeong',
   'hs-dangun', 'hs-jumong', 'hs-hyeokgeose', 'hs-yeonorang', 'hs-ondal', 'hs-jieun', 'hs-sejong', 'hs-yisunsin',
   'hs-kimjeongho', 'hs-ahnjunggeun', 'hs-yugwansun', 'hs-jeongyakyong', 'hs-bangjeonghwan', 'hs-jusigyeong', 'hs-seondeok', 'hs-kimyusin', 'hs-jangyeongsil', 'hs-saimdang', 'hs-mandeok', 'hs-bari', 'hs-gwanggaeto', 'hs-gangamchan', 'hs-munikjeom', 'hs-heojun',
+  'ct-seoul-1', 'ct-seoul-2', 'ct-gyeongju-1', 'ct-gyeongju-2', 'ct-tokyo-1', 'ct-tokyo-2', 'ct-kyoto-1', 'ct-kyoto-2',
 ]);
