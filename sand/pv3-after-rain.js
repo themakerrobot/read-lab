@@ -63,7 +63,7 @@ export default (k) => {
   const desk = (x, y, s = 1, g = '') => G(x, y, `${line('M-120,0 V-150 M120,0 V-150', 14)}${box('M-140,-206 H140 V-178 H-140Z', TAN, 6)}${box('M-120,-178 H120 V-116 H-120Z', MID, 6)}${cap('M-104,-168 H104 V-128 H-104Z')}${g}`, s);
   const room = (y = 560) => `${wall(PALE, 0.35)}${floor(y, TAN)}${line(`M-40,${y} H1240`, 6)}${line(`M200,${y} L130,720 M600,${y} V720 M1000,${y} L1070,720`, 3, MID)}`;
   const win = (x, y, w, h, g = '', bg = L) => `${box(`M${x},${y} h${w} v${h} h${-w}Z`, bg, 9)}${g}${line(`M${x + w / 2},${y} v${h}`, 8)}${line(`M${x - 14},${y + h + 6} h${w + 28}`, 16)}`;
-  const drops = (n, x, y, w, h, c = L) => list(n, (i) => line(`M${x + ((i * 137) % w)},${y + ((i * 61 + (i % 3) * 47) % h)} l-8,34`, 5, c));
+  const drops = (n, x, y, w, h, c = L) => list(n, (i) => line(`M${x + ((i * 137) % w)},${y + ((i * 97 + (i % 3) * 47) % h)} l-8,34`, 5, c));
   const goal = (x, y, s = 1) => G(x, y, `${line('M-110,0 V-130 H110 V0', 13)}${line('M-110,0 V-130 H110 V0', 5, L)}${line('M-70,-126 V-6 M-30,-126 V-6 M10,-126 V-6 M50,-126 V-6 M90,-126 V-6 M-104,-96 H104 M-104,-62 H104 M-104,-28 H104', 2.6)}`, s);
   const school = (x, y, s = 1) => G(x, y, `${box('M-230,0 V-170 H230 V0Z', PALE, 6)}${box('M-50,-170 V-216 H50 V-170Z', PALE, 6)}${dot(0, -192, 14, L, 4)}${line('M0,-192 V-201 M0,-192 h7', 3)}${[-186, -116, 66, 136].map((a) => [-146, -78].map((b) => box(`M${a},${b} h50 v40 h-50Z`, L, 4)).join('')).join('')}${box('M-32,0 V-70 H32 V0Z', MID, 5)}${line('M0,-70 V0', 3)}`, s);
   const field = (y = 460, c = TAN) => `${P(`M-40,${y} H1240 V715 H-40Z`, `fill="${c}"`)}${line(`M-40,${y} H1240`, 6)}`;
