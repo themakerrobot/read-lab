@@ -81,7 +81,7 @@ export default (k) => {
   // 손에 든 깃대(손이 원점)
   const hflag = (s = 0.4, r = 0, f = 1) => `<g transform="rotate(${r})">${line('M0,24 V-88', 8)}${G(f * 135 * s + 2 * f, -86 + 90 * s, face(5 / Math.max(s, 0.5)), s)}</g>`;
   // ── 인물 ──
-  const yuHead = (o) => `${braid(o.bn || 5, L, -1)}${ears(42, 8, 9)}${skull(42, 36, 36, 0.86)}${part(42)}${mug({ e: 17, my: 20, ey: 5, er: 5.6, ...o, brow: 'none' })}${line(['worry', 'sad'].includes(o.mood) ? 'M-27,-8 L-10,-14 M27,-8 L10,-14' : 'M-27,-12 L-9,-10 M27,-12 L9,-10', 5.6)}${line('M-2,9 q-3,4 3,5', 3)}`;
+  const yuHead = (o) => `${braid(o.bn || 5, L, -1)}${ears(42, 8, 9)}${skull(42, 36, 36, 0.86)}${part(42)}${mug({ e: 17, my: 20, ey: 5, er: 5.6, ...o, brow: 'none' })}${line(['worry', 'sad'].includes(o.mood) ? 'M-27,-8 L-10,-14 M27,-8 L10,-14' : ['laugh', 'smile', 'kind'].includes(o.mood) ? 'M-27,-10 q8,-6 17,-1 M27,-10 q-8,-6 -17,-1' : 'M-27,-12 L-9,-10 M27,-12 L9,-10', 5.6)}${line('M-2,9 q-3,4 3,5', 3)}`;
   const yu = who('유관순', 215, { c: L, c2: K, sleeve: 84, pants: 6, foot: K, w: 25, hw: 29, leg: 66, skirt: 42, tor: 58, aw: 17, lw: 14, hy: -33, over: `${jeogori(-124, 13, L, MID)}${line('M-28,-62 H28', 3)}` }, yuHead);
   // 어릴 때: 짧은 땋은 머리와 밤색 치마
   const little = (x, y, s, o = {}) => yu(x, y, s, { bn: 3, leg: 44, skirt: 26, tor: 46, c2: MID, over: jeogori(-90, 11, L, RED), ...o });
