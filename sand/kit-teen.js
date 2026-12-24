@@ -77,10 +77,11 @@ export default (k) => {
     return { pine: list(5, (i) => line(`M${x - 6 + i * 3},${h - 3} L${x - 13 + i * 6.4},${h + 14 + (i % 2 ? 5 : 0)}`, 2.8, c)), goat: box(`M${x - 6},${h - 4} Q${x},${h - 7} ${x + 6},${h - 4} Q${x + 5},${h + 16} ${x + 1},${h + 24} Q${x - 6},${h + 12} ${x - 6},${h - 4}Z`, c, 2.6), long: box(`M${x - 15},${h - 12} Q${x},${h - 4} ${x + 15},${h - 12} C${x + 15},${h + 20} ${x + 5},${h + 40} ${x},${h + 48} C${x - 7},${h + 38} ${x - 16},${h + 20} ${x - 15},${h - 12}Z`, c, 3) + line(`M${x - 5},${h + 6} L${x - 2},${h + 34} M${x + 6},${h + 6} L${x + 3},${h + 30}`, 2, c === L ? K : TAN),
       full: sd ? cap('M-13,2 C-9,10 0,8 6,9 C10,8 14,6 20,8 C22,16 20,29 6,31 C-8,31 -16,18 -13,2Z') + cap('M8,14 h9 q-1,5 -9,4Z', 0) + line('M9,15 h7', 3.4, L) : `${P(`M${-o.w - 1},-2 C${-o.w + 4},8 ${x - 12},9 ${x - 9},8 Q${x},4 ${x + 9},8 C${x + 13},9 ${o.w - 3},8 ${o.w + 1},-2 C${o.w + 3},${h * 0.7} 14,${h + 5} ${x},${h + 5} C-14,${h + 5} ${-o.w - 3},${h * 0.7} ${-o.w - 1},-2Z`, `fill="${c}"`)}${oval(x, my, 9, 5.6, L, 0.1)}`,
       tash: line(`M${x},${my - 5} q-5,-2 -9,2 M${x},${my - 5} q5,-2 9,2`, 4, c), jebi: cap(`M${x},${my - 7} Q${x - 9},${my - 6} ${x - 20},${my - 14} Q${x - 13},${my + 1} ${x},${my - 2} Q${x + 13},${my + 1} ${x + 20},${my - 14} Q${x + 9},${my - 6} ${x},${my - 7}Z`, c) }[b] || ''; };
-  const headT = (o, view) => { const [bk, ft] = hairT(o, view), sd = view === 'side', bz = /full/.test(o.beard || '');
+  const headT = (o, view, part = 0) => { const [bk, ft] = hairT(o, view), sd = view === 'side', bz = /full/.test(o.beard || '');
     const ear = view === 'back' ? dot(-o.w, 3, 5, o.skin, 3) + dot(o.w, 3, 5, o.skin, 3) : sd ? '' : view === 'q' ? '' : dot(-o.w, 3, 5, o.skin, 3) + dot(o.w, 3, 5, o.skin, 3);
     const ear2 = (sd || view === 'q') && !['bob', 'long'].includes(o.hair) ? oval(sd ? -7 : -15, 4, 4, 5.6, o.skin, 2.6) : '';
-    return view === 'back' ? `${ear}${skullT(o, 'front', o.skin)}${ft}${HATS(o.hat || '', o, view)}` : `${bk}${ear}${skullT(o, view, o.skin)}${bz ? beardT(o, view) : ''}${face(o, view)}${bz ? '' : beardT(o, view)}${ft}${ear2}${o.specs ? (sd ? `<circle cx="11" cy="-1" r="7.6" fill="none" stroke="${K}" stroke-width="2.6"/>${line('M3,-2 L-7,0', 2.4)}` : [-8.5, 8.5].map((x) => `<circle cx="${x + (view === 'q' ? 5 : 0)}" cy="-1" r="7.4" fill="none" stroke="${K}" stroke-width="2.6"/>`).join('')) : ''}${HATS(o.hat || '', o, view)}`; };
+    if (part === 1) return view === 'back' ? '' : bk;
+    return view === 'back' ? `${ear}${skullT(o, 'front', o.skin)}${ft}${HATS(o.hat || '', o, view)}` : `${part ? '' : bk}${ear}${skullT(o, view, o.skin)}${bz ? beardT(o, view) : ''}${face(o, view)}${bz ? '' : beardT(o, view)}${ft}${ear2}${o.specs ? (sd ? `<circle cx="11" cy="-1" r="7.6" fill="none" stroke="${K}" stroke-width="2.6"/>${line('M3,-2 L-7,0', 2.4)}` : [-8.5, 8.5].map((x) => `<circle cx="${x + (view === 'q' ? 5 : 0)}" cy="-1" r="7.4" fill="none" stroke="${K}" stroke-width="2.6"/>`).join('')) : ''}${HATS(o.hat || '', o, view)}`; };
   // ── 자세 ──
   const POSE = {
     stand: () => ({ feet: [[-13, 0], [13, 1]] }),
@@ -135,17 +136,17 @@ export default (k) => {
       const hd2 = p.nohand ? '' : dot(f1(hc[0]), f1(hc[1]), p.kid ? 7 : 8, p.glove || skin, 3.8);
       const m = [(el[0] + H[0]) / 2, (el[1] + H[1]) / 2], hold = near ? p.hold : p.hold2;
       return `${hold && !p.holdF ? G(f1(hc[0]), f1(hc[1]), hold) : ''}${roll ? tube(`M${pt(el)} L${pt(H)}`, 10, skin, 3.6) : ''}${hd2}${tube(roll ? `M${pt(s0)} L${pt(el)} L${pt([el[0] + d[0] * 5, el[1] + d[1] * 5])}` : `M${pt(s0)} L${pt(el)} L${pt(H)}`, W, ac)}${!roll && ac !== K ? line(`M${f1(H[0] - d[0] * 5 - d[1] * W * 0.5)},${f1(H[1] - d[1] * 5 + d[0] * W * 0.5)} L${f1(H[0] - d[0] * 5 + d[1] * W * 0.5)},${f1(H[1] - d[1] * 5 - d[0] * W * 0.5)}`, 2.2, ac === MID ? L : K) : ''}${hold && p.holdF ? G(f1(hc[0]), f1(hc[1]), hold) + dot(f1(hc[0]), f1(hc[1]), 8, skin, 3.8) : ''}`; };
-    const hr = (p.hd || 0) + ln * 0.45, hp = add(add(sh, rot([fr ? 0 : sd ? 5 : 3, -41 * p.hs], ln * 0.7 + (p.hd || 0) * 0.35)), p.hp || [0, 0]);
+    const hr = (p.hd || 0) + ln * 0.45, hp = add(add(sh, rot([fr ? 0 : sd ? 5 : 3, -(p.kid ? 35 : 41) * p.hs], ln * 0.7 + (p.hd || 0) * 0.35)), p.hp || [0, 0]);
     const neck = tube(`M${pt(add(sh, rot([sx * 0.4, 0], ln)))} L${pt(add(hp, [0, 12]))}`, 13, skin, 4);
     const braid = p.hair === 'braid' ? (() => { const a = add(hp, rot(view === 'back' ? [0, 20] : [-p.w + 1, 14], hr)), e = p.swing ?? 0, n = 7, up = w2([view === 'back' ? 0 : -bw - 4, 0]); const q = (t) => [a[0] + (up[0] - a[0]) * t + e * t * t * 40, a[1] + (up[1] - 10 - a[1]) * t - Math.abs(e) * t * t * 26], cc = p.hc === K ? TAN : K; return `${line(`M${pt(q(0))} L${pt(q(0.25))} L${pt(q(0.5))}`, 15, p.hc)}${line(`M${pt(q(0.4))} L${pt(q(0.7))} L${pt(q(1))}`, 11, p.hc)}${line(list(n, (i) => { const [x, y] = q((i + 0.6) / n); return `M${f1(x - 4)},${f1(y - 3)} L${f1(x)},${f1(y + 1.5)} L${f1(x + 4)},${f1(y - 3)} `; }), 1.8, cc)}${G(f1(up[0] + e * 40), f1(up[1] - 4 - Math.abs(e) * 26), box('M0,-6 L-9,20 L0,15 L9,20Z', p.tie || RED, 2.6), 1, 1, -e * 40)}`; })() : '';
-    const headG = `<g transform="translate(${pt(hp)}) rotate(${f1(hr)}) scale(${p.hs})">${headT(p, view)}</g>`;
+    const headG = `<g transform="translate(${pt(hp)}) rotate(${f1(hr)}) scale(${p.hs})">${headT(p, view, 2)}</g>`, hairB = `<g transform="translate(${pt(hp)}) rotate(${f1(hr)}) scale(${p.hs})">${headT(p, view, 1)}</g>`;
     const lower = longS || half || long ? `${legD(1)}${legD(0)}${longS || half ? hang() : ''}` : `${legD(1)}${legD(0)}`;
     const capeG = p.top === 'cape' ? P(`M${pt(w2([-14, TT - 6]))} Q${pt(w2([-bw - 14, TT * 0.7]))} ${pt(w2([-bw - 22, 34]))} Q${pt(w2([0, 46]))} ${pt(w2([bw + 22, 34]))} Q${pt(w2([bw + 14, TT * 0.7]))} ${pt(w2([14, TT - 6]))}Z`, `fill="${c}" stroke="${K}" stroke-width="${SW}" stroke-linejoin="round"`) + line(`M${pt(w2([-8, TT * 0.6]))} L${pt(w2([-14, 30]))} M${pt(w2([10, TT * 0.6]))} L${pt(w2([14, 30]))}`, 2.2, lc) : '';
     const nx = hp[0], ny = hp[1] - 32 * p.hs;
     const bk = p.back ? `<g transform="translate(${pt(sh)}) rotate(${ln})">${p.back}</g>` : '';
     const arms = view === 'back' ? [armD(1) + armD(0), ''] : fr || p.af ? ['', armD(1) + armD(0)] : [armD(1), armD(0)];
     const bodyG = `${body}${trunk}${dress}${patch}${p.over || ''}</g>`;
-    const parts = view === 'back' ? `${arms[0]}${longS && p.fem && p.top !== 'gown' ? lower + neck + bodyG : `${lower}${neck}${bodyG}${long ? hang() : ''}`}${capeG}${headG}${braid}${bk}` : `${bk}${p.braidF ? '' : braid}${arms[0]}${lower}${neck}${bodyG}${long ? hang() : ''}${capeG}${p.armU ? arms[1] : ''}${headG}${p.braidF ? braid : ''}${p.armU ? '' : arms[1]}`;
+    const parts = view === 'back' ? `${arms[0]}${longS && p.fem && p.top !== 'gown' ? lower + neck + bodyG : `${lower}${neck}${bodyG}${long ? hang() : ''}`}${capeG}${headG}${braid}${bk}` : `${bk}${hairB}${p.braidF ? '' : braid}${arms[0]}${lower}${neck}${bodyG}${long ? hang() : ''}${capeG}${p.armU ? arms[1] : ''}${headG}${p.braidF ? braid : ''}${p.armU ? '' : arms[1]}`;
     return { g: `${p.under || ''}${parts}${p.front || ''}`, head: [nx, ny], sh, hip };
   };
   const doll = (name, v0 = {}) => {
@@ -186,7 +187,7 @@ export default (k) => {
   const stick = (len = 150, up = 30) => `${line(`M0,${-up} V${len - up}`, 10)}${line(`M0,${-up} V${len - up}`, 4, TAN)}${line(`M0,${-up} l-9,-16 M0,${-up} l9,-16`, 7)}`;
   const bowl = (x, y, s = 1, g = '', c = L) => G(x, y, `${g}${box('M-26,-24 H26 C24,-6 14,0 0,0 C-14,0 -24,-6 -26,-24Z', c, 4)}${line('M-10,0 h20', 5)}`, s);
   const rice = box('M-23,-22 C-20,-50 20,-50 23,-22Z', L, 4) + line('M-10,-36 h3 M4,-40 h3 M10,-30 h3', 3, MID);
-  const greens = cap('M-24,-22 C-22,-44 -8,-40 -4,-46 C4,-54 14,-40 22,-36 L24,-22Z', MID) + line('M-14,-30 q6,-8 12,0 M4,-30 q6,-8 12,0', 3);
+  const greens = cap('M-24,-22 C-22,-44 -8,-40 -4,-46 C4,-54 14,-40 22,-36 L24,-22Z', MID) + line('M-16,-26 L-8,-38 M-6,-28 L0,-46 M4,-26 L8,-40 M12,-26 L18,-33', 2.6, PALE);
   const soban = (x, y, s = 1, g = '') => G(x, y, `${line('M-74,-44 C-80,-20 -66,-14 -70,0 M74,-44 C80,-20 66,-14 70,0 M-40,-44 V-4 M40,-44 V-4', 9)}${rect(-98, -56, 196, 14, MID, 4.6)}${g}`, s);
   const tub = (x, y, s = 1, water = 0) => G(x, y, `${box('M-34,0 C-52,-24 -46,-58 -30,-66 H30 C46,-58 52,-24 34,0Z', MID, 4.6)}${oval(0, -66, 32, 8, water ? L : K, 4)}${line('M-46,-36 q-12,-2 -8,14 M46,-36 q12,-2 8,14', 6)}`, s);
   const tubH = (g = 0) => G(0, -58, `${oval(0, 24, 22, 6, L, 3)}${tub(0, 22, 0.86, g)}`); // 머리에 인 것(hat 에 넣음)

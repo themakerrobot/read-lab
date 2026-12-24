@@ -38,7 +38,7 @@ export default (k) => {
   const eq = (x, y) => line(`M${x},${y - 9} h34 M${x},${y + 9} h34`, 9);
   const pip = (n, x, y, d = 26, c = RED) => list(n, (i) => dot(x + i * d, y, 9, c, 3.4));
   return [
-    S(0, 0, 'day', [0.5, 0.35], () => `${yard(400)}${den(980, 404, 1.1)}${bv(260, 610, 1.75, { mood: 'laugh', look: [1, 0], arm: [66, -8] })}${loose(12, 480, 430, 140, TAN, 54)}`),
+    S(0, 0, 'day', [0.5, 0.35], () => `${yard(400)}${den(980, 404, 1.1)}${bv(260, 610, 1.75, { mood: 'laugh', look: [1, 0], arm: [66, -8] })}${loose(12, 516, 430, 140, TAN, 52)}`),
     S(1, 1, 'day', [0.5, 0.35], () => `${yard(430)}${[0, 1, 2, 3].map((i) => fl(i, 640 + i * 130, 560, 1.4)).join('')}${bv(330, 660, 2, { mood: 'talk', look: [1, 0], arm: [84, -16], n: 1 })}`),
     S(2, 2, 'day', [0.5, 0.35], () => `${plain()}${[0, 1, 2, 3].map((i) => `<rect x="${70 + i * 280}" y="70" width="200" height="200" fill="none" stroke="${RED}" stroke-width="8" stroke-dasharray="4 20" stroke-linecap="round"/>${fl(i, 170 + i * 280, 250, 1.6)}`).join('')}${ck(600, 640, 1.6, { mood: 'laugh', w: [40, 40], n: 1 })}`),
     S(3, 3, 'day', [0.5, 0.35], () => `${plain()}${fig2(SQ, 700, 100, 260, 20)}${pip(4, 780, 420, 34)}${bv(320, 700, 2.1, { mood: 'talk', look: [1, 0], arm: [84, -20], n: 1 })}`),
