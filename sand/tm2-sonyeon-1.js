@@ -47,7 +47,7 @@ export default (k) => {
     // 8 대문 밖에서 반갑게 맞음
     SC([25], [], 'day', [0.45, 0.35], () => `${wall(-40, 640, 400, 140)}${daemun(880, 410, 1.1)}${yard(410)}${small(3)(410, 646, 1.3, { view: 'side', arm: [44, -14], mood: 'laugh' })}${mun(530, 640, 1.5, { view: 'front', mood: 'laugh', arm: [54, 60], arm2: [-56, 60] })}${small(0)(650, 646, 1.3, { view: 'side', arm: [44, -14], mood: 'laugh' }, -1)}${small(4)(770, 650, 1.25, { pose: 'run', mood: 'laugh' }, -1)}${nan(930, 630, 1.35, { view: 'q', mood: 'faint', arm: [20, 40] }, -1)}${big(1)(1060, 626, 1.35, { view: 'q', mood: 'smile' }, -1)}`),
     // 9 손을 살짝 대고 물러서는 난수
-    SC([27], [], 'day', [0.5, 0.4], () => `${aura(560, 440, 220, 0.9)}${T.point(530, 430, 1.35, K, 1, 6)}${T.point(610, 442, 1.15, L, -1, -8)}${bust(nan, 1010, 330, 3, { view: 'q', mood: 'faint', eyes: 'low', flush: 1, hd: 12, look: [-1, 1], arm: [30, 40] }, -1)}`),
+    SC([27], [], 'day', [0.5, 0.4], () => `${aura(560, 440, 220, 0.9)}${T.point(530, 430, 1.35, K, 1, 6)}${T.point(610, 442, 1.15, L, -1, -8)}${bust(nan, 1010, 330, 3, { view: 'q', mood: 'faint', eyes: 'low', flush: 1, hd: 12, look: [-1, 1], arm: [12, 84], arm2: [8, 84] }, -1)}`),
     // 10 가운데 앉아 웃음꽃
     SC([28], [7], 'day', [0.5, 0.35], () => `${inn(470)}${eom(170, 640, 1.4, { pose: 'sit', mood: 'smile' })}${munI(600, 610, 1.5, { pose: 'sit', view: 'front', mood: 'talk', arm: [48, -20], arm2: [-30, 66] })}${small(0)(480, 640, 1.3, { pose: 'sit', mood: 'laugh' })}${small(1)(720, 640, 1.3, { pose: 'sit', mood: 'laugh' }, -1)}${nan(860, 640, 1.35, { pose: 'sit', mood: 'smile' }, -1)}${ji(340, 640, 1.35, { pose: 'sit', mood: 'smile' })}${big(0)(1050, 640, 1.35, { pose: 'sit', mood: 'smile' }, -1)}`),
     // 11 나이만큼 먼 자리
