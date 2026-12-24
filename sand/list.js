@@ -117,4 +117,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'jb1-school-cook', 'jb1-librarian', 'jb1-robot', 'jb1-architect', 'jb1-forecaster', 'jb1-paramedic', 'jb1-farmer', 'jb1-curator',
   'jb1-firefighter', 'jb1-baker', 'jb1-train-driver', 'jb1-vet', 'jb1-haenyeo', 'jb1-mail', 'jb1-pilot', 'jb1-cleaner',
   'jb1-game-makers', 'jb1-picture-book', 'jb1-bus-driver', 'jb1-astronomer', 'ht1-moving-friend', 'ht1-dentist', 'ht1-game-stop', 'ht1-slow',
+  'ht1-sorry', 'ht1-errand', 'ht1-new-sister', 'ht1-new-school', 'ht1-dark', 'ht1-bicycle', 'ht1-umbrella', 'ht1-the-lie',
 ]);
