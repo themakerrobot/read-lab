@@ -68,4 +68,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'tm2-tightrope', 'tm2-goat-house', 'tm2-akiva', 'tm2-short-road', 'tm2-fox-fish', 'tm2-desert-tree', 'tm2-clay-jar', 'tm2-snake-tail', 'three-friends', 'magic-apple', 'fox-vineyard', 'carob-tree', 'tongue', 'all-for-good', 'boat-hole', 'one-foot',
   'tm2-water-wine', 'tm3-dama-father', 'tm3-window-mirror', 'tm3-hanina-stone', 'tm3-hillel-roof', 'tm3-honi-circle',
   'hs-seohui', 'hs-choemuseon', 'hs-jeongjo', 'hs-seokjumyeong',
+  'hs-dangun', 'hs-jumong', 'hs-hyeokgeose', 'hs-yeonorang', 'hs-ondal', 'hs-jieun', 'hs-sejong', 'hs-yisunsin',
 ]);

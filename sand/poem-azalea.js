@@ -49,7 +49,7 @@ export default (k) => {
     return `${back}${P(FACE[view], ink(L, 2.6))}${feat}${lip}${h && hair !== 'none' ? P(h, hairC === K ? `fill="${K}"` : ink(hairC, 2.4)) : ''}${view === 's' ? `<ellipse cx="-5" cy="0" rx="3.4" ry="5" ${ink(L, 2)}/>` : ''}${on}`;
   };
   const fig = (o = {}) => {
-    const { view = 'q', c = T2, c2 = T4, hem = -150, kind = 'pants', sw = 46, wy = -158, arm = [31, -150, -1], arm2 = [-33, -150, 1], legs = [[-13, -8, 0.2], [15, -8, 0.2]], hip = [0, 0], lean = 0, hd = 0, hs = 1, w = 1, aw = 15, lw = 23, skin2 = '', deco = '', under = '', behind = '', hold = '', hold2 = '', shoe = K, neck = '', front = '', ...f } = o;
+    const { view = 'q', c = T2, c2 = T4, hem = -150, kind = 'pants', sw = 46, wy = -158, arm = [31, -150, -1], arm2 = [-33, -150, 1], legs = [[-13, -8, 0.2], [15, -8, 0.2]], hip = [0, 0], lean = 0, hd = 0, hs = 1, w = 1, aw = 15, lw = 23, skin2 = '', deco = '', under = '', behind = '', hold = '', hold2 = '', shoe = K, neck = '', front = '', low: over = '', ...f } = o;
     const [hx, hy] = hip, X = (v) => f1(v * w), hand = (p) => { const [, e, h] = p, d = Math.hypot(h[0] - e[0], h[1] - e[1]) || 1, u = [(h[0] - e[0]) / d, (h[1] - e[1]) / d]; return seg([[h[0] - u[0] * 2, h[1] - u[1] * 2], [h[0] + u[0] * 9, h[1] + u[1] * 9]], 9, L); };
     const limb = (s, e, it) => { if (!e) return ''; const p = bend(s, e, 53); return hand(p) + seg(p, aw, c) + (it ? G(p[2][0], p[2][1], it) : ''); };
     const foot = (x, y) => (view === 'b' ? `<ellipse cx="${x}" cy="${y + 4}" rx="10" ry="7" ${ink(shoe, 2)}/>` : P(`M${x - 9},${y - 5} h15 q14,4 15,13 h-30Z`, ink(shoe, 2)));
@@ -59,8 +59,10 @@ export default (k) => {
       : foot(-14, -8) + foot(12, -8) + P(`M${X(-19)},${wy} C${X(-24)},${wy * 0.6} ${-sw},-50 ${-sw - 2},-12 Q0,-2 ${sw + 4},-12 C${sw},-50 ${X(26)},${wy * 0.6} ${X(20)},${wy}Z`, ink(c2)) + rep(4, (i) => line(`M${X(-10 + i * 7)},${wy + 14} Q${f1((-0.42 + i * 0.28) * sw)},-80 ${f1((-0.62 + i * 0.42) * sw)},-18`, 1.8, c2 === K ? L : K, 'opacity=".6"'));
     const torso = P(`M-9,-273 C-18,-268 ${X(-26)},-267 ${X(-29)},-254 C${X(-29)},-225 ${X(-21)},-200 ${X(-25)},${hem} Q0,${hem + 6} ${X(25)},${hem} C${X(21)},-200 ${X(29)},-225 ${X(29)},-254 C${X(26)},-267 18,-268 9,-273Z`, ink(c));
     const nk = P('M-7,-284 L-8,-268 Q0,-262 8,-268 L7,-284Z', ink(L, 2.2));
-    return `${under}${low}<g transform="translate(${hx},${hy}) rotate(${lean},0,-158)">${behind}${limb([X(-22), -250], arm2, hold2)}${torso}${deco}${nk}${neck}<g transform="translate(0,-297) rotate(${hd}) scale(${f1(hs * 1.1)})">${face({ view, ...f })}</g>${front}${limb([X(22), -250], arm, hold)}</g>`;
+    return `${under}${low}${over}<g transform="translate(${hx},${hy}) rotate(${lean},0,-158)">${behind}${limb([X(-22), -250], arm2, hold2)}${torso}${deco}${nk}${neck}<g transform="translate(0,-297) rotate(${hd}) scale(${f1(hs * 1.1)})">${face({ view, ...f })}</g>${front}${limb([X(22), -250], arm, hold)}</g>`;
   };
+  // 그림자만 남김
+  const dark = (inner, o = 0.6) => { const id = `g${uid++}`; return `<filter id="${id}"><feColorMatrix values="0 0 0 0 .1 0 0 0 0 .06 0 0 0 0 .04 0 0 0 1 0"/></filter><g filter="url(#${id})" opacity="${o}">${inner}</g>`; };
   const who = (n, x, y, g, s = 1, d = 1, top = 345) => G(x, y, g, s, d) + (n ? N(n, x, Math.max(70, Math.round(y - top * s))) : '');
   const SC = (ko, en, sky, light, draw) => ({ ko, en, sky, light, draw });
   // ── 이 이야기의 것 ──
