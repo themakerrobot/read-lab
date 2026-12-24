@@ -1,5 +1,5 @@
 // 조개와 진주. 진주조개는 둥근 두 장의 껍데기에 비늘 같은 결, 한쪽이 곧은 이음매. 얼굴은 그리지 않고 여닫는 모습으로 말함
-// 할머니 — 뒤로 틀어 올린 희끗한 머리, 눈웃음, 진주 한 알 목걸이 / 손자 — 짧은 머리에 동그란 볼, 줄무늬 옷
+// 할머니 — 희끗한 곱슬머리, 눈웃음, 진주 한 알 목걸이 / 손자 — 짧은 머리에 동그란 볼, 줄무늬 옷
 // 꼬마게 — 작은 몸에 큰 집게, 늘 조개 둘레를 서성임
 import nature from './kit-nature.js';
 import look from './kit-look.js';
@@ -7,7 +7,7 @@ export default (k) => {
   const { K, L, RED, A, when, N, G, P, cut } = k;
   const n = nature(k), { cast, bust, who, hand } = look(k), { dot, line, fill, list, rnd, tube, two } = n;
   const MID = '#94867a', PALE = '#f4e8d2';
-  const GM = cast('nt6-진주-할머니', { sex: 'f', age: 70, land: 'modern', old: true, face: 'soft', hair: 'bun', hairC: 'mid', hat: 'none', wear: 'skirtm', topC: 'mid', lowC: 'dark', pattern: 'none', pattern2: 'none', skin: 'light', mood: 'happy', eyes: 'moon', prop: null, shawl: false, apron: false, earring: false });
+  const GM = cast('nt6-진주-할머니', { sex: 'f', age: 70, land: 'modern', old: true, face: 'soft', hair: 'curly', hairC: 'mid', hat: 'none', wear: 'skirtm', topC: 'mid', lowC: 'dark', pattern: 'none', pattern2: 'none', skin: 'light', mood: 'happy', eyes: 'moon', prop: null, shawl: false, apron: false, earring: false });
   const BOY = cast('nt6-진주-손자', { sex: 'm', age: 8, land: 'modern', face: 'kround', hair: 'short', hairC: 'dark', hat: 'none', wear: 'tee', topC: 'light', lowC: 'dark', pattern: 'hoop', skin: 'light', mood: 'happy', prop: null, satchel: false, pack: null, freckle: false });
   const crab = (o = {}) => n.crab(o);
   const pearl = (x, y, r) => `${dot(x, y, r, L, `stroke="${K}" stroke-width="${Math.max(4, r * 0.09).toFixed(1)}"`)}${line(`M${x - r * 0.55},${y - r * 0.1} q${r * 0.1},${-r * 0.4} ${r * 0.5},${-r * 0.45}`, Math.max(3, r * 0.08), K, 0.45)}`;
@@ -22,11 +22,11 @@ export default (k) => {
   // 겹겹이 싸는 모습
   const wrapUp = (c, s = 1) => `<g transform="scale(${s})">${list(c, (i) => dot(0, 0, 40 + (c - i) * 24, i % 2 ? PALE : L, `stroke="${K}" stroke-width="6"`))}${dot(0, 0, 38, PALE, `stroke="${K}" stroke-width="5"`)}${irr(0, 0, 1.3)}</g>`;
   const chain = (x, y, s, d) => G(x, y, `${line(d, 5)}${pearl(0, 0, 34)}${line('M0,-34 v-12', 6)}`, s);
-  const people = (b = {}, g = {}) => `${G(300, 700, bust({ ...BOY, look: [2, -0.4], ...b }), 0.78)}${G(890, 700, bust({ ...GM, look: [2, 0.6], ...g }), 0.92, -1)}`;
+  const people = (b = {}, g = {}) => `${G(300, 700, bust({ ...BOY, look: [2, -0.4], ...b }), 0.78)}${G(950, 690, bust({ ...GM, look: [2, 0.6], ...g }), 0.92, -1)}`;
   const sm = (b = {}, g = {}) => `${G(180, 700, bust({ ...BOY, look: [2, -0.6], ...b }), 0.52)}${G(1030, 700, bust({ ...GM, look: [2, 0], ...g }), 0.6, -1)}`;
   return [
     // 이 목걸이 알은 무슨 돌이에요?
-    { ko: [0, 1], en: [0, 2], sky: 'day', light: [0.5, 0.35], draw: () => `${people({ mood: 'talk' }, when(1, '1') ? { mood: 'talk', eyes: 'moon' } : {})}${chain(600, 300, when(1, '1') ? 1.25 : 1.5, 'M0,-46 C-40,-110 -60,-160 -50,-230 M0,-46 C40,-110 60,-160 50,-230')}${A(n.rays(600, 300, 66, 88, { n: 10, w: 6 }), { r: [0, 14], o: [600, 300] })}${G(640, 66, hand({ pose: 'pinch', skin: 'light', wear: 'slim', old: true }), 0.5, -1)}${N('손자', 330, 170)}${N('할머니', 900, 110)}` },
+    { ko: [0, 1], en: [0, 2], sky: 'day', light: [0.5, 0.35], draw: () => `${people({ mood: 'talk' }, when(1, '1') ? { mood: 'talk', eyes: 'moon' } : {})}${line('M570,560 C600,640 720,680 850,684 M596,560 C640,630 740,660 850,656', 6)}${G(666, 598, hand({ pose: 'cup', skin: 'light', wear: 'slim', sleeve: 170 }), 0.62, -1)}${pearl(580, 555, 46)}${A(n.rays(580, 555, 62, 84, { n: 7, a0: 190, a1: 350, w: 6 }), { r: [0, 14], o: [580, 555] })}${N('손자', 330, 170)}${N('할머니', 960, 80)}` },
     // 조개가 보석을? → 눈을 감고 바닷속으로
     { ko: [2, 3], en: [3, 3], sky: 'day', light: [0.5, 0.35], draw: () => when(0, `${G(420, 760, bust({ ...BOY, mood: 'surprise', look: [2, -1] }), 1.12)}${line('M800,170 q0,-60 56,-60 q56,0 56,52 q0,36 -54,56 v30 M858,300 v3', 17)}${G(960, 480, oys({ open: 0.1 }), 0.9)}${N('손자', 470, 60)}`, 1)
       + when(1, `${sm({ eyes: 'shut', mouth: 'smile' }, { eyes: 'shut' })}${dot(600, 270, 236, L, `stroke="${K}" stroke-width="8" stroke-dasharray="2 15"`)}${n.clip('M372,270 a228,228 0 1 1 456,0 a228,228 0 1 1 -456,0Z', `${fill('M300,150 H900 V600 H300Z', K, 0.16)}${line('M340,150 q30,-14 60,0 t60,0 t60,0 t60,0 t60,0 t60,0 t60,0 t60,0', 7)}${fill('M300,440 C480,410 700,450 900,420 V600 H300Z', K, 0.6)}${G(620, 390, oys(), 0.62)}${G(440, 260, n.fish('minnow'), 0.32)}${n.bubbles(740, 270, 3, 0.7)}`)}${N('할머니', 1010, 250)}${N('손자', 190, 310)}`) },
@@ -62,7 +62,7 @@ export default (k) => {
     { ko: [24], en: [19], sky: 'day', light: [0.5, 0.2], draw: () => { const W = cast('nt6-진주-어부', { sex: 'm', age: 45, land: 'modern', face: 'mild', hat: 'straw', hatC: 'mid', wear: 'shirt', topC: 'light', lowC: 'dark', skin: 'light', mood: 'happy', prop: null, pattern: 'none', beard: 'none' }); return `${k.hills(0.1, 0.14)}${fill('M-40,300 H1240 V715 H-40Z', K, 0.18)}${G(330, 292, who({ ...W, sit: false, lean: 10, arm: [84, -130] }), 0.86)}${P('M120,262 C160,350 460,350 540,262 C420,282 240,282 120,262Z', `fill="${K}" stroke="${L}" stroke-width="5"`)}${line('M-20,310 q50,-14 100,0 t100,0 t100,0 t100,0 t100,0 t100,0 t100,0 t100,0 t100,0 t100,0 t100,0 t100,0', 7)}${line('M410,190 L640,312', 5)}${line('M560,314 H1010', 8)}${[600, 720, 840, 960].map((x, i) => `${dot(x, 306, 22, L, `stroke="${K}" stroke-width="7"`)}${line(`M${x},330 V${600 - (i % 2) * 30}`, 5)}${[400, 490, 580].map((y) => (y > 590 - (i % 2) * 30 ? '' : G(x, y, oys({ open: 0.25 }), 0.34))).join('')}`).join('')}${G(1110, 700, bust({ ...GM, mood: 'talk', eyes: 'moon' }), 0.5, -1)}${N('할머니', 1090, 330)}`; } },
     // 긴 시간이 들어 있었네요 → 두 손으로 조심조심
     { ko: [25, 26], en: [20, 20], sky: 'day', light: [0.5, 0.4], draw: () => when(0, `${G(380, 740, bust({ ...BOY, look: [2, 1] }), 1)}${G(860, 330, `${line('M-30,-60 C-120,-160 -130,-260 -110,-360 M30,-60 C120,-160 130,-260 110,-360', 7)}${pearl(0, 0, 92)}`, 1)}${N('손자', 420, 80)}`, 1)
-      + when(1, `${line('M560,370 C440,480 480,610 600,612 C720,610 760,480 640,370', 7)}${G(440, 440, hand({ pose: 'cup', small: true, skin: 'light', wear: 'none', sleeve: 420 }), 1.15)}${G(760, 440, hand({ pose: 'cup', small: true, skin: 'light', wear: 'none', sleeve: 420 }), 1.15, -1)}${pearl(600, 372, 62)}${A(n.rays(600, 372, 84, 116, { n: 7, a0: 195, a1: 345, w: 7 }), { r: [0, 12], o: [600, 372] })}`) },
+      + when(1, `${line('M556,392 C400,470 440,640 600,650 C760,640 800,470 644,392', 13).replace('/>', ' stroke-dasharray="1 17"/>')}${G(440, 440, hand({ pose: 'cup', small: true, skin: 'light', wear: 'none', sleeve: 420 }), 1.15)}${G(760, 440, hand({ pose: 'cup', small: true, skin: 'light', wear: 'none', sleeve: 420 }), 1.15, -1)}${pearl(600, 372, 62)}${A(n.rays(600, 372, 84, 116, { n: 7, a0: 195, a1: 345, w: 7 }), { r: [0, 12], o: [600, 372] })}`) },
     // 한 겹 한 겹, 조개의 시간
     { ko: [27], en: [21], sky: 'dawn', light: [0.5, 0.45], draw: () => `${n.sea(0.18)}${dot(600, 330, 270, L, 'opacity=".5"')}${list(9, (i) => dot(600, 330, 236 - i * 23, i % 2 ? PALE : L, `stroke="${K}" stroke-width="${7 - i * 0.4}"`))}${irr(600, 330, 1)}${G(170, 610, oys({ open: 0.5 }), 0.75)}${G(1040, 640, crab({ look: [-0.7, -0.7] }), 0.75)}` },
   ];
