@@ -85,7 +85,7 @@ export default (k) => {
       () => `${river(330)}${P('M560,370 C700,350 900,350 1240,370 V715 H700 C620,620 520,480 560,370Z', ink(TAN, 6))}${G(420, 690, man({ mood: 'happy', arm: [72, -196], arm2: [-52, -92] }), 1.6)}${A(G(760, 250, bird({ fly: true, hd: -10, face: { mood: 'happy', eyes: 'happy' } }), 1), { t: [[0, 0], [30, -24]] })}${G(850, 590, clam({ open: 0.9, face: { mood: 'happy', eyes: 'happy', mouth: 'open' } }), 0.8)}${line('M730,630 q120,40 240,0 M690,650 q160,60 320,0', 7, L)}`,
       () => `${glow(600, 330, 320)}${P('M-40,560 H1240 V715 H-40Z', ink(TAN, 6))}${line('M120,620 q40,-14 80,0 M900,640 q40,-14 80,0 M560,670 q40,-14 80,0', 6, L)}${G(260, 640, bird({ hd: 4, face: { mood: 'happy', eyes: 'happy' } }), 1.8)}${G(870, 610, clam({ face: { mood: 'happy', eyes: 'happy', mouth: 'open' } }), 1.6)}${N('도요새', 340, 260)}${N('조개', 870, 300)}`),
     SC([25, 26], [22, 23], 'day', [0.5, 0.35],
-      () => `${glow(600, 330, 330)}${earth(640)}${G(600, 820, man({ mood: 'laugh', arm: [40, -92], arm2: [-52, -92] }), 2.35)}${G(694, 690, basket(G(46, -84, pair(0.5, { mood: 'sad' }, { mood: 'sad' })), 1.4))}`,
+      () => `${glow(600, 330, 330)}${earth(640)}${G(520, 820, man({ mood: 'laugh', arm: [84, -128], arm2: [-52, -92] }), 2.35)}${G(840, 680, basket(G(46, -84, pair(0.5, { mood: 'sad' }, { mood: 'sad' })), 1.4))}`,
       () => `${river(430)}${G(780, 600, pair(1.1, {}, { brow: 'angry' }))}<g opacity=".4">${G(280, 860, man({ arm: [60, -190], mood: 'smile' }), 2.6)}</g>`),
   ];
 };
