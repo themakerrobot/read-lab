@@ -259,7 +259,7 @@ export default {
       ['해설', 'In the evening, the sky was red.'],
       ['엄마하마', 'Wake up. Let’s go and eat.'],
       ['해설', 'At night, the hippos walked on the land.'],
-      ['해설', 'They ate grass all night. Munch, munch!'],
+      ['해설', 'They ate grass for many hours. Munch, munch!'],
       ['아기하마', 'I am full, Mom.'],
       ['해설', 'In the morning, they went back to the river. Splash!'],
     ],
