@@ -1,6 +1,6 @@
 // 코페르니쿠스의 태양. ko·en: 단계마다 시작하는 본문 줄 번호
 // 코페르니쿠스 — 턱까지 오는 검은 단발, 긴 콧날에 네모진 턱, 붉은 속깃이 보이는 검은 긴 겉옷(나이 들면 잿빛 머리와 주름)
-// 레티쿠스 — 곱슬머리에 깃털 꽂은 납작 모자, 밝은 웃옷과 짧은 망토   마을사람 — 끈 달린 흰 두건에 주근깨, 앞치마 두른 아주머니   케플러 — 주름 깃과 뾰족한 수염
+// 레티쿠스 — 곱슬머리에 깃털 꽂은 납작 모자, 밝은 웃옷과 짧은 망토   마을사람 — 끈 달린 흰 두건에 주근깨, 앞치마 두른 아주머니   케플러 — 콧수염과 뾰족한 턱수염
 // 기구: 나무 막대 셋을 이은 삼각 자(트리쿼트럼)
 import people from './kit-people.js';
 export default (k) => {
@@ -19,7 +19,7 @@ export default (k) => {
   const vils = [folk('', { fw: 40, fc: 40, sq: 0.75, beard: C.beard(MID, 54, 40), my: 23, c: MID, c2: K, skirt: 8, hat: C.hairs.crop(40, MID), over: `${line('M-28,-66 H30', 9)}${line('M0,-134 V-104 M-8,-124 h16', 3.4)}` }), folk('', { fw: 35, fc: 46, sq: 0.5, tache: 1, tc: MID, c: PALE, c2: K, skirt: 6, hat: hood(MID), over: line('M-28,-66 H30', 8) }), folk('', { fw: 42, fc: 34, sq: 0.8, leg: 38, tor: 52, w: 24, hw: 28, c: L, c2: MID, hat: C.hairs.crop(42, MID), over: line('M-24,-50 H26', 6) }), folk('', { fw: 38, fc: 42, sq: 0.6, old: 1, ...dress(TAN), hat: C.hairs.side(38, L) + C.bonnet(L), over: wear.gown({ lc: K }) })];
   const flat = `${[[-38, -8, 13], [38, -8, 13], [-40, 10, 10], [40, 10, 10]].map(([x, y, r]) => dot(x, y, r, MID, 3)).join('')}${box('M-36,-16 Q0,-34 36,-16 L34,-32 Q0,-44 -34,-32Z', K, 3)}${box('M-52,-30 C-46,-66 52,-72 54,-32 Q0,-48 -52,-30Z', RED, 5)}${box('M34,-46 C50,-86 84,-92 92,-76 C76,-72 62,-56 44,-38Z', L, 4)}`;
   const ret = folk('레티쿠스', { fw: 38, fc: 39, sq: 0.55, c: PALE, c2: MID, foot: K, hat: flat, over: `${box('M-30,-138 L-16,-144 L-8,-66 L-40,-60Z M30,-138 L16,-144 L8,-66 L40,-60Z', MID, 4)}${list(3, (i) => dot(0, -122 + i * 18, 3.6))}` });
-  const ruff = oval(0, -139, 42, 12, L, 4) + line(list(7, (i) => `M${-30 + i * 10},-147 v16 `), 3, MID);
+  const ruff = oval(0, -128, 38, 11, L, 4) + line(list(7, (i) => `M${-24 + i * 8},-134 v14 `), 3, MID);
   const kep = folk('', { fw: 35, fc: 40, sq: 0.45, tache: 1, beard: box('M-14,30 Q0,24 14,30 L0,64Z', K, 3), c: K, c2: K, hat: C.hairs.crop(35, K), over: wear.gown({ collar: 0 }) + ruff });
   // 프롬보르크 성당: 벽돌 벽, 뾰족한 박공과 가는 탑
   const from = (x, y, s = 1, lit = 0) => G(x, y, `${rect(-150, -150, 230, 150, PALE, 6)}${box('M-170,-146 L-36,-250 L100,-146Z', MID, 6)}${list(4, (i) => box(`M${-134 + i * 56},-20 v-70 q14,-24 28,0 v70Z`, lit ? L : K, 4))}${[-162, 74].map((q) => rect(q, -200, 24, 200, PALE, 5) + box(`M${q - 6},-198 l18,-56 l18,56Z`, K, 4)).join('')}${rect(150, -230, 90, 230, PALE, 6)}${rect(140, -248, 110, 24, MID, 5)}${line('M-40,-250 v-34 M-50,-272 h20', 6)}${rect(180, -180, 28, 44, lit ? L : K, 4)}${line('M80,0 H150 M80,-60 H150', 6)}${rect(80, -60, 72, 60, TAN, 5)}`, s);
