@@ -126,4 +126,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'fs1-tteokguk', 'fs1-daljip', 'fs1-geune', 'fs1-songpyeon', 'fs1-patjuk', 'fs1-gimjang', 'fs1-hansik', 'fs1-chilseok',
   'fs1-ganggang', 'fs1-neol', 'fs1-seodang', 'fs1-jangnal', 'wc1-floating', 'wc1-treehouse', 'wc1-hello', 'wc1-games',
   'wc1-diwali', 'wc1-muertos', 'wc1-songkran', 'wc1-carnival', 'wc1-chunjie', 'wc1-koinobori', 'wc1-eid', 'wc1-christmas',
+  'wc1-thanks', 'wc1-pizza', 'wc1-sushi', 'wc1-tortilla', 'wc1-injera', 'wc1-baguette', 'wc1-ger', 'wc1-iglu',
 ]);
