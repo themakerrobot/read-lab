@@ -23,4 +23,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'nt3-acorn', 'nt4-humpback-song', 'nt4-snail-house', 'nt4-earthworm', 'nt4-elephant-family', 'nt4-chameleon', 'nt4-beaver-dam', 'nt4-sloth', 'nt4-snake-shed', 'nt4-camel',
   'an-match-girl', 'an-little-mermaid', 'an2-tinderbox', 'an2-flying-trunk', 'an2-fir-tree', 'an2-red-shoes', 'an2-five-peas', 'an2-shepherdess',
   'an-ugly-duckling', 'an-emperor-clothes', 'an-thumbelina', 'an-princess-pea', 'an-tin-soldier', 'an-nightingale', 'an-wild-swans', 'an-snow-queen',
+  'an2-clod-hans', 'an2-old-man-right', 'an2-snowman', 'an2-piggy-bank', 'an2-ida-flowers', 'an2-teapot', 'an3-leapfrog', 'an3-darning-needle', 'an3-happy-family',
 ]);
