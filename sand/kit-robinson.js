@@ -33,7 +33,7 @@ export default (k) => {
   const gOver = `${gFur}${line('M0,-120 V-66', 3)}${saw}${axe}${box('M-30,-138 L-22,-120 L-12,-126 L0,-114 L12,-126 L22,-120 L30,-138 Q0,-128 -30,-138Z', PALE, 4)}${scarf(-142)}`;
   const goatS = { ...base, tache: 1, c: TAN, c2: MID, sleeve: 90, pants: 54, foot: MID, over: gOver, overB: gFur, hatB: gHatB };
   const rob2 = person('로빈슨', { ...goatS, tall: 340, my: 20, tc: MID, beard: ring(MID, -9), hat: hairB(MID) + gHat() });
-  const grey = line('M-30,34 q4,14 14,22 M30,34 q-4,14 -14,22 M-8,50 v14 M8,50 v14', 4, L);
+  const grey = line('M-36,28 l3,9 M36,28 l-3,9 M-31,46 l5,8 M31,46 l-5,8 M-18,58 l3,8 M18,58 l-3,8 M-5,64 l1,8 M7,64 l-1,8', 3, PALE);
   const rob3 = person('로빈슨', { ...goatS, tall: 340, my: 20, tc: TAN, beard: ring(MID, -4) + G(0, -12, grey), hat: hairB(TAN) + gHat() });
   const coatO = `${box('M-31,-134 L-10,-138 L-6,-50 L-10,-14 H-46Z M31,-134 L10,-138 L6,-50 L10,-14 H46Z', MID, 4.6)}${[-104, -84, -64].map((y) => dot(-17, y, 4.4, L, 3)).join('')}`;
   const rob4 = person('로빈슨', { ...base, tache: 1, tc: TAN, my: 20, beard: ring(MID, -8) + G(0, -14, grey), hat: robHair(), hatB: robBack(), c: L, c2: TAN, sleeve: 0, pants: 60, foot: K, over: coatO + scarf(-142), overB: box('M-31,-134 Q0,-146 31,-134 L46,-14 Q0,-4 -46,-14Z', MID, 4.6) });
@@ -77,8 +77,8 @@ export default (k) => {
   const poll = (x, y, s = 1, o = {}, f = 1) => {
     const beak = o.open ? `${box('M33,-112 C56,-122 72,-108 66,-84 C58,-94 46,-96 34,-94Z', K, 3)}${box('M34,-88 C44,-86 54,-80 52,-70 C42,-68 34,-74 32,-82Z', K, 3)}` : box('M33,-112 C56,-122 72,-108 64,-76 C54,-80 40,-84 33,-88Z', K, 3);
     const wingF = 'M-10,-66 C-40,-70 -52,-40 -46,-6 C-30,-8 -6,-18 6,-44Z', wup = 'M-6,-62 C-50,-90 -84,-150 -76,-196 C-46,-186 6,-140 18,-66Z';
-    const wings = o.fly ? `${A(box(wup, MID, 4.6) + line('M-62,-176 q16,40 40,72 M-40,-172 q14,40 34,70', 4, PALE), { o: [0, -60], r: [0, 40] })}` : box(wingF, MID, 4.6) + line('M-38,-44 q12,8 26,2 M-42,-26 q12,8 26,-2', 3.6, PALE);
-    const body = `${box('M-22,-20 L-74,48 L-56,52 L-50,62 L-34,54 L4,-12Z', MID, 4.6)}${line('M-20,-12 L-52,44', 3.4, PALE)}${o.fly ? '' : line('M-4,-10 l-4,12 h14 M12,-10 l0,12 h14', 5)}${o.fly ? A(box('M10,-62 C40,-100 60,-150 44,-190 C16,-176 -14,-120 -10,-66Z', TAN, 4.6), { o: [0, -60], r: [0, -30] }) : ''}${box('M-30,-20 C-40,-70 -20,-90 0,-96 C36,-96 40,-40 24,-14 C10,0 -20,0 -30,-20Z', TAN, 5)}${dot(10, -104, 33, TAN, 5)}${line('M-6,-138 C-14,-156 -4,-166 4,-164 M6,-140 C4,-160 16,-168 24,-162', 6)}${box('M14,-122 C28,-126 36,-116 35,-104 C34,-90 22,-86 13,-94 C4,-102 4,-116 14,-122Z', L, 3.6)}${o.shut ? line('M14,-106 q6,6 12,0', 4) : dot(21, -107, 5.4)}${beak}${wings}`;
+    const wings = o.fly ? `${A(box(wup, MID, 4.6) + line('M-62,-176 q16,40 40,72 M-40,-172 q14,40 34,70', 4, PALE), { o: [0, -60], r: [-62, -30] })}` : box(wingF, MID, 4.6) + line('M-38,-44 q12,8 26,2 M-42,-26 q12,8 26,-2', 3.6, PALE);
+    const body = `${box('M-22,-20 L-74,48 L-56,52 L-50,62 L-34,54 L4,-12Z', MID, 4.6)}${line('M-20,-12 L-52,44', 3.4, PALE)}${o.fly ? '' : line('M-4,-10 l-4,12 h14 M12,-10 l0,12 h14', 5)}${o.fly ? A(box('M10,-62 C40,-100 60,-150 44,-190 C16,-176 -14,-120 -10,-66Z', TAN, 4.6), { o: [0, -60], r: [-58, -72] }) : ''}${box('M-30,-20 C-40,-70 -20,-90 0,-96 C36,-96 40,-40 24,-14 C10,0 -20,0 -30,-20Z', TAN, 5)}${dot(10, -104, 33, TAN, 5)}${line('M-6,-138 C-14,-156 -4,-166 4,-164 M6,-140 C4,-160 16,-168 24,-162', 6)}${box('M14,-122 C28,-126 36,-116 35,-104 C34,-90 22,-86 13,-94 C4,-102 4,-116 14,-122Z', L, 3.6)}${o.shut ? line('M14,-106 q6,6 12,0', 4) : dot(21, -107, 5.4)}${beak}${wings}`;
     return `${G(x, y, body, s, f, o.rot || 0)}${o.n ? N('폴', Math.round(x + 14 * s * f), Math.max(56, Math.round(y - s * (o.fly ? 200 : 172)) - 8)) : ''}`;
   };
   // ── 짐승 ──
