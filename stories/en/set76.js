@@ -467,7 +467,7 @@ export default {
       ['우산로봇', 'Wednesday. It is cloudy, but there is no rain. Close.'],
       ['우산로봇', 'Thursday. Something white is falling.'],
       ['참새', 'It is snow! Open your umbrella!'],
-      ['우산로봇', 'I have no rule for snow. What do I do?'],
+      ['우산로봇', 'It is not rain, so I stay closed. I have no rule for snow.'],
       ['해설', 'The robot did not move. Snow covered its head.'],
       ['정류장지기', 'Oh my! You look like a snowman!'],
       ['정류장지기', 'I will give you a new rule.'],
