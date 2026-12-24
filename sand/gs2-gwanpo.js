@@ -76,7 +76,7 @@ export default (k) => {
   const arrow = (l = 120) => line(`M0,0 H${l}`, 6) + P(`M${l - 4},-9 L${l + 24},0 L${l - 4},9Z`, ink(L, 3)) + line('M0,0 l-14,-9 M10,0 l-14,-9 M0,0 l-14,9 M10,0 l-14,9', 4, RED);
   const pillars = `${wall(TAN, 0.4)}${[70, 1130].map((x) => P(`M${x - 36},-20 H${x + 36} V600 H${x - 36}Z`, ink(RED, 5))).join('')}${floor(592, MID)}`;
   const throne = P('M-120,0 V-60 H120 V0Z', ink(TAN, 5)) + P('M-104,-60 V-250 L-60,-280 H60 L104,-250 V-60Z', ink(MID, 6)) + line('M-70,-230 H70 M-70,-90 V-230 M70,-90 V-230', 5, TAN);
-  const prince = (i, o = {}) => (i ? hwan({ w: 1.3, front: '', stache: 'short', hat: P('M-12,-26 V-44 H20 V-26Z', ink(TAN, 2.4)) + line('M-24,-34 H32', 4, RED), ...o }) : doll({ w: 1, h: 1, c: L, c2: L, wide: true, face: 'slim', bro: 'up', hair: 'up', hat: P('M-12,-26 L-6,-46 H14 L20,-26Z', ink(MID, 2.4)) + line('M-24,-34 H32', 4), deco: collar(MID) + line('M-20,-101 H22', 9, MID), low: hem(MID), ...o }));
+  const prince = (i, o = {}) => (i ? hwan({ w: 1.3, front: '', stache: 'short', hat: P('M-12,-26 V-44 H20 V-26Z', ink(TAN, 2.4)) + line('M-24,-34 H32', 4, RED), ...o }) : doll({ w: 1, h: 1, c: L, c2: L, wide: true, face: 'slim', bro: 'up', hair: 'up', hat: P('M-10,-26 L-16,-54 C-6,-62 10,-62 22,-54 L18,-26Z', ink(MID, 2.4)) + line('M4,-58 V-28', 2.4) + line('M-19,-36 H27', 4, L), deco: collar(MID) + line('M-20,-101 H22', 9, MID), low: hem(MID), ...o }));
   return [
     SC([0, 1], [0, 1], 'day', [0.5, 0.35],
       () => `${st.mtRidge({ op: 0.22, y: 420 })}${wallCity(640, 470, 1.05)}${earth(560)}${G(480, 640, gwan({ mood: 'smile', arm: [40, -100] }), 1.15)}${G(660, 640, bao({ mood: 'happy' }), 1.15, -1)}`,
