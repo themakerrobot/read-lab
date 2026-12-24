@@ -1,7 +1,7 @@
 // 외양간 청소. ko·en: 단계마다 시작하는 본문 줄 번호
 // 재판관 — 허리 굽은 대머리 할아버지, 옆머리와 배까지 오는 흰 수염, 처진 눈썹, 긴 지팡이
 // 헤라클레스 — 사자 두건을 쓴 네모턱 장사(kit-greek)
-// 왕(아우게이아스) — 겹턱에 배가 산만 한 욕심쟁이, 쇠뿔 모양 왕관과 구슬 목걸이, 격자무늬 옷
+// 왕(아우게이아스) — 겹턱에 배가 산만 한 욕심쟁이, 소머리를 새긴 뾰족 왕관과 구슬 목걸이, 격자무늬 옷
 // 왕자(필레우스) — 가늘고 곧은 젊은이, 단발에 흰 머리띠, 밑단 무늬만 있는 수수한 옷
 import greek from './kit-greek.js';
 import stage from './kit-stage.js';
@@ -12,7 +12,7 @@ export default (k) => {
   const { who, hand, line, dot, ink, make, key, heracles, limbs, fist, cast, bloom, bust } = greek(k);
   const staff = line('M0,-70 V170', 9) + dot(0, -76, 11, K, `stroke="${L}" stroke-width="2"`);
   const judge = make({ body: 'bent', face: 'wrinkle', hair: 'ring', hairC: 'light', beard: 'long', beardC: 'light', brow: 'bushy', old: true, wear: 'himation', pattern: 'fold', on: 'low' });
-  const king = make({ body: 'belly', girth: 1.2, height: 1.02, face: 'double', hair: 'curly', beard: 'bushy', wear: 'himation', pattern: 'lattice', on: 'low', beads: true }, ink('M-27,-9 L-33,-40 C-26,-54 -14,-52 -11,-42 C-9,-64 9,-64 11,-42 C14,-52 26,-54 32,-40 L26,-9 C10,-17 -10,-17 -27,-9Z', 2.2) + P('M-14,-42 C-12,-33 -7,-33 -5,-34 H5 C7,-33 12,-33 14,-42 C17,-30 10,-27 7,-27 L4,-17 H-4 L-7,-27 C-10,-27 -17,-30 -14,-42Z', `fill="${L}"`));
+  const king = make({ body: 'belly', girth: 1.2, height: 1.02, face: 'double', hair: 'curly', beard: 'bushy', wear: 'himation', pattern: 'lattice', on: 'low', beads: true }, ink('M-27,-9 L-38,-52 L-18,-40 L0,-68 L18,-40 L37,-52 L26,-9 C10,-17 -10,-17 -27,-9Z', 2.2) + P('M-14,-42 C-12,-33 -7,-33 -5,-34 H5 C7,-33 12,-33 14,-42 C17,-30 10,-27 7,-27 L4,-17 H-4 L-7,-27 C-10,-27 -17,-30 -14,-42Z', `fill="${L}"`));
   const prince = make({ body: 'thin', height: 1.0, face: 'gentle', hair: 'page', wear: 'chiton', pattern: 'hem', on: 'low' }, line('M-23,-9 C-8,-17 8,-18 22,-13', 5, L) + dot(12, -15, 4.5, L));
   const folk = Array.from({ length: 9 }, (_, i) => cast(`gm2-stables-사람${i}`, { land: 'greek', sex: i % 2 ? 'f' : 'm', age: [30, 45, 'old', 25, 50, 'adult', 40, 'old', 28][i] }));
   const cow = (o = {}) => an.ox(o);
