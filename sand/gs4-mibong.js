@@ -84,7 +84,7 @@ export default (k) => {
   const stitchIt = (pts, c = RED) => line(pts, 9, c, 'stroke-dasharray="26 18"');
   return [
     SC([0, 1, 2, 3, 4], [0, 1, 2, 3, 4], 'day', [0.5, 0.35],
-      () => `${st.mtRidge({ op: 0.15, y: 560 })}${P('M-40,596 H1240 V715 H-40Z', `fill="${TAN}"`)}${slide}${G(1050, 600, st.treeZelkova({ op: 0.5 }), 0.75)}${G(478, 455, min({ out: true, rip: 0, mood: 'surprise', lean: -8, arm: [50, -190], arm2: [-50, -190], splint: hole(13, 34, -30) }), 1.35, -1, -36)}${line('M392,410 l-34,-34 M366,446 l-48,-14 M424,384 l-14,-44', 9, RED)}`,
+      () => `${st.mtRidge({ op: 0.15, y: 560 })}${P('M-40,596 H1240 V715 H-40Z', `fill="${TAN}"`)}${slide}${G(1050, 600, st.treeZelkova({ op: 0.5 }), 0.75)}${G(484, 470, min({ out: true, rip: 0, mood: 'surprise', lean: -8, arm: [50, -190], arm2: [-50, -190], splint: hole(13, 34, -30) }), 1.35, -1, -36)}${line('M318,470 l-46,-22 M306,498 l-50,-4 M336,446 l-30,-38', 9, RED)}`,
       () => `${glow(600, 330, 330)}${W('민우', 560, 760, min({ mood: 'surprise', eyes: 'wide', rip: 14, arm: [84, -178], arm2: [-60, -180], hold: G(8, -26, reel(0.5)) }), 2.75, 1, 200)}`,
       () => `${back2(TAN, 0.35)}${legBig(560, 330, 1, `${tear(74, false)}<g opacity=".92">${tape}</g>`)}${handB(716, 340, 0, 1, MID)}${G(210, 460, reel(1.3))}`,
       () => `${st.mtRidge({ op: 0.15, y: 560 })}${P('M-40,596 H1240 V715 H-40Z', `fill="${TAN}"`)}${W('민우', 560, 690, min({ mood: 'happy', eyes: 'happy', mouth: 'grin', arm: [44, -96], arm2: [-44, -96] }), 2.6, 1, 200)}${spark([[730, 560, 1], [410, 540, 0.8]])}`,
@@ -105,7 +105,7 @@ export default (k) => {
     SC([15], [13], 'day', [0.5, 0.35],
       () => `${st.mtRidge({ op: 0.2, y: 380 })}${P('M-40,380 H1240 V715 H-40Z', `fill="${TAN}"`)}${[[960, 430, 0.8], [1040, 450, 0.9], [1120, 425, 0.8], [900, 455, 0.9], [1000, 480, 1]].map(([x, y, s], i) => A(small(x, y, s, [K, MID][i % 2]), { t: [[0, 0], [12, -6]] })).join('')}${puff(850, 470, 0.7)}${puff(930, 500, 0.6)}${car(200, 620, 1, 0, { mood: 'happy', arm2: [-50, -190] })}${guard(340, 640, 0.95, 3)}${car(480, 620, 1, 1, { mood: 'happy' })}${guard(620, 640, 0.95, 0)}${car(760, 620, 1, 2, { mood: 'happy', arm: [50, -190] })}${stitchIt('M60,676 H900')}`),
     SC([16, 17, 18], [14, 14, 15], 'day', [0.5, 0.35],
-      () => `${living}${W('할머니', 400, 760, gma({ kneel: true, mood: 'smile', mouth: 'open', arm: [96, -74], arm2: [50, -66], hold: G(10, -36, needle(36), 1, 1, 20) }), 2.25, 1, 220)}${G(770, 570, slacks(G(92, 60, tear(38, false))), 0.86, 1, 84)}${line('M668,520 C690,440 770,420 730,360', 5, RED)}`,
+      () => `${living}${W('할머니', 400, 760, gma({ kneel: true, mood: 'smile', mouth: 'open', arm: [96, -74], arm2: [50, -66], hold: G(10, -36, needle(36), 1, 1, 20) }), 2.25, 1, 220)}${G(770, 540, slacks(G(92, 60, tear(38, false))), 0.86, 1, 84)}`,
       () => `${glow(600, 330, 330)}${W('민우', 600, 760, min({ kneel: true, blanket: true, mood: 'happy', eyes: 'big', mouth: 'open', arm: [70, -178], arm2: [-60, -170] }), 2.9, 1, 190)}`,
       () => `${glow(760, 330, 330)}${W('할머니', 720, 820, gma({ mood: 'happy', hd: 8, arm: [60, -178], arm2: [-40, -96] }), 2.5, -1, 238)}${G(250, 350, dot(0, 0, 150, L, `stroke="${K}" stroke-width="8"`) + car(0, 86, 0.8, 1) + stitchIt('M-124,100 H124'))}`),
     SC([19, 20, 21], [16, 16, 17], 'day', [0.5, 0.35],
