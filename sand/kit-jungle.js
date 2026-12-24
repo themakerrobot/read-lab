@@ -20,20 +20,23 @@ export default (k) => {
   const babe0 = person('모글리', { tall: 152, skin: SK, fw: 38, ft: 36, fc: 31, sq: 0.85, hair: 'none', hc: K, hat: box('M-37,-8 C-40,-50 40,-50 37,-8 C26,-26 12,-28 2,-34 C-10,-24 -28,-24 -37,-8Z', K, 4), blush: 0, e: 15, my: 17, c: SK, c2: SK, foot: SK, sleeve: 0, pants: 0, w: 19, hw: 23, leg: 24, tor: 38, aw: 12, lw: 15, hy: -25, over: box('M-25,-40 H25 L27,-10 Q0,-2 -27,-10Z', L, 4) + line('M-24,-36 H24', 5, MID) });
   const babe = (x, y, s = 1, o = {}, f = 1) => babe0(x, y, s, o, f);
   // ── 늑대 ──
-  const ruff = (c, r = 1) => box(`M-40,-24 L${-58 * r},-6 L${-48 * r},2 L${-64 * r},20 L${-48 * r},24 L${-54 * r},44 L-30,42 L-22,58 L0,48 L22,58 L30,42 L${54 * r},44 L${48 * r},24 L${64 * r},20 L${48 * r},2 L${58 * r},-6 L40,-24Z`, c, 5);
+  // 볼에서 가슴으로 늘어지는 갈기(옆으로 뻗으면 고양이 수염처럼 보임)
+  const ruff = (c, r = 1) => box(`M-36,-20 C${-46 * r},-8 ${-54 * r},8 ${-58 * r},26 L${-47 * r},24 L${-52 * r},46 L${-38 * r},42 L${-36 * r},64 L${-21 * r},56 L${-13 * r},76 L0,64 L${13 * r},76 L${21 * r},56 L${36 * r},64 L${38 * r},42 L${52 * r},46 L${47 * r},24 L${58 * r},26 C${54 * r},8 ${46 * r},-8 36,-20Z`, c, 5);
   const mask = (c) => box('M0,-30 C-12,-10 -30,-2 -40,8 C-34,34 -16,40 0,40 C16,40 34,34 40,8 C30,-2 12,-10 0,-30Z', c, 3);
-  const W = { ear: 'point', ft: 34, fc: 40, tail: 17, sn: 1.24, e: 19 };
-  const ma = fur('엄마늑대', { ...W, c: TAN, c2: L, mz: L, back: ruff(TAN), mark: mask(PALE), tip: dot(0, 0, 13, L, 4) });
-  const wolf = fur('', { ...W, c: MID, c2: TAN, mz: PALE, back: ruff(MID), mark: mask(TAN), tip: dot(0, 0, 12, TAN, 4) });
-  const wolf2 = fur('', { ...W, c: GRAY, c2: PALE, mz: PALE, back: ruff(GRAY), mark: mask(PALE), tip: dot(0, 0, 12, MID, 4) });
-  const cub = fur('', { ...W, c: TAN, c2: PALE, mz: L, hs: 1.12, e: 17, tail: 13, sn: 1 });
-  const cub2 = fur('', { ...W, c: MID, c2: TAN, mz: PALE, hs: 1.12, e: 17, tail: 13, sn: 1 });
-  const akela = fur('아켈라', { ...W, c: GRAY, c2: L, mz: L, back: ruff(PALE, 1.22), mark: mask(PALE) + line('M-26,-26 q8,-9 17,-3 M26,-26 q-8,-9 -17,-3', 7, L), side: line('M-60,-96 q14,10 28,0 t28,0 t28,0', 4, MID), on: line('M-14,-100 l8,12 l6,-10 l6,10 l8,-12', 4, MID), tip: dot(0, 0, 14, L, 4), fat: 1.12 });
+  const W = { wolf: 1, ear: 'wolf', ft: 35, fc: 40, fw: 41, sn: 1.12, e: 21 };
+  const ma = fur('엄마늑대', { ...W, c: TAN, c2: L, mz: L, back: ruff(TAN), mark: mask(PALE) });
+  const wolf = fur('', { ...W, c: MID, c2: TAN, mz: PALE, back: ruff(MID), mark: mask(TAN), bush: TAN });
+  const wolf2 = fur('', { ...W, c: GRAY, c2: PALE, mz: PALE, back: ruff(GRAY), mark: mask(PALE), bush: MID });
+  const cub = fur('', { ...W, c: TAN, c2: PALE, mz: L, hs: 1.12, e: 20, sn: 0.98 });
+  const cub2 = fur('', { ...W, c: MID, c2: TAN, mz: PALE, hs: 1.12, e: 20, sn: 0.98, bush: TAN });
+  const akela = fur('아켈라', { ...W, c: GRAY, c2: L, mz: L, back: ruff(PALE, 1.22), mark: mask(PALE) + line('M-26,-26 q8,-9 17,-3 M26,-26 q-8,-9 -17,-3', 7, L), side: line('M-60,-96 q14,10 28,0 t28,0 t28,0', 4, MID), on: line('M-14,-100 l8,12 l6,-10 l6,10 l8,-12', 4, MID), fat: 1.12 });
   // ── 발루·바기라·시어 칸 ──
   const moonB = box('M-22,-92 C-20,-62 20,-62 22,-92 C16,-76 -16,-76 -22,-92Z', L, 3);
-  const baloo = fur('발루', { c: MID, c2: TAN, mz: PALE, ear: 'round', fat: 1.42, fw: 50, ft: 38, fc: 42, hs: 1.12, tail: 0, lw: 30, e: 19, ly: -58, on: moonB, side: line('M-60,-70 q8,8 16,0 M-30,-60 q8,8 16,0 M0,-74 q8,8 16,0', 4) });
-  const bagh = fur('바기라', { c: K, c2: '#3a281a', mz: MID, ol: L, ear: 'round', fw: 41, ft: 35, fc: 37, tail: 13, lw: 18, e: 17, on: list(5, (i) => line(`M${-26 + i * 13},${-104 + (i % 2) * 10} q4,5 8,0`, 3, MID)), side: list(9, (i) => line(`M${-66 + (i % 5) * 26 + Math.floor(i / 5) * 12},${-98 + Math.floor(i / 5) * 24} q5,6 10,0`, 3, MID)), lay: list(5, (i) => line(`M${-60 + i * 22},-52 q5,6 10,0`, 3, MID)) });
+  const baloo = fur('발루', { c: MID, c2: TAN, mz: PALE, ear: 'round', fat: 1.42, fw: 50, ft: 38, fc: 42, hs: 1.12, tail: 0, lw: 30, e: 19, doze: 1, ly: -58, on: moonB, side: line('M-60,-70 q8,8 16,0 M-30,-60 q8,8 16,0 M0,-74 q8,8 16,0', 4) });
+  const bagh = fur('바기라', { c: K, c2: '#3a281a', mz: '#5c4026', whisk: 1, sn: 0.92, ol: L, ear: 'round', fw: 43, ft: 35, fc: 37, tail: 13, lw: 18, e: 17, on: list(5, (i) => line(`M${-26 + i * 13},${-104 + (i % 2) * 10} q4,5 8,0`, 3, MID)), side: list(9, (i) => line(`M${-66 + (i % 5) * 26 + Math.floor(i / 5) * 12},${-98 + Math.floor(i / 5) * 24} q5,6 10,0`, 3, MID)), lay: list(5, (i) => line(`M${-60 + i * 22},-52 q5,6 10,0`, 3, MID)) });
   const st = (d) => line(d, 8);
+  // 둘러앉은 늑대들의 뒷모습
+  const backs = (y, s, xs) => xs.map((x, i) => { const c = [MID, K, GRAY][i % 3]; return G(x, y, `${box('M34,-26 C62,-48 108,-46 126,-18 C106,0 66,2 34,-4Z', c, 5)}${box('M-44,0 C-58,-60 -36,-104 0,-106 C36,-104 58,-60 44,0Z', c, 5)}${box('M-38,-116 C-40,-146 -36,-162 -28,-168 C-20,-162 -12,-152 -8,-144 H8 C12,-152 20,-162 28,-168 C36,-162 40,-146 38,-116 L52,-92 L40,-92 L42,-72 L24,-78 L14,-60 L0,-70 L-14,-60 L-24,-78 L-42,-72 L-40,-92 L-52,-92Z', c, 5)}`, s); }).join('');
   const khan0 = fur('시어칸', { c: TAN, c2: L, mz: L, ear: 'round', whisk: 1, fat: 1.16, fw: 50, ft: 37, fc: 42, hs: 1.1, tail: 13, lw: 24, e: 20, ly: -56, back: [-1, 1].map((q) => box(`M${q * 40},-14 L${q * 66},8 L${q * 54},14 L${q * 62},32 L${q * 38},38Z`, L, 4)).join(''), mark: `${line('M0,-37 V-20 M-13,-35 L-9,-22 M13,-35 L9,-22', 6)}${[-1, 1].map((q) => line(`M${q * 50},-4 L${q * 34},0 M${q * 49},10 L${q * 33},11`, 5.4)).join('')}`, on: st('M-50,-84 L-30,-78 M-56,-62 L-36,-58 M-56,-40 L-40,-38 M50,-84 L30,-78 M56,-62 L36,-58 M56,-40 L40,-38'), side: st('M-60,-104 L-54,-72 M-34,-112 L-30,-76 M-8,-113 L-6,-74 M18,-112 L16,-76 M-72,-66 L-56,-58 M-42,-44 L-38,-58 M-14,-42 L-12,-56 M14,-42 L12,-56'), lay: st('M-70,-54 L-62,-30 M-44,-68 L-40,-44 M-16,-74 L-16,-50 M12,-72 L10,-50'), tip: `${line('M-6,14 L14,8 M-2,-2 L12,-4', 6)}${dot(0, 0, 8, K)}` });
   const khan = (x, y, s = 1, o = {}, f = 1) => khan0(x, y, s, { limp: 1, ...o }, f);
   khan.head = khan0.head;
@@ -69,5 +72,5 @@ export default (k) => {
   // 숯불이 든 항아리(바닥이 원점)
   const pot = (x, y, s = 1, glow = 1) => G(x, y, `${box('M-30,0 C-56,-22 -48,-62 -30,-70 H30 C48,-62 56,-22 30,0Z', MID, 6)}${oval(0, -72, 36, 12, K, 5)}${[[-18, -74], [0, -78], [16, -73], [-6, -70], [8, -69]].map(([a, b]) => dot(a, b, 8, RED, 3)).join('')}${line('M-34,-44 Q0,-34 34,-44', 5, PALE)}${glow ? line('M-16,-98 q-8,-12 0,-24 M4,-102 q-8,-12 0,-24 M22,-98 q-8,-12 0,-24', 5, RED) : ''}`, s);
   const torch = (r = 0, s = 1) => G(0, 0, `${line('M0,46 C6,0 -6,-40 2,-86 M0,-50 L22,-74', 13)}${line('M0,46 C6,0 -6,-40 2,-86 M0,-50 L22,-74', 5, TAN)}${flame(4, -72, 0.95)}`, s, 1, r);
-  return { ...C, SK, GRAY, fur, mow, babe, ma, wolf, wolf2, cub, cub2, akela, baloo, bagh, khan, scale, kaa, kaaHead, chil, ape, leaf, fern, canopy, banyan, palm, bamboo, jungleBg, den, hillDen, rock, moon, chhatri, ruin, hut, flame, pot, torch };
+  return { ...C, SK, GRAY, fur, mow, babe, ma, wolf, wolf2, cub, cub2, akela, backs, baloo, bagh, khan, scale, kaa, kaaHead, chil, ape, leaf, fern, canopy, banyan, palm, bamboo, jungleBg, den, hillDen, rock, moon, chhatri, ruin, hut, flame, pot, torch };
 };

@@ -32,17 +32,17 @@ export default (k) => {
   const gFur = `${box('M-34,-58 H34 L46,-22 L34,-28 L24,-14 L12,-26 L0,-12 L-12,-26 L-24,-14 L-34,-28 L-46,-22Z', TAN, 4.6)}${furL(-122, -68, 24, 10)}${line('M-35,-60 H35', 9)}${rect(-8, -67, 16, 13, PALE, 3)}`;
   const gOver = `${gFur}${line('M0,-120 V-66', 3)}${saw}${axe}${box('M-30,-138 L-22,-120 L-12,-126 L0,-114 L12,-126 L22,-120 L30,-138 Q0,-128 -30,-138Z', PALE, 4)}${scarf(-142)}`;
   const goatS = { ...base, tache: 1, c: TAN, c2: MID, sleeve: 90, pants: 54, foot: MID, over: gOver, overB: gFur, hatB: gHatB };
-  const rob2 = person('로빈슨', { ...goatS, tall: 340, tc: MID, beard: ring(MID, 6), hat: hairB(MID) + gHat() });
+  const rob2 = person('로빈슨', { ...goatS, tall: 340, my: 20, tc: MID, beard: ring(MID, -9), hat: hairB(MID) + gHat() });
   const grey = line('M-30,34 q4,14 14,22 M30,34 q-4,14 -14,22 M-8,50 v14 M8,50 v14', 4, L);
-  const rob3 = person('로빈슨', { ...goatS, tall: 340, tc: TAN, beard: ring(MID, 12) + grey, hat: hairB(TAN) + gHat() });
+  const rob3 = person('로빈슨', { ...goatS, tall: 340, my: 20, tc: TAN, beard: ring(MID, -4) + G(0, -12, grey), hat: hairB(TAN) + gHat() });
   const coatO = `${box('M-31,-134 L-10,-138 L-6,-50 L-10,-14 H-46Z M31,-134 L10,-138 L6,-50 L10,-14 H46Z', MID, 4.6)}${[-104, -84, -64].map((y) => dot(-17, y, 4.4, L, 3)).join('')}`;
-  const rob4 = person('로빈슨', { ...base, tache: 1, tc: TAN, beard: ring(MID, 0) + G(0, -8, grey), hat: robHair(), hatB: robBack(), c: L, c2: TAN, sleeve: 0, pants: 60, foot: K, over: coatO + scarf(-142), overB: box('M-31,-134 Q0,-146 31,-134 L46,-14 Q0,-4 -46,-14Z', MID, 4.6) });
+  const rob4 = person('로빈슨', { ...base, tache: 1, tc: TAN, my: 20, beard: ring(MID, -8) + G(0, -14, grey), hat: robHair(), hatB: robBack(), c: L, c2: TAN, sleeve: 0, pants: 60, foot: K, over: coatO + scarf(-142), overB: box('M-31,-134 Q0,-146 31,-134 L46,-14 Q0,-4 -46,-14Z', MID, 4.6) });
   const ROB = [rob0, rob1, rob2, rob3, (x, y, s, o, f) => rob4(x, y, s, { c: MID, sleeve: 92, ...o }, f)];
   const rob = (x, y, s = 1, o = {}, f = 1) => ROB[o.era ?? 2](x, y, s, o, f);
   // 염소 가죽 우산(손이 원점)
   const umb = (r = 0, s = 1) => G(0, 0, `${line('M0,30 V-150', 11)}${line('M0,28 V-148', 4, TAN)}${box('M-150,-132 C-140,-214 -60,-250 0,-252 C60,-250 140,-214 150,-132 L118,-146 L88,-128 L58,-146 L28,-128 L0,-146 L-28,-128 L-58,-146 L-88,-128 L-118,-146Z', PALE, 6)}${box('M-58,-146 C-54,-200 -26,-240 0,-252 C26,-240 54,-200 58,-146 L28,-128 L0,-146 L-28,-128Z', TAN, 4)}${line('M-110,-170 l-6,10 M-90,-196 l-6,10 M96,-190 l6,10 M116,-164 l5,9 M-20,-190 l-3,11 M16,-176 l3,11 M0,-216 v11', 4, MID)}${line('M0,-250 v-18', 9)}`, s, 1, r);
   // ── 아빠 ──
-  const dadHair = `${[-1, 1].map((q) => box(`M${q * 34},-30 C${q * 58},-16 ${q * 46},6 ${q * 58},22 C${q * 50},34 ${q * 60},46 ${q * 48},58 C${q * 34},56 ${q * 38},30 ${q * 37},4Z`, L, 4.6)).join('')}${box('M-39,-6 C-54,-44 -26,-60 0,-55 C26,-60 54,-44 39,-6 C38,-26 24,-38 0,-41 C-24,-38 -38,-26 -39,-6Z', L, 4.6)}${line('M0,-41 V-54 M-26,-42 q-8,8 -11,18 M26,-42 q8,8 11,18', 3, MID)}`;
+  const dadHair = `${[-1, 1].map((q) => box(`M${q * 34},-30 C${q * 58},-16 ${q * 46},6 ${q * 58},22 C${q * 50},34 ${q * 60},46 ${q * 48},58 C${q * 34},56 ${q * 38},30 ${q * 37},4Z`, PALE, 4.6)).join('')}${box('M-39,-6 C-54,-44 -26,-60 0,-55 C26,-60 54,-44 39,-6 C38,-26 24,-38 0,-41 C-24,-38 -38,-26 -39,-6Z', PALE, 4.6)}${line('M0,-41 V-54 M-26,-42 q-8,8 -11,18 M26,-42 q8,8 11,18 M-46,-6 q-6,14 -2,26 M46,-6 q6,14 2,26 M-50,34 q-4,10 2,16 M50,34 q4,10 -2,16', 3, MID)}`;
   const dad0 = person('아빠', { tall: 282, fw: 37, ft: 38, fc: 42, sq: 0.72, hair: 'none', hc: L, hat: dadHair, old: 1, brow2: 1, tache: 1, my: 25, c: K, c2: MID, sleeve: 92, pants: 60, foot: K, w: 31, hw: 38, leg: 58, tor: 78, hy: -37, over: `${box('M-14,-138 H14 L10,-96 L0,-104 L-10,-96Z', L, 3.4)}${[-84, -68].map((y) => dot(0, y, 4, PALE)).join('')}` });
   const armch = (x, y, s = 1) => G(x, y, `${line('M-62,-10 V6 M62,-10 V6', 13)}${box('M-70,-30 V-190 C-70,-240 70,-240 70,-190 V-30Z', MID, 6)}${line('M-46,-196 C-40,-220 40,-220 46,-196', 4)}${rect(-70, -58, 140, 48, MID, 5)}`, s);
   const dad = (x, y, s = 1, o = {}, f = 1) => (o.chair ? `${armch(x, y, s)}${dad0(x, y, s, { sit: true, ...o }, f)}${G(x, y, `${[-1, 1].map((q) => box(`M${q * 74},-94 h${q * -18} v34 h${q * 18}Z`, TAN, 4)).join('')}`, s, f)}` : dad0(x, y, s, o, f));
@@ -82,9 +82,12 @@ export default (k) => {
   };
   // ── 짐승 ──
   const horn = [-1, 1].map((q) => box(`M${q * 7},-30 C${q * 8},-60 ${q * 24},-74 ${q * 42},-68 C${q * 28},-62 ${q * 24},-46 ${q * 22},-30Z`, MID, 4)).join('');
-  const goatV = { c: L, c2: PALE, mz: PALE, ear: 'flop', fw: 32, ft: 34, fc: 40, e: 15, hs: 0.95, tail: 0, lw: 15, fat: 0.9, side: box('M-76,-92 C-92,-100 -98,-116 -90,-124 C-80,-118 -72,-106 -68,-96Z', L, 4) };
-  const goat = fur('염소', { ...goatV, back: `${horn}${box('M-9,38 Q-10,58 0,72 Q10,58 9,38Z', PALE, 4)}` });
-  const kidg = fur('염소', { ...goatV, hs: 1.15, back: [-1, 1].map((q) => box(`M${q * 7},-32 L${q * 11},-46 L${q * 17},-32Z`, MID, 4)).join('') });
+  // 염소: 옆으로 뻗은 귀, 좁고 긴 얼굴(귀는 fur 에 없는 모양이라 back 에 그림)
+  const gEar = [-1, 1].map((q) => box(`M${q * 20},-20 C${q * 44},-38 ${q * 74},-26 ${q * 80},-6 C${q * 60},2 ${q * 38},0 ${q * 22},-4Z`, L, 4.6) + line(`M${q * 34},-16 Q${q * 52},-20 ${q * 66},-10`, 3.4, MID)).join('');
+  const goatV = { c: L, c2: PALE, mz: PALE, ear: 'none', fw: 28, ft: 34, fc: 46, e: 14, hs: 0.95, tail: 0, lw: 15, fat: 0.9, side: box('M-76,-92 C-92,-100 -98,-116 -90,-124 C-80,-118 -72,-106 -68,-96Z', L, 4) };
+  const goatF = (v) => { const f = fur('염소', { ...goatV, ...v }), t = (g) => g.replaceAll('undefined', ''), q = (x, y, s = 1, o = {}, d = 1) => t(f(x, y, s, { pose: 'walk', ...o }, d)); q.head = (...a) => t(f.head(...a)); return q; };
+  const goat = goatF({ back: `${gEar}${horn}${box('M-10,40 Q-12,64 0,80 Q12,64 10,40Z', PALE, 4)}` });
+  const kidg = goatF({ fc: 40, hs: 1.15, fw: 31, back: gEar + [-1, 1].map((q) => box(`M${q * 7},-32 L${q * 11},-48 L${q * 18},-32Z`, MID, 4)).join('') });
   const dog = fur('', { c: TAN, c2: L, mz: L, ear: 'flop', fw: 38, ft: 34, fc: 38, mark: box('M6,-36 C30,-34 38,-14 32,8 C18,10 8,2 6,-36Z', MID, 3), tail: 12 });
   const catM = line('M-9,-30 v10 M0,-31 v12 M9,-30 v10', 4);
   const cats = [fur('', { c: MID, c2: PALE, mz: L, ear: 'point', whisk: 1, ft: 34, fc: 32, mark: catM }), fur('', { c: L, c2: L, mz: L, ear: 'point', whisk: 1, ft: 34, fc: 32 })];
@@ -138,6 +141,8 @@ export default (k) => {
   // 큰 손(살빛 c0, 소매 c)
   const hand = (x, y, r, g = '', s = 1, c = TAN, c0 = L) => C.mit(x, y, r, g, s, c).replaceAll(`fill="${L}"`, `fill="${c0}"`).replace(`stroke="${L}" stroke-width="66"`, `stroke="${c0}" stroke-width="66"`);
   const heart = (x, y, s = 1) => G(x, y, box('M0,30 C-52,-6 -44,-44 -20,-44 C-8,-44 0,-34 0,-26 C0,-34 8,-44 20,-44 C44,-44 52,-6 0,30Z', RED, 4), s);
+  // 생각 풍선(반지름 rx, ry) 아래쪽 바다
+  const bsea = (rx, ry, y) => { const w = rx * Math.sqrt(1 - (y / ry) ** 2) - 4; return box(`M${-w},${y} q${w / 4},-12 ${w / 2},0 t${w / 2},0 t${w / 2},0 t${w / 2},0 A${rx},${ry} 0 0 1 ${-w},${y}Z`, MID, 5); };
   const puff = (x, y, s = 1) => line(`M${x - 26 * s},${y} q${-10 * s},${-12 * s} 0,${-24 * s} M${x},${y - 6} v${-28 * s} M${x + 26 * s},${y} q${10 * s},${-12 * s} 0,${-24 * s}`, 6);
   // 갑판: 앞 난간 너머 바다. mx 돛대 자리, night 이면 바다만 어둡게
   const deck = (y = 540, { mx = 260, sail: sc = 1, sy = y - 130 } = {}) => `${sea(sy, MID, 6)}${sc ? sl(mx, 40, 250, 220) : ''}${line(`M-40,${y - 84} H1240`, 16)}${line(`M-40,${y - 84} H1240`, 7, TAN)}${list(15, (i) => rect(-10 + i * 88, y - 76, 16, 76, TAN, 4))}${rect(-60, y, 1320, 260, TAN, 6)}${line(`M-60,${y + 44} H1240 M-60,${y + 96} H1240 M160,${y} v44 M520,${y + 44} v52 M820,${y} v44 M1060,${y + 44} v52`, 3.6, MID)}${rect(mx - 24, -60, 48, y + 74, MID, 6)}${line(`M${mx - 8},0 V${y}`, 3.4)}`;
@@ -146,5 +151,5 @@ export default (k) => {
   const town = (y = 520, xs = [-30, 110, 260, 390, 550, 680, 830, 980, 1110]) => xs.map((x, i) => house(x, y - (i % 2) * 14, 110 + (i % 3) * 12, 120 + ((i * 53) % 70), i)).join('');
   // 창 너머
   const view = (x, y, w, h, g, sw = 9, cross = 1) => `<svg x="${x}" y="${y}" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><rect width="${w}" height="${h}" fill="${L}"/>${g}</svg><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="${K}" stroke-width="${sw}"/>${cross ? line(`M${x + w / 3},${y} v${h} M${x + (w * 2) / 3},${y} v${h} M${x},${y + h / 2} h${w}`, sw * 0.55) : ''}`;
-  return { ...C, deck, house, town, view, fur, rnd, SKIN, rob, umb, dad, armch, cap1, cap5, sail, fri, poll, goat, kidg, dog, cats, sea, rain, bolt, dark, bigw, storm, sl, ship, wreck, rocks, boat, oar, palm, shore, beach, shell, fern, trunk, vine, jungle, isle, cliff, cave, crate, barrel, tent, fence, fort, post, barley, field, sprout, fire, pot, loaf, canoe, print, hand, puff, heart };
+  return { ...C, deck, house, town, view, fur, rnd, SKIN, rob, umb, dad, armch, cap1, cap5, sail, fri, poll, goat, kidg, dog, cats, sea, rain, bolt, dark, bigw, storm, sl, ship, wreck, rocks, boat, oar, palm, shore, beach, shell, fern, trunk, vine, jungle, isle, cliff, cave, crate, barrel, tent, fence, fort, post, barley, field, sprout, fire, pot, loaf, canoe, print, hand, puff, heart, bsea };
 };
