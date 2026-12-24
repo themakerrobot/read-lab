@@ -133,4 +133,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'lg2-river-crossing', 'lg2-hats', 'lg2-light-bead', 'lg2-footprints', 'lg2-four-seats', 'lg2-last-piece', 'lg2-two-doors', 'lg2-measure-water',
   'lg1-define', 'lg1-one-case', 'lg1-before-because', 'lg1-exception', 'lg2-cookie', 'lg2-window', 'lg2-liar-island', 'lg2-three-boxes',
   'lg2-weekday', 'lg2-secret-note', 'lg2-tallest', 'lg2-race-order', 'lg2-padlock', 'lg2-gift-owner', 'lg2-cipher', 'lg2-rule-out',
+  'at1-geumgang', 'at1-magpie-tiger', 'at1-tv-tower', 'at1-fate', 'at1-four-seasons', 'at1-swan-lake', 'at1-animal-carnival', 'at1-nutcracker',
 ]);
