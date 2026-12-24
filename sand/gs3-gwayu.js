@@ -1,5 +1,5 @@
 // 과유불급(중국 노나라 공자와 제자들). ko·en: 단계마다 시작하는 본문 줄 번호
-// 공자 — 듬직하게 큰 몸, 불룩 나온 이마, 풍성한 흰 수염, 네모난 두건, 밝은 겉옷, 두 손을 모음    자공 — 단정한 가르마 상투, 갸웃하는 고개, 허리에 붉은 술 달린 옥
+// 공자 — 듬직하게 큰 몸, 불룩 나온 이마, 풍성한 흰 수염, 네모난 두건, 밝은 겉옷, 두 손을 모음    자공 — 통통한 볼, 끝이 말린 콧수염, 붉은 술 달린 낮은 관, 갸웃하는 고개, 허리에 붉은 술 달린 옥
 // 자장 — 뻗친 앞머리, 늘 만세하는 긴 팔, 펄럭이는 어깨띠, 큰 입    자하 — 작고 동그란 얼굴, 처진 눈썹, 움츠린 어깨, 작은 붓과 대나무 쪽
 import stage from './kit-stage.js';
 export default (k) => {
@@ -57,7 +57,7 @@ export default (k) => {
   const earth = (y = 580, c = K) => P(`M-40,${y} C240,${y - 12} 440,${y + 8} 660,${y} C880,${y - 8} 1060,${y + 8} 1240,${y - 6} V715 H-40Z`, `fill="${c}"`);
   const kong = (o = {}) => doll({ w: 1.36, h: 1.16, c: TAN, c2: L, face: 'egg', brow: 'white', big: 1.56, stache: 'short', front: P('M-15,12 C-24,34 -12,64 6,86 C24,64 34,34 26,12 C18,24 -4,24 -15,12Z', ink(L, 2.4)) + line('M-2,32 q0,20 5,38 M14,32 q0,18 -4,36', 1.8) + (o.lip ?? P('M2,14 q6,6 13,0', `fill="none" stroke="${K}" stroke-width="2.4"`)), hair: 'side', hairC: 'white', hat: P('M-20,-18 L-24,-54 H34 L28,-18 C14,-26 -6,-26 -20,-18Z', ink(MID, 2.4)) + line('M-22,-36 H31', 2.6, L) + P('M-22,-30 L-40,6 L-30,10 L-16,-22Z', ink(MID, 2)), deco: collar(MID) + line('M-26,-99 H31', 9, MID), low: o.sit || o.kneel ? '' : line('M-46,-12 C-20,-4 24,-4 50,-12', 7, MID), arm: [12, -116], arm2: [-6, -116], ...o, ...wrap(TAN, { arm: [12, -116], arm2: [-6, -116], ...o }) });
   const tassel = line('M18,-96 V-74', 4, RED) + dot(18, -66, 8, L, `stroke="${K}" stroke-width="2.4"`) + line('M15,-58 l-3,18 M21,-58 l3,18', 4, RED);
-  const gong = (o = {}) => doll({ w: 1.04, h: 1.08, c: MID, c2: MID, face: 'slim', brow: 'soft', hair: 'plain', hat: bun(K, L) + line('M-14,-40 L22,-44', 4, TAN), deco: collar(L) + line('M-20,-99 H24', 7, L), low: tassel, ...o, ...wrap(MID, o) });
+  const gong = (o = {}) => doll({ w: 1.16, h: 1.04, c: MID, c2: TAN, face: 'round', brow: 'up', blush: true, stache: 'M7,10 C2,6 -4,14 -9,7 M9,10 C14,6 20,14 25,7', hair: 'plain', hat: P('M-15,-22 L-12,-44 C-2,-50 14,-50 23,-44 L25,-22 C12,-29 -4,-29 -15,-22Z', ink(K, 1.6)) + line('M-22,-25 H32', 4.5, TAN) + line('M32,-25 C42,-20 38,-6 42,2', 3.5, RED) + dot(42, 5, 5, RED), deco: collar(L) + line('M-20,-99 H24', 7, L), low: tassel, ...o, ...wrap(MID, o) });
   const jangH = P('M-20,-10 C-30,-30 -10,-40 0,-34 L4,-50 L12,-34 L26,-46 L24,-30 L40,-32 L30,-12 C20,-20 -4,-22 -20,-10Z', `fill="${K}"`);
   const jang = (o = {}) => doll({ skirt: false, w: 1.12, h: 1.12, c: L, c2: MID, face: 'wide', brow: 'thick', mouth: 'laugh', hair: 'up', hat: jangH + bun(K, RED), deco: collar(K) + P('M-26,-150 L-14,-156 L32,-100 L20,-92Z', ink(RED, 2.4)), low: P('M20,-92 C40,-80 60,-90 78,-74 C60,-66 40,-62 22,-76Z', ink(RED, 2.4)), arm: [56, -206], arm2: [-56, -206], mood: 'laugh', ...o });
   const slip1 = box(-7, -40, 14, 62, L, 2.6) + line('M0,-30 V12', 2.4, MID, 'stroke-dasharray="4 7"');
