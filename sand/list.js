@@ -20,4 +20,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'gm2-hydra', 'gm2-stables', 'gm2-atlas', 'gm2-cerberus', 'gm2-theseus', 'gm2-crown', 'gm2-argo', 'gm2-fleece', 'nt5-panda', 'nt5-lion', 'nt5-cheetah', 'nt5-wolf', 'nt5-fennec', 'nt5-polar-bear', 'nt5-reindeer', 'nt5-pangolin', 'nt5-otter', 'nt5-rhino',
   'nt5-tiger', 'nt5-hedgehog', 'nt5-mole', 'nt5-chipmunk', 'nt5-giraffe', 'nt5-zebra', 'nt5-hippo', 'nt5-meerkat', 'nt5-kangaroo', 'nt5-koala',
   'nt-dung-beetle', 'nt-cicada-ant', 'nt-hunter-wasp', 'nt-glowworm', 'nt-raggylug', 'nt-wahb', 'nt2-ant-trail', 'nt2-dandelion', 'nt2-wild-geese', 'nt2-bear-sleep', 'nt2-sunflower', 'nt2-sea-turtle',
+  'nt3-acorn', 'nt4-humpback-song', 'nt4-snail-house', 'nt4-earthworm', 'nt4-elephant-family', 'nt4-chameleon', 'nt4-beaver-dam', 'nt4-sloth', 'nt4-snake-shed', 'nt4-camel',
 ]);
