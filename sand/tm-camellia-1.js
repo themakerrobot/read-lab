@@ -4,7 +4,9 @@
 // 점순네 수탉 — 검고 크고 볏이 삐죽삐죽 / 우리 수탉 — 옅은 색에 작고 볏도 작음 / 우리 씨암탉 — 옅은 색
 import teen from './kit-teen.js';
 export default (k) => {
-  const T = teen(k), { K, L, RED, A, G, SC, TAN, MID, PALE, line, box, cap, rect, dot, oval, list, dim, doll, bust, cam, ridge, choga, wattle, rooster, hen, jige, jigeB, load, stick, potato, bank, dike, rockT, spray, ginger, aura, shade, gloom, hojong, feather, sil, steamT, C } = T;
+  const T = teen(k), { K, L, RED, A, G, SC, TAN, MID, PALE, line, box, cap, rect, dot, oval, list, dim, doll, bust, cam, ridge, choga, rooster, hen, jige, jigeB, load, stick, potato, bank, dike, rockT, spray, ginger, aura, shade, gloom, hojong, feather, sil, steamT, C } = T;
+  // 싸리울: 뒤에 선 사람이 틈으로 비치지 않게 바탕을 깖
+  const wattle = (x0, x1, y, h = 110, o = {}) => (o.gap ? '' : cap(`M${x0},${y} V${y - h + 14} H${x1} V${y}Z`, TAN)) + T.wattle(x0, x1, y, h, o);
   const na = doll('나', { hair: 'shag', hat: 'towel', c: L, c2: PALE, patch: 1, roll: 1 });
   const js = doll('점순', { fem: 1, c: PALE, c2: MID, apron: 1, w: 23, ch: 24 });
   const eom = doll('어머니', { fem: 1, hair: 'jjok', c: L, c2: TAN, old: 1, hat: 'scarf' });
@@ -23,7 +25,7 @@ export default (k) => {
     // 2 닭쌈
     SC([5], [2], 'day', [0.5, 0.4], () => `${sky(300, 0.25)}${land(520)}${dust(600, 606, 2)}${our(330, 610, 1.75, { pose: 'back', wing: 1, hd: -14, shut: 1 })}${big(860, 612, 2.5, { pose: 'peck', hd: -22 }, -1)}${feather(520, 300, 30, PALE)}${feather(452, 210, -40, PALE)}${feather(600, 200, 70, PALE)}`),
     // 3 헛매질로 떼어 놓음
-    SC([11], [], 'day', [0.5, 0.3], () => cam(1.25, 600, 410, `${sky(340)}${land(560)}${na(560, 630, 1.35, { mood: 'angry', lean: 14, feet: [[-46, 0], [34, 0]], arm: [48, -48], hold: G(0, 0, stick(190, 40), 1, 1, 58), arm2: [46, 26] })}${big(960, 612, 1.05, { pose: 'back', wing: 1 })}${our(230, 620, 0.8, { pose: 'stand' }, -1)}${line('M760,300 q70,50 60,130 M800,270 q90,64 78,170', 5, MID)}`)),
+    SC([11], [], 'day', [0.5, 0.3], () => cam(1.25, 600, 410, `${sky(340)}${land(560)}${na(560, 630, 1.35, { mood: 'angry', lean: 14, feet: [[-46, 0], [34, 0]], arm: [74, -14], hold: G(0, 0, stick(190, 16), 1, 1, 52), arm2: [46, 26] })}${big(960, 612, 1.05, { pose: 'back', wing: 1 })}${our(230, 620, 0.8, { pose: 'stand' }, -1)}${line('M760,300 q70,50 60,130 M800,270 q90,64 78,170', 5, MID)}`)),
     // 4 울타리 너머 점순이 짐작
     SC([14], [4], 'day', [0.6, 0.3], () => cam(1.3, 720, 400, `${sky(300, 0.25)}${choga(860, 420, 1.1, { roofC: MID, w: 200 })}${js(640, 640, 1.55, { mood: 'faint', view: 'q', look: [-1, 0.3], arm: [20, 14], arm2: [34, 14] }, -1)}${wattle(-20, 1220, 660, 230)}`)),
     // 5 나흘 전, 울타리 엮는 데 살며시
@@ -35,7 +37,7 @@ export default (k) => {
     // 8 입을 틀어막고 깔깔
     SC([39], [], 'day', [0.5, 0.35], () => `${sky(320, 0.25)}${G(1060, 200, spray(0, 0, 1.5, 160, 1))}${bust(js, 560, 480, 3.9, { mood: 'laugh', mouth: 'none', brow: 'soft', arm: [16, -26], arm2: [22, 70], hd: 8, armU: 0 })}${na(1010, 830, 1.5, { view: 'back', hd: 6 })}`),
     // 9 감자 세 개
-    SC([41], [7], 'day', [0.45, 0.45], () => `${shade('M-40,-20 H1240 V900 H-40Z', 0.05, 0.25, MID)}${steamT(470, 236, 1.2, 3, MID)}${T.palm(560, 440, 2, PALE, -1)}${potato(480, 340, 2.2, -12)}${potato(610, 350, 2.1, 14)}${potato(545, 288, 2, 4)}${G(1130, 700, sil(MID, na.at({ view: 'side', mood: 'calm' }).g), 2.6, -1)}`),
+    SC([41], [7], 'day', [0.45, 0.45], () => `${shade('M-40,-20 H1240 V900 H-40Z', 0.05, 0.25, MID)}${steamT(470, 236, 1.2, 3, MID)}${T.palm(560, 440, 2, PALE, -1)}${potato(480, 340, 2.2, -12)}${potato(610, 350, 2.1, 14)}${potato(545, 288, 2, 4)}${G(110, 940, sil(MID, na.at({ view: 'side', mood: 'calm' }).g), 2.7)}`),
     // 10 어깨 너머로 밀어 버림
     SC([47], [9], 'day', [0.5, 0.3], () => cam(1.3, 460, 430, `${sky(340)}${land(560)}${wattle(-20, 420, 650, 280)}${na(500, 760, 1.85, { view: 'q', mood: 'glare', look: [1, 0.3], af: 1, arm: [10, 74], arm2: [-44, 6], hold2: G(0, -8, potato(0, 0, 0.62)) }, 1)}${js(210, 700, 1.75, { mood: 'wow', eyes: 'dot', arm: [26, 26], arm2: [38, 20], hold: potato(4, -12, 0.55), hold2: potato(8, -10, 0.55) })}`)),
     // 11 홍당무처럼 붉어진 얼굴
@@ -45,7 +47,7 @@ export default (k) => {
     // 13 동리 어른 농담
     SC([60], [], 'day', [0.5, 0.3], () => cam(1.3, 620, 460, `${sky(320)}${choga(980, 500, 0.9)}${land(580)}${T.well(600, 630, 1.05)}${js(390, 640, 1.35, { mood: 'faint', eyes: 'arc', arm: [40, 60], arm2: [6, 60], hat: '', view: 'q' })}${T.tub(480, 648, 0.8, 1)}${eoreun(830, 644, 1.35, { mood: 'laugh', arm: [54, 18], arm2: [24, 78] }, -1)}`)),
     // 14 잡아먹으려 기를 씀
-    SC([69], [], 'day', [0.3, 0.35], () => cam(1.1, 620, 350, `${sky(260, 0.2)}${land(590)}${js(330, 1010, 2.6, { mood: 'glare', look: [1, 0], arm: [20, 60], view: 'q' })}${na(960, 600, 0.95, { mood: 'worry', view: 'q', back: jigeB(''), arm2: [30, 70] }, -1)}${ginger(1110, 596, 0.8)}`)),
+    SC([69], [], 'day', [0.3, 0.35], () => cam(1.1, 620, 350, `${sky(260, 0.2)}${land(590)}${js(360, 1080, 3, { mood: 'glare', look: [1, 0], lean: 10, arm: [44, 44], arm2: [30, 70], view: 'q' })}${na(900, 640, 1.3, { mood: 'wow', view: 'q', lean: -10, back: jigeB(''), feet: [[-34, 0], [22, 0]], arm: [40, 20], arm2: [44, 4] }, -1)}${ginger(1110, 596, 0.8)}`)),
     // 15 마름 집과 얻어 지은 집
     SC([74], [11], 'day', [0.6, 0.25], () => `${sky(300)}${bank(1240, 260, 120, 610).replace('H1240', 'H1240')}${choga(860, 380, 1.15, { roofC: MID, w: 230 })}${T.jars(1130, 420, 0.5)}${land(590)}${choga(230, 606, 0.72)}${sil(MID, na(430, 620, 0.62, { pose: 'stoop', view: 'side' }) + eom(500, 630, 0.6, { pose: 'stoop', view: 'side' }))}${sil(K, eoreun(700, 420, 0.7, { view: 'q', arm: [20, 78] }, -1))}`),
     // 16 어머니의 주의

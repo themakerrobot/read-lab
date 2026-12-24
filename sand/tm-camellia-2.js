@@ -4,12 +4,14 @@
 // 점순네 수탉 — 검고 크고 볏이 삐죽삐죽 / 우리 수탉 — 옅은 색에 작고 볏도 작음
 import teen from './kit-teen.js';
 export default (k) => {
-  const T = teen(k), { K, L, RED, A, G, SC, TAN, MID, PALE, line, box, cap, rect, dot, oval, list, dim, doll, bust, cam, ridge, choga, wattle, rooster, jar1, jigeB, jige, load, stick, bank, rockT, spray, ginger, bloom, puff, aura, shade, gloom, feather, sil, alt, pinch } = T;
+  const T = teen(k), { K, L, RED, A, G, SC, TAN, MID, PALE, line, box, cap, rect, dot, oval, list, dim, doll, bust, cam, ridge, choga, rooster, jar1, jigeB, jige, load, stick, bank, rockT, spray, ginger, bloom, puff, aura, shade, gloom, feather, sil, alt, pinch } = T;
+  // 싸리울: 뒤에 선 사람이 틈으로 비치지 않게 바탕을 깖
+  const wattle = (x0, x1, y, h = 110, o = {}) => (o.gap ? '' : cap(`M${x0},${y} V${y - h + 14} H${x1} V${y}Z`, TAN)) + T.wattle(x0, x1, y, h, o);
   const na = doll('나', { hair: 'shag', hat: 'towel', c: L, c2: PALE, patch: 1, roll: 1 });
   const js = doll('점순', { fem: 1, c: PALE, c2: MID, apron: 1, w: 23, ch: 24 });
   const eom = doll('점순 어머니', { fem: 1, hair: 'jjok', c: L, c2: MID, old: 1, hat: 'scarf' });
-  const big = (x, y, s, o = {}, f = 1) => rooster(x, y, s, { c: K, big: 1, ...o }, f);
-  const our = (x, y, s, o = {}, f = 1) => rooster(x, y, s, { c: PALE, ...o }, f);
+  const big = (x, y, s, o = {}, f = 1) => rooster(x, y, s, { c: K, big: 1, ...o }, f).replace('M-14,-24 L-60,-6 M-4,-22 L-52,8', 'M-14,-46 L-60,-20 M4,-42 L-44,-8'); // 쓰러진 닭 다리를 몸에 붙임
+  const our = (x, y, s, o = {}, f = 1) => rooster(x, y, s, { c: PALE, ...o }, f).replace('M-14,-24 L-60,-6 M-4,-22 L-52,8', 'M-14,-46 L-60,-20 M4,-42 L-44,-8');
   const sky = (y = 400, o = 0.35) => ridge(y, MID, o) + ridge(y + 60, TAN, 0.55, 90);
   const land = (y = 560, c = TAN) => box(`M-40,${y} C260,${y - 26} 760,${y + 18} 1240,${y - 14} V900 H-40Z`, c, 5);
   const dust = (x, y, s = 1) => G(x, y, line('M-60,0 q-16,-22 8,-26 M-20,-6 q0,-26 24,-22 M44,0 q20,-14 4,-30', 5, MID), s);
@@ -39,19 +41,19 @@ export default (k) => {
     // 10 다시 고추장을 들이댐
     SC([36], [], 'day', [0.5, 0.35], () => cam(1.2, 600, 430, `${rect(-40, -20, 1280, 580, PALE, 4)}${land(560)}${T.jars(260, 600, 1.4)}${na(620, 650, 1.5, { pose: 'squat', mood: 'worry', arm: [80, 40], arm2: [66, 20] })}${our(860, 646, 0.95, { pose: 'back', hd: -24, shut: 1 })}${dish(740, 640, 0.75)}`)),
     // 11 물부리로 고추장물을
-    SC([41], [8], 'day', [0.5, 0.4], () => `${shade('M-40,-20 H1240 V715 H-40Z', 0.1, 0.35, MID)}${land(610)}${G(470, 610, our(0, 0, 2.2, { pose: 'limp', hd: -50, shut: 1 }), 1, 1, -4)}${line('M700,372 L790,300', 20)}${line('M700,372 L790,300', 10, L)}${G(860, 220, `${box('M-70,-26 H60 L46,30 H-50Z', L, 5)}${oval(-4, -26, 65, 13, RED, 4)}`, 1, 1, -24)}${box('M792,262 q-10,18 0,26 q12,-4 6,-24Z', RED, 2.6)}${pinch(920, 210, 0.9, L, -14)}`),
+    SC([41], [8], 'day', [0.5, 0.4], () => `${shade('M-40,-20 H1240 V715 H-40Z', 0.1, 0.35, MID)}${land(610)}${box('M230,650 C300,560 420,600 560,596 C660,600 700,620 720,660Z', PALE, 5)}${our(470, 660, 2.2, { pose: 'lie', hd: -62, shut: 1 })}${line('M582,348 L794,298', 20)}${line('M582,348 L794,298', 10, L)}${G(860, 220, `${box('M-70,-26 H60 L46,30 H-50Z', L, 5)}${oval(-4, -26, 65, 13, RED, 4)}`, 1, 1, -24)}${box('M792,262 q-10,18 0,26 q12,-4 6,-24Z', RED, 2.6)}${pinch(920, 210, 0.9, L, -14)}`),
     // 12 늘어진 닭, 홰에 감춤
     SC([45], [9], 'dusk', [0.35, 0.4], () => cam(1.2, 600, 420, `${gloom(0.2)}${T.coop(840, 620, 1.7, our(0, -6, 0.62, { pose: 'limp', shut: 1 }))}${land(600, MID)}${na(430, 650, 1.5, { pose: 'squat', mood: 'worry', look: [-1, -0.4], arm: [72, 26], arm2: [66, 16], hd: -6 })}`)),
     // 13 집에서 꺼내 갔을 점순이, 다시 가둠
     SC([49], [10], 'day', [0.5, 0.35], () => cam(1.15, 560, 400, `${sky(330)}${choga(230, 480, 0.95)}${land(560)}${T.coop(300, 640, 1.05)}${sil(MID, js(560, 630, 1.25, { pose: 'walk', arm: [42, 44], arm2: [48, 36], look: [1, 0] }) + our(606, 470, 0.56, { pose: 'limp', hd: -60 }))}${na(930, 650, 1.4, { back: jigeB(''), mood: 'worry', view: 'q', arm: [30, 56], hold: stick(150, 60) }, -1)}`)),
     // 14 삭정이를 따며 벼름
-    SC([53], [], 'day', [0.55, 0.3], () => `${ridge(400, MID, 0.4)}${bank(-40, 520, 1240, 600)}${k.pine(300, 560, 2.7)}${jige(900, 610, 1.15, load, 4)}${na(600, 612, 1.35, { mood: 'angry', arm: [-10, -66], arm2: [-34, -58], hd: -8 }, -1)}${line('M516,214 l-40,-20', 8)}`),
+    SC([53], [], 'day', [0.55, 0.3], () => `${ridge(400, MID, 0.4)}${bank(-40, 520, 1240, 600)}${k.pine(300, 560, 2.7)}${jige(900, 610, 1.15, load, 4)}${na(640, 616, 1.35, { mood: 'angry', arm: [74, -34], arm2: [66, -10], hd: -6 }, -1)}${line('M540,262 L500,212 M530,250 l4,-30', 8)}`),
     // 15 호드기 소리와 노란 동백꽃
     SC([56], [11], 'day', [0.55, 0.35], () => `${slope()}${rockT(560, 590, 1.6)}${rockT(860, 620, 1.3, K, -1)}${js(700, 600, 1.35, { pose: 'hug', mood: 'shut', mouth: 'none', arm: [26, -30], arm2: [32, -26], look: [1, 0], hip: [-16, -30], front: '', hold2: '' })}${G(738, 418, T.whistle, 1.2, 1, 6)}${line('M806,390 q14,-14 28,0 t28,0 M812,424 q14,-12 28,0', 5)}${bloom(430, 1010, 660, 44, 60, 17)}${bloom(-20, 1220, 700, 26, 40, 18)}${sil(K, na(140, 690, 1.05, { view: 'back', back: jigeB('') }))}`),
     // 16 그 앞의 닭쌈
     SC([59], [12], 'day', [0.5, 0.35], () => `${ridge(330, MID, 0.35)}${bank(-40, 420, 1240, 560, MID)}${rockT(960, 570, 1.9, TAN, -1)}${js(960, 474, 0.9, { pose: 'hug', mood: 'shut', mouth: 'none', arm: [26, -30], arm2: [32, -26] }, -1)}${G(934, 352, T.whistle, 0.85, -1, 0)}${bloom(700, 1230, 590, 26, 70, 15)}${our(330, 650, 1.35, { pose: 'back', wing: 1, shut: 1 })}${big(640, 656, 1.8, { pose: 'peck', hd: -26 }, -1)}${dust(480, 660, 1.6)}${feather(430, 380, 30, PALE)}${feather(520, 330, -40, PALE)}`),
     // 17 지게를 내동댕이치고 달려듦
-    SC([62], [13], 'day', [0.6, 0.35], () => `${ridge(300, MID, 0.4)}${bank(-40, 260, 1240, 620)}${ginger(1020, 566, 1.2)}${jige(200, 440, 1.2, load, -58)}${na(560, 560, 1.5, { pose: 'run', mood: 'shout', tear: 1, arm: [64, -30], arm2: [30, -40], hold: G(0, 0, stick(170, 30), 1, 1, 50) })}${bloom(860, 1230, 700, 24, 70, 17)}${dust(390, 540, 1.2)}`),
+    SC([62], [13], 'day', [0.6, 0.35], () => `${ridge(300, MID, 0.4)}${bank(-40, 260, 1240, 620)}${ginger(1020, 566, 1.2)}${jige(200, 440, 1.2, load, -58)}${na(560, 560, 1.5, { pose: 'run', mood: 'shout', mouth: 'wail', tear: 1, arm: [70, -14], arm2: [30, -40], hold: G(0, 0, stick(170, 30), 1, 1, 50) })}${bloom(860, 1230, 700, 24, 70, 17)}${dust(390, 540, 1.2)}`),
     // 18 눈 하나 깜짝 않고 호드기만
     SC([65], [], 'day', [0.5, 0.35], () => `${aura(600, 280, 420, 0.5)}${G(80, 660, spray(0, 0, 1.7, -30))}${G(1130, 640, spray(0, 0, 1.7, 30, -1))}${bust(js, 600, 470, 4.1, { mood: 'calm', mouth: 'none', look: [0.5, 0], arm: [29, -30], arm2: [36, -31] })}${G(650, 366, T.whistle, 3, 1, 4)}${line('M830,330 q18,-18 36,0 t36,0 M836,372 q18,-16 36,0', 6)}${bloom(-20, 1220, 700, 40, 60, 24)}`),
     // 19 단매에 엎어진 닭
@@ -75,6 +77,6 @@ export default (k) => {
     // 28 요 아래서 부르는 소리
     SC([111], [24], 'day', [0.4, 0.3], () => `${ridge(260, MID, 0.35)}${bank(-40, 200, 1240, 610)}${choga(1010, 610, 0.85, { roofC: MID })}${eom(770, 640, 1.05, { mood: 'shout', arm: [16, -28], arm2: [-20, 60], hd: -10 }, -1)}${bloom(-10, 420, 420, 40, 130, 20)}${line('M690,330 q-26,-16 -50,-6 M684,352 q-36,-6 -58,12', 5)}`),
     // 29 산 아래로, 산 위로
-    SC([117], [25], 'day', [0.5, 0.3], () => `${ridge(240, MID, 0.3)}${box('M-40,200 L560,360 L1240,660 V900 H-40Z'.replace('M-40,200 L560,360 L1240,660', 'M-40,660 C200,560 380,250 620,230 C860,250 1000,560 1240,640'), TAN, 5)}${rockT(520, 360, 0.95, MID)}${G(402, 392, na(0, 0, 0.95, { pose: 'stoop', lean: 66, hip: [-20, -76], arm: [40, 52], arm2: [54, 30], mood: 'worry', feet: [[-50, 0, 30], [-14, 0]] }), 1, 1, -46)}${G(850, 420, js(0, 0, 0.95, { hip: [-16, -46], lean: 62, feet: [[-60, 0, 40], [-40, 0, 40]], arm: [36, 56], arm2: [50, 40], mood: 'worry' }), 1, 1, 44)}${bloom(640, 860, 420, 26, 150, 16)}${bloom(900, 1160, 660, 20, 90, 16)}${bloom(60, 330, 690, 20, 60, 17)}${choga(1130, 676, 0.4)}`),
+    SC([117], [25], 'day', [0.5, 0.3], () => `${ridge(240, MID, 0.3)}${box('M-40,200 L560,360 L1240,660 V900 H-40Z'.replace('M-40,200 L560,360 L1240,660', 'M-40,660 C200,560 380,250 620,230 C860,250 1000,560 1240,640'), TAN, 5)}${rockT(520, 360, 0.95, MID)}${na(300, 470, 1.1, { pose: 'kneel', lean: 52, hd: -30, arm: [30, 60], arm2: [54, 36], mood: 'worry', tilt: -38 })}${js(900, 470, 1.1, { pose: 'kneel', lean: 52, hd: -30, arm: [30, 56], arm2: [50, 40], mood: 'worry', tilt: 34 })}${bloom(640, 860, 420, 26, 150, 16)}${bloom(900, 1160, 660, 20, 90, 16)}${bloom(60, 330, 690, 20, 60, 17)}${choga(1130, 676, 0.4)}`),
   ];
 };
