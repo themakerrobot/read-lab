@@ -95,4 +95,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'sb-peterpan-1', 'sb-peterpan-2', 'sb-peterpan-3', 'sb-peterpan-4', 'sc-garden-1', 'sc-garden-2', 'sc-garden-3', 'sc-garden-4', 'sr-oz-1', 'sr-oz-2', 'sr-oz-3', 'sr-oz-4', 'sr-oz-5', 'sb-jungle-1', 'sb-jungle-2', 'sb-jungle-3',
   'sb-heidi-1', 'sb-heidi-2', 'sb-heidi-3', 'sb-gulliver-1', 'sb-gulliver-2', 'sb-gulliver-3', 'sc-daddy-1', 'sc-daddy-2', 'sc-daddy-3',
   'sc-tom-1', 'sc-tom-2', 'sc-tom-3', 'sc-tom-4', 'sc-treasure-1', 'sc-treasure-2', 'sc-treasure-3', 'sc-treasure-4',
+  'sc-willows-1', 'sc-willows-2', 'sc-willows-3', 'sd-princess-1', 'sd-princess-2', 'sd-princess-3', 'sd-princess-4', 'sd-princess-5',
 ]);
