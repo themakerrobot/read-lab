@@ -263,7 +263,7 @@ export default {
       ['해설', 'Clap, clap, jump! Jungwoo fell over an umbrella.'],
       ['마리아', 'Try halo-halo, too. It means mix, mix.'],
       ['마리아', 'Mix ice, beans, fruit, and milk. It is yummy!'],
-      ['정우', 'Dear Maria, Mabuhay! We have snow in my town.'],
+      ['정우', 'Dear Maria, Mabuhay! It snows here in winter.'],
       ['해설', 'One letter made a bridge between two friends.'],
     ],
   },
