@@ -28,7 +28,7 @@ export default (k) => {
       const r = `M${s} Q${m[0].toFixed(1)},${m[1].toFixed(1)} ${e}`;
       return `${it ? G(e[0], e[1], it) : ''}${line(r, 21, c === K ? L : K)}${line(r, c === K ? 17 : 15, c)}${fist(e[0], e[1], 9.5)}`;
     };
-    const dn = sit || kneel ? 42 : 0, W = (x) => +(x * w).toFixed(1);
+    const dn = sit || kneel ? 42 : 0, W = (x) => +(x * w).toFixed(1), sy = h < 0.85 ? Math.round(-140 + (0.85 - h) * 90) : -140; // sy: 어깨 높이. 작은 아이는 팔이 입을 덮지 않게 낮춤
     const shoe = (x, y = 0) => P(`M${x - 9},${y - 12} H${x + 8} C${x + 18},${y - 10} ${x + 24},${y - 6} ${x + 22},${y} H${x - 10}Z`, ed(K));
     const leg = (x, r) => { const d = P(`M${x - 8},-48 H${x + 8} L${x + 7},-8 H${x - 7}Z`, ink(hose, 2.8)) + P(`M${x - 13},-76 H${x + 13} L${x + 11},-34 H${x - 11}Z`, ed(c2)) + shoe(x); return walk ? A(d, { o: [x * 0.3, -70], r }) : d; };
     const under = skirt
@@ -39,7 +39,7 @@ export default (k) => {
           : leg(-14, [-16, 14]) + leg(14, [14, -16]);
     const top = skirt ? P(`M${W(-20)},-150 C${W(-28)},-130 ${W(-22)},-110 ${W(-18)},-96 H${W(20)} C${W(24)},-110 ${W(30)},-130 ${W(22)},-150 C10,-157 -8,-157 ${W(-20)},-150Z`, ed(c))
       : P(`M${W(-22)},-150 C${W(-32)},-126 ${W(-34)},-96 ${W(-42)},${dn ? -78 : -52} H${W(44)} C${W(36)},-96 ${W(34)},-126 ${W(24)},-150 C10,-157 -8,-157 ${W(-22)},-150Z`, ed(c)) + line(`M2,-146 V${dn ? -82 : -56}`, 2.6, sm(c)) + [-134, -116, -98].map((y) => dot(9, y, 2.8, sm(c))).join('');
-    return `<g transform="scale(1,${h})">${under}${low}<g transform="translate(0,${dn}) rotate(${lean},0,-98)">${limbO([W(-17), -140], arm2, 0, hold2)}${top}${deco}<g transform="translate(-2,-187) scale(${big},${+(big / h).toFixed(3)}) rotate(${hd - lean * 0.5})">${k.head({ view: 'front', hair: 'none', ...f }, { back, front, hat })}</g>${ruff}${limbO([W(18), -140], arm, 0, hold)}</g></g>`;
+    return `<g transform="scale(1,${h})">${under}${low}<g transform="translate(0,${dn}) rotate(${lean},0,-98)">${limbO([W(-17), sy], arm2, 0, hold2)}${top}${deco}<g transform="translate(-2,-187) scale(${big},${+(big / h).toFixed(3)}) rotate(${hd - lean * 0.5})">${k.head({ view: 'front', hair: 'none', ...f }, { back, front, hat })}</g>${ruff}${limbO([W(18), sy], arm, 0, hold)}</g></g>`;
   };
   const star = (x, y, s = 1, c = L, sw = 2.4) => G(x, y, P('M0,-10 L3,-3 L10,-2 L4.500,3 L6,10 L0,6 L-6,10 L-4.500,3 L-10,-2 L-3,-3Z', ink(c, sw)), s);
   const st = stage(k), nt = nature(k), lk = look(k);

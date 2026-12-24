@@ -24,7 +24,7 @@ export default (k) => {
       const r = `M${s} Q${m[0].toFixed(1)},${m[1].toFixed(1)} ${e}`;
       return `${it ? G(e[0], e[1], it) : ''}${line(r, 21, c === K ? L : K)}${line(r, c === K ? 17 : 15, c)}${fist(e[0], e[1], 9.5)}`;
     };
-    const dn = sit || kneel ? 42 : 0, W = (x) => +(x * w).toFixed(1);
+    const dn = sit || kneel ? 42 : 0, W = (x) => +(x * w).toFixed(1), sy = h < 0.85 ? Math.round(-140 + (0.85 - h) * 90) : -140; // sy: 어깨 높이. 작은 아이는 팔이 입을 덮지 않게 낮춤
     const shoe = (x, y = 0) => P(`M${x - 9},${y - 12} H${x + 8} C${x + 18},${y - 10} ${x + 24},${y - 6} ${x + 22},${y} H${x - 10}Z`, ed(K));
     const leg = (x, r) => { const d = P(`M${x - 8},-48 H${x + 8} L${x + 7},-8 H${x - 7}Z`, ink(hose, 2.8)) + P(`M${x - 13},-76 H${x + 13} L${x + 11},-34 H${x - 11}Z`, ed(c2)) + shoe(x); return walk ? A(d, { o: [x * 0.3, -70], r }) : d; };
     const under = skirt
@@ -35,7 +35,7 @@ export default (k) => {
           : leg(-14, [-16, 14]) + leg(14, [14, -16]);
     const top = skirt ? P(`M${W(-20)},-150 C${W(-28)},-130 ${W(-22)},-110 ${W(-18)},-96 H${W(20)} C${W(24)},-110 ${W(30)},-130 ${W(22)},-150 C10,-157 -8,-157 ${W(-20)},-150Z`, ed(c))
       : P(`M${W(-22)},-150 C${W(-32)},-126 ${W(-34)},-96 ${W(-42)},${dn ? -78 : -52} H${W(44)} C${W(36)},-96 ${W(34)},-126 ${W(24)},-150 C10,-157 -8,-157 ${W(-22)},-150Z`, ed(c)) + line(`M2,-146 V${dn ? -82 : -56}`, 2.6, sm(c)) + [-134, -116, -98].map((y) => dot(9, y, 2.8, sm(c))).join('');
-    return `<g transform="scale(1,${h})">${under}${low}<g transform="translate(0,${dn}) rotate(${lean},0,-98)">${limbO([W(-17), -140], arm2, 0, hold2)}${top}${deco}<g transform="translate(-2,-187) scale(${big},${+(big / h).toFixed(3)}) rotate(${hd - lean * 0.5})">${k.head({ view: 'front', hair: 'none', ...f }, { back, front, hat })}</g>${ruff}${limbO([W(18), -140], arm, 0, hold)}</g></g>`;
+    return `<g transform="scale(1,${h})">${under}${low}<g transform="translate(0,${dn}) rotate(${lean},0,-98)">${limbO([W(-17), sy], arm2, 0, hold2)}${top}${deco}<g transform="translate(-2,-187) scale(${big},${+(big / h).toFixed(3)}) rotate(${hd - lean * 0.5})">${k.head({ view: 'front', hair: 'none', ...f }, { back, front, hat })}</g>${ruff}${limbO([W(18), sy], arm, 0, hold)}</g></g>`;
   };
   const star = (x, y, s = 1, c = L, sw = 2.4) => G(x, y, P('M0,-10 L3,-3 L10,-2 L4.500,3 L6,10 L0,6 L-6,10 L-4.500,3 L-10,-2 L-3,-3Z', ink(c, sw)), s);
   const st = stage(k), SAND = '#e3c48c', SH = '#c39f68', GRAY = '#8d7354';
@@ -110,7 +110,7 @@ export default (k) => {
       : `${forest([[90, 56], [380, 34], [860, 46], [1130, 40]])}${spotsOf(12, 150, 1080, 160, 480, L, 0.8)}${G(620, 640, leo({ walk: true, mood: 'wow', mouth: 'sad' }), 0.95)}` },
     // 히힝, 우리가 이겼다
     { ko: [17, 18, 19], en: [14, 14, 15], sky: 'dusk', light: [0.5, 0.4], draw: () => { const s = at.step; return s === 0 ? `${forest([[90, 40], [1140, 46]])}${G(330, 670, leo({ mood: 'wow', mouth: 'open' }), 1.45)}${G(860, 670, zeb({ on: true, mood: 'happy', mouth: 'open', hd: -10 }), 1.6, -1)}${[590, 990, 1060].map((x) => trunk(x, 13)).join('')}${line('M560,190 l-20,-34 M600,170 l4,-40', 8, L)}`
-      : s === 1 ? `${forest([[40, 40]])}${G(330, 780, zeb({ on: true, mood: 'happy', mouth: 'open' }), 2.2)}${G(960, 680, leo({ mood: 'sad', mouth: 'sad' }), 1.25, -1)}${G(1110, 640, gir({ on: true, mood: 'happy' }), 0.8, -1)}${N('얼룩말', 590, 90)}`
+      : s === 1 ? `${forest([[40, 40]])}${G(330, 780, zeb({ on: true, mood: 'happy', mouth: 'open' }), 2.2)}${G(1100, 600, gir({ on: true, mood: 'happy' }), 0.8, -1)}${G(930, 690, leo({ mood: 'sad', mouth: 'sad' }), 1.15, -1)}${N('얼룩말', 590, 90)}`
         : `${forest([[1140, 50]])}${light(540, 350, 300)}${G(410, 840, leo({ mood: 'sad', mouth: 'open', hd: 4 }), 2.5)}${N('표범', 650, 130)}`; } },
     // 톡, 톡, 톡! 다섯 손가락
     { ko: [20, 21, 22], en: [16, 17, 18], sky: 'dusk', light: [0.5, 0.4], draw: () => { const s = at.step; return s === 0 ? `${light(600, 330, 340)}${P('M250,560 C250,480 950,480 950,560 C940,650 260,650 250,560Z', ink(MID, 8))}<ellipse cx="600" cy="546" rx="320" ry="46" fill="${K}" stroke="${L}" stroke-width="4"/>${A(G(600, 330, paw, 1.45), { t: [[0, -30], [0, 0]] })}${line('M330,520 q30,-14 60,0 M820,520 q30,-14 60,0', 5, L)}`
@@ -120,7 +120,7 @@ export default (k) => {
     { ko: [23, 24], en: [19, 19], sky: 'dusk', light: [0.5, 0.4], draw: () => at.step ? `${forest([[50, 40], [1160, 46]])}${light(560, 330, 330)}${G(390, 760, leo({ spots: true, mood: 'happy', mouth: 'open', hd: -6 }), 2.2)}${N('표범', 600, 110)}`
       : `${forest([[120, 50], [1080, 60]])}<g opacity=".55">${G(560, 610, leo({ spots: true, crouch: true, mood: 'sly' }), 1.5)}</g>${spotsOf(26, 260, 960, 330, 610, K, 0.45)}${blades(200, 980, 700, 130, MID)}${dot(676, 377, 16, L)}${dot(752, 377, 16, L)}${dot(681, 380, 8, K)}${dot(757, 380, 8, K)}` },
     // 다 같이 숨바꼭질
-    { ko: [25, 26, 27], en: [20, 21, 22], sky: 'dawn', light: [0.5, 0.35], draw: () => { const s = at.step; return s === 0 ? `${forest([[40, 36], [1170, 40]])}${G(290, 720, gir({ on: true, mood: 'happy', mouth: 'open', hd: 8 }), 1.35)}${G(960, 680, leo({ spots: true, mood: 'happy' }), 1.3, -1)}${G(620, 670, zeb({ on: true, mood: 'happy' }), 1)}${N('기린', 430, 40)}`
+    { ko: [25, 26, 27], en: [20, 21, 22], sky: 'dawn', light: [0.5, 0.35], draw: () => { const s = at.step; return s === 0 ? `${forest([[40, 36], [1170, 40]])}${G(290, 720, gir({ on: true, mood: 'happy', mouth: 'open', hd: 8 }), 1.35)}${G(990, 680, leo({ spots: true, mood: 'happy' }), 1.15, -1)}${G(610, 670, zeb({ on: true, mood: 'happy' }), 0.95)}${N('기린', 430, 40)}`
       : s === 1 ? `${sun(180, 130)}${plain(600)}${G(420, 660, leo({ spots: true, mood: 'dot' }), 1.75)}${dot(960, 250, 170, SAND, `stroke="${K}" stroke-width="8"`)}${ros(960, 250, 8)}${line('M610,400 L800,300', 6, K, 'stroke-dasharray="3 15"')}`
         : `${forest([[330, 60], [900, 56]])}${G(610, 680, bab({ mood: 'shut', arm: [16, -166], arm2: [-10, -166] }), 1.15)}${G(180, 690, leo({ spots: true, crouch: true, mood: 'happy' }), 0.95, -1)}${G(1060, 660, gir({ on: true, mood: 'happy' }), 0.98, -1)}${G(760, 610, zeb({ on: true, mood: 'happy' }), 0.8)}${trunk(900, 34)}`; } },
   ];

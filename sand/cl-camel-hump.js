@@ -24,7 +24,7 @@ export default (k) => {
       const r = `M${s} Q${m[0].toFixed(1)},${m[1].toFixed(1)} ${e}`;
       return `${it ? G(e[0], e[1], it) : ''}${line(r, 21, c === K ? L : K)}${line(r, c === K ? 17 : 15, c)}${fist(e[0], e[1], 9.5)}`;
     };
-    const dn = sit || kneel ? 42 : 0, W = (x) => +(x * w).toFixed(1);
+    const dn = sit || kneel ? 42 : 0, W = (x) => +(x * w).toFixed(1), sy = h < 0.85 ? Math.round(-140 + (0.85 - h) * 90) : -140; // sy: 어깨 높이. 작은 아이는 팔이 입을 덮지 않게 낮춤
     const shoe = (x, y = 0) => P(`M${x - 9},${y - 12} H${x + 8} C${x + 18},${y - 10} ${x + 24},${y - 6} ${x + 22},${y} H${x - 10}Z`, ed(K));
     const leg = (x, r) => { const d = P(`M${x - 8},-48 H${x + 8} L${x + 7},-8 H${x - 7}Z`, ink(hose, 2.8)) + P(`M${x - 13},-76 H${x + 13} L${x + 11},-34 H${x - 11}Z`, ed(c2)) + shoe(x); return walk ? A(d, { o: [x * 0.3, -70], r }) : d; };
     const under = skirt
@@ -35,7 +35,7 @@ export default (k) => {
           : leg(-14, [-16, 14]) + leg(14, [14, -16]);
     const top = skirt ? P(`M${W(-20)},-150 C${W(-28)},-130 ${W(-22)},-110 ${W(-18)},-96 H${W(20)} C${W(24)},-110 ${W(30)},-130 ${W(22)},-150 C10,-157 -8,-157 ${W(-20)},-150Z`, ed(c))
       : P(`M${W(-22)},-150 C${W(-32)},-126 ${W(-34)},-96 ${W(-42)},${dn ? -78 : -52} H${W(44)} C${W(36)},-96 ${W(34)},-126 ${W(24)},-150 C10,-157 -8,-157 ${W(-22)},-150Z`, ed(c)) + line(`M2,-146 V${dn ? -82 : -56}`, 2.6, sm(c)) + [-134, -116, -98].map((y) => dot(9, y, 2.8, sm(c))).join('');
-    return `<g transform="scale(1,${h})">${under}${low}<g transform="translate(0,${dn}) rotate(${lean},0,-98)">${limbO([W(-17), -140], arm2, 0, hold2)}${top}${deco}<g transform="translate(-2,-187) scale(${big},${+(big / h).toFixed(3)}) rotate(${hd - lean * 0.5})">${k.head({ view: 'front', hair: 'none', ...f }, { back, front, hat })}</g>${ruff}${limbO([W(18), -140], arm, 0, hold)}</g></g>`;
+    return `<g transform="scale(1,${h})">${under}${low}<g transform="translate(0,${dn}) rotate(${lean},0,-98)">${limbO([W(-17), sy], arm2, 0, hold2)}${top}${deco}<g transform="translate(-2,-187) scale(${big},${+(big / h).toFixed(3)}) rotate(${hd - lean * 0.5})">${k.head({ view: 'front', hair: 'none', ...f }, { back, front, hat })}</g>${ruff}${limbO([W(18), sy], arm, 0, hold)}</g></g>`;
   };
   const star = (x, y, s = 1, c = L, sw = 2.4) => G(x, y, P('M0,-10 L3,-3 L10,-2 L4.500,3 L6,10 L0,6 L-6,10 L-4.500,3 L-10,-2 L-3,-3Z', ink(c, sw)), s);
   const st = stage(k), SAND = '#e0bf85', GRAY = '#a89070';
@@ -77,12 +77,12 @@ export default (k) => {
   const swirl = (x, y, s = 1, f = 1) => G(x, y, line('M-160,30 C-60,60 80,50 100,0 C110,-40 50,-60 30,-24 C20,0 50,14 66,-2 M-200,60 C-90,90 60,90 170,50 M-140,0 C-100,14 -60,16 -30,10', 7), s, f);
   return [
     // 사람을 돕는 동물들
-    { ko: [0], en: [0], sky: 'day', light: [0.5, 0.3], draw: () => `${sun(180, 120)}${dunes(520)}${P('M-40,610 H1240 V715 H-40Z', ink(MID, 4))}${line('M-40,640 H1240 M-40,668 H1240', 4)}${G(110, 540, st.treePalm({}), 0.9)}${G(330, 600, horse({ walk: true, mood: 'dot', load: bales(0.7), saddle: false }), 1.05)}${G(560, 636, dog({ walk: true, stick: true }), 0.95)}${G(980, 620, ox({ walk: true }), 1.05)}${G(730, 640, man({ walk: true, mood: 'smile', arm: [60, -100], arm2: [40, -90] }), 1.1)}` },
+    { ko: [0], en: [0], sky: 'day', light: [0.5, 0.3], draw: () => `${sun(180, 120)}${dunes(520)}${P('M-40,610 H1240 V715 H-40Z', ink(MID, 4))}${line('M-40,640 H1240 M-40,668 H1240', 4)}${G(110, 540, st.treePalm({}), 0.9)}${G(320, 600, horse({ walk: true, mood: 'dot', load: bales(0.7), saddle: false }), 0.98)}${G(530, 636, dog({ walk: true, stick: true }), 0.95)}${G(910, 620, ox({ walk: true }), 0.98)}${G(690, 640, man({ walk: true, mood: 'smile', arm: [60, -100], arm2: [40, -90] }), 1.1)}` },
     // 사막 한가운데의 게으름뱅이
     { ko: [1, 2], en: [1, 2], sky: 'day', light: [0.55, 0.35], draw: () => at.step ? `${dunes(590)}${G(520, 640, camel({ lie: true, mouth: 'chew', hd: -6 }), 2.1)}${thorn(1010, 640, 1.8)}${thorn(130, 650, 1.2)}${G(790, 330, line('M0,0 L70,-14 M20,-4 l10,-16 M36,-6 l14,10 M52,-10 l8,-16', 6))}`
       : `${sun(930, 130, RED)}${dunes(470)}${P('M-40,560 C300,500 700,620 1240,540 V715 H-40Z', ink(TAN, 4))}${G(660, 470, camel({ lie: true }), 0.55)}${G(560, 470, st.treePalm({}), 0.55)}${thorn(780, 480, 0.6)}${thorn(300, 640, 0.9)}` },
     // 안장 얹은 말
-    { ko: [3, 4, 5], en: [3, 3, 4], sky: 'dawn', light: [0.5, 0.35], draw: () => { const s = at.step; return s === 0 ? `${sun(620, 330, L)}${dunes(540)}${G(300, 600, A(horse({ walk: true, mood: 'happy' }), { t: [[0, 0], [10, -14]] }), 1.35)}${G(960, 640, camel({ lie: true }), 1.1, -1)}${[[90, 630, 22], [50, 610, 14]].map(([x, y, r]) => dot(x, y, r, L, `stroke="${K}" stroke-width="3"`)).join('')}`
+    { ko: [3, 4, 5], en: [3, 3, 4], sky: 'dawn', light: [0.5, 0.35], draw: () => { const s = at.step; return s === 0 ? `${sun(860, 170, L)}${dunes(540)}${G(300, 600, A(horse({ walk: true, mood: 'happy' }), { t: [[0, 0], [10, -14]] }), 1.35)}${G(960, 640, camel({ lie: true }), 1.1, -1)}${[[90, 630, 22], [50, 610, 14]].map(([x, y, r]) => dot(x, y, r, L, `stroke="${K}" stroke-width="3"`)).join('')}`
       : s === 1 ? `${dunes(600)}${G(250, 800, horse({ mood: 'dot', mouth: 'open', hd: -6 }), 2.3)}${G(1010, 700, camel({ lie: true }), 1.35, -1)}${N('말', 520, 60)}${N('낙타', 800, 230)}`
         : `${light(480, 330)}${G(420, 340, `<g transform="rotate(-12)">${camelHead({ mood: 'shut', mouth: 'open' })}</g>`, 3.4)}${P('M250,690 C260,560 300,520 340,480 L560,640 L560,715 H250Z', ink(SAND, 6))}${puff(840, 340, 1.5)}${N('낙타', 440, 60)}`; } },
     // 막대기를 문 개
@@ -95,7 +95,7 @@ export default (k) => {
         : `${dunes(600)}${G(430, 700, camel({ lie: true, mood: 'lazy', mouth: 'open', hd: -26 }), 2.2)}${puff(950, 170, 1.3)}${G(1090, 690, ox({ mood: 'sad', mouth: 'sad' }), 0.8, -1)}${N('낙타', 760, 40)}`; } },
     // 셋이 더 일해야 한다니
     { ko: [12, 13], en: [9, 10], sky: 'dusk', light: [0.4, 0.4], draw: () => at.step ? `${dunes(610)}${G(420, 760, ox({ mood: 'sad', mouth: 'open', load: bales(1.1) }), 2.1)}${st.thought(G(985, 330, camel({ lie: true, mood: 'shut' }), 0.8), { x: 990, y: 250, r: 165, from: [810, 330] })}${N('소', 650, 180)}`
-      : `${dot(1040, 420, 70, RED, `stroke="${K}" stroke-width="5"`)}${dunes(540)}${G(170, 630, man({ mood: 'sad', mouth: 'talk', arm: [84, -160], arm2: [-40, -100] }), 1.75)}${G(520, 640, dog({ mood: 'sad', mouth: 'sad' }), 1, -1)}${G(760, 620, horse({ mood: 'sad', mouth: 'sad', hd: 8 }), 1.1, -1)}${G(1050, 650, ox({ mood: 'sad', mouth: 'sad', hd: 6 }), 1.1, -1)}` },
+      : `${dot(1100, 400, 60, RED, `stroke="${K}" stroke-width="5"`)}${dunes(540)}${G(170, 630, man({ mood: 'sad', mouth: 'talk', arm: [84, -160], arm2: [-40, -100] }), 1.75)}${G(470, 640, dog({ mood: 'sad', mouth: 'sad' }), 0.95, -1)}${G(700, 620, horse({ mood: 'sad', mouth: 'sad', hd: 8 }), 1.05, -1)}${G(990, 650, ox({ mood: 'sad', mouth: 'sad', hd: 6 }), 1, -1)}` },
     // 모래바람을 타고 온 정령
     { ko: [14, 15], en: [11, 12], sky: 'dusk', light: [0.5, 0.35], draw: () => at.step ? `${dunes(600)}${G(280, 680, horse({ mood: 'sad', mouth: 'open', hd: -8 }), 1.75)}${G(870, 620, spirit({ mood: 'wow' }), 1.45, -1)}${N('말', 500, 130)}${N('정령', 870, 40)}`
       : `${swirl(300, 180, 1.4)}${swirl(960, 380, 1.3, -1)}${swirl(260, 480, 1)}${dunes(590)}${A(G(620, 610, spirit({ mood: 'happy' }), 1.6, 1, -8), { t: [[-10, 8], [14, -14]] })}${Array.from({ length: 26 }, (_, i) => dot((i * 173) % 1200, 60 + (i * 97) % 500, 4 + (i % 3) * 2, MID)).join('')}` },
@@ -111,7 +111,7 @@ export default (k) => {
       : s === 1 ? `${dunes(600)}${G(330, 660, camel({ hump: 1, mood: 'wow', mouth: 'sad', hd: -6 }), 1.4)}${G(1000, 640, spirit({ mood: 'happy', mouth: 'open', arm: [120, -210] }), 1.45, -1)}${N('정령', 960, 40)}${N('낙타', 640, 180)}`
         : `${dunes(600)}${G(300, 640, spirit({ mood: 'dot', mouth: 'open', arm: [110, -230] }), 1.45)}${[620, 800, 980].map((x) => sun(x, 130)).join('')}${line('M676,130 H740 M856,130 H920', 6, K, 'stroke-dasharray="3 14"')}${G(860, 670, camel({ hump: 1, mood: 'sad', mouth: 'sad', hd: 8 }), 1.1, -1)}${N('정령', 310, 60)}`; } },
     // 이제 같이 일할게요
-    { ko: [24], en: [19], sky: 'dawn', light: [0.5, 0.35], draw: () => `${dunes(620)}${G(890, 600, horse({ mood: 'happy' }), 0.95, -1)}${G(1080, 640, ox({ mood: 'happy' }), 0.85, -1)}${G(330, 800, camel({ hump: 1, mood: 'sad', mouth: 'smile', hd: 12 }), 2.05)}${G(830, 660, dog({ mood: 'happy', mouth: 'open' }), 0.95, -1)}${N('낙타', 590, 100)}` },
+    { ko: [24], en: [19], sky: 'dawn', light: [0.5, 0.35], draw: () => `${dunes(620)}${G(890, 600, horse({ mood: 'happy' }), 0.95, -1)}${G(1060, 640, ox({ mood: 'happy' }), 0.78, -1)}${G(330, 800, camel({ hump: 1, mood: 'sad', mouth: 'smile', hd: 12 }), 2.05)}${G(830, 660, dog({ mood: 'happy', mouth: 'open' }), 0.95, -1)}${N('낙타', 590, 100)}` },
     // 사막을 건너는 낙타
     { ko: [25, 26, 27], en: [20, 21, 22], sky: 'dusk', light: [0.5, 0.4], draw: () => { const s = at.step; return s === 0 ? `${moon(200, 120, 50)}${st.stars({ n: 30, y1: 280 })}${dunes(500)}${P('M-40,620 C300,520 700,500 1240,600 V715 H-40Z', ink(TAN, 4))}${[[330, 0], [600, 1], [870, 0]].map(([x, i]) => G(x, 580 - (i ? 14 : 0), camel({ hump: 1, walk: true, mood: i ? 'dot' : 'happy', mouth: 'smile', load: `${P('M-120,-150 h54 v56 h-54Z M0,-150 h54 v56 h-54Z', ink(MID, 5))}${line('M-106,-186 V-150 M30,-190 V-150 M-120,-122 h54 M0,-122 h54', 5)}` }), 0.72)).join('')}${G(1080, 610, man({ walk: true, mood: 'smile', arm: [54, -110], arm2: [-60, -120] }), 0.95)}`
       : s === 1 ? `${dot(560, 330, 230, RED, `stroke="${K}" stroke-width="5"`)}${dunes(600)}${G(560, 640, camel({ hump: 1, mood: 'happy', mouth: 'smile', hd: -10 }), 1.75)}`
