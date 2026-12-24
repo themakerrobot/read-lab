@@ -1,6 +1,6 @@
 // 효녀 지은(통일 신라, 9세기). ko·en: 단계마다 시작하는 본문 줄 번호
 // 지은 — 가냘픈 몸, 주근깨, 어깨 앞으로 땋아 내린 머리와 붉은 끈, 기운 저고리에 행주치마    어머니 — 동글동글한 얼굴, 늘 감은 눈, 흰 머릿수건, 무릎을 쓰다듬는 버릇
-// 효종랑 — 스무 살쯤, 귀 뒤로 넘긴 긴 머리, 꽃을 꽂은 복두, 붉은 띠, 흰말    임금 — 날개 달린 검은 복두, 둥근 깃 옷, 짧은 수염(통일 신라의 옷차림)
+// 효종랑 — 스무 살쯤, 귀 뒤로 넘긴 긴 머리, 꽃을 꽂은 복두, 붉은 띠, 흰말    임금 — 날개 달린 검은 복두, 둥근 깃 옷, 수염 없음(본문이 성별을 말하지 않고, 자료는 진성여왕 때로 봄, 통일 신라의 옷차림)
 import stage from './kit-stage.js';
 import animals from './kit-animals.js';
 export default (k) => {
@@ -63,7 +63,7 @@ export default (k) => {
   const bowlR = (x, y, s = 1, food = L, steam = false) => G(x, y, (food ? P('M-26,-22 C-20,-44 20,-44 26,-22Z', ink(food, 3)) : '') + P('M-32,-24 H32 C30,-6 16,0 12,0 H-12 C-16,0 -30,-6 -32,-24Z', ink(MID, 3)) + (steam ? A(line('M-10,-52 q-8,-10 0,-20 t0,-20 M12,-52 q-8,-10 0,-20 t0,-20', 4), { t: [[0, 0], [4, -6]] }) : ''), s);
   const heart = (x, y, s = 1) => A(G(x, y, P('M0,14 C-34,-8 -22,-34 0,-18 C22,-34 34,-8 0,14Z', ink(RED, 3)), s), { s: [1, 1.12], o: [x, y] });
 
-  const bokdu = (c = K) => P('M20,-32 C34,-32 42,-20 45,0 L38,2 C34,-12 30,-20 20,-23Z M-12,-32 C-26,-32 -34,-20 -37,0 L-30,2 C-26,-12 -22,-20 -12,-23Z', ink(c, 2)) + P('M-21,-13 C-24,-30 -16,-34 -12,-34 C-14,-52 20,-54 20,-35 C28,-34 32,-28 29,-13 C14,-22 -8,-22 -21,-13Z', ink(c, 2)) + line('M-14,-33 C-4,-38 12,-38 22,-33', 2.2, L); // 복두
+  const bokdu = (c = K) => P('M20,-32 C33,-33 38,-20 38,4 L32,14 L31,2 C31,-14 28,-22 20,-24Z M-12,-32 C-25,-33 -30,-20 -30,4 L-24,14 L-23,2 C-23,-14 -20,-22 -12,-24Z', ink(c, 2)) + P('M-21,-13 C-24,-30 -16,-34 -12,-34 C-14,-52 20,-54 20,-35 C28,-34 32,-28 29,-13 C14,-22 -8,-22 -21,-13Z', ink(c, 2)) + line('M-14,-33 C-4,-38 12,-38 22,-33 M21,-23 C28,-21 30.5,-13 30.5,2 L32,13 M-13,-23 C-20,-21 -22.5,-13 -22.5,2 L-24,13', 2.2, L); // 복두
   const roundCol = (c) => P('M-20,-150 C-14,-130 18,-130 26,-150 L18,-158 H-14Z', ink(L, 2.4)) + line('M-20,-148 C-12,-126 18,-126 26,-148', 5, c); // 둥근 깃
   const flower = (x, y, s = 1) => G(x, y, [0, 72, 144, 216, 288].map((a) => G(0, 0, P('M0,0 C-7,-4 -6,-13 0,-14 C6,-13 7,-4 0,0Z', ink(RED, 1.8)), 1, 1, a)).join('') + dot(0, 0, 3.4, L), s);
   const mend = (l) => l.map(([x, y, r]) => G(x, y, P('M-8,-8 H8 V8 H-8Z', ink(TAN, 2.2)) + line('M-11,-3 h5 M6,4 h5', 2), 1, 1, r)).join('');
@@ -73,7 +73,7 @@ export default (k) => {
   const omma = (o = {}) => { const { good = false, ...r } = o; return doll({ kind: 'skirt', w: 1.2, h: 0.92, hem: -70, c: MID, c2: TAN, trim: L, face: 'wide', old: true, eyes: 'shut', brow: 'soft', hairC: 'white', hat: kerchief(), deco: good ? '' : mend([[24, -118, -6]]), ...r }); };
   const hyo = (o = {}) => doll({ kind: 'robe', w: 1.02, h: 1.2, c: L, trim: MID, belt: RED, wide: true, face: 'slim', blush: true, brow: 'thick', eyes: 'big', back: P('M-20,0 C-32,24 -30,48 -26,62 L-12,58 L-12,0Z M26,0 C38,24 36,48 32,62 L18,58 L18,0Z', `fill="${K}"`), hat: bokdu() + flower(-14, -36, 1.05), ...o });
   const hwa = (i, o = {}) => doll({ ...[{ w: 1.2, h: 1.02, c: TAN, c2: L, face: 'round', brow: 'thick' }, { w: 0.9, h: 1.18, c: MID, c2: L, trim: L, face: 'long', freckle: true }, { w: 1, h: 0.96, c: K, c2: TAN, trim: TAN, face: 'kid', eyes: 'happy' }][i], hat: knot() + band(i === 2 ? L : TAN) + flower(26, -22, 0.8), belt: K, ...o });
-  const wang = (o = {}) => doll({ kind: 'robe', w: 1.26, h: 1.12, c: RED, wide: true, belt: GOLD, face: 'round', brow: 'thick', stache: 'droop', front: beard(20, K), hat: bokdu(), deco: roundCol(K), ...o });
+  const wang = (o = {}) => doll({ kind: 'robe', w: 1.26, h: 1.12, c: RED, wide: true, belt: GOLD, face: 'round', eyes: 'big', blush: true, hat: bokdu(), deco: roundCol(K), ...o });
   const rich = (o = {}) => doll({ kind: 'robe', w: 1.5, h: 0.94, c: TAN, belt: K, face: 'wide', stache: 'curl', nose: 'big', hat: bokdu(MID), deco: roundCol(MID), ...o });
   const nb = (i, o = {}) => doll({ ...[{ c: TAN, c2: L, face: 'hollow', stache: 'short', hat: knot() }, { kind: 'skirt', hem: -66, c: L, c2: TAN, trim: MID, face: 'egg', back: low(), blush: true }, { w: 1.24, h: 0.92, c: MID, c2: L, trim: L, face: 'wide', hat: band(L), front: beard(8) }, { h: 0.66, big: 1.36, c: TAN, c2: L, face: 'kid', hair: 'kid', blush: true }][i], ...o });
   const inside = (y = 600) => `${wash(MID, 0.38)}${floor(y, MID)}${line('M-40,42 H1240', 30)}${line('M80,42 V600 M1120,42 V600', 22, MID)}${P('M190,150 H330 V270 H190Z', ink(L, 6))}${line('M236,152 V268 M284,152 V268', 6, MID)}`;
