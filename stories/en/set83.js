@@ -713,7 +713,7 @@ export default {
       ['해설', 'But Dad’s side was still down.'],
       ['서아', 'We cannot change our weight.'],
       ['서아', 'Let’s change our seats!'],
-      ['아빠', 'Good idea! I will move to the middle.'],
+      ['아빠', 'Good idea! I will move closer to the middle.'],
       ['해설', 'Dad moved a little, and a little more.'],
       ['동생', 'We are going down!'],
       ['해설', 'Then the seesaw was flat. It was balanced!'],
