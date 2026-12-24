@@ -47,7 +47,8 @@ export default (k) => {
   const mount = (x, y, s) => G(x, y, `${fill('M-330,0 L-180,-170 L-130,-130 L-20,-300 L70,-180 L130,-220 L330,0Z')}${fill('M-52,-250 L-20,-300 L18,-250 L-4,-262 L-22,-240Z', L)}`, s);
   const kid = (x, y, s, o = {}, f = 1) => G(x, y, who({ hair: 'kid', c: PALE, wear: 'stripe', ...o }), s, f);
   const no = (x, y, r) => line(`M${x - r},${y - r} L${x + r},${y + r} M${x + r},${y - r} L${x - r},${y + r}`, 18, RED);
-  const shade = box('M-34,-10 H-3 V14 H-34Z M3,-10 H34 V14 H3Z', K, 3) + line('M-44,-4 H44', 5);
+  // 일식 전용 안경: 넓적한 종이 테에 까만 필름 두 칸
+  const shade = `${box('M-56,-20 H56 V20 H12 L0,8 L-12,20 H-56Z', L, 5)}${box('M-44,-11 H-10 V11 H-44Z M10,-11 H44 V11 H10Z', K, 3)}`;
   return [
     // 땅땅땅! 재판이 열림 → 불개는 앞으로 → 저는 먹지 않았어요!
     { ko: [0, 1, 2], en: [0, 1, 2], sky: 'dusk', light: [0.5, 0.4], draw: () => `${court()}${when(0, `${sitting(600, 600, 1.35, { hammer: 1, m: 'none' })}${dog(200, 610, 0.72, { lx: 1, m: 'sad' })}${moon(1010, 540, 0.72, { lx: -1 })}`, 1)}${when(1, `${sitting(340, 640, 1.45, { arm: [110, -190], lx: 1, m: 'none' })}${n.think(700, 160, 105, `${dot(0, 0, 60, L, `stroke="${K}" stroke-width="6"`)}${n.rays(0, 0, 70, 88, { n: 12, w: 6, o: 1 })}${fill('M22,-66 C0,-50 34,-36 14,-16 C40,-4 8,16 30,34 L80,30 V-60Z', L)}${line('M24,-55 C2,-44 34,-32 14,-16 C40,-4 8,16 28,54', 6)}`, [480, 210])}${dog(930, 630, 1.1, { lx: -1, ly: -0.6, m: 'sad' })}`, 2)}${when(2, `${dog(600, 660, 1.85, { m: 'gape', up: true, tag: 1 })}`)}` },
