@@ -4,7 +4,7 @@
 import stage from './kit-stage.js';
 import animals from './kit-animals.js';
 export default (k) => {
-  const { K, L, RED, A, N, G, P, cut, at, fist } = k;
+  const { K, L, RED, A, N, G, P, cut, at, fist, feat } = k;
   const TAN = '#c8a05a', MID = '#7d5a30', st = stage(k), an = animals(k);
   const line = (d, sw = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" ${x}`);
   const ink = (c, sw = 3) => `fill="${c}" stroke="${K}" stroke-width="${sw}" stroke-linejoin="round"`;
@@ -108,7 +108,7 @@ export default (k) => {
     SC([21], [], 'dusk', [0.5, 0.35],
       () => `${glow(600, 330, 320)}${W('마을사람', 600, 800, aunt({ mood: 'sad', eyes: 'shut', brow: 'sad', mouth: 'pout', hd: 8, arm: [50, -140], arm2: [-60, -108], hold2: basket }), 2.6, 1, 232)}`),
     SC([22, 23], [18, 19], 'day', [0.5, 0.45],
-      () => `${floor(520, MID)}${G(600, 540, doll({ skirt: false, back: '', w: 1, h: 0.86, c: TAN, c2: MID, face: 'kid', hair: 'kid', mood: 'surprise', big: 1.68, blush: true, walk: true, deco: collar(L), hat: oval(3, -38, 10, 10, K, 2) }), 1.2)}${bank(-40, 1240, 240, 100, 9)}${bank(-60, 440, 470, 120, 5)}${bank(780, 1260, 470, 120, 5)}${bank(-60, 1260, 660, 90, 11)}`,
+      () => `${floor(520, MID)}${G(600, 600, doll({ skirt: false, w: 1, h: 0.86, c: TAN, c2: MID, face: 'kid', hair: 'kid', mood: 'surprise', big: 1.68, blush: true, walk: true, deco: collar(L), hat: oval(3, -38, 10, 10, K, 2) }), 1.35)}${bank(-40, 1240, 130, 90, 10)}${bank(-60, 420, 400, 120, 5)}${bank(800, 1260, 400, 120, 5)}${bank(-60, 1260, 660, 90, 11)}`,
       () => `${drift(`<g opacity=".28">${bamboo(210, 560, 0.9)}${G(980, 560, house(MID), 1)}</g>`, 6)}${veil(300, 0.8, 90)}${veil(470, 0.8, 80)}${G(600, 620, doll({ skirt: false, w: 1, h: 0.86, c: TAN, c2: MID, face: 'kid', hair: 'kid', mood: 'sad', brow: 'sad', mouth: 'oh', big: 1.68, blush: true, deco: collar(L), hat: oval(3, -38, 10, 10, K, 2), arm: [80, -150], arm2: [-80, -150] }), 1.7)}${[[330, 420, 180], [870, 420, 0]].map(([x, y, r]) => G(x, y, line('M-60,0 H40', 9, MID, 'stroke-dasharray="4 22"') + P('M40,-20 L74,0 L40,20Z', ink(L, 4)), 1, 1, r)).join('')}${veil(640, 0.7, 50)}`),
     SC([24, 25, 26], [20, 21, 22], 'dawn', [0.5, 0.4],
       () => `${P('M-40,560 H1240 V715 H-40Z', `fill="${MID}"`)}${[0, 1, 2, 3, 4].map((i) => post(200 + i * 200, 570, 1.35)).join('')}${bank(-40, 1240, 330, 90, 10)}${G(600, 300, jang({ mood: 'happy', arm: [70, -170], arm2: [-60, -150] }), 0.9)}${N('장해', 600, 60)}${bank(380, 820, 330, 60, 6)}${bank(-60, 1260, 640, 60, 13)}`,

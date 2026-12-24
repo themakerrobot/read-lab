@@ -74,7 +74,6 @@ export default (k) => {
   ];
   // ── 러시아 통나무집: 톱니 무늬 창틀과 지붕 끝 장식. 바닥 가운데 원점
   const izba = (x, y, s, { snowy = true, lit = L } = {}) => G(x, y, `${P('M-110,0 V-120 L0,-206 L110,-120 V0Z', ink(TAN, 5))}${line('M-110,-30 H110 M-110,-60 H110 M-110,-90 H110', 4)}${[-52, 52].map((q) => P(`M${q - 24},-34 V-88 L${q},-108 L${q + 24},-88 V-34Z`, ink(MID, 3.4)) + P(`M${q - 15},-42 h30 v40 h-30Z`.replace('v40', 'v-42').replace('h-30Z', 'h-30Z'), ink(lit, 3)) + line(`M${q},-42 v-42`, 3)).join('')}${dot(0, -140, 13, lit, `stroke="${K}" stroke-width="4"`)}${P('M-140,-104 L0,-222 L140,-104 L126,-90 L0,-196 L-126,-90Z', ink(snowy ? L : MID, 5))}${P('M44,-190 V-236 H72 V-166Z', ink(MID, 4))}`, s);
-  const twig = (x, y, s, r = 0) => G(x, y, line('M-60,20 L50,-14 M0,2 L16,-20', 9), s, 1, r);
   const sled = (x, y, s, r = 0, on = '') => G(x, y, on + P('M-100,-40 H84 V-26 H-100Z', ink(TAN, 4)) + line('M-70,-26 V-6 M40,-26 V-6 M-104,-4 H70 C100,-4 110,-26 96,-44', 8), s, 1, r);
   const fire = (x, y, s) => flame(x, y, s) + G(x, y, tube('M-56,8 L50,-12 M-50,-12 L56,8', 12, MID), s);
   const ball = (x, y, r = 14) => dot(x, y, r, L, `stroke="${K}" stroke-width="3.4"`);
