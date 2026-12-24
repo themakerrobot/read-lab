@@ -106,7 +106,7 @@ export default (k) => {
     SC([21, 22], [16, 17], 'day', [0.5, 0.4],
       () => `${glow(600, 340, 320)}${W('제갈량', 600, 860, zge({ mood: 'sad', eyes: 'dot', mouth: 'open', arm: [12, -130], hold2: '', arm2: [-56, -92] }), 2.4, 1, 268)}`,
       () => `${back2(TAN, 0.4)}${P('M-40,300 H340 V410 H620 V520 H900 V630 H1240 V715 H-40Z', ink(MID, 7))}${G(180, 300, P('M-90,0 V-150 C-50,-176 50,-176 90,-150 V0Z', ink(TAN, 5)) + P('M-110,0 V-34 H110 V0Z', ink(TAN, 5)) + G(0, -34, P('M-20,0 L-22,-34 H22 L20,0Z', ink(L, 3)) + line('M-8,-4 V-30 M8,-4 V-30', 3)), 1)}${G(760, 520, zge({ mood: 'smile', brow: 'sad', walk: true, hat: knotHat(K, L), arm: [50, -96] }), 1.15)}${arrow(430, 240, 560, 340, RED, 12)}${G(1060, 630, P('M-70,0 V-30 H70 V0Z', ink(TAN, 5)))}`),
-    SC([23, 24, 25, 26], [18, 18, 18, 19], 'day', [0.5, 0.4],
+    SC([23, 24, 25, 26], [18, 18, 19, 19], 'day', [0.5, 0.4],
       () => `${back2(TAN, 0.35)}${slips(600, 330, 880, 420, `${G(-250, 176, zge({ mood: 'sad' }), 1.15)}${peak(40, 176, 150, 270)}${G(300, 176, su({ mood: 'smile' }), 1.1, -1)}`)}`,
       () => `${back2(MID, 0.35)}${P('M600,20 C700,190 830,300 830,430 A230,210 0 0 1 370,430 C370,300 500,190 600,20Z', ink(L, 8))}${G(500, 590, zge({ mood: 'cry', arm: [16, -120] }), 1.15)}${G(720, 590, su({ kneel: true, pack: false, mood: 'sad', c: TAN, deco: collar(L), hat: knotHat(K, L), lean: 20, arm: [44, -90] }), 1.1, -1)}`,
       () => `${earth(610)}${G(300, 640, zge({ mood: 'sad', eyes: 'shut', arm: [92, -150], hold: G(0, -14, tally) }), 1.45)}${[620, 760, 900, 1040].map((x, i) => G(x, 640, [elder, ping, (o) => troop(0, o), (o) => troop(3, o)][i]({ mood: 'sad', eyes: 'dot', mouth: 'flat' }), 1.15, -1)).join('')}`,

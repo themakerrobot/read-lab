@@ -3,6 +3,7 @@
 // 겁쟁이신하 — 작고 옴츠린 어깨, 처진 눈썹과 땀, 두 가닥 콧수염, 납작한 관    곧은신하 — 네모난 어깨, 곧은 일자 눈썹, 가지런한 짧은 수염, 밝은 옷, 꼿꼿한 등    사슴 — 뿔 셋 가지, 흰 점, 목에 붉은 끈
 import stage from './kit-stage.js';
 import animals from './kit-animals.js';
+import look from './kit-look.js';
 export default (k) => {
   const { K, L, RED, A, N, G, P, at, fist } = k;
   const TAN = '#c8a05a', MID = '#7d5a30';
@@ -89,7 +90,7 @@ export default (k) => {
     SC([10, 11], [8, 9], 'day', [0.5, 0.4],
       () => `${court()}${G(640, 640, deer({ walk: false }), 1)}${throne(930, 600, 0.95, boy({ sit: true, mood: 'surprise', mouth: 'flat' }))}${[[190, 610, 1], [320, 610, 2], [450, 610, 3], [130, 700, 2], [270, 700, 0], [410, 700, 1]].map(([x, y, i]) => G(x, y, vassal(i, { mouth: 'flat', eyes: 'wide' }), y > 650 ? 1.15 : 0.95)).join('')}`,
       () => `${P('M-40,-40 H1240 V715 H-40Z', `fill="${K}"`)}${P('M-40,170 H1240 V500 H-40Z', ink(L, 6))}${line('M170,270 Q330,190 500,300 M1030,270 Q870,190 700,300', 26, K)}${[[340, 1], [860, -1]].map(([x, f]) => P(`M${x - 150},380 Q${x},270 ${x + 150},380 Q${x},440 ${x - 150},380Z`, ink(L, 9)) + A(dot(x, 362, 40, K) + dot(x + 12, 350, 10, L), { t: [[-54, 6], [54, 6]] })).join('')}${line('M620,330 C640,400 660,430 600,450', 7)}${[150, 330, 510, 690, 870, 1050].map((x, i) => G(x, 690, vassal(i, { eyes: 'dot', brow: 'sad', mouth: 'sad', sweat: true }), 0.62)).join('')}`),
-    SC([12, 13, 14], [10, 10, 10], 'day', [0.5, 0.4],
+    SC([12, 13, 14], [10, 11, 11], 'day', [0.5, 0.4],
       () => `${back2(TAN, 0.3)}${W('겁쟁이신하', 480, 820, timid({ mood: 'sad', mouth: 'grin', eyes: 'dot', arm: [84, -150], arm2: [-20, -190] }), 2.3, 1, 232)}${line('M300,300 q-14,20 0,40 M280,380 q-14,20 0,40 M690,300 q14,20 0,40', 8, RED)}${G(960, 560, face({ look: -6 }), 1)}`,
       () => `${court()}${horseSh(600, 600, 1.75, 1, 0.35)}${G(590, 640, deer({ walk: false }), 1.35)}${[140, 250, 360, 850, 960, 1070].map((x, i) => G(x, 700, vassal(i, { brow: 'sad', mouth: 'open', sweat: i % 2 === 0, arm: [70, -150], arm2: [-20, -110] }), 1.15, x > 600 ? -1 : 1)).join('')}`,
       () => `${back2(TAN, 0.3)}${floor(610, MID)}${G(560, 800, vassal(1, { mood: 'sad', eyes: 'shut', mouth: 'flat', brow: 'sad', hd: 16, lean: 8 }), 2.05)}${W('겁쟁이신하', 960, 740, timid({ mood: 'sad', mouth: 'grin', eyes: 'dot', arm: [22, -120], arm2: [-10, -120] }), 1.5, -1, 232)}${G(200, 740, vassal(2, { mood: 'sad', eyes: 'shut', mouth: 'flat', hd: 14 }), 1.5)}`),
