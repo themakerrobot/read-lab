@@ -1143,6 +1143,8 @@ body.low .page.cover-page .title { font-size: clamp(1.6rem, 5vw, 2.6rem); }
   font-size: clamp(1.4rem, calc(var(--w) / 10), 2.4rem);
   box-shadow: 0 0 0 4px rgba(255, 253, 248, 0.5), 0 2px 6px rgba(0, 0, 0, 0.3);
 }
+/* 모래그림 대표 장면은 그린 비율(16:9) 그대로 넓게 */
+.pb-scene.sandy { width: 88%; aspect-ratio: 16 / 9; background-position: center; background-color: #c9a26a; }
 .pb-scene span { filter: drop-shadow(0 3px 2px rgba(0, 0, 0, 0.2)); }
 .pb-scene img { display: block; width: auto; height: 1.35em; }
 .pb-title { font-family: var(--font-title); font-size: clamp(1.3rem, calc(var(--w) / 11), 2rem); line-height: 1.2; color: #fff3d6; text-shadow: 0 2px 0 rgba(0, 0, 0, 0.25); }

@@ -2518,14 +2518,15 @@ document.addEventListener('keydown', (e) => {
 /* ---------- 앱 표지 (Read Lab) ---------- */
 // 들어올 때와 "Read Lab"을 누를 때 보여 줌. 표지의 버튼을 누르는 순간 오디오도 깨워 둠(브라우저 자동 재생 정책).
 const cover = $('cover');
+// 모래그림의 대표 장면(미리 만들어 둔 작은 그림) 주소. 없거나 3D를 골랐으면 빈 글자
+const sandThumb = (s) => (artPick === 'sand' && !s.user && sand.drawn(s.id) ? `sand/thumb/${s.id}.webp` : '');
 // 표지의 이야기 카드(이어 듣기 · 오늘의 이야기): 배경 그림 위에 인물, 제목과 길이
 function fillCard(card, label, s) {
   const art = card.querySelector('.pc-art');
   const sc = s.scene || { bg: 'field', items: [s.emoji || '📖'] };
-  // 모래그림이 있으면 그 이야기의 대표 장면(미리 만들어 둔 작은 그림)
-  const sandy = artPick === 'sand' && !s.user && sand.drawn(s.id);
-  art.classList.toggle('sandy', sandy);
-  art.style.setProperty('--art', `url("${sandy ? `sand/thumb/${s.id}.webp` : artOf(sc, s.id)}")`);
+  const sandy = sandThumb(s);
+  art.classList.toggle('sandy', !!sandy);
+  art.style.setProperty('--art', `url("${sandy || artOf(sc, s.id)}")`);
   art.replaceChildren(...(sandy ? [] : sc.items.slice(0, 2).map(emojiImg)));
   card.querySelector('.pc-label').textContent = label;
   card.querySelector('.pc-title').textContent = s.title;
@@ -2777,6 +2778,14 @@ function spineTransform(spine, w, h, d) {
   const s = r.height / h;
   return { start: tf(r.left + r.width / 2 - w / 2, r.top + r.height / 2 - h / 2, s, 90), s, cx: r.left + r.width / 2, cy: r.top + r.height / 2 };
 }
+// 꺼낸 책 앞표지 그림: 모래그림이 있으면 대표 장면(연재는 고른 화), 없으면 배경 그림 위에 인물
+function bookArt(s) {
+  const box = pullBook.querySelector('.pb-scene');
+  const sandy = sandThumb(s);
+  box.classList.toggle('sandy', !!sandy);
+  box.style.setProperty('--art', `url("${sandy || artOf(s.scene, s.id)}")`);
+  box.replaceChildren(...(sandy ? [] : (s.scene?.items || [s.emoji || '📖']).slice(0, 4).map((e) => { const sp = document.createElement('span'); sp.append(emojiImg(e)); return sp; })));
+}
 function pullOut(x, spine) {
   if (pulled) return;
   const first = x.group ? x.eps[0] : x;
@@ -2788,9 +2797,6 @@ function pullOut(x, spine) {
   stage.style.setProperty('--h', `${h}px`);
   pullBook.style.setProperty('--d', `${d}px`);
   pullBook.style.setProperty('--bc', spine.style.getPropertyValue('--bc'));
-  const pbScene = pullBook.querySelector('.pb-scene');
-  pbScene.replaceChildren(...(first.scene?.items || [first.emoji || '📖']).slice(0, 4).map((e) => { const sp = document.createElement('span'); sp.append(emojiImg(e)); return sp; }));
-  pbScene.style.setProperty('--art', `url("${artOf(first.scene, first.id)}")`);
   pullBook.querySelector('.pb-title').textContent = bookTitle(x);
   pullBook.querySelector('.pb-src').textContent = srcLabel(first.source);
   pullBook.querySelector('.pb-spine').replaceChildren(...[...spine.childNodes].map((n) => n.cloneNode(true)));
@@ -2800,6 +2806,7 @@ function pullOut(x, spine) {
   const lastId = loadLast()?.id;
   const eps = x.group ? x.eps : [x];
   let pick = eps.find((e) => e.id === story?.id) || eps.find((e) => e.id === lastId) || eps[0];
+  bookArt(pick);
   $('libInfoTitle').textContent = bookTitle(x);
   const mins = eps.reduce((a, e) => a + minutesOf(e), 0);
   $('libInfoMeta').textContent = [srcLabel(first.source), authorOf(first), x.group ? t('episodes', eps.length) : '', t('minutes', mins)].filter(Boolean).join(' · ');
@@ -2811,7 +2818,7 @@ function pullOut(x, spine) {
       const b = document.createElement('button');
       b.dataset.id = e.id;
       b.textContent = t('epLabel', e.ep);
-      b.onclick = () => { pick = e; pulled.pick = e; mark(); renderFav(); };
+      b.onclick = () => { pick = e; pulled.pick = e; mark(); bookArt(e); renderFav(); };
       return b;
     }));
     mark();
