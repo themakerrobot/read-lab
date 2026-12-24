@@ -32,7 +32,7 @@ export default (k) => {
   const of = doll('장교', { top: 'cape', c: TAN, cb: TAN, c2: K, bottom: 'slim', hat: 'cap', hair: 'part', beard: 'tash', w: 23, jaw: 0.9, foot: K, over: '' });
   const t1 = doll('', { top: 'coat', c: K, c2: K, bottom: 'slim', hat: 'fedora', hair: 'part', beard: 'tash', w: 19, ch: 31, foot: K, leg: 70 });
   const t2 = doll('', { top: 'coat', c: PALE, c2: PALE, bottom: 'slim', hat: 'flat', hair: 'crop', specs: 1, w: 21, ch: 30, foot: K, leg: 70 });
-  const sm = doll('꼽추', { top: 'coat', c: MID, c2: MID, bottom: 'slim', hat: 'topper', hair: 'part', w: 23, ch: 26, leg: 44, tor: 74, al: 34, bw: 23, foot: K, over: box('M-20,-76 Q0,-62 20,-76 V-62 Q0,-48 -20,-62Z', RED, 3.4) + box('M8,-58 L14,-20 H26 L20,-62Z', RED, 3.4) });
+  const sm = doll('젊은이', { top: 'coat', c: MID, c2: MID, bottom: 'slim', hat: 'topper', hair: 'part', w: 23, ch: 26, leg: 44, tor: 74, al: 34, bw: 23, foot: K, over: box('M-20,-76 Q0,-62 20,-76 V-62 Q0,-48 -20,-62Z', RED, 3.4) + box('M8,-58 L14,-20 H26 L20,-62Z', RED, 3.4) });
   const po = doll('수위', { top: 'coat', c: K, c2: K, bottom: 'slim', hat: 'cap', hair: 'crop', beard: 'full', bc: MID, fat: 0.5, bw: 29, foot: K, over: box('M-22,-56 H22 L30,60 H-30Z', L, 4) + line('M-22,-56 L-12,-94 M22,-56 L12,-94', 5, L) });
   const yo = doll('', { top: 'none', c: L, c2: MID, bottom: 'slim', hair: 'shag', w: 23, foot: K, over: RT(-98, L, K) });
   const mare = (x, y, s, o = {}, f = 1) => horse(x, y, s, { c: MID, sn: 1, duga: 1, ...o }, f);
