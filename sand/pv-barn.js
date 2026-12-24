@@ -71,7 +71,7 @@ export default (k) => {
   const reed = (x, y, s = 1) => G(x, y, line('M-16,0 C-20,-40 -30,-70 -44,-90 M0,0 C0,-50 4,-90 0,-120 M14,0 C18,-40 30,-66 46,-80', 6) + oval(0, -124, 7, 18, MID, 4), s);
   return [
     // 산골 마을의 곰 아저씨와 송아지 → 졸졸 따라다님
-    SC([0, 1], [0, 0], 'day', [0.5, 0.3],
+    SC([0, 1], [0, 1], 'day', [0.5, 0.3],
       () => `${mt()}${barn(890, 590, 0.98, { hole: 2 })}${pine(90, 590, 1.1)}${hill(590)}${bear(400, 640, 1.35, { mood: 'smile', arm: [70, 60] })}${calf(600, 640, 0.95, { mood: 'smile' }, -1)}`,
       () => `${mt(0.3)}${P('M-40,540 C300,600 600,480 1240,560 V715 H-40Z', `fill="${K}"`)}${bear(820, 596, 1.75, { walk: true, mood: 'kind', look: [-1, 0], arm: [70, 60] })}${calf(430, 612, 1.35, { walk: true, mood: 'laugh', mouth: 'open' })}${line('M250,340 q16,-10 30,0 q14,10 30,0 M230,380 q16,-10 30,0 q14,10 30,0', 7, MID)}`),
     // 지붕 위의 까치 → 구멍이 났어요! → 아주 조그만 구멍이야
@@ -111,7 +111,7 @@ export default (k) => {
       () => `${glow(560, 330, 330)}${calf(480, 740, 3, { n: 1, mood: 'sad', mouth: 'open', look: [1, -1] })}${P('M510,428 q-16,24 0,34 q16,-10 0,-34Z', ink(PALE, 4))}${bear(980, 760, 2, { mood: 'worry', mouth: 'flat', arm2: [-80, 40], look: [-1, 0.5] })}`,
       () => `${glow(600, 330, 340)}${bear(640, 770, 2.7, { n: 1, mood: 'sad', mouth: 'open', look: [-1, 0.6], arm: [-30, 78], arm2: [-60, 96], bare0: true })}${calf(380, 760, 1.9, { mood: 'sad', eyes: 'shut' })}`),
     // 꼭 안고 집으로 → 바로 고칠게 → 정말 운이 좋았어요
-    SC([22, 23, 24], [18, 18, 18], 'dusk', [0.5, 0.35],
+    SC([22, 23, 24], [18, 18, 19], 'dusk', [0.5, 0.35],
       () => `${dim(dot(970, 300, 90, RED), 0.6)}${mt(0.35)}${barn(990, 590, 0.62, { hole: 0 })}${hill(590)}${bear(480, 640, 1.9, { walk: true, mood: 'kind', arm: [44, 66], arm2: [-44, 66] })}${G(456, 530, calf(0, 60, 1, { mood: 'smile', eyes: 'happy', lie: true }))}${G(558, 498, line('M0,0 q-40,30 -86,20', 40) + line('M0,0 q-40,30 -86,20', 30, MID))}${mag(760, 330, 1, { fly: true, mood: 'laugh' })}`,
       () => `${G(960, 620, fence(-230, 260, 0, 300, 0, 0))}${floor(616)}${bear(470, 740, 2.3, { n: 1, mood: 'smile', mouth: 'open', brow: 'mad', arm: [70, -20], hold: hammer(1, 14), arm2: [-60, 60] })}`,
       () => `${floor(620, MID)}${mag(420, 610, 3, { n: 1, op: true, wag: true, mood: 'laugh' }, -1)}${bear(900, 720, 1.9, { n: 1, mood: 'laugh', brow: 'sad' })}${calf(700, 690, 1.05, { mood: 'laugh' }, -1)}`),
