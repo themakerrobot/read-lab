@@ -1,0 +1,131 @@
+// 서당 개 삼 년(속담 이야기, 옛날 서당). ko·en: 단계마다 시작하는 본문 줄 번호
+// 복동이 — 둥글납작한 얼굴, 댕기머리를 어깨 앞으로 늘임(붉은 댕기), 정수리 잔머리 한 가닥, 짙은 조끼    훈장님 — 길쭉한 얼굴, 챙 넓은 갓, 가슴까지 오는 흰 수염, 처진 흰 눈썹
+// 누렁이 — 누런 털, 한쪽 귀만 접힘, 한 눈 둘레 얼룩, 말린 꼬리    글공부는 그림으로(하늘=구름, 땅=산, 집·바다·풀밭)
+export default (k) => {
+  const { K, L, RED, A, N, G, P, at } = k;
+  const TAN = '#c8a05a', MID = '#7d5a30', PALE = '#ead6a8';
+  const line = (d, sw = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" ${x}`);
+  const ink = (c, sw = 5) => `fill="${c}" stroke="${K}" stroke-width="${sw}" stroke-linejoin="round"`;
+  const box = (d, c = L, sw = 5) => P(d, ink(c, sw));
+  const dot = (x, y, r, c = K, sw = 0) => `<circle cx="${x}" cy="${y}" r="${r}" ${sw ? ink(c, sw) : `fill="${c}"`}/>`;
+  const oval = (x, y, rx, ry, c = L, sw = 5) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" ${ink(c, sw)}/>`;
+  const list = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
+  const glow = (x, y, r, o = 0.5) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${L}" opacity="${o}"/>`;
+  const dim = (g, o = 0.4) => `<g opacity="${o}">${g}</g>`;
+  const wall = (c = TAN, o = 0.4) => P('M-40,-20 H1240 V715 H-40Z', `fill="${c}" opacity="${o}"`);
+  const floor = (y = 590, c = K) => P(`M-40,${y} H1240 V715 H-40Z`, `fill="${c}"`);
+  const rays = (x, y, r, n = 7, a0 = -160, a1 = -20, l = 34, c = K, sw = 7) => list(n, (i) => { const a = ((a0 + ((a1 - a0) * i) / Math.max(1, n - 1)) * Math.PI) / 180, C = Math.cos(a), S = Math.sin(a); return line(`M${(x + r * C).toFixed(1)},${(y + r * S).toFixed(1)} L${(x + (r + l) * C).toFixed(1)},${(y + (r + l) * S).toFixed(1)}`, sw, c); });
+  const SC = (ko, en, sky, light, ...f) => ({ ko, en, sky, light, draw: () => f[at.step]() }); // 장면 하나: 단계마다 그림 하나
+  // 이목구비(가운데가 원점, 얼굴 반지름 40쯤)
+  const MOOD = { smile: ['dot', 'soft', 'smile'], laugh: ['happy', 'up', 'laugh'], talk: ['dot', 'soft', 'open'], sad: ['dot', 'sad', 'sad'], cry: ['tight', 'sad', 'wail'], mad: ['dot', 'mad', 'sad'], shout: ['dot', 'mad', 'yell'], wow: ['wide', 'up', 'oh'], flat: ['dot', 'soft', 'flat'], sleep: ['shut', 'none', 'smile'], worry: ['dot', 'sad', 'open'], kind: ['happy', 'soft', 'smile'], tight: ['tight', 'mad', 'flat'] };
+  const mug = ({ mood = 'smile', e = 14, ey = 2, my = 19, look = [0, 0], er = 5, bw = 4, brow, eyes, mouth, ms = 1, bc = K } = {}) => {
+    const m = MOOD[mood], E = eyes || m[0], B = brow || m[1], M = mouth || m[2], [lx, ly] = [look[0] * 4, look[1] * 3];
+    const eye = (q) => { const x = q * e; return { dot: dot(x + lx, ey + ly, er), wide: dot(x, ey, er + 3.4) + dot(x + 2.6, ey - 3, 2.8, L), happy: line(`M${x - 7},${ey + 3} q7,-10 14,0`, 4.6), shut: line(`M${x - 7},${ey} q7,7 14,0`, 4.4), tight: line(`M${x + q * 6},${ey - 6} L${x - q * 5},${ey} L${x + q * 6},${ey + 6}`, 4.4), half: dot(x + lx, ey + 1, er) + line(`M${x - 8},${ey - 4} h16`, 4.4) }[E]; };
+    const br = (q) => { const x = q * e, y = ey - 14; return { none: '', soft: line(`M${x - 6},${y} q6,-4 12,0`, bw, bc), up: line(`M${x - 7},${y - 3} q7,-7 14,0`, bw, bc), sad: line(`M${x + q * 7},${y + 3} L${x - q * 5},${y - 4}`, bw, bc), mad: line(`M${x + q * 8},${y - 5} L${x - q * 5},${y + 4}`, bw + 0.8, bc) }[B]; };
+    const mo = { none: '', smile: line('M-9,-1 q9,10 18,0', 4.6), open: P('M-9,-4 Q0,-1 9,-4 Q9,11 0,11 Q-9,11 -9,-4Z', `fill="${K}"`), laugh: P('M-15,-5 Q0,0 15,-5 C15,16 -15,16 -15,-5Z', `fill="${K}"`), sad: line('M-9,6 q9,-10 18,0', 4.6), yell: `<ellipse cy="3" rx="11" ry="9.5" fill="${K}"/>`, oh: `<ellipse cy="4" rx="7" ry="9" fill="${K}"/>`, wail: P('M-13,10 C-13,-9 13,-9 13,10 Q0,5 -13,10Z', `fill="${K}"`), flat: line('M-8,2 h16', 4.6), pout: line('M-6,5 q6,-8 12,0', 4.8), tongue: line('M-9,-1 q9,8 18,0', 4.6) + P('M-1,4 v5 q5,8 10,0 v-7Z', ink(RED, 3)) }[M];
+    return `${br(-1)}${br(1)}${eye(-1)}${eye(1)}${G(0, my, mo, ms)}`;
+  };
+  // 몸 하나(사람·동물 두루, 앞모습). 발끝이 원점, 손 자리는 두 어깨 가운데에서 잰 [x, y]
+  const fig = (o = {}) => {
+    const { w = 25, hw = w + 4, leg = 44, tor = 58, c = MID, c2 = K, cl = L, hand = L, foot = K, sleeve = 48, pants = 100, lw = 17, aw = 16, skirt = 0, egg = false, belly = '', arm = [w + 15, tor * 0.9], arm2 = [-w - 15, tor * 0.9], hold = '', hold2 = '', sit = false, legs = true, walk = false, lean = 0, over = '', under = '', top = '', tail = '', head = '', hy = -34, hs = 1, hd = 0, bare = [] } = o;
+    const dn = sit === 'floor' ? leg - 12 : sit ? leg * 0.44 : 0, sy = -leg - tor, hem = -leg + 6, lx = hw * 0.5;
+    const tube = (d, sw, a, b, n) => `${line(d, sw + 9, K)}${line(d, sw, a)}${n ? P(d, `pathLength="100" stroke-dasharray="${n} 200" fill="none" stroke="${b}" stroke-width="${sw}" stroke-linejoin="round"`) : ''}${n && n < 100 ? P(d, `pathLength="100" stroke-dasharray="4 200" stroke-dashoffset="${-n}" fill="none" stroke="${K}" stroke-width="${sw}"`) : ''}`;
+    const shoe = (x, y, q) => bare.includes(q) ? P(`M${x - q * 8},${y} v-9 q${q * 4},-7 ${q * 14},-5 q${q * 12},3 ${q * 12},14Z`, ink(cl, 4)) : P(`M${x - q * 9},${y} v-11 q${q * 4},-7 ${q * 14},-5 q${q * 15},3 ${q * 14},16Z`, ink(foot, 4));
+    const shin = (q) => { const x = q * lx, s = sit === 'floor' ? `${tube(`M${x},${-leg + 2 + dn} Q${q * hw * 2.5},${-leg - 4 + dn} ${q * hw * 1.5},-9 L${-q * 4},-8`, lw, cl, c2, pants)}${dot(-q * 8, -9, lw * 0.6, foot === K ? K : foot, 4)}` : sit ? `${tube(`M${x},${-leg * 0.56 - 2} L${x + q * 5},-12`, lw, cl, c2, pants)}${shoe(x + q * 5, 0, q)}${oval(x + q * 3, -leg * 0.56, lw * 0.82, lw * 0.75, pants > 20 ? c2 : cl, 4)}` : `${tube(`M${x},${-leg - 4} V-10`, lw, cl, c2, pants)}${shoe(x, 0, q)}`; return walk ? A(s, { o: [x, -leg], r: [-15 * q, 15 * q] }) : s; };
+    const lim = ([a, b], q) => { const ax = q * (w - 5), up = b < -6, y0 = sy + 12, d = `M${ax},${y0} Q${((ax + q * (up ? 18 : 26) + a) / 2).toFixed(1)},${((y0 + sy + b) / 2 + (up ? 4 : 18)).toFixed(1)} ${a},${sy + b}`; return `${G(a, sy + b, q > 0 ? hold : hold2)}${tube(d, aw, hand, c, sleeve)}${dot(a, sy + b, aw * 0.72, hand, 4.4)}`; };
+    const hi = ([a, b]) => b < 0 && Math.abs(a) < 52;
+    const body = egg ? P(`M0,${sy - 8} C${w * 1.1},${sy - 8} ${hw * 1.25},${hem - 34} ${hw},${hem - 4} C${hw * 0.8},${hem + 12} ${-hw * 0.8},${hem + 12} ${-hw},${hem - 4} C${-hw * 1.25},${hem - 34} ${-w * 1.1},${sy - 8} 0,${sy - 8}Z`, ink(c)) : P(`M${-w},${sy + 16} Q${-w},${sy - 3} ${-w + 16},${sy - 4} H${w - 16} Q${w},${sy - 3} ${w},${sy + 16} L${hw},${hem} Q0,${hem + 7} ${-hw},${hem}Z`, ink(c));
+    const sk = skirt ? P(`M${-hw + 5},${hem - 14} H${hw - 5} L${hw + 14},${hem + skirt} Q0,${hem + skirt + 9} ${-hw - 14},${hem + skirt}Z`, ink(c2)) : '';
+    return `${tail ? G(0, -leg + dn, tail) : ''}${legs ? shin(-1) + shin(1) : ''}<g transform="translate(0,${dn.toFixed(1)}) rotate(${lean},0,${-leg})">${under}${sk}${body}${belly}${over}${hi(arm2) ? '' : lim(arm2, -1)}${hi(arm) ? '' : lim(arm, 1)}<g transform="translate(0,${sy + hy * hs}) rotate(${hd},0,30) scale(${hs})">${head}</g>${top}${hi(arm2) ? lim(arm2, -1) : ''}${hi(arm) ? lim(arm, 1) : ''}</g>`;
+  };
+  // 사람 얼굴: fw 반폭, ft 이마 높이, fc 턱, sq 네모진 정도
+  const skull = (fw = 40, ft = 38, fc = 38, sq = 0.55, c = L) => P(`M${-fw},-2 C${-fw},${-ft * 1.33} ${fw},${-ft * 1.33} ${fw},-2 C${fw},${fc * (0.35 + sq * 0.6)} ${fw * sq},${fc} 0,${fc} C${-fw * sq},${fc} ${-fw},${fc * (0.35 + sq * 0.6)} ${-fw},-2Z`, ink(c, 5));
+  const ears = (x = 41, y = 4, r = 9) => dot(-x, y, r, L, 4.6) + dot(x, y, r, L, 4.6);
+  // 놓기: 이름표는 정수리 위. tall 은 크기 1일 때 키
+  const put = (make, name, tall) => (x, y, s = 1, o = {}, f = 1) => `${G(x, y, make(o), s, f)}${o.n ? N(name, x, Math.max(56, Math.round(y - s * (tall - (o.sit === 'floor' ? 34 : o.sit ? 20 : 0))) - 12)) : ''}`;
+  const cap = (d, c = K) => P(d, `fill="${c}"`);
+  const wood = (x0, x1, y, h = 24, c = MID) => box(`M${x0},${y} H${x1} V${y + h} H${x0}Z`, c, 5);
+  const cloud = (x, y, s = 1, o = 0.35) => dim(G(x, y, cap('M-90,20 C-110,-6 -76,-24 -56,-14 C-46,-44 4,-44 14,-18 C34,-36 74,-24 68,0 C96,0 98,20 76,22Z', MID), s), o);
+  const hill = (y = 590, c = K) => P(`M-40,${y} C220,${y - 14} 460,${y + 8} 680,${y - 2} C900,${y - 10} 1080,${y + 6} 1240,${y - 6} V715 H-40Z`, `fill="${c}"`);
+  const far = (y = 480, o = 0.35) => dim(P(`M-40,${y} C100,${y - 120} 240,${y - 60} 360,${y - 110} C520,${y - 190} 660,${y - 60} 800,${y - 90} C940,${y - 160} 1100,${y - 80} 1240,${y - 120} V715 H-40Z`, `fill="${MID}"`), o);
+  const drop = (x, y, s = 1) => G(x, y, box('M0,-16 C10,0 10,14 0,14 C-10,14 -10,0 0,-16Z', L, 4), s);
+// ── 인물 ──
+  const collar = (y, w = 17, c = L) => box(`M${w},${y - 4} L-4,${y + 34} L6,${y + 38} L${w + 9},${y + 2}Z M${-w},${y - 4} L6,${y + 38} L-6,${y + 40} L${-w - 9},${y + 2}Z`, c, 3.4) + line(`M2,${y + 36} q-10,16 -4,32 M2,${y + 36} q12,12 12,26`, 5, L);
+  const boyHair = `${cap('M-43,8 C-52,-62 52,-62 43,8 C40,-14 26,-24 0,-34 C-26,-24 -40,-14 -43,8Z')}${line('M0,-36 V-50', 3, L)}${line('M-4,-48 q-10,-14 2,-24', 5)}`;
+  const braid = `${box('M34,12 C54,24 54,60 44,84 L30,82 C36,58 34,36 26,24Z', K, 3)}${line('M34,34 L48,42 M34,52 L48,60', 3, L)}${box('M28,80 L48,84 L52,108 L38,98 L22,106Z', RED, 3.4)}`;
+  const boyHead = (o) => `${skull(44, 36, 36, 0.72)}${dot(-27, 17, 6.5, RED)}${dot(27, 17, 6.5, RED)}${mug({ my: 18, ...o })}${boyHair}`;
+  const boy = put((o) => fig({ c: K, c2: PALE, sleeve: 78, pants: 96, foot: L, w: 27, hw: 30, over: collar(-102) + G(0, -128, braid), ...o, head: boyHead(o) }), '복동이', 190);
+  // 다른 글동무 둘: 상투 튼 꼬마가 아니라 저마다 다른 머리
+  const mate = (i, o = {}) => fig({ c: [PALE, MID][i], c2: [MID, L][i], sleeve: 78, pants: 96, foot: L, over: collar(-102), ...o, head: `${skull([37, 42][i], 38, [40, 34][i], 0.55)}${mug({ my: 18, ...o })}${i ? cap('M-41,2 C-46,-58 46,-58 41,2 C30,-10 18,-12 6,-12 L0,-20 L-6,-12 C-18,-12 -30,-10 -41,2Z') : cap('M-38,4 C-46,-60 46,-60 38,4 C34,-16 10,-20 -8,-32 C-14,-18 -34,-14 -38,4Z') + dot(-40, 14, 9)}` });
+  const crown = `${line('M-39,-14 Q-46,24 -14,42 M39,-14 Q46,24 14,42', 3.4)}${cap('M-28,-28 L-23,-92 Q0,-100 23,-92 L28,-28Z')}${cap('M-84,-18 Q0,-50 84,-18 Q0,-6 -84,-18Z')}${line('M-28,-34 Q0,-42 28,-34', 4, L)}`;
+  const beard = (open) => `${box(`M-31,16 C-34,44 -20,84 0,112 C20,84 34,44 31,16 C20,24 12,16 0,14 C-12,16 -20,24 -31,16Z`, L, 4)}${line('M-10,44 q2,24 10,40 M12,44 q-2,18 -4,26', 3, MID)}${open ? `<ellipse cy="27" rx="${open === 2 ? 12 : 8}" ry="${open === 2 ? 11 : 7}" fill="${K}"/>` : line('M-8,26 q8,7 16,0', 4)}${line('M0,16 C-10,14 -20,18 -26,28 M0,16 C10,14 20,18 26,28', 5)}`;
+  const oldHead = (o) => `${skull(37, 44, 40, 0.5)}${ears(38, 4, 9)}${mug({ ...o, mouth: 'none', brow: 'none', ey: 0 })}${line(o.mood === 'mad' ? 'M-26,-20 L-6,-12 M26,-20 L6,-12' : 'M-6,-15 q-12,-6 -22,6 M6,-15 q12,-6 22,6', 5, MID)}${line('M-2,4 q-6,8 3,9', 3.4)}${beard(o.open)}${G(0, -8, crown)}`;
+  const sir = put((o) => fig({ c: PALE, c2: L, sleeve: 80, pants: 96, foot: K, w: 34, hw: 44, leg: 40, tor: 84, aw: 24, hy: -36, over: `${collar(-124, 20)}${line('M-38,-62 H38', 6)}`, ...o, head: oldHead(o) }), '훈장님', 250);
+  // 누렁이: 머리, 앉은 몸, 엎드린 몸
+  const nose = (o) => `${oval(0, 18, 25, 19, L, 0.1)}${P('M-9,4 Q0,-1 9,4 Q7,14 0,15 Q-7,14 -9,4Z', `fill="${K}"`)}${mug({ e: 19, my: 24, ey: -8, ms: 0.9, ...o })}`;
+  const dogHead = (o = {}) => `${box('M-40,-10 C-38,-44 38,-44 40,-10 C48,14 34,40 0,40 C-34,40 -48,14 -40,-10Z', TAN)}${oval(19, -9, 14, 14, MID, 0.1)}${box('M-38,-12 C-46,-40 -44,-62 -30,-68 C-18,-60 -10,-44 -10,-32Z', TAN)}${line('M-30,-34 q-4,-14 0,-22', 5, MID)}${box('M12,-34 C16,-50 28,-56 40,-50 C56,-42 62,-22 56,-8 C46,-8 38,-16 32,-26Z', MID)}${nose(o)}`;
+  const curl = G(-30, -30, line('M0,0 C-40,4 -56,-34 -34,-50 C-14,-58 -8,-32 -26,-30', 20) + line('M0,0 C-40,4 -56,-34 -34,-50 C-14,-58 -8,-32 -26,-30', 11, TAN));
+  const sitDog = put((o) => `${A(curl, { r: [-6, 8], o: [-26, -20] })}${oval(-24, -20, 22, 21, TAN)}${oval(24, -20, 22, 21, TAN)}${box('M-24,-6 C-40,-60 -26,-96 0,-96 C26,-96 40,-60 24,-6Z', TAN)}${oval(0, -62, 15, 22, L, 0.1)}${[-1, 1].map((q) => (q > 0 && o.paw ? `${line('M20,-62 Q40,-60 50,-92', 25)}${line('M20,-62 Q40,-60 50,-92', 16, TAN)}${dot(50, -92, 11, L, 4.4)}` : `${line(`M${q * 14},-44 V-10`, 25)}${line(`M${q * 14},-44 V-10`, 16, TAN)}${box(`M${q * 14 - 14},0 v-6 q0,-9 14,-9 q14,0 14,9 v6Z`, L, 4.4)}`)).join('')}${G(0, -116, dogHead(o), 1, 1, o.hd || 0)}`, '누렁이', 186);
+  const lieDog = put((o) => `${line('M-150,-18 C-196,-10 -200,-50 -176,-58', 20)}${line('M-150,-18 C-196,-10 -200,-50 -176,-58', 11, TAN)}${box('M-150,0 C-184,-56 -130,-92 -76,-86 C-34,-84 10,-76 26,-30 V0Z', TAN)}${line('M-118,-6 C-134,-34 -106,-54 -82,-40 C-66,-30 -68,-12 -78,-4 H-46', 5)}${box('M-6,0 v-14 q2,-10 14,-10 H70 q16,2 16,14 v10Z', L, 5)}${line('M62,-20 v10 M74,-18 v9', 3.4)}${A(G(34, -52, dogHead(o), 1, 1, o.hd ?? 6), { t: [[0, 0], [0, o.still ? 0 : 5]] })}`, '누렁이', 124);
+  // ── 물건 ──
+  const book = (c = L) => `${box('M0,-6 C-16,-18 -38,-16 -50,-10 V34 C-36,28 -14,28 0,38 C14,28 36,28 50,34 V-10 C38,-16 16,-18 0,-6Z', c, 5)}${line('M0,-6 V38', 4)}${line('M-38,2 v18 M-28,0 v18 M-16,2 v18 M16,2 v18 M28,0 v18 M38,2 v18', 3.4, MID)}`;
+  const desk = (x, y, w = 150, s = 1) => G(x, y, `${box(`M${-w / 2},-56 H${w / 2} V-42 H${-w / 2}Z`, MID)}${box(`M${-w / 2 + 10},-42 h16 V0 h-16Z M${w / 2 - 26},-42 h16 V0 h-16Z`, MID)}`, s);
+  // 기와지붕 서당: 바닥 가운데가 원점. 마루 밑이 뚫려 보임
+  const school = (x, y, s = 1, under = '') => G(x, y, `${box('M-230,-60 V-210 H230 V-60Z', PALE, 6)}${[-160, 0, 160].map((q) => `${box(`M${q - 52},-66 V-186 H${q + 52} V-66Z`, L, 5)}${line(`M${q},-186 V-66 M${q - 26},-186 V-66 M${q + 26},-186 V-66 M${q - 52},-146 h104 M${q - 52},-106 h104`, 3)}`).join('')}${cap('M-230,-44 H230 V0 H-230Z', MID)}${under}${[-210, -80, 80, 210].map((q) => box(`M${q - 16},0 V-44 H${q + 16} V0Z`, L, 4)).join('')}${box('M-262,-66 H262 V-44 H-262Z', TAN, 5)}${cap('M-310,-196 C-250,-214 -220,-262 -200,-300 H200 C220,-262 250,-214 310,-196 C200,-214 -200,-214 -310,-196Z')}${line('M-170,-216 L-150,-290 M-85,-218 L-75,-292 M0,-218 V-294 M85,-218 L75,-292 M170,-216 L150,-290', 4, L)}`, s);
+  const tree = (x, y, s, kind) => G(x, y, `${line('M0,0 C-6,-50 6,-90 0,-130 M0,-80 L36,-120 M0,-96 L-34,-134', 17)}${kind === 'bare' ? line('M0,-126 L-14,-180 M0,-130 L24,-178 M36,-120 L58,-150 M36,-120 L34,-158 M-34,-134 L-62,-158 M-34,-134 L-36,-174', 9) : `${[[-46, -160, 40], [4, -196, 48], [52, -156, 40], [6, -146, 38]].map(([a, b, r]) => dot(a, b, r, kind === 'full' ? MID : kind === 'red' ? PALE : L, 5)).join('')}${[[-46, -160, 36], [4, -196, 44], [52, -156, 36], [6, -146, 36]].map(([a, b, r]) => dot(a, b, r, kind === 'full' ? MID : kind === 'red' ? PALE : L)).join('')}${kind === 'full' ? '' : [[-60, -170], [-30, -140], [-6, -210], [24, -190], [58, -168], [40, -138], [2, -160]].map(([a, b]) => dot(a, b, kind === 'red' ? 10 : 7, RED, kind === 'red' ? 3 : 0)).join('')}`}`, s);
+  // 말소리 그림: 집·넓은 바다·거친 풀밭
+  const houseI = `${box('M-34,30 V-6 H34 V30Z', PALE, 5)}${cap('M-54,0 C-40,-34 40,-34 54,0Z')}${box('M-10,30 V8 H10 V30Z', L, 4)}`;
+  const seaI = [-14, 6, 26].map((y) => line(`M-56,${y} q14,-14 28,0 t28,0 t28,0 t28,0`, 7)).join('');
+  const wildI = [-44, -22, 0, 22, 44].map((x, i) => line(`M${x},30 q-4,-${26 + (i % 2) * 14} -14,-${40 + (i % 2) * 12} M${x + 4},30 q4,-24 14,-36`, 6)).join('');
+  const talkI = (x, y, r, g, a = 200) => { const C = Math.cos((a * Math.PI) / 180), S = Math.sin((a * Math.PI) / 180); return `${box(`M${x + C * r * 0.94 - S * 16},${y + S * r * 0.94 + C * 16} L${x + C * (r + 36)},${y + S * (r + 36)} L${x + C * r * 0.94 + S * 16},${y + S * r * 0.94 - C * 16}Z`, L, 5)}${dot(x, y, r, L, 5)}${cap(`M${x + C * r * 0.88 - S * 13},${y + S * r * 0.88 + C * 13} L${x + C * (r + 24)},${y + S * (r + 24)} L${x + C * r * 0.88 + S * 13},${y + S * r * 0.88 - C * 13}Z`, L)}${G(x, y, g)}`; };
+  const note = (x, y, s = 1) => G(x, y, `${line('M0,0 q12,14 0,28 M18,-10 q22,24 0,48 M36,-20 q32,34 0,68', 7)}`, s);
+  // 마루 밑을 옆에서 자른 모습: 마루 윗면 y 330
+  const crawl = (g, up = '') => `${wall(PALE, 0.5)}${P('M-40,356 H1240 V600 H-40Z', `fill="${MID}"`)}${P('M-40,356 H1240 V390 H-40Z', `fill="${K}" opacity=".5"`)}${floor(590)}${[90, 1110].map((x) => `${box(`M${x - 46},594 l12,-46 h68 l12,46Z`, L)}${box(`M${x - 22},550 V356 H${x + 22} V550Z`, TAN)}`).join('')}${g}${up}${wood(-40, 1240, 326, 34, TAN)}${line('M120,328 v30 M330,328 v30 M560,328 v30 M790,328 v30 M1010,328 v30', 4)}`;
+  const room = (y = 560) => `${wall(PALE, 0.45)}${[250, 850].map((x) => `${box(`M${x},90 h190 v300 h-190Z`, L, 6)}${line(`M${x + 47},90 v300 M${x + 95},90 v300 M${x + 143},90 v300 M${x},165 h190 M${x},240 h190 M${x},315 h190`, 3.4, MID)}`).join('')}${wood(-40, 1240, y, 160, TAN)}${line(`M-40,${y + 50} H1240 M-40,${y + 104} H1240`, 3.4)}`;
+  return [
+    // 옛날 마을 서당 → 마루 밑 누렁이 → 글 읽는 소리 → 하늘 천, 따 지
+    SC([0, 1, 2, 3], [0, 1, 2, 3], 'dawn', [0.5, 0.35],
+      () => `${far(470)}${tree(1070, 560, 1.5, 'full')}${school(560, 560, 1.15)}${hill(570)}${G(950, 640, mate(0, { walk: true, arm: [30, 20], hold: G(0, 0, book(), 0.6) }), 0.85, -1)}${G(1090, 650, mate(1, { walk: true, mood: 'laugh', arm: [54, -30] }), 0.85, -1)}${boy(250, 640, 0.9, { walk: true, arm: [40, 24], hold: G(0, 0, book(), 0.6) })}`,
+      () => `${G(600, 600, school(0, 0, 2.5, lieDog(12, -2, 0.36, { mood: 'smile' })))}${floor(596)}`,
+      () => `${room()}${[[230, 0], [600, 9], [970, 1]].map(([x, i], j) => `${A(i === 9 ? boy(x, 600, 1.45, { sit: 'floor', mood: 'talk', arm: [40, 40], arm2: [-40, 40] }) : G(x, 600, mate(i, { sit: 'floor', mood: 'talk', arm: [40, 40], arm2: [-40, 40] }), 1.45), { r: j % 2 ? [-3, 3] : [3, -3], o: [x, 600] })}${desk(x, 650, 170, 1.1)}${G(x, 560, book(), 0.95)}`).join('')}`,
+      () => `${glow(600, 300, 320)}${boy(600, 850, 2.9, { n: 1, mood: 'talk', mouth: 'laugh', look: [0, 1], arm: [44, 34], arm2: [-44, 34] })}${G(600, 640, book(), 2.1)}${cloud(230, 200, 1.4, 0.9)}${cap('M870,300 L950,170 L1000,240 L1040,190 L1110,300Z', MID)}`),
+    // 마루 밑에 엎드려 꾸벅꾸벅(이 이야기의 그림) → 하암
+    SC([4, 5], [4, 4], 'day', [0.5, 0.45],
+      () => crawl(`${lieDog(620, 592, 1.5, { n: 1, mood: 'sleep', hd: 12 })}${note(420, 390, 0.7)}${note(850, 390, 0.7)}`, [[230, 0], [600, 9], [970, 1]].map(([x, i]) => `${i === 9 ? boy(x, 330, 1.05, { sit: 'floor', mood: 'talk', arm: [32, 34], arm2: [-32, 34] }) : G(x, 330, mate(i, { sit: 'floor', mood: 'talk', arm: [32, 34], arm2: [-32, 34] }), 1.05)}${G(x, 268, book(), 0.8)}`).join('')),
+      () => `${wall(MID, 0.75)}${wood(-40, 1240, 40, 40, TAN)}${floor(620)}${glow(600, 380, 300, 0.35)}${lieDog(520, 660, 2.9, { n: 1, mood: 'sleep', mouth: 'laugh', ms: 1.5, my: 24, hd: -4, still: true })}${talkI(870, 230, 74, cloud(0, 4, 0.6, 1), 145)}${talkI(1040, 330, 74, cap('M-50,28 L-16,-32 L6,0 L22,-22 L52,28Z', MID), 160)}`),
+    // 봄 여름 가을 겨울 → 한 해, 두 해, 세 해
+    SC([6, 7], [5, 5], 'day', [0.5, 0.4],
+      () => `${[['spring', L], ['full', PALE], ['red', TAN], ['bare', MID]].map(([t, c], i) => `${P(`M${i * 300},-20 h300 V715 h-300Z`, `fill="${c}" opacity="${i === 3 ? 0.7 : 0.55}"`)}${tree(i * 300 + 160, 540, 1.75, t)}${cap(`M${i * 300},536 h300 V715 h-300Z`, i === 3 ? L : K)}`).join('')}${list(14, (i) => dot(916 + (i * 97) % 270, 40 + (i * 211) % 470, 8, L))}${[0, 1, 2, 3].map((i) => lieDog(i * 300 + 190, 620, 0.88, { mood: ['smile', 'sleep', 'smile', 'sleep'][i], still: true })).join('')}${line('M300,-20 V715 M600,-20 V715 M900,-20 V715', 9)}`,
+      () => `${glow(1000, 200, 150)}${P('M-40,620 C200,600 300,560 420,556 C560,550 640,500 760,494 C900,486 1000,430 1240,424 V715 H-40Z', `fill="${K}"`)}${[[200, 612, 0.55], [570, 548, 0.95], [980, 462, 1.4]].map(([x, y, s]) => tree(x + 90 * s, y, s * 1.3, 'red')).join('')}${sitDog(110, 616, 0.7, {})}${sitDog(470, 566, 0.95, {})}${sitDog(850, 500, 1.2, { mood: 'kind' })}`),
+    // 복동아 → 외워 보아라 → 하늘 천, 따 지 → 그다음이? → 끙끙
+    SC([8, 9, 10, 11, 12], [6, 6, 7, 7, 8], 'day', [0.5, 0.35],
+      () => `${room()}${sir(320, 600, 1.35, { sit: 'floor', arm: [80, 0], open: 1 })}${desk(320, 652, 250, 1.1)}${G(300, 560, book(), 0.8)}${boy(900, 630, 1.4, { walk: true, mood: 'smile', arm: [30, 40] }, -1)}`,
+      () => `${glow(600, 320, 320)}${sir(560, 830, 2.6, { n: 1, open: 1, arm: [70, 6], arm2: [-46, 60], look: [1, 0], hold: G(22, -14, book(), 0.72) })}`,
+      () => `${glow(600, 320, 320)}${boy(480, 830, 2.7, { n: 1, mood: 'laugh', arm: [30, 50], arm2: [-30, 50] })}${talkI(830, 200, 86, cloud(0, 4, 0.7, 1), 160)}${talkI(1000, 380, 86, cap('M-56,32 L-16,-36 L6,0 L24,-24 L58,32Z', MID), 175)}`,
+      () => `${glow(600, 320, 320)}${boy(480, 830, 2.7, { n: 1, mood: 'worry', look: [1, -1.4], arm: [14, 14], arm2: [-30, 50], hd: -5 })}${talkI(830, 200, 86, houseI, 160)}<circle cx="1000" cy="390" r="86" fill="${L}" stroke="${K}" stroke-width="6" stroke-dasharray="3 15" stroke-linecap="round"/>`,
+      () => `${room(600)}${boy(600, 850, 2.6, { mood: 'sad', eyes: 'tight', mouth: 'flat', arm: [44, -66], arm2: [-30, 50], hd: 7 })}${line('M730,190 l22,-22 M744,226 l30,-8', 8)}${drop(484, 250, 1.6)}${drop(462, 330, 1.1)}`),
+    // 마루 밑 작은 소리 → 집 주, 넓을 홍, 거칠 황 → 누렁이가! → 허허허
+    SC([13, 14, 15, 16], [9, 10, 11, 12], 'day', [0.5, 0.4],
+      () => `${crawl(`${P('M-40,360 H1240 V592 H-40Z', `fill="${K}" opacity=".45"`)}${[[570, 490], [650, 490]].map(([x, y]) => oval(x, y, 18, 14, L, 0.1) + dot(x + 3, y, 8)).join('')}${line('M720,440 q30,40 0,80 M760,416 q50,66 0,130 M800,396 q66,88 0,172', 9, L)}`, `${boy(250, 330, 1.25, { sit: 'floor', mood: 'wow', look: [1, 1] })}${sir(960, 330, 1.05, { sit: 'floor', look: [-1, 1] }, -1)}`)}`,
+      () => `${wall(MID, 0.7)}${floor(620)}${glow(420, 400, 260, 0.4)}${sitDog(400, 700, 2.7, { n: 1, mood: 'talk', hd: -5 })}${talkI(720, 170, 92, houseI, 160)}${talkI(920, 310, 92, seaI, 175)}${talkI(740, 460, 92, G(0, 0, wildI), 185)}`,
+      () => `${wood(-40, 1240, 150, 40, TAN)}${wall(MID, 0.35)}${floor(610)}${G(360, 166, `${line('M-90,10 L-104,120 M90,10 L104,120', 38)}${line('M-90,10 L-104,120 M90,10 L104,120', 27, K)}${dot(-104, 130, 20, L, 6)}${dot(104, 130, 20, L, 6)}${G(100, 170, box('M-12,-60 C-14,0 14,30 0,90 L18,92 C32,30 10,0 12,-60Z', K, 4) + box('M-8,86 L24,90 L34,130 L8,116 L-16,128Z', RED, 4))}${G(0, 136, `<g transform="rotate(180)">${boyHead({ mood: 'wow' })}</g>`, 2.3)}`)}${N('복동이', 360, 116)}${wood(-40, 1240, 130, 44, TAN)}${sitDog(850, 640, 2.1, { mood: 'smile', look: [-1, -1] })}`,
+      () => `${glow(600, 320, 330)}${sir(600, 850, 2.7, { n: 1, open: 2, eyes: 'happy', hd: -5, arm: [48, 60], arm2: [-48, 60] })}${rays(600, 300, 300, 6, -200, -140, 40, RED, 9)}${rays(600, 300, 300, 6, -40, 20, 40, RED, 9)}`),
+    // 풍월이 뭐예요? → 맑은 바람과 밝은 달 → 날마다 듣고 → 저절로 외워졌어요 → 저도 열심히!
+    SC([17, 18, 19, 20, 21], [13, 13, 13, 14, 15], 'late', [0.6, 0.35],
+      () => `${floor(620, MID)}${sir(930, 780, 1.9, { arm: [40, 60], look: [-1, 0] })}${boy(420, 770, 2.3, { n: 1, mood: 'worry', brow: 'up', arm: [20, 24], hd: -7 })}`,
+      () => `${dot(860, 210, 150, L, 6)}${dim(cloud(800, 250, 1.2, 0.5), 0.8)}${list(3, (i) => line(`M${420 + i * 50},${330 + i * 70} C620,${290 + i * 70} 700,${390 + i * 70} 860,${340 + i * 70} C930,${316 + i * 70} 930,${270 + i * 70} 890,${276 + i * 70}`, 9, L))}${line('M1180,110 C1100,150 1040,140 990,190 M1100,136 L1070,96 M1060,150 L1050,196', 12)}${[[1070, 92], [1050, 200], [990, 192], [1110, 150]].map(([x, y]) => dot(x, y, 15, RED, 4)).join('')}${floor(620)}${sir(270, 690, 1.7, { n: 1, open: 1, look: [1, -1], arm: [74, -34], hold: G(6, -20, box('M-6,30 L-34,-34 Q0,-62 40,-40 L6,30Z', L, 4) + line('M0,26 L-16,-44 M0,26 L10,-48', 3)) })}`,
+      () => `${floor(620, MID)}${sir(280, 740, 1.75, { n: 1, open: 1, eyes: 'happy', arm: [76, 10] })}${sitDog(820, 680, 2.1, { mood: 'kind', hd: 5 })}${[[610, 150], [700, 250], [590, 330]].map(([x, y]) => G(x, y, book(), 0.9, 1, -8)).join('')}${line('M650,190 L720,290 M660,344 L720,360', 7, RED, 'stroke-dasharray="3 16"')}`,
+      () => `${floor(630, MID)}${sitDog(600, 700, 2.8, { n: 1, mood: 'laugh', paw: true })}${rays(600, 330, 300, 5, -165, -115, 40, RED, 9)}`,
+      () => `${floor(630, MID)}${sitDog(930, 670, 1.7, { mood: 'kind' })}${boy(480, 790, 2.4, { n: 1, mood: 'laugh', arm: [56, -76], arm2: [-20, 40], hold2: G(6, 0, book(), 0.8) })}`),
+    // 누렁이 곁에서 소리 내어 → 같이 하자 → 멍멍!
+    SC([22, 23, 24], [16, 17, 18], 'day', [0.5, 0.35],
+      () => `${far(420)}${tree(1050, 575, 2, 'spring')}${floor(560, MID)}${wood(-40, 860, 470, 44, TAN)}${[160, 460, 760].map((x) => box(`M${x - 30},630 V516 H${x + 30} V630Z`, L)).join('')}${boy(300, 474, 1.35, { sit: 'floor', mood: 'talk', arm: [36, 36], arm2: [-36, 36] })}${G(300, 420, book(), 0.95)}${sitDog(560, 474, 1.3, { mood: 'kind' })}`,
+      () => `${glow(440, 330, 320)}${boy(430, 800, 2.5, { n: 1, mood: 'laugh', arm: [90, 4], arm2: [-30, 40], hold2: G(4, 0, book(), 0.8) })}${lieDog(1010, 660, 1.7, { mood: 'smile', still: true, look: [-1, 0] })}`,
+      () => `${floor(620, MID)}${boy(300, 660, 1.5, { mood: 'laugh', arm: [46, -64], arm2: [-46, -64] })}${sitDog(740, 680, 2.6, { n: 1, mood: 'laugh', hd: -8, paw: true })}${line('M930,210 l50,-22 M946,270 h56 M930,330 l48,22', 10)}`),
+    // 서당 개 삼 년이면 → 오래 보고 들으면 → 날마다 조금씩
+    SC([25, 26, 27], [19, 20, 21], 'late', [0.55, 0.4],
+      () => `${dot(760, 230, 165, L, 6)}${P('M-40,570 C200,500 420,470 640,480 C860,490 1040,540 1240,560 V715 H-40Z', `fill="${K}"`)}${G(640, 492, sitDog(0, 0, 1.4, { mood: 'laugh', hd: -14 }))}${line('M860,300 q26,-16 50,0 M880,350 q34,-14 60,6', 8, MID)}${tree(170, 540, 1.7, 'spring')}`,
+      () => `${floor(620, MID)}${lieDog(480, 660, 2.3, { mood: 'kind', still: true })}${[[840, 150, houseI], [1010, 270, seaI], [850, 400, cloud(0, 0, 0.6, 1)]].map(([x, y, g]) => G(x, y, dot(0, 0, 80, L, 5) + g, 0.95)).join('')}${line('M770,190 L650,330 M930,300 L690,380 M770,410 L700,420', 7, RED, 'stroke-dasharray="3 16"')}`,
+      () => `${floor(620)}${list(7, (i) => box(`M${500 - ((i * 37) % 26)},${616 - i * 40} h${210 + ((i * 23) % 30)} v-36 h${-210 - ((i * 23) % 30)}Z`, [L, PALE, TAN, MID][i % 4], 5) + line(`M${520 - ((i * 37) % 26)},${616 - i * 40} v-36`, 4))}${sitDog(610, 340, 1.2, { mood: 'laugh', paw: true })}${boy(300, 640, 1.6, { mood: 'laugh', arm: [40, 30], hold: G(0, 0, book(), 0.75) })}${list(3, (i) => box(`M${880 + i * 8},${616 - i * 40} h180 v-36 h-180Z`, [PALE, L, MID][i], 5))}`),
+  ];
+};
