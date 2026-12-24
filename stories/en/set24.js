@@ -110,7 +110,7 @@ export default {
       ['안내인', 'Third, Montmorency Falls. They are taller than Niagara Falls.'],
       ['정우', 'Wow! The water goes splash, splash!'],
       ['안내인', 'Few cities in North America still have their old walls.'],
-      ['해설', 'French people built Quebec City on a cliff in 1608.'],
+      ['해설', 'French people started Quebec City below a cliff in 1608.'],
       ['해설', 'The Chateau, Petit Champlain, and the falls are famous.'],
     ],
   },
