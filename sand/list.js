@@ -32,4 +32,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'nt8-lotus', 'nt8-sundew', 'nt8-flytrap', 'nt8-mimosa', 'nt8-cactus', 'nt8-bamboo', 'nt8-autumn', 'nt8-pinecone', 'nt8-winter-bud', 'nt8-potato',
   'nt9-fog', 'nt9-dew-frost', 'nt9-tide', 'nt9-wave', 'nt9-mudflat', 'nt9-wetland', 'nt9-cave', 'nt9-volcano-island', 'nt9-dune', 'nt9-glacier',
   'nt8-bean', 'nt8-rice', 'nt8-morning-glory', 'nt8-ivy', 'nt8-burr', 'nt8-mushroom', 'nt8-moss', 'nt8-mistletoe', 'nt8-baobab', 'nt8-tree-rings',
+  'nt9-river', 'nt9-aurora', 'nt9-echo', 'nt9-sunset', 'nt9-typhoon', 'nt9-icicle', 'nt9-soil', 'nt9-pebble', 'nt9-lake-ice', 'nt9-hot-spring',
 ]);
