@@ -380,7 +380,7 @@ export default {
       ['주시경', 'Teacher, why do we not learn in our own easy language?'],
       ['해설', 'A story says he began to care about Korean from then.'],
       ['해설', 'Later, he studied new subjects at Baejae school.'],
-      ['해설', 'In 1896, The Independent newspaper came out, all in Hangeul.'],
+      ['해설', 'In 1896, The Independent came out. Its Korean pages used only Hangeul.'],
       ['해설', 'Ju worked there and checked the writing.'],
       ['주시경', 'People spell the same word in different ways. We need rules.'],
       ['해설', 'He and his coworkers studied how to write Hangeul correctly.'],
