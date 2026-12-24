@@ -6,7 +6,7 @@ import city from './kit-city.js';
 export default (k) => {
   const C = city(k), { K, L, RED, A, G, N, TAN, MID, PALE, line, box, cap, rect, dot, oval, list, glow, dim, floor, wall, rays, SC, think, person, jw, dr, tree, cedar, ridge, hump, wave, cloud, sun, blocks, geo, pin, ask } = C;
   const tulip = (x, y, s = 1, c = RED) => G(x, y, `${line('M0,0 V-34 M0,-6 q-14,-4 -16,-22', 5)}${box('M-13,-34 C-20,-50 -16,-60 -13,-66 L-5,-54 L0,-68 L5,-54 L13,-66 C16,-60 20,-50 13,-34 Q0,-26 -13,-34Z', c, 4)}`, s);
-  const elif = person('엘리프', { tall: 206, hair: 'curly', brow2: 1, fw: 38, ft: 38, fc: 38, sq: 0.6, e: 15, c: TAN, c2: TAN, skirt: 26, sleeve: 60, pants: 0, foot: K, w: 23, hw: 28, leg: 46, tor: 54, hat: line('M-37,-20 Q0,-46 37,-20', 9, RED), over: `${rect(-15, -78, 30, 32, L, 4)}${G(0, -48, tulip(0, 0, 0.4))}` });
+  const elif = person('엘리프', { tall: 206, hair: 'curly', brow2: 1, fw: 38, ft: 38, fc: 38, sq: 0.6, e: 15, c: TAN, c2: TAN, skirt: 26, sleeve: 60, pants: 0, foot: K, w: 23, hw: 28, leg: 46, tor: 54, hat: line('M-37,-20 Q0,-46 37,-20', 9, RED), overB: line('M0,-96 V-44', 4), over: `${rect(-15, -78, 30, 32, L, 4)}${G(0, -48, tulip(0, 0, 0.4))}` });
   const mn = (x, y, h, b = 2, w = 14) => `${rect(x - w / 2, y - h, w, h, L, 4)}${list(b, (i) => rect(x - w / 2 - 6, y - h + 4 + i * h * 0.2, w + 12, 9, PALE, 4))}${box(`M${x - w / 2 - 2},${y - h} L${x},${y - h - w * 3.4} L${x + w / 2 + 2},${y - h}Z`, MID, 4)}`;
   const dome = (x, y, r, h = r * 0.85, c = MID) => `${box(`M${x - r},${y} C${x - r},${y - h * 1.33} ${x + r},${y - h * 1.33} ${x + r},${y}Z`, c, 5)}${line(`M${x},${y - h} v-20`, 5)}`;
   const win = (xs, y, w = 14, h = 26) => xs.map((x) => cap(`M${x - w / 2},${y} v${-h + w / 2} a${w / 2},${w / 2} 0 0 1 ${w},0 v${h - w / 2}Z`)).join('');
