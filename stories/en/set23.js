@@ -359,7 +359,7 @@ export default {
       ['정우', 'It is a little tart with yellow cream!'],
       ['제빵사', 'Egg cream goes in crispy pastry. I bake it very hot.'],
       ['안내인', 'People say monks in Belem made them first.'],
-      ['정우', 'Obrigada! That means thank you, right?'],
+      ['정우', 'Obrigado! That means thank you, right?'],
       ['제빵사', 'Yes! Girls say obrigada. Boys say obrigado.'],
       ['마리아', 'This is bacalhau. It is salted, dried cod.'],
       ['안내인', 'Soak it in water first. People say there are hundreds of recipes.'],
