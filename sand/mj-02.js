@@ -16,7 +16,7 @@ export default (k) => {
   const yc = doll('영채', { fem: 1, hair: 'jjok', c: PALE, c2: MID, tie2: RED, w: 20.5, ch: 26 });
   const ycK = doll('', { kid: 1, fem: 1, hair: 'braid', c: L, c2: MID, bottom: 'chima' });
   // 김병욱 — 부풀려 올린 신식 머리, 짙은 눈썹, 흰 블라우스에 누런 긴 치마와 검은 허리띠
-  const bw = doll('병욱', { fem: 1, hair: 'wave', top: 'blouse', bottom: 'chima', c: L, c2: TAN, w: 21.5, ch: 26, jaw: 0.45, brow2: 1, foot: K, leg: 63, over: line('M-19,-46 H19', 9) });
+  const bw = doll('병욱', { fem: 1, hair: 'wave', top: 'blouse', bottom: 'chima', c: L, c2: TAN, w: 21.5, ch: 26, jaw: 0.45, brow2: 1, foot: K, leg: 63, over: box('M-21,-46 H21 L25,3 H-25Z', TAN, 5) + line('M-19,-46 H19', 9) });
   // 신우선 — 모난 턱, 짧은 콧수염, 중절모, 밤색 양복, 주머니에 꽂은 수첩
   const us = doll('우선', { top: 'suit', bottom: 'slim', c: MID, c2: MID, hat: 'fedora', hatc: TAN, beard: 'tash', w: 23, ch: 28, jaw: 0.85, bw: 27, foot: K, over: rect(-20, -72, 13, 17, L, 2.6) });
   // 노파 — 흰 쪽머리, 굽은 등, 누런 저고리에 검은 치마 / 박 진사 — 갓, 긴 수염, 옅은 도포
@@ -49,7 +49,7 @@ export default (k) => {
     // 1 등불 켠 골목으로 형식을 찾아왔던 영채
     SC([0], [0], 'night', [0.4, 0.4], () => `${gloom(0.2)}${T.wallT(-40, 700, 480, 230, TAN)}${T.wallT(820, 1240, 470, 200, TAN)}${yard(480, MID)}${T.moonT(930, 110, 34)}${yc(470, 645, 1.55, { view: 'side', pose: 'walk', mood: 'sad', eyes: 'low', arm: [48, 20], hold: lan(0, 30, 0.7) })}`),
     // 2 기생집 문 앞의 두 친구
-    SC([1], [1], 'dusk', [0.5, 0.35], () => `${T.wallT(-40, 1240, 470, 230, TAN)}${G(270, 300, T.roof(300, 0, 100, 220, 16, K))}${yard(480)}${T.gateT(270, 500, 1.7, { open: 1 })}${lan(100, 210, 1)}${lan(440, 210, 1)}${us(640, 645, 1.65, { n: 1, view: 'q', mood: 'smile', mouth: 'open', arm: [-56, 6], arm2: [30, 60] })}${hsH(910, 645, 1.6, { n: 1, view: 'q', mood: 'sad', hd: 8, arm: [14, 40], arm2: [22, 46] }, -1)}`),
+    SC([1], [1], 'dusk', [0.5, 0.35], () => `${T.wallT(-40, 1240, 470, 230, TAN)}${G(270, 300, T.roof(300, 0, 100, 220, 16, K))}${yard(480)}${T.gateT(270, 500, 1.7, { open: 1 })}${lan(100, 210, 1)}${lan(440, 210, 1)}${us(640, 645, 1.65, { n: 1, view: 'q', mood: 'smile', mouth: 'open', arm: [60, 14], arm2: [10, 80] }, -1)}${hsH(910, 645, 1.6, { n: 1, view: 'q', mood: 'sad', hd: 8, arm: [14, 40], arm2: [22, 46] }, -1)}`),
     // 3 노파에게서 들은 뜻밖의 말
     SC([5], [5], 'dusk', [0.35, 0.4], () => `${rect(-40, -20, 1280, 920, PALE, 0)}${rect(80, 60, 420, 520, K, 9)}${T.hanji(500, 60, 190, 520, { n: 4, m: 9 })}${box('M-40,580 H1240 V900 H-40Z', TAN, 6)}${nopa(320, 600, 1.65, { n: 1, view: 'q', mood: 'calm', mouth: 'open', arm: [58, 10] })}${bust(hs, 930, 500, 3, { n: 1, view: 'q', mood: 'worry', mouth: 'oh' }, -1)}`),
     // 4 돈과 힘을 믿는 두 사람(그림자)
@@ -71,7 +71,7 @@ export default (k) => {
     // 12 대동강 가를 헤맴
     SC([23], [23], 'dusk', [0.6, 0.35], () => `${ridge(250, MID, 0.45)}${G(960, 330, `${line('M-90,0 V-60 M-30,0 V-60 M30,0 V-60 M90,0 V-60', 10)}${T.roof(130, -56, 50, 84, 12)}`)}${box('M760,340 C840,310 1060,310 1240,330 V400 H760Z', MID, 5)}${river(370)}${box('M-40,520 C260,480 520,560 760,640 C820,660 860,690 880,900 H-40Z', TAN, 5)}${line('M640,560 q-8,-40 -26,-64 M654,566 V486 M668,570 q8,-40 26,-60 M90,520 q-8,-40 -26,-64 M104,524 V446', 6)}${hsH(350, 630, 1.15, { view: 'back' })}`),
     // 13 학교에 퍼진 소문
-    SC([25], [25], 'day', [0.5, 0.35], () => `${rect(-40, -20, 1280, 560, PALE, 0)}${[70, 330, 740, 1000].map((x) => T.win(x, 90, 150, 200)).join('')}${box('M-40,540 H1240 V900 H-40Z', MID, 6)}${sil(MID, `${stu(1)(90, 600, 1.35, { view: 'side' })}${stu(2)(200, 604, 1.35, { view: 'side', arm: [30, -30] }, -1)}${stu(3)(1000, 600, 1.35, { view: 'side', arm: [30, -30] })}${stu(4)(1110, 604, 1.35, { view: 'side' }, -1)}`)}${hs(600, 645, 1.75, { n: 1, view: 'front', mood: 'sad', eyes: 'low', hd: 6, hold: G(0, 10, rect(-30, 0, 60, 44, K, 4)) })}`),
+    SC([25], [25], 'day', [0.5, 0.35], () => `${rect(-40, -20, 1280, 560, PALE, 0)}${[70, 330, 740, 1000].map((x) => T.win(x, 90, 150, 200)).join('')}${box('M-40,540 H1240 V900 H-40Z', MID, 6)}${sil(MID, `${stu(1)(60, 600, 1.35, { view: 'side' })}${stu(2)(220, 604, 1.35, { view: 'side', arm: [30, -30] }, -1)}${stu(3)(970, 600, 1.35, { view: 'side', arm: [30, -30] })}${stu(4)(1135, 604, 1.35, { view: 'side' }, -1)}`)}${hs(600, 645, 1.75, { n: 1, view: 'front', mood: 'sad', eyes: 'low', hd: 6, hold: G(0, 10, rect(-30, 0, 60, 44, K, 4)) })}`),
     // 14 사표를 두고 떠나는 형식
     SC([27], [27], 'dusk', [0.6, 0.35], () => `${T.brick(120, 420, 560, 300, { n: 7, r: 3, top: 'gable' })}${yard(420, TAN)}${box('M760,900 C740,700 640,520 560,424 H640 C760,520 960,700 1100,900Z', PALE, 4)}${T.wallT(-40, 330, 520, 120)}${T.wallT(900, 1240, 520, 120)}${rect(330, 330, 40, 200, MID, 5)}${rect(870, 330, 40, 200, MID, 5)}${hsH(700, 600, 1.35, { view: 'q', pose: 'walk', mood: 'sad', eyes: 'low', hd: 12, arm: [20, 80], hold: G(0, 8, rect(-26, 0, 56, 42, K, 4)) })}${G(230, 610, `${rect(-90, -56, 180, 112, L, 6)}${line('M0,-36 V36', 5, MID)}${line('M-90,-56 L0,4 L90,-56', 4, MID)}`, 1, 1, -5)}`),
   ];

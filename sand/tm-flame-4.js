@@ -19,7 +19,7 @@ export default (k) => {
   const cn = (lc = L, h = 98) => `${line(`M-11,${-h + 1} Q3,${-h + 9} 17,${-h + 1}`, 6, lc)}${line(`M4,${-h + 8} V4`, 3, lc)}${list(4, (i) => line(`M-4,${-h + 20 + i * 20} h16`, 4, lc))}`;
   const melon = box('M-24,-12 C-27,-44 27,-44 24,-14 Q0,-23 -24,-12Z', K, 3) + line('M-11,-19 Q-11,-32 -2,-37 M12,-20 Q11,-32 3,-37', 2, TAN) + dot(1, -39, 5, TAN, 3);
   const soft = (d) => { const q = (g) => g.replace(new RegExp(`stroke="${L}" stroke-width="2.2"`, 'g'), `stroke="${MID}" stroke-width="2.2"`), f = (...a) => q(d(...a)); f.at = (...a) => { const r = d.at(...a); return { ...r, g: q(r.g) }; }; f.who = d.who; return f; }; // 검은 옷자락의 주름을 옅게
-  const inn = soft(doll('인가', { top: 'none', bottom: 'chima', c: MID, c2: K, sock: L, flare: 12, foot: K, hair: 'crop', hat: melon, beard: 'tash', w: 24, ch: 28, jaw: 0.9, bw: 29, fat: 0.35, nose: 'big', over: cn() }));
+  const inn = soft(doll('인가', { top: 'none', bottom: 'chima', c: MID, c2: K, sock: L, flare: 12, foot: K, hair: 'crop', hat: melon, beard: 'tash', w: 24, ch: 28, jaw: 0.9, bw: 29, fat: 0.35, over: cn() }));
   // 인가네 일꾼·썰매꾼 — 귀 덮는 개가죽 모자, 짧은 겹옷, 짙은 바지
   const furH = `${box('M-27,-10 C-32,-46 32,-46 27,-10 Q0,-22 -27,-10Z', MID, 4)}${box('M-27,-14 Q-36,6 -26,20 L-15,12 L-17,-10Z', MID, 3.4)}${line('M-24,-17 Q0,-29 24,-17', 5, PALE)}${line('M-15,-28 l-2,6 M-4,-34 l-1,6 M8,-34 l1,6 M17,-28 l2,6', 2.6)}`;
   const work = (i) => doll('', { top: 'none', c: [MID, K, MID][i % 3], c2: [K, MID, K][i % 3], foot: K, hair: 'crop', hat: furH, beard: ['tash', '', 'goat'][i % 3], w: 22 + (i % 2), ch: 26 + (i % 3) * 2, over: cn([L, PALE, L][i % 3]), bw: 26 });
@@ -64,7 +64,7 @@ export default (k) => {
     // 3 이불에 싸여 누운 아내와 둘러앉은 이웃
     SC([5], [2], 'night', [0.4, 0.5], () => `${den(450, paneW(960, 130, 160, 240))}${gyeo(230, 560, 1.1)}${han(960, 560, 1.15, { pose: 'sit', mood: 'worry' }, -1)}${kor(3)(790, 548, 1.1, { pose: 'sit', mood: 'sad' }, -1)}${kor(4)(1110, 570, 1.15, { pose: 'sit', mood: 'worry' }, -1)}${lie(wifeS, 480, 640, 1.4, { mood: 'shut', arm: [30, 40], arm2: [20, 60] })}${quilt(480, 660, 1.2)}${mun(330, 560, 1.15, { pose: 'sit', mood: 'worry', eyes: 'low', hd: 16, arm: [54, 60] })}`),
     // 4 용례야! 용례를 데려다주구려
-    SC([9], [4], 'night', [0.5, 0.45], () => `${gloom(0.45)}${aura(560, 360, 420, 0.7)}${rect(40, 470, 330, 130, PALE, 6)}${line('M80,474 q-14,60 0,122', 4, MID)}<g transform="translate(850,560) rotate(-84)">${wifeS.at({ view: 'q', mood: 'cry', mouth: 'open', eyes: 'dot', look: [1, 0], arm: [60, -30], arm2: [20, 60] }).g.replace(/^/, '<g transform="scale(2.7)">')}</g></g>${quilt(1130, 640, 2.2)}`),
+    SC([9], [4], 'night', [0.5, 0.45], () => `${gloom(0.45)}${aura(560, 330, 420, 0.7)}${T.matT(440, MID)}${rect(40, 470, 330, 130, PALE, 6)}${line('M80,474 q-14,60 0,122', 4, MID)}<g transform="translate(850,560) rotate(-84)">${wifeS.at({ view: 'q', mood: 'cry', mouth: 'open', eyes: 'dot', look: [1, 0], arm: [60, -30], arm2: [20, 60] }).g.replace(/^/, '<g transform="scale(2.7)">')}</g></g>${quilt(1130, 640, 2.2)}`),
     // 5 금방 온다고 달래는 문 서방
     SC([18], [5], 'night', [0.4, 0.45], () => `${den(520)}${gyeo(1100, 640, 1.2)}${bust(mun, 850, 540, 2.7, { view: 'q', mood: 'sad', eyes: 'low', mouth: 'open', hd: 18, arm: [70, 50], arm2: [60, 60] }, -1)}${lie(wifeS, 640, 640, 1.8, { mood: 'sad', arm: [30, 40], arm2: [20, 60] })}${quilt(690, 672, 1.5)}`),
     // 6 구슬피 뇌는 늙은 부인과 한 관청
@@ -84,7 +84,7 @@ export default (k) => {
     // 13 문을 치는 바람
     SC([80], [], 'late', [0.3, 0.4], () => `${gloom(0.35)}${snowF(520, PALE)}${logH(720, 590, 1.9, { lit: 1 })}${gale(13, L, 7, 60, 560)}${flakes(80, 620)}`),
     // 14 마지막 외침, 방 안에 드리운 큰 그림자
-    SC([88], [14], 'night', [0.35, 0.5], () => `${den(500)}${gyeo(230, 630, 1.35)}${dim(sil(K, `${wifeS(690, 560, 1.95, { view: 'side', lean: 10, arm: [70, -50], arm2: [64, -30], mouth: 'open' })}${mun(560, 560, 1.9, { view: 'side', arm: [70, 40] })}${kor(4)(420, 560, 1.8, { view: 'side', arm: [66, 30] })}`), 0.8)}`),
+    SC([88], [14], 'night', [0.35, 0.5], () => `${den(500)}${gyeo(230, 630, 1.35)}${dim(sil(K, `${wifeS(690, 560, 1.7, { view: 'side', lean: 10, arm: [70, -50], arm2: [64, -30], mouth: 'open' })}${mun(565, 560, 1.65, { view: 'side', arm: [70, 40] })}${kor(4)(440, 560, 1.6, { view: 'side', arm: [66, 30] })}`), 0.8)}`),
     // 15 거불거불하는 등불, 모여드는 손
     SC([90], [15], 'night', [0.5, 0.35], () => `${gloom(0.5)}${aura(600, 250, 260, 0.75)}${T.matT(470, MID)}${gyeo(560, 440, 1.5)}${G(600, 640, `${quilt(0, 0, 1.9)}`)}${sil(K, dim(`${kor(3)(170, 650, 1.6, { pose: 'kneel', view: 'side', hd: 16, arm: [60, 40] })}${mun(330, 660, 1.6, { pose: 'kneel', view: 'side', hd: 20, arm: [60, 50] })}${kor(4)(1030, 650, 1.6, { pose: 'kneel', view: 'side', hd: 16, arm: [60, 40] }, -1)}`, 0.92))}`),
     // 16 이십팔수를 외는 한 관청

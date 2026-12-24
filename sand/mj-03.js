@@ -16,7 +16,7 @@ export default (k) => {
   const yc = doll('영채', { fem: 1, hair: 'jjok', c: PALE, c2: MID, tie2: RED, w: 20.5, ch: 26 });
   const ycK = doll('', { kid: 1, fem: 1, hair: 'braid', c: L, c2: MID, bottom: 'chima' });
   // 김병욱 — 부풀려 올린 신식 머리, 짙은 눈썹, 흰 블라우스에 누런 긴 치마와 검은 허리띠
-  const bw = doll('병욱', { fem: 1, hair: 'wave', top: 'blouse', bottom: 'chima', c: L, c2: TAN, w: 21.5, ch: 26, jaw: 0.45, brow2: 1, foot: K, leg: 63, over: line('M-19,-46 H19', 9) });
+  const bw = doll('병욱', { fem: 1, hair: 'wave', top: 'blouse', bottom: 'chima', c: L, c2: TAN, w: 21.5, ch: 26, jaw: 0.45, brow2: 1, foot: K, leg: 63, over: box('M-21,-46 H21 L25,3 H-25Z', TAN, 5) + line('M-19,-46 H19', 9) });
   // 신우선 — 모난 턱, 짧은 콧수염, 중절모, 밤색 양복, 주머니에 꽂은 수첩
   const us = doll('우선', { top: 'suit', bottom: 'slim', c: MID, c2: MID, hat: 'fedora', hatc: TAN, beard: 'tash', w: 23, ch: 28, jaw: 0.85, bw: 27, foot: K, over: rect(-20, -72, 13, 17, L, 2.6) });
   // 노파 — 흰 쪽머리, 굽은 등, 누런 저고리에 검은 치마 / 박 진사 — 갓, 긴 수염, 옅은 도포
@@ -53,7 +53,7 @@ export default (k) => {
     // 2 창가의 영채와 곁에 앉은 여자
     SC([1], [1], 'day', [0.55, 0.35], () => `${wagon(`${rect(200, 380, 560, 170, PALE, 6)}${rect(180, 540, 600, 34, MID, 6)}${line('M214,574 V660 M746,574 V660', 14)}${yc(350, 660, 1.7, { n: 1, view: 'q', pose: 'stool', mood: 'sad', eyes: 'low', hd: 16, arm: [40, 44], arm2: [34, 50] })}${bw(650, 660, 1.75, { n: 1, view: 'q', pose: 'stool', mood: 'worry', mouth: 'open', arm: [44, 34], arm2: [36, 50] }, -1)}`, { w: [[820, 90, 300, 280]] })}`),
     // 3 음악을 배우는 김병욱이 잡아 준 손
-    SC([4], [4], 'day', [0.5, 0.4], () => `${dim(rect(-40, -20, 1280, 920, TAN, 0), 0.4)}${T.palm(520, 270, 1.4, PALE, 1, -6)}${T.palm(700, 225, 1.22, L, -1, 8)}${rect(-40, 540, 1280, 360, MID, 6)}${G(600, 610, `${box('M-210,0 C-240,-60 -200,-120 -130,-110 C-90,-104 -80,-84 -40,-90 L190,-80 C220,-76 224,-20 190,-14 L-40,-6 C-90,0 -160,20 -210,0Z', K, 7)}${line('M-80,-98 q24,-44 50,0', 8, MID)}${line('M-196,-54 H196', 3, MID)}${dot(-20, -56, 6, TAN)}`, 1.25)}`),
+    SC([4], [4], 'day', [0.5, 0.4], () => `${dim(rect(-40, -20, 1280, 920, TAN, 0), 0.4)}${T.palm(610, 290, 1.4, PALE, 1, -4)}${T.grip(812, 262, 1.4, L, -1, -14)}${rect(-40, 540, 1280, 360, MID, 6)}${G(600, 610, `${box('M-210,0 C-240,-60 -200,-120 -130,-110 C-90,-104 -80,-84 -40,-90 L190,-80 C220,-76 224,-20 190,-14 L-40,-6 C-90,0 -160,20 -210,0Z', K, 7)}${line('M-80,-98 q24,-44 50,0', 8, MID)}${line('M-196,-54 H196', 3, MID)}${dot(-20, -56, 6, TAN)}`, 1.25)}`),
     // 4 왜 당신이 죽어야 하죠?
     SC([6], [6], 'dusk', [0.5, 0.35], () => `${wagon(`${bust(yc, 350, 560, 2.7, { n: 1, view: 'q', mood: 'cry', tear: 1, eyes: 'low', mouth: 'sad', hd: 8 })}${bust(bw, 850, 540, 2.8, { n: 1, view: 'q', mood: 'talk', arm: [40, 20] }, -1)}`, { w: [[430, 70, 340, 250]] })}`),
     // 5 어려서부터 배운 말 — 정해진 길

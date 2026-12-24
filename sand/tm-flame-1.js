@@ -19,7 +19,7 @@ export default (k) => {
   const cn = (lc = L, h = 98) => `${line(`M-11,${-h + 1} Q3,${-h + 9} 17,${-h + 1}`, 6, lc)}${line(`M4,${-h + 8} V4`, 3, lc)}${list(4, (i) => line(`M-4,${-h + 20 + i * 20} h16`, 4, lc))}`;
   const melon = box('M-24,-12 C-27,-44 27,-44 24,-14 Q0,-23 -24,-12Z', K, 3) + line('M-11,-19 Q-11,-32 -2,-37 M12,-20 Q11,-32 3,-37', 2, TAN) + dot(1, -39, 5, TAN, 3);
   const soft = (d) => { const q = (g) => g.replace(new RegExp(`stroke="${L}" stroke-width="2.2"`, 'g'), `stroke="${MID}" stroke-width="2.2"`), f = (...a) => q(d(...a)); f.at = (...a) => { const r = d.at(...a); return { ...r, g: q(r.g) }; }; f.who = d.who; return f; }; // 검은 옷자락의 주름을 옅게
-  const inn = soft(doll('인가', { top: 'none', bottom: 'chima', c: MID, c2: K, sock: L, flare: 12, foot: K, hair: 'crop', hat: melon, beard: 'tash', w: 24, ch: 28, jaw: 0.9, bw: 29, fat: 0.35, nose: 'big', over: cn() }));
+  const inn = soft(doll('인가', { top: 'none', bottom: 'chima', c: MID, c2: K, sock: L, flare: 12, foot: K, hair: 'crop', hat: melon, beard: 'tash', w: 24, ch: 28, jaw: 0.9, bw: 29, fat: 0.35, over: cn() }));
   // 인가네 일꾼·썰매꾼 — 귀 덮는 개가죽 모자, 짧은 겹옷, 짙은 바지
   const furH = `${box('M-27,-10 C-32,-46 32,-46 27,-10 Q0,-22 -27,-10Z', MID, 4)}${box('M-27,-14 Q-36,6 -26,20 L-15,12 L-17,-10Z', MID, 3.4)}${line('M-24,-17 Q0,-29 24,-17', 5, PALE)}${line('M-15,-28 l-2,6 M-4,-34 l-1,6 M8,-34 l1,6 M17,-28 l2,6', 2.6)}`;
   const work = (i) => doll('', { top: 'none', c: [MID, K, MID][i % 3], c2: [K, MID, K][i % 3], foot: K, hair: 'crop', hat: furH, beard: ['tash', '', 'goat'][i % 3], w: 22 + (i % 2), ch: 26 + (i % 3) * 2, over: cn([L, PALE, L][i % 3]), bw: 26 });
@@ -69,7 +69,7 @@ export default (k) => {
     // 6 이고 지고 찾아든 조선 사람들
     SC([20], [8], 'winter', [0.6, 0.35], () => `${peak(260, 430, 340, 260, MID, 0.5)}${peak(860, 430, 420, 330, MID, 0.5)}${snowF(430)}${steps(-10, 640, 260, 610, 7)}${kor(2)(860, 600, 1.15, { pose: 'walk', back: T.jigeB(rect(-44, -112, 88, 80, MID, 5) + line('M-44,-76 H44', 4, L)) })}${kor(1)(690, 612, 1.15, { pose: 'walk', mood: 'weary', hat: G(0, -30, box('M-44,0 C-56,-40 -20,-56 0,-52 C24,-58 56,-38 44,0 Q0,10 -44,0Z', PALE, 4) + box('M-10,-50 L-24,-72 L0,-60 L22,-74 L10,-50Z', PALE, 4)), arm: [30, -54] })}${doll('', { kid: 1, hair: 'crop', c: TAN, c2: L })(560, 620, 1.25, { pose: 'walk' })}${kor(4)(430, 626, 1.15, { pose: 'walk', lean: 14, mood: 'weary', arm: [50, 40], hold: line('M0,-40 V90', 7) })}${flakes(26, 420)}`),
     // 7 집 속에서 몸을 떠는 사람들, 언젠가 지날 봄볕
-    SC([23], [], 'late', [0.75, 0.35], () => `${gloom(0.45)}${T.matT(500, MID)}${T.beam(800, -20, 130, 560, -230, 0.35)}${rect(790, 90, 170, 190, L, 7)}${line('M832,90 V280 M875,90 V280 M918,90 V280 M790,150 H960 M790,215 H960', 5, MID)}${kor(4)(380, 640, 1.35, { pose: 'hug', mood: 'worry', look: [1, -1] })}${kor(1)(530, 646, 1.3, { pose: 'sit', mood: 'worry', look: [1, -1], arm: [14, 40], arm2: [20, 46] })}${doll('', { kid: 1, hair: 'shag', c: PALE, c2: TAN })(640, 646, 1.35, { pose: 'hug', mood: 'worry' }, -1)}`),
+    SC([23], [], 'late', [0.75, 0.35], () => `${gloom(0.45)}${T.matT(500, MID)}${dim(box('M790,280 L960,280 L770,640 L470,640Z', L, 0), 0.32)}${rect(790, 90, 170, 190, L, 7)}${line('M832,90 V280 M875,90 V280 M918,90 V280 M790,150 H960 M790,215 H960', 5, MID)}${kor(4)(380, 640, 1.35, { pose: 'hug', mood: 'worry', look: [1, -1] })}${kor(1)(530, 646, 1.3, { pose: 'sit', mood: 'worry', look: [1, -1], arm: [14, 40], arm2: [20, 46] })}${doll('', { kid: 1, hair: 'shag', c: PALE, c2: TAN })(640, 646, 1.35, { pose: 'hug', mood: 'worry' }, -1)}`),
     // 8 길을 나서는 문 서방
     SC([26], [9], 'winter', [0.55, 0.35], () => `${dim(peak(960, 440, 360, 270), 0.5)}${snowF(500)}${logH(300, 540, 1.35)}${munH(760, 640, 1.75, { view: 'q', mood: 'worry', arm: [16, 40], arm2: [26, 50] })}${gale(7, PALE, 5, 60, 420)}${flakes(34, 480)}`),
     // 9 벌써 갔소? 문을 열고 부르는 한 관청
@@ -77,21 +77,21 @@ export default (k) => {
     // 10 바람을 등진 문 서방, 문 안으로 움츠린 한 관청
     SC([51], [], 'winter', [0.4, 0.4], () => `${snowF(520)}${logH(300, 560, 1.7, { op: 1, g: `<clipPath id="fd10"><path d="M-34,-90 h62 v90 h-62Z"/></clipPath><g clip-path="url(#fd10)">${bust(han, -6, -24, 0.95, { view: 'q', mood: 'tight', hd: 10 })}</g>` })}${munH(800, 640, 1.6, { view: 'back', lean: -7, hd: -4 })}${storm(0.22, 12, -1)}`),
     // 11 바람을 안고 돌아섬
-    SC([58], [12], 'winter', [0.35, 0.35], () => `${dim(peak(300, 430, 420, 300), 0.4)}${snowF(440)}${dim(logH(1010, 480, 0.8), 0.8)}${steps(960, 530, 640, 630, 8, 1.3)}${munH(560, 640, 1.7, { view: 'side', pose: 'walk', lean: 15, mood: 'glare', arm: [20, 40], arm2: [26, 48] }, -1)}${storm(0.18, 9, 1)}`),
+    SC([58], [12], 'winter', [0.35, 0.35], () => `${dim(peak(300, 430, 420, 300), 0.4)}${snowF(440)}${dim(logH(1010, 480, 0.8), 0.8)}${steps(960, 530, 640, 630, 8, 1.3)}${storm(0.18, 9, 1)}${munH(560, 640, 1.7, { view: 'side', pose: 'walk', lean: 15, mood: 'glare', arm: [20, 40], arm2: [26, 48] }, -1)}`),
     // 12 산도 집도 보이지 않는 눈밭
     SC([62], [13], 'winter', [0.5, 0.4], () => `${gloom(0.3, MID)}${dim(snowF(480, PALE), 0.7)}${steps(1010, 700, 640, 510, 13, 1.4)}${munH(610, 506, 0.72, { view: 'q', mood: 'worry', arm: [18, 36] })}${gale(14, L, 6, 60, 620)}${flakes(90, 640)}${dim(P0(L), 0.18)}`),
     // 13 언덕길에서 바람과 맞섬
     SC([74], [14], 'winter', [0.65, 0.35], () => `${box('M-40,640 C240,560 620,380 1240,250 V900 H-40Z', L, 5)}${tree(1080, 310, 1.2, 'bare')}${munH(600, 560, 1.75, { view: 'side', pose: 'push', lean: 32, mood: 'tight', arm: [30, -20], arm2: [60, 30], tilt: 0 })}${storm(0.26, 13, -1)}`),
     // 14 빙판을 달리는 중국 썰매꾼
-    SC([77], [15], 'winter', [0.55, 0.3], () => `${dim(peak(980, 380, 360, 260), 0.55)}${dim(peak(420, 380, 380, 210), 0.55)}${snowF(370)}${river(440, 300)}${pari(330, 560, 1.05, 0)}${pari(960, 500, 0.62, 2)}${munH(720, 660, 1.35, { view: 'q', pose: 'walk', mood: 'weary', hd: 14 }, -1)}`),
+    SC([77], [15], 'winter', [0.55, 0.3], () => `${dim(peak(980, 380, 360, 260), 0.55)}${dim(peak(420, 380, 380, 210), 0.55)}${snowF(370)}${river(440, 300)}${pari(330, 560, 1.05, 0)}${pari(960, 500, 0.62, 2)}${munH(720, 660, 1.35, { view: 'q', pose: 'walk', mood: 'weary', hd: 14, arm: [26, 70], arm2: [-14, 82] }, -1)}`),
     // 15 달리소, 인가의 집과 지팡살이집
     SC([88], [16], 'winter', [0.5, 0.3], () => `${peak(260, 400, 420, 340, MID, 0.7)}${peak(860, 400, 480, 380, MID, 0.7)}${snowF(396)}${bigH(620, 490, 1.05, { sn: 1 })}${pali(370, 870, 530, 88)}${logH(130, 520, 0.52)}${logH(250, 590, 0.6)}${logH(1010, 500, 0.5)}${logH(1120, 570, 0.58)}${logH(940, 610, 0.62)}`),
     // 16 걸음이 떠지는 문 서방(뒷모습)
     SC([92], [19], 'winter', [0.55, 0.35], () => `${dim(peak(700, 380, 560, 330), 0.5)}${snowF(380)}${bigH(860, 450, 0.7, { sn: 1 })}${pali(690, 1030, 474, 62)}${logH(560, 460, 0.36)}${logH(1130, 470, 0.36)}${box('M-40,520 C200,470 500,520 700,620 C800,670 900,700 1000,900 H-40Z', L, 5)}${steps(120, 690, 330, 616, 7, 1.4)}${munH(390, 650, 1.8, { view: 'back', hd: 12 })}`),
     // 17 귓가를 때리는 소리, 떠오르는 인가
-    SC([94], [20], 'late', [0.4, 0.4], () => `${gloom(0.25)}${aura(860, 330, 420, 0.5)}${sil(K, dim(inn(860, 800, 2.5, { view: 'side' }, -1), 0.8))}${munH(330, 650, 1.55, { view: 'q', mood: 'worry', look: [1, -1], arm: [20, -26], arm2: [-20, -26] })}${list(3, (i) => line(`M${170 - i * 34},${190 + i * 6} q-22,60 0,120`, 6, PALE))}`),
+    SC([94], [20], 'late', [0.4, 0.4], () => `${gloom(0.25)}${aura(860, 330, 420, 0.5)}${sil(K, dim(inn(860, 800, 2.5, { view: 'side' }, -1), 0.8))}${munH(330, 650, 1.55, { view: 'q', mood: 'worry', look: [1, -1], arm: [10, 84], arm2: [14, 82], hd: 8 })}${list(3, (i) => line(`M${170 - i * 34},${190 + i * 6} q-22,60 0,120`, 6, PALE))}`),
     // 18 용례를 데려다 달라던 아내
-    SC([99], [22], 'night', [0.45, 0.5], () => `${inside(470, MID)}${gloom(0.12)}${gyeo(930, 610, 1.15)}${lie(wifeS, 560, 610, 1.45, { mood: 'cry', mouth: 'open', arm: [58, -34], arm2: [20, 50] })}${quilt(560, 640, 1.25)}${sil(K, dim(munH(1080, 640, 1.5, { view: 'side', hd: 14 }, -1), 0.6))}`),
+    SC([99], [22], 'night', [0.45, 0.5], () => `${inside(470, MID)}${gloom(0.12)}${gyeo(930, 610, 1.15)}${lie(wifeS, 560, 610, 1.45, { mood: 'cry', mouth: 'open', arm: [58, -34], arm2: [20, 50] })}${quilt(560, 640, 1.25)}${sil(K, dim(mun(1080, 640, 1.5, { view: 'side', hd: 16 }, -1), 0.6))}`),
     // 19 길가 돼지우리의 지팡살이꾼
     SC([103], [23], 'winter', [0.5, 0.35], () => `${snowF(460)}${logH(170, 480, 0.8)}${T.sty(330, 620, 1.35, `${T.pig(-30, -4, 1)}`)}${kor(2)(560, 646, 1.55, { view: 'q', mood: 'smile', mouth: 'open', brow: 'up', arm: [56, 6], arm2: [-10, 70] })}${munH(900, 646, 1.6, { view: 'q', mood: 'sad', eyes: 'low', hd: 16 }, -1)}`),
     // 20 인가네 대문을 향해 서두름
