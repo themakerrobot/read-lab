@@ -131,7 +131,7 @@ export default {
       { q: 'How did the elephants cross the wide river?', c: ['on a long stone bridge', 'on ships with red flags', 'on the backs of horses', 'on rafts with dirt on them'], a: 3 },
     ],
     lines: [
-      ['해설', 'I am an elephant in Hannibal’s army.'],
+      ['해설', 'There was an elephant in Hannibal’s army.'],
       ['코끼리', 'My best friend is my little keeper.'],
       ['조련사', 'Eat well! We must walk a long way.'],
       ['해설', 'Hannibal came from Carthage, a city in Africa.'],
