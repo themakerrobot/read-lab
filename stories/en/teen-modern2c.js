@@ -225,7 +225,7 @@ export default {
       ['해설', 'When Mun-ho comes home, his mother cooks rice cakes and chicken for all the children.'],
       ['해설', 'The room is so noisy that his father laughs and says it sounds like a market.'],
       ['해설', 'After dinner, the two young men debate about great people.'],
-      ['해설', 'Mun-ho praises poets like Li Bai, Tolstoy, Hugo, and Goethe.'],
+      ['해설', 'Mun-ho praises poets like Li Bai, Tolstoy, Shakespeare, and Goethe.'],
       ['해설', 'Mun-hae calls them useless and admires Confucius, Socrates, and Washington instead.'],
       ['해설', 'Mun-ho loves literature for its beauty. Mun-hae thinks literature should teach people to be good.'],
       ['해설', 'Their family has a long tradition of scholars, but the girls can read only hangeul, the Korean alphabet.'],
