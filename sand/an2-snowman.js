@@ -26,7 +26,8 @@ ${G(look, mood === 'sad' ? 34 : 24, `${line(mood === 'sad' ? 'M-32,12 Q0,-8 32,1
   const cap = P('M-27,-16 C-30,-50 36,-50 33,-16Z', `fill="${K}"`) + lit('M-31,-24 H37 V-11 H-31Z', 3) + `<circle cx="3" cy="-52" r="10" fill="${L}" stroke="${K}" stroke-width="4"/>`;
   const muff = P('M-20,-78 C-8,-68 10,-68 22,-78 L25,-68 C12,-58 -10,-58 -23,-68Z M-14,-66 l-12,26 l11,3 l9,-24Z', `fill="${RED}" stroke="${L}" stroke-width="2"`);
   const boy = (o = {}) => w.boy({ view: 'front', face: 'kid', onHead: cap, head: 1.3, freckle: true, mood: 'happy', ...o }) + (o.sit || o.kneel || o.lean ? '' : muff);
-  const girl = (o = {}) => w.girl({ view: 'front', face: 'round', hair: 'braids', hat: 'scarf', hood: false, head: 1.28, mood: 'happy', ...o });
+  const KER = P('M-24,16 C-34,-22 -20,-40 3,-40 C28,-40 40,-22 30,16 C28,-4 20,-17 3,-18 C-12,-17 -21,-4 -24,16Z', `fill="${K}" stroke="${L}" stroke-width="2"`) + [[-19, -12], [-8, -28], [9, -30], [23, -17]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3" fill="${L}"/>`).join('');
+  const girl = (o = {}) => w.girl({ view: 'front', face: 'round', hair: 'braids', onHead: KER, head: 1.28, mood: 'happy', ...o });
   // 개집과 개
   const kennel = (s = 1, white = true) => `<g transform="scale(${s})">${P('M-150,0 V-130 L0,-220 L150,-130 V0Z', `fill="${K}"`)}${white ? lit('M-176,-116 L0,-228 L176,-116 L164,-96 C120,-130 60,-176 0,-190 C-60,-176 -120,-130 -164,-96Z', 5) : cut('M-150,-124 L0,-212 L150,-124', 6)}${P('M-62,0 V-84 C-62,-130 62,-130 62,-84 V0Z', `fill="${TAN}"`)}</g>`;
   const dog = (o = {}) => b.dogHound({ acc: [], ...o });
