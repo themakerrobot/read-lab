@@ -45,8 +45,9 @@ export default (k) => {
   const dol = (o = {}) => doll({ skirt: false, w: 1.46, h: 1, c: L, c2: K, face: 'wide', brow: 'thick', nose: 'snub', mood: 'smile', hair: 'messy', hat: band, deco: P('M-30,-153 L-10,-150 L-4,-60 H-60 C-54,-90 -46,-124 -30,-153Z M34,-153 L14,-150 L8,-60 H62 C56,-90 50,-124 34,-153Z', ink(MID, 2.8)) + line('M-46,-84 H50', 8), ...o });
   const wrapBun = P('M-10,-28 C-20,-56 26,-56 16,-28Z', ink(TAN, 2.4)) + line('M-11,-32 H17', 5) + line('M14,-32 l16,8 M14,-32 l18,-2', 4, TAN);
   const bok = (o = {}) => doll({ skirt: false, w: 0.98, h: 1.1, c: TAN, c2: MID, face: 'slim', ear: 'big', brow: 'soft', mood: 'smile', hair: 'up', hat: wrapBun, deco: collar(L), ...o });
+  const SHOUT = 'M1,20 Q8,7 15,20 Q8,16 1,20Z M4,17 Q8,11 12,17 M6,15 h4'; // 따지는 입(양끝이 처진 벌린 입)
   const w1 = (o = {}) => doll({ skirt: false, w: 1.24, h: 0.9, c: MID, c2: TAN, face: 'round', stache: 'short', brow: 'thick', hat: line('M-8,-19 q5,3 10,0 M10,-20 q5,3 9,0', 1.8), deco: collar(TAN), ...o });
-  const w2 = (o = {}) => doll({ skirt: false, w: 1.02, h: 0.98, c: L, c2: K, face: 'long', brow: 'up', freckle: true, hair: 'plain', back: line('M-20,-6 C-44,10 -34,40 -44,66', 11) + line('M-46,64 l-4,12', 5, RED), deco: collar(MID), ...o });
+  const w2 = (o = {}) => doll({ skirt: false, w: 1.02, h: 0.98, c: L, c2: K, face: 'long', brow: 'up', freckle: true, hair: 'plain', back: dot(-24, 14, 12, K) + line('M-20,6 l-6,14', 4, MID), deco: collar(MID), ...o });
   const stick = line('M0,-34 L0,64', 8, MID) + line('M0,-8 l14,-14', 5, MID);
   // 꿀물 단지: 아래 가운데 원점, 높이 120
   const jar = (s = 1, inner = '') => `<g transform="scale(${s})">${P('M-34,-104 C-74,-84 -66,-14 -36,0 H36 C66,-14 74,-84 34,-104Z', ink(MID, 4.4))}${P('M-40,-104 H40 V-120 H-40Z', ink(TAN, 3.6))}${line('M-58,-62 q58,22 116,0', 4, L)}${line('M-58,-50 q58,22 116,0', 7, RED)}${inner}</g>`;
@@ -87,7 +88,7 @@ export default (k) => {
     SC([15, 16, 17], [14, 15, 16], 'day', [0.5, 0.35],
       () => `${dirt}${G(560, 330, snake({ s: 1.6 }))}${hand(930, 330, TAN)}${N('복남이', 1050, 90)}`,
       () => `${yard(600)}${P('M-40,600 H1240 V715 H-40Z', `fill="${K}"`)}${W('복남이', 560, 640, bok({ mood: 'laugh', arm: [56, -198], arm2: [-56, -196], hold: stick }), 1.85, 1, 252)}${G(230, 642, snake({ s: 0.52 }))}${G(990, 640, dol({ mood: 'surprise', arm: [50, -92], arm2: [-40, -100], hold2: G(-10, 40, jar(0.6)) }), 1.35, -1)}`,
-      () => `${glow(600, 340, 330)}${earth(650)}${W('돌쇠', 370, 760, dol({ mood: 'angry', mouth: 'open', arm: [88, -118], arm2: [-60, -92], hold: '' }), 2.05, 1, 255)}${G(840, 760, bok({ mood: 'smile', brow: 'up', mouth: 'flat', arm: [82, -118], arm2: [-42, -92] }), 2.05, -1)}${A(G(610, 600, jar(1.15)), { r: [-5, 5], o: [610, 600] })}${line('M520,430 l-20,-30 M700,430 l20,-30', 8, RED)}`),
+      () => `${glow(600, 340, 330)}${earth(650)}${W('돌쇠', 370, 760, dol({ mood: 'angry', brow: 'angry', mouth: SHOUT, arm: [88, -118], arm2: [-60, -92], hold: '' }), 2.05, 1, 255)}${G(840, 760, bok({ mood: 'angry', brow: 'angry', mouth: 'sad', arm: [82, -118], arm2: [-42, -92] }), 2.05, -1)}${A(G(610, 600, jar(1.15)), { r: [-5, 5], o: [610, 600] })}${line('M520,430 l-20,-30 M700,430 l20,-30', 8, RED)}`),
     SC([18, 19, 20], [17, 18, 19], 'day', [0.5, 0.35],
       () => `${st.mtPillar({ op: 0.2, y: 400 })}${P('M-40,440 H1240 V715 H-40Z', `fill="${K}"`)}${W('복남이', 260, 580, bok({ mood: 'smile', brow: 'up', mouth: 'open', lean: 12, arm: [78, -96], hold: G(0, 0, stick, 1, 1, 130) }), 1.8, 1, 250)}${G(710, 530, snake({ s: 1.05, n: 4 }))}${G(1100, 540, dol({ mood: 'smile', mouth: 'flat', eyes: 'big' }), 1.2, -1)}`,
       () => `${glow(600, 330, 330)}${W('돌쇠', 600, 830, dol({ mood: 'surprise', brow: 'sad', sweat: true, blush: true, arm: [50, -190], arm2: [-60, -92] }), 2.5, 1, 255)}`,
