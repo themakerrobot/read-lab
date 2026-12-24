@@ -89,4 +89,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'ct-petra-1', 'ct-petra-2', 'ct-zanzibar-1', 'ct-zanzibar-2', 'ct-wellington-1', 'ct-wellington-2', 'ct-chicago-1', 'ct-chicago-2', 'ct-boston-1', 'ct-boston-2', 'ct-toronto-1', 'ct-toronto-2', 'ct-havana-1', 'ct-havana-2', 'ct-lima-1', 'ct-lima-2',
   'cr-milano', 'cr-napoli', 'cr-munich', 'cr-salzburg', 'cr-sevilla', 'cr-porto', 'cr-lyon', 'cr-geneva',
   'cq-lhasa', 'cq-manila', 'cq-jakarta', 'cq-yangon', 'cq-luang-prabang', 'cq-colombo', 'cq-jaipur', 'cq-varanasi',
+  'ct-santiago-1', 'ct-santiago-2', 'ct-incheon-1', 'ct-incheon-2', 'ct-suwon-1', 'ct-suwon-2', 'ct-jeonju-1', 'ct-jeonju-2', 'ct-andong-1', 'ct-andong-2', 'ct-gangneung-1', 'ct-gangneung-2', 'cq-nara', 'cq-fukuoka', 'cq-guangzhou', 'cq-chengdu', 'cr-quito', 'cr-lapaz', 'cr-daegu', 'cr-yeosu', 'cq-isfahan', 'cq-jerusalem', 'cq-amman', 'cq-doha', 'cq-tunis', 'cq-addis-ababa', 'cq-dakar', 'cq-accra',
 ]);
