@@ -24,7 +24,7 @@ export default (k) => {
   const NAMES = ['mercury', 'venus', 'earth', 'mars', 'jupiter', 'saturn', 'uranus', 'neptune'];
   const MARS = `${dot(0, 0, 100, RED, `stroke="${K}" stroke-width="5"`)}${P('M-30,-95 Q0,-78 32,-95 Q0,-104 -30,-95Z', `fill="${L}" stroke="${K}" stroke-width="3"`)}<g opacity=".4">${P('M-88,-34 C-50,-10 -10,-22 30,-2 C50,6 70,0 88,8 C70,26 40,24 14,12 C-16,2 -60,14 -88,-34Z', `fill="${K}"`)}${dot(40, 52, 14)}${dot(66, 38, 7)}${dot(46, -44, 9)}</g>`;
   const pl = (kind, x, y, r) => (kind === 'mars' && r > 100 ? G(x, y, MARS, r / 100) : kind === 'earth' ? n.earth(x, y, r, { tilt: 23.5 }) : G(x, y, `${dot(0, 0, r, kind === 'mars' ? RED : L)}${n.planet(kind, r)}`));
-  const star = (x, y, r) => `${dot(x, y, r * 1.5, L, 'opacity=".3"')}${n.rays(x, y, r * 0.9, r * 1.5, { n: 8, o: 0.6 })}${dot(x, y, r * 0.5, L, `stroke="${K}" stroke-width="4"`)}`;
+  const star = (x, y, r) => `${dot(x, y, r * 1.5, L, 'opacity=".3"')}${n.starDot(x, y, r * 1.55, K)}${n.starDot(x, y, r * 1.2, L)}${dot(x, y, r * 0.36, L)}`;
   const stars = (y1 = 560) => S.stars({ n: 24, y1 });
   // 위쪽의 작은 차례표: on 번째 행성에 붉은 고리
   const strip = (on) => `${dot(60, 70, 34, L, `stroke="${K}" stroke-width="5"`)}${line('M94,70 H760', 4, L, 0.8)}${NAMES.map((p, i) => pl(p, 160 + i * 84, 70, [11, 15, 16, 13, 27, 22, 19, 19][i]) + (i === on ? dot(160 + i * 84, 70, 38, 'none', `stroke="${RED}" stroke-width="7"`) : '')).join('')}`;

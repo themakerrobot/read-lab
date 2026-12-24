@@ -7,7 +7,9 @@ import stage from './kit-stage.js';
 import nature from './kit-nature.js';
 import look from './kit-look.js';
 export default (k) => {
-  const { K, L, RED, A, N, G, P, cut, at, fist, pen, moon, snow } = k;
+  const { K, L, RED, A, N, G, P, cut, at, fist, pen, moon } = k;
+  // 눈송이: 밝은 하늘에서도 보이게 짙은 테두리
+  const snow = (n, h) => A(Array.from({ length: Math.round(n * 0.7) }, (_, i) => `<circle cx="${(i * 211 + 40) % 1200}" cy="${(20 + i * 137) % h}" r="${8 + (i % 3) * 2}" fill="${L}" stroke="${K}" stroke-width="2.6"/>`).join(''), { t: [[0, 0], [-10, 26]] });
   const TAN = '#c8a05a', MID = '#7d5a30';
   const line = (d, sw = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" ${x}`);
   const ink = (c, sw = 3) => `fill="${c}" stroke="${K}" stroke-width="${sw}" stroke-linejoin="round"`;
@@ -43,7 +45,7 @@ export default (k) => {
   const st = stage(k), nt = nature(k), lk = look(k);
   const swal = (o = {}) => nt.bird('swallow', o);
   // ── 왕자 동상 ── eyes 남은 보석 수, ruby, gold 0 잿빛·1 반쯤·2 온통 금
-  const gem = (x, y, s = 1) => G(x, y, P('M-7,-2 L-4,-6 H4 L7,-2 L0,7Z', `fill="${K}" stroke="${K}" stroke-width="2" stroke-linejoin="round"`) + P('M-4,-2 L-2,-5 H1 L-1,-1Z', `fill="${L}"`), s);
+  const gem = (x, y, s = 1) => G(x, y, P('M-6.5,-2 L-4,-6 H4 L6.5,-2 L0,5.5Z', `fill="${MID}" stroke="${K}" stroke-width="2" stroke-linejoin="round"`) + P('M-4.5,-2.200 L-2.800,-4.800 H1.500 L0,-1Z M1,1 L3.500,-1 L.5,3Z', `fill="${L}"`), s);
   const ruby = (s = 1) => `<g transform="scale(${s})">${P('M-8,-12 H8 L14,-2 L0,14 L-14,-2Z', ink(RED, 3))}${line('M-14,-2 H14 M-5,-2 L0,12 L5,-2', 1.8, L)}</g>`;
   const sword = (r) => `${line('M0,0 V94', 11, K)}${line('M0,6 V88', 5, L)}${line('M-24,4 H24', 9)}${line('M0,2 V-26', 9)}${G(0, -34, r ? ruby(1) : dot(0, 0, 11, L, `stroke="${K}" stroke-width="3.5"`))}`;
   const prince = ({ eyes = 2, ruby: r = true, gold = 2, bare = false, soul = false, ...o } = {}) => {
@@ -104,7 +106,7 @@ export default (k) => {
     { ko: [19, 20], en: [16, 16], sky: 'dawn', light: [0.5, 0.35], draw: () => at.step ? `${town(560, 0.4, false)}${P('M-40,570 H1240 V715 H-40Z', ink(TAN, 4))}${G(600, 330, pillar(260, 60))}${G(600, 330, prince({ eyes: 0, ruby: false, gold: 0 }), 1.05)}${G(260, 640, A(boy({ c: MID, c2: K, hose: L, skirt: false, mood: 'laugh', walk: true, arm: [40, -190], arm2: [-40, -190] }), { t: [[0, 0], [0, -20]] }), 1.5)}${G(440, 650, girl({ mood: 'laugh', hold: '', arm: [44, -130], arm2: [-44, -130] }), 1.4)}${G(790, 645, A(boy({ c: K, c2: MID, mood: 'happy', hair: 'plain', arm: [40, -180], arm2: [-40, -100] }), { t: [[0, -16], [0, 0]] }), 1.45, -1)}${G(960, 650, girl({ mood: 'happy', c: K, c2: TAN, freckle: false, hat: '', hair: 'plain', front: '', arm: [44, -160], hold: '' }), 1.45, -1)}`
       : `${dot(600, 330, 340, L, 'opacity=".5"')}${G(270, 800, boy({ c: MID, c2: K, mood: 'happy', blush: true, arm: [40, -200], arm2: [-34, -110], hd: -8 }), 2.8)}${G(620, 810, girl({ mood: 'laugh', blush: true, hold: '', arm: [44, -190], arm2: [-44, -190], hd: -6 }), 2.7)}${G(960, 800, boy({ c: K, c2: MID, hair: 'plain', mood: 'smile', eyes: 'big', blush: true, arm: [40, -200], arm2: [-34, -110], hd: -8 }), 2.8, -1)}${A([[380, 150, 20], [520, 80, 70], [740, 110, -30], [860, 200, 40], [130, 130, 10], [1090, 120, 90], [450, 270, -20], [800, 40, 0]].map(([x, y, r]) => flake(x, y, 1.6, r)).join(''), { t: [[0, 0], [10, 26]] })}` },
     // 눈 속의 제비
-    { ko: [21, 22], en: [17, 18], sky: 'winter', light: [0.5, 0.35], draw: () => at.step ? `${dot(600, 330, 330, L, 'opacity=".4"')}${G(470, 440, lk.hand({ pose: 'fist', wear: 'none', skin: 'mid' }), 1.9)}${G(640, 336, swal({ shut: true, hd: 30, rim: true }), 2.4, -1, -20)}${snow(46, 640)}${N('제비', 690, 110)}`
+    { ko: [21, 22], en: [17, 18], sky: 'winter', light: [0.5, 0.35], draw: () => at.step ? `${dot(600, 330, 330, L, 'opacity=".4"')}${G(470, 440, lk.hand({ pose: 'fist', wear: 'none', skin: 'mid' }), 1.9)}${G(640, 336, swal({ shut: true, hd: 30, rim: true }), 2.4, -1, -48)}${snow(46, 640)}${N('제비', 690, 110)}`
       : `${town(700, 0.4, true)}${G(500, 440, pillar(300, 150, MID))}${G(500, 440, `${P('M-70,0 V-460 H-16 L-10,-60 L-6,0Z M12,0 L8,-60 L14,-460 H66 V0Z', ink('#a08a6c', 6))}${P('M-78,0 V-40 H-8 L14,0Z M10,0 V-40 H66 C90,-34 104,-16 100,0Z', ink('#8a7458', 6))}`)}${P('M320,440 C360,416 420,430 470,424 C560,414 640,424 680,440Z', ink(L, 4))}${G(660, 430, A(swal({ rim: true, shut: true }), { t: [[-4, 0], [5, 0]] }), 1.9, -1)}${line('M540,300 l-16,-14 M520,340 h-20 M790,300 l16,-14 M806,340 h20', 7)}${snow(80, 660)}` },
     // 내 곁에서 푹 쉬렴
     { ko: [23, 24], en: [19, 20], sky: 'night', light: [0.5, 0.5], draw: () => at.step ? `${st.stars({ n: 24, y1: 220 })}${dot(640, 420, 260, L, 'opacity=".35"')}${G(560, 530, `${P('M-150,0 V-600 H-40 L-20,-110 L-14,0Z M34,0 L26,-110 L38,-600 H150 V0Z', ink('#a08a6c', 7))}${P('M-160,0 V-80 H-20 L22,0Z M22,0 V-80 H140 C190,-68 216,-32 208,0Z', ink('#8a7458', 7))}`)}${P('M-40,540 C200,500 420,530 640,520 C860,510 1040,530 1240,520 V715 H-40Z', ink(L, 4))}${G(860, 540, dot(0, -50, 90, L, 'opacity=".7"') + swal({ shut: true, lie: true, low: true }), 2, -1)}${P('M680,540 C740,516 960,516 1040,546 V600 H660Z', `fill="${L}"`)}${snow(24, 460)}`
