@@ -114,7 +114,7 @@ export default {
       ['쥘', 'Brother, I have made good money here in business. When I have saved enough, I will come back and live with you.'],
       ['해설', 'With one letter, my uncle went from black sheep to family hope. My mother read it until it wore thin.'],
       ['어머니', 'When he comes back, everything will change for us. Jules is such a good man.'],
-      ['해설', 'A man proposed to my younger sister after seeing that letter. After the wedding, we took a trip to Jersey.'],
+      ['해설', 'A man proposed to the younger of my two older sisters after seeing that letter. After the wedding, we took a trip to Jersey.'],
       ['해설', 'On the boat, my father proudly bought oysters for his daughters and son-in-law.'],
       ['해설', 'The old man opening the oysters was wrinkled and dressed in rags. My father’s face went white.'],
       ['아버지', 'Dear, that oyster seller looks just like Jules.'],
