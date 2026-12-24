@@ -60,4 +60,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'gs3-sunmang', 'gs3-ori', 'gs3-gaegwa', 'gs3-hwaryong', 'gs3-baekbal', 'gs3-gwalmok', 'gs3-gungye', 'gs3-gwayu', 'gs4-jeolcha', 'gs4-gyereuk', 'gs4-mibong', 'gs4-nanhyeong',
   'pv-school-dog', 'pv-small-pepper', 'pv-seedling', 'pv-tadpole', 'pv3-footless-words', 'pv3-speak-of-tiger', 'pv3-many-boatmen', 'pv3-way-out',
   'pv-stone-bridge', 'pv-beans', 'pv-ten-tries', 'pv-first-step', 'pv-empty-cart', 'pv-puppy-tiger', 'pv-needle', 'pv-whale-shrimp',
+  'pv3-one-well', 'pv3-sunny-mousehole', 'pv3-easy-ricecake', 'pv3-hen-not-pheasant', 'pv3-licking-melon', 'pv3-acorn-heights', 'pv3-one-more-cake', 'pv3-other-cake-bigger',
 ]);
