@@ -139,4 +139,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'lg4-share', 'lg4-cake', 'lg4-whyrules', 'lg4-fixrule', 'lg4-whotrust', 'lg4-rumor', 'lg4-photo', 'lg4-onechange',
   'lg4-fairtest', 'lg4-mustmaybe', 'lg4-coin', 'lg4-drawbox', 'lg4-estimate', 'lg4-askhelp', 'lg4-fixwrong', 'lg4-bothright',
   'lg3-not-the-person', 'lg3-persuade', 'lg3-good-loser', 'lg3-change-mind', 'lg4-split', 'lg4-backward', 'lg4-table', 'lg4-proscons', 'lg5-stones', 'lg5-tictactoe', 'lg5-twenty', 'lg5-halves', 'lg5-code', 'lg5-bridge', 'lg5-scale', 'lg5-one-stroke',
+  'tm-camellia-1', 'tm-camellia-2', 'tm-bombom-1', 'tm-bombom-2', 'tm-bombom-3', 'tm-lucky-day-1', 'tm-lucky-day-2', 'tm-lucky-day-3', 'th-heosaeng-1', 'th-heosaeng-2', 'tf-chunhyang-1', 'tf-chunhyang-2', 'tf-chunhyang-3', 'tf-guunmong-1', 'tf-guunmong-2', 'tf-guunmong-3', 'tb-last-leaf', 'tb-gift-magi', 'tb-last-class', 'tc-chameleon', 'tc-clerk-death', 'tc-bet', 'tc-necklace', 'tc-twenty-years',
 ]);
