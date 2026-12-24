@@ -17,10 +17,23 @@ export function voiceKey(voice, speed, text) {
 
 const openCache = () => (self.caches ? caches.open(CACHE).catch(() => null) : Promise.resolve(null));
 
+// 잠깐 끊긴 것 때문에 큰 음성 모델을 받지 않도록 몇 번 다시 받아 봄. 파일이 없으면(404) 바로 돌려줌
+async function get(url) {
+  for (const ms of [500, 1500, 4000, 0]) {
+    try {
+      const r = await fetch(url);
+      if (r.ok || r.status === 404) return r;
+      if (!ms) return r;
+    } catch (e) { if (!ms || navigator.onLine === false) throw e; }
+    await new Promise((f) => setTimeout(f, ms));
+  }
+  return null;
+}
+
 async function getTable(url) {
   const cache = await openCache();
   try {
-    const r = await fetch(url);
+    const r = await get(url);
     if (r.status === 404) return null;
     if (!r.ok) throw new Error(`${r.status}`);
     cache?.put(url, r.clone()).catch(() => {});
@@ -36,7 +49,7 @@ async function getAudio(url, h) {
   const key = `${url}?h=${h}`;
   const hit = await cache?.match(key);
   if (hit) return hit.arrayBuffer();
-  const r = await fetch(url);
+  const r = await get(url);
   if (!r.ok) throw new Error(`목소리 파일 ${r.status}`);
   const buf = await r.arrayBuffer();
   if (cache) {
