@@ -2,10 +2,9 @@
 // 안띠엠 — 다부진 몸, 짧은 머리에 짙은 머리띠 끈, 소매 없는 웃옷과 걷어 올린 바지, 등에 멘 삿갓    아내 — 넓은 잎 모자(논라), 어깨로 늘인 긴 머리, 밝은 긴 옷에 짙은 바지
 // 임금 — 꽃잎 모양 앞판이 달린 띠관과 상투, 짙은 긴 옷에 동심원 청동 가슴판, 은빛 짧은 수염    신하 — 껑충하고 좁은 어깨, 납작한 검은 두건, 붉은 비단옷을 자랑    새들 — 하얀 바닷새, 짙은 날개 끝
 import stage from './kit-stage.js';
-import look from './kit-look.js';
 export default (k) => {
   const { K, L, RED, A, N, G, P, cut, at, fist } = k;
-  const TAN = '#c8a05a', MID = '#7d5a30', st = stage(k), lk = look(k);
+  const TAN = '#c8a05a', MID = '#7d5a30', st = stage(k);
   const line = (d, sw = 6, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" ${x}`);
   const ink = (c, sw = 3) => `fill="${c}" stroke="${K}" stroke-width="${sw}" stroke-linejoin="round"`;
   const dot = (x, y, r, c = L, x2 = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${x2}/>`;
@@ -82,7 +81,7 @@ export default (k) => {
     // 하얀 새와 까만 씨앗
     { ko: [11, 12, 13], en: [9, 10, 11], sky: 'dawn', light: [0.5, 0.35], draw: () => { const s = at.step; return s === 0 ? `${sea(480)}${sand(610)}${A([[330, 170, 1.5], [620, 250, 1.8], [900, 150, 1.4]].map(([x, y, z], i) => G(x, y, bird(z, true))).join(''), { t: [[0, 0], [14, -10]] })}`
       : s === 1 ? `${sand(610)}${line('M-40,470 C300,430 700,480 1240,420', 34)}${G(330, 420, bird(2.1, true))}${G(790, 420, bird(2.3, true), 1, -1)}${line('M530,250 l20,-30 M560,280 l34,-14 M470,240 l-2,-36', 7)}${N('새들', 420, 200)}`
-        : `${G(420, 800, tiem({ mood: 'smile', mouth: 'open', eyes: 'dot', hd: 8, arm: [78, -120], arm2: [-40, -90] }), 2.4)}${G(790, 520, lk.hand({ pose: 'cup', wear: 'none', skin: 'light' }), 1.1)}${G(790, 492, [[-60, 0], [-20, -12], [24, -8], [-36, 22], [8, 18], [52, 14]].map(([x, y], i) => G(x, y, P('M0,-16 C13,-3 13,15 0,15 C-13,15 -13,-3 0,-16Z', ink(K, 1)) + cut('M-4,4 q0,-8 4,-10', 2.4), 1, 1, i * 40)).join(''))}${N('안띠엠', 415, 130)}`; } },
+        : `${G(470, 800, tiem({ mood: 'smile', mouth: 'open', eyes: 'dot', hd: 8, arm: [70, -120], arm2: [-40, -90], hold: P('M-4,-8 C14,2 44,2 62,-12 C74,-16 74,-4 64,4 C44,18 14,18 -4,9Z', ink(L, 2.6)) + [[14, -8], [30, -10], [46, -11], [23, -22], [39, -24]].map(([x, y], n) => G(x, y, P('M0,-16 C13,-3 13,15 0,15 C-13,15 -13,-3 0,-16Z', ink(K, 1)), 0.48, 1, n * 40)).join('') }), 2.4)}${N('안띠엠', 465, 130)}`; } },
     // 심고 물 주고, 덩굴에 열매
     { ko: [14, 15], en: [11, 12], sky: 'day', light: [0.5, 0.4], draw: () => at.step === 0 ? `${dot(980, 120, 54, L, `stroke="${K}" stroke-width="4"`)}${sea(440)}${sand(590)}${G(330, 650, tiem({ lean: 14, mood: 'smile', arm: [90, -120], arm2: [40, -100], hold: G(14, 10, P('M-34,-20 C-34,26 34,26 34,-20Z', ink(TAN, 3.4)) + line('M34,-10 C60,0 66,20 70,40', 5, L) + [[70, 50], [60, 76], [78, 100], [66, 126]].map(([x, y]) => dot(x, y, 6, L, `stroke="${K}" stroke-width="2.6"`)).join('')) }), 1.7)}${[620, 760, 900, 1040].map((x, i) => G(x, 640, P('M-44,6 C-30,-14 30,-14 44,6Z', ink(TAN, 3)) + line('M0,-6 V-34', 6) + P('M0,-32 C-24,-34 -28,-52 -26,-58 C-10,-58 0,-46 0,-32 C2,-46 14,-58 28,-56 C28,-46 20,-34 0,-32Z', ink(MID, 2.6)), 1 + (i % 2) * 0.2)).join('')}`
       : `${sea(300)}${sand(420)}${vine(500)}${vine(620)}${[[180, 560, 1.4], [430, 600, 1.7], [700, 550, 1.3], [930, 610, 1.8], [1120, 540, 1.1]].map(([x, y, z], i) => A(G(x, y, melon(z)), { r: i % 2 ? [-4, 5] : [4, -5], o: [x, y + 40 * z] })).join('')}` },
