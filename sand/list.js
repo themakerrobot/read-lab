@@ -27,4 +27,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'nt6-flatfish', 'nt6-electric-eel', 'nt6-eel-journey', 'nt6-squid-ink', 'nt6-pearl', 'nt6-weddell-seal', 'nt6-manta-ray', 'nt6-anglerfish', 'nt6-stickleback', 'nt6-otter-kelp',
   'nt7-dragonfly', 'nt7-mantis', 'nt7-rhino-beetle', 'nt7-ladybug', 'nt7-cricket', 'nt7-water-strider', 'nt7-diving-beetle', 'nt7-antlion', 'nt7-silkworm', 'nt7-salamander',
   'nt7-woodpecker', 'nt7-cuckoo', 'nt7-swallow', 'nt7-owl', 'nt7-hummingbird', 'nt7-magpie', 'nt7-crane', 'nt7-flamingo', 'nt7-kestrel', 'nt7-crow',
+  'pr-cinderella', 'pr-puss-in-boots', 'pr-sleeping-beauty', 'pr-fairies', 'pr-tom-thumb', 'foolish-wishes', 'riquet-tuft',
 ]);
