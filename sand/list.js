@@ -52,4 +52,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'wd2-tortoise', 'wd2-firstdrum', 'wd2-elephantbet', 'wd2-baobab', 'wd2-waterdance', 'wd3-firebird', 'wd3-baba-yaga', 'wd3-yaga-cat',
   'gs-saeong', 'gs-ugong', 'gs-sujudaeto', 'gs-osip', 'gs-eobuji', 'gs-josam', 'gs-jeongjeo', 'gs-hwasa',
   'wd3-long-broad', 'wd3-troll-stone', 'wd3-domovoi', 'wd3-leprechaun', 'wd3-eggshell', 'wd3-red-dragon', 'wd3-selkie', 'wd3-finn-lund',
+  'gs2-daegi', 'gs2-samyeon', 'gs2-samgo', 'gs2-cheongchul', 'gs2-tosa', 'gs2-dadaik', 'gs2-baekmun', 'gs2-jukma',
 ]);
