@@ -84,7 +84,7 @@ export default (k) => {
     S([7], [], 'late', [0.6, 0.4], () => `${lens(`${P('M440,0 H1080 V640 H440Z', ink(TAN, 0))}${P('M520,640 V230 C520,20 1000,20 1000,230 V640Z', ink(MID, 8))}${line('M760,80 V640', 6)}${P('M620,200 H900 V490 H620Z', ink(L, 6))}${G(700, 300, sick({ hd: 0 }).replace(/translate\(-54,-96\) rotate\(-72\) scale\(0.95,0.95\)/, 'translate(0,190) scale(.95,.95)'), 0.95)}${line('M770,330 H814 L800,316 M814,330 L800,344', 7)}${heart(856, 326, 0.95)}${dot(620, 200, 8, K)}${dot(900, 200, 8, K)}`)}${G(180, 760, one({ mood: 'talk', eyes: 'shut', brow: 'up', arm: [70, -186] }), 1.75)}${G(300, 432, scope, 1.4)}${N('첫째', 180, 210)}`),
     // 내 양탄자를 타고 가자
     S([8, 9], [7, 8], 'day', [0.5, 0.4],
-      () => `${soil(600)}${G(640, 610, rug(380), 1.1)}${G(480, 640, two({ kneel: true, mood: 'happy', mouth: 'open', arm: [92, -170], arm2: [-60, -100] }), 1.75)}${G(1110, 660, one({ walk: true, mood: 'smile', brow: 'angry', arm: [40, -96], hold: G(0, 10, scope, 0.6, 1, 60), arm2: [-60, -120] }), 1.2, -1)}${N('둘째', 470, 200)}`,
+      () => `${soil(600)}${G(640, 610, rug(380), 1.1)}${G(480, 640, two({ kneel: true, mood: 'happy', mouth: 'open', arm: [92, -170], arm2: [-60, -100] }), 1.75)}${G(1110, 660, one({ walk: true, mood: 'smile', brow: 'up', arm: [40, -96], hold: G(0, 10, scope, 0.6, 1, 60), arm2: [-60, -120] }), 1.2, -1)}${N('둘째', 470, 200)}`,
       () => `${soil(610)}${G(1000, 600, rug(240), 1)}${G(480, 650, three({ walk: true, mood: 'laugh', lean: 12, arm: [84, -190], hold: G(8, -22, apple(1)), arm2: [-80, -130] }), 2)}${line('M270,330 h-70 M250,400 h-90 M270,470 h-70', 9)}${N('셋째', 500, 130)}`),
     // 슈웅
     S([10], [9], 'day', [0.5, 0.35], () => `${cloud(150, 470, 1.1)}${cloud(1080, 160, 0.9)}${cloud(980, 600, 1.3)}<g transform="rotate(-7,600,400)">${G(610, 430, fly(), 1.4)}${line('M170,390 h-130 M160,450 h-170 M190,510 h-120', 10)}</g>`),
@@ -93,7 +93,7 @@ export default (k) => {
     // 아픈 공주, 사과를 드리다
     S([12, 13, 14], [10, 11, 12], 'dusk', [0.5, 0.4],
       () => `${room}${G(860, 640, bed(sick()), 1)}${G(390, 720, king({ mood: 'sad', eyes: 'dot', brow: 'sad', mouth: 'sad', arm: [92, -150], arm2: [-60, -110] }), 1.7)}${N('임금님', 380, 200)}`,
-      () => `${room}${G(760, 640, bed(G(-90, -56, prin({ sit: true, mood: 'sad', eyes: 'dot', pale: true, arm: [80, -120], arm2: [-40, -90] }), 1.1), true), 1.1)}${G(1010, 700, three({ mood: 'smile', brow: 'sad', arm: [86, -160], hold: G(10, -20, apple(1)), arm2: [-40, -84] }), 1.7, -1)}${G(170, 680, king({ mood: 'sad', eyes: 'dot', arm: [40, -110], arm2: [-30, -110] }), 1.25)}`,
+      () => `${room}${G(760, 640, bed(G(-90, -56, prin({ sit: true, mood: 'sad', eyes: 'dot', pale: true, arm: [80, -120], arm2: [-40, -90] }), 1.1), true), 1.1)}${G(1010, 700, three({ mood: 'smile', brow: 'sad', arm: [86, -160], hold: G(10, -20, apple(1)), arm2: [-40, -84] }), 1.7, -1)}${G(170, 680, king({ mood: 'sad', eyes: 'dot', brow: 'sad', mouth: 'sad', arm: [40, -110], arm2: [-30, -110] }), 1.25)}`,
       () => `${rays(600, 330, 340, 11, -200, 20, 40, TAN, 11)}${G(570, 860, prin({ mood: 'happy', blush: true, mouth: 'open', arm: [78, -158], arm2: [-60, -110] }), 2.75)}${G(792, 392, apple(2.6, 1))}`),
     // 하나도 안 아파요
     S([15, 16], [13, 14], 'day', [0.5, 0.4],
