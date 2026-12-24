@@ -1,7 +1,7 @@
 // 모래그림 부품: 소공녀(sd-princess-1~5). 인물은 원작 글의 묘사로 새로 지음. 사람 짓는 틀은 kit-city.js, 짐승은 kit-fur.js
 //   import pr from './kit-princess.js';  const Q = pr(k), { SC, sara, emily, … } = Q;  모두 (x, y, 크기, { n: 1 이름표, mood, arm, … }, 좌우)
 // sara 세라 — 어깨에 닿는 짧고 숱 많은 검은 머리(끝이 살짝 말림), 깊은 눈, 진한 벨벳 옷과 레이스 깃 { party: 1 } 분홍 잔치옷 { poor: 1 } 작아진 검은 옷과 기운 자국, 낡은 큰 구두
-// emily 인형 에밀리 — 옅은 갈색 긴 곱슬, 점 눈, 흰 옷(크기 .5 안팎)   papa 크루 대위 — 옅은 머리, 짧은 콧수염, 놋단추 웃옷
+// emily 인형 에밀리 — 옅은 갈색 긴 곱슬, 점 눈, 흰 옷(크기 .5 안팎)   papa 크루 대위 — 밤색 머리, 콧수염, 놋단추 웃옷
 // min 민친 선생님 — 키 크고 뻣뻣함, 가운데 가르마에 쪽 찐 머리, 가는 눈썹, 잠긴 검은 옷과 붉은 브로치   erm 에먼가드 — 통통한 볼, 하나로 땋아 늘인 옅은 머리   lot 로티 — 아주 작음, 뽀글머리, 리본
 // becky 베키 — 큰 두건, 볼의 검댕, 헐렁한 앞치마   lav 라비니아 — 키 큰 아이, 물결 머리에 큰 리본, 치켜든 턱   law 변호사 — 대머리, 구레나룻, 검은 옷   baker 빵집 아주머니   waif 배고픈 소녀 — 헝클어진 머리, 해진 숄
 // carr 캐리스퍼드 — 여윈 볼, 짙은 눈그늘, 실내복 { chair: 1 } 안락의자와 담요   ram 람 다스 — 갈색 살빛, 흰 터번과 흰 옷에 띠, 곧은 자세   mouse 생쥐   ape 흰 털 원숭이(작게, 람 다스와 떨어뜨려 둠)
@@ -12,7 +12,7 @@ export default (k) => {
   const C = city(k), { K, L, RED, A, N, G, P, TAN, MID, PALE, line, box, cap, rect, dot, oval, list } = C;
   const SKIN = '#b8874c', INKY = '#4a3018';
   // 어깨에 살빛이 비치지 않게: 긴소매는 팔도 옷 색, 짧은 소매는 어깨를 옷 색으로 덮음
-  const person = (name, v) => { const { w = 25, leg = 44, tor = 58, aw = 16, c = MID, skin = L, sleeve = 48 } = v, y = -leg - tor + 12; return C.person(name, sleeve >= 88 ? { ...v, cl: c, hand: skin } : { ...v, top: [-1, 1].map((q) => dot(q * (w - 5), y, aw / 2, c)).join('') }); };
+  const person = (name, v0) => { const v = { overB: '', ...v0 }, { w = 25, leg = 44, tor = 58, aw = 16, c = MID, skin = L, sleeve = 48 } = v, y = -leg - tor + 12; return C.person(name, sleeve >= 88 ? { ...v, cl: c, hand: skin } : { ...v, top: [-1, 1].map((q) => dot(q * (w - 5), y, aw / 2, c)).join('') }); };
   const rnd = (i) => { const v = Math.sin(i * 12.9898 + 4.1) * 43758.5453; return v - Math.floor(v); };
   const lace = (y, r = 26) => `${list(7, (i) => { const a = Math.PI * (0.06 + (i * 0.88) / 6); return dot((r * Math.cos(a)).toFixed(1), (y + r * 0.62 * Math.sin(a)).toFixed(1), 6.2, L, 3); })}${box(`M${-r},${y} Q0,${y + r * 1.25} ${r},${y} Q0,${y + 8} ${-r},${y}Z`, L, 3)}`;
   // ── 세라 ──
@@ -31,7 +31,7 @@ export default (k) => {
   const em0 = person('', { fw: 36, ft: 36, fc: 34, sq: 0.7, hair: 'none', hc: TAN, hat: box('M-39,8 C-50,-58 50,-58 39,8 C30,-14 12,-22 0,-30 C-12,-22 -30,-14 -39,8Z', TAN, 4) + box('M0,-44 L-22,-58 V-34Z M0,-44 L22,-58 V-34Z', RED, 3), blush: 1, c: L, c2: L, skirt: 28, sleeve: 40, foot: MID, pants: 0, w: 20, hw: 24, leg: 42, tor: 50, aw: 12, lw: 12, hy: -31, over: `${lace(-90, 22)}${line('M-24,-46 H24', 6, TAN)}${line('M-34,-14 q9,8 17,0 t17,0 t17,0 t17,0', 3.4, TAN)}` });
   const emily = (x, y, s = 0.5, o = {}, f = 1) => em0(x, y, s, { under: G(0, -123, emHair), er: 7, brow: 'soft', eyes: 'dot', mouth: 'smile', arm: [32, 30], arm2: [-32, 30], ...o }, f);
   // ── 어른 ──
-  const papa = person('아빠', { tall: 294, fw: 37, ft: 38, fc: 42, sq: 0.62, hair: 'part', hc: TAN, tache: 1, tc: TAN, my: 23, c: MID, c2: L, sleeve: 92, pants: 100, w: 30, hw: 33, leg: 70, tor: 76, hy: -37, foot: K, over: `${box('M-13,-146 L0,-116 L13,-146Z', L, 3)}${box('M-5,-138 H5 L8,-108 L0,-98 L-8,-108Z', RED, 3)}${[-104, -86, -70].map((y) => dot(-12, y, 4.4, '#e2b84e', 3) + dot(12, y, 4.4, '#e2b84e', 3)).join('')}${line('M-32,-120 h12 M20,-120 h12', 6, TAN)}` });
+  const papa = person('아빠', { tall: 294, fw: 37, ft: 38, fc: 42, sq: 0.62, hair: 'part', hc: MID, hatB: line('M-18,-24 q-6,22 0,44 M0,-32 v54 M18,-24 q6,22 0,44', 3.4), tache: 1, tc: MID, my: 23, c: MID, c2: L, sleeve: 92, pants: 100, w: 30, hw: 33, leg: 70, tor: 76, hy: -37, foot: K, over: `${box('M-13,-146 L0,-116 L13,-146Z', L, 3)}${box('M-5,-138 H5 L8,-108 L0,-98 L-8,-108Z', RED, 3)}${[-104, -86, -70].map((y) => dot(-12, y, 4.4, '#e2b84e', 3) + dot(12, y, 4.4, '#e2b84e', 3)).join('')}${line('M-32,-120 h12 M20,-120 h12', 6, TAN)}` });
   const mHair = `${box('M-34,2 C-44,-54 44,-54 34,2 C30,-16 16,-26 0,-32 C-16,-26 -30,-16 -34,2Z', MID, 4)}${line('M0,-32 V-42 M-26,-20 Q-14,-34 0,-38 M26,-20 Q14,-34 0,-38', 3)}`;
   const min = person('민친선생님', { tall: 318, fw: 31, ft: 38, fc: 47, sq: 0.45, hair: 'none', hc: MID, hat: `${box('M-20,-34 C-28,-68 28,-68 20,-34Z', MID, 4)}${mHair}`, hatB: `${box('M-34,2 C-44,-54 44,-54 34,2 C32,30 20,44 0,44 C-20,44 -32,30 -34,2Z', MID, 4)}${dot(0, -30, 20, MID, 4)}${line('M-10,-32 q10,-10 20,0 M-10,-24 q10,10 20,0', 3)}`, my: 27, e: 13, ey: 2, c: K, c2: K, skirt: 58, sleeve: 94, w: 23, hw: 25, leg: 68, tor: 74, hy: -40, foot: K, nose: 'M-1,-2 L-5,14 H3', over: `${box('M-16,-152 H16 L19,-134 Q0,-124 -19,-134Z', L, 4)}${dot(0, -128, 7.5, RED, 3)}${[-108, -92, -76].map((y) => dot(0, y, 3.6, PALE)).join('')}${line('M-23,-64 H23 M-12,-54 L-24,-6 M12,-54 L24,-6', 3.6, MID)}`, overB: line('M-23,-64 H23 M0,-140 V-70 M-12,-54 L-24,-6 M12,-54 L24,-6', 3.6, MID) });
   const law = person('변호사', { tall: 288, fw: 38, ft: 38, fc: 40, sq: 0.65, hair: 'bald', old: 1, glasses: 1, beard: cap('M-40,2 L-44,30 Q-34,40 -24,28 L-32,8Z M40,2 L44,30 Q34,40 24,28 L32,8Z', MID), c: K, c2: K, sleeve: 92, pants: 100, w: 31, hw: 36, leg: 64, tor: 76, hy: -36, foot: K, over: `${box('M-13,-140 L0,-96 L13,-140Z', L, 3)}${cap('M-4,-134 H4 L6,-104 L0,-98 L-6,-104Z')}${line('M-14,-140 L-2,-84 V-52 M14,-140 L2,-84', 3, TAN)}` });
