@@ -65,4 +65,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'wf-hare-tug-of-war', 'wf-honeyguide', 'wf-sky-far-away', 'wf-rabbit-sticky-doll', 'wf-coyote-cheese-moon', 'wf-fox-sky-party', 'wf-night-coconut', 'wf-possum-tail',
   'wf-coyote-fire', 'wf-coyote-stars', 'wd3-corn-gift', 'wd3-rainbow-snake', 'wd3-maui-sun', 'wd3-jaguar-fire', 'wd3-hummingbird',
   'never-angry', 'road-stones', 'solomon-judge', 'king-feast', 'david-spider', 'tm2-feathers', 'tm2-chimney', 'tm2-donkey-jewel',
+  'tm2-tightrope', 'tm2-goat-house', 'tm2-akiva', 'tm2-short-road', 'tm2-fox-fish', 'tm2-desert-tree', 'tm2-clay-jar', 'tm2-snake-tail', 'three-friends', 'magic-apple', 'fox-vineyard', 'carob-tree', 'tongue', 'all-for-good', 'boat-hole', 'one-foot',
 ]);
