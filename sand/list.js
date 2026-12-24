@@ -57,4 +57,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'gs-gakju', 'gs-hoga', 'gs-maengmo', 'gs2-gwanpo', 'gs2-wasin', 'gs2-hyeongseol', 'gs2-gyeolcho', 'gs2-nangjung', 'gs2-ilgeo', 'gs2-deungyong', 'gs2-giu', 'gs2-mosun', 'gs2-toego', 'gs2-samin', 'gs3-mabu', 'gs3-noma',
   'gs4-ongo', 'gs4-geumui', 'gs4-pajuk', 'gs4-baesu', 'gs4-jirok', 'gs4-eupcham', 'gs4-chiljong', 'gs4-cheongo', 'gs4-munjeon', 'gs4-gyoeon', 'gs4-dongbyeong', 'gs4-gakgol', 'gs4-tasan', 'gs4-guu', 'gs4-yeonmok', 'gs4-yangdu',
   'pv-kind-words', 'pv-saving', 'pv-birds-mice', 'pv-habit', 'pv-barn', 'pv-paper', 'pv-monkey', 'pv-lamp',
+  'gs3-sunmang', 'gs3-ori', 'gs3-gaegwa', 'gs3-hwaryong', 'gs3-baekbal', 'gs3-gwalmok', 'gs3-gungye', 'gs3-gwayu', 'gs4-jeolcha', 'gs4-gyereuk', 'gs4-mibong', 'gs4-nanhyeong',
 ]);
