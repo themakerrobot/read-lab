@@ -26,7 +26,7 @@ export default (k) => {
   const gran = mk('할머니', { H: 46, hair: 'granny', c: SOIL, wear: 'flower', skirt: true });
   const woo = mk('우진', { hair: 'crop', c: PALE, over: P('M0,-92 l5,11 l12,1 l-9,8 l3,12 l-11,-6 l-11,6 l3,-12 l-9,-8 l12,-1Z', `fill="${RED}"`) });
   const crew = mk('승무원', { H: 72, hair: 'up', c: SOIL, over: `${line('M0,-160 V-86', 4, L)}${P('M-20,-182 Q0,-168 20,-182 L14,-164 L26,-146 L8,-152 L0,-164 L-8,-152 L-26,-146 L-14,-164Z', `fill="${RED}"`)}`, skirt: true });
-  const plane = (x, y, s = 1, r = 0, gear = 0) => G(x, y, `${gear ? `${line('M118,18 V44 M-22,18 V44', 7)}${dot(118, 48, 11)}${dot(-32, 48, 11)}${dot(-10, 48, 11)}${[118, -32, -10].map((q) => dot(q, 48, 4, L)).join('')}` : ''}${n.airplane()}`, s, 1, r);
+  const plane = (x, y, s = 1, r = 0, gear = 0) => G(x, y, `${gear ? `${line('M118,18 V44 M-73,10 V46 M-84,48 H-62', 7)}${dot(118, 48, 11)}${dot(-86, 48, 11)}${dot(-62, 48, 11)}${[118, -86, -62].map((q) => dot(q, 48, 4, L)).join('')}` : ''}${n.airplane()}`, s, 1, r);
   const cloud = (x, y, s = 1, o = 1) => G(x, y, `<g opacity="${o}">${P('M-90,20 C-124,16 -120,-24 -84,-22 C-80,-58 -28,-66 -12,-38 C8,-64 60,-52 58,-20 C96,-26 108,16 78,20Z', `fill="${L}" stroke="${K}" stroke-width="6"`)}</g>`, s);
   const run = (y = 520) => `${fill(`M-40,${y} H1240 V715 H-40Z`, SOIL)}${line(`M-40,${y + 80} H1240`, 9, L, 1, 'stroke-dasharray="70 50"')}`;
   // 비행기 안: 벽과 둥근 창(창 속 그림), 등받이
