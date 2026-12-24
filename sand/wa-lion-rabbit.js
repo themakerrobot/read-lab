@@ -43,7 +43,7 @@ export default (k) => {
   const fang = P('M18,22 l8,-2 l-3,12Z', ink(L, 1.8));
   const lion = ({ mad = false, wet = false, front = '', ...o } = {}) => beast(wet ? 'wet' : 'lion', { big: 1.5, front: (mad ? brows(2) : '') + (o.open ? '' : fang) + front, ...o });
   const face = (o = {}) => { const { mad, wet, front = '', ...r } = o; return bhead(wet ? 'wet' : 'lion', { ...r, front: (mad ? brows(2) : '') + front }); };
-  const roar = G(0, 3, P('M-9,15 C-2,19 16,19 23,15 C26,32 18,44 7,44 C-4,44 -12,32 -9,15Z', `fill="${K}"`) + P('M-4,17 l5,9 l4,-8Z M18,17 l-5,9 l-4,-8Z', `fill="${L}"`) + P('M-1,37 q8,-9 16,0 q-8,7 -16,0Z', `fill="${RED}"`));
+  const roar = G(0, 3, P('M-15,12 C-18,34 -10,51 7,51 C24,51 32,34 29,12 C18,16 -4,16 -15,12Z', ink(L, 2)) + P('M-9,15 C-2,19 16,19 23,15 C26,32 18,44 7,44 C-4,44 -12,32 -9,15Z', `fill="${K}"`) + P('M-4,17 l5,9 l4,-8Z M18,17 l-5,9 l-4,-8Z', `fill="${L}"`) + P('M-1,37 q8,-9 16,0 q-8,7 -16,0Z', `fill="${RED}"`));
   const scarf = P('M-26,-124 C-10,-112 14,-112 30,-124 L32,-110 C14,-98 -12,-98 -28,-110Z M20,-108 L40,-78 L26,-74 L10,-104Z', ink(RED, 2.6));
   const rabbit = (o = {}) => beast('rabbit', { deco: scarf, ...o });
   const deer = (o = {}) => beast('deer', { big: 1.25, ...o });
@@ -99,7 +99,7 @@ export default (k) => {
     // 멀리 떠남
     { ko: [23], en: [20], sky: 'dusk', light: [0.5, 0.45], draw: () => `${st.mtRidge({ op: 0.35, y: 400 })}${st.farRoad({ x: 640, y: 400, w: 260, bend: 90, posts: '' })}${G(650, 470, lion({ wet: true, walk: true, mood: 'sad', hd: 12, lean: 8 }), 0.55)}${leaf(60, 715, 20, 2.2, K)}${leaf(170, 740, 44, 1.8, K)}${leaf(1140, 715, -20, 2.2, K)}${leaf(1030, 740, -44, 1.8, K)}` },
     // 평화
-    { ko: [24, 25], en: [21, 21], sky: 'day', light: [0.5, 0.4], draw: () => at.step === 0 ? `${earth(620)}${G(710, 690, deer({ mood: 'happy', open: true, hd: 8, lean: 6, arm: [66, -84], arm2: [-40, -80] }), 2, -1)}${G(430, 690, rabbit({ mood: 'happy', hd: -8, arm: [60, -120], arm2: [-40, -80] }), 1.5)}${N('사슴', 690, 160)}`
+    { ko: [24, 25], en: [21, 22], sky: 'day', light: [0.5, 0.4], draw: () => at.step === 0 ? `${earth(620)}${G(710, 690, deer({ mood: 'happy', open: true, hd: 8, lean: 6, arm: [66, -84], arm2: [-40, -80] }), 2, -1)}${G(430, 690, rabbit({ mood: 'happy', hd: -8, arm: [60, -120], arm2: [-40, -80] }), 1.5)}${N('사슴', 690, 160)}`
       : `${jungle(560)}${canopy}${line('M560,40 C600,120 660,170 662,320', 11)}${earth(610)}${A(G(560, 500, monkey({ mood: 'laugh', arm: [76, -190], arm2: [-80, -140], lean: 0 }), 1.35), { r: [-4, 5], o: [560, 40] })}${G(260, 640, deer({ mood: 'happy', arm: [66, -140], arm2: [-60, -130] }), 1.3)}${G(900, 640, rabbit({ mood: 'laugh', arm: [70, -160], arm2: [-70, -160] }), 1.15)}${bush(1100, 660, 0.7)}${N('원숭이', 690, 230)}${N('사슴', 265, 260)}` },
     // 옛 우화집, 작지만 지혜롭게
     { ko: [26, 27], en: [22, 23], sky: 'day', light: [0.5, 0.45], draw: () => at.step === 0 ? `${[0, 1, 2].map((i) => P(`M150,${160 + i * 150} H1050 V${280 + i * 150} H150Z`, ink(i % 2 ? TAN : L, 5))).join('')}${line('M330,130 V600 M870,130 V600', 6, RED)}${G(230, 270, rabbit(), 0.42)}${line('M380,200 h440 M380,236 h360', 5, MID)}${G(965, 272, well, 0.4)}${G(600, 428, lion({ mad: true, mouth: 'flat' }), 0.46)}${line('M190,350 h100 M190,386 h80 M380,350 h120 M380,386 h100 M700,350 h120 M700,386 h90 M910,350 h100 M910,386 h80', 5, MID)}${G(230, 572, deer(), 0.38)}${G(965, 575, monkey(), 0.42)}${line('M380,500 h440 M380,536 h300', 5, MID)}`
