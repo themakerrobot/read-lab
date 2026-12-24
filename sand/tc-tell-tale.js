@@ -7,6 +7,7 @@ export default (k) => {
   const T = teen(k), { K, L, RED, G, SC, TAN, MID, PALE, line, box, cap, rect, dot, oval, list, dim, doll, bust, cam, aura, shade, gloom, sil, room, win, chair, house, lamp, tree, moonT, alt, A } = T;
   const MOP = `${box('M-22,14 L-24,-6 C-28,-30 -12,-37 2,-36 C18,-37 26,-22 23,-4 L20,-12 L17,4 L13,-12 L7,-4 L2,-15 L-6,-2 L-10,-13 L-15,10Z', K, 3)}`;
   const na = doll('나', { top: 'blouse', c: PALE, c2: K, bottom: 'slim', hair: 'none', hat: MOP, thin: 1, w: 18, ch: 32, bw: 21, tor: 104, leg: 70, foot: K, over: `${box('M-20,-98 L4,-90 L26,-98 L24,2 H-20Z', MID, 3.4)}${line('M4,-90 V0', 2.4, L)}${list(5, (i) => dot(9, -80 + i * 17, 2.6, L))}` });
+  const VEST = `${box('M-20,-98 L4,-90 L26,-98 L24,2 H-20Z', MID, 3.4)}${line('M4,-90 V0', 2.4, L)}${list(5, (i) => dot(9, -80 + i * 17, 2.6, L))}`;
   const naB = na.with({ hat: '', hair: 'shag', over: box('M-22,-96 H22 L20,2 H-20Z', MID, 3.4) });
   const NCAP = `${box('M-25,-8 C-30,-44 6,-62 -40,-66 C-10,-80 30,-46 27,-12 Q2,-24 -25,-8Z', L, 4)}${dot(-42, -64, 8, PALE, 3)}${line('M-24,-12 Q2,-28 27,-16', 3, TAN)}`;
   const FILM = `${dot(13.5, -1, 6.4, L, 2.4)}${dot(13.5, -1, 3, PALE, 1.4)}`;
@@ -28,7 +29,7 @@ export default (k) => {
   const black = (o = 0.62) => gloom(o);
   return [
     // 1 나는 미치지 않았다
-    SC([0], [0], 'late', [0.5, 0.5], () => `${black(0.35)}${aura(600, 520, 520, 0.95)}${dim(sil(K, G(840, 700, na.at({ view: 'front' }).g, 3.2)), 0.35)}${bust(na, 560, 470, 3.9, { n: 1, mood: 'wow', brow: 'soft', mouth: 'open', arm: [20, 76], arm2: [30, 76] })}${rect(-40, 620, 1280, 100, MID, 6)}${T.candle(560, 626, 1.15)}`),
+    SC([0], [0], 'late', [0.5, 0.5], () => `${black(0.35)}${aura(600, 520, 520, 0.95)}${dim(sil(K, G(840, 700, na.at({ view: 'front' }).g, 1.95)), 0.35)}${bust(na, 560, 470, 3.9, { n: 1, mood: 'wow', brow: 'soft', mouth: 'open', arm: [20, 76], arm2: [30, 76] })}${rect(-40, 620, 1280, 100, MID, 6)}${T.candle(560, 626, 1.15)}`),
     // 2 한집에 사는 노인
     SC([2], [3], 'dusk', [0.65, 0.35], () => `${room(TAN, 570, MID, 0.6)}${win(860, 80, 170, 250, { cur: PALE })}${clock(140, 572, 1.15)}${aura(760, 420, 330, 0.85)}${G(840, 640, `${box('M-90,0 V-200 C-90,-240 -30,-240 -30,-200 V-90 H80 V0Z', TAN, 6)}`, 1.15, -1)}${old(830, 640, 1.5, { pose: 'stool', hip: [-14, -84], mood: 'faint', arm: [50, 30], arm2: [56, 36], hold2: box('M-30,-10 Q-14,-18 0,-8 Q14,-18 30,-10 V14 Q14,6 0,16 Q-14,6 -30,14Z', L, 3) }, -1)}${na(430, 645, 1.6, { mood: 'faint', arm: [62, 20], hold: G(6, -6, `${line('M-34,4 H34', 7)}${box('M-14,0 C-20,-18 -18,-26 -14,-28 H14 C18,-26 20,-18 14,0Z', L, 3)}${line('M16,-22 q14,2 2,14', 3)}`), arm2: [54, 24] })}`),
     // 3 독수리 같은 눈
@@ -54,7 +55,7 @@ export default (k) => {
     // 13 바로 그 자리 위의 의자
     SC([20], [21], 'late', [0.5, 0.35], () => `${black(0.12)}${room(TAN, 470, MID, 0.5)}${aura(600, 250, 460, 0.9)}${win(120, 60, 150, 230, { night: 1 })}${chair(470, 490, 1.05)}${chair(712, 490, 1.05, -1)}${chair(872, 490, 1.05, -1)}${p1(480, 490, 1.35, { pose: 'stool', hip: [-14, -76], mood: 'laugh', arm: [50, 40], arm2: [40, 60] })}${p2(700, 490, 1.35, { pose: 'stool', hip: [-14, -76], mood: 'smile', arm: [44, 10], arm2: [50, 60] }, -1)}${p3(860, 490, 1.35, { pose: 'stool', hip: [-14, -76], mood: 'smile', arm: [40, 60] }, -1)}${na(260, 490, 1.4, { mood: 'faint', eyes: 'wide', arm: [56, 0], arm2: [30, 60] })}${rect(-40, 490, 1280, 30, TAN, 6)}${line('M160,490 v30 M400,490 v30 M560,490 v30 M720,490 v30 M880,490 v30 M1060,490 v30', 5)}${cap('M-40,520 H1240 V715 H-40Z')}${wave(640, 640, 3, 50, 50, PALE, 0.6, 0.45, 6)}`),
     // 14 더 크게, 더 크게
-    SC([22], [23], 'late', [0.5, 0.45], () => `${black(0.4)}${wave(600, 690, 9, 90, 74, L, 0.95, 0.9, 9)}${aura(600, 330, 330, 0.7)}${bust(na, 600, 500, 3.5, { n: 1, view: 'front', hat: MOP + box('M-17,-6 q4,7 0,10 q-4,-3 0,-10Z M16,-14 q4,7 0,10 q-4,-3 0,-10Z', L, 1.6), mood: 'wow', brow: 'sad', mouth: 'flat', arm: [31, -36], arm2: [-31, -36], af: 1 })}`),
+    SC([22], [23], 'late', [0.5, 0.45], () => `${black(0.4)}${wave(600, 690, 9, 90, 74, L, 0.95, 0.9, 9)}${aura(600, 330, 330, 0.7)}${bust(na, 600, 500, 3.5, { n: 1, view: 'front', hat: MOP + box('M-17,-6 q4,7 0,10 q-4,-3 0,-10Z M16,-14 q4,7 0,10 q-4,-3 0,-10Z', L, 1.6), mood: 'wow', brow: 'sad', mouth: 'flat', arm: [31, -36], arm2: [-31, -36], af: 1, front: G(0, -136, VEST) })}`),
     // 15 여기다, 저 소리다
     SC([24], [25], 'late', [0.5, 0.6], () => `${black(0.3)}${cap('M-40,520 H1240 V715 H-40Z', MID)}${line('M-40,520 H1240', 6)}${aura(620, 560, 440, 0.9)}${dim(sil(K, G(190, 690, p1.at({ view: 'front', arm: [40, 30] }).g, 2.3) + G(1010, 690, p2.at({ view: 'front', arm2: [-40, 30] }).g, 2.2) + G(770, 560, p3.at({ view: 'front' }).g, 1.7)), 0.45)}${[[190, 118], [1010, 104], [770, 122]].map(([x, y]) => line(`M${x - 30},${y + 20} q30,34 60,0`, 8, L)).join('')}${wave(620, 640, 5, 80, 66, L, 0.95, 0.36, 8)}${rect(470, 600, 300, 26, TAN, 5)}${rect(450, 632, 340, 30, TAN, 5)}${line('M480,628 H770', 6, L)}${na(420, 640, 1.75, { n: 1, mood: 'cry', eyes: 'wide', brow: 'sad', mouth: 'yell', lean: 20, hip: [0, -124], arm: [76, 60], arm2: [-30, 30] })}`),
   ];
