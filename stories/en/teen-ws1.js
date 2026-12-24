@@ -186,7 +186,7 @@ export default {
 
   'wsr-misery': {
     title: 'Misery',
-    names: { 해설: 'Narrator', 이오나: 'Iona', 장교: 'Officer', 꼽추: 'Hunchback', 수위: 'Porter' },
+    names: { 해설: 'Narrator', 이오나: 'Iona', 장교: 'Officer', 젊은이: 'Young Man', 수위: 'Porter' },
     outro: [
       'What does the ending, where Iona finally tells his sorrow to his horse, tell us?',
       'How do the passengers’ short, careless replies make Iona’s loneliness clearer?',
@@ -207,11 +207,11 @@ export default {
       ['이오나', 'Who can say? He was sick in the hospital for three days. It must be God’s will.'],
       ['장교', 'Look where you’re going, old man! Are you blind? Just drive.'],
       ['해설', 'The officer closed his eyes. Iona could not say any more.'],
-      ['해설', 'Late at night, three young men got in. Two were tall, and one was a small hunchback.'],
-      ['꼽추', 'Hey, old man, hurry up! How can you make a living with such a slow horse?'],
+      ['해설', 'Late at night, three young men got in. Two were tall, and one was short.'],
+      ['젊은이', 'Hey, old man, hurry up! How can you make a living with such a slow horse?'],
       ['이오나', 'This week, my son died.'],
-      ['꼽추', 'Everybody dies. Come on, drive faster! At this rate, morning will come.'],
-      ['해설', 'The hunchback hit the back of his neck. The young men chatted among themselves and got off.'],
+      ['젊은이', 'Everybody dies. Come on, drive faster! At this rate, morning will come.'],
+      ['해설', 'The short man hit the back of his neck. The young men chatted among themselves and got off.'],
       ['해설', 'Alone again, Iona felt his grief return, even stronger than before.'],
       ['해설', 'He looked at the people passing by. He was searching for just one person who would listen.'],
       ['해설', 'His grief had no end. If his heart burst open, it seemed it could flood the whole world.'],
