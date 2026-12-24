@@ -193,7 +193,7 @@ export default {
       ['해설', 'The boys banged pots and waved torches. Clang, clang!'],
       ['해설', 'The sailors tripped on ropes. Soon they were all tied up.'],
       ['도니펀', 'Thank you, Briant. I am sorry I was so jealous.'],
-      ['브리앙', 'Thank you too. The kite was your idea!'],
+      ['브리앙', 'Thank you too. Riding the kite was your idea!'],
       ['해설', 'They fixed a boat and met a big ship at sea.'],
       ['케이트', 'Well done, children. You helped each other and saved us all.'],
       ['해설', 'At last, the boys hugged their moms and dads.'],
