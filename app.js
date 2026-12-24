@@ -1,4 +1,5 @@
 import { createTTS, VOICES, ENGINE_KEY, engineSettings, engineAdjustable } from './tts-client.js';
+import { createVoices, voiceKey, VOICE_RATE } from './voice.js';
 import { INDEX } from './stories/index.js';
 import { createBGM, bgmSetOf } from './bgm.js';
 import { createSFX, sfxOf } from './sfx.js';
@@ -110,7 +111,7 @@ const UI = {
     hear: '들어보기', think: '생각해 볼까요?', quiz: '문제를 풀어 볼까요?', cover: '표지', page: (a, b) => `${a} / ${b} 쪽`, prog: (a, b) => `${a}/${b} 문장`, progTitle: '읽는 문장 / 전체 문장(제목 포함)',
     tapHint: '재생을 누르거나, 듣고 싶은 문장을 눌러 주세요.', readFirst: '목소리를 준비하는 동안 먼저 읽어 보세요.',
     coverSub: (n) => `목소리로 듣는 ${age === 'teen' ? '청소년' : '어린이'} 이야기 ${n.toLocaleString('ko-KR')}편`,
-    ready: (b, s) => `준비 완료 (${b} · ${s})`, synthFail: (m) => `음성을 만들지 못했어요: ${m}`,
+    readyPre: '준비 완료', ready: (b, s) => `준비 완료 (${b} · ${s})`, synthFail: (m) => `음성을 만들지 못했어요: ${m}`,
     loadFail: '음성 엔진을 불러오지 못했어요 (모델 파일을 받지 못함)', loadFailMsg: (m) => `음성 엔진을 불러오지 못했어요: ${m}`,
     cast: '등장인물', pages: '쪽 넘기기', controls: '재생 조작', loading: '음성 엔진 불러오는 중',
     minutes: (m) => `약 ${m}분`, episodes: (n) => `${n}화`, epLabel: (n) => `${n}화`, addSeries: '연재 전체를 재생목록에 담기',
@@ -141,7 +142,7 @@ const UI = {
     hear: 'Listen', think: 'Let’s think!', quiz: 'Quiz time!', cover: 'Cover', page: (a, b) => `Page ${a} / ${b}`, prog: (a, b) => `Line ${a}/${b}`, progTitle: 'Line being read / all lines (title included)',
     tapHint: 'Press play, or tap a sentence to hear it.', readFirst: 'Read first while the voice gets ready.',
     coverSub: (n) => `${n.toLocaleString('en-US')} stories to hear in English`,
-    ready: (b) => `Ready (${b})`, synthFail: (m) => `Could not make the voice: ${m}`,
+    readyPre: 'Ready', ready: (b) => `Ready (${b})`, synthFail: (m) => `Could not make the voice: ${m}`,
     loadFail: 'Could not load the voice engine (model files)', loadFailMsg: (m) => `Could not load the voice engine: ${m}`,
     cast: 'Characters', pages: 'Turn pages', controls: 'Player controls', loading: 'Loading the voice engine…',
     minutes: (m) => `about ${m} min`, episodes: (n) => `${n} parts`, epLabel: (n) => `Part ${n}`, addSeries: 'add all parts to playlist',
@@ -248,11 +249,14 @@ function showProgress(n) {
 
 // 음성 엔진은 가능하면 별도 스레드(워커)에서 돌림 → 합성 중에도 화면이 멈추지 않음
 const tts = await createTTS();
+// 기본 목소리는 미리 만든 소리를 받아 씀. 목소리를 바꿨거나 파일이 없는 문장만 음성 엔진으로 합성(엔진은 그때 처음 받음)
+const voices = createVoices();
 // 저장 공간이 부족해도 브라우저가 모델 캐시를 지우지 않도록 영구 저장 요청(워커에서는 못 함)
 try { navigator.storage?.persist?.(); } catch (_) { /* unsupported */ }
-let ready = false;
+let ready = false; // 지금 이야기를 바로 들을 수 있는지(소리를 받았거나 엔진이 준비됨)
+let premade = false; // 지금 이야기를 받은 소리로 모두 읽을 수 있는지
 // 음성 엔진 상태 글씨: 언어를 바꾸거나 화면 글자를 다시 그려도 지금 상태(불러오는 중·준비 완료·실패)가 유지되게 따로 기억
-let engineState = 'loading'; // 'loading' | 'ready' | 'fail'
+let engineState = 'idle'; // 'idle'(아직 안 씀) | 'loading' | 'ready' | 'fail'
 let engineErr = '';
 let statusMsg = ''; // 엔진이 보낸 마지막 진행 문구(한국어)
 let lang = loadLang();
@@ -506,10 +510,19 @@ function audioFor(i) {
     node?.classList.add('busy');
     node?._parts?.forEach((p) => p.classList.add('busy'));
     const entry = { started: false, ctl: new AbortController() };
-    entry.p = tts.synth(speakText(text), {
-      voice: c.voice, steps: Number(el.steps.value), ...speechOf(c),
-      signal: entry.ctl.signal, onStart: () => { entry.started = true; },
-    }).finally(() => { node?.classList.remove('busy'); node?._parts?.forEach((p) => p.classList.remove('busy')); });
+    const at = story;
+    const spoken = speakText(text);
+    const sp = speechOf(c);
+    entry.p = (async () => {
+      const got = at.user ? null : await voices.line(at.id, sp.lang, i, voiceKey(c.voice, sp.speed, spoken));
+      if (got) return got;
+      if (entry.ctl.signal.aborted) throw new DOMException('취소됨', 'AbortError');
+      await needEngine();
+      return tts.synth(spoken, {
+        voice: c.voice, steps: Number(el.steps.value), ...sp,
+        signal: entry.ctl.signal, onStart: () => { entry.started = true; },
+      });
+    })().finally(() => { node?.classList.remove('busy'); node?._parts?.forEach((p) => p.classList.remove('busy')); });
     entry.p.then(() => { entry.done = true; }, () => {});
     entry.p.catch(() => { if (audioCache.get(k) === entry) audioCache.delete(k); });
     audioCache.set(k, entry);
@@ -547,8 +560,8 @@ function stopAudio() {
 // fxi: 읽는 문장 번호(주면 말하는 인물·낱말 밝히기·효과음을 소리에 맞춰 보여 줌)
 function playPCM(pcm, tail = 0, rate = 1, fxi = -1) {
   const ctx = ensureCtx();
-  const pad = Math.floor((tail / 1000) * tts.sampleRate * rate);
-  const buf = ctx.createBuffer(1, pcm.length + pad, tts.sampleRate);
+  const pad = Math.floor((tail / 1000) * VOICE_RATE * rate);
+  const buf = ctx.createBuffer(1, pcm.length + pad, VOICE_RATE);
   buf.copyToChannel(pcm, 0);
   return new Promise((resolve) => {
     source = ctx.createBufferSource();
@@ -559,8 +572,8 @@ function playPCM(pcm, tail = 0, rate = 1, fxi = -1) {
     source.start();
     if (fxi >= 0) fxBegin(fxi, pcm, rate, ctx.currentTime);
     // 목소리가 나오는 동안만 배경음악·자연 소리를 줄임(뒤에 붙인 쉼 동안은 다시 키움)
-    bgm.duck(ctx.currentTime, ctx.currentTime + pcm.length / tts.sampleRate / rate);
-    sfx.duck(ctx.currentTime, ctx.currentTime + pcm.length / tts.sampleRate / rate);
+    bgm.duck(ctx.currentTime, ctx.currentTime + pcm.length / VOICE_RATE / rate);
+    sfx.duck(ctx.currentTime, ctx.currentTime + pcm.length / VOICE_RATE / rate);
   });
 }
 function wait(ms) { return new Promise((r) => setTimeout(r, ms)); }
@@ -925,7 +938,7 @@ let fxRaf = 0;
 let lastSfx = { name: '', i: -2 };
 // 소리 크기 흐름: 1/40초마다 RMS, 문장 안 가장 큰 값을 1로
 function envelopeOf(pcm) {
-  const step = Math.max(1, Math.round(tts.sampleRate / FX_FPS));
+  const step = Math.max(1, Math.round(VOICE_RATE / FX_FPS));
   const env = new Float32Array(Math.ceil(pcm.length / step));
   let max = 0;
   for (let f = 0; f < env.length; f++) {
@@ -999,7 +1012,7 @@ function fxBegin(i, pcm, rate, t0) {
   const { who, text, ask } = seq[i];
   const talk = who !== NARRATOR && !ask && !story.image;
   const fig = talk ? figureOf(who) : null;
-  fxNow = { env, rate, t0, words, w: -1, fig, who, say: talk ? bubble(who, fig) : null, end: pcm.length / tts.sampleRate };
+  fxNow = { env, rate, t0, words, w: -1, fig, who, say: talk ? bubble(who, fig) : null, end: pcm.length / VOICE_RATE };
   // 효과음: 그 낱말을 읽는 때에(같은 효과음이 바로 앞 문장에도 났으면 건너뜀). 시는 효과음 없음
   if (sfx.enabled && !story.poem) {
     const m = sfxOf(text, story.lang === 'en' ? 'en' : 'ko');
@@ -1235,7 +1248,7 @@ async function saveVideo() {
   try {
     const blob = await makeVideo({
       title, sub: authorOf(story) ? `${srcLabel(story.source)} · ${authorOf(story)}` : srcLabel(story.source),
-      lines, synth: (i) => audioFor(i), srcRate: tts.sampleRate, scene: view, wide: view !== sand, en: isEn(), tile: view === sand ? sandTile() : null,
+      lines, synth: (i) => audioFor(i), srcRate: VOICE_RATE, scene: view, wide: view !== sand, en: isEn(), tile: view === sand ? sandTile() : null,
       stars: view !== sand && story.scene?.bg === 'night', reduce: reduceMotion(),
       makeSfx: sfx.enabled ? (get) => createSFX(get) : null,
       makeBgm: (get, len) => createBGM(get, { offline: true, ahead: len }), mood: story.scene?.bg, moodSet: bgmSetOf(story.source),
@@ -1442,7 +1455,7 @@ async function run(from) {
     // 쉼: 질문 뒤 생각할 시간 / 시의 연이 바뀔 때는 조금 더
     const rate = ageOf(castOf(seq[idx].who)).pitch;
     // 두 쪽에 걸친 문장은 읽는 도중에 다음 쪽으로 넘김
-    const turns = turnsOf(idx, pcm.length / tts.sampleRate / rate).map(({ at, page }) => setTimeout(() => {
+    const turns = turnsOf(idx, pcm.length / VOICE_RATE / rate).map(({ at, page }) => setTimeout(() => {
       if (my === runId && page >= 0 && page !== curPage) flip('fwd', () => showPage(page));
     }, at * 1000));
     await playPCM(pcm, seq[idx].q ? THINK_MS : seq[idx].kind === 'think' ? MULL_MS : GAP_MS + (seq[idx + 1]?.stanza ? (story.prose ? PARA_MS : STANZA_MS) : 0), rate, idx);
@@ -1894,10 +1907,15 @@ function renderCast() {
       if (!ready) return;
       pause();
       ensureCtx();
-      const line = story.lines.find(([w]) => w === name);
-      const text = line ? line[1] : isEn() ? `Hello, I am ${nameOf(name)}.` : `안녕, 나는 ${name}이야.`;
+      const li = seq.findIndex((l) => l.who === name && !l.title);
+      const text = isEn() ? `Hello, I am ${nameOf(name)}.` : `안녕, 나는 ${name}이야.`;
       hear.disabled = true;
-      try { await playPCM(await tts.synth(text, { voice: c.voice, steps: Number(el.steps.value), ...speechOf(c) }), 0, ageOf(c).pitch); }
+      try {
+        let pcm;
+        if (li >= 0) pcm = await audioFor(li);
+        else { await needEngine(); pcm = await tts.synth(text, { voice: c.voice, steps: Number(el.steps.value), ...speechOf(c) }); }
+        await playPCM(pcm, 0, ageOf(c).pitch);
+      }
       catch (e) { console.error(e); engineTrouble(e); }
       finally { hear.disabled = false; }
     };
@@ -2388,7 +2406,20 @@ function showStory(full, pos) {
   el.hint.textContent = ready ? t('tapHint') : t('readFirst');
   renderPlayState();
   saveLast();
-  warmup(0);
+  prepareVoice();
+}
+// 이야기를 열 때: 받은 소리로 다 읽을 수 있으면 그대로 준비 끝, 아니면 음성 엔진을 준비함
+async function prepareVoice() {
+  const me = story;
+  const keys = seq.map(({ who, text }) => { const c = castOf(who); return voiceKey(c.voice, speechOf(c).speed, speakText(text)); });
+  premade = false;
+  setReady();
+  const ok = !me.user && await voices.covers(me.id, me.lang === 'en' ? 'en' : 'ko', keys);
+  if (story !== me) return;
+  premade = ok;
+  if (!ok) needEngine().catch(() => {});
+  setReady();
+  warmup(idx);
 }
 function saveLast() {
   if (!story) return;
@@ -2860,12 +2891,13 @@ window.addEventListener('resize', () => {
 function engineTrouble(e) {
   document.body.classList.remove('engine-ready');
   el.engine.textContent = t('synthFail', e.message);
-  setTimeout(() => { if (engineState === 'ready') renderEngine(); }, 6000);
+  setTimeout(() => { if (premade || engineState === 'ready') renderEngine(); }, 6000);
 }
 // 한국어 ↔ 영문(학습용) 모드 바꾸기: 상단과 표지의 버튼
 function renderEngine() {
-  document.body.classList.toggle('engine-ready', engineState === 'ready');
-  if (engineState === 'ready') el.engine.textContent = t('ready', tts.backend, tts.source);
+  document.body.classList.toggle('engine-ready', premade || engineState === 'ready');
+  if (premade && (engineState === 'idle' || engineState === 'fail')) el.engine.textContent = t('readyPre');
+  else if (engineState === 'ready') el.engine.textContent = t('ready', tts.backend, tts.source);
   else if (engineState === 'fail') el.engine.textContent = /모델을 찾지 못했어요/.test(engineErr) ? t('loadFail') : t('loadFailMsg', engineErr);
   else el.engine.textContent = !statusMsg ? t('loading') : isEn() ? enStatus(statusMsg) : statusMsg;
 }
@@ -2928,7 +2960,6 @@ new MutationObserver(() => { $('coverEngine').textContent = $('setEngine').textC
   .observe(el.engine, { childList: true, characterData: true, subtree: true });
 
 /* ---------- 시작 ---------- */
-selectStory((loadLast() || { id: stories[0].id }).id, -1, { anim: false });
 showCover();
 // 상태 문구: 받는 중 진행률은 조각마다 오므로 0.25초에 한 번만 화면에 반영(버벅임 방지)
 let statusTimer = 0;
@@ -2948,31 +2979,47 @@ function setStatus(msg) {
   if (statusTimer) return;
   statusTimer = setTimeout(() => { statusTimer = 0; renderEngine(); }, 250);
 }
-tts.load(setStatus)
-  .then(async () => {
-    if (story) await tts.style(castOf(seq[0].who).voice);
-    ready = true;
+// 음성 엔진은 필요할 때 한 번만 준비함(모델이 커서). 실패하면 다음에 필요할 때 다시 시도
+let engineLoading = null;
+function needEngine() {
+  engineLoading ??= (async () => {
+    engineState = 'loading';
+    el.engine.classList.remove('has-detail');
+    renderEngine();
+    try {
+      await tts.load(setStatus);
+      if (story) await tts.style(castOf(seq[0].who).voice);
+    } catch (e) {
+      console.error(e);
+      clearTimeout(statusTimer); statusTimer = 0;
+      engineState = 'fail';
+      engineErr = e.message;
+      engineLoading = null;
+      renderEngine();
+      el.engine.title = e.message;
+      el.engine.classList.add('has-detail');
+      throw e;
+    }
     clearTimeout(statusTimer); statusTimer = 0;
     engineState = 'ready';
-    renderEngine();
-    note('▶', [`${el.engine.textContent}${tts.inWorker ? ' · 워커' : ' · 화면 스레드'}`]);
+    note('▶', [`${t('ready', tts.backend, tts.source)}${tts.inWorker ? ' · 워커' : ' · 화면 스레드'}`]);
     // WebGPU가 없어 CPU(WASM)로 도는 기기는 합성이 느리므로 품질 기본값을 '빠르게'로
     if (tts.backend === 'WASM') el.steps.value = '5';
-    if (story) renderCast();
-    renderPlaylist();
-    renderPlayState();
-    if (!playing) el.hint.textContent = t('tapHint');
-    warmup(idx);
-  })
-  .catch((e) => {
-    console.error(e);
-    clearTimeout(statusTimer); statusTimer = 0;
-    engineState = 'fail';
-    engineErr = e.message;
-    renderEngine();
-    el.engine.title = e.message;
-    el.engine.classList.add('has-detail');
-  });
+    setReady();
+  })();
+  return engineLoading;
+}
+// 들을 수 있는지가 바뀌면 단추와 안내 문구를 맞춤
+function setReady() {
+  const was = ready;
+  ready = premade || engineState === 'ready';
+  renderEngine();
+  if (ready !== was && story) renderCast();
+  renderPlaylist();
+  renderPlayState();
+  if (!playing) el.hint.textContent = ready ? t('tapHint') : t('readFirst');
+}
+selectStory((loadLast() || { id: stories[0].id }).id, -1, { anim: false });
 // 오류 문구를 누르면 자세한 원인을 보여 줌(휴대폰에서는 툴팁·콘솔을 볼 수 없으므로)
 // 로딩 중이든 실패 후든 누르면: 지금 상태 + 단계별 기록 + 기기 정보
 const showEngineDetail = () => {
