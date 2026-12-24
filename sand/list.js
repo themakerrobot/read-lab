@@ -137,4 +137,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'at1-piano', 'at1-gayageum', 'at1-samulnori', 'at1-orchestra', 'lg5-cups', 'lg5-robot', 'lg5-queue', 'lg5-seats',
   'lg5-maze', 'lg5-socks', 'lg5-handshake', 'lg5-stairs', 'lg5-sticks', 'lg5-hourglass', 'lg5-calendar', 'lg5-odd-even',
   'lg4-share', 'lg4-cake', 'lg4-whyrules', 'lg4-fixrule', 'lg4-whotrust', 'lg4-rumor', 'lg4-photo', 'lg4-onechange',
+  'lg4-fairtest', 'lg4-mustmaybe', 'lg4-coin', 'lg4-drawbox', 'lg4-estimate', 'lg4-askhelp', 'lg4-fixwrong', 'lg4-bothright',
 ]);
