@@ -57,11 +57,11 @@ export default (k) => {
     // 6 날마다 눈물을 흘리는 세 사람
     SC([15], [6], 'dusk', [0.5, 0.4], () => `${inn(480, 0.15)}<g>${sil(MID, `${doll('', { fem: 1, hair: 'jjok' })(965, 400, 0.85, { view: 'side', arm: [20, -20] })}${doll('', { fem: 1, hair: 'jjok' })(1040, 400, 0.85, { view: 'side', hd: 10 }, -1)}`)}</g>${hal(270, 650, 1.55, { pose: 'sit', mood: 'cry', hd: 12, arm: [20, -28] })}${suk(480, 650, 1.55, { pose: 'sit', mood: 'cry', hd: 16, arm: [18, -30], arm2: [24, -20] })}${munI(730, 655, 1.55, { pose: 'hug', mood: 'sad', eyes: 'low', tear: 1, hd: 12 }, -1)}`),
     // 7 뒤란에서 돌을 던져 점을 쳐 보는 난수
-    SC([16], [], 'dusk', [0.55, 0.35], () => `${wall(-40, 760, 460, 140)}${yard(470, TAN)}${T.jars(960, 500, 1.15)}${nan(420, 645, 1.6, { view: 'q', mood: 'worry', look: [1, 0.6], arm: [66, 6] })}${dot(610, 400, 9, PALE, 4)}${line('M556,430 q26,-34 44,-34 M622,412 q22,20 32,60', 3, MID)}${oval(720, 650, 78, 22, 'none', 4)}${[[700, 646], [742, 656], [828, 640], [640, 676]].map(([a, b]) => oval(a, b, 12, 8, PALE, 3.4)).join('')}`),
+    SC([16], [], 'dusk', [0.55, 0.35], () => `${wall(-40, 760, 460, 140)}${yard(470, TAN)}${T.jars(960, 500, 1.15)}${nan(420, 645, 1.6, { view: 'q', mood: 'worry', look: [1, 0.6], arm: [66, 6] })}${dot(610, 400, 9, PALE, 4)}${line('M556,430 q26,-34 44,-34 M622,412 q22,20 32,60', 3, MID)}${oval(720, 610, 78, 22, 'none', 4)}${[[700, 606], [742, 616], [828, 600], [640, 636]].map(([a, b]) => oval(a, b, 12, 8, PALE, 3.4)).join('')}`),
     // 8 울면서 계부께 간함
     SC([21], [8], 'day', [0.5, 0.35], () => `${inn(480)}${munI(330, 655, 1.7, { pose: 'kneel', view: 'q', mood: 'cry', mouth: 'open', eyes: 'dot', tear: 1, arm: [58, 26], arm2: [54, 40] })}${gye(810, 650, 1.7, { pose: 'sit', view: 'side', mood: 'glare', arm: [40, 34], hold: line('M0,0 L60,-26', 9) + box('M56,-40 H76 V-22 H58Z', K, 3) }, -1)}`),
     // 9 돌아앉아 듣지 않는 계부
-    SC([28], [], 'day', [0.6, 0.35], () => `${T.matT(480, TAN)}${T.hanji(880, 100, 230, 330, { c: PALE })}${G(640, 860, gye.at({ view: 'back' }).g, 2.35)}${munI(210, 640, 1.2, { pose: 'kneel', view: 'q', mood: 'sad', eyes: 'low', hd: 18 })}`),
+    SC([28], [], 'day', [0.6, 0.35], () => `${T.matT(480, TAN)}${T.hanji(880, 100, 230, 330, { c: PALE })}${G(640, 1000, gye.at({ view: 'back' }).g, 2.7)}${munI(210, 640, 1.2, { pose: 'kneel', view: 'q', mood: 'sad', eyes: 'low', hd: 18 })}`),
     // 10 미운 양반의 체면
     SC([33], [11], 'dusk', [0.35, 0.4], () => `${inn0(520)}${dim(G(700, 330, sil(K, GATB), 2.7), 0.42)}${G(560, 270, GATB, 1.35)}${dot(560, 178, 7)}${munI(280, 655, 1.35, { pose: 'hug', mood: 'cry', hd: 20 })}`),
     // 11 손을 뿌리치고 나감
@@ -73,7 +73,7 @@ export default (k) => {
     // 14 웃음꽃 핀 안방, 한구석의 문호
     SC([51], [], 'day', [0.62, 0.35], () => `${inn(450)}${womenG(4, 500, 1080, 540, 1.1)}${womenG(3, 610, 980, 665, 1.2, { mood: 'laugh' })}${munI(140, 650, 1.45, { pose: 'hug', mood: 'glare', eyes: 'low', brow: 'sad', hd: 12 }, -1)}`),
     // 15 어머니가 찾아와도 주먹만 쥐고
-    SC([59], [15], 'day', [0.75, 0.35], () => `${matB()}${rect(820, 60, 250, 440, L, 7)}${dim(sil(MID, `${doll('', { hat: 'gat', top: 'turu' })(1030, 495, 0.95, { view: 'q', arm: [44, -30] }, -1)}`), 0.55)}${eom(900, 540, 1.5, { view: 'q', mood: 'worry', mouth: 'open', arm: [44, 30] }, -1)}${bust(munI, 380, 430, 3.5, { view: 'q', mood: 'glare', brow: 'mad', eyes: 'low', arm: [58, 34], look: [-1, 0.6] }, -1)}`),
+    SC([59], [15], 'day', [0.75, 0.35], () => `${matB()}${rect(820, 60, 250, 440, L, 7)}${dim(sil(MID, `${doll('', { hat: 'gat', top: 'turu' })(1022, 495, 0.95, { view: 'side', arm: [20, 40] }, -1)}`), 0.55)}${eom(900, 540, 1.5, { view: 'q', mood: 'worry', mouth: 'open', arm: [44, 30] }, -1)}${bust(munI, 380, 430, 3.5, { view: 'q', mood: 'glare', brow: 'mad', eyes: 'low', arm: [58, 34], look: [-1, 0.6] }, -1)}`),
     // 16 문호 곁에 와 앉은 난수
     SC([65], [16], 'day', [0.45, 0.35], () => `${inn(500)}${sil(MID, dim(womenG(4, 850, 1140, 530, 0.85), 0.55))}${munI(330, 655, 1.7, { pose: 'hug', mood: 'sad', eyes: 'low' })}${nan(540, 655, 1.6, { pose: 'sit', mood: 'sad', eyes: 'low', hd: 22, hp: [6, 2] }, -1)}`),
     // 17 절망과 단념의 눈
