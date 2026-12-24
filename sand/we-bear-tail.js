@@ -43,7 +43,11 @@ export default (k) => {
   const tuftHair = P('M-8,-30 C-14,-46 -6,-50 0,-40 C0,-56 12,-58 12,-42 C20,-52 28,-44 20,-30Z', ink(MID, 2.6));
   const moonB = P('M-24,-116 C-14,-98 14,-98 24,-116 C18,-88 -18,-88 -24,-116Z', ink(L, 2.4));
   // 복슬복슬한 긴 꼬리: 점들을 따라 부푼 털 뭉치
-  const fluff = (pts, r0 = 17, r1 = 30, tip = true) => { const n = pts.length; return blob(pts.map(([x, y], i) => [x, y, r0 + (r1 - r0) * (tip ? Math.sin((Math.PI * (i + 0.6)) / n) : 0.9)]), MID, 3) + (tip ? blob(pts.slice(-2).map(([x, y], i) => [x, y, (i ? 0.62 : 0.72) * r1]), L, 2.6) : ''); };
+  const fluff = (pts, r0 = 17, r1 = 30, tip = true) => {
+    const seg = pts.slice(1).map(([x, y], i) => Math.hypot(x - pts[i][0], y - pts[i][1])), len = seg.reduce((a, b) => a + b, 0), n = Math.max(4, Math.round(len / (r1 * 0.55)));
+    const q = Array.from({ length: n + 1 }, (_, i) => { let d = (len * i) / n, j = 0; while (j < seg.length - 1 && d > seg[j]) d -= seg[j++]; const f = d / seg[j], [a, b] = [pts[j], pts[j + 1]], w = tip ? Math.sin(Math.PI * Math.min(0.86, 0.12 + (0.74 * i) / n)) : 0.9; return [+(a[0] + (b[0] - a[0]) * f).toFixed(1), +(a[1] + (b[1] - a[1]) * f).toFixed(1), +((r0 + (r1 - r0) * w) * (i % 2 ? 0.9 : 1.08)).toFixed(1)]; });
+    return blob(q, MID, 3) + (tip ? blob(q.slice(-Math.max(2, Math.round(n * 0.2))), L, 2.6) : '');
+  };
   const LONG = [[-46, -44], [-74, -40], [-104, -46], [-130, -66], [-146, -96], [-148, -130], [-136, -160], [-116, -178]];
   const stub = dot(-58, -46, 13, MID, `stroke="${K}" stroke-width="3.4"`);
   const bear = ({ tail = 'long', ...o } = {}) => (tail === 'long' ? A(fluff(LONG), { r: [-3, 4], o: [-46, -44] }) : tail === 'short' ? stub : tail) + beast('bear', { tail: false, brow: 'thick', hat: tuftHair, ...o, deco: moonB + (o.deco || '') });

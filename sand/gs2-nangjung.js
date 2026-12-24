@@ -1,6 +1,6 @@
 // 낭중지추(중국 옛 책 사기, 전국 시대 조나라). ko·en: 단계마다 시작하는 본문 줄 번호
 // 평원군 — 배가 나온 귀한 분, 넓은 얼굴에 말려 올라간 콧수염, 금장식 관, 붉은 허리띠    모수 — 작고 야윔, 송곳처럼 뾰족한 상투와 뾰족한 수염, 기운 수수한 옷, 반짝이는 눈
-// 초나라왕 — 껑충하고 목이 긺, 넷으로 갈래진 높은 초나라 관, 긴 두 가닥 수염, 새 무늬 넓은 소매    손님들 — 모자·얼굴·옷 빛이 모두 다름
+// 초나라왕 — 껑충하고 목이 긺, 꿩 깃 두 가닥을 꽂은 높은 초나라 관, 긴 두 가닥 수염, 새 무늬 넓은 소매    손님들 — 모자·얼굴·옷 빛이 모두 다름
 import stage from './kit-stage.js';
 export default (k) => {
   const { K, L, RED, A, N, G, P, at, fist } = k;
@@ -50,7 +50,7 @@ export default (k) => {
   const spike = P('M-6,-28 L4,-78 L16,-28Z', ink(K, 1.6)) + line('M-7,-31 H16', 5, L);
   const tip = P('M0,22 L7,54 L14,22 C10,25 4,25 0,22Z', ink(K, 1.4));
   const mao = (o = {}) => doll({ w: 0.9, h: 0.9, c: TAN, c2: TAN, face: 'slim', eyes: 'big', bro: 'up', hair: 'up', hat: spike, front: tip, deco: collar(L) + line('M-18,-100 H20', 8, K) + P('M-26,-132 l14,-4 l3,16 l-14,4Z', ink(L, 2.4)), low: o.kneel ? '' : P('M4,-50 h18 v18 h-18Z', ink(L, 2.4)), ...o });
-  const chuHat = P('M-16,-22 L-26,-70 L-12,-60 L-6,-82 L4,-62 L14,-82 L20,-60 L34,-70 L26,-22 C12,-30 -4,-30 -16,-22Z', ink(TAN, 2.6)) + line('M-16,-26 C-4,-34 14,-34 26,-26', 5, RED) + line('M-8,-34 L-12,-56 M18,-34 L22,-56', 2.2);
+  const chuHat = A(line('M-8,-72 C-20,-112 -52,-118 -66,-92 M14,-74 C22,-116 56,-120 70,-92', 11) + line('M-8,-72 C-20,-112 -52,-118 -66,-92 M14,-74 C22,-116 56,-120 70,-92', 6, L, 'stroke-dasharray="9 8"'), { r: [-2, 3], o: [3, -70] }) + P('M-17,-22 L-20,-66 C-8,-80 16,-80 28,-66 L26,-22 C12,-30 -4,-30 -17,-22Z', ink(TAN, 2.6)) + line('M-17,-26 C-4,-34 14,-34 26,-26', 5, RED) + line('M-18,-48 C-6,-56 14,-56 27,-48 M4,-34 V-72', 2.4);
   const twoB = line('M2,24 C-2,40 -2,56 -8,70 M12,24 C16,40 16,56 22,70', 5);
   const bird = (x, y, s = 1) => G(x, y, line('M-10,4 C-4,-8 6,-6 8,2 C14,-4 16,-10 14,-14 M8,2 C4,8 -4,8 -10,4 M0,6 V14', 2.6, L), s);
   const chu = (o = {}) => doll({ w: 1.12, h: 1.18, c: K, c2: K, wide: true, face: 'egg', bro: 'thick', hair: 'up', hat: chuHat, front: twoB, deco: collar(TAN) + line('M-23,-101 H25', 10, TAN), low: o.kneel ? bird(-20, -26) + bird(28, -26) : bird(-14, -60) + bird(18, -36), ...o });
@@ -76,9 +76,9 @@ export default (k) => {
       () => `${hall}${W('평원군', 600, 830, ping({ mood: 'sad', brow: 'thick', eyes: 'dot', mouth: 'open', arm: [92, -150], arm2: [-60, -96] }), 2.4, 1, 255)}`),
     SC([4, 5], [3, 3], 'day', [0.5, 0.35],
       () => `${hall}${Array.from({ length: 9 }, (_, i) => G(150 + i * 112, 480, guest(i + 3), 0.98)).join('')}${Array.from({ length: 10 }, (_, i) => G(96 + i * 112, 650, guest(i * 2 + 1), 1.12)).join('')}`,
-      () => `${hall}${Array.from({ length: 19 }, (_, i) => { const r = i < 10 ? 0 : 1, q = r ? i - 10 : i; return G(480 + q * 72, r ? 640 : 510, guest(r ? q * 2 + 1 : q + 3), r ? 0.68 : 0.62); }).join('')}${P('M1100,640 C1090,610 1170,610 1164,640Z', ink(RED, 4))}${W('평원군', 230, 750, ping({ mood: 'smile', mouth: 'flat', brow: 'sad', arm: [32, -150], arm2: [-54, -90], hd: 6 }), 1.85, 1, 255)}`),
+      () => `${hall}${Array.from({ length: 19 }, (_, i) => { const r = i < 10 ? 0 : 1, q = r ? i - 10 : i; return G(450 + q * 66, r ? 640 : 510, guest(r ? q * 2 + 1 : q + 3), r ? 0.68 : 0.62); }).join('')}${P('M1000,642 C996,622 1088,622 1084,642Z', ink(RED, 4))}${line('M1042,604 C1008,604 1012,540 1028,524 C1006,480 1078,480 1056,524 C1072,540 1076,604 1042,604', 6, RED, 'stroke-dasharray="4 13"')}${W('평원군', 230, 750, ping({ mood: 'smile', mouth: 'flat', brow: 'sad', arm: [32, -150], arm2: [-54, -90], hd: 6 }), 1.85, 1, 255)}`),
     SC([6, 7], [4, 4], 'day', [0.5, 0.35],
-      () => `${wall(TAN, 0.35)}${G(600, 660, mao({ mood: 'smile', arm: [46, -240], arm2: null }), 1.75)}${rays(690, 210, 70, 7, -190, 10, 34, RED, 8)}${[90, 270, 450, 760, 940, 1110].map((x, i) => headB(x, 640, 1.5, i)).join('')}${N('모수', 600, 160)}`,
+      () => `${wall(TAN, 0.35)}${G(600, 660, mao({ mood: 'smile', arm: [78, -206], arm2: [-42, -88] }), 1.75)}${rays(738, 330, 50, 7, -190, 10, 34, RED, 8)}${[90, 270, 450, 760, 940, 1110].map((x, i) => headB(x, 640, 1.5, i)).join('')}${N('모수', 600, 160)}`,
       () => `${hall}${[100, 220, 980, 1100].map((x, i) => G(x, 600, guest(i * 2 + 2, { mouth: 'flat', eyes: 'big' }), 0.95, x > 600 ? -1 : 1)).join('')}${W('모수', 600, 700, mao({ walk: true, lean: 5, mood: 'smile', mouth: 'open', arm: [50, -96], arm2: [-50, -110] }), 2.1, 1, 262)}`),
     SC([8, 9], [5, 6], 'day', [0.5, 0.35],
       () => `${hall}${W('평원군', 380, 720, ping({ mood: 'smile', brow: 'up', mouth: 'open', arm: [80, -120] }), 1.95, 1, 255)}${G(860, 690, mao({ mood: 'smile', clasp: true, lean: 10 }), 1.6, -1)}`,
@@ -94,7 +94,7 @@ export default (k) => {
       () => `${hall}${[150, 300, 450].map((x, i) => G(x, 660, guest(i * 2 + 1, { mood: 'laugh', arm: [38, -146], hd: i % 2 ? 8 : -6, blush: true }), 1.35)).join('')}${[910, 1060].map((x, i) => G(x, 660, guest(i * 3 + 4, { mood: 'laugh', arm: [70, -140], blush: true }), 1.3, -1)).join('')}${G(690, 680, mao({ mood: 'smile', clasp: true }), 1.45)}`),
     SC([16, 17], [13, 14], 'day', [0.5, 0.35],
       () => `${chuHall}${P('M400,60 H800 V230 H400Z', ink(L, 9))}${line('M420,210 A180,140 0 0 1 780,210', 5, MID, 'stroke-dasharray="4 16"')}${dot(446, 178, 22, L, `stroke="${RED}" stroke-width="7"`)}${dot(600, 104, 28, RED, `stroke="${K}" stroke-width="4"`)}${line('M500,130 L560,108 M540,100 L566,108 L552,130', 6, RED)}${G(900, 606, throne, 1.1)}${G(900, 560, chu({ kneel: true, mood: 'smile', mouth: 'flat' }), 1.15, -1)}${G(330, 660, ping({ mood: 'talk', sweat: true, brow: 'sad', arm: [86, -130], arm2: [-60, -110] }), 1.45)}`,
-      () => `${glow(600, 340, 330)}${A(G(600, 860, chu({ mood: 'sad', eyes: 'shut', brow: 'thick', mouth: 'flat', arm: [70, -110], arm2: [-66, -110] }), 2.3), { r: [-3, 3], o: [600, 700] })}${line('M392,330 q-34,30 0,70 M420,350 q-20,20 0,40 M800,330 q34,30 0,70 M772,350 q20,20 0,40', 8, RED)}`),
+      () => `${glow(600, 340, 330)}${A(G(600, 870, chu({ mood: 'sad', eyes: 'shut', brow: 'thick', mouth: 'flat', arm: [70, -110], arm2: [-66, -110] }), 2.05), { r: [-3, 3], o: [600, 700] })}${line('M392,330 q-34,30 0,70 M420,350 q-20,20 0,40 M800,330 q34,30 0,70 M772,350 q20,20 0,40', 8, RED)}`),
     SC([18, 19, 20], [15, 16, 16], 'day', [0.5, 0.35],
       () => `${wall(MID, 0.25)}${stairs(640)}${G(980, 336, throne, 0.8)}${G(980, 302, chu({ kneel: true, mood: 'surprise', mouth: 'flat' }), 0.82, -1)}${G(560, 520, mao({ walk: true, lean: 8, mood: 'smile', brow: 'angry', mouth: 'flat', arm: [50, -110], arm2: [-50, -100] }), 1.35)}${G(170, 690, ping({ mood: 'surprise' }), 1.15)}${line('M400,470 l-46,20 M430,400 l-50,16', 8, L)}`,
       () => `${wall(MID, 0.25)}${W('모수', 430, 830, mao({ mood: 'smile', brow: 'angry', mouth: 'open', arm: [92, -160], arm2: [-44, -92] }), 2.5, 1, 262)}${G(960, 700, chu({ mood: 'surprise', mouth: 'flat', eyes: 'big' }), 1.3, -1)}`,

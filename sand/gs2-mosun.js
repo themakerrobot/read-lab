@@ -1,5 +1,5 @@
 // 모순(초나라 시장의 창과 방패 장수, 한비자). ko·en: 단계마다 시작하는 본문 줄 번호
-// 장수 — 껑충하고 마른 몸, 끝이 말려 올라간 콧수염, 붉은 깃 꽂은 높고 삐뚜름한 초나라 관, 줄무늬 옷, 늘 과장된 손짓    꼬마 — 갈래머리 여자아이, 앞머리가 일자, 한 손에 먹다 만 복숭아
+// 장수 — 껑충하고 마른 몸, 끝이 말려 올라간 콧수염, 붉은 깃 꽂은 작고 삐뚜름한 초나라 관, 줄무늬 옷, 늘 과장된 손짓    꼬마 — 갈래머리 여자아이, 앞머리가 일자, 한 손에 먹다 만 복숭아
 // 구경꾼 — 넓적한 얼굴에 짚 삿갓, 배가 나온 아저씨, 어깨에 멜대와 배추 바구니    방패 — 가운데 짐승 얼굴 쇠붙이가 달린 긴 나무 방패    창 — 붉은 술이 달림
 import stage from './kit-stage.js';
 import animals from './kit-animals.js';
@@ -43,7 +43,7 @@ export default (k) => {
   const spark = (l, c = L) => A(l.map(([x, y, s = 1]) => G(x, y, P('M0,-22 L5,-5 L22,0 L5,5 L0,22 L-5,5 L-22,0 L-5,-5Z', ink(c, 2.4)), s)).join(''), { t: [[0, 0], [4, -6]] });
   const puff = (x, y, s, c = L) => G(x, y, blob([[-50, 0, 26], [-20, -18, 32], [20, -14, 30], [52, 2, 24], [0, 8, 34]], c, 2.6), s);
   const drop = (x, y, s = 1, c = L) => G(x, y, P('M0,-16 C10,-2 10,10 0,12 C-10,10 -10,-2 0,-16Z', ink(c, 2.6)), s);
-  const seller = (o = {}) => doll({ skirt: false, w: 0.98, h: 1.12, c: TAN, c2: K, face: 'slim', stache: 'curl', brow: 'up', mood: 'happy', hair: 'up', hat: P('M10,-62 C14,-92 34,-104 52,-104 C48,-86 36,-70 20,-56Z', ink(RED, 2)) + P('M-14,-24 L-26,-64 C-12,-76 6,-74 18,-66 L22,-24 C12,-30 -4,-30 -14,-24Z', ink(MID, 2.6)) + cut('M-8,-32 L-16,-60 M6,-34 L4,-64', 2.4) + line('M-16,-22 L-14,20 M24,-22 L21,19', 2.2), deco: collar(MID) + line('M-16,-128 L-26,-60 M-4,-104 L-8,-92 M22,-128 L32,-60 M-6,-82 L-10,-56', 4, MID), ...o });
+  const seller = (o = {}) => doll({ skirt: false, w: 0.98, h: 1.12, c: TAN, c2: K, face: 'slim', stache: 'curl', brow: 'up', mood: 'happy', hair: 'up', hat: P('M14,-40 C20,-62 38,-70 54,-68 C48,-54 36,-42 20,-34Z', ink(RED, 2)) + P('M-14,-25 L-24,-48 C-14,-42 0,-42 12,-52 L20,-26 C10,-31 -4,-31 -14,-25Z', ink(MID, 2.6)) + line('M-26,-38 L26,-42', 3.6) + line('M-16,-22 L-14,20 M24,-22 L21,19', 2.2), deco: collar(MID) + line('M-16,-128 L-26,-60 M-4,-104 L-8,-92 M22,-128 L32,-60 M-6,-82 L-10,-56', 4, MID), ...o });
   const kid = (o = {}) => doll({ skirt: true, w: 1.02, h: 0.7, big: 1.45, c: L, c2: MID, face: 'kid', blush: true, hair: 'none', back: line('M-22,-6 C-40,0 -38,20 -46,32 M28,-6 C46,0 44,20 52,32', 13) + dot(-26, -4, 6, RED) + dot(33, -4, 6, RED), hat: P('M-23,3 C-30,-20 -14,-34 4,-34 C22,-34 34,-20 29,3 L25,-10 H-19Z', `fill="${K}"`) + cut('M3,-33 V-12', 2), deco: collar(TAN) + P('M-23,-110 H25 V-98 H-23Z', ink(RED, 2)), ...o });
   const peach = P('M0,-26 C22,-34 34,-10 0,18 C-34,-10 -22,-34 0,-26Z', ink(TAN, 3)) + dot(16, -14, 10, L) + line('M0,-26 q-4,-8 4,-14', 3.4);
   const fan = (o = {}) => doll({ skirt: false, w: 1.48, h: 0.94, c: MID, c2: L, face: 'wide', brow: 'thick', mood: 'smile', hair: 'up', hat: P('M-46,-12 L4,-54 L54,-12 C30,-22 -22,-22 -46,-12Z', ink(TAN, 2.6)) + line('M4,-52 L-22,-18 M4,-52 V-20 M4,-52 L30,-18', 2.2), front: line('M-2,24 l-3,10 M5,26 v10 M12,24 l3,10', 3), deco: collar(L) + line('M-30,-90 H32', 6, TAN), ...o });
