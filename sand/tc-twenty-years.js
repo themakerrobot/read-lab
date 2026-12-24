@@ -16,9 +16,9 @@ export default (k) => {
   const bobB = (x, y, s, o = {}, f = 1) => bust(doll('밥', { ...B0, hat: scar(f) + FED(K) + (o.cig || '') }), x, y, s, o, f);
   const COL = `${box('M-26,34 L-34,2 Q-16,14 4,30 Q18,14 32,2 L28,34Z', K, 3)}${line('M-31,6 Q-12,20 4,32 Q18,18 29,6', 3, TAN)}`; // 세운 깃
   const D0 = { top: 'coat', c: K, c2: K, bottom: 'slim', hair: 'crop', leg: 74, bw: 27, w: 22, ch: 27, foot: K, hold: ' ', hold2: ' ', holdF: 1 };
-  const deH = doll('형사', { ...D0, hat: cap('M-24,-16 H26 V6 Q0,16 -24,6Z', MID) + COL + FED(MID, 6) }); // 얼굴이 그늘에 가림
+  const deH = doll('사나이', { ...D0, hat: cap('M-24,-16 H26 V6 Q0,16 -24,6Z', MID) + COL + FED(MID, 6) }); // 얼굴이 그늘에 가림
   const PUG = dot(8, 5, 6.6, L) + line('M7,0 Q16,0 15,6 Q11,10 5,8.4', 2.4) + dot(9.6, 6.8, 1.3);
-  const de = doll('형사', { ...D0, hat: PUG + COL.replace('M-26,34', 'M-26,40').replace('L28,34', 'L28,40').replace(/^/, '') + FED(MID) });
+  const de = doll('사나이', { ...D0, hat: PUG + COL.replace('M-26,34', 'M-26,40').replace('L28,34', 'L28,40').replace(/^/, '') + FED(MID) });
   // 젊은 두 친구(지난날)
   const yb = doll('밥', { top: 'suit', c: PALE, c2: PALE, bottom: 'slim', nose: 'hook', jaw: 0.8, w: 22, hair: 'part', foot: K });
   const yj = doll('', { top: 'vest', c: L, cv: MID, c2: MID, bottom: 'slim', hair: 'crop', jaw: 0.6, w: 23, bw: 28, foot: K });
