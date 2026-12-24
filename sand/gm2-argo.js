@@ -10,7 +10,7 @@ export default (k) => {
   const { K, L, RED, A, when, N, G, P, cut, star, ground } = k;
   const s = stage(k);
   const { who, hand, line, dot, ink, make, key, heracles, athena, limbs, fist, skin, cast, owl, bust } = greek(k);
-  const jason = make({ body: 'norm', height: 1.02, face: 'snub', hair: 'wavy', wear: 'chiton', pattern: 'hem', on: 'low', cape: 'short', capeC: 'mid' }, ink('M-46,-6 C-30,-20 26,-26 50,-20 C46,-10 -20,2 -46,-6Z', 2.4) + ink('M-23,-12 C-24,-40 18,-46 24,-20 C8,-22 -8,-18 -23,-12Z', 2.4) + cut('M-22,-17 C-8,-24 10,-27 23,-25', 3.5));
+  const jason = make({ body: 'norm', height: 1.02, face: 'snub', hair: 'wavy', wear: 'chiton', pattern: 'hem', on: 'low', cape: 'short', capeC: 'mid' }, G(0, -9, ink('M-46,-6 C-30,-20 26,-26 50,-20 C46,-10 -20,2 -46,-6Z', 2.4) + ink('M-23,-12 C-24,-40 18,-46 24,-20 C8,-22 -8,-18 -23,-12Z', 2.4) + cut('M-22,-17 C-8,-24 10,-27 23,-25', 3.5)));
   const king = make({ body: 'stoop', height: 1.06, face: 'egg', hair: 'long', beard: 'goatee', brow: 'thick', wear: 'himation', pattern: 'stripe', on: 'low' }, ink('M-27,-8 C-10,-18 10,-19 26,-12 L26,-34 C10,-42 -10,-41 -28,-30Z', 2.2) + [[-18, -24], [0, -29], [17, -26]].map(([x, y]) => dot(x, y, 4.4, L)).join('') + dot(-14, -42, 6, K, `stroke="${L}" stroke-width="2"`) + dot(2, -46, 6, K, `stroke="${L}" stroke-width="2"`) + dot(18, -42, 6, K, `stroke="${L}" stroke-width="2"`));
   const lyre = ink('M-24,20 C-40,0 -40,-34 -26,-56 L-14,-50 C-24,-32 -22,-8 -12,2 H12 C22,-8 24,-32 14,-50 L26,-56 C40,-34 40,0 24,20Z', 3) + ink('M-30,-50 H30 V-40 H-30Z', 2) + line('M-9,-42 V4 M0,-42 V4 M9,-42 V4', 3);
   const orpheus = make({ body: 'thin', height: 1.04, face: 'calm', hair: 'ringlet', hat: 'laurel', wear: 'himation', pattern: 'wave', on: 'low' });
