@@ -327,7 +327,7 @@ export default {
       ['안내인', 'People say Nairobi means cool water in the Maasai language.'],
       ['안내인', 'In 1899, a railway station was built here.'],
       ['안내인', 'The railway went from the sea to inland Africa.'],
-      ['안내인', 'The station town grew fast.'],
+      ['안내인', 'The town grew fast. It became the center of a British colony.'],
       ['정우', 'A city began at a train station!'],
       ['안내인', 'In 1963, Kenya became free. Nairobi became its capital.'],
       ['관리인', 'Later, a UN office for nature came here, too.'],
