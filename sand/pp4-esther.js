@@ -5,7 +5,7 @@ import people from './kit-people.js';
 import korea from './kit-korea.js';
 export default (k) => {
   const C = people(k), ko = korea(k), { K, L, RED, A, G, N, P, TAN, MID, PALE, line, box, cap, rect, dot, oval, list, glow, dim, SC, think, folk, wear, dress, hairs, room, win, bed, split, ridge, stars, sheet, scrib, rays, bird, oil, lamp, pine, tree, cloud, frame, shelf, book, tome, HAT } = C;
-  const jeo = (Y = -140, g = RED, h = 34) => `${line(`M-18,${Y - 2} L6,${Y + 26} M18,${Y - 2} L2,${Y + 14}`, 8, L)}${line(`M-20,${Y - 2} L5,${Y + 29} M20,${Y - 2} L4,${Y + 14}`, 3)}${line(`M6,${Y + 28} l14,34 M6,${Y + 28} l-4,38`, 6, g)}${line(`M-27,${Y + h + 8} Q0,${Y + h + 14} 27,${Y + h + 8}`, 5)}`;
+  const jeo = (Y = -140, g = RED, h = 34) => `${line(`M18,${Y - 2} L-6,${Y + 26} M-18,${Y - 2} L-2,${Y + 14}`, 8, L)}${line(`M20,${Y - 2} L-5,${Y + 29} M-20,${Y - 2} L-4,${Y + 14}`, 3)}${line(`M-6,${Y + 28} l-14,34 M-6,${Y + 28} l4,38`, 6, g)}${line(`M-27,${Y + h + 8} Q0,${Y + h + 14} 27,${Y + h + 8}`, 5)}`;
   // 치마: 가슴부터 넓게
   const chima = (c, Y = -140, w = 44, b = 0) => `${box(`M-25,${Y + 40} Q0,${Y + 46} 25,${Y + 40} C${w - 4},${Y + 74} ${w + 4},-40 ${w + 4},${-8 + b} Q0,${2 + b} ${-w - 4},${-8 + b} C${-w - 4},-40 ${-w + 4},${Y + 74} -25,${Y + 40}Z`, c, 5)}${line(`M-10,${Y + 52} L-18,${-10 + b} M10,${Y + 52} L18,${-10 + b}`, 3, c === K ? MID : K)}`;
   const F = { fw: 38, fc: 38, sq: 0.72, brow2: 0, bw: 5, blush: 0 };
