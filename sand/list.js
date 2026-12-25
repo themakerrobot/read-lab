@@ -157,4 +157,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'mj-04', 'mj-05', 'srs-01', 'srs-02', 'srs-03', 'srs-04', 'srs-05',
   'kc1-scholar-ju', 'kc1-sangsa-alley', 'kc1-gongchan-ghost', 'kc1-won-dream', 'kc1-ganghwa-voices', 'kc1-dalcheon-dream', 'kc1-young-sim', 'kc1-essay-seller',
   'ing-01', 'ing-02', 'ing-03', 'ing-04', 'ing-05', 'manbok-01', 'manbok-02', 'imgyeong-01', 'imgyeong-02',
+  'kc1-horse-brokers', 'kc1-old-min', 'kc1-hermit-kim', 'kc1-guksun-wine', 'kc1-master-guk', 'kc1-square-hole', 'kc1-paper-life', 'kc1-turtle-envoy',
 ]);
