@@ -171,4 +171,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'wsa-steak', 'wsa-window', 'wsa-rikki', 'wsa-fisherman', 'wsa-wife', 'wsa-eveline', 'wsa-fly', 'wsa-kew',
   'sc2-copernicus', 'sc2-kepler', 'sc2-archimedes', 'sc2-franklin-kite', 'sc2-faraday-induction', 'sc2-lavoisier', 'sc2-humboldt', 'sc2-huygens-clock',
   'th2-newton-prism', 'th2-beagle-1', 'th2-beagle-2', 'th2-mendel-pea', 'th2-curie-radium', 'th2-pasteur-flask', 'th2-jenner-vaccine', 'th2-harvey-blood',
+  'ws9-white-nights', 'ws9-jewels', 'ws9-umbrella', 'ws9-simon', 'ws9-masterpiece', 'ws9-simple-heart', 'ws9-mateo-falcone', 'ws9-venus-ille',
 ]);
