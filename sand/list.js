@@ -193,4 +193,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'tsp2-gandhi', 'tsp2-fdr-first', 'sp2-declaration', 'sp2-rights-man', 'sp2-magna-carta', 'sp2-emancipation', 'sp2-anthony-trial', 'sp2-atlanta', 'ts-01', 'ts-02', 'ts-03', 'ts-04', 'ts-05', 'ts-06', 'ts-07', 'ts-08', 'ts-09', 'ts-10',
   'sg-01', 'sg-02', 'sg-03', 'sg-04', 'sg-05', 'sg-06', 'sg-07', 'sg-08', 'lm-01', 'lm-02', 'lm-03', 'lm-04', 'lm-05', 'lm-06', 'lm-07', 'lm-08', 'lm-09', 'lm-10',
   'ed-01', 'ed-02', 'ed-03', 'ed-04', 'ed-05', 'ed-06', 'ed-07', 'ed-08', 'ed-09', 'ed-10',
+  'tg-gettysburg', 'tg-march-first', 'tg-peace-east', 'tg-nanjung-1', 'tg-nanjung-2', 'tg-mokmin', 'tsp2-pericles', 'tsp2-tilbury',
 ]);
