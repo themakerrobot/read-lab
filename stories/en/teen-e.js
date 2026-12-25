@@ -239,7 +239,7 @@ export default {
       { q: 'What did the young doctor of law ask Bassanio for as thanks?', c: ['Six thousand ducats', 'One of Antonio’s ships', 'The ring on his finger', 'A house in Belmont'], a: 2 },
     ],
     lines: [
-      ['해설', 'When he heard Antonio’s ships were lost, Bassanio left Portia right after their engagement and hurried back to Venice.'],
+      ['해설', 'When he heard Antonio’s ships were lost, Bassanio left Portia right after their wedding and hurried back to Venice.'],
       ['해설', 'In the court of Venice, the Duke sat high above. Antonio stood accused, and Shylock held a knife and scales.'],
       ['공작', 'Shylock, everyone believes you will show mercy at the last moment.'],
       ['샤일록', 'I have sworn to have my bond. If you ask why I want a pound of flesh, I say it is my wish.'],
