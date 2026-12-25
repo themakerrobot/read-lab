@@ -1,6 +1,6 @@
 // 푸른 십자가 1화. 단계마다 시작하는 본문 줄 번호(한국어·영어 같음). 1910년 무렵 여름, 하리치 항구에서 런던으로
 // 발랑탱 — 밀짚모자, 짧고 뾰족한 검은 수염, 옅은 양복에 흰 조끼 / 브라운 신부 — 작고 동글동글한 몸과 얼굴, 넓적한 검은 모자, 검은 사제복, 큰 우산과 갈색 꾸러미
-// 큰 신부 — 껑충하게 큰 키(뒷모습과 그림자로만) / 종업원 — 마른 얼굴에 긴 앞치마 / 과일장수 — 떡 벌어진 몸, 납작모자, 콧수염, 붉은 목수건
+// 큰 신부 — 껑충하게 큰 키(뒷모습과 그림자로만) / 종업원 — 검은 원피스에 흰 앞치마와 흰 머리띠를 한 여자 / 과일장수 — 떡 벌어진 몸, 납작모자, 콧수염, 붉은 목수건
 import holmes from './kit-holmes.js';
 export default (k) => {
   const H = holmes(k), { K, L, RED, G, N, S1, vign, TAN, MID, PALE, line, box, cap, rect, dot, oval, list, dim, doll, bust, aura, gloom, sil } = H;
@@ -10,7 +10,7 @@ export default (k) => {
   const br = doll('브라운', { top: 'gown', c: K, c2: K, hair: 'crop', hc: MID, w: 29, ch: 21, jaw: 0.9, bw: 27, fat: 0.7, leg: 40, tor: 78, al: 34, flare: 20, hp: [0, 11], hs: 1.1, hat: CLER(3), foot: K, brow: 'up' });
   const tal = doll('큰신부', { top: 'gown', c: K, c2: K, hair: 'crop', hc: K, w: 23, ch: 31, jaw: 0.9, brow2: 1, bw: 33, leg: 88, tor: 116, al: 50, flare: 26, hat: CLER(), foot: K });
   const APR = (w = 34, y0 = -138, y1 = -34) => box(`M${-w + 5},${y0} H${w - 3} L${w + 4},${y1} Q0,${y1 + 8} ${-w - 2},${y1}Z`, L, 4) + line(`M${-w + 5},${y0} H${w - 3}`, 7, MID);
-  const wai = doll('종업원', { top: 'suit', c: K, c2: K, bottom: 'slim', hair: 'part', hc: MID, w: 20, ch: 29, thin: 1, nose: 'big', bw: 22, leg: 64, foot: K, front: APR(26) });
+  const wai = doll('종업원', { fem: 1, top: 'gown', c: K, c2: K, hair: 'wave', hc: MID, w: 20, ch: 25, bw: 20, leg: 66, foot: K, apron: 1, hat: box('M-20,-19 C-22,-38 22,-40 24,-19 Q2,-29 -20,-19Z', L, 3) });
   const fru = doll('과일장수', { top: 'blouse', c: PALE, c2: MID, bottom: 'slim', hair: 'crop', hc: MID, hat: 'flat', beard: 'tash', w: 27, ch: 26, jaw: 1, nose: 'big', bw: 34, fat: 0.7, leg: 58, foot: K, over: box('M-14,-106 Q4,-92 22,-106 L24,-94 L6,-78 L-14,-94Z', RED, 3), front: APR(40, -128) });
   const gal = doll('아가씨', { fem: 1, top: 'gown', c: TAN, c2: TAN, hair: 'wave', hc: MID, w: 21, ch: 24, bw: 20, foot: K, apron: 1, hat: box('M-14,-34 l-14,-9 l2,17Z M-12,-34 l12,-12 l3,15Z', L, 2.4) });
   const cop = (i) => H.bob(i);
@@ -33,7 +33,7 @@ export default (k) => {
     // 2 젖소 없는 우유 회사
     S1(2, 'late', [0.6, 0.4], () => `${H.front(560, [[90, 130, 120, 160, 'k'], [990, 130, 120, 160, 'k']], { c: PALE, o: 0.9 })}${H.pave(560, MID)}${rect(420, 200, 150, 362, MID, 6)}${dot(548, 390, 7, TAN, 3)}${dim(sil(K, G(790, 700, tal.at({ hat: H.TOP(K), view: 'side', arm: [40, 60] }).g, 1.62, -1)), 0.55)}${G(400, 640, `${[0, 1, 2, 3, 4].map((i) => box(`M${i * 58 - 14},0 V-52 q0,-14 8,-18 v-22 h16 v22 q8,4 8,18 V0Z`, L, 4)).join('')}`)}${H.coin(700, 630, 18, TAN)}${H.coin(730, 646, 18, TAN)}${H.coin(716, 612, 18, TAN)}`),
     // 3 숨길 수 없는 키
-    S1(4, 'day', [0.6, 0.4], () => `${gloom(0.05)}${aura(760, 330, 430, 0.95)}${line('M420,118 H1160', 7, RED)}${line('M420,118 l18,-10 M420,118 l18,10 M1160,118 l-18,-10 M1160,118 l-18,10', 6, RED)}${rect(400, 640, 780, 20, MID, 5)}${sil(MID, G(520, 640, tal.with({ hat: H.TOP(K), top: 'coat' }).at({ view: 'front' }).g, 1.42))}${sil(K, G(700, 640, tal.with({ hat: 'straw' }).at({ view: 'front', top: 'suit', bottom: 'slim' }).g, 1.6))}${sil(MID, G(880, 640, tal.with({ hat: 'bonnet', top: 'gown', flare: 40 }).at({ view: 'front' }).g, 1.5))}${sil(K, G(1060, 640, tal.with({ hat: H.HELM, top: 'coat' }).at({ view: 'front' }).g, 1.44))}${bust(val, 190, 560, 2.8, { n: 1, mood: 'talk', brow: 'mad', arm: [60, 0], arm2: [2, 92] })}`),
+    S1(4, 'day', [0.6, 0.4], () => `${gloom(0.05)}${aura(760, 330, 430, 0.95)}${line('M1160,52 V632 M1144,76 L1160,52 L1176,76 M1144,608 L1160,632 L1176,608 M1146,200 H1174 M1146,342 H1174 M1146,484 H1174', 6, RED)}${rect(400, 640, 780, 20, MID, 5)}${sil(MID, G(480, 640, tal.with({ hat: H.TOP(K), top: 'coat' }).at({ view: 'front' }).g, 1.42))}${sil(K, G(650, 640, tal.with({ hat: 'flat', hatc: K }).at({ view: 'front', top: 'suit', bottom: 'slim' }).g, 1.6))}${sil(MID, G(825, 640, tal.with({ hat: 'bonnet', top: 'gown', flare: 40 }).at({ view: 'front' }).g, 1.5))}${sil(K, G(1000, 640, tal.with({ hat: H.HELM, top: 'coat' }).at({ view: 'front' }).g, 1.44))}${bust(val, 190, 560, 2.8, { n: 1, mood: 'talk', brow: 'mad', arm: [60, 0], arm2: [2, 92] })}`),
     // 4 기차에서 본 작은 신부
     S1(6, 'day', [0.5, 0.35], () => `${H.cmpt({ out: `${H.ridge(290, TAN, 0.6)}${box('M340,320 H860 V420 H340Z', TAN, 4)}${list(5, (i) => H.bush(400 + i * 100, 330, 0.7))}` })}${val(180, 648, 1.5, { pose: 'stool', mood: 'calm', brow: 'up', arm: [50, 40], arm2: [44, 60] })}${br(790, 655, 1.7, { mood: 'wow', eyes: 'wide', lean: -4, arm: [40, 24], arm2: [46, 30], front: G(44, -104, pcs(0)) }, -1)}${umb(590, 624, 1.1, 66)}${parc(520, 646, 66, 40, 12)}${line('M640,560 l-14,-20 M610,556 l-4,-24', 5)}`),
     // 5 만나는 사람마다
