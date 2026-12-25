@@ -24,7 +24,7 @@ export default (k) => {
   const pillars = (xs, y = 590, c = TAN) => xs.map((x) => `${rect(x - 34, -20, 68, y + 20, c, 6)}${rect(x - 46, y - 30, 92, 30, c, 5)}${line(`M${x - 12},-20 V${y - 32} M${x + 12},-20 V${y - 32}`, 3, MID)}`).join('');
   return [
     // 1 자정의 엘시노어 성벽
-    one(0, 'night', [0.65, 0.25], () => `${S.stars(10, 160)}${aura(700, 210, 380, 0.4)}${elsinore(860, 380, 0.88)}${crag(1, 372)}${crag(1, 372) ? box('M520,384 H1240 V420 H540Z', K, 0.1) : ''}${aura(600, 300, 190, 0.95)}${seaStorm(500, { c: MID, n: 2 })}${gh0(600, 386, 0.62, { view: 'front', n: 0 }).replace(new RegExp(MID, 'g'), PALE).replace(new RegExp(K, 'g'), MID)}${mistS(430, 4, 0.3)}${snow(34, L, 620)}`),
+    one(0, 'night', [0.65, 0.25], () => `${S.stars(10, 160)}${aura(700, 210, 380, 0.4)}${S.waterV(590, { c: MID, n: 14, lc: TAN, k2: K })}${elsinore(930, 440, 0.95)}${gh(390, 424, 0.72, { view: 'front' }, 1, 0.9)}${sil(K, [[590, 1], [656, 0.96]].map(([x, s]) => gd(x, 424, 0.58 * s, { view: 'side', lean: -6, arm: [44, 10], hold: pike }, -1)).join(''))}${crenel(280, 760, 500, 84, { c: MID, m: 34, lc: TAN })}${box('M250,494 H740 V438 H1240 V760 H210 L258,660 L230,590Z', K, 5)}${line('M330,520 L310,600 L344,670 M520,512 L500,590 M760,516 L744,620 L780,680 M980,512 L970,600', 3, TAN)}${mistS(600, 3, 0.3)}${snow(34, L, 620)}`),
     // 2 보초들과 호레이쇼
     one(1, 'night', [0.72, 0.35], () => `${dim(towerS(1090, 560, 130, 440, { c: MID, win: 2 }), 0.7)}${gloom(0.1)}${ramp(520)}${mistS(430, 4, 0.36)}${gh(860, 560, 1.15, { mood: 'calm', arm: [10, 80] }, -1)}${ho(400, 660, 1.65, { n: 1, view: 'side', mood: 'wow', eyes: 'dot', brow: 'sad', mouth: 'open', arm: [54, -4], arm2: [30, 40] })}${gd(190, 670, 1.6, { view: 'back', arm: [52, 30], hold: pike })}`),
     // 3 새 왕의 잔치와 검은 옷 한 사람
