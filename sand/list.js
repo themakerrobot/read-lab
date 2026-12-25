@@ -184,4 +184,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'my3-gow', 'my3-brokensword', 'my3-lupin-arrest', 'my3-lupin-prison', 'my3-lupin-escape', 'my3-lupin-heart7',
   'tg-apology-1', 'tg-apology-2', 'tg-analects-learn', 'tg-analects-ren', 'tg-analects-gov', 'tg-myeongsim', 'tg-mencius', 'hu2-daodejing',
   'hu2-zhuangzi-1', 'hu2-zhuangzi-2', 'hu2-cave', 'hu2-ethics', 'hu2-meditations-1', 'hu2-meditations-2', 'hu2-enchiridion', 'hu2-sunzi',
+  'sgy-01', 'sgy-02', 'sgy-03', 'sgy-04', 'sgy-05', 'sgy-06', 'sgy-07', 'sgy-08',
 ]);
