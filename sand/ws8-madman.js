@@ -4,10 +4,14 @@
 // 먹는 일은 그리지 않고 겹친 글자와 그림자로만 나타냄
 import teen from './kit-teen.js';
 export default (k) => {
-  const T = teen(k), { K, L, RED, A, G, P, SC, TAN, MID, PALE, line, box, cap, rect, dot, oval, list, dim, doll, bust, aura, shade, gloom, alt, sil, ridge, stars } = T;
+  const T = teen(k), { K, L, RED, A, G, P, SC, TAN, MID, PALE, line, box, cap, rect, dot, oval, list, dim, doll: doll0, bust, aura, shade, gloom, alt, sil, ridge, stars } = T;
   // ── 사오싱 부품(루쉰 편마다 같은 코드) ──
+  // 두루마기는 입은 이의 오른쪽에서 여밈(앞을 볼 때 화면 왼쪽). 왼쪽을 보게 뒤집힌 인물은 여밈을 되돌려 언제나 같은 쪽에 둠
+  const FLIP = '<g transform="translate(6,0) scale(-1,1)">';
+  const side = (d) => { const m = (o, f) => { const v = o.over ?? d.v.over; return f < 0 && v && v.includes(FLIP) ? { ...o, over: v.replaceAll(FLIP, '<g>') } : o; }, g = (x, y, s, o = {}, f = 1) => d(x, y, s, m(o, f), f); g.at = (o = {}, f = 1) => d.at(m(o, f), f); g.v = d.v; g.who = d.who; g.with = (w) => side(d.with(w)); return g; };
+  const doll = (n, v) => side(doll0(n, v));
   // 긴 두루마기(장삼) gownO · 짧은 웃옷 shortO: 몸 원점은 엉덩이, 어깨는 -98
-  const gownO = (c, lc = c === K || c === MID ? L : K, h = 98) => `${P('M-24,-14 H24 V13 H-24Z', `fill="${c}"`)}${line(`M-11,${-h + 1} Q3,${-h + 9} 17,${-h + 1}`, 7, lc)}${line(`M4,${-h + 8} Q22,${-h + 14} 21,${-h + 38} L19,14`, 3, lc)}${dot(17, -h + 20, 3.4, lc)}${dot(21, -h + 42, 3.4, lc)}${dot(20, -h + 66, 3.4, lc)}`;
+  const gownO = (c, lc = c === K || c === MID ? L : K, h = 98) => `${P('M-24,-14 H24 V13 H-24Z', `fill="${c}"`)}${FLIP}${line(`M-11,${-h + 1} Q3,${-h + 9} 17,${-h + 1}`, 7, lc)}${line(`M4,${-h + 8} Q22,${-h + 14} 21,${-h + 38} L19,14`, 3, lc)}${dot(17, -h + 20, 3.4, lc)}${dot(21, -h + 42, 3.4, lc)}${dot(20, -h + 66, 3.4, lc)}</g>`;
   const gownB = (c) => P('M-24,-14 H24 V13 H-24Z', `fill="${c}"`);
   const shortO = (lc = K, h = 98) => `${line(`M-11,${-h + 1} Q3,${-h + 9} 17,${-h + 1}`, 6, lc)}${line(`M4,${-h + 8} V4`, 3, lc)}${list(4, (i) => line(`M-4,${-h + 20 + i * 20} h16`, 4, lc))}`;
   const long = (c) => ({ top: 'none', bottom: 'chima', c, c2: c, sock: L, flare: 12 });
@@ -30,7 +34,7 @@ export default (k) => {
   const jarI = (x, y, s = 1) => G(x, y, `${box('M-36,-40 H36 C44,-18 26,-8 14,-8 H-14 C-26,-8 -44,-18 -36,-40Z', TAN, 5)}${line('M-20,-8 L-24,6 M20,-8 L24,6', 8)}${line('M-36,-32 q-16,-4 -12,-20 M36,-32 q16,-4 12,-20', 5)}${line('M-24,-24 H24', 3)}${line('M0,-42 V-84', 4)}${line('M0,-90 q-14,-20 2,-40 q14,-18 -2,-38', 4, MID)}`, s);
   const candle = (x, y, s = 1) => G(x, y, `${line('M0,-6 V-60', 9)}${line('M0,-6 V-60', 4, TAN)}${box('M-24,2 Q0,-16 24,2Z', TAN, 4)}${box('M-16,-58 H16 L10,-48 H-10Z', TAN, 4)}${line('M0,-60 V-76', 5)}`, s);
   // 방 안
-  const hall = (o = 0.4) => `${dim(cap('M-40,-20 H1240 V590 H-40Z', PALE), o + 0.2)}${line('M-40,70 H1240', 16)}${line('M-40,70 H1240', 7, MID)}${line('M200,70 V590 M1000,70 V590', 24)}${line('M200,70 V590 M1000,70 V590', 13, MID)}${cap('M-40,590 H1240 V715 H-40Z', TAN)}${line('M-40,590 H1240', 6)}${line('M-40,640 H1240 M100,590 L20,715 M360,590 L320,715 M620,590 V715 M880,590 L920,715 M1120,590 L1200,715', 3, MID)}`;
+  const hall = (o = 0.4) => `${dim(cap('M-40,-20 H1240 V590 H-40Z', PALE), o + 0.2)}${line('M-40,70 H1240', 16)}${line('M-40,70 H1240', 7, MID)}${line('M50,70 V590 M1150,70 V590', 24)}${line('M50,70 V590 M1150,70 V590', 13, MID)}${cap('M-40,590 H1240 V715 H-40Z', TAN)}${line('M-40,590 H1240', 6)}${line('M-40,640 H1240 M100,590 L20,715 M360,590 L320,715 M620,590 V715 M880,590 L920,715 M1120,590 L1200,715', 3, MID)}`;
   const lat = (x, y, w, h) => `${rect(x, y, w, h, L, 6)}${line(`${list(3, (i) => `M${x + (w / 4) * (i + 1)},${y} v${h} `)}${list(4, (i) => `M${x},${y + (h / 5) * (i + 1)} h${w} `)}`, 3.4, MID)}`;
   const RUMP = `${line('M-2,-90 L6,-50 L-6,-10', 2.6, MID)}${line('M-22,-52 l14,8 M20,-34 l-12,8', 2.6, MID)}`;
   // 헝클어진 광인: 민 이마 자리에 삐죽 자란 머리, 등에 풀린 머리채
