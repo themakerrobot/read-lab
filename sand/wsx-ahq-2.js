@@ -3,10 +3,14 @@
 // 구경꾼(gaw) — 밤색 웃옷, 검은 콧수염(1화 v2 와 같은 사람) / 아Q는 끌려갈 때도 털벙거지를 씀(ahqV 흰 조끼)
 import teen from './kit-teen.js';
 export default (k) => {
-  const T = teen(k), { K, L, RED, A, G, P, SC, TAN, MID, PALE, line, box, cap, rect, dot, oval, list, dim, doll, bust, aura, shade, gloom, room, alt, beam, sil, hump, ridge, stars } = T;
+  const T = teen(k), { K, L, RED, A, G, P, SC, TAN, MID, PALE, line, box, cap, rect, dot, oval, list, dim, doll: doll0, bust, aura, shade, gloom, room, alt, beam, sil, hump, ridge, stars } = T;
   // ── 사오싱 부품(루쉰 편마다 같은 코드) ──
+  // 두루마기는 입은 이의 오른쪽에서 여밈(앞을 볼 때 화면 왼쪽). 왼쪽을 보게 뒤집힌 인물은 여밈을 되돌려 언제나 같은 쪽에 둠
+  const FLIP = '<g transform="translate(6,0) scale(-1,1)">';
+  const side = (d) => { const m = (o, f) => { const v = o.over ?? d.v.over; return f < 0 && v && v.includes(FLIP) ? { ...o, over: v.replaceAll(FLIP, '<g>') } : o; }, g = (x, y, s, o = {}, f = 1) => d(x, y, s, m(o, f), f); g.at = (o = {}, f = 1) => d.at(m(o, f), f); g.v = d.v; g.who = d.who; g.with = (w) => side(d.with(w)); return g; };
+  const doll = (n, v) => side(doll0(n, v));
   // 긴 두루마기(장삼) gownO · 짧은 웃옷 shortO: 몸 원점은 엉덩이, 어깨는 -98
-  const gownO = (c, lc = c === K || c === MID ? L : K, h = 98) => `${P('M-24,-14 H24 V13 H-24Z', `fill="${c}"`)}${line(`M-11,${-h + 1} Q3,${-h + 9} 17,${-h + 1}`, 7, lc)}${line(`M4,${-h + 8} Q22,${-h + 14} 21,${-h + 38} L19,14`, 3, lc)}${dot(17, -h + 20, 3.4, lc)}${dot(21, -h + 42, 3.4, lc)}${dot(20, -h + 66, 3.4, lc)}`;
+  const gownO = (c, lc = c === K || c === MID ? L : K, h = 98) => `${P('M-24,-14 H24 V13 H-24Z', `fill="${c}"`)}${FLIP}${line(`M-11,${-h + 1} Q3,${-h + 9} 17,${-h + 1}`, 7, lc)}${line(`M4,${-h + 8} Q22,${-h + 14} 21,${-h + 38} L19,14`, 3, lc)}${dot(17, -h + 20, 3.4, lc)}${dot(21, -h + 42, 3.4, lc)}${dot(20, -h + 66, 3.4, lc)}</g>`;
   const gownB = (c) => P('M-24,-14 H24 V13 H-24Z', `fill="${c}"`);
   const shortO = (lc = K, h = 98) => `${line(`M-11,${-h + 1} Q3,${-h + 9} 17,${-h + 1}`, 6, lc)}${line(`M4,${-h + 8} V4`, 3, lc)}${list(4, (i) => line(`M-4,${-h + 20 + i * 20} h16`, 4, lc))}`;
   const long = (c) => ({ top: 'none', bottom: 'chima', c, c2: c, sock: L, flare: 12 });
