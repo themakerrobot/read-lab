@@ -182,4 +182,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'my2-invisible-1', 'my2-invisible-2', 'my2-goldbug-1', 'my2-goldbug-2', 'my2-usher', 'my2-paw', 'my3-queerfeet', 'my3-flyingstars',
   'my3-carmilla-1', 'my3-carmilla-2', 'my3-carmilla-3', 'my3-blackcat',
   'my3-gow', 'my3-brokensword', 'my3-lupin-arrest', 'my3-lupin-prison', 'my3-lupin-escape', 'my3-lupin-heart7',
+  'tg-apology-1', 'tg-apology-2', 'tg-analects-learn', 'tg-analects-ren', 'tg-analects-gov', 'tg-myeongsim', 'tg-mencius', 'hu2-daodejing',
 ]);
