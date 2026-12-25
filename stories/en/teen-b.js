@@ -399,7 +399,7 @@ export default {
       ['패러데이', 'Plants ease that worry. They take in carbon dioxide through their leaves and use the carbon to grow.'],
       ['패러데이', 'What is harmful to us is food for plants. In this way, living things depend on each other.'],
       ['패러데이', 'It is also lucky that carbon burns into a gas. If solid waste piled up, a fire would soon choke and die.'],
-      ['패러데이', 'Small spaces where carbon dioxide collects are dangerous. Burning charcoal where there is no fresh air can kill.'],
+      ['패러데이', 'Small spaces where carbon dioxide collects are dangerous. Charcoal that burns without enough air also makes carbon monoxide, a poison gas, so never burn it in a closed room.'],
       ['해설', 'Ending his six lectures, Faraday spoke his last words to the audience.'],
       ['패러데이', 'I hope your lives may be like a candle. May you shine as lights to those around you.'],
       ['패러데이', 'In all you do, may you serve others honestly and well. Then you will be worthy of the candle’s beauty.'],
