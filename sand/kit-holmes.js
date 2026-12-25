@@ -54,7 +54,7 @@ export default (k) => {
   const wat = vary('왓슨', { ...WAT, top: 'suit', c: PALE, c2: MID }, { q: { hat: TASH(5.6), over: VEST }, side: { hat: G(3, 0, TASH(12, MID, 0.8)) }, front: { hat: TASH(0) }, back: { hat: '' } });
   const BOWL = (c = K, b = TAN, y = 0) => G(0, y, `${box('M-24,-17 C-30,-60 28,-62 26,-17Z', c, 3.4)}${line('M-24,-21 Q0,-28 25,-21', 5, b)}${box('M-37,-17 C-34,-24 -20,-23 0,-23 C22,-23 34,-24 38,-16 C34,-9 24,-15 0,-17 C-20,-16 -34,-9 -37,-17Z', c, 3)}`);
   const TOP = (c = K, b = TAN) => `${box('M-21,-20 L-24,-74 Q0,-79 24,-74 L22,-20Z', c, 3)}${line('M-20,-27 H21', 5, b)}${box('M-38,-17 C-34,-24 -20,-23 0,-23 C22,-23 34,-24 39,-16 C34,-9 24,-15 0,-17 C-20,-16 -34,-9 -38,-17Z', c, 3)}`;
-  const watO = vary('왓슨', { ...WAT, top: 'coat', c: K, c2: MID }, { q: { hat: TASH(5.6) + BOWL() }, side: { hat: G(3, 0, TASH(12, MID, 0.8)) + BOWL() }, front: { hat: TASH(0) + BOWL() }, back: { hat: BOWL() } });
+  const watO = vary('왓슨', { ...WAT, top: 'coat', c: K, c2: MID, arm: [24, 80] }, { q: { hat: TASH(5.6) + BOWL() }, side: { hat: G(3, 0, TASH(12, MID, 0.8)) + BOWL() }, front: { hat: TASH(0) + BOWL() }, back: { hat: BOWL() } });
   // 허드슨 부인
   const LACE = `${box('M-23,-20 C-24,-46 20,-50 24,-24 Q14,-32 0,-32 Q-14,-30 -23,-20Z', L, 3)}${line('M-18,-27 l3,-6 M-9,-32 l1,-7 M2,-34 v-7 M12,-33 l2,-6', 2)}`;
   const KEYS = `<circle cx="17" cy="4" r="6" fill="none" stroke="${K}" stroke-width="2.6"/>${line('M15,10 l-3,14 M19,10 l3,13', 3)}`;
@@ -75,7 +75,7 @@ export default (k) => {
   const seat = (who, x, y, s = 1.45, o = {}, f = 1, c = MID) => `${armch(x - f * 14 * s, y + 4, s * 0.93, f, c)}${who ? who(x, y, s, { pose: 'stool', hip: [-26, -72], ...o }, f) : ''}`;
   // ── 손에 드는 것 ──
   const pipeH = `${line('M-2,-4 L-24,-12', 5.4)}${box('M-6,-14 H12 L11,4 Q3,11 -4,4Z', MID, 3)}${line('M-5,-13 H11', 3, K)}`;
-  const lensH = `${line('M0,4 L12,-14', 7)}<circle cx="25" cy="-32" r="19" fill="${L}" stroke="${K}" stroke-width="5"/>${line('M16,-38 q6,-8 14,-6', 2.6, TAN)}`;
+  const lensH = `${line('M0,4 L12,-14', 7)}<circle cx="25" cy="-32" r="19" fill="${L}" fill-opacity=".4" stroke="${K}" stroke-width="5"/>${line('M16,-38 q6,-8 14,-6', 2.6, TAN)}`;
   const gunH = `${box('M-6,-8 H34 V-17 H2 L-6,-14Z', K, 2.6)}${box('M-6,-12 L6,-8 L2,14 L-10,12Z', MID, 2.6)}`;
   const caneH = `${line('M0,-16 V130', 8)}${line('M0,-12 V126', 3, TAN)}${dot(0, -20, 7, PALE, 3)}`;
   const lantG = (lit) => `${line('M-12,8 Q0,-14 12,8', 4)}${rect(-17, 8, 34, 44, MID, 3.6)}${box('M-19,8 L0,-6 L19,8Z', K, 3)}${dot(0, 30, 11, lit ? L : K, 3)}`;
