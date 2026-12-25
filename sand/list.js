@@ -174,4 +174,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'ws9-white-nights', 'ws9-jewels', 'ws9-umbrella', 'ws9-simon', 'ws9-masterpiece', 'ws9-simple-heart', 'ws9-mateo-falcone', 'ws9-venus-ille',
   'td-jekyll-1', 'td-jekyll-2', 'td-jekyll-3', 'hm2-pips-1', 'hm2-pips-2', 'hm2-identity-1', 'hm2-identity-2', 'hm2-carbuncle-1',
   'tsp3-caesar-2', 'tsp4-asyou-1', 'tsp4-asyou-2', 'tsp4-ado-1', 'tsp4-ado-2', 'tsp4-shrew-1', 'tsp4-shrew-2', 'tsp4-errors-1',
+  'tsp-hamlet-3', 'tsp-dream-1', 'tsp-dream-2', 'tsp-macbeth-1', 'tsp-macbeth-2', 'tsp2-lear-1', 'tsp2-lear-2', 'tsp2-lear-3',
 ]);
