@@ -11,7 +11,7 @@ export default (k) => {
   const jl = doll('김장로', { top: 'turu', c: L, c2: L, hair: 'part', hc: TAN, beard: 'full', bc: TAN, w: 24, ch: 29, fat: 0.5, bw: 27, old: 1, foot: K });
   // 김선형 — 둥근 얼굴, 뒤로 풀어 내린 검은 머리에 옅은 리본, 흰 저고리, 무릎 아래 검은 통치마, 구두
   const bow = G(-17, -21, box('M0,0 C-20,-20 -32,-10 -30,8 C-24,16 -10,10 0,3Z M0,0 C6,-22 24,-24 24,-10 C22,2 8,6 0,3Z', PALE, 3) + dot(0, 1, 5, PALE, 3));
-  const sh = doll('선형', { fem: 1, hair: 'long', hat: bow, c: L, c2: K, bottom: 'skirt', w: 22, ch: 24, tie2: K, foot: K }), shS = sh.with({ bottom: 'chima' }); // shS 앉을 때
+  const sh = doll('선형', { fem: 1, hair: 'long', hat: bow, c: L, c2: K, bottom: 'skirt', w: 22, ch: 24, tie2: K, foot: K, over: box('M-17,-42 H17 L19,0 H-19Z', K, 4) + line('M-6,-34 V-4 M7,-34 V-4', 2, L) }), shS = sh.with({ bottom: 'chima' }); // shS 앉을 때
   // 박영채 — 갸름한 얼굴, 낮은 쪽머리에 비녀, 옅은 저고리에 붉은 고름, 밤색 긴 치마(어릴 때 ycK 댕기머리)
   const yc = doll('영채', { fem: 1, hair: 'jjok', c: PALE, c2: MID, tie2: RED, w: 20.5, ch: 26 });
   const ycK = doll('', { kid: 1, fem: 1, hair: 'braid', c: L, c2: MID, bottom: 'chima' });
