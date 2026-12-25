@@ -270,7 +270,7 @@ export default {
       ['홈즈', 'Watson, I am not hired to fill the gaps in police work. That fellow will never do wrong again.'],
       ['홈즈', 'Send him to prison now, and he will be a prisoner for life. Besides, it is the season of forgiveness.'],
       ['해설', 'Holmes rang for dinner. Tonight, too, a bird would be on the table.'],
-      ['해설', 'Doyle wrote Holmes stories in all, four novels and fifty-six short stories.'],
+      ['해설', 'In all, Doyle wrote four novels and fifty-six short stories about Holmes.'],
     ],
   },
 
