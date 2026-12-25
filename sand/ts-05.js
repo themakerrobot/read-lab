@@ -3,7 +3,7 @@ import teen from './kit-teen.js';
 import nature from './kit-nature.js';
 export default (k) => {
   const T = teen(k), nt = nature(k), { K, L, RED, A, G, N, P, SC, TAN, MID, PALE, line, box, cap, rect, dot, oval, list, dim, doll, bust, aura, shade, gloom, sil, alt, rnd, tube, stars } = T;
-  const SK = '#b8874c';
+  const SK = '#fffaf0';
   // 아로낙스 — 단정히 가른 밤색 머리와 짧은 턱수염, 나비넥타이, 긴 외투
   const ar = doll('아로낙스', { top: 'coat', c: MID, c2: K, bottom: 'slim', hair: 'part', hc: MID, beard: 'full', bc: MID, w: 21, ch: 30, foot: K, over: box('M-7,-92 L3,-85 L13,-92 V-74 L3,-81 L-7,-74Z', K, 2) });
   // 콩세유 — 둥근 볼, 옅은 가르마, 단추 채운 조끼와 말끔한 소매
