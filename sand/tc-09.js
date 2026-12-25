@@ -41,7 +41,7 @@ export default (k) => {
   const mn = doll('마네트', { ...MF, top: 'coat', c: K, c2: K, bottom: 'slim', hat: WIG(L), over: WC(PALE, 3) }), mnB = mn.with({ view: 'back', hat: WIGB(L), over: '' });
   const mnY = doll('마네트', { ...MF, old: 0, thin: 0, hc: K, bc: K, beard: '', top: 'coat', c: K, c2: PALE, bottom: 'slim', hat: WIG(K, TAN), over: WC(L) });
   const FIC = (c = L, r = 0) => `${box('M-22,-90 Q3,-76 28,-90 L30,-70 L4,-34 L-24,-70Z', c, 3)}${line('M-10,-80 L3,-44 M18,-80 L6,-44', 2.2, MID)}${r ? box('M3,-50 l-13,-7 v14Z M3,-50 l13,-7 v14Z', r, 2.4) : ''}`;
-  const GLD = `${box('M-20,-2 C-36,8 -30,28 -36,44 C-26,60 -16,46 -20,32 C-14,20 -14,8 -12,-4Z', TAN, 3)}${line('M-28,14 q6,10 -2,24', 2, K)}${line('M-20,-22 Q0,-39 20,-23', 5, L)}`;
+  const GLD = `${box('M-20,-2 C-36,8 -30,28 -36,44 C-26,60 -16,46 -20,32 C-14,20 -14,8 -12,-4Z', TAN, 3)}${line('M-28,14 q6,10 -2,24', 2, K)}${line('M-20,-22 Q0,-39 20,-23', 9)}${line('M-20,-22 Q0,-39 20,-23', 4, L)}`;
   const LF = { fem: 1, top: 'gown', hair: 'wave', hc: TAN, w: 18.5, ch: 26, leg: 65, tor: 90, bw: 20, flare: 40, foot: K };
   const lu = doll('루시', { ...LF, c: PALE, c2: PALE, hat: GLD, over: FIC(L) }), luB = lu.with({ view: 'back', over: '', hat: `${box('M-16,10 C-26,30 -14,54 0,62 C14,54 26,30 16,10Z', TAN, 3)}${line('M-4,20 q-6,18 2,34 M7,20 q4,16 -2,30', 2)}` });
   const luC = lu.with({ c: MID, c2: MID, over: FIC(PALE), hat: GLD + box('M-24,-14 Q-4,-50 25,-20 Q2,-34 -24,-14Z', L, 3) }), luCB = luC.with({ view: 'back', over: '', hat: `${box('M-30,8 C-40,-48 40,-48 30,8 L22,44 Q0,56 -22,44Z', PALE, 4)}` });
@@ -80,7 +80,7 @@ export default (k) => {
   const clipR = (x, y, w, h, g) => { const i = `cr${T.uidT()}`; return `<clipPath id="${i}"><path d="M${x},${y} h${w} v${h} h${-w}Z"/></clipPath><g clip-path="url(#${i})">${g}</g>`; };
   return [
     // 1 다시 닫힌 철문
-    S(0, 'night', [0.5, 0.4], () => `${stoneW(-40, -20, 1280, 640, MID)}${gloom(0.25)}${rect(400, 60, 400, 560, K, 10)}${aura(600, 330, 260, 0.75)}${dnB(600, 610, 1.4, { view: 'back' })}${bars(420, 60, 360, 560, 7)}${street(616, MID)}`),
+    S(0, 'night', [0.5, 0.4], () => `${stoneW(-40, -20, 1280, 640, MID)}${gloom(0.25)}${rect(400, 60, 400, 560, K, 10)}${aura(600, 330, 260, 0.75)}${dnB(600, 610, 1.4, { view: 'back' })}${bars(420, 60, 360, 560, 6)}${street(616, MID)}`),
     // 2 펼쳐진 낡은 종이
     S(1, 'late', [0.45, 0.35], () => `${rect(-40, -20, 1280, 420, TAN, 1)}${rect(-40, 400, 1280, 500, MID, 5)}${aura(560, 280, 380, 0.95)}${heads(330, 5, 1.2, MID, 760, 1220)}${dfR(330, 660, 1.75, { mood: 'glare', mouth: 'open', eyes: 'low', brow: 'mad', arm: [80, 10], arm2: [76, 40] })}${G(560, 380, `${box('M-90,-120 L80,-128 L88,110 L-84,120Z', L, 6)}${T.scrib(-66, -90, 130, 8, 25, K, 4)}`, 1, 1, 4)}${heads(610, 9, 1.4, K, 420, 1220)}`),
     // 3 1757년 겨울밤의 마차
@@ -98,7 +98,7 @@ export default (k) => {
     // 9 이 사람은 아무 죄가 없소
     S(13, 'late', [0.5, 0.4], () => `${gloom(0.25)}${heads(330, 9, 1.8, MID)}${aura(560, 330, 400, 1)}${bust(mn, 540, 400, 3.3, { n: 1, mood: 'cry', eyes: 'wide', brow: 'sad', mouth: 'wail', tear: 1, look: [1, 0], arm: [86, 14], arm2: [80, 40] })}`),
     // 10 재판장의 선고
-    S(14, 'late', [0.5, 0.3], () => `${rect(-40, -20, 1280, 760, MID, 1)}${aura(600, 200, 380, 0.85)}${jd(600, 640, 1.75, { n: 1, view: 'q', mood: 'glare', mouth: 'open', arm: [60, 20], hold: G(2, 0, `${rect(-30, -14, 60, 28, TAN, 4)}`, 0.7), arm2: [40, 60] })}${box('M250,470 H950 L1010,900 H190Z', TAN, 8)}${rect(220, 448, 760, 30, PALE, 6)}${mnB(600, 830, 1.2, { view: 'back', hd: 10 })}`),
+    S(14, 'late', [0.5, 0.3], () => `${rect(-40, -20, 1280, 760, MID, 1)}${aura(600, 200, 380, 0.85)}${jd(600, 640, 1.75, { n: 1, view: 'q', mood: 'glare', mouth: 'open', arm: [60, 20], hold: G(2, 0, `${rect(-30, -14, 60, 28, TAN, 4)}`, 0.7), arm2: [40, 60] })}${box('M250,470 H950 L1010,900 H190Z', TAN, 8)}${rect(220, 448, 760, 30, PALE, 6)}${mnB(270, 900, 2, { view: 'back', hd: 10 })}`),
     // 11 난간 너머의 포옹
     S(15, 'late', [0.5, 0.4], () => `${rect(-40, -20, 1280, 640, TAN, 1)}${gloom(0.2)}${aura(600, 330, 400, 1)}${dn(530, 700, 1.9, { n: 1, mood: 'sad', eyes: 'dot', mouth: 'open', hd: 4, arm: [72, 24], arm2: [66, 44] })}${luC(700, 705, 1.9, { n: 1, mood: 'cry', eyes: 'dot', mouth: 'open', tear: 1, hd: -4, arm: [70, 6], arm2: [66, 30] }, -1)}${rect(150, 560, 430, 26, MID, 6)}${line(list(5, (i) => `M${180 + i * 90},586 V760 `), 14, K)}${mn(980, 670, 1.5, { mood: 'shut', mouth: 'sad', hd: 22, arm: [30, 50], arm2: [34, 46] }, -1)}`),
     // 12 서툰 프랑스어를 하는 손님
@@ -110,6 +110,6 @@ export default (k) => {
     // 15 묻지 말고 출발하십시오
     S(25, 'night', [0.5, 0.4], () => `${gloom(0.2)}${rect(60, 60, 260, 360, K, 9)}${line('M190,60 V420 M60,240 H320', 6, TAN)}${stars(5, 200)}${aura(640, 350, 420, 0.95)}${bust(ca, 420, 390, 3, { n: 1, mood: 'calm', brow: 'mad', mouth: 'open', look: [1, 0], arm: [84, 40], arm2: [76, 54], hold: G(16, -4, box('M-30,-20 L40,-26 L44,22 L-26,28Z', L, 4) + line('M-14,-8 h40 M-12,6 h40', 3, MID)) })}${bust(lr, 960, 400, 2.8, { mood: 'worry', mouth: 'flat', look: [1, 0], arm: [50, 40], arm2: [56, 50] }, -1)}`),
     // 16 감옥 문 앞
-    S(27, 'dawn', [0.5, 0.35], () => `${aura(600, 420, 330, 0.8)}${stoneW(-40, -20, 1280, 580, TAN)}${tower(150, 560, 220, 600, PALE)}${tower(1050, 560, 220, 600, PALE)}${box('M440,560 V270 Q440,130 600,130 Q760,130 760,270 V560Z', MID, 10)}${bars(466, 190, 268, 370, 7)}${aura(600, 480, 200, 0.6)}${street(558, PALE)}${caBH(600, 660, 1.05, { view: 'back' })}`),
+    S(27, 'dawn', [0.5, 0.35], () => `${aura(600, 420, 330, 0.8)}${stoneW(-40, -20, 1280, 580, TAN)}${tower(150, 560, 220, 600, PALE)}${tower(1050, 560, 220, 600, PALE)}${box('M440,560 V270 Q440,130 600,130 Q760,130 760,270 V560Z', MID, 10)}${bars(466, 190, 268, 370, 6)}${aura(600, 480, 200, 0.6)}${street(558, PALE)}${caBH(600, 660, 1.05, { view: 'back' })}`),
   ];
 };

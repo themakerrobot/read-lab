@@ -35,7 +35,7 @@ export default (k) => {
   const MF = { hc: L, bc: L, bcol: K, old: 1, thin: 1, w: 20, ch: 29, nose: 'hook', leg: 64, tor: 94, bw: 22, foot: K, hair: 'none', beard: 'goat' };
   const mn = doll('마네트', { ...MF, top: 'coat', c: K, c2: K, bottom: 'slim', hat: WIG(L), over: WC(PALE, 3) }), mnB = mn.with({ view: 'back', hat: WIGB(L), over: '' });
   const FIC = (c = L, r = 0) => `${box('M-22,-90 Q3,-76 28,-90 L30,-70 L4,-34 L-24,-70Z', c, 3)}${line('M-10,-80 L3,-44 M18,-80 L6,-44', 2.2, MID)}${r ? box('M3,-50 l-13,-7 v14Z M3,-50 l13,-7 v14Z', r, 2.4) : ''}`;
-  const GLD = `${box('M-20,-2 C-36,8 -30,28 -36,44 C-26,60 -16,46 -20,32 C-14,20 -14,8 -12,-4Z', TAN, 3)}${line('M-28,14 q6,10 -2,24', 2, K)}${line('M-20,-22 Q0,-39 20,-23', 5, L)}`;
+  const GLD = `${box('M-20,-2 C-36,8 -30,28 -36,44 C-26,60 -16,46 -20,32 C-14,20 -14,8 -12,-4Z', TAN, 3)}${line('M-28,14 q6,10 -2,24', 2, K)}${line('M-20,-22 Q0,-39 20,-23', 9)}${line('M-20,-22 Q0,-39 20,-23', 4, L)}`;
   const LF = { fem: 1, top: 'gown', hair: 'wave', hc: TAN, w: 18.5, ch: 26, leg: 65, tor: 90, bw: 20, flare: 40, foot: K };
   const lu = doll('루시', { ...LF, c: PALE, c2: PALE, hat: GLD, over: FIC(L) }), luB = lu.with({ view: 'back', over: '', hat: `${box('M-16,10 C-26,30 -14,54 0,62 C14,54 26,30 16,10Z', TAN, 3)}${line('M-4,20 q-6,18 2,34 M7,20 q4,16 -2,30', 2)}` });
   const luC = lu.with({ c: MID, c2: MID, over: FIC(PALE), hat: GLD + box('M-24,-14 Q-4,-50 25,-20 Q2,-34 -24,-14Z', L, 3) }), luCB = luC.with({ view: 'back', over: '', hat: `${box('M-30,8 C-40,-48 40,-48 30,8 L22,44 Q0,56 -22,44Z', PALE, 4)}` });

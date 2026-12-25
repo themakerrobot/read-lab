@@ -33,7 +33,7 @@ export default (k) => {
   const mn = doll('마네트', { ...MF, top: 'coat', c: K, c2: K, bottom: 'slim', hat: WIG(L), over: WC(PALE, 3) }), mnB = mn.with({ view: 'back', hat: WIGB(L), over: '' });
   const mnW = mn.with({ top: 'blouse', c: L, over: WC(PALE, 3) });
   const FIC = (c = L, r = 0) => `${box('M-22,-90 Q3,-76 28,-90 L30,-70 L4,-34 L-24,-70Z', c, 3)}${line('M-10,-80 L3,-44 M18,-80 L6,-44', 2.2, MID)}${r ? box('M3,-50 l-13,-7 v14Z M3,-50 l13,-7 v14Z', r, 2.4) : ''}`;
-  const GLD = `${box('M-20,-2 C-36,8 -30,28 -36,44 C-26,60 -16,46 -20,32 C-14,20 -14,8 -12,-4Z', TAN, 3)}${line('M-28,14 q6,10 -2,24', 2, K)}${line('M-20,-22 Q0,-39 20,-23', 5, L)}`;
+  const GLD = `${box('M-20,-2 C-36,8 -30,28 -36,44 C-26,60 -16,46 -20,32 C-14,20 -14,8 -12,-4Z', TAN, 3)}${line('M-28,14 q6,10 -2,24', 2, K)}${line('M-20,-22 Q0,-39 20,-23', 9)}${line('M-20,-22 Q0,-39 20,-23', 4, L)}`;
   const LF = { fem: 1, top: 'gown', hair: 'wave', hc: TAN, w: 18.5, ch: 26, leg: 65, tor: 90, bw: 20, flare: 40, foot: K };
   const lu = doll('루시', { ...LF, c: PALE, c2: PALE, hat: GLD, over: FIC(L) }), luB = lu.with({ view: 'back', over: '', hat: `${box('M-16,10 C-26,30 -14,54 0,62 C14,54 26,30 16,10Z', TAN, 3)}${line('M-4,20 q-6,18 2,34 M7,20 q4,16 -2,30', 2)}` });
   const VEIL = (c = MID) => box('M-24,-14 Q-8,-46 22,-30 L24,-20 Q0,-34 -14,-16 C-24,8 -24,34 -30,62 L-58,60 C-52,30 -44,2 -24,-14Z', c, 3);
