@@ -457,7 +457,7 @@ export default {
       ['아버지', 'Do not worry, Laura. If we follow the doctor, you will soon be well.'],
       ['해설', 'A shadow of fear crossed her father’s face. Laura did not understand why.'],
       ['해설', 'Carmilla was as sweet as ever. But for the first time, Laura saw something strange in her eyes.'],
-      ['해설', 'Carmilla came out twenty-five years before Dracula and is seen as a pioneer of vampire fiction.'],
+      ['해설', 'Sheridan Le Fanu was born in Dublin, Ireland, in 1814 and died in 1873.'],
     ],
   },
 
@@ -499,7 +499,7 @@ export default {
       ['해설', 'Laura travelled to Italy with her father and slowly grew strong again.'],
       ['로라', 'Yet it is strange. I still think of Carmilla. Sometimes as a sweet friend, sometimes as something terrible.'],
       ['로라', 'When I hear light footsteps at the drawing room door, I still turn my head without thinking.'],
-      ['해설', 'Sheridan Le Fanu was born in Dublin, Ireland, in 1814 and died in 1873.'],
+      ['해설', 'Carmilla came out twenty-five years before Dracula and is seen as a pioneer of vampire fiction.'],
     ],
   },
 
