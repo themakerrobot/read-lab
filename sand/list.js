@@ -181,4 +181,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'tsp4-errors-2', 'tsp5-winter-1', 'tsp5-winter-2', 'tsp5-richard-1', 'tsp5-richard-2', 'tsp5-henry-1', 'tsp5-henry-2', 'tsp5-antony-1', 'tsp5-antony-2',
   'my2-invisible-1', 'my2-invisible-2', 'my2-goldbug-1', 'my2-goldbug-2', 'my2-usher', 'my2-paw', 'my3-queerfeet', 'my3-flyingstars',
   'my3-carmilla-1', 'my3-carmilla-2', 'my3-carmilla-3', 'my3-blackcat',
+  'my3-gow', 'my3-brokensword', 'my3-lupin-arrest', 'my3-lupin-prison', 'my3-lupin-escape', 'my3-lupin-heart7',
 ]);
