@@ -199,7 +199,7 @@ function wrapWords(g, words, maxW) {
 
 /**
  * o: {
- *   title, sub(출처·지은이), lines: [{ text, title, name, color, fig, weather, tod, sfx:{name,frac}|null, gapMs, rate }],
+ *   title, sub(출처·지은이), lines: [{ text, title, name, color, fig, weather, tod, sfx:{name,frac}|null, gapMs, leadMs, rate }],
  *   synth(i) → Promise<Float32Array>, srcRate, scene(scene3d 또는 sand), stars, reduce, makeSfx(getCtx)|null,
  *   onProgress(kind, n, total), isCancelled()
  * } → Promise<Blob>
@@ -220,6 +220,7 @@ export async function makeVideo(o) {
   stop();
   o.onProgress('sound', 0, 1);
 
+  const l0 = (i) => (L[i].leadMs || 0) / 1000; // 말보다 이만큼 먼저 장면을 바꾸기 시작
   // 2) 시간표: 문장마다 시작 시각, 소리 길이, 소리 크기 흐름, 낱말 시각
   const plan = [];
   let t = LEAD;
@@ -250,7 +251,7 @@ export async function makeVideo(o) {
   if (o.makeSfx) {
     try {
       const fx = o.makeSfx(() => oc);
-      plan.forEach((p, i) => { const s = L[i].sfx; if (s) fx.play(s.name, p.t0 + (p.s0 + s.frac * (p.s1 - p.s0)) / L[i].rate); if (L[i].sand) fx.play(L[i].sand, i ? p.t0 - 0.9 : 0.05); });
+      plan.forEach((p, i) => { const s = L[i].sfx; if (s) fx.play(s.name, p.t0 + (p.s0 + s.frac * (p.s1 - p.s0)) / L[i].rate); if (L[i].sand) fx.play(L[i].sand, i ? p.t0 - l0(i) : 0.05); });
     } catch (e) { console.warn('[video] 효과음을 넣지 못했습니다', e); }
   }
   if (o.makeBgm) {
@@ -324,7 +325,7 @@ export async function makeVideo(o) {
         else { f.classList.remove('talk'); f.style.removeProperty('--amp'); }
       }
       // 모래그림은 장면이 바뀌는 문장보다 조금 먼저 쓸기 시작하고, 새 그림을 올릴 때까지 기다림
-      const pi = li + 1 < L.length && L[li + 1].sand && tt >= plan[li + 1].t0 - 0.9 ? li + 1 : li;
+      const pi = li + 1 < L.length && L[li + 1].sand && tt >= plan[li + 1].t0 - l0(li + 1) ? li + 1 : li;
       const pos = (await o.scene.step(base + tt * 1000, pi)) || [];
       g.globalCompositeOperation = 'source-over';
       g.fillStyle = back; g.fillRect(0, 0, W, H);

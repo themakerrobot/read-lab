@@ -92,6 +92,7 @@ export function createSand() {
   let cur = null; // { host, src, names, key, ro, rec }
   let on = 0; // 지금 그림이 든 텍스처 번호
   let anim = { t0: 0, dur: 1, mode: 0, dir: [1, 0] };
+  let drawing = Promise.resolve(); // 마지막으로 시킨 장면이 화면에 올라올 때까지
   let raf = 0, job = 0;
 
   function init() {
@@ -236,7 +237,11 @@ export function createSand() {
       cur = null;
     },
     // 지금 문장: { line(본문 줄 번호) }
-    show(st) { if (cur && !cur.rec && !same(cur.st, st)) show(st, false); },
+    show(st) { if (cur && !cur.rec && !same(cur.st, st)) drawing = show(st, false); },
+    // 장면을 쓸고 새로 그리는 데 걸리는 시간(ms)
+    sweepMs: SWEEP,
+    // 새 장면이 올라오기를 기다린 뒤, 쓸기가 끝날 때까지 남은 시간(ms). 장면이 그대로면 0
+    async left() { await drawing; return cur && anim.mode === 1 ? Math.max(0, anim.t0 + anim.dur - performance.now()) : 0; },
     // 첫 장면부터 다시 그림(표지를 열 때)
     redraw() { if (cur?.st && !cur.rec) { cur.key = null; show(cur.st, false); } },
     // 본문 줄마다 새로 그리는 방식: 'sweep'(장면이 바뀜) 또는 null
