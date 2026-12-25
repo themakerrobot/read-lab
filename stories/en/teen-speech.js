@@ -361,7 +361,7 @@ export default {
     ],
     quiz: [
       { q: '“The ashes of our ancestors are sacred.” What does ‘sacred’ mean?', c: ['dirty and full of dust', 'holy and deserving deep respect', 'far away and hard to find', 'new and freshly made'], a: 1 },
-      { q: 'In Smith’s version, what did Seattle say about death?', c: ['Death is the end of everything.', 'Death comes only to the weak.', 'There is no death, only a change of worlds.', 'Death is a punishment from God.'], a: 2 },
+      { q: 'In Smith’s version, what did Seattle say about death?', c: ['Death is the end of everything.', 'Death comes only to the weak.', 'The dead are not altogether powerless.', 'Death is a punishment from God.'], a: 2 },
     ],
     lines: [
       ['해설', 'Seattle was a leader of the Duwamish and Suquamish peoples around Puget Sound, in today’s Washington State.'],
@@ -382,7 +382,7 @@ export default {
       ['시애틀', 'The ashes of our ancestors are sacred, and their resting place is holy ground.'],
       ['시애틀', 'Every hill, valley, and forest of this land has been made holy by sad or happy events of long ago.'],
       ['시애틀', 'When the last of my tribe is gone, these shores will still be full of our unseen spirits.'],
-      ['시애틀', 'Dead, did I say? There is no death, only a change of worlds.'],
+      ['시애틀', 'The dead are not altogether powerless.'],
       ['정우', 'There are so many images from nature, like the sky, stars, grass, and trees.'],
       ['선생님', 'Comparing the two peoples to grass and scattered trees seems to calmly accept the difference in power.'],
       ['선생님', 'But he called the land holy with ancestral memory. So it was more than a thing to buy and sell.'],
