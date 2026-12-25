@@ -7,7 +7,7 @@ export default (k) => {
   const oneP = (g) => Object.assign(g, { robe: 1 });
   // ── 인물 ──
   const flask = (c = L) => `${box('M-24,-10 C-34,-26 -30,-52 -9,-60 V-80 H11 V-60 C32,-52 34,-26 24,-10 Q0,-22 -24,-10Z', c, 4)}${line('M-27,-34 Q0,-24 28,-34', 3, c === L ? MID : PALE)}${box('M-15,-94 H17 C16,-84 8,-79 1,-79 C-6,-79 -14,-84 -15,-94Z', c === L ? TAN : L, 3)}`;
-  const label = (y = -40, s = 1) => G(0, y, `${box('M0,-24 L22,0 L0,24 L-22,0Z', RED, 3)}${line('M-8,-5 h16 M0,-5 v14 M-7,5 h14', 3, L)}`, s);
+  const label = (y = -40, s = 1) => G(0, y, `${box('M0,-24 L22,0 L0,24 L-22,0Z', RED, 3)}${line('M-10,-9 h20 M-8,-3 h16 v13 h-16Z M-3,-9 v9 M3,-9 v9 M-8,5 h16', 2.4, L)}`, s);
   const seongV = { top: 'turu', c: L, hat: flask(), w: 24, ch: 23, jaw: 0.3, tor: 84, leg: 52, bw: 26, fat: 0.7, flare: 22, eyes: 'dot', foot: K };
   const seongO = { sl: L, ov: oneP((f) => `<g transform="scale(${f},1)">${box('M16,-89 L-17,-44 L-9,-38 L23,-82Z', PALE, 2.6)}</g>${label(-26, 0.9)}`), ovB: line('M-30,-20 Q0,-14 30,-20', 6, TAN) };
   const seong = mk('국성', { ...seongV, beard: 'tash' }, seongO);
@@ -20,7 +20,9 @@ export default (k) => {
   const yi = mk('', { top: 'turu', c: PALE, hat: bokdu, w: 23, ch: 27, jaw: 0.7, nose: 'big', beard: 'tash goat', bc: MID, bw: 27, old: 1 }, { sl: PALE });
   const poet = (i) => mk('', { top: 'turu', c: [L, TAN][i], hat: [J.bokgeon, J.topknot][i], beard: ['long', 'pine'][i], w: 21, ch: 28, bw: 24 }, { sl: [L, TAN][i], ov: han([L, TAN][i], MID, -98, [MID, K][i]) });
   const man = (i) => mk('', { top: 'vest', c: [L, PALE, TAN][i % 3], cv: [MID, K][i % 2], c2: TAN, hat: ['towel', J.topknot][i % 2], w: 21 + (i % 3) * 1.5, beard: ['', 'pine', 'tash'][i % 3] });
-  const sol = (i) => mk('', { top: 'vest', cv: TAN, c: PALE, c2: L, hat: J.jeon, w: 21 + (i % 3), beard: ['tash', ''][i % 2] });
+  // 고려 군사의 쇠 투구(조선 벙거지 대신)
+  const helm = `${box('M-27,-7 C-29,-34 -18,-46 0,-52 C18,-46 29,-34 27,-7 Q0,-19 -27,-7Z', MID, 4)}${line('M-26,-17 Q0,-29 26,-17 M0,-50 V-24', 3.4, K)}${line('M0,-52 V-66', 4)}${dot(0, -68, 5, RED, 2)}`;
+  const sol = (i) => mk('', { top: 'vest', cv: TAN, c: PALE, c2: L, hat: helm, w: 21 + (i % 3), beard: ['tash', ''][i % 2] });
   // ── 물건과 곳 ──
   const roll = (x, y, s = 1, r = 0) => G(x, y, `${rect(-46, -13, 92, 26, L, 4)}${oval(46, 0, 8, 13, PALE, 4)}${line('M-8,-13 V13 M-2,-13 V13', 3.4, RED)}`, s, 1, r);
   const lines = (x, y, n, h, dx = 40, sw = 5) => line(list(n, (i) => list(Math.floor((h - (i % 3) * 40) / 40), (j) => `M${x - i * dx - 9},${y + j * 40} h18 M${x - i * dx},${y + j * 40 - 6} v22 M${x - i * dx - 8},${y + j * 40 + 14} h${(i + j) % 2 ? 18 : 12} `)), sw);
@@ -40,7 +42,7 @@ export default (k) => {
     // 4 시인들의 벗
     S(4, 5, 'dusk', [0.5, 0.35], () => `${J.moonT(880, 130, 50)}${ridge(280, MID, 0.4)}${box('M-40,520 C260,440 760,420 1240,520 V900 H-40Z', TAN, 5)}${J.willow(1060, 520, 1.4)}${J.wattle(40, 330, 500, 70)}${[[90, 600], [160, 640], [60, 660], [1090, 640], [1020, 610], [1150, 600]].map(([x, y]) => mum(x, y, 1.3)).join('')}${poet(0)(380, 630, 1.45, { pose: 'sit', mood: 'laugh', arm: [50, 20], hold: G(6, 4, mum(0, 20, 0.8)) })}${seong(610, 620, 1.45, { view: 'front', pose: 'sit', mood: 'smile', arm: [36, 60], arm2: [-36, 60] })}${poet(1)(840, 635, 1.45, { pose: 'sit', mood: 'laugh', hd: -10, arm: [54, 4], arm2: [30, 60], hold: J.cup(4, 6, 1.6) }, -1)}`),
     // 5 국선생이라 부르라
-    S(6, 6, 'day', [0.5, 0.3], () => `${palaceG(640, 290, 1.25)}${stairs(640, 290, 420, 9, 27)}${box('M-40,530 H1240 V900 H-40Z', TAN, 5)}${king(740, 400, 1.15, { n: 1, view: 'q', mood: 'laugh', arm: [60, 0], arm2: [-50, 10] }, -1)}${seong(380, 640, 1.6, { n: 1, view: 'q', mood: 'worry', mouth: 'smile', lean: 14, arm: [46, 40], arm2: [44, 36] })}${J.yeok(0)(150, 560, 1.05, { arm: [30, 20], hold: J.spearT(240, 130) })}${J.yeok(1)(1070, 560, 1.05, { arm: [30, 20], hold: J.spearT(240, 130) }, -1)}`),
+    S(6, 6, 'day', [0.5, 0.3], () => `${palaceG(640, 290, 1.25)}${stairs(640, 290, 420, 9, 27)}${box('M-40,530 H1240 V900 H-40Z', TAN, 5)}${king(740, 400, 1.15, { n: 1, view: 'q', mood: 'laugh', arm: [60, 0], arm2: [-50, 10] }, -1)}${seong(380, 640, 1.6, { n: 1, view: 'q', mood: 'worry', mouth: 'smile', lean: 14, arm: [46, 40], arm2: [44, 36] })}${J.yeok(0)(150, 560, 1.05, { hat: helm, arm: [30, 20], hold: J.spearT(240, 130) })}${J.yeok(1)(1070, 560, 1.05, { hat: helm, arm: [30, 20], hold: J.spearT(240, 130) }, -1)}`),
     // 6 높아진 자리와 그늘
     S(8, 8, 'day', [0.6, 0.25], () => `${ridge(200, MID, 0.3)}${rect(560, 345, 560, 46, L, 6)}${rect(600, 391, 480, 240, PALE, 6)}${line('M600,470 H1080 M600,550 H1080', 4, MID)}${box('M-40,600 H1240 V900 H-40Z', TAN, 5)}${dim(box('M600,391 V626 L60,690 L-40,560 L-40,400Z', K, 0.1), 0.38)}${king(740, 349, 0.82, { view: 'q', mood: 'laugh', arm: [50, 20] })}${seong(930, 349, 0.86, { view: 'q', mood: 'smile', arm: [44, 30] }, -1)}${son(0)(400, 645, 1.35, { view: 'q', mood: 'smile', eyes: 'half', hd: -8, arm: [30, 60], arm2: [-20, 40] }, -1)}${son(1)(520, 650, 1.3, { view: 'q', mood: 'laugh', arm: [50, 10] }, -1)}${son(2)(270, 650, 1.35, { view: 'q', mood: 'shout', pose: 'walk', arm: [66, 0], arm2: [30, 60] }, -1)}${man(0)(90, 655, 1.25, { view: 'side', mood: 'wow', lean: -14, arm: [40, 0], arm2: [44, 14] })}${J.pack(180, 660, 0.7)}`),
     // 7 붓끝처럼 뾰족한 상소
