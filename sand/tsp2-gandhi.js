@@ -31,7 +31,7 @@ export default (k) => {
   const coin = (x, y, r = 13, c = PALE) => dot(x, y, r, c, 3.6) + dot(x, y, r * 0.45, MID, 1);
   const ga = man('간디', { fit: 'toga', c: L, stripe: 0, foot: L, hair: 'bald', specs: 1, old: 1, thin: 1, beard: 'tash', bc: MID, nose: 'big', w: 21, ch: 28, bw: 22, leg: 64 });
   const gaY = doll('', { top: 'suit', bottom: 'slim', c: MID, c2: K, hair: 'part', hc: K, beard: 'tash', bc: K, nose: 'big', w: 21, ch: 28, bw: 23, leg: 66, foot: K });
-  const ju = man('', { fit: 'robe', c: K, lap: L, collar: 'none', hair: 'part', hc: TAN, jaw: 0.8, w: 23, ch: 28, bw: 28, leg: 68, more: box('M0,-92 L-8,-58 H2 L4,-88 L8,-58 H18 L10,-92Z', L, 3) });
+  const ju = man('', { fit: 'robe', c: K, lap: K, collar: 'none', hair: 'part', hc: TAN, jaw: 0.8, w: 23, ch: 28, bw: 28, leg: 68, more: box('M0,-92 L-8,-58 H2 L4,-88 L8,-58 H18 L10,-92Z', L, 3) });
   const ind = (i) => man('', { fit: 'tunic', bottom: 'bare', c: [L, PALE, L, TAN][i % 4], c2: L, belt: 'none', collar: 'none', hair: 'crop', hc: K, foot: L, beard: ['tash', '', 'full', ''][i % 4], w: 21 + (i % 3), bw: 23 + (i % 3), hat: i % 4 === 3 ? '' : box('M-25,-11 L-20,-34 Q2,-42 25,-32 L26,-12 Q0,-24 -25,-11Z', i % 2 ? PALE : L, 3.2) });
   // 물레, 신문, 종려나무, 둥근 아치 회랑
   const wheel = (x, y, s = 1) => G(x, y, `${line('M-120,0 H130 M-60,0 V-70 M90,0 V-50', 11)}<circle cx="-60" cy="-86" r="70" fill="none" stroke="${K}" stroke-width="9"/><circle cx="-60" cy="-86" r="58" fill="none" stroke="${TAN}" stroke-width="5"/>${line('M-60,-150 V-22 M-124,-86 H4 M-105,-131 L-15,-41 M-105,-41 L-15,-131', 5, MID)}${dot(-60, -86, 11, L, 4)}${line('M-60,-156 L92,-56 M-60,-16 L92,-48', 3)}${line('M76,-52 H124', 7, RED)}`, s);
