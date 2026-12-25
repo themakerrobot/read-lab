@@ -8,8 +8,8 @@ export default (k) => {
   // ── 돈키호테: 마르고 큰 키, 움푹한 볼, 매부리코, 뻗친 콧수염과 뾰족 수염 ──
   const QF = { w: 20, ch: 34, jaw: 0.2, thin: 1, old: 1, nose: 'hook', brow2: 1, beard: 'jebi goat', bc: MID, hair: 'crop', hc: TAN, leg: 79, tor: 104, bw: 23, al: 46, foot: K };
   const HELM = `${box('M-22,-12 L-24,14 Q-16,24 -7,20 L-10,-8Z', L, 3)}${line('M-19,0 l5,2 M-19,9 l6,2', 2.2, MID)}${box('M-23,-12 C-26,-48 30,-50 27,-14 Q2,-24 -23,-12Z', PALE, 4)}${box('M-14,-38 Q4,-66 22,-38 Q4,-50 -14,-38Z', TAN, 3.4)}${box('M-36,-24 Q-28,-17 -20,-19 Q2,-28 26,-20 Q34,-19 44,-29 Q42,-8 24,-10 Q2,-17 -20,-7 Q-34,-8 -36,-24Z', PALE, 4)}${dot(-15, -24, 2.6, K)}${dot(20, -26, 2.6, K)}`;
-  const BASIN = `${box('M-26,-22 C-28,-56 34,-58 32,-22Z', TAN, 4)}${line('M-15,-40 Q-6,-47 6,-47', 4.4, L)}${oval(3, -20, 51, 9, TAN, 4)}${line('M-38,-21 Q-20,-26 -4,-26', 3, L)}${box('M8,-12 C10,-22 32,-23 34,-13 Q20,-11 8,-12Z', L, 3)}`;
-  const BOWL = `${box('M-34,-14 C-32,34 32,34 34,-14Z', TAN, 4)}${oval(0, -14, 56, 11, TAN, 4)}${oval(0, -14, 32, 6, MID, 3)}${box('M44,-21 Q32,-14 46,-7 L60,-10 V-19Z', PALE, 3)}${line('M-22,2 Q-18,14 -8,18', 4, L)}`;
+  const BASIN = `${box('M-46,-19 L-33,-46 Q-31,-51 -24,-51 H30 Q37,-51 39,-46 L52,-19Z', TAN, 4)}${box('M-37,-26 L-26,-45 H-12 L-20,-26Z', L, 0.1)}${line('M36,-42 L43,-27', 4, L)}${line('M-22,-55 H28', 7)}${line('M-20,-55 H26', 2.6, PALE)}${oval(3, -19, 57, 6, PALE, 4)}${box('M10,-12 C10,-30 36,-30 38,-12Z', L, 4)}`;
+  const BOWL = `${box('M-49,-14 L-36,20 Q-34,26 -27,26 H27 Q34,26 36,20 L49,-14Z', TAN, 4)}${line('M-25,30 H25', 7)}${line('M-23,30 H23', 2.6, PALE)}${oval(0, -14, 56, 12, PALE, 4)}${oval(0, -13, 43, 7, MID, 3)}${box('M32,-24 Q28,-14 36,-4 L61,-7 V-21Z', L, 3)}${box('M-36,2 L-28,20 H-16 L-22,3Z', L, 0.1)}`;
   const dq = man('돈키호테', { ...QF, fit: 'armor', c: PALE, c2: MID, hat: HELM, sword: 1 });
   const dqh = man('돈키호테', { ...QF, fit: 'armor', c: PALE, c2: MID, sword: 1 });
   const dqb = man('돈키호테', { ...QF, fit: 'armor', c: PALE, c2: MID, hat: BASIN, sword: 1 });
