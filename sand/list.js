@@ -168,4 +168,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'tb-candle-1', 'tb-candle-2', 'tb-candle-3', 'tb-candle-4', 'tb-candle-5', 'tb-candle-6', 'th2-galileo-1', 'th2-galileo-2',
   'wsa-door', 'wsa-blind', 'wsa-sandman', 'wsa-chile', 'wsa-clothes', 'wsa-hell',
   'ws9-golden-brain', 'ws9-mill-attack', 'wsa-goodman', 'wsa-birthmark', 'wsa-bartleby', 'wsa-mammon', 'wsa-spring', 'wsa-boat',
+  'wsa-steak', 'wsa-window', 'wsa-rikki', 'wsa-fisherman', 'wsa-wife', 'wsa-eveline', 'wsa-fly', 'wsa-kew',
 ]);
