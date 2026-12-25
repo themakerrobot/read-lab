@@ -44,6 +44,8 @@ export default (k) => {
     mask: (c = K) => `${line('M-22,-4 L-12,-3', 3.4)}${box('M-13,-9 Q5,-15 24,-10 Q27,3 17,5 Q9,5 6,1 Q3,5 -4,6 Q-14,4 -13,-9Z', c, 1.6)}${[-3, 14].map((x) => oval(x, -2, 4.4, 3.4, L, 0.6) + dot(x + 0.6, -1.6, 2, K)).join('')}`,
     tons: (c = K, w = 22) => `${box(`M${-w - 2},11 C${-w - 7},4 ${-w - 6},-10 ${-w},-17 Q1,-8 ${w - 1},-17 C${w + 6},-12 ${w + 5},-2 ${w + 2},4 L${w - 3},-6 L${w - 7},-9 L10,-6 L4,-9 L-3,-6 L-8,-8 L-13,-3 L-15,9 Q${-w + 1},14 ${-w - 2},11Z`, c, 2.6)}${line(`M-6,-24 q6,-3 11,0`, 1.8, MID)}`,
   };
+  // 뒤에서 본 쓰개: 얼굴 구멍을 메우거나 뒤를 덮음
+  const BACK = (h) => h.replace(/ M-13,2 C-14,28 24,28 23,2 C2[23],-2[46] -1[2],-2[46] -13,2Z/g, '').replace(/M-25,-4 C-32,-46 32,-46 26,-12 [^"]*Z/, 'M-26,-4 C-32,-48 32,-48 26,-4 C32,30 38,60 46,92 Q0,106 -46,92 C-38,60 -32,30 -26,-4Z').replace(/M-26,14 C-28,40 -34,62 -42,82/, 'M-12,10 C-14,40 -20,62 -24,88 M12,10 C14,40 20,62 24,88');
   // ── 옷 ── (몸 그림: 허리 가운데가 원점, 어깨는 y -t)
   const COL = (n, t, c) => ({ ruff: `${box(`M-19,${-t - 7} L-24,${-t + 2} L-17,${-t + 3} L-15,${-t + 9} L-8,${-t + 6} L-3,${-t + 11} L4,${-t + 7} L10,${-t + 11} L15,${-t + 6} L23,${-t + 8} L24,${-t} L30,${-t - 3} L24,${-t - 9} Q3,${-t - 1} -19,${-t - 7}Z`, L, 3)}${line(`M-15,${-t - 3} l-1,5 M-6,${-t - 1} l-1,6 M4,${-t} l0,6 M13,${-t - 1} l2,6`, 1.8)}`,
     flat: box(`M-13,${-t - 5} Q4,${-t + 4} 16,${-t - 5} L22,${-t + 9} L6,${-t + 13} L4,${-t + 5} L1,${-t + 13} L-17,${-t + 10}Z`, L, 2.8), high: box(`M-13,${-t - 10} Q4,${-t - 3} 17,${-t - 10} L18,${-t + 2} Q4,${-t + 9} -15,${-t + 2}Z`, c, 2.8),
@@ -64,6 +66,7 @@ export default (k) => {
     const base = doll(name, v), fn = (x, y, s = 1, o = {}, f = 1) => { const b = fn.at(o, f); return `${G(x, y, b.g, s, f, o.tilt || 0)}${o.n ? N(name, Math.round(x + f * s * b.head[0]), Math.max(56, Math.round(y + s * b.head[1] - 14))) : ''}`; };
     fn.at = (o = {}, f = 1) => { const p = { ...v, ...o }, view = p.view || 'q', low = ['sit', 'hug', 'squat', 'kneel'].includes(p.pose), c = p.cloak, q = { ...o };
       if (view === 'back' && !('more' in o)) q.over = v.overB ?? (v.overK || '');
+      if (view === 'back' && p.hat) q.hat = BACK(p.hat);
       if (c) q.back = cloakG(c, o.cloakL ?? (low ? 84 : v.cloakL ?? 160)) + (o.back || v.back || '');
       const b = base.at(q, f); if (!p.puff) return b;
       const ln = p.lean ?? T.POSE[p.pose || 'stand']?.().lean ?? 0, sd = view === 'side', bw = (v.bw || 25) * (sd ? 0.76 : 1), at = (off) => { const [a, e] = rot([off, 13], ln); return [f1(b.sh[0] + a), f1(b.sh[1] + e)]; };
@@ -72,7 +75,7 @@ export default (k) => {
     fn.v = base.v; fn.who = name; return fn;
   };
   const man = (name, v = {}) => { const { fit = 'doublet', collar = 'flat', belt, more = '', lap, fur, stripe, sword: sw } = v, t = v.tor ?? 96, c = v.c ?? MID, long = fit === 'robe' || fit === 'toga', op = { c: fit === 'armor' ? v.c ?? PALE : c, t, belt, lap, fur, stripe };
-    const over = `${long ? (fit === 'robe' ? ns(rect(-15, -t - 1, 36, t + 5, c)) : '') : ''}${FIT[fit](op)}${COL(fit === 'toga' || fit === 'shirt' ? 'none' : collar, t, c)}${more}`, u = { leg: 69, tor: t, bw: 25, bottom: 'slim', c2: TAN, foot: K, top: long ? 'coat' : 'plain', ...v, c: op.c, over, overK: long ? (belt ? line('M-27,-10 H27', 6, belt) : '') : FIT[fit]({ ...op }).replace(/<circle[^>]*>/g, ''), ...(sw ? { front: G(-10, -(v.leg ?? 69) * 2 + 2, sheath, 1, 1, 22) } : {}) };
+    const over = `${long ? (fit === 'robe' ? ns(rect(-15, -t - 1, 36, t + 5, c)) : '') : ''}${FIT[fit](op)}${COL(fit === 'toga' || fit === 'shirt' ? 'none' : collar, t, c)}${more}`, u = { leg: 69, tor: t, bw: 25, bottom: long ? 'chima' : 'slim', c2: long ? c : TAN, flare: 15, foot: K, top: 'plain', ...v, c: op.c, over, overK: long ? (belt ? line('M-27,-10 H27', 6, belt) : '') : FIT[fit]({ ...op }).replace(/<circle[^>]*>/g, ''), ...(sw ? { front: G(-10, -(v.leg ?? 69) * 2 + 2, sheath, 1, 1, 22) } : {}) };
     const fn = dress1(name, u); fn.with = (m) => man(name, { ...v, ...m }); return fn; };
   const lady = (name, v = {}) => { const { st, sash, split, neck = 'sq', collar = 'none', more = '' } = v, t = v.tor ?? 88, c = v.c ?? L, lc = ink(c);
     const NK = { sq: ns(rect(-11, -t - 5, 27, 21, L)) + line(`M-12,${-t - 4} L-11,${-t + 17} H16 L17,${-t - 4}`, 3.2), round: ns(box(`M-11,${-t - 5} Q3,${-t + 26} 17,${-t - 5}Z`, L)) + line(`M-13,${-t - 4} Q3,${-t + 27} 18,${-t - 4}`, 3.2), high: '' }[neck];
