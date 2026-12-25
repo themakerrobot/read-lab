@@ -51,7 +51,7 @@ export default (k) => {
     // 9 탁자 뒤에 숨은 양생
     S(14, 13, 'night', [0.4, 0.4], () => `${hall(520)}${G(330, 420, buddha(0, 0, 1.05))}${yang(660, 640, 1.35, { pose: 'squat', view: 'q', mood: 'calm', look: [1, 0], hd: 8 })}${altar(480, 660, 620, 150)}${rect(930, 110, 180, 410, K, 8)}${J.candle ? J.candle(300, 512, 0.8) : J.hojong(300, 510, 1)}`),
     // 10 향을 피우고 비는 여인
-    S(15, 14, 'night', [0.6, 0.45], () => `${hall(540)}${yang(110, 600, 1.3, { pose: 'squat', view: 'q', mood: 'calm', look: [1, 0] })}${altar(240, 560, 360, 150)}${J.incense(250, 410, 1.1)}${aura(700, 440, 330, 0.75)}${lady(700, 650, 1.75, { n: 1, pose: 'kneel', view: 'q', mood: 'sad', eyes: 'low', hd: 10, arm: [36, 20], arm2: [40, 28] }, -1)}`),
+    S(15, 14, 'night', [0.6, 0.45], () => `${hall(540)}${yang(150, 552, 1.2, { pose: 'squat', view: 'q', mood: 'calm', look: [1, 0] })}${altar(240, 560, 360, 150)}${J.incense(250, 410, 1.1)}${aura(700, 440, 330, 0.75)}${lady(700, 650, 1.75, { n: 1, pose: 'kneel', view: 'q', mood: 'sad', eyes: 'low', hd: 10, arm: [36, 20], arm2: [40, 28] }, -1)}`),
     // 11 참지 못하고 나선 양생
     S(18, 17, 'night', [0.5, 0.4], () => `${hall(560)}${aura(760, 330, 360, 0.7)}${bust(yang, 360, 400, 2.5, { n: 1, view: 'q', mood: 'talk', brow: 'up', arm: [58, 34], arm2: [10, 90] })}${bust(lady, 830, 420, 2.5, { n: 1, view: 'q', mood: 'faint', look: [0.6, 0.4], hd: 6, arm: [34, 30], arm2: [40, 36] }, -1)}`),
     // 12 배나무 아래 나란히

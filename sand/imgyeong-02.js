@@ -41,7 +41,7 @@ export default (k) => {
   const hatS = (x, y, s = 1) => G(x, y, J.jeon, s);
   return [
     // 1 군사를 내라는 호국의 요구
-    S(0, 0, 'day', [0.5, 0.35], () => `${J.room(`${J.screen(900, 470, 1.25, 5)}`, { y: 480 })}${rect(720, 500, 380, 40, MID, 5)}${king(900, 520, 1.15, { pose: 'sit', view: 'q', mood: 'worry', hd: 10 }, -1)}${horde(1)(330, 645, 1.55, { view: 'q', mood: 'glare', arm: [66, 0], arm2: [30, 60], hold: J.paper(4, -50, 80, 66, { n: 4, seal: 1 }) })}${kim(620, 640, 1.3, { view: 'q', mood: 'worry', hd: 14, arm: [34, 40], arm2: [38, 46] }, 1)}${im(1100, 660, 1.4, { view: 'q', mood: 'sad', eyes: 'low', arm: [34, 40], arm2: [38, 46] }, -1)}`),
+    S(0, 0, 'day', [0.5, 0.35], () => `${J.room(`${J.screen(900, 470, 1.25, 5)}`, { y: 480 })}${rect(740, 500, 310, 40, MID, 5)}${king(900, 520, 1.15, { pose: 'sit', view: 'q', mood: 'worry', hd: 10 }, -1)}${horde(1)(270, 645, 1.55, { view: 'q', mood: 'glare', arm: [66, 0], arm2: [30, 60], hold: J.paper(4, -50, 80, 66, { n: 4, seal: 1 }) })}${kim(630, 640, 1.3, { view: 'q', mood: 'worry', hd: 14, arm: [34, 40], arm2: [38, 46] }, 1)}${im(1125, 660, 1.4, { view: 'q', mood: 'sad', eyes: 'low', arm: [34, 40], arm2: [38, 46] }, -1)}`),
     // 2 어찌 그 나라에 활을 겨누겠는가
     S(2, 2, 'dusk', [0.55, 0.35], () => `${J.seaT(420, TAN)}${[[180, 420, 0.4], [330, 412, 0.32]].map(([x, y, s]) => J.boat(x, y, s, { sail: 1 })).join('')}${bust(im, 640, 420, 2.9, { n: 1, view: 'q', mood: 'sad', eyes: 'low', brow: 'sad', hd: 8, arm: [62, 34], arm2: [6, 92], hold: G(0, 0, bow, 0.9) })}`),
     // 3 싸우는 척, 몰래 전한 뜻
@@ -57,7 +57,7 @@ export default (k) => {
     // 8 적이지만 참으로 충신이로다
     S(10, 10, 'day', [0.5, 0.35], () => `${J.roomC('', {})}${bust(ho, 870, 400, 2.7, { n: 1, view: 'q', mood: 'talk', brow: 'up', arm: [58, 26], arm2: [6, 92] }, -1)}${bust(imP, 350, 410, 2.6, { n: 1, view: 'q', mood: 'talk', brow: 'sad', arm: [54, 34], arm2: [48, 44] })}`),
     // 9 고국으로 돌아가는 세자와 대군
-    S(13, 13, 'day', [0.7, 0.3], () => `${ridge(250, MID, 0.35)}${J.seaT(350, PALE)}${box('M-40,480 C300,450 800,500 1240,450 V900 H-40Z', TAN, 5)}${J.willow(150, 510, 1)}${J.rides(720, 610, 1.2, prince(0), { view: 'q', mood: 'smile', look: [1, 0] }, { c: PALE })}${J.rides(400, 625, 1.15, prince(1), { view: 'q', mood: 'smile', look: [1, 0] }, { c: TAN })}${[J.folkM(2), J.folkF(1)].map((d, i) => d(1050 + i * 95, 625, 1.1, { view: 'q', mood: 'cry', eyes: 'arc', mouth: 'smile', arm: [44, -30] }, -1)).join('')}${J.bird(600, 130, 1.3)}${J.bird(860, 170, 1)}`),
+    S(13, 13, 'day', [0.7, 0.3], () => `${ridge(250, MID, 0.35)}${J.seaT(350, PALE)}${box('M-40,480 C300,450 800,500 1240,450 V900 H-40Z', TAN, 5)}${J.willow(150, 510, 1)}${J.rides(720, 610, 1.2, prince(0), { view: 'q', mood: 'smile', look: [1, 0] }, { c: PALE })}${J.rides(400, 625, 1.15, prince(1), { view: 'q', mood: 'smile', look: [1, 0] }, { c: TAN })}${[J.folkM(2), J.folkF(1)].map((d, i) => d(1050 + i * 95, 625, 1.1, { view: 'q', mood: 'cry', eyes: 'arc', mouth: 'smile', arm: [34, 40], arm2: [44, -34] }, -1)).join('')}${J.bird(600, 130, 1.3)}${J.bird(860, 170, 1)}`),
     // 10 돌아온 임경업, 문 뒤의 그림자
     S(15, 15, 'dusk', [0.3, 0.35], () => `${ridge(260, MID, 0.4)}${J.wallK(600, 1240, 520, 330)}${J.gateK(770, 530, 1.75, { open: 1, c: MID })}${dim(sil(K, kim(1080, 520, 0.98, { view: 'side' }, -1)), 0.6)}${J.ground(525)}${im(330, 645, 1.6, { view: 'q', pose: 'walk', mood: 'calm', look: [1, 0], arm: [20, 80] })}`),
     // 11 그를 없애야 한다
