@@ -161,4 +161,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'ws6-immensee-1', 'ws6-immensee-2', 'ws6-first-love-1', 'ws6-first-love-2', 'ws6-gogol-nose', 'ws6-oysters', 'ws6-pierrot', 'ws6-crainquebille', 'ws6-christmas-rose', 'ws7-thanksgiving', 'ws7-hadleyburg-1', 'ws7-hadleyburg-2', 'ws7-red-death', 'ws7-rappaccini-1', 'ws7-rappaccini-2', 'ws7-signalman',
   'wsx-ahq-2', 'wsx-rashomon', 'wsx-spider', 'wsx-nose', 'wsx-duzichun', 'wsx-kabuliwala', 'wsx-postmaster', 'ws6-emperor-moth',
   'ws7-love-of-life', 'ws7-egg', 'ws7-owl-creek', 'ws7-king', 'ws8-zhufu', 'ws8-madman', 'ws8-dreams', 'ws8-takasebune',
+  'ws8-restaurant', 'ws8-galaxy-1', 'ws8-galaxy-2', 'ws8-hungry-stones', 'ws8-mikan', 'ws8-grove', 'ws9-lady-dog', 'ws9-kiss',
 ]);
