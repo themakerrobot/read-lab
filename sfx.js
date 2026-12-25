@@ -30,9 +30,9 @@ export function sfxOf(text, lang = 'ko') {
   return null;
 }
 
-const AMB_VOL = 0.5; // 자연 소리 전체
-const AMB_DUCK = 0.22; // 목소리 나올 때
-const FX_VOL = 0.42; // 효과음
+const AMB_VOL = 0.22; // 자연 소리 전체
+const AMB_DUCK = 0.11; // 목소리 나올 때
+const FX_VOL = 0.17; // 효과음
 const AHEAD = 1.2; // 자연 소리 미리 예약(초)
 
 export function createSFX(getCtx) {
