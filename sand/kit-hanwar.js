@@ -26,7 +26,7 @@ export default (k) => {
   const J = joseon(k), { K, L, RED, A, N, G, S, TAN, MID, PALE, line, box, cap, rect, dot, oval, list, dim, mk, sil, aura, alt } = J;
   const lt = (c) => (c === K || c === MID || c === RED ? L : K);
   // ── 머리에 쓰는 것 ──
-  const bun = `${box('M-9,-33 C-15,-54 15,-55 11,-34Z', K, 3)}`;
+  const bun = `${box('M-13,-21 L-9,-33 C-15,-54 15,-55 11,-34 L15,-21 Q0,-27 -13,-21Z', K, 3)}`;
   const guanC = (c = TAN) => `${bun}${box('M-11,-34 L-14,-50 L-4,-46 L1,-57 L6,-46 L16,-50 L13,-34 Q1,-40 -11,-34Z', c, 3)}${line('M-22,-41 H25', 3.4)}`;
   const knot = `${bun}${line('M-10,-36 Q1,-42 12,-36', 5, TAN)}${line('M-23,-10 Q0,-23 23,-11', 6.4)}${line('M-21,-11 Q0,-23 21,-12', 3, PALE)}`;
   const cloth = (c = MID) => `${box('M-26,-4 C-30,-34 -20,-48 -2,-48 C18,-50 30,-32 26,-7 Q0,-20 -26,-4Z', c, 3.6)}${box('M-24,-8 C-40,2 -42,24 -48,40 L-32,42 C-30,24 -24,14 -18,4Z', c, 3)}${line('M-24,-13 Q0,-27 25,-14 M-14,-42 Q6,-34 12,-20', 2.6, lt(c))}`;
