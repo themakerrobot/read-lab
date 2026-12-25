@@ -36,6 +36,11 @@ export default (k) => {
   const MIN = [['ㅁ', 0.05, 0.06, 0.5, 0.5], ['ㅣ', 0.55, 0, 0.5, 0.64], ['ㄴ', 0.18, 0.64, 0.7, 0.34]];
   const JEONG = [['ㅈ', 0, 0.04, 0.56, 0.52], ['ㅓ', 0.42, 0, 0.6, 0.62], ['ㅇ', 0.3, 0.62, 0.5, 0.38]];
   const EUM = [['ㅇ', 0.24, 0, 0.52, 0.42], ['ㅡ', 0, 0.32, 1, 0.36], ['ㅁ', 0.22, 0.64, 0.56, 0.36]];
+  // 訓民正音(책 제목)
+  const HJ_HUN = 'M22,0 v10 M2,18 h40 M8,32 h28 M8,46 h28 M8,60 h28 v30 h-28Z M60,8 V60 Q60,80 50,94 M76,14 V80 M94,6 V96';
+  const HJ_MIN = 'M14,8 H80 V34 H14 M14,8 V92 L42,78 M14,56 H92 M48,34 C52,66 66,88 92,94 V78';
+  const HJ_JEONG = 'M8,10 H92 M50,10 V90 M50,48 H84 M24,44 V90 M2,90 H98';
+  const HJ_EUM = 'M50,-4 V10 M14,12 H86 M32,18 L38,32 M68,18 L62,32 M4,38 H96 M24,52 H76 V96 H24Z M24,74 H76';
   const man = lord('최만리', MID, { w: 20, ch: 32, jaw: 0.3, thin: 1, old: 1, beard: 'tash long', bc: PALE, bcol: MID, leg: 70, bw: 23 });
   const inji = lord('정인지', TAN, { w: 24, ch: 26, jaw: 0.1, beard: 'tash', bw: 24 });
   const poor = mk('', { top: 'jeo', c: L, c2: PALE, hat: 'towel', beard: 'pine', patch: 1, thin: 1 });
@@ -61,7 +66,7 @@ export default (k) => {
     // 9 옥에서 보낸 하루
     S(13, 13, 'dawn', [0.7, 0.4], () => `${cell(`${straw(610)}${man(300, 640, 1.3, { view: 'q', pose: 'sit', mood: 'tight', eyes: 'shut', mouth: 'flat', arm: [40, 60], arm2: [44, 60] })}${off(1)(500, 640, 1.25, { view: 'q', pose: 'sit', hd: 10, mood: 'sad', arm: [40, 60] })}`, 0.7)}${bars(30, 700, 60, 640, 7)}${rect(820, 120, 250, 520, L, 9)}${aura(940, 360, 300, 0.8)}${sol(0)(1110, 650, 1.3, { view: 'q', mood: 'calm', arm: [-40, 20] }, -1)}`),
     // 10 백성을 가르치는 바른 소리
-    S(14, 14, 'day', [0.5, 0.4], () => `${G(600, 0, `${rect(-210, 56, 420, 540, TAN, 8)}${line(list(5, (i) => `M190,${96 + i * 115} h20 `), 7, RED)}${line('M186,56 V596', 4, MID)}${rect(-170, 90, 150, 470, L, 6)}`)}${syl(HUN, 458, 112, 92, 10)}${syl(MIN, 458, 222, 92, 10)}${syl(JEONG, 458, 332, 92, 10)}${syl(EUM, 458, 446, 92, 10)}${inkset(960, 600, 1.4)}${brushT(1040, 560, 1, 40)}${books(200, 610, 6, 1.5)}`),
+    S(14, 14, 'day', [0.5, 0.4], () => `${G(600, 0, `${rect(-210, 56, 420, 540, TAN, 8)}${line(list(5, (i) => `M190,${96 + i * 115} h20 `), 7, RED)}${line('M186,56 V596', 4, MID)}${rect(-170, 90, 150, 470, L, 6)}`)}${[HJ_HUN, HJ_MIN, HJ_JEONG, HJ_EUM].map((d, i) => G(457, 114 + i * 112, line(d, 10), 0.92)).join('')}${inkset(960, 600, 1.4)}${brushT(1040, 560, 1, 40)}${books(200, 610, 6, 1.5)}`),
     // 11 아침이 가기 전에
     S(16, 16, 'dawn', [0.7, 0.3], () => `${ridge(260, MID, 0.35)}${dot(900, 200, 60, L, 5)}${choga(980, 470, 0.9)}${ground(470)}${inji(230, 655, 1.55, { n: 1, view: 'q', mood: 'smile', mouth: 'open', arm: [64, 10], arm2: [40, 50], hold2: openBook(0, 0, 0.6) })}${box('M430,560 H1010 L1090,680 H380Z', PALE, 3)}${jm('ㄱ', 520, 580, 90, 62, 9)}${jm('ㄴ', 660, 580, 90, 62, 9)}${jm('ㅁ', 800, 582, 80, 58, 9)}${folkF(1)(1060, 620, 1.05, { view: 'side', pose: 'squat', mood: 'smile', arm: [60, 60], hold: line('M0,-20 L10,60', 7) }, -1)}${doll('', { kid: 1, c: PALE, c2: L, hair: 'braid' })(620, 560, 0.95, { view: 'q', pose: 'squat', mood: 'laugh', arm: [40, 30] })}`),
     // 12 소리 낼 때의 혀, 하늘·땅·사람
