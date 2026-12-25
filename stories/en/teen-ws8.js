@@ -357,7 +357,7 @@ export default {
       ['해설', 'We never learned what happened to him, or who that woman was.'],
       ['해설', 'My cousin and I argued hard about whether the story was true or made up.'],
       ['해설', 'And because of that, we did not get along for a long time.'],
-      ['해설', 'In 1913, Tagore became the first person born outside Europe to win the Nobel Prize in Literature.'],
+      ['해설', 'In 1913, Tagore became the first Asian writer to win the Nobel Prize in Literature.'],
     ],
   },
 
