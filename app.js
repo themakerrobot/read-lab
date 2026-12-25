@@ -81,12 +81,13 @@ const LOOKAHEAD = 4; // 이야기를 고르면 첫 문장 + LOOKAHEAD 문장을 
 // 화면을 끄면 휴대폰이 계산을 거의 멈추는데(S24+ 확인), 그때까지 쌓아 둔 문장은 끝까지 들려줄 수 있음.
 const NARRATION_PER_PARA = 3; // 해설 문장을 한 문단에 몇 개까지 이어 붙일지
 const GAP_MS = 500; // 문장 사이 쉼
-const SAND_LEAD_MS = 900; // 모래 장면이 바뀔 때: 모래를 먼저 쓸고 나서 읽음(그동안 목소리를 만듦)
+const HEAD_MS = 450; // 목소리 앞에 원래 들어 있는 무음. 화면이 다 바뀌기 이만큼 전에 소리를 틀면 말은 다 바뀐 뒤에 나옴
 const MULL_MS = 7000; // 생각할 거리 하나를 읽은 뒤(문제의 생각할 시간과 같게)
 const THINK_MS = 7000; // 질문 뒤 아이가 생각할 시간
 const STANZA_MS = 600; // 시에서 연이 바뀔 때 더 쉬는 시간
 const PARA_MS = 300; // 원문 산문에서 문단이 바뀔 때 더 쉬는 시간
-const PAGE_MS = 1000; // 다음 문장이 다음 쪽에 있을 때 더 쉬는 시간(쪽을 넘기기 전)
+const PAGE_MS = 1000; // 다음 문장이 다음 쪽에 있을 때 쪽을 넘기기 전에 더 쉬는 시간
+const TURN_MS = 1000; // 쪽을 넘기기 시작한 뒤 말이 나올 때까지(넘기는 데 0.55초)
 const NEXT_STORY_MS = 1500; // 반복·이어 듣기에서 다음 이야기 전 쉼
 const DEFAULT_OUTRO = ['이야기 잘 들었나요?', '이야기에서 가장 기억에 남는 장면은 무엇인가요? 왜 그런가요?'];
 const DEFAULT_OUTRO_EN = ['Did you like the story?', 'What part did you like best?'];
@@ -1243,7 +1244,7 @@ async function saveVideo() {
       who: talk ? l.who : null, quiz: quizAt(i), sand: view === sand ? (i ? sand.kind(bodyLine(i)) : 'trace') : null,
       fig: talk && view !== sand ? figureOf(l.who) : null, weather: view === sand ? null : weatherAt[i] || null,
       tod: view !== sand && !story.image && story.scene?.bg !== 'night' ? timeAt[i] || null : null, sfx: fx, rate: ageOf(castOf(l.who)).pitch,
-      gapMs: l.q ? THINK_MS : l.kind === 'think' ? MULL_MS : GAP_MS + (seq[i + 1]?.stanza ? (story.prose ? PARA_MS : STANZA_MS) : 0) + (view === sand && sand.kind(bodyLine(i + 1)) && seq[i + 1] && !seq[i + 1].ask ? SAND_LEAD_MS : 0),
+      gapMs: gapAfter(i) + (l.q || l.kind === 'think' ? 0 : leadOf(i + 1)), leadMs: leadOf(i),
     };
   });
   try {
@@ -1429,8 +1430,10 @@ async function run(from) {
   el.hint.textContent = '';
   renderPlayState();
   while (my === runId && idx < seq.length) {
+    const pageBefore = curPage;
     highlight(idx);
     const t0 = performance.now();
+    const turned = curPage !== pageBefore;
     const cur = audioFor(idx);
     for (let k = idx + 1; k < seq.length; k++) audioFor(k).catch(() => {});
     let pcm;
@@ -1450,16 +1453,20 @@ async function run(from) {
     if (my !== runId) return;
     const waited = performance.now() - t0;
     if (waited > 50) console.info(`[player] ${idx + 1}번째 문장 대기 ${(waited / 1000).toFixed(2)}s (끊김)`);
-    // 모래 장면이 바뀌는 문장은 모래가 쓸리기 시작한 뒤에 읽기 시작
-    const lead = sandOn() && idx > from && sand.kind(bodyLine(idx)) ? SAND_LEAD_MS - (performance.now() - t0) : 0;
-    if (lead > 0) { await wait(lead); if (my !== runId) return; }
+    // 쪽이 넘어가고 모래 장면이 다 바뀐 뒤에 말이 나오게 함(화면이 꺼져 있으면 기다리지 않음)
+    if (!document.hidden) {
+      const sweep = sandOn() ? await Promise.race([sand.left(), wait(3000).then(() => 0)]) : 0;
+      if (my !== runId) return;
+      const lead = Math.max(sweep, turned ? TURN_MS - (performance.now() - t0) : 0) - HEAD_MS;
+      if (lead > 0) { await wait(lead); if (my !== runId) return; }
+    }
     // 쉼: 질문 뒤 생각할 시간 / 시의 연이 바뀔 때는 조금 더
     const rate = ageOf(castOf(seq[idx].who)).pitch;
     // 두 쪽에 걸친 문장은 읽는 도중에 다음 쪽으로 넘김
     const turns = turnsOf(idx, pcm.length / VOICE_RATE / rate).map(({ at, page }) => setTimeout(() => {
       if (my === runId && page >= 0 && page !== curPage) flip('fwd', () => showPage(page));
     }, at * 1000));
-    await playPCM(pcm, seq[idx].q ? THINK_MS : seq[idx].kind === 'think' ? MULL_MS : GAP_MS + (seq[idx + 1]?.stanza ? (story.prose ? PARA_MS : STANZA_MS) : 0) + (pageOf[idx + 1] > curPage ? PAGE_MS : 0), rate, idx);
+    await playPCM(pcm, gapAfter(idx), rate, idx);
     turns.forEach(clearTimeout);
     if (my !== runId) return;
     idx += 1;
@@ -2224,6 +2231,18 @@ function firstOfPage(n) {
   return 0;
 }
 // 두 쪽에 걸친 문장: 읽는 동안 언제 다음 쪽으로 넘길지(글자 수 비율로 어림). [{ at: 초, page }]
+// 문장 뒤 쉼(ms): 재생과 영상이 같이 씀. 다음 문장이 다음 쪽에 있으면 더 쉼(두 쪽에 걸친 문장은 끝나는 쪽을 기준으로)
+function gapAfter(i) {
+  const l = seq[i], next = seq[i + 1];
+  if (l.q) return THINK_MS;
+  if (l.kind === 'think') return MULL_MS;
+  // 모래 장면이 바뀌는 자리는 쓸어 내는 시간이 곧 쉼이라 더하지 않음
+  return GAP_MS + (next?.stanza ? (story.prose ? PARA_MS : STANZA_MS) : 0) + (turnsAt(i + 1) && (document.hidden || !sweepsAt(i + 1)) ? PAGE_MS : 0);
+}
+const sweepsAt = (i) => i > 0 && !!seq[i] && !seq[i].ask && sandOn() && !calmMotion() && !!sand.kind(bodyLine(i));
+const turnsAt = (i) => i > 0 && pageOf[i] > (turnsOf(i - 1, 1).at(-1)?.page ?? pageOf[i - 1]);
+// 영상에서 문장 i 를 읽기 전에 화면이 바뀌도록 비워 두는 시간(ms)
+function leadOf(i) { return Math.max(0, (sweepsAt(i) ? sand.sweepMs : turnsAt(i) ? TURN_MS : 0) - HEAD_MS); }
 function turnsOf(i, sec) {
   const s = sents[i];
   if (!s?._parts) return [];
