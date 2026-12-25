@@ -154,7 +154,7 @@ export default {
       ['앤서니', 'All right, my boy. I’m glad it isn’t your liver. Run along to your club now.'],
       ['해설', 'That night gentle Aunt Ellen came to talk to her brother, who was reading his newspaper.'],
       ['고모', 'Oh, Anthony, don’t think so much of money. Wealth is nothing beside true love.'],
-      ['해설', 'At eight the next evening, she took an old gold ring from a case and gave it to him.'],
+      ['해설', 'At eight the next evening, she took an old gold ring from a case and gave it to Richard.'],
       ['고모', 'Your mother gave it to me for you. She said it brings good luck in love. Please wear it tonight.'],
       ['해설', 'The ring was too small even for his little finger. Richard put it in his vest pocket and went to the station.'],
       ['랜트리', 'We mustn’t keep Mother and the others waiting.'],

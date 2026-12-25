@@ -371,7 +371,7 @@ export default {
       ['선생님', 'A guide gives names and shapes. Fabre’s books ask what insects do, and why.'],
       ['선생님', 'Many scientists then studied pinned specimens. Fabre watched living insects in their own places.'],
       ['해설', 'His first famous study was about a hunting wasp called Cerceris.'],
-      ['해설', 'This wasp catches weevils, stores them in its burrow, and lays an egg beside them.'],
+      ['해설', 'This wasp catches weevils, stores them in its burrow, and lays an egg on them.'],
       ['선생님', 'An earlier scientist said the wasp killed its prey and added a liquid to keep it fresh.'],
       ['선생님', 'Fabre dug out the weevils and watched them for a long time. They were not dead. They just could not move.'],
       ['정우', 'Oh, they were paralyzed! That is why they stayed fresh.'],

@@ -341,7 +341,7 @@ export default {
       ['선생님', 'Clocks that were off by several minutes a day became accurate to less than a minute.'],
       ['정우', 'But does a big swing really take the same time?'],
       ['선생님', 'Sharp question. Actually, a big swing is a little slower. Huygens knew that too.'],
-      ['해설', 'Huygens found a curve called a cycloid. If the weight moves along it, not a circle, the period is exactly the same.'],
+      ['해설', 'Huygens studied a curve called a cycloid. He proved that if the weight moves along it, the period never changes.'],
       ['선생님', 'A cycloid is the curve drawn by a point on the rim of a rolling wheel.'],
       ['해설', 'In 1673, in his book The Pendulum Clock, he explained this proof and how to find a pendulum’s period.'],
       ['선생님', 'The period does not depend on the weight. It is proportional to the square root of the pendulum’s length.'],

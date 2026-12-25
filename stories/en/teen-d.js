@@ -312,7 +312,7 @@ export default {
       ['지배인', 'Ah, that’s Beppo! An Italian who worked here. About a year ago, he stabbed someone in the street.'],
       ['지배인', 'He ran into this factory to escape the police, and he was caught right here. It was just when those busts were made.'],
       ['지배인', 'He got a year in prison, so he should be out by now.'],
-      ['해설', 'From the shops’ records, Holmes found the addresses of the two people who bought the last two busts.'],
+      ['해설', 'From the Harding Brothers’ records, Holmes found the addresses of the two people who bought the last two busts.'],
       ['홈즈', 'One went to Mr. Josiah Brown of Chiswick, and one to Mr. Sandeford of Reading.'],
       ['해설', 'That afternoon, Lestrade arrived, very pleased. He had found out who the dead man was.'],
       ['레스트레이드', 'His name is Pietro Venucci, from Naples. He was mixed up with a secret society. It must be revenge.'],
