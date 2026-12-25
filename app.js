@@ -86,6 +86,7 @@ const MULL_MS = 7000; // 생각할 거리 하나를 읽은 뒤(문제의 생각�
 const THINK_MS = 7000; // 질문 뒤 아이가 생각할 시간
 const STANZA_MS = 600; // 시에서 연이 바뀔 때 더 쉬는 시간
 const PARA_MS = 300; // 원문 산문에서 문단이 바뀔 때 더 쉬는 시간
+const PAGE_MS = 1000; // 다음 문장이 다음 쪽에 있을 때 더 쉬는 시간(쪽을 넘기기 전)
 const NEXT_STORY_MS = 1500; // 반복·이어 듣기에서 다음 이야기 전 쉼
 const DEFAULT_OUTRO = ['이야기 잘 들었나요?', '이야기에서 가장 기억에 남는 장면은 무엇인가요? 왜 그런가요?'];
 const DEFAULT_OUTRO_EN = ['Did you like the story?', 'What part did you like best?'];
@@ -1458,7 +1459,7 @@ async function run(from) {
     const turns = turnsOf(idx, pcm.length / VOICE_RATE / rate).map(({ at, page }) => setTimeout(() => {
       if (my === runId && page >= 0 && page !== curPage) flip('fwd', () => showPage(page));
     }, at * 1000));
-    await playPCM(pcm, seq[idx].q ? THINK_MS : seq[idx].kind === 'think' ? MULL_MS : GAP_MS + (seq[idx + 1]?.stanza ? (story.prose ? PARA_MS : STANZA_MS) : 0), rate, idx);
+    await playPCM(pcm, seq[idx].q ? THINK_MS : seq[idx].kind === 'think' ? MULL_MS : GAP_MS + (seq[idx + 1]?.stanza ? (story.prose ? PARA_MS : STANZA_MS) : 0) + (pageOf[idx + 1] > curPage ? PAGE_MS : 0), rate, idx);
     turns.forEach(clearTimeout);
     if (my !== runId) return;
     idx += 1;
