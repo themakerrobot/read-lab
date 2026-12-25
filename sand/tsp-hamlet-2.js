@@ -1,0 +1,62 @@
+// 햄릿 2화. ko·en: 단계마다 시작하는 본문 줄 번호. 휘장 뒤의 귀와 연극의 밤. 인물 코드는 1화와 같음
+// 오필리아 — 풀어 내린 옅은 긴 머리에 들꽃 화관, 흰 드레스 / 배우 — 무대 위에서는 작게, 가면과 종이 왕관
+import shake from './kit-shake.js';
+export default (k) => {
+  const S = shake(k), { K, L, RED, A, G, N, P, SC, TAN, MID, PALE, HT, line, box, cap, rect, dot, oval, list, dim, bust, cam, aura, shade, gloom, sil, alt, man, lady, jester, ghostG, plain, archR, archG, blocksS, crenel, towerS, torch, torchH, candel, elsinore, crag, seaStorm, ship, mistS, spears, sword, swordH, dagger, letter, vial, vialG, crownP, arras, booth, throne, stairsS, vign, heads, goblet, gobletG, snow } = S;
+  const one = (n, sky, light, f) => SC([n], [n], sky, light, f);
+  // ── 인물(1·2화 모두 같은 코드, 뒤 편도 이것을 옮겨 씀) ──
+  const ha = man('햄릿', { c: K, puff: K, cloak: K, c2: K, hair: 'shag', hc: TAN, collar: 'flat', belt: TAN, thin: 1, w: 20, ch: 28, bw: 23, leg: 72, foot: MID, brow: 'sad' });
+  const hm = ha.with({ fit: 'shirt', c: L, puff: 0, cloak: 0, belt: MID, more: line('M-20,-60 l6,30 M14,-40 l8,26', 2.4, MID) }); // 미친 척: 흐트러진 흰 셔츠
+  const ho = man('호레이쇼', { fit: 'tunic', c: TAN, c2: MID, hair: 'part', hc: K, beard: 'tash', collar: 'flat', cloak: MID, w: 23, ch: 26, jaw: 0.6, hat: HT.cap0(MID) });
+  const gh0 = man('유령', { fit: 'armor', c: PALE, c2: PALE, cloak: PALE, beard: 'long', bc: L, old: 1, w: 22, leg: 74, tor: 100, bw: 29, foot: TAN, hat: HT.helm('', PALE) + G(0, -14, HT.coronet()) });
+  const gh = (x, y, s, o = {}, f = 1, q = 0.78) => `${aura(x, y - 190 * s, 250 * s, 0.75)}${ghostG(gh0(x, y, s, { ...o, n: 0 }, f), q)}${o.n ? N('유령', Math.round(x), Math.max(60, Math.round(y - 345 * s))) : ''}`;
+  const cl = man('클로디어스', { fit: 'robe', c: MID, fur: L, belt: RED, collar: 'chain', beard: 'full', hair: 'crop', fat: 0.5, w: 25, ch: 26, jaw: 0.9, bw: 29, cloak: K, hat: HT.crown(RED) });
+  const ge = lady('거트루드', { c: TAN, c2: TAN, st: PALE, split: 1, puff: PALE, collar: 'ruff', neck: 'high', hair: 'jjok', hc: MID, w: 21, ch: 26, leg: 66, hat: HT.coronet() });
+  const pl = man('폴로니어스', { fit: 'robe', c: PALE, fur: TAN, collar: 'ruff', hair: 'bald', hc: L, beard: 'long', bc: L, old: 1, thin: 1, nose: 'big', w: 20, ch: 29, bw: 23, leg: 64, lean: 6, hat: HT.cap0(K) });
+  const op = lady('오필리아', { c: L, c2: L, sash: PALE, hair: 'long', hc: TAN, w: 21, ch: 24, leg: 60, tor: 86, bw: 20, neck: 'round', hat: HT.wreath() });
+  const gd = man('', { fit: 'armor', c: TAN, c2: MID, hair: 'crop', beard: 'tash', hat: HT.helm(0, MID), foot: K });
+  const pike = line('M0,-230 V150', 7) + line('M0,-230 V150', 2.6, TAN) + box('M-9,-228 L0,-268 L9,-228Z', L, 3);
+  // ── 북쪽 성 안 ── 높고 좁은 창, 큰 돌
+  const slit = (x, y, h = 150, w = 36, c = L) => archG(x, y, w, h, c, 6);
+  const stoneR = (c = MID, y = 590, f = K) => `${blocksS(c, y, c === MID ? K : MID, 0.7)}${cap(`M-40,${y} H1240 V740 H-40Z`, f)}${line(`M-40,${y} H1240`, 6, f === K ? TAN : K)}`;
+  const ramp = (y = 520, c = MID) => `${crenel(-60, 1260, y + 60, 60, { c, m: 70, lc: TAN })}${box(`M-40,${y + 40} H1240 V900 H-40Z`, c === MID ? TAN : MID, 5)}${line(list(8, (i) => `M${i * 170 - 20},${y + 40} v60 M${i * 170 + 60},${y + 100} v90 `) + `M-40,${y + 100} H1240`, 3, c === MID ? MID : K)}`;
+  const pillars = (xs, y = 590, c = TAN) => xs.map((x) => `${rect(x - 34, -20, 68, y + 20, c, 6)}${rect(x - 46, y - 30, 92, 30, c, 5)}${line(`M${x - 12},-20 V${y - 32} M${x + 12},-20 V${y - 32}`, 3, MID)}`).join('');
+  const net = (x, y, w, h) => line(`${list(7, (i) => `M${x - w / 2 + (i * w) / 6},${y} L${x - w * 0.32 + (i * w * 0.64) / 6},${y + h} `)}${list(5, (j) => `M${x - w / 2 + j * w * 0.036},${y + (j * h) / 5} Q${x},${y + (j * h) / 5 + 24} ${x + w / 2 - j * w * 0.036},${y + (j * h) / 5} `)}`, 4, MID);
+  const hall2 = (c = MID) => stoneR(c);
+  return [
+    // 1 유령일까 악마일까
+    one(0, 'late', [0.4, 0.4], () => `${blocksS(TAN, 600, MID, 0.6)}${cap('M-40,600 H1240 V740 H-40Z', MID)}${line('M-40,600 H1240', 6)}${aura(520, 400, 330, 0.8)}${dim(sil(MID, gh0(880, 598, 1.75, { view: 'side', arm: [50, 40] }, -1)), 0.8)}${dim(sil(K, G(1080, 598, `${gh0(0, 0, 1.6, { view: 'side', hat: HT.hood(MID), arm: [70, -10] }, -1)}${G(0, -480, line('M-26,0 C-50,-20 -46,-50 -30,-66 M30,0 C52,-20 48,-50 32,-66', 12))}`, 1)), 0.4)}${S.candle(250, 600, 1.2)}${ha(480, 660, 1.6, { pose: 'hug', cloak: MID, mood: 'worry', look: [1, -0.4], arm: [54, 20], arm2: [56, 26] })}`),
+    // 2 왕의 양심을 낚을 그물
+    one(2, 'dusk', [0.6, 0.35], () => `${stoneR(TAN, 580, MID)}${aura(840, 300, 360, 0.9)}${rect(560, 40, 560, 16, MID, 5)}${crownP(840, 350, 2.4)}${net(840, 56, 500, 330)}${bust(ha, 260, 420, 2.9, { cloak: MID, n: 1, view: 'q', mood: 'calm', brow: 'mad', mouth: 'open', look: [1, -0.4], arm: [66, -8], arm2: [20, 70] })}`),
+    // 3 아무도 없는 긴 복도
+    one(3, 'winter', [0.5, 0.35], () => `${plain('M-40,-20 H1240 V740 H-40Z', PALE)}${[[560, 1], [470, 0.82], [390, 0.66], [320, 0.52]].map(([w, q], i) => archG(600, 700 - i * 62, w * 2 * 0.86, 720 - i * 118, [TAN, MID, TAN, L][i], 7)).join('')}${plain('M390,700 L520,514 H680 L810,700 V740 H390Z', L, 0.7)}${plain('M590,560 L470,740 H600 L620,560Z', K, 0.4)}${ha(600, 580, 0.95, { n: 1, view: 'front', mood: 'sad', hd: 6 })}`),
+    // 4 고난의 바다와 화살
+    one(5, 'night', [0.45, 0.4], () => `${dim(seaStorm(400, { c: MID, n: 3 }), 0.85)}${aura(420, 280, 330, 0.7)}${list(8, (i) => G(700 + (i % 4) * 130 + (i > 3 ? 60 : 0), 90 + (i % 4) * 34 + (i > 3 ? 110 : 0), `${line('M0,0 L88,-34', 5)}${cap('M-14,6 L10,-14 L14,2Z')}${line('M88,-34 l16,-14 M88,-34 l20,0 M78,-30 l14,-14 M78,-30 l18,2', 4)}`)).replace(/undefined/g, '')}${bust(ha, 400, 440, 3.3, { n: 1, view: 'q', mood: 'sad', eyes: 'low', brow: 'sad', mouth: 'sad', hd: 8, arm: [20, 60], arm2: [30, 66], cloak: MID })}`),
+    // 5 돌려주는 선물, 커튼 뒤의 귀
+    one(7, 'dusk', [0.35, 0.35], () => `${stoneR(TAN, 590, MID)}${slit(190, 400, 310, 100)}${arras(830, 584, 340, 544, { c: MID, bulge: 1000 })}${G(975, 604, box('M-26,0 V-12 q14,-10 26,2 q20,2 24,10Z', PALE, 4))}${G(1015, 604, box('M-26,0 V-12 q14,-10 26,2 q20,2 24,10Z', PALE, 4))}${op(620, 655, 1.6, { n: 1, view: 'side', mood: 'sad', mouth: 'open', arm: [62, 20], arm2: [58, 28], hold2: G(6, -2, rect(-22, -20, 44, 30, TAN, 4) + line('M-22,-6 H22 M0,-20 V10', 3, L)) }, -1)}${ha(330, 660, 1.65, { view: 'side', mood: 'worry', arm: [24, 50], arm2: [30, 56], cloak: MID })}`),
+    // 6 거친 말
+    one(9, 'late', [0.5, 0.35], () => `${stoneR(MID)}${aura(420, 300, 330, 0.8)}${bust(ha, 380, 420, 2.9, { n: 1, view: 'side', mood: 'angry', brow: 'mad', mouth: 'open', arm: [70, 20], eb: -1, arm2: [16, 70], cloak: TAN })}${op(900, 670, 1.6, { view: 'q', mood: 'sad', brow: 'sad', arm: [10, 6], arm2: [18, 12], hd: 8 }, -1)}`),
+    // 7 홀로 남은 오필리아
+    one(10, 'winter', [0.6, 0.35], () => `${stoneR(PALE, 560, TAN)}${[200, 600, 1000].map((x) => slit(x, 400, 350, 110)).join('')}${G(800, 190, line("M0,-230 V-50", 6) + box('M-56,40 C-40,10 -44,-50 0,-54 C44,-50 40,10 56,40Z', MID, 5) + dot(0, 48, 10, K) + line("M20,-40 L8,-14 L24,6 L12,38", 4, L), 1.3)}${op(600, 660, 1.6, { n: 1, view: 'q', pose: 'kneel', mood: 'cry', eyes: 'low', mouth: 'open', tear: 1, hd: 14, arm: [20, 0], arm2: [30, 50] })}${[[420, 606, -20], [480, 640, 30], [780, 630, 12], [350, 646, 60]].map(([x, y, r]) => letter(x, y, 0.5, r)).join('')}`),
+    // 8 연극이 시작되는 밤
+    one(12, 'night', [0.5, 0.4], () => `${blocksS(MID, 740, K, 0.6)}${gloom(0.1)}${aura(640, 260, 420, 0.8)}${booth(640, 400, 470, 300, `${plain('M380,340 H900 V420 H380Z', TAN)}${S.oak(500, 380, 0.7, PALE, MID)}${crownP(700, 320, 0.8)}`, RED)}${[300, 980].map((x) => candel(x, 470, 1)).join('')}${heads(7, 640, 1.5)}${G(973, 668, sil(K, HT.crown()), 1.6)}`),
+    // 9 무대 위의 독약
+    one(13, 'night', [0.5, 0.35], () => `${plain('M-40,-20 H1240 V740 H-40Z', K)}${booth(600, 570, 980, 520, `${plain('M100,40 H1100 V600 H100Z', PALE)}${line('M300,140 q30,-40 70,-10 q50,-20 60,30 M760,120 q30,-40 70,-10 q50,-20 60,30', 5, TAN)}${S.oak(650, 520, 1.15, TAN, MID)}${rect(380, 480, 390, 20, MID, 5)}${line('M410,500 V566 M740,500 V566', 11, MID)}${S.lie(man('', { fit: 'robe', c: L, collar: 'ruff', hair: 'crop', hc: MID, beard: 'full', bc: MID }), 750, 476, 1.05, {})}${man('', { c: K, puff: RED, c2: K, cloak: MID, hair: 'part', hat: HT.mask() })(350, 566, 1.15, { view: 'side', lean: 18, arm: [76, 26], hold: G(0, 0, vialG, 0.8, 1, 140), arm2: [-20, 60] })}${lady('', { c: TAN, c2: TAN, puff: L, hair: 'long', hat: HT.coronet() })(930, 566, 1.05, { mood: 'shut', arm: [16, 10] }, -1)}${crownP(845, 562, 0.62, 10)}`, MID)}`),
+    // 10 불을 켜라
+    one(14, 'night', [0.5, 0.35], () => `${stoneR(MID)}${torch(80, 220, 1.1)}${torch(1120, 220, 1.1)}${aura(600, 300, 330, 0.7)}${dim(sil(K, [[200, 1], [330, 0], [880, 1], [1010, 0]].map(([x, i]) => (i ? ho : ge)(x, 640, 1.35, { lean: 10, arm: [50, -10] }, x < 600 ? -1 : 1)).join('')), 0.75)}${cl(600, 680, 1.95, { n: 1, view: 'front', mood: 'shout', eyes: 'wide', brow: 'sad', mouth: 'open', arm: [66, -40], arm2: [-60, 6], cloak: TAN })}`),
+    // 11 증거를 본 두 사람
+    one(16, 'late', [0.4, 0.4], () => `${stoneR(TAN, 590, MID)}${G(1000, 0, booth(0, 520, 260, 220, '', MID))}${[[800, 636, 0], [920, 640, 90]].map(([x, y, r]) => G(x, y, rect(-40, -30, 80, 10, TAN, 4) + line('M-34,-20 V14 M34,-20 V14', 7), 1, 1, r)).join('')}${ha(270, 660, 1.7, { n: 1, view: 'side', mood: 'laugh', eyes: 'dot', brow: 'up', mouth: 'open', lean: 8, arm: [70, 10], arm2: [60, 24] })}${ho(610, 660, 1.65, { n: 1, view: 'side', mood: 'calm', brow: 'mad', mouth: 'open', arm: [14, 20], arm2: [30, 50] }, -1)}`),
+    // 12 기도하지 못하는 왕
+    one(18, 'night', [0.55, 0.3], () => `${stoneR(MID)}${archG(880, 420, 240, 400, L, 9)}${line('M880,20 V420 M762,250 H998', 5)}${S.beam(790, 60, 180, 540, -330, 0.35)}${rect(780, 470, 210, 22, PALE, 5)}${rect(800, 492, 170, 100, TAN, 5)}${S.candle(830, 470, 0.9)}${S.candle(940, 470, 0.9)}${G(690, 640, crownP(0, 0, 0.85))}${cl(520, 660, 1.75, { n: 1, view: 'q', pose: 'kneel', mood: 'sad', brow: 'sad', mouth: 'open', hat: '', hd: 8, look: [0.8, -0.6], arm: [40, 10], arm2: [44, 16] })}`),
+    // 13 멈춘 칼
+    one(20, 'night', [0.7, 0.35], () => `${stoneR(MID)}${gloom(0.12)}${aura(930, 330, 340, 0.8)}${cl(940, 660, 1.3, { view: 'side', pose: 'kneel', mood: 'shut', hat: '', hd: 12, arm: [36, 10], arm2: [40, 14] })}${pillars([640], 592, TAN)}${bust(ha, 330, 430, 3, { n: 1, view: 'side', mood: 'angry', brow: 'mad', mouth: 'open', arm: [56, 20], hold: G(0, 0, S.sword(0, 0, 0.8, 14)), arm2: [20, 70], cloak: TAN })}`),
+    // 14 왕비의 방
+    one(22, 'late', [0.4, 0.35], () => `${stoneR(TAN, 580, MID)}${S.bedC(130, 640, 0.95, { c: MID })}${arras(840, 576, 330, 536, { c: MID, bulge: 1005 })}${aura(560, 280, 300, 0.6)}${ge(470, 655, 1.6, { n: 1, view: 'side', mood: 'sad', brow: 'sad', mouth: 'open', arm: [40, 20], arm2: [34, 40] })}${ha(730, 660, 1.65, { n: 1, view: 'side', mood: 'angry', mouth: 'open', arm: [44, 4], arm2: [20, 60] }, -1)}`),
+    // 15 휘장 뒤의 목소리
+    one(25, 'night', [0.5, 0.4], () => `${blocksS(MID, 740, K, 0.6)}${gloom(0.1)}${aura(700, 330, 360, 0.55)}${G(0, 0, pl(1020, 700, 1.75, { n: 1, view: 'q', mood: 'wow', eyes: 'dot', brow: 'sad', mouth: 'open', arm: [40, -20] }, -1))}${arras(560, 720, 410, 690, { c: TAN, lc: MID })}${ha(330, 700, 1.75, { n: 1, view: 'side', mood: 'angry', brow: 'mad', mouth: 'open', lean: 10, arm: [62, 14], hold: swordH(78), arm2: [16, 64], cloak: MID })}`),
+    // 16 떨어진 휘장
+    one(28, 'night', [0.35, 0.4], () => `${stoneR(MID, 580, PALE)}${aura(330, 330, 330, 0.8)}${line('M560,70 H1130', 10)}${line('M560,70 H1130', 4, PALE)}${box('M590,76 H700 C690,200 720,300 690,420 C740,470 900,500 1100,560 L1140,640 C980,680 720,670 600,640 C560,540 600,300 590,76Z', TAN, 6)}${line('M620,80 C616,260 640,420 620,630 M660,80 C650,240 690,380 660,460 C720,540 860,590 1080,610 M680,560 C780,620 900,640 1000,644', 3.4, MID)}${G(520, 640, HT.cap0(K), 1.4, 1, -14)}${G(420, 684, line('M-90,0 H100', 9) + line('M-90,0 H100', 3.4, TAN))}${ge(250, 655, 1.65, { n: 1, view: 'q', mood: 'cry', eyes: 'dot', brow: 'sad', mouth: 'open', arm: [20, -2], arm2: [30, 8] })}${sword(860, 676, 1.1, 82)}`),
+    // 17 영국으로 가는 배와 밀서
+    one(30, 'winter', [0.4, 0.3], () => `${dim(elsinore(1010, 340, 0.5, { lit: 0, c: TAN }), 0.7)}${dim(crag(1, 336, MID), 0.6)}${S.waterV(400, { c: TAN, n: 34 })}${mistS(380, 4, 0.45)}${ship(420, 480, 0.95, { c: MID }, -1)}${box('M-40,590 H1240 V900 H-40Z', K, 5)}${line('M-40,612 H1240', 3, TAN)}${aura(860, 540, 230, 0.8)}${letter(860, 540, 2, -8)}`),
+  ];
+};

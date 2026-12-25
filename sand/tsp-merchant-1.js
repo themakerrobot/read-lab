@@ -1,0 +1,55 @@
+// 베니스의 상인 1화. ko·en: 단계마다 시작하는 본문 줄 번호. 16세기 베네치아. 화면: 어디에나 물결, 꽃 아치 창, 줄무늬 말뚝, 저울과 증서
+// 안토니오 — 검은 턱수염, 높은 모자, 털 깃 긴 겉옷, 처진 눈썹 / 바사니오 — 깃털 모자, 주름 깃, 갈색 뾰족 수염
+// 샤일록 — 둥근 모자, 옅은 긴 수염, 검은 긴 겉옷에 흰 띠, 꼿꼿한 자세(다른 이와 같은 평범한 이목구비)
+import shake from './kit-shake.js';
+export default (k) => {
+  const S = shake(k), { K, L, RED, A, G, N, P, SC, TAN, MID, PALE, HT, line, box, cap, rect, dot, oval, list, dim, bust, cam, aura, shade, gloom, sil, alt, man, lady, jester, plain, archR, archV, blocksS, balustr, candel, palazzo, waterV, gondola, moor, rialto, domeV, skyV, campan, casa, cyp, stairsS, ship, bond, scroll, letter, scales, casket, ring, skull, purse, sword, dagger, vign, moonT, drizzle } = S;
+  const one = (n, sky, light, f) => SC([n], [n], sky, light, f);
+  // ── 인물(1~3화 모두 같은 코드) ──
+  const an = man('안토니오', { fit: 'robe', c: MID, fur: TAN, collar: 'flat', beard: 'full', hair: 'crop', jaw: 0.6, w: 22, ch: 28, bw: 27, leg: 72, hat: HT.tall(MID), brow: 'sad' });
+  const ba = man('바사니오', { c: TAN, puff: L, cloak: MID, c2: L, hair: 'part', hc: MID, beard: 'goat', bc: MID, collar: 'ruff', w: 21, ch: 27, belt: K, foot: MID, hat: HT.beret(PALE, L) });
+  const sh = man('샤일록', { fit: 'robe', c: K, lap: MID, belt: PALE, collar: 'high', hair: 'crop', hc: TAN, beard: 'long', bc: PALE, old: 1, w: 21, ch: 28, bw: 25, leg: 70, hat: HT.cap0(MID) });
+  const po = lady('포샤', { c: MID, c2: MID, st: PALE, puff: TAN, split: 1, collar: 'none', hair: 'wave', hc: TAN, leg: 66, w: 20, ch: 25, hat: HT.pearl() });
+  const pd = man('포샤', { fit: 'robe', c: K, lap: L, collar: 'flat', hair: 'bob', hc: TAN, w: 20, ch: 25, jaw: 0.25, bw: 22, leg: 64, tor: 90, hat: HT.beret(K, 0) }); // 법학 박사 차림
+  const ne = lady('네리사', { c: TAN, c2: TAN, st: L, hair: 'jjok', w: 23, ch: 23, leg: 58, tor: 84, hat: HT.net(L) });
+  const mr = man('모로코', { fit: 'robe', c: L, belt: RED, collar: 'none', cloak: TAN, skin: '#b8874c', hair: 'crop', beard: 'full', w: 22, bw: 28, leg: 74, hat: `${box('M-28,-8 C-38,-44 38,-48 30,-12 Q2,-24 -28,-8Z', L, 3.8)}${line('M-26,-18 Q0,-40 28,-24 M-20,-32 Q4,-44 24,-34', 2.2, MID)}${dot(6, -26, 5, RED, 2.4)}` });
+  const du = man('공작', { fit: 'robe', c: PALE, fur: L, collar: 'chain', beard: 'long', bc: L, hair: 'crop', hc: L, old: 1, w: 23, bw: 28, hat: `${box('M-25,-12 C-30,-40 -34,-62 -22,-66 C-6,-60 16,-46 26,-14 Q2,-26 -25,-12Z', PALE, 3.6)}${line('M-25,-15 Q2,-29 26,-17', 5, TAN)}` });
+  // ── 물의 도시 ──
+  const desk = (x, y, w = 420, g = '') => `${rect(x - w / 2, y, w, 22, PALE, 6)}${rect(x - w / 2 + 18, y + 22, w - 36, 160, TAN, 6)}${line(`M${x - w / 2 + 40},${y + 40} H${x + w / 2 - 40} V${y + 150} H${x - w / 2 + 40}Z`, 3, MID)}${g}`;
+  const quill = `${box('M0,0 L10,-24 C34,-48 40,-84 34,-108 C14,-92 -2,-52 4,-24Z', L, 3)}${line('M2,-6 C10,-40 22,-72 32,-98', 2)}`;
+  const quay = (y = 560, c = PALE) => `${box(`M-40,${y} H1240 V900 H-40Z`, c, 6)}${line(`M-40,${y + 36} H1240 ${list(9, (i) => `M${i * 150 + 20},${y} v36 M${i * 150 + 90},${y + 36} v70 `)}`, 3, MID)}`;
+  const oar = (x, y, s = 1, f = 1) => G(x, y, line('M0,0 L-120,260', 9) + line('M0,0 L-120,260', 4, TAN), s, f);
+  const row = man('', { c: L, c2: MID, hair: 'crop', belt: RED, collar: 'none', hat: HT.beret(MID, 0), more: line('M-24,-70 H26 M-25,-50 H27 M-27,-30 H28', 5, MID) }); // 뱃사공
+  const belm = (x, y, s = 1) => G(x, y, `${box('M-330,40 C-240,-30 -160,-70 0,-76 C150,-70 240,-30 330,40Z', TAN, 5)}${rect(-90, -180, 180, 110, L, 5)}${box('M-60,-180 C-60,-250 60,-250 60,-180Z', PALE, 5)}${dot(0, -240, 7, TAN, 3)}${list(4, (i) => archR(-66 + i * 44, -72, 26, 70, MID, 3.4)).replace(/undefined/g, '')}${[[-190, -44, 0.42], [-150, -58, 0.5], [150, -58, 0.5], [196, -42, 0.4]].map(([a, b, q]) => cyp(a, b, q)).join('')}${stairsS(0, 6, 3, 130, 14)}`, s);
+  const room = (c = TAN, y = 570) => `${plain(`M-40,-20 H1240 V${y} H-40Z`, c)}${cap(`M-40,${y} H1240 V740 H-40Z`, MID)}${line(`M-40,${y} H1240`, 6)}`;
+  return [
+    // 1 배가 드나드는 물의 도시
+    one(0, 'dawn', [0.5, 0.35], () => `${skyV(380, 0.6)}${waterV(380, { n: 46 })}${palazzo(-30, 500, 230, 380)}${palazzo(1010, 500, 230, 400, { c: L })}${ship(520, 470, 0.95, { c: MID })}${ship(820, 420, 0.5, { c: MID })}${gondola(330, 610, 0.8, row(-150, -10, 0.75, { arm: [40, 10], arm2: [44, 40] }))}${oar(230, 480, 0.75)}${[[250, 560], [284, 590], [980, 580], [946, 610]].map(([x, y]) => moor(x, y, 200)).join('')}`),
+    // 2 까닭 모를 우울
+    one(1, 'dusk', [0.35, 0.35], () => `${skyV(330, 0.4)}${waterV(330, { n: 40 })}${dim(ship(250, 390, 0.4), 0.7)}${quay(540, PALE)}${rect(800, -20, 440, 580, TAN, 6)}${archV(1010, 550, 200, 380, MID, 6)}${moor(150, 580, 260)}${moor(210, 600, 230)}${an(560, 640, 1.6, { n: 1, view: 'q', mood: 'sad', mouth: 'open', look: [1, 0.4], hd: 8, arm: [24, 60], arm2: [36, 64] }, -1)}`),
+    // 3 곤돌라를 타고 온 바사니오
+    one(3, 'day', [0.7, 0.3], () => `${waterV(300, { n: 44 })}${dim(palazzo(-40, 330, 300, 290) + palazzo(270, 330, 220, 230, { c: L }), 0.4)}${vign(900, 210, 270, 180, `${waterV(270, { n: 20 })}${belm(900, 262, 0.72)}`)}${dot(690, 340, 9, L, 4)}${dot(660, 370, 6, L, 4)}${quay(590, PALE)}${ba(560, 650, 1.6, { n: 1, mood: 'smile', mouth: 'open', arm: [60, -26], arm2: [30, 50] })}${an(300, 655, 1.6, { mood: 'faint', arm: [34, 50], arm2: [40, 56] })}`),
+    // 4 바다 위에 있는 재산
+    one(6, 'day', [0.6, 0.3], () => `${room(TAN)}${rect(420, 40, 740, 340, L, 8)}${waterV(250, { n: 10 }).replace(/H1240 V740 H-40Z/, 'H1156 V376 H424Z').replace('M-40,250', 'M424,250').replace(/<path[^>]*stroke="[^"]*"[^>]*\/>/g, '')}${line('M450,290 h90 M640,320 h110 M860,290 h80 M980,340 h110 M520,350 h80', 4.4, L)}${ship(620, 270, 0.42)}${ship(860, 256, 0.28)}${ship(1040, 268, 0.36)}${line('M790,40 V380', 8)}${bust(an, 250, 420, 2.7, { n: 1, mood: 'worry', mouth: 'open', arm: [76, -8], eb: -1, arm2: [20, 80] })}${ba(1010, 700, 1.55, { mood: 'worry', arm: [24, 30], arm2: [30, 40] }, -1)}`),
+    // 5 정해진 구역의 높은 집들
+    one(8, 'late', [0.5, 0.35], () => `${dim(palazzo(-60, 470, 200, 260), 0.5)}${[[150, 170, 400, TAN], [320, 150, 440, PALE], [470, 160, 380, TAN], [630, 170, 430, PALE], [800, 150, 400, TAN], [950, 170, 450, PALE]].map(([x, w, h, c]) => `${rect(x, 500 - h, w, h, c, 5)}${list(6, (j) => list(3, (i) => rect(x + 18 + i * 48, 500 - h + 22 + j * 60, 24, 32, (i + j) % 3 === 1 ? L : K, 3)))}`).join('')}${rect(100, 330, 1040, 170, MID, 6)}${archR(600, 500, 230, 230, L, 7)}${box('M486,500 V350 L440,340 V516Z M714,500 V350 L760,340 V516Z', K, 5)}${waterV(500, { n: 26 })}${box('M430,520 C500,470 700,470 770,520 L800,640 H400Z', PALE, 6)}${list(3, (i) => man('', { fit: 'robe', c: [MID, K, TAN][i], beard: ['', 'long', 'full'][i], bc: i === 1 ? L : K, old: i === 1, collar: 'high', hat: HT.cap0([K, TAN, MID][i]), hair: 'crop' })(500 + i * 100, 612 - (i === 1 ? 24 : 0), 0.95, { view: i ? 'q' : 'back', hd: 6, arm: [30, 50] }, i ? -1 : 1))}`),
+    // 6 저울과 장부
+    one(10, 'late', [0.6, 0.4], () => `${room(MID)}${archV(200, 430, 150, 320, L, 6)}${line('M200,140 V430 M126,300 H274', 4)}${list(3, (j) => rect(900, 100 + j * 90, 260, 14, TAN, 4) + list(6, (i) => S.book(926 + i * 40, 76 + j * 90, 0.5, [PALE, K, TAN, L][(i + j) % 4])))}${sh(840, 700, 1.65, { n: 1, mood: 'calm', mouth: 'open', arm: [60, 6], arm2: [40, 40] }, -1)}${desk(700, 520, 520, `${scales(660, 522, 0.8, 5)}${list(4, (i) => S.coin(500 + i * 30, 512 - (i % 2) * 8, 15))}${S.tome(860, 520, 0.36, S.scrib(-80, -60, 150, 4, 34, MID, 8), S.scrib(-80, -60, 150, 4, 34, MID, 8))}`)}${ba(300, 660, 1.65, { n: 1, mood: 'smile', mouth: 'open', arm: [56, 24], arm2: [20, 56] })}`),
+    // 7 문간의 안토니오, 돌아선 얼굴
+    one(12, 'late', [0.72, 0.4], () => `${room(MID)}${gloom(0.08)}${archV(890, 575, 260, 480, L, 8)}${aura(890, 340, 260, 0.6)}${sil(MID, an(890, 575, 1.2, { view: 'front' }))}${bust(sh, 330, 430, 3.2, { n: 1, view: 'q', mood: 'calm', brow: 'sad', mouth: 'flat', look: [0.6, 0.6], arm: [20, 56], arm2: [30, 60] }, -1)}`),
+    // 8 등 돌린 사람들 사이
+    one(14, 'day', [0.5, 0.35], () => `${dim(palazzo(-30, 420, 260, 330) + palazzo(960, 420, 280, 350), 0.5)}${waterV(420, { n: 24 })}${rialto(600, 640, 1.65)}${[[270, 436, 1, 0], [420, 390, 1, 1], [780, 390, 1, 1], [930, 436, 1, 0]].map(([x, y, s, i]) => dim(sil(MID, (i ? ba : an)(x, y + 30, s, { view: 'side', arm: [20, 50] }, x < 600 ? -1 : 1)), 0.85)).join('')}${sh(600, 396, 1.15, { n: 1, view: 'front', mood: 'calm', brow: 'sad', mouth: 'open', arm: [48, 22], arm2: [-48, 22] })}`),
+    // 9 굽히지 않는 안토니오
+    one(16, 'dusk', [0.3, 0.35], () => `${room(TAN)}${archV(180, 440, 170, 340, L, 6)}${an(420, 660, 1.75, { n: 1, view: 'side', mood: 'angry', mouth: 'open', arm: [62, 30], arm2: [10, 60] })}${sh(810, 660, 1.65, { mood: 'calm', eyes: 'low', arm: [30, 46], arm2: [34, 52] }, -1)}${dim(sil(K, sh(1040, 640, 2, { view: 'side' }, -1)), 0.35)}`),
+    // 10 장난삼아 적은 한 줄
+    one(18, 'late', [0.45, 0.4], () => `${plain('M-40,-20 H1240 V740 H-40Z', MID)}${aura(470, 330, 420, 0.8)}${bond(430, 340, 1.75, -4, 0)}${bust(sh, 950, 370, 2.6, { n: 1, mood: 'faint', mouth: 'open', look: [1, 1], arm: [84, 24], hold: G(26, 22, quill, 0.95, -1, -6), arm2: [20, 80] }, -1)}`),
+    // 11 말리는 바사니오
+    one(20, 'dusk', [0.4, 0.4], () => `${room(TAN)}${archV(1040, 450, 170, 340, L, 6)}${ba(330, 660, 1.65, { n: 1, view: 'side', mood: 'worry', brow: 'sad', mouth: 'open', arm: [78, 26], arm2: [66, 36] })}${an(570, 660, 1.7, { n: 1, mood: 'faint', mouth: 'open', arm: [62, 50], hold: G(0, 0, quill, 0.6), arm2: [30, 20] })}${desk(800, 520, 330, G(740, 516, box('M-50,0 L-36,-18 H80 L66,0Z', L, 4) + line('M-26,-8 H50', 3, MID)))}`),
+    // 12 공증인 앞의 세 사람
+    one(22, 'late', [0.5, 0.35], () => `${room(MID)}${candel(170, 660, 1.7)}${aura(600, 360, 420, 0.8)}${man('', { fit: 'robe', c: PALE, lap: L, hair: 'bald', hc: L, specs: 1, old: 1, collar: 'ruff', hat: '' })(600, 640, 1.5, { view: 'front', mood: 'calm', eyes: 'low', arm: [16, 82], arm2: [-16, 82] })}${sh(920, 690, 1.6, { n: 1, mood: 'smile', mouth: 'open', arm: [50, 30], arm2: [40, 54] }, -1)}${desk(600, 510, 560, `${G(600, 508, box('M-80,0 L-60,-24 H70 L90,0Z', L, 4.4) + line('M-46,-14 H40', 3, MID) + dot(56, -9, 9, RED, 3))}${G(700, 510, box('M-16,0 L-12,-24 H12 L16,0Z', K, 3) + quill, 0.9)}`)}${an(240, 690, 1.6, { mood: 'calm', arm: [50, 40], arm2: [30, 60] })}${ba(400, 720, 1.6, { view: 'back' })}`),
+    // 13 물가의 작별
+    one(24, 'dawn', [0.65, 0.35], () => `${skyV(370, 0.5)}${waterV(370, { n: 40 })}${ship(960, 470, 0.95, { sail: 'furl' })}${quay(570, PALE)}${purse(560, 652, 1.2)}${ba(640, 650, 1.6, { n: 1, mood: 'worry', mouth: 'open', arm: [44, 30], arm2: [54, 40] }, -1)}${an(400, 650, 1.65, { n: 1, mood: 'faint', mouth: 'open', arm: [72, -12], arm2: [30, 60] })}${moor(90, 600, 260)}`),
+    // 14 벨몬트의 세 상자
+    one(26, 'dawn', [0.5, 0.3], () => `${aura(600, 200, 420, 0.9)}${waterV(330, { n: 30 })}${belm(860, 330, 0.8)}${ship(330, 390, 0.6, {})}${box('M-40,520 H1240 V900 H-40Z', MID, 6)}${plain('M-40,520 H1240 V546 H-40Z', PALE)}${casket(300, 640, 1.35, TAN, { lc: K })}${casket(600, 640, 1.35, L)}${casket(900, 640, 1.35, K, { lc: MID })}${line('M250,520 l-8,-18 M300,516 v-22 M350,520 l8,-18', 4)}`),
+  ];
+};
