@@ -294,7 +294,7 @@ export default {
     ],
     lines: [
       ['해설', 'Lupin was examining a cigar with a gold band in his cell when the door burst open.'],
-      ['해설', 'Dudouis, chief of the police, searched the cell. Inside the cigar was a tiny rolled note.'],
+      ['해설', 'Dudouis, head of the detective police, searched the cell. Inside the cigar was a tiny rolled note.'],
       ['뒤두이', 'An escape message from his gang. Leave it. When he runs, we will catch them all together.'],
       ['해설', 'Lupin rode a prison van to court every day. One afternoon, the van stopped in a busy street.'],
       ['해설', 'The lock inside clicked open. Lupin stepped out slowly and strolled away, hands in his pockets.'],
