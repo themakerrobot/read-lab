@@ -1,147 +1,56 @@
-// 로미오와 줄리엣 1화(르네상스 때의 베로나). 열 장. ko·en: 시작하는 본문 줄 번호
-// 로미오 — 턱까지 오는 머리, 밝은 짧은 윗옷, 무도회에서는 눈가리개    줄리엣 — 땋아 늘인 긴 머리와 가는 머리띠, 옅은 긴 드레스
-// 티볼트 — 짧은 수염, 검은 윗옷, 치켜뜬 눈썹    영주 — 납작한 모자, 긴 겉옷과 목걸이    유모 — 흰 두건, 넉넉한 몸집
-// 앞은 두 집안의 대립(마주 선 탑), 뒤는 달빛과 담. 붉은 모래는 깃발·촛불·장미에만
+// 로미오와 줄리엣 1화. ko·en: 단계마다 시작하는 본문 줄 번호. 1590년대에 쓰인 극, 르네상스 때의 베로나. 화면: 밝은 거리와 달밤, 둥근 아치와 장미
+// 로미오 — 턱까지 오는 갈색 머리, 옅은 짧은 웃옷에 갈색 망토 / 줄리엣 — 자그마한 키, 긴 검은 머리에 진주 띠, 흰 드레스에 붉은 허리띠 / 유모 — 흰 두건, 둥근 몸
+// 티볼트 — 검은 옷에 붉은 어깨, 뻗친 콧수염과 뾰족 수염 / 영주 — 작은 관, 흰 털 깃 긴 겉옷, 목걸이 사슬 / 캐풀렛 — 납작모자, 짧은 옅은 수염, 굵은 몸
+import shake from './kit-shake.js';
 export default (k) => {
-  // ── 바탕 도구 ──
-  const { K, L, RED, A, N, G, P, when } = k;
-  const T1 = '#ddd6cb', T2 = '#b9b0a3', T3 = '#8b8175', T4 = '#574d43';
-  let uid = 0;
-  const line = (d, w = 4, c = K, x = '') => P(d, `fill="none" stroke="${c}" stroke-width="${w}" ${x}`);
-  const ink = (c, w = 2.8) => `fill="${c}" stroke="${c === K ? L : K}" stroke-width="${c === K ? 1.8 : w}"`;
-  const fill = (d, c = K, o = 1) => P(d, `fill="${c}" opacity="${o}"`);
-  const dot = (x, y, r, c = K, o = 1) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" opacity="${o}"/>`;
-  const rep = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
-  const rnd = (i, s = 1) => { const v = Math.sin(i * 127.1 + s * 311.7) * 43758.5453; return v - Math.floor(v); };
-  const f1 = (v) => +v.toFixed(1);
-  // 빛 번짐, 위아래로 옅어지는 면, 안개 낀 산줄기
-  const glow = (x, y, r, o = 0.9, c = '#fff') => { const id = `g${uid++}`; return `<radialGradient id="${id}"><stop offset="0" stop-color="${c}" stop-opacity="${o}"/><stop offset=".45" stop-color="${c}" stop-opacity="${o * 0.45}"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient><circle cx="${x}" cy="${y}" r="${r}" fill="url(#${id})"/>`; };
-  const fade = (d, o0, o1, c = K, flat = false) => { const id = `g${uid++}`; return `<linearGradient id="${id}" x1="0" y1="0" x2="${flat ? 1 : 0}" y2="${flat ? 0 : 1}"><stop offset="0" stop-color="${c}" stop-opacity="${o0}"/><stop offset="1" stop-color="${c}" stop-opacity="${o1}"/></linearGradient>${P(d, `fill="url(#${id})"`)}`; };
-  const edge = (y, amp, s, x0 = -40, x1 = 1240, st = 40) => { let d = ''; for (let x = x0; x <= x1; x += st) d += `${d ? 'L' : 'M'}${x},${f1(y - amp * (0.55 * Math.sin(x * 0.0062 + s) + 0.3 * Math.sin(x * 0.0151 + s * 2.3) + 0.15 * Math.sin(x * 0.041 + s * 5)))}`; return d; };
-  const ridge = (y, amp, s, o = 0.4, h = 260) => fade(`${edge(y, amp, s)} V${y + h} H-40Z`, o, 0);
-  const land = (y, c = K, amp = 6, s = 1) => fill(`${edge(y, amp, s)} V715 H-40Z`, c);
-  const slow = (inner, dx = 14, dy = 0) => A(inner, { t: [[0, 0], [dx, dy]] });
-  const cloud = (x, y, w, o = 0.16) => slow(fill(`M${x},${y} q${w * 0.2},-${w * 0.09} ${w * 0.45},-${w * 0.05} q${w * 0.3},-${w * 0.07} ${w * 0.55},${w * 0.05} q-${w * 0.5},${w * 0.05} -${w},0Z`, K, o), 26);
-  const shade = (x, y, l, w = 26, o = 0.35) => fill(`M${x - w},${y} L${x + l - w * 0.4},${y + 34} H${x + l + w * 0.6} L${x + w},${y}Z`, K, o);
-  // 마른 나무: 가지 끝 자리를 tip 으로 넘김
-  const bare = (x, y, len, a, w, n, s, tip, c = K) => { let d = ''; const go = (x0, y0, l, r, v, q, i) => { const x1 = x0 + l * Math.cos(r), y1 = y0 + l * Math.sin(r), b = (rnd(i, s) - 0.5) * l * 0.3; d += line(`M${f1(x0)},${f1(y0)} Q${f1((x0 + x1) / 2 + b)},${f1((y0 + y1) / 2 + b * 0.4)} ${f1(x1)},${f1(y1)}`, f1(v), c); if (tip && q < 3) d += tip(f1(x1), f1(y1), i, q); if (q) { go(x1, y1, l * (0.68 + rnd(i, s + 2) * 0.16), r - 0.28 - rnd(i, s + 3) * 0.42, v * 0.66, q - 1, i * 2 + 1); go(x1, y1, l * (0.62 + rnd(i, s + 4) * 0.2), r + 0.24 + rnd(i, s + 5) * 0.46, v * 0.62, q - 1, i * 2 + 2); } }; go(x, y, len, a, w, n, 1); return d; };
-  // ── 사람(키 330, 일곱 등신) ── 팔·다리는 끝점 [x, y, 굽는 쪽]만 주면 저절로 굽음. view q 살짝 옆·s 옆·b 뒤
-  const seg = (p, w, c) => { const d = `M${p.map((q) => `${f1(q[0])},${f1(q[1])}`).join(' L')}`; return line(d, w + (c === K ? 3.4 : 5.4), c === K ? L : K) + line(d, w, c); };
-  const bend = (a, b, l) => { const dx = b[0] - a[0], dy = b[1] - a[1], d = Math.hypot(dx, dy) || 1, h = Math.sqrt(Math.max(0, l * l - (d * d) / 4)) * (b[2] ?? 1); return [a, [a[0] + dx / 2 - (dy / d) * h, a[1] + dy / 2 + (dx / d) * h], [b[0], b[1]]]; };
-  const FACE = {
-    q: 'M-17,-6 C-18,-22 -8,-28 3,-28 C15,-28 20,-18 19,-5 C19,8 13,22 5,25 C-4,23 -16,10 -17,-6Z',
-    s: 'M-14,-10 C-14,-24 -2,-28 7,-27 C15,-25 17,-17 16,-10 L21,1 L16,4 L17,9 L15,11 L16,15 C16,21 11,24 5,22 L-3,16 C-10,10 -14,2 -14,-10Z',
-    b: 'M-17,-6 C-18,-22 -8,-28 2,-28 C14,-28 20,-18 19,-5 C18,10 12,18 2,20 C-8,18 -16,8 -17,-6Z',
-  };
-  const HAIR = {
-    short: { q: 'M-17,4 C-24,-18 -14,-34 4,-33 C21,-32 26,-18 21,-3 C19,-10 17,-14 13,-17 L7,-12 L3,-17 L-3,-12 L-7,-16 C-12,-10 -14,-4 -14,3Z', s: 'M17,-13 C18,-28 5,-34 -5,-32 C-18,-30 -21,-14 -17,-1 L-12,9 L-7,5 C-7,0 -6,-5 -3,-8 L3,-10 L7,-16 L11,-12Z', b: 'M-18,0 C-23,-20 -14,-34 1,-34 C17,-34 24,-20 20,0 C18,10 12,17 8,17 H-5 C-11,15 -16,10 -18,0Z' },
-    part: { q: 'M-17,2 C-24,-18 -14,-33 4,-33 C20,-33 26,-18 20,-4 C19,-11 18,-15 15,-18 C6,-15 -4,-18 -8,-24 C-9,-16 -13,-10 -14,2Z', s: 'M17,-15 C17,-29 4,-33 -5,-32 C-18,-30 -21,-14 -17,-1 L-12,8 L-7,4 C-7,-1 -6,-6 -2,-10 C4,-13 12,-13 17,-15Z', b: 'M-18,0 C-23,-20 -14,-33 1,-33 C17,-33 24,-20 20,0 C18,10 12,15 8,15 H-5 C-11,13 -16,10 -18,0Z' },
-    tied: { q: 'M-17,5 C-24,-16 -14,-33 4,-33 C21,-32 26,-16 21,3 C20,-8 16,-16 6,-23 C-3,-17 -13,-9 -14,4Z', s: 'M13,-22 C6,-33 -8,-32 -15,-23 C-22,-12 -20,4 -13,12 C-7,13 -4,6 -3,0 C0,-8 8,-14 15,-18Z', b: 'M-18,0 C-23,-20 -14,-33 1,-33 C17,-33 24,-20 20,0 C18,12 10,18 2,18 C-8,18 -16,12 -18,0Z' },
-    bob: { q: 'M-20,16 C-27,-18 -15,-34 4,-34 C23,-33 28,-16 23,16 C19,16 18,8 19,-4 C17,-10 15,-13 12,-15 C3,-12 -6,-12 -12,-15 C-15,-6 -14,8 -14,17Z', s: 'M16,-13 C17,-29 4,-34 -6,-32 C-21,-29 -24,-10 -20,17 C-14,20 -7,19 -3,16 C-1,4 -2,-4 2,-10 C7,-13 12,-13 16,-13Z', b: 'M-21,17 C-27,-20 -14,-34 1,-34 C18,-34 28,-20 23,17 C10,21 -10,21 -21,17Z' },
-  };
-  const EYE = { calm: 'M-5,-2 q4,-3.5 8,0 M9,-2 q4,-3.5 8,0', down: 'M-5,-2 q4,3.5 8,0 M9,-2 q4,3.5 8,0', smile: 'M-5,-1 q4,-4.500 8,0 M9,-1 q4,-4.500 8,0' };
-  const face = ({ view = 'q', mood = 'calm', hair = 'short', hairC = K, blush = 0, on = '', back = '', lip = '' } = {}) => {
-    const lid = { sad: 'calm', angry: 'calm', talk: 'calm', shock: 'calm', laugh: 'smile', cry: 'calm', shut: 'down' }[mood] || mood, open = ['calm'].includes(lid);
-    const q = view === 'q', brow = { angry: 'M-6,-12 L3,-9 M10,-9 L18,-12', sad: 'M-6,-9 L2,-12 M10,-12 L18,-9', cry: 'M-6,-9 L2,-12 M10,-12 L18,-9', shock: 'M-6,-14 q4,-3 8,-1 M10,-15 q4,-2 8,1' }[mood] || 'M-6,-10 q4,-3 8,-1 M10,-11 q4,-2 8,1';
-    const mouth = { smile: 'M1,13 q5,4 10,-1', talk: 'M3,12 q4,-2 8,0 q-4,6 -8,0', laugh: 'M1,11 q5,1 10,0 q-4,9 -10,0', angry: 'M2,15 q5,-3 9,0', sad: 'M3,15 q4,-3 8,0', cry: 'M3,15 q4,-3 8,0', shock: 'M5,13 q3,-3 5,0 q-2,5 -5,0' }[mood] || 'M3,13 q4,1.500 8,0';
-    const feat = q ? line(EYE[lid], 2.3) + (open ? dot(0, -0.8, 2.3) + dot(13.5, -0.8, 2.3) : '') + line(brow, 1.9) + line('M8,0 l2,6 l-3.500,1', 1.6) + line(mouth, 2) + (blush ? dot(-6, 6, 4.5, RED, blush) + dot(15, 6, 3.6, RED, blush) : '') + (mood === 'cry' ? P('M-3,3 q4,6 0,8 q-4,-2 0,-8Z', `fill="${L}" stroke="${K}" stroke-width="1.5"`) : '')
-      : view === 's' ? line(lid === 'down' ? 'M6,-4 q4,3 8,0' : 'M6,-5 q4,-3 8,0', 2.3) + (open ? dot(11, -3.8, 2.2) : '') + line(mood === 'angry' ? 'M5,-13 L14,-9' : mood === 'sad' || mood === 'cry' ? 'M5,-10 L13,-13' : 'M5,-12 q4,-3 9,0', 1.9) + line(mood === 'smile' ? 'M9,13 q4,1 6,-3' : mood === 'talk' ? 'M10,10 l6,-1 M11,14 l5,-1' : 'M10,12 h6', 1.9) + (blush ? dot(6, 6, 4.2, RED, blush) : '') + (mood === 'cry' ? P('M11,1 q4,6 0,8 q-4,-2 0,-8Z', `fill="${L}" stroke="${K}" stroke-width="1.5"`) : '') : '';
-    const h = (HAIR[hair] || HAIR.tied)[view];
-    return `${back}${P(FACE[view], ink(L, 2.6))}${feat}${lip}${h && hair !== 'none' ? P(h, hairC === K ? `fill="${K}"` : ink(hairC, 2.4)) : ''}${view === 's' ? `<ellipse cx="-5" cy="0" rx="3.4" ry="5" ${ink(L, 2)}/>` : ''}${on}`;
-  };
-  const fig = (o = {}) => {
-    const { view = 'q', c = T2, c2 = T4, hem = -150, kind = 'pants', sw = 46, wy = -158, arm = [31, -150, -1], arm2 = [-33, -150, 1], legs = [[-13, -8, 0.2], [15, -8, 0.2]], hip = [0, 0], lean = 0, hd = 0, hs = 1, w = 1, aw = 15, lw = 23, skin2 = '', deco = '', under = '', behind = '', hold = '', hold2 = '', shoe = K, neck = '', front = '', low: over = '', ...f } = o;
-    const [hx, hy] = hip, X = (v) => f1(v * w), hand = (p) => { const [, e, h] = p, d = Math.hypot(h[0] - e[0], h[1] - e[1]) || 1, u = [(h[0] - e[0]) / d, (h[1] - e[1]) / d]; return seg([[h[0] - u[0] * 2, h[1] - u[1] * 2], [h[0] + u[0] * 9, h[1] + u[1] * 9]], 9, L); };
-    const limb = (s, e, it) => { if (!e) return ''; const p = bend(s, e, 53); return hand(p) + seg(p, aw, c) + (it ? G(p[2][0], p[2][1], it) : ''); };
-    const foot = (x, y) => (view === 'b' ? `<ellipse cx="${x}" cy="${y + 4}" rx="10" ry="7" ${ink(shoe, 2)}/>` : P(`M${x - 9},${y - 5} h15 q14,4 15,13 h-30Z`, ink(shoe, 2)));
-    const leg = (x, e) => foot(e[0], e[1]) + seg(bend([hx + X(x), -158 + hy], e, 78), lw, c2);
-    const low = kind === 'pants' ? leg(-10, legs[0]) + leg(10, legs[1])
-      : kind === 'lap' ? foot(hx + 52, -8) + foot(hx + 34, -8) + P(`M${hx - 24},${wy + hy} C${hx - 40},${hy - 150} ${hx - 34},${hy - 122} ${hx - 14},${hy - 118} L${hx + 22},${hy - 112} L${hx + 20},-14 Q${hx + 48},-4 ${hx + 78},-14 C${hx + 84},${hy - 120} ${hx + 82},${hy - 158} ${hx + 56},${hy - 162} L${hx + 22},${wy + hy}Z`, ink(c2)) + line(`M${hx + 38},${hy - 134} L${hx + 40},-20 M${hx + 58},${hy - 140} L${hx + 62},-20 M${hx - 10},${hy - 140} L${hx + 36},${hy - 146}`, 1.8, c2 === K ? L : K, 'opacity=".6"')
-      : foot(-14, -8) + foot(12, -8) + P(`M${X(-19)},${wy} C${X(-24)},${wy * 0.6} ${-sw},-50 ${-sw - 2},-12 Q0,-2 ${sw + 4},-12 C${sw},-50 ${X(26)},${wy * 0.6} ${X(20)},${wy}Z`, ink(c2)) + rep(4, (i) => line(`M${X(-10 + i * 7)},${wy + 14} Q${f1((-0.42 + i * 0.28) * sw)},-80 ${f1((-0.62 + i * 0.42) * sw)},-18`, 1.8, c2 === K ? L : K, 'opacity=".6"'));
-    const torso = P(`M-9,-273 C-18,-268 ${X(-26)},-267 ${X(-29)},-254 C${X(-29)},-225 ${X(-21)},-200 ${X(-25)},${hem} Q0,${hem + 6} ${X(25)},${hem} C${X(21)},-200 ${X(29)},-225 ${X(29)},-254 C${X(26)},-267 18,-268 9,-273Z`, ink(c));
-    const nk = P('M-7,-284 L-8,-268 Q0,-262 8,-268 L7,-284Z', ink(L, 2.2));
-    return `${under}${low}${over}<g transform="translate(${hx},${hy}) rotate(${lean},0,-158)">${behind}${limb([X(-22), -250], arm2, hold2)}${torso}${deco}${nk}${neck}<g transform="translate(0,-297) rotate(${hd}) scale(${f1(hs * 1.1)})">${face({ view, ...f })}</g>${front}${limb([X(22), -250], arm, hold)}</g>`;
-  };
-  // 그림자만 남김
-  const dark = (inner, o = 0.6) => { const id = `g${uid++}`; return `<filter id="${id}"><feColorMatrix values="0 0 0 0 .1 0 0 0 0 .06 0 0 0 0 .04 0 0 0 1 0"/></filter><g filter="url(#${id})" opacity="${o}">${inner}</g>`; };
-  const who = (n, x, y, g, s = 1, d = 1, top = 345) => G(x, y, g, s, d) + (n ? N(n, x, Math.max(70, Math.round(y - top * s))) : '');
-  const SC = (ko, en, sky, light, draw) => ({ ko, en, sky, light, draw });
-  // ── 이 이야기의 것 ──
-  const mask = P('M-16,-9 C-6,-13 14,-13 21,-9 C22,2 14,6 8,2 C4,6 -12,7 -16,-9Z', ink(K, 1.6)) + line('M-6,-2 h7 M10,-2 h6', 3, L);
-  const puffs = (c) => line('M-14,-262 L-18,-212 M14,-262 L18,-212 M0,-266 V-160', 2, c === K ? L : K) + line('M-24,-166 H24', 6, c === K ? T3 : K);
-  const youth = (o = {}) => fig({ hair: 'bob', c: T1, c2: T3, hem: -142, lw: 15, w: 1.02, deco: puffs(T1), neck: line('M-9,-270 Q0,-262 9,-270', 5, T3), ...o });
-  const mail = P('M-15,-8 C-34,10 -32,60 -22,104 C-10,100 -6,60 -10,20Z', ink(K, 1.6)) + line('M-28,28 l14,6 M-28,48 l15,5 M-26,68 l14,4 M-24,86 l11,3', 1.8, L);
-  const juliet = (o = {}) => fig({ hair: 'tied', kind: 'skirt', c: L, c2: L, hem: -212, wy: -216, sw: 62, w: 0.88, aw: 14, back: mail, on: o.view === 'b' ? '' : line(o.view === 's' ? 'M-13,-19 L14,-16' : 'M-14,-14 Q4,-24 21,-13', 2.6, L), deco: line('M-22,-214 H22', 5, RED), neck: line('M-13,-268 Q0,-250 13,-268', 2.4), ...o });
-  const tybalt = (o = {}) => fig({ hair: 'part', c: K, c2: T4, hem: -142, lw: 16, w: 1.08, mood: 'angry', deco: puffs(K), back: '', on: line('M-7,20 Q5,32 14,18', 5) + line('M0,10 q7,-3 13,0', 2.6), ...o });
-  const nurse = (o = {}) => fig({ hair: 'none', kind: 'skirt', c: T3, c2: T4, hem: -190, wy: -196, sw: 62, w: 1.3, aw: 18, back: P('M-22,-6 C-24,-38 32,-40 28,-6 C36,14 30,34 22,38 H-20 C-30,30 -26,8 -22,-6Z', ink(L, 2.6)), low: P('M-20,-186 L-28,-40 Q0,-34 34,-40 L24,-186Z', ink(T1, 2.4)), on: line('M-17,-10 Q4,-30 21,-10', 5, L) + line('M-17,-8 Q4,-26 21,-8', 2), ...o });
-  const prince = (o = {}) => fig({ hair: 'bob', kind: 'skirt', c: T4, c2: T4, hem: -156, sw: 48, w: 1.12, aw: 19, deco: line('M-20,-262 Q0,-196 20,-262', 4, L) + `<circle cx="0" cy="-224" r="7" ${ink(L, 2)}/>`, on: P('M-24,-14 C-30,-34 34,-36 28,-14Z', ink(K)) + line('M-23,-16 H27', 3, L), ...o });
-  const sword = (a, s = 1) => `<g transform="rotate(${a}) scale(${s})">${line('M0,14 V-92', 6)}${line('M0,-12 V-92', 3, L)}${line('M-13,-8 H13', 5)}</g>`;
-  const cypress = (x, y, s, o = 1) => G(x, y, fill('M0,0 C-26,-30 -20,-130 0,-196 C20,-130 26,-30 0,0Z', K, o), s);
-  // 이탈리아 도시: 성가퀴 탑, 기와집, 아치 다리
-  const tower = (x, y, w, h, c, flag) => P(`M${x},${y} V${y - h} h-10 v-34 ${rep(5, (i) => `h${(w + 20) / 9} v${i % 1 ? 0 : 14} h${i < 4 ? (w + 20) / 9 : 0} v-14 `)} v34 h-10 V${y}Z`, ink(c, 3)) + rep(3, (i) => P(`M${x + w / 2 - 9},${y - h + 74 + i * 110} v-30 a9,10 0 0 1 18,0 v30Z`, `fill="${L}"`)) + (flag ? A(P(`M${x + w / 2 - 26},${y - h + 108} h52 v92 l-26,-20 l-26,20Z`, flag === 1 ? `fill="${RED}"` : ink(K, 2)) + (flag === 1 ? line(`M${x + w / 2 - 14},${y - h + 130} h28 M${x + w / 2},${y - h + 118} v44`, 5, L) : line(`M${x + w / 2 - 16},${y - h + 124} l32,34 M${x + w / 2 + 16},${y - h + 124} l-32,34`, 5, T2)), { r: [-1.5, 2], o: [x + w / 2, y - h + 108] }) : '');
-  const block = (x, y, w, h, c, lit = 0) => P(`M${x},${y} v${-h} h${w} v${h}Z`, ink(c, 2.6)) + P(`M${x - 10},${y - h} L${x + w / 2},${y - h - w * 0.26} L${x + w + 10},${y - h}Z`, ink(T4, 2.4)) + rep(Math.floor(w / 34), (i) => P(`M${x + 12 + i * 34},${y - h * 0.44} v-26 a7,8 0 0 1 14,0 v26Z`, `fill="${lit ? L : K}"`));
-  const candle = (x, y, s = 1) => G(x, y, `${line('M0,0 V-26', 8)}${line('M0,-2 V-24', 4, L)}`, s) + A(P(`M${x},${y - 28 * s} q${-8 * s},${-12 * s} 0,${-24 * s} q${8 * s},${12 * s} 0,${24 * s}Z`, `fill="${RED}"`), { r: [-5, 6], o: [x, y - 28 * s] });
-  const lights = (x, y, s = 1) => glow(x, y + 20, 260 * s, 1) + line(`M${x},-20 V${y}`, 4) + line(`M${x - 120 * s},${y} Q${x},${y + 54 * s} ${x + 120 * s},${y} M${x - 60 * s},${y + 18 * s} V${y - 4} M${x + 60 * s},${y + 18 * s} V${y - 4}`, 7) + rep(5, (i) => candle(x + (i - 2) * 58 * s, y + (i % 4 ? 8 : -2) * s, s));
-  const arches = (y, n = 5) => rep(n, (i) => { const w = 1240 / n, x = -20 + i * w; return P(`M${x},${y} V210 a${w / 2 - 16},150 0 0 1 ${w - 32},0 V${y}`, ink(T1, 3)) + line(`M${x + w - 16},${y} V190`, 24, T3); });
-  const couple = (x, y, s) => dark(G(x - 26 * s, y, juliet({ back: '', arm: [44, -262, 1] }), s) + G(x + 44 * s, y, youth({ arm: [40, -266, 1] }), s, -1), 0.42);
-  const leaf = (x0, x1, y0, y1, n, s, c = K, r = 11) => rep(n, (i) => { const x = f1(x0 + rnd(i, s) * (x1 - x0)), y = f1(y0 + rnd(i, s + 1) * (y1 - y0)); return `<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${f1(r * 0.5)}" fill="${c}" transform="rotate(${f1(rnd(i, s + 2) * 180)},${x},${y})"/>`; });
-  const moon = (x, y, r) => glow(x, y, r * 7, 0.5) + `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" stroke="${T3}" stroke-width="5"/>`;
-  // 돌난간 발코니와 등불 켜진 문
-  const balcony = (x, y, s, inner = '') => G(x, y, P('M-50,0 V-190 a60,64 0 0 1 120,0 V0Z', ink(L, 4)) + glow(10, -120, 130, 1) + inner + P('M-150,-92 H150 V-78 H-150Z', ink(L, 3)) + rep(9, (i) => P(`M${-138 + i * 33},-78 q-10,30 0,44 q-6,14 -4,34 h18 q2,-20 -4,-34 q10,-14 0,-44Z`, ink(L, 2.4))) + P('M-164,0 H164 V22 H-164Z M-130,22 q10,50 50,56 v-56Z M130,22 q-10,50 -50,56 v-56Z', ink(L, 3)), s);
-  const stars = rep(22, (i) => dot(f1(rnd(i, 41) * 1200), f1(20 + rnd(i, 42) * 240), 2.6 + (i % 3), '#fff'));
+  const S = shake(k), { K, L, RED, A, G, N, SC, TAN, MID, PALE, HT, line, box, cap, rect, dot, oval, list, dim, bust, cam, aura, shade, gloom, sil, alt, man, lady, friar, nurse, plain, archR, blocksS, crenel, towerS, banner, balustr, torch, torchH, candel, chandel, hallR, piazza, townI, cyp, stairsS, crypt, tomb, bedC, vine, bud, rose, sword, swordH, dagger, daggerG, letter, vial, vialG, purse, lie, vign, heads, casa, campan, moonT } = S;
+  const one = (n, sky, light, f) => SC([n], [n], sky, light, f);
+  // ── 인물(1~3화 모두 같은 코드) ──
+  const RH = line('M-19,-27 q-9,24 -4,46 M-9,-34 q-12,14 -10,28 M14,-34 q8,8 9,18', 2.2, PALE);
+  const ro = man('로미오', { c: PALE, puff: L, cloak: TAN, c2: MID, hair: 'bob', hc: MID, collar: 'flat', bw: 23, w: 21, ch: 26, jaw: 0.3, belt: K, hat: RH });
+  const ju = lady('줄리엣', { c: L, puff: PALE, sash: RED, hair: 'long', leg: 58, tor: 84, bw: 19, w: 21, ch: 24, hat: HT.pearl(), flare: 32 });
+  const ty = man('티볼트', { c: K, puff: RED, c2: K, hair: 'part', beard: 'jebi goat', jaw: 0.7, w: 20, ch: 30, thin: 1, brow: 'mad', collar: 'high', belt: TAN, sword: 1, foot: MID, hat: HT.beret(K, 0) });
+  const me = man('머큐쇼', { c: TAN, puff: MID, c2: PALE, hair: 'shag', nose: 'big', w: 21, ch: 28, collar: 'ruff', leg: 72, foot: MID, hat: HT.beret(MID, L) });
+  const pr = man('영주', { fit: 'robe', c: MID, fur: L, collar: 'chain', beard: 'full', hair: 'crop', w: 23, jaw: 0.8, leg: 73, tor: 100, bw: 28, hat: HT.coronet() });
+  const la = friar('로런스', { c: TAN, hc: L, beard: 'long', bc: L, old: 1, w: 23, ch: 25 });
+  const nu = nurse('유모', { flush: 0.4 });
+  const ca = man('캐풀렛', { fit: 'robe', c: K, fur: PALE, collar: 'flat', hair: 'bald', hc: L, beard: 'tash goat', bc: L, old: 1, fat: 0.8, w: 26, ch: 25, jaw: 0.9, bw: 29, leg: 62, hat: HT.beret(MID, 0) });
+  const mo = man('', { fit: 'robe', c: PALE, lap: L, collar: 'high', hair: 'part', hc: L, beard: 'goat', bc: L, old: 1, thin: 1, w: 20, ch: 30, belt: MID });
+  const pa = man('', { c: L, puff: PALE, c2: PALE, hair: 'part', hc: TAN, collar: 'ruff', cloak: MID, foot: TAN });
+  const guard = man('', { fit: 'armor', c: TAN, c2: MID, hat: HT.helm('', PALE) });
+  // 싸우는 하인: 한 색 그림자
+  const fig = (c, x, y, s, o, f = 1) => sil(c, (c === K ? ty : me)(x, y, s, { cloak: 0, ...o }, f));
+  const tree = (x, y, s = 1) => G(x, y, `${line('M0,0 C-10,-60 16,-110 -4,-190 M2,-96 L58,-160 M-2,-130 L-60,-186', 17)}${S.fluff([[-70, -206, 50], [-14, -256, 58], [54, -240, 54], [96, -190, 44], [10, -200, 44]], MID)}${[[-80, -200], [-40, -240], [0, -276], [30, -214], [70, -250], [100, -186], [-20, -196]].map(([a, b]) => dot(a, b, 8, L, 2.6)).join('')}`, s);
+  const moonN = (x, y) => moonT(x, y, 44);
+  const wallO = (y = 420, h = 170) => `${rect(-40, y, 1280, h, TAN, 5)}${rect(-40, y - 16, 1280, 20, PALE, 5)}${line(list(3, (j) => `M-40,${y + 44 + j * 44} H1240 ${list(9, (i) => `M${i * 150 + (j % 2) * 70},${y + (j ? j * 44 : 4)} v44 `)}`), 2.6, MID)}`;
   return [
-    // 강을 사이에 두고 마주 선 두 집안의 탑
-    SC([0], [0], 'dawn', [0.5, 0.3], () => `${glow(600, 230, 480, 1)}${ridge(280, 70, 2, 0.3)}${ridge(350, 40, 5, 0.3)}${cloud(380, 110, 420)}${rep(7, (i) => cypress(430 + i * 56, 380 - (i % 2) * 8, 0.36, 0.55))}
-${rep(6, (i) => block(300 + i * 104, 432, 86, 62 + (i % 3) * 22, i % 2 ? T1 : T2))}${tower(560, 430, 44, 210, T2)}
-${block(-30, 540, 130, 210, T2)}${block(210, 540, 120, 150, T1)}${tower(90, 560, 118, 420, T3, 1)}${block(1090, 540, 140, 200, T2)}${block(870, 540, 120, 156, T1)}${tower(986, 560, 118, 420, T4, 2)}
-${fill('M-40,540 H1240 V715 H-40Z', T3)}${P('M250,530 Q600,430 950,530 V566 H880 a60,60 0 0 0 -120,0 H680 a80,70 0 0 0 -160,0 H440 a60,60 0 0 0 -120,0 H250Z', ink(T1, 3.4))}${slow(line('M60,600 h160 M330,620 h200 M640,604 h140 M880,624 h180 M480,650 h120 M150,654 h110 M980,592 h120', 4, L), 26)}`),
-    // 싸움판이 된 거리, 계단 위에서 손을 든 영주
-    SC([1], [1], 'day', [0.5, 0.35], () => `${glow(600, 260, 520, 1)}${block(-60, 480, 210, 330, T2)}${block(160, 480, 150, 260, T1)}${block(1050, 480, 210, 330, T3)}${block(880, 480, 150, 260, T2)}${land(476, T2, 0, 0)}
-${P('M400,500 H800 V476 H400Z M360,528 H840 V500 H360Z M320,560 H880 V528 H320Z', ink(T1, 3))}${who('영주', 600, 480, prince({ arm: [62, -318, 1], arm2: [-62, -318, -1], mood: 'talk' }), 1.12)}
-${[[70, 636, 1.2, 1], [220, 616, 1.1, 0], [1130, 636, 1.2, 1], [980, 616, 1.1, 0]].map(([x, y, s, b], i) => dark(G(x, y, youth({ view: 's', legs: [[-36, -8, 0.5], [40, -8, 0.5]], lean: i % 2 ? 4 : 10, arm: b ? [76, -276, 1] : [84, -214, 1], hold: sword(b ? 42 : 74, 1.3), hair: i % 2 ? 'short' : 'bob' }), s, i < 2 ? 1 : -1), 0.86)).join('')}
-${G(470, 610, sword(82, 1.1))}${G(740, 618, sword(-76, 1.1))}`),
-    // 소동을 피해 홀로 한숨짓는 로미오
-    SC([4], [4], 'dawn', [0.35, 0.3], () => `${glow(420, 250, 500, 1)}${ridge(340, 60, 4, 0.3)}${rep(5, (i) => cypress(620 + i * 40, 430, 0.4 - i * 0.03, 0.4))}${G(820, 430, tower(0, 0, 60, 190, T2), 0.6)}${G(880, 430, block(0, 0, 90, 70, T2), 0.7)}${land(440, T1, 10, 3)}${land(570, T3, 8, 1)}
-${line('M950,600 C930,460 970,320 940,200 C920,120 860,60 800,20 M944,300 C1000,220 1080,190 1180,150 M940,210 C980,130 1000,70 990,-20', 38)}${slow(leaf(660, 1240, -20, 190, 90, 3, K, 17) + leaf(700, 1240, 0, 200, 40, 7, T3, 15), 6, 4)}
-${P('M660,612 C664,556 700,520 760,516 C830,510 880,540 890,612Z', ink(T3))}${line('M690,580 q30,-30 60,-34 M800,540 q40,10 56,40', 3, T4)}
-${G(800, 606, youth({ hip: [0, 96], legs: [[58, -8, -1], [92, -8, -1]], arm: [40, -206, 1], arm2: [48, -176, 1], mood: 'down', hd: 12, lean: 8 }), 1.4)}${A(leaf(420, 760, 300, 560, 7, 12, T4, 11), { t: [[0, 0], [-14, 16]] })}${P('M886,606 q30,-40 90,-30 q50,6 60,34Z', ink(T4))}`),
-    // 촛불 켜진 연회장, 가면 너머로 한 소녀를 봄
-    SC([5], [5], 'late', [0.62, 0.35], () => `${fade('M-40,-40 H1240 V560 H-40Z', 0.4, 0.2)}${arches(530)}${lights(330, 120, 0.8)}${lights(820, 100, 1.1)}${land(530, T2, 0, 0)}${glow(820, 420, 330, 1)}
-${couple(470, 548, 0.8)}${couple(1100, 556, 0.86)}${couple(1000, 540, 0.62)}
-${G(820, 590, juliet({ mood: 'smile' }), 1.18)}${shade(820, 588, 40, 40, 0.2)}
-${who('로미오', 220, 1030, youth({ view: 's', on: P('M4,-12 L19,-11 L18,1 C12,4 6,2 3,-3Z', ink(K, 1.4)) + line('M9,-4 h6', 2.6, L) + line('M4,-8 L-16,-10', 2.4, L), arm: null, arm2: null, mood: 'calm' }), 2.5)}`),
-    // 기둥 그늘에서 이를 가는 티볼트, 말리는 캐풀렛
-    SC([8], [8], 'late', [0.25, 0.35], () => `${fade('M-40,-40 H1240 V715 H-40Z', 0.24, 0.44)}${lights(250, 120, 0.8)}${glow(230, 400, 330, 1)}${line('M-40,520 H700', 3, T3)}${couple(110, 530, 0.62)}${G(320, 536, youth({ view: 's', on: line('M4,-6 H18', 8) }), 0.66)}
-${P('M560,-40 H700 V715 H560Z', ink(K))}${line('M600,-40 V715 M640,-40 V715 M672,-40 V715', 3, T3)}
-${G(1060, 960, fig({ view: 'q', hair: 'part', hairC: L, c: T2, c2: T2, w: 1.15, hem: -140, mood: 'sad', on: P('M-8,18 C-8,46 18,46 16,16 Q6,24 -8,18Z', ink(L, 2.4)), arm: [70, -236, 1], arm2: null, deco: line('M-18,-262 Q0,-200 18,-262', 4) }), 1.86, -1)}
-${who('티볼트', 850, 1010, tybalt({ arm: [36, -190, -1], arm2: [-44, -170, 1], hd: 4 }), 2.15, -1)}${line('M1010,528 L942,500', 0)}`),
-    // 맞닿은 두 손
-    SC([12], [12], 'late', [0.5, 0.45], () => `${fade('M-40,-40 H1240 V715 H-40Z', 0.2, 0.4)}${glow(600, 370, 470, 1)}${rep(4, (i) => glow([90, 210, 990, 1110][i], [130, 90, 90, 130][i], 110, 0.9) + line(`M${[90, 210, 990, 1110][i] - 20},${[172, 132, 132, 172][i]} h40 m-20,0 v26`, 7) + candle([90, 210, 990, 1110][i], [170, 130, 130, 170][i], 1.1))}
-${G(190, 1130, youth({ view: 's', on: P('M4,-12 L19,-11 L18,1 C12,4 6,2 3,-3Z', ink(K, 1.4)) + line('M9,-4 h6', 2.6, L) + line('M4,-8 L-16,-10', 2.4, L), arm: null, arm2: null, mood: 'smile' }), 2.75)}${G(1010, 1120, juliet({ view: 's', arm: null, arm2: null, mood: 'smile', blush: 0.4 }), 2.7, -1)}
-${line('M250,470 L400,600 L560,470', 58)}${line('M250,470 L400,600 L560,470', 48, T1)}${line('M950,470 L800,600 L640,470', 54)}${line('M950,470 L800,600 L640,470', 44, L)}
-${[1, -1].map((d) => G(600, 400, P('M0,-108 C-13,-108 -15,-60 -15,-40 L-22,-92 C-32,-94 -36,-60 -32,-20 L-44,-50 C-56,-48 -54,-10 -46,14 C-44,44 -58,64 -66,78 L-26,110 C-10,84 0,60 0,30Z', ink(L, 4.5)) + line('M-15,-40 L-12,0 M-32,-20 L-26,10', 3), 1, d)).join('')}${line('M600,292 V430', 4.5)}`),
-    // 이름을 알게 된 줄리엣, 문으로 나가는 뒷모습
-    SC([13], [13], 'late', [0.3, 0.4], () => `${fade('M-40,-40 H1240 V715 H-40Z', 0.34, 0.3)}${P('M90,540 V230 a120,130 0 0 1 240,0 V540Z', ink(L, 5))}${glow(210, 330, 300, 1)}${rep(6, (i) => dot(130 + rnd(i, 3) * 160, 130 + rnd(i, 4) * 140, 3, T3))}${land(538, T2, 0, 0)}${fade('M90,540 H330 L560,715 H-40Z', 0.9, 0.1, '#ffffff')}
-${G(210, 566, youth({ view: 'b' }), 0.66)}${shade(210, 564, 60, 16, 0.3)}${lights(760, 90, 0.7)}
-${who('유모', 700, 940, nurse({ arm: [52, -238, 1], mood: 'talk' }), 1.85)}${who('줄리엣', 980, 960, juliet({ arm: [18, -238, 1], mood: 'sad', hd: 4 }), 2.05, -1)}`),
-    // 과수원 담을 넘은 로미오 / 발코니에 나타난 줄리엣
-    SC([16, 17], [16, 17], 'night', [0.34, 0.25], () => `${stars}${moon(330, 130, 44)}${ridge(380, 40, 3, 0.4)}${P('M-40,470 H640 V396 H-40Z', ink(T3))}${line('M-40,396 H640', 10, T2)}${rep(3, (r) => line(rep(9, (i) => `M${-20 + i * 74 + (r % 2) * 36},${408 + r * 22} v18 `) + `M-40,${426 + r * 22} H640`, 2, T4))}${land(470, T4, 6, 2)}${land(600, K, 6, 3)}
-${P('M640,-40 H1240 V610 H640Z', ink(T3))}${rep(6, (r) => line(`M650,${50 + r * 96} h70 M770,${98 + r * 90} h60 M1130,${60 + r * 94} h80`, 2.4, T4))}
-${balcony(930, 372, 1.18, when(1, G(6, 6, juliet({ arm: [24, -236, 1], arm2: [-34, -150, 1], mood: 'sad', hd: -6 }), 0.76, -1)))}${when(1, N('줄리엣', 935, 74))}
-${slow(line('M700,610 C690,520 720,470 704,400 C700,350 730,300 716,240', 7) + leaf(672, 750, 230, 600, 46, 9, K, 13) + rep(6, (i) => dot(690 + rnd(i, 1) * 50, 270 + i * 52, 8, RED)), 3, 2)}
-${line('M90,610 C100,520 70,450 100,370 M96,440 C140,400 170,390 200,340 M94,410 C60,370 30,350 -10,340', 20)}${slow(leaf(-40, 260, 210, 400, 70, 5, K, 16), 5, 3)}
-${who('로미오', 430, 616, youth({ view: 's', arm: [50, -262, 1], arm2: [-28, -152, 1], hd: -16, mood: 'smile' }), 1.12)}${shade(430, 612, 150, 26, 0.5)}`),
-    // 발코니에서 내민 손, 방 안에서 부르는 그림자
-    SC([23], [23], 'night', [0.3, 0.3], () => `${stars}${moon(200, 130, 50)}${P('M560,-40 H1240 V715 H560Z', ink(T3))}${P('M900,470 V170 a120,130 0 0 1 240,0 V470Z', ink(L, 5))}${glow(1020, 280, 240, 1)}${dark(G(1050, 520, nurse({ arm: [20, -300, 1], hold: '' }), 0.9, -1), 0.45)}
-${who('줄리엣', 760, 830, juliet({ arm: null, arm2: [-34, -170, 1], lean: 14, mood: 'smile', hd: 8 }), 1.9, -1)}
-${P('M500,450 H1240 V476 H500Z', ink(L, 4))}${rep(12, (i) => P(`M${520 + i * 62},476 q-18,50 0,76 q-10,22 -8,56 h36 q2,-34 -8,-56 q18,-26 0,-76Z`, ink(L, 3)))}${P('M480,606 H1240 V715 H480Z', ink(T1, 4))}
-${line('M700,372 L620,470 L500,512', 38)}${line('M700,372 L620,470 L500,512', 30, L)}${P('M506,494 L470,504 L436,528 L444,536 L470,526 L450,552 L460,558 L490,536 L516,532Z', ink(L, 3.6))}
-${slow(leaf(470, 580, 440, 700, 34, 6, K, 14) + rep(5, (i) => dot(490 + rnd(i, 8) * 70, 480 + i * 44, 10, RED)), 3, 2)}
-${G(210, 1150, youth({ view: 's', hd: -22, mood: 'smile', arm: null, arm2: null }), 2.1)}${line('M262,640 L320,640 L404,572', 42)}${line('M262,640 L320,640 L404,572', 33, T1)}${P('M388,562 L404,540 L424,532 L426,542 L416,550 L444,546 L446,556 L424,566 L410,592Z', ink(L, 3.6))}`),
-    // 동틀 무렵 신부를 찾아가는 길, 골목의 칼끝
-    SC([26], [26], 'dawn', [0.66, 0.42], () => `${glow(790, 330, 470, 1)}${ridge(380, 50, 6, 0.36)}${G(892, 440, P('M-60,0 V-110 L0,-150 L60,-110 V0Z', ink(T2)) + tower(56, 0, 34, 190, T2) + `<circle cx="0" cy="-92" r="13" ${ink(L, 3)}/>` + P('M-14,0 V-40 a14,16 0 0 1 28,0 V0Z', `fill="${K}"`) + line('M73,-228 v-34 M62,-250 h22', 5))}${cypress(690, 446, 0.6)}${cypress(620, 446, 0.45)}
-${land(440, T2, 6, 2)}${fill('M500,715 C600,620 760,560 780,442 L812,442 C840,560 900,620 960,715Z', T1)}${who('로미오', 740, 588, youth({ view: 'b', arm: [40, -156, -1], arm2: [-42, -156, 1] }), 0.92)}${shade(740, 586, -90, 22, 0.35)}
-${P('M-40,-40 H330 V715 H-40Z', ink(K))}${P('M1010,-40 H1240 V715 H1010Z', ink(K))}${line('M330,-40 V715 M1010,-40 V715', 3, T3)}${rep(3, (i) => P(`M${70 + i * 84},220 v-60 a20,22 0 0 1 40,0 v60Z`, `fill="${T4}"`))}
-${dark(G(230, 676, youth({ view: 's', arm: [60, -210, 1], hair: 'short' }), 1.3), 1)}${A(line('M308,404 L396,306', 8) + line('M308,404 L396,306', 4.5, L), { r: [-1.5, 2], o: [308, 404] })}${A(line('M1022,430 L936,346', 8) + line('M1022,430 L936,346', 4.5, L), { r: [1.5, -2], o: [1022, 430] })}${glow(396, 306, 40, 1)}${glow(936, 346, 40, 1)}`),
+    // 1 마주 선 두 집안의 탑
+    one(0, 'day', [0.5, 0.35], () => `${dim(S.ridge(300, MID, 0.5), 0.8)}${townI(440, { o: 0.75, bell: 640 })}${towerS(170, 520, 130, 330, { c: TAN, sw: 1, flag: RED, win: 3, g: dot(0, 0, 9, L) })}${`<g transform="translate(2060,0) scale(-1,1)">${towerS(1030, 520, 130, 330, { c: MID, sw: 1, flag: K, win: 3, g: dot(0, 0, 9, L) })}</g>`}${box('M-40,500 H1240 V900 H-40Z', PALE, 5)}${S.waterV(560, { c: TAN, n: 24 })}${box('M240,560 C400,470 800,470 960,560 L960,600 H880 C860,540 760,540 740,600 H680 C660,532 540,532 520,600 H460 C440,540 340,540 320,600 H240Z', L, 6)}${line('M250,566 C400,488 800,488 950,566', 3.4, MID)}`),
+    // 2 거리의 싸움판
+    one(1, 'dawn', [0.5, 0.4], () => `${townI(400, { o: 0.45, bell: 0 })}${piazza(420, PALE)}${rect(-40, 60, 170, 480, TAN, 5)}${rect(1070, 60, 170, 480, TAN, 5)}${archR(45, 540, 90, 200, MID)}${archR(1155, 540, 90, 200, MID)}${fig(MID, 300, 610, 1.25, { view: 'side', pose: 'run', arm: [74, -20], hold: swordH(58) })}${fig(K, 520, 620, 1.35, { view: 'side', arm: [66, 0], hold: swordH(48), hat: '' }, -1)}${fig(K, 760, 640, 1.45, { view: 'side', lean: 8, arm: [76, -30], hold: swordH(62), hat: '' })}${fig(MID, 1010, 620, 1.35, { view: 'side', arm: [74, 4], hold: swordH(40) }, -1)}${G(620, 640, box('M-50,-34 L46,-44 L34,4 H-38Z', TAN, 5) + line('M-46,-20 L42,-28', 3))}${[[690, 650], [726, 636], [664, 668], [560, 664]].map(([a, b]) => dot(a, b, 11, PALE, 4)).join('')}`),
+    // 3 계단 위의 영주
+    one(2, 'day', [0.5, 0.3], () => `${townI(430, { o: 0.4, bell: 0 })}${piazza(470)}${rect(380, -30, 440, 520, PALE, 6)}${archR(600, 480, 250, 420, TAN, 7)}${stairsS(600, 590, 4, 640, 28)}${pr(600, 480, 1.35, { n: 1, view: 'front', mood: 'shout', brow: 'sad', mouth: 'open', arm: [58, -34], arm2: [-60, -30] })}${[[60, 1.7, MID], [190, 1.5, MID], [1010, 1.5, K], [1140, 1.7, K]].map(([x, s, c]) => sil(c, (c === K ? ty : me)(x, 800, s, { view: 'back', cloak: 0, sword: 0 }))).join('')}${sword(400, 664, 0.9, 74)}${sword(720, 672, 0.9, -80)}${sword(560, 656, 0.8, 100)}`),
+    // 4 홀로 한숨짓는 로미오
+    one(4, 'dawn', [0.3, 0.35], () => `${dim(S.ridge(360, TAN, 0.7, 60), 0.8)}${dim(towerS(200, 470, 34, 120, { win: 0, sw: 1 }) + towerS(330, 470, 34, 130, { win: 0, sw: 1, c: MID }) + casa(230, 470, 80, 60), 0.6)}${box('M-40,470 C300,440 800,520 1240,470 V900 H-40Z', PALE, 5)}${list(5, (i) => tree(640 + i * 150, 520 + (i % 2) * 50, 0.9 + (i % 2) * 0.5))}${box('M420,560 q50,-26 110,0 l-6,60 h-98Z', TAN, 5)}${ro(470, 640, 1.2, { pose: 'stool', hip: [-8, -76], view: 'q', mood: 'sad', eyes: 'low', hd: 10, arm: [30, 0], arm2: [36, 50], cloakL: 80 }, -1)}${list(7, (i) => G(380 - i * 44, 480 + ((i * 53) % 130), oval(0, 0, 8, 4, L, 2.4), 1, 1, i * 40))}`),
+    // 5 가면을 쓰고 몰래 가는 밤길
+    one(5, 'night', [0.7, 0.4], () => `${townI(480, { o: 0.5, bell: 0, lit: 1 })}${piazza(500, TAN)}${gloom(0.12)}${rect(800, 40, 440, 500, MID, 6)}${archR(1010, 540, 220, 400, L, 9)}${aura(1010, 380, 300, 0.8)}${torch(850, 260)}${torch(1170, 260)}${banner(800, 170, 0.9, RED, dot(0, 0, 8, L), -1)}${me(230, 640, 1.35, { pose: 'walk', mood: 'laugh', arm: [54, -30], hold: torchH, hat: HT.beret(MID, L) + HT.mask() })}${ro(440, 640, 1.35, { pose: 'walk', mood: 'calm', hat: RH + HT.mask() })}${man('', { c: MID, puff: TAN, c2: TAN, hat: HT.beret(TAN, 0) + HT.mask(), cloak: K })(620, 640, 1.3, { pose: 'walk', mood: 'smile' })}`),
+    // 6 촛불 아래의 줄리엣
+    one(6, 'dusk', [0.62, 0.35], () => `${hallR({ n: 4, c: TAN, out: PALE })}${aura(760, 300, 360, 0.95)}${chandel(760, 96, 1.1, 8)}${dim(sil(MID, [[470, 0], [560, 1], [990, 0], [1080, 1]].map(([x, i]) => (i ? ju : pa)(x, 590, 1.05, { cloak: 0, arm: [34, i ? 20 : 30] }, i ? -1 : 1)).join('')), 0.8)}${ju(760, 630, 1.4, { mood: 'faint', arm: [40, 30], arm2: [-26, 60] }, -1)}${bust(ro, 230, 480, 3.3, { n: 1, view: 'side', mood: 'wow', eyes: 'dot', mouth: 'open', hat: RH + HT.mask(), arm: [22, 40] })}`),
+    // 7 기둥 뒤의 티볼트와 그를 꾸짖는 캐풀렛
+    one(8, 'late', [0.25, 0.4], () => `${hallR({ n: 3, c: MID, out: TAN })}${aura(190, 340, 250, 0.9)}${G(190, 590, sil(MID, ro(0, 0, 0.9, { hat: RH + HT.mask(), cloak: 0 })))}${sil(MID, ju(270, 590, 0.9, {}, -1))}${candel(1120, 640, 1.1)}${rect(380, -20, 96, 760, PALE, 7)}${line('M404,-20 V740 M428,-20 V740 M452,-20 V740', 3, MID)}${ty(630, 650, 1.6, { n: 1, view: 'q', mood: 'shout', look: [-1, 0], arm: [60, 40], arm2: [14, 60], hd: 4 }, -1)}${ca(930, 650, 1.6, { mood: 'angry', mouth: 'open', arm: [70, -26], arm2: [20, 60] }, -1)}`),
+    // 8 맞댄 손
+    one(12, 'dusk', [0.5, 0.4], () => `${plain('M-40,-20 H1240 V740 H-40Z', TAN, 0.55)}${dim(archR(600, 760, 700, 720, PALE, 7), 0.9)}${aura(600, 320, 330, 0.98)}${candel(110, 700, 1.7)}${candel(1090, 700, 1.7)}${bust(ro, 340, 420, 3, { view: 'side', mood: 'faint', hat: RH + HT.mask(), arm: [82, 6], eb: -1, cloak: 0 })}${bust(ju, 860, 440, 3, { view: 'side', mood: 'faint', look: [0, 0.4], arm: [84, 0], eb: -1 }, -1)}`),
+    // 9 이름을 알려 주는 유모
+    one(13, 'late', [0.3, 0.4], () => `${hallR({ n: 4, c: MID, out: K })}${archR(255, 560, 250, 440, L, 8)}${aura(255, 380, 260, 0.7)}${ro(255, 562, 0.62, { view: 'back' })}${[[560, 640], [980, 660]].map(([x, y]) => G(x, y, oval(0, 0, 22, 6, L, 3))).join('')}${nu(620, 650, 1.55, { n: 1, mood: 'worry', mouth: 'open', arm: [50, 10], arm2: [40, 40] })}${ju(880, 650, 1.55, { n: 1, mood: 'sad', eyes: 'low', arm: [16, 16], arm2: [22, 24] }, -1)}`),
+    // 10 과수원 담을 넘는 로미오
+    one(16, 'night', [0.75, 0.25], () => `${S.stars(22, 260)}${moonN(960, 150)}${cyp(720, 440, 1)}${cyp(800, 440, 0.8)}${dim(rect(980, 190, 260, 250, PALE, 5) + archR(1060, 330, 50, 90, K, 4) + archR(1160, 330, 50, 90, K, 4), 0.8)}${wallO(420, 180)}${ro(480, 520, 1.35, { view: 'side', hip: [0, -110], lean: 26, feet: [[-52, 14, 30], [62, -86, 0]], arm: [48, 32], arm2: [60, 40], mood: 'calm', cloakL: 120 })}${vine(130, 600, 300, 40)}${box('M-40,596 C300,580 800,610 1240,590 V900 H-40Z', K, 5)}`),
+    // 11 발코니의 줄리엣
+    one(17, 'night', [0.68, 0.35], () => `${S.stars(18, 240)}${moonN(180, 130)}${rect(520, -20, 720, 640, TAN, 6)}${line(list(8, (j) => `M524,${50 + j * 74} H1240 `), 2.6, MID)}${S.balcony(850, 330, 1, ju(0, 0, 1.12, { n: 0, view: 'q', mood: 'sad', mouth: 'open', look: [-1, -1], hd: -8, arm: [20, 4], arm2: [50, 40] }, -1), { w: 170 })}${N('줄리엣', 850, 66)}${vine(560, 600, 400, 40)}${tree(170, 612, 1.3)}${box('M-40,600 C300,584 800,612 1240,596 V900 H-40Z', K, 5)}${dim(ro(420, 646, 1.2, { view: 'side', mood: 'wow', eyes: 'dot', mouth: 'flat', hd: -18, arm: [22, 20] }), 0.9)}`),
+    // 12 올려다보고 내려다보는 두 얼굴
+    one(20, 'night', [0.5, 0.4], () => `${moonN(120, 110)}${S.stars(12, 200)}${box('M1240,-20 H640 L520,740 H1240Z', TAN, 6)}${vine(590, 720, 700, 44, 12)}${bust(ju, 930, 300, 2.7, { n: 1, view: 'side', mood: 'wow', eyes: 'dot', brow: 'up', mouth: 'open', hd: 20, look: [0, 1], arm: [44, 60], arm2: [30, 66] }, -1)}${balustr(720, 1240, 560, 2.2, L)}${bust(ro, 270, 540, 2.7, { n: 1, view: 'side', mood: 'faint', mouth: 'open', hd: -22, look: [0, -1], arm: [56, 10] })}`),
+    // 13 닿을 듯한 손
+    one(23, 'night', [0.72, 0.3], () => `${moonN(150, 140)}${S.stars(14, 220)}${rect(560, -20, 680, 760, TAN, 6)}${archR(960, 400, 230, 380, L, 8)}${aura(960, 220, 220, 0.7)}${dim(sil(MID, G(1000, 400, nu(0, 0, 0.8, {}, -1))), 0.8)}${balustr(620, 1240, 420, 1.5, L)}${ju(740, 500, 1.5, { n: 1, view: 'side', lean: 34, hip: [0, -140], mood: 'faint', mouth: 'open', hd: 6, arm: [70, 72], arm2: [46, 60] }, -1)}${rect(560, 404, 700, 26, L, 5)}${rect(560, 430, 700, 330, TAN, 5)}${vine(610, 740, 320, 34)}${ro(380, 690, 1.45, { n: 1, view: 'side', mood: 'faint', mouth: 'open', hd: -16, arm: [66, -64], arm2: [20, 60], feet: [[-14, 0], [16, 0]] })}`),
+    // 14 새벽의 성당 길, 그림자 속의 칼끝
+    one(26, 'dawn', [0.6, 0.35], () => `${aura(700, 330, 420, 0.95)}${dim(S.ridge(370, TAN, 0.7), 0.8)}${casa(800, 440, 150, 130, L, TAN)}${campan(990, 440, 230, L)}${[500, 560, 1090].map((x, i) => cyp(x, 446, 0.5 + (i % 2) * 0.14)).join('')}${box('M-40,440 H1240 V900 H-40Z', PALE, 5)}${box('M840,442 C780,500 560,540 420,740 H800 C840,600 880,520 890,442Z', L, 4)}${ro(660, 600, 1.05, { n: 1, view: 'side', pose: 'run', mood: 'smile', mouth: 'open' })}${rect(-40, -20, 250, 780, K, 5)}${dim(sil(MID, bust(ty, 150, 420, 2.2, { view: 'side', arm: [70, 50], hold: swordH(60) })), 1)}${rect(1130, -20, 120, 780, K, 5)}`),
   ];
 };
