@@ -290,7 +290,7 @@ export default {
       ['해설', 'As word spread, children crowded in. Soon the church was far too small.'],
       ['해설', 'Yeongsin decided to build a real school house and went around collecting donations.'],
       ['해설', 'She even visited the richest house in the village, but she was only insulted and turned away.'],
-      ['해설', 'Soon she was called to the police post. Every village had one for the Japanese police.'],
+      ['해설', 'Soon she was called to the police post. Nearly every township had one, run by the Japanese police.'],
       ['주임', 'I hear you are collecting money without permission. Stop it at once.'],
       ['영신', 'It is to build a house for the children to learn. I never forced anyone to give.'],
       ['주임', 'And don’t gather so many children in your class. Take only the number we allow.'],

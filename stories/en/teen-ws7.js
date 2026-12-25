@@ -426,7 +426,7 @@ export default {
       ['해설', 'The rope was tied to a beam above his head. He looked down at the water flowing under the bridge.'],
       ['해설', 'Union soldiers stood at both ends of the bridge with their rifles. The execution went on quietly, like a military ceremony.'],
       ['해설', 'His name was Peyton Farquhar. He was a rich Southern planter who owned slaves and believed deeply in the Southern cause.'],
-      ['해설', 'That cause treated people as property, and it can never be accepted today. The story follows his last moments.'],
+      ['해설', 'That cause treated people as property, and it can never be accepted today. The story follows him on that day at the bridge.'],
       ['해설', 'A few weeks earlier, a soldier in a gray uniform stopped his horse at Farquhar’s house. His wife brought him water.'],
       ['정찰병', 'The Yankees have repaired Owl Creek Bridge. Any civilian who touches the bridge will be hanged.'],
       ['파쿼', 'If there is dry wood piled at the end of the bridge, a single fire would burn it quickly.'],
