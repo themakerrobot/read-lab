@@ -222,4 +222,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'dcp-01', 'dcp-02', 'dcp-03', 'dcp-04', 'dcp-05', 'dcp-06', 'dcp-07', 'dcp-08', 'dcp-09', 'dcp-10',
   'opf-01', 'opf-02', 'opf-03', 'opf-04', 'opf-05', 'dmn-01', 'dmn-02', 'dmn-03', 'dmn-04', 'dmn-05',
   'whl-01', 'whl-02', 'whl-03', 'whl-04', 'whl-05',
+  'sj1-boyi', 'sj1-guanzhong', 'sj1-sunbin', 'sj1-wuzixu', 'sj1-shangyang', 'sj1-suqin', 'sj1-zhangyi', 'sj1-mengchang',
 ]);
