@@ -505,7 +505,7 @@ export default {
       ['농부', 'Do you want us to tear down every dam?'],
       ['강', 'I did not say that. But hear the story of another river.'],
       ['해설', 'The second photograph shows the Elwha River in Washington State.'],
-      ['강', 'Two dams, about a hundred years old, kept the salmon from swimming up.'],
+      ['강', 'Two dams, both over eighty years old, kept the salmon from swimming up.'],
       ['기술자', 'The Native people of the river had long asked for them to be removed.'],
       ['해설', 'Between 2011 and 2014, both dams were taken down.'],
       ['농부', 'Did the salmon really come back?'],
