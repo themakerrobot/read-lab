@@ -30,7 +30,7 @@ export default (k) => {
   const gourd = (x, y, s = 1) => G(x, y, `${aura(0, 22, 70, 0.8)}${line('M0,-22 V0', 4)}${box('M0,0 C-20,4 -22,34 0,48 C22,34 20,4 0,0Z', L, 4)}${line('M-8,8 q-6,14 2,32 M8,8 q6,14 -2,32', 2.6, MID)}`, s);
   const za = doll('자넬리', { kid: 1, top: 'suit', c: PALE, c2: MID, bottom: 'slim', hair: 'crop', hat: 'flat', nose: 'big', w: 25, ch: 22, bw: 21, fat: 0.3, foot: K });
   const pal = (i) => doll('', { kid: 1, top: 'uni', c: [L, MID, PALE][i], c2: K, bottom: 'slim', hair: ['crop', 'shag', 'part'][i], hc: [MID, K, K][i], w: [22, 25, 23][i], ch: 24, foot: K });
-  const tea = doll('선생님', { top: 'suit', c: K, c2: K, bottom: 'slim', hair: 'part', beard: 'goat tash', specs: 0, w: 21, ch: 28, foot: K });
+  const tea = doll('선생님', { top: 'suit', c: K, c2: K, bottom: 'slim', hair: 'bob', hc: MID, specs: 0, w: 21, ch: 28, foot: K });
   const mom = doll('어머니', { fem: 1, top: 'blouse', c: L, c2: TAN, hair: 'long', hc: MID, w: 21, ch: 26, thin: 1, over: `${box('M-26,-86 Q0,-64 28,-86 L36,-44 L4,-26 L-34,-44Z', TAN, 3.6)}` });
   const bird = doll('새잡이', { top: 'coat', c: TAN, c2: MID, bottom: 'slim', hair: 'crop', hat: 'fedora', beard: 'full', bc: RED, w: 26, ch: 27, bw: 30, fat: 0.4, patch: 1, foot: K });
   const cond = doll('', { top: 'uni', c: MID, c2: K, bottom: 'slim', hair: 'crop', hat: 'cap', beard: 'tash', w: 20, ch: 28, foot: K });

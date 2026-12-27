@@ -4,7 +4,7 @@
 import joseon from './kit-joseon.js';
 export default (k) => {
   const J = joseon(k), { K, L, G, MID, PALE, RED, TAN, alt, aura, bird, books, box, brushT, candle, cap, choga, dim, doll, dopo, dopoB, dot, giwa, gloom, ground, ikseon, lampB, lat, line, list, mk, openBook, oval, pane, pine, rect, ridge, sacks, sil, spearT, strung, tash, wallK, S } = J;
-  const TM = doll('선생님', { top: 'suit', bottom: 'slim', c: MID, c2: K, hair: 'part', hc: TAN, specs: 1, w: 22.5, ch: 28, jaw: 0.4, bw: 25, foot: K, over: `${box('M-18,-102 H19 L17,8 H-17Z', MID, 0.1)}${box('M-10,-102 L18,-102 L6,-50Z', L, 3)}${line('M6,-50 V6', 3, L)}${dot(1, -34, 3, L, 1)}${dot(1, -14, 3, L, 1)}` });
+  const TM = doll('선생님', { top: 'suit', bottom: 'slim', c: MID, c2: K, hair: 'bob', hc: MID, specs: 1, w: 22.5, ch: 28, jaw: 0.4, bw: 25, foot: K, over: `${box('M-18,-102 H19 L17,8 H-17Z', MID, 0.1)}${box('M-10,-102 L18,-102 L6,-50Z', L, 3)}${line('M6,-50 V6', 3, L)}${dot(1, -34, 3, L, 1)}${dot(1, -14, 3, L, 1)}` });
   const JW = doll('정우', { top: 'suit', bottom: 'slim', c: PALE, c2: TAN, hair: 'crop', hc: K, w: 22, ch: 25, jaw: 0.2, leg: 60, tor: 88, bw: 22, foot: L, hat: line('M3,-32 q-2,-15 11,-17', 5), over: `${box('M-17,-90 H18 L16,8 H-16Z', PALE, 0.1)}${box('M-19,-92 C-22,-72 -6,-64 4,-64 C15,-64 27,-72 23,-92 Q4,-78 -19,-92Z', TAN, 3)}${line('M0,-64 V-42 M9,-64 V-44', 3.6, RED)}${line('M-12,-22 H18', 3, MID)}` });
   const tm = (x, o = {}, f = 1, s = 1.12) => TM(x, o.y || 648, s, { n: 1, view: 'q', mood: 'talk', arm: [62, 4], arm2: [16, 80], ...(o.view === 'back' ? { over: '' } : {}), ...o }, f);
   const jw = (x, o = {}, f = 1, s = 1.08) => JW(x, o.y || 648, s, { n: 1, view: 'q', mood: 'talk', arm: [36, 44], arm2: [16, 76], ...(o.view === 'back' ? { over: '' } : {}), ...o }, f);
