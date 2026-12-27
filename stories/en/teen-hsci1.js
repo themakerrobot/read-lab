@@ -690,7 +690,7 @@ export default {
       ['지수', 'That is backward. They should have asked for proof that it was safe.'],
       ['선생님', 'Exactly. And there was a hole in the data. What is missing from the board?'],
       ['민재', 'The flights with no damage!'],
-      ['해설', 'The teacher added seventeen blue dots. All of them were on the warm side. The room became quiet.'],
+      ['해설', 'The teacher added seventeen open circles. All of them were on the warm side. The room became quiet.'],
       ['지수', 'All four cold flights had damage. Only three of the twenty warm ones did.'],
       ['선생님', 'The investigators pointed that out later. You must look at the good flights too.'],
       ['해설', 'On January 28, Challenger broke apart after seventy-three seconds. Seven people died, including the teacher Christa McAuliffe.'],
