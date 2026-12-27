@@ -229,4 +229,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'hw3-tokugawa', 'hw3-dutch', 'hw3-tulip', 'hw3-thirty', 'hw3-mingqing', 'hw3-louis', 'hw3-glorious', 'hw3-slavery',
   'hw4-bolivar', 'hw4-luddite', 'hw4-famine', 'hw4-opium', 'hw4-sepoy', 'hw4-spring48', 'hw4-italy', 'hw4-bismarck',
   'hw4-civilwar', 'hw4-meiji', 'hw4-suez', 'hw4-berlin', 'hw4-adwa', 'hw4-xinhai', 'hw4-expo', 'hw4-congo', 'hw5-sarajevo', 'hw5-trench', 'hw5-russia', 'hw5-flu', 'hw5-versailles', 'hw5-ataturk', 'hw5-depression', 'hw5-hitler',
+  'gc1-heike', 'gc1-beowulf', 'gc1-nibelungen', 'gc1-roland', 'gc2-divine-comedy', 'gc2-decameron', 'gc2-canterbury', 'gc2-arthur', 'gc2-tristan', 'gc2-cid', 'gc2-kalevala', 'gc2-edda', 'gc2-gargantua', 'gc2-paradise-lost', 'gc2-pilgrim', 'gc2-faust', 'gc2-werther', 'gc2-tell', 'gc2-tartuffe', 'gc2-miser', 'gc2-cyrano', 'gc2-enemy', 'gc2-cherry', 'gc2-onegin',
 ]);
