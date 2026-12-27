@@ -28,12 +28,11 @@ export default (k) => {
   const HDD = doll('이장', { top: 'blouse', bottom: 'baji', c: PALE, c2: MID, hair: 'crop', hc: L, hat: 'fedora', hatc: TAN, beard: 'jebi', bc: L, old: 1, w: 26, ch: 25, jaw: 0.6, bw: 28, fat: 0.7, foot: K, over: `${box('M-28,-90 L-8,-96 L0,-40 L8,-96 L28,-90 L38,6 H-37Z', MID, 4)}${line('M0,-40 V4', 3, L)}` });
   const bbV = { top: 'coat', bottom: 'slim', c: L, c2: K, hair: 'part', hc: K, w: 22, ch: 27, bw: 24, foot: K, over: `${line('M-10,-100 L2,-78 L14,-100', 4, K)}${rect(-18, -58, 18, 24, L, 3)}${line('M-14,-64 v10 M-9,-66 v12 M-4,-64 v10', 3, RED)}${line('M4,-76 V6', 2.4, TAN)}` };
   const BBD = doll('이발사', { ...bbV, hat: stub() });
-  const BLD = doll('이발사', { ...bbV, beard: 'full', bc: MID });
   const HND = doll('하나', { kid: 1, fem: 1, top: 'blouse', bottom: 'skirt', c: L, c2: MID, hair: 'crop', hc: K, w: 22, ch: 22, leg: 40, tor: 62, bw: 18, foot: K, over: `${line('M-10,-64 V0 M12,-64 V0', 6, MID)}${rect(-12, -32, 26, 34, MID, 3)}`, hat: [-1, 1].map((q) => `${box(`M${q * 20},-6 C${q * 44},-26 ${q * 52},4 ${q * 36},22 C${q * 30},14 ${q * 24},6 ${q * 20},-6Z`, K, 3)}${dot(q * 23, -8, 6, RED, 3)}`).join('') });
   const RSD = doll('', { top: 'suit', bottom: 'slim', c: MID, c2: K, hair: 'part', hc: K, w: 19.5, ch: 31, thin: 1, beard: 'tash', bw: 22, foot: K, over: `${suitO(MID, K)}${rect(-10, -108, 26, 14, L, 3)}` });
+  const BL = W(doll('이발사', { ...bbV, top: 'suit', beard: 'full', bc: MID }));
   const HD = W(HDD);
   const BB = W(BBD);
-  const BL = W(BLD);
   const HN = W(HND);
   const pole9 = (x, y, h = 150, s = 1) => { const i = `pb${uidT()}`; return G(x, y, `<clipPath id="${i}"><path d="M-17,${-h} h34 v${h} h-34Z"/></clipPath>${rect(-17, -h, 34, h, L, 6)}<g clip-path="url(#${i})">${line(list(Math.ceil(h / 34) + 1, (q) => `M-26,${-h + q * 34 + 22} L26,${-h + q * 34 - 8} `), 11, RED)}</g>${rect(-17, -h, 34, h, 'none', 6)}${rect(-23, -h - 14, 46, 16, K, 3)}${rect(-23, -4, 46, 16, K, 3)}`, s); };
   const razor = (x, y, s = 1, r = 0) => G(x, y, `${line('M0,0 L62,50', 17)}${line('M2,2 L60,48', 7, TAN)}${box('M-6,-8 L-84,-44 Q-98,-32 -90,-16 L-4,8Z', L, 5)}${dot(0, 0, 7, K)}`, s, 1, r);
@@ -52,7 +51,7 @@ export default (k) => {
     // 2 팻말의 규칙
     S(1, 1, 'day', [0.5, 0.45], () => `${full(PALE)}${signB(600, 310, 2.05)}${inset(HDD, 96, 130, {}, 1, 84)}${inset(BBD, 1104, 480, { mood: 'smile', mouth: 'open' }, -1, 84)}`),
     // 3 손을 든 아이
-    S(3, 3, 'day', [0.5, 0.4], () => `${full(PALE)}${hill(420, TAN)}${pole9(1080, 560, 280, 1.1)}${BB(880, 640, 1.65, { mood: 'smile', mouth: 'open', arm: [40, 10], arm2: [16, 60], look: [-0.6, 0.3] }, -1)}${HN(420, 640, 1.75, { brow: 'up', arm: [4, 78], arm2: [76, -62] })}${[[60, 1.8, TAN, L], [215, 1.6, MID, K], [620, 1.6, K, MID], [1160, 1.8, MID, TAN]].map(([x, s, c, h]) => G(x, 610, `${box('M-40,80 C-42,14 -24,0 0,0 C24,0 42,14 40,80Z', c, 4)}${dot(0, -22, 22, h, 4)}`, s)).join('')}`),
+    S(3, 3, 'day', [0.5, 0.4], () => `${full(PALE)}${hill(420, TAN)}${pole9(1080, 560, 280, 1.1)}${BB(880, 640, 1.65, { mood: 'smile', mouth: 'open', arm: [40, 10], arm2: [16, 60], look: [-0.6, 0.3] }, -1)}${HN(420, 640, 1.75, { brow: 'up', arm: [4, 78], arm2: [64, -88] })}${[[60, 1.8, TAN, L], [215, 1.6, MID, K], [620, 1.6, K, MID], [1160, 1.8, MID, TAN]].map(([x, s, c, h]) => G(x, 610, `${box('M-40,80 C-42,14 -24,0 0,0 C24,0 42,14 40,80Z', c, 4)}${dot(0, -22, 22, h, 4)}`, s)).join('')}`),
     // 4 제 수염을 깎으려는 이발사
     S(6, 5, 'day', [0.5, 0.45], () => `${full(TAN)}${vg(330, 280, 180, bust(BBD, 6, 116, 3.3, { n: 0, view: 'front', mood: 'worry', arm: [2, 92], arm2: [2, 92] }), PALE, 230, 16)}${bust(BBD, 690, 560, 3.6, { n: 1, view: 'side', mood: 'worry', mouth: 'open', arm: [2, 92], arm2: [2, 92] }, -1)}${G(520, 440, razor(0, 0, 1.2, 60))}${line('M650,680 L540,540', 74)}${line('M650,680 L540,540', 60, L)}${dot(524, 520, 34, L, 7)}${G(980, 130, `${rr(-130, -90, 260, 180, L, 8)}${selfP(-56, -4, 0.9)}${pole9(80, 50, 90, 0.9)}${line('M34,60 L124,-56', 15, RED)}`)}${inset(HND, 1090, 360, {}, -1, 88)}${inset(HDD, 960, 530, { mood: 'laugh', mouth: 'open' }, -1, 84)}`),
     // 5 깎지 않으면 또 이발사의 손님
@@ -64,7 +63,7 @@ export default (k) => {
     // 8 옆 마을에서 오는 이발사
     S(16, 14, 'dawn', [0.5, 0.4], () => `${full(PALE)}${box('M560,-20 C500,160 700,260 600,420 S560,640 640,720 H760 C700,600 740,520 760,420 S660,160 700,-20Z', L, 6)}${line('M610,60 q20,-12 40,0 M640,220 q20,-12 40,0 M650,520 q20,-12 40,0', 5, TAN)}${ring(280, 300, 240, RED, 9, '4 20', 210)}${homes(150, 270, 1.0)}${homes(290, 210, 1.0, TAN)}${homes(420, 290, 1.0)}${signB(280, 400, 0.44)}${homes(880, 190, 1.0, TAN)}${homes(1010, 150, 1.0)}${homes(1130, 220, 1.0, TAN)}${box('M500,470 Q680,390 850,470 V500 Q680,424 500,500Z', MID, 7)}${G(0, 0, BBD(900, 560, 0.75, { n: 0, pose: 'walk', view: 'side', mood: 'smile', hold: `${rect(-24, 8, 48, 34, MID, 4)}` }, -1))}${dash('M560,400 Q470,350 330,330', K, 7, '2 18')}${inset(HND, 110, 560, { mood: 'smile', mouth: 'open' }, 1, 80)}${inset(HDD, 1080, 510, { mood: 'laugh', mouth: 'open' }, -1, 88)}`),
     // 9 러셀이 부딪힌 진짜 문제
-    S(18, 16, 'late', [0.5, 0.4], () => `${full(MID)}${shelf(30, 40, 250, 5, 92, 2)}${bust(RSD, 600, 445, 3.6, { view: 'q', mood: 'calm', arm: [2, 92], arm2: [2, 92], look: [0.8, 0.2] })}${rect(-40, 520, 1280, 300, K, 6)}${dim(G(380, 500, `${rect(-50, -110, 100, 120, L, 6)}${pole9(0, -10, 80, 0.8)}`, 1, 1, -8), 0.75)}${cb(930, 420, 300, 200, cb(0, 16, 170, 110, cb(0, 12, 76, 46, '', L), PALE), TAN)}${aura(930, 420, 240, 0.35)}`),
+    S(18, 16, 'late', [0.5, 0.4], () => `${full(TAN)}${shelf(30, 40, 250, 5, 92, 2)}${aura(930, 420, 240, 0.6)}${bust(RSD, 600, 372, 3.3, { view: 'q', mood: 'calm', arm: [2, 92], arm2: [2, 92], look: [0.8, 0.2] })}${rect(-40, 520, 1280, 300, K, 6)}${dim(G(380, 500, `${rect(-50, -110, 100, 120, L, 6)}${pole9(0, -10, 80, 0.8)}`, 1, 1, -8), 0.75)}${cb(930, 420, 300, 200, cb(0, 16, 170, 110, cb(0, 12, 76, 46, '', L), PALE), TAN)}`),
     // 10 숟가락 모임은 숟가락이 아니다
     S(20, 18, 'day', [0.5, 0.45], () => `${full(PALE)}${cb(360, 350, 440, 300, list(7, (i) => spoon(-165 + i * 55, -10, 1.7, -14 + i * 5)), TAN)}${eqM(720, 340, 2.0, 1)}${spoon(960, 300, 3.8, 8)}`),
     // 11 자기를 담지 않은 모임을 모두 담은 상자
