@@ -208,4 +208,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'gts-01', 'gts-02', 'gts-03', 'gts-04', 'gts-05', 'gts-06', 'gts-07', 'gts-08', 'gts-09', 'gts-10', 'ge-01', 'ge-02', 'ge-03', 'ge-04', 'ge-05', 'ge-06', 'ge-07', 'ge-08', 'ge-09', 'ge-10', 'sh-01', 'sh-02', 'sh-03', 'sh-04', 'sh-05', 'sh-06', 'sh-07', 'sh-08', 'sh-09', 'sh-10',
   'drc-01', 'drc-02', 'drc-03', 'drc-04', 'drc-05', 'drc-06', 'drc-07', 'drc-08', 'drc-09', 'drc-10',
   'ts-seulgyeon', 'ts-iok', 'ts-gyeong', 'ts-toshil', 'ts-chama', 'ts-ilya-guhdo', 'ts-hogok', 'ts-suojae', 'ts-homin', 'ts-dojaseol', 'ts-ganseochi',
+  'cnp-01', 'cnp-02', 'cnp-03', 'cnp-04', 'cnp-05', 'cnp-06', 'cnp-07', 'cnp-08', 'cnp-09', 'cnp-10', 'tk1-atom', 'tk1-plates', 'tk1-cell', 'tk1-evolution', 'tk1-light', 'tk1-sound', 'tk1-energy', 'tk1-star', 'hlm-01', 'hlm-02', 'hlm-03', 'hlm-04', 'hlm-05', 'hlm-06', 'hlm-07', 'hlm-08', 'hlm-09', 'hlm-10',
 ]);
