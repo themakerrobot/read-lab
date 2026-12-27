@@ -234,7 +234,7 @@ export default {
       ['선생님', 'No. The tree pays with sugar made from sunlight. Most land plants have partners like this.'],
       ['하람', 'If one fungus joins two trees, are the two trees connected?'],
       ['선생님', 'They can be. In 1997, the Canadian scientist Suzanne Simard published a famous experiment.'],
-      ['선생님', 'She gave marked carbon to birch and fir trees, and each kind was found in the other.'],
+      ['선생님', 'She gave marked carbon to birch and Douglas-fir trees, and each kind was found in the other.'],
       ['하람', 'See? That proves trees help each other!'],
       ['선생님', 'Carbon moved, yes. But did it travel through the fungus, or through the soil?'],
       ['선생님', 'And was it enough to help the other tree? Those are separate questions.'],
