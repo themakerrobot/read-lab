@@ -175,8 +175,8 @@ Tab S8(Qualcomm Adreno)에서 WebGPU 32비트로 돌리면 목소리 대신 "딴
 
 - 보고 있는 그림(모래그림 또는 3D) 그대로 저장합니다. 모래그림은 `sand.js`의 `record`·`step`·`stopRecord`를 씁니다.
 
-- 상단 "영상 저장" 단추. 지금 연 이야기를 이 기기 안에서 MP4로 만들어 내려받습니다(서버로 보내지 않음). 한 번 만들어 두면 볼 때는 목소리 합성·3D 그리기가 없어 기기가 덜 뜨거워집니다.
-- 보이는 조건: `VideoEncoder`·`AudioEncoder`·`VideoFrame`·`AudioData`·`OfflineAudioContext`가 모두 있는 브라우저(크롬·엣지). 3D 장면이 꺼져 있거나 그림 이야기(`story.image`)면 안내만 나옴.
+- 지금은 화면에 단추가 없습니다(`app.js`의 `saveVideo`는 남아 있음). 연 이야기를 이 기기 안에서 MP4로 만들어 내려받습니다(서버로 보내지 않음). 한 번 만들어 두면 볼 때는 목소리 합성·3D 그리기가 없어 기기가 덜 뜨거워집니다.
+- 되는 조건: `VideoEncoder`·`AudioEncoder`·`VideoFrame`·`AudioData`·`OfflineAudioContext`가 모두 있는 브라우저(크롬·엣지). 3D 장면이 꺼져 있거나 그림 이야기(`story.image`)면 안내만 나옴.
 - 순서: ① 문장마다 목소리 합성(앱의 합성 캐시 `audioFor`를 그대로 씀) ② 시간표(처음 0.8초, 문장 사이 쉼은 재생과 같게, 끝 1.6초) ③ OfflineAudioContext 48kHz로 목소리(나이 음높이는 재생 속도)와 효과음(`createSFX`에 오프라인 컨텍스트를 줌)을 섞음 ④ `scene3d.record(1280, 720)` 후 1/24초마다 `step(시각)`으로 그리고, 말하는 인물에 `talk`·`--amp`를 주어 들썩임·손짓·카메라 다가감이 재생 때와 같게 나옴 ⑤ canvas에 제목 화면, 자막(이름은 인물 색, 읽는 낱말은 노랗게), 이름 말풍선, 날씨 알갱이, 밤·저녁 덧칠, 처음·끝 어둡게를 덧그림 ⑥ `VideoEncoder`(2.5Mbps, 2초마다 키 프레임) + `AudioEncoder`(96kbps) → `mp4-muxer`.
 - 크기: 2.5Mbps라 1분에 약 19MB.
 - 배경음악: 앱에서 꺼 두었어도 영상에는 넣음. `createBGM(get, { offline: true, ahead: 영상 길이 })`는 타이머 없이 처음에 곡 전체를 예약하고, 문장마다 `duck`으로 목소리 구간에서 줄임(앱과 같음). 끝 1.2초는 서서히 줄임.
