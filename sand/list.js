@@ -204,4 +204,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'lw-01', 'lw-02', 'lw-03', 'lw-04', 'lw-05', 'lw-06', 'lw-07', 'lw-08', 'lw-09', 'lw-10',
   'te2-children', 'te2-may-valley', 'te2-leaves', 'te2-boredom-1', 'te2-boredom-2', 'te2-boredom-3', 'te2-mountain-village-1', 'te2-mountain-village-2', 'sp2-angostura', 'sp2-dosan', 'sp2-ju-sigyeong', 'sp2-keller',
   'fk-01', 'fk-02', 'fk-03', 'fk-04', 'fk-05', 'fk-06', 'fk-07', 'fk-08', 'fk-09', 'fk-10',
+  'ch-01', 'ch-02', 'ch-03', 'ch-04', 'ch-05', 'ch-06', 'ch-07', 'ch-08', 'ch-09', 'ch-10',
 ]);
