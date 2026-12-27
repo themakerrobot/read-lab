@@ -60,7 +60,7 @@
 - `stories.js` — 전체 이야기 묶음(검사 도구·색인 만들기용, 앱은 안 씀)
 - `tools/` — `build-index.mjs`, `check-stories.mjs`, `check-en.mjs`, `build-emoji.mjs`(인물 3D 그림 복사), `convert_models.py`(8비트 변환)
 - `vendor/` — 글꼴, onnxruntime 사본
-- `pibrain/` — PiBrain(240×320 LCD)용 이야기 묶음. `tools/pibrain/export-all.mjs`가 앱 화면(3D)을 Playwright로 찍어 만듦(앱 코드는 안 고침). 묶음마다 `script.json`(한글, `cast`가 맨 위)·`script.en.json`(영어)·`img/NNNN.jpg`(한글 문장마다 그 순간의 3D 스냅샷 한 장, 240×180 JPEG 품질 50. 영어 대본은 문장마다 `img`로 한글 그림을 가리킴). 음성은 넣지 않음(전체 WAV 약 49GB, MP3로도 4GB 넘어 Pages에 못 올림)
+- `pibrain/` — PiBrain(240×320 LCD)용 이야기 묶음. `tools/pibrain/export-all.mjs`가 앱 화면(3D)을 Playwright로 찍어 만듦(앱 코드는 안 고침). 앱에서 3D를 뺐으므로 다시 만들려면 모래그림을 찍도록 고쳐야 함. 묶음마다 `script.json`(한글, `cast`가 맨 위)·`script.en.json`(영어)·`img/NNNN.jpg`(한글 문장마다 그 순간의 3D 스냅샷 한 장, 240×180 JPEG 품질 50. 영어 대본은 문장마다 `img`로 한글 그림을 가리킴). 음성은 넣지 않음(전체 WAV 약 49GB, MP3로도 4GB 넘어 Pages에 못 올림)
 - `tools/pibrain/export-all.mjs` — `pibrain/` 묶음 만들기. 자세한 것은 `docs/TECH.md` "PiBrain 묶음"
 
 ## 작업 규칙
