@@ -239,4 +239,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'en3-carbon', 'en3-nitrogen', 'en3-water', 'en3-iceage', 'en3-extinct', 'en3-lastday', 'en3-ozone', 'en3-acid', 'tt1-groupchat', 'tt1-compare', 'tt1-report', 'tt1-distance', 'tt1-quarrel', 'tt1-like', 'tt1-refuse', 'tt1-rumor',
   'en3-microplastic', 'en3-elnino', 'en3-desert', 'en3-soil', 'en3-dam', 'en3-ibis', 'en3-dmz', 'en3-lavatube', 'en3-dokdo', 'en3-seedvault', 'en3-silent', 'en3-park',
   'vt1-robot-word', 'vt1-feedback', 'vt1-sensor', 'vt1-torque', 'vt1-biped', 'vt1-arm-joints', 'vt1-car-eyes', 'vt1-trolley-car', 'jt1-interpreter', 'jt1-developer', 'jt1-gameplan', 'jt1-social', 'jt1-aircraft', 'jt1-cook', 'jt1-webtoon', 'jt1-physio', 'jt1-city', 'jt1-docu', 'jt1-smartfarm', 'jt1-undecided',
+  'th1-theseus', 'th1-trolley', 'th1-prisoner', 'th1-gyges', 'th1-veil', 'th1-vat', 'th1-chinese', 'th1-mary', 'th1-commons', 'th1-twin', 'th1-cat', 'th1-newcomb',
 ]);
