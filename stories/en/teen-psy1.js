@@ -364,7 +364,7 @@ export default {
       ['청취자', 'Does that mean we can’t trust doctors?'],
       ['고릴라', 'No. They were far better than ordinary people at finding lumps. Focus simply has a price.'],
       ['진행자', 'I hear there are other views of this research.'],
-      ['고릴라', 'Yes. In recent studies, people who said they saw nothing still guessed things like color fairly well.'],
+      ['고릴라', 'Yes. In recent studies, people who said they saw nothing still guessed things like color better than chance.'],
       ['고릴라', 'So perhaps they were not completely blind to it. The research goes on.'],
       ['청취자', 'From now on, my phone stays in my bag when I ride.'],
       ['고릴라', 'Thank you. On the road, cars appear more often than I do.'],

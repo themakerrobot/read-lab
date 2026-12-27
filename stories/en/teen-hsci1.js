@@ -243,7 +243,7 @@ export default {
       ['앨퍼', 'No one went to look for it. The first Princeton paper did not even name us.'],
       ['디키', 'We did not leave you out on purpose. We truly did not know.'],
       ['앨퍼', 'That may be true. But it hurts for a long time to hear it.'],
-      ['해설', 'In 1978, Penzias and Wilson won the Nobel Prize. The men who predicted it did not share it.'],
+      ['해설', 'In 1978, Penzias and Wilson won half of the Nobel Prize in Physics. The men who predicted it did not share it.'],
       ['해설', 'Later, historians gave Alpher and Herman their place. Sometimes history needs cleaning too.'],
       ['펜지어스', 'The pigeons were innocent. What we tried to sweep away was the early universe.'],
     ],
