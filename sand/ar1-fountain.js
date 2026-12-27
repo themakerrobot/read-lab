@@ -2,7 +2,7 @@
 // 재판장 — 흰머리와 콧수염 난 미술 선생님, 둥근 안경, 검은 법복에 붉은 깃 / 검사 — 높이 묶은 머리, 붉은 서류철(여학생) / 변호인 — 뻗친 밤색 머리, 조끼, 연필(남학생)
 import joseon from './kit-joseon.js';
 export default (k) => {
-  const H = joseon(k), { at, doll, K, PALE, beard, line, RED, box, dot, L, MID, TAN, G, rect, P, S, dim, list, aura, A, N, scrib, split, sil, bust } = H;
+  const H = joseon(k), { at, doll, K, PALE, beard, TAN, line, RED, box, dot, L, MID, G, rect, P, S, dim, list, aura, A, N, scrib, split, sil, bust } = H;
   const pl = (d, c = L, o = 1) => P(d, `fill="${c}" opacity="${o}"`);
   const full = (c = TAN, o = 1) => pl('M-40,-20 H1240 V900 H-40Z', c, o);
   const fl = (y = 540, c = TAN) => rect(-40, y, 1280, 400, c, 5);
@@ -32,7 +32,7 @@ export default (k) => {
   const pedB = (x, y, w, h, c = PALE) => `${rect(x - w / 2, y - h, w, h, c, 6)}${rect(x - w / 2 - 12, y - h - 14, w + 24, 18, L, 5)}${rect(x - w / 2 - 12, y - 16, w + 24, 18, L, 5)}`; // 받침대
   const veilC = (x, y, s = 1, c = L) => G(x, y, `${box('M-92,0 C-96,-60 -70,-90 -62,-130 C-54,-176 -20,-190 4,-186 C40,-184 62,-150 66,-116 C74,-80 98,-50 94,0 Q70,-12 48,0 Q24,-12 0,0 Q-24,-12 -46,0 Q-70,-12 -92,0Z', c, 6)}${line('M-46,-4 C-50,-60 -30,-90 -28,-140 M0,-6 C6,-60 -2,-100 6,-150 M48,-4 C50,-50 36,-80 38,-120', 4, MID)}`, s); // 천을 씌운 물건
   const ray = (d, o = 0.35, c = L) => pl(d, c, o);
-  const JD = PP(doll('재판장', { top: 'gown', c: K, c2: K, hair: 'part', hc: PALE, beard: 'tash goat', bc: PALE, old: 1, specs: 1, w: 24, ch: 28, bw: 27, foot: K, over: line('M-14,-98 L3,-60 L22,-98', 10, RED) }));
+  const JD = PP(doll('재판장', { top: 'gown', c: K, c2: K, hair: 'part', hc: PALE, beard: 'tash', bc: TAN, old: 1, specs: 1, w: 24, ch: 28, bw: 27, foot: K, over: line('M-14,-98 L3,-60 L22,-98', 10, RED) }));
   const TAILB = `${box('M-23,8 C-29,-38 29,-38 23,8 Q0,18 -23,8Z', K, 3)}${box('M-8,-36 C-20,-20 -16,40 -4,62 C8,66 18,40 16,10 C14,-20 10,-34 -8,-36Z', K, 3)}${line('M-10,-32 H12', 7, RED)}`;
   const PS = PP(doll('검사', { fem: 1, hair: 'long', hc: K, hat: `${dot(-16, -36, 13, K, 3)}${line('M-24,-28 L-8,-40', 6, RED)}`, c: L, c2: K, top: 'suit', bottom: 'skirt', w: 21, ch: 25, leg: 58, foot: K }), {}, TAILB);
   const LW = PP(doll('변호인', { hair: 'shag', hc: MID, c: L, c2: MID, top: 'vest', bottom: 'slim', w: 22, ch: 26, leg: 62, foot: K, over: box('M-24,-92 L-9,-97 L4,-50 L18,-97 L25,-92 L26,12 H-26Z', TAN, 4) + line('M4,-50 V10', 3, K) + box('M0,-94 L-4,-62 L4,-50 L10,-62 L8,-94Z', RED, 3) }), {}, undefined, box('M-24,-94 H24 L26,12 H-26Z', TAN, 4));
