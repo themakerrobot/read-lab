@@ -216,4 +216,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'sns-01', 'sns-02', 'sns-03', 'sns-04', 'sns-05', 'sns-06', 'sns-07', 'sns-08', 'sns-09', 'sns-10',
   'rnb-01', 'rnb-02', 'rnb-03', 'rnb-04', 'rnb-05', 'rnb-06', 'rnb-07', 'rnb-08', 'rnb-09', 'rnb-10',
   'tk4-joseon-art', 'tk4-scale', 'tk4-beethoven', 'tk4-pansori', 'tk4-arch', 'tk4-river-city', 'tk4-sanitation', 'tk4-hanyang',
+  'tmc-01', 'tmc-02', 'tmc-03', 'tmc-04', 'tmc-05', 'inv-01', 'inv-02', 'inv-03', 'inv-04', 'inv-05', 'wow-01', 'wow-02', 'wow-03', 'wow-04', 'wow-05', 'jce-01', 'jce-02', 'jce-03', 'jce-04', 'jce-05', 'tk5-volcano', 'tk5-current', 'tk5-fossil', 'tk5-chance', 'tk5-binary', 'tk5-ai', 'tk5-paper', 'tk5-egypt', 'tk5-joseon-sci', 'tk5-handwash', 'hw1-farming', 'hw1-uruk', 'hw1-hammurabi', 'hw1-akhenaten', 'hw1-kadesh', 'hw1-indus', 'hw1-oracle', 'hw1-democracy', 'ema-01', 'ema-02', 'ema-03', 'ema-04', 'ema-05', 'ema-06', 'ema-07', 'ema-08', 'ema-09', 'ema-10', 'ivh-01', 'ivh-02', 'ivh-03', 'ivh-04', 'ivh-05', 'ivh-06', 'ivh-07', 'ivh-08', 'ivh-09', 'ivh-10',
 ]);
