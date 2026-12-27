@@ -1,10 +1,10 @@
 // 황금 왕이 지나간 뒤. ko·en: 단계마다 시작하는 본문 줄 번호. 1336년 무렵의 카이로와 1324년의 만사 무사. 화면: 저울에 쌓인 금, 텅 빈 융단 앞에 선 뒷모습, 금덩이를 든 왕이 그려진 1375년 지도
-// 알우마리 — 큰 흰 터번, 잿빛 긴 수염, 옅은 긴 옷, 갈대 펜 / 관리 — 높은 터번, 짧은 검은 수염, 밤색 긴 옷에 소매 띠 / 환전상 — 작은 터번, 콧수염, 붉은 허리띠, 저울 / 만사 무사 — 금테 두른 흰 터번, 품 넓은 흰 옷
+// 알우마리 — 큰 흰 터번, 잿빛 긴 수염, 옅은 긴 옷, 갈대 펜 / 관리 — 높은 터번, 짧은 검은 수염, 밤색 긴 옷에 소매 띠 / 환전상 — 여성, 어깨까지 덮은 옅은 머릿수건, 붉은 허리띠, 저울 / 만사 무사 — 금테 두른 흰 터번, 품 넓은 흰 옷
 import joseon from './kit-joseon.js';
 import shake from './kit-shake.js';
 export default (k) => {
   const H = joseon(k), { at, K, L, box, line, MID, PALE, beard, TAN, RED, dot, G, list, oval, P, rect, S, dim, floor, N, pinch, sil, aura, beam, bust, geo, openBook } = H;
-  const { man, HT, scales, crenel, tent } = shake(k);
+  const { man, lady, HT, scales, crenel, tent } = shake(k);
   const pl = (d, c = L, o = 1) => P(d, `fill="${c}" opacity="${o}"`);
   const full = (c = TAN, o = 1) => pl('M-40,-20 H1240 V900 H-40Z', c, o);
   const gr = (y = 540, c = TAN) => box(`M-40,${y} Q600,${y - 26} 1240,${y} V900 H-40Z`, c, 5);
@@ -36,7 +36,7 @@ export default (k) => {
   const benchS = (x, y, w = 200, h = 60, c = TAN) => `${rect(x + 14, y - h + 14, 20, h - 14, c, 5)}${rect(x + w - 34, y - h + 14, 20, h - 14, c, 5)}${rect(x, y - h, w, 18, c, 5)}`;
   const um = moor('알우마리', { c: PALE, beard: 'long', bc: L, old: 1, tc: L, bw: 26, flare: 26 });
   const of = moor('관리', { c: MID, beard: 'full', bc: K, tc: PALE, belt: PALE, w: 23, jaw: 0.7, bw: 27, more: line('M-22,-84 l-4,14 M24,-84 l4,14', 7, PALE), fur: 0 });
-  const mc = moor('환전상', { c: TAN, beard: 'tash', bc: K, tc: MID, belt: RED, w: 21, ch: 25, bw: 23, leg: 60 });
+  const mc = lady('환전상', { c: TAN, c2: TAN, neck: 'round', skin: BR, sash: RED, hair: 'crop', hc: K, hat: HT.wimple(PALE), hatB: '', w: 20, ch: 24, bw: 21, leg: 60, foot: K });
   const gband = `${box('M-29,-10 Q2,-27 30,-11 L32,-22 L22,-32 L14,-24 L4,-40 L-6,-26 L-18,-34 L-31,-20Z', PALE, 3.6)}${dot(3, -26, 3.6, RED, 2)}`;
   const mm = HV(man('', { fit: 'robe', collar: 'none', skin: BR, c: L, belt: PALE, beard: 'full', bc: K, hair: 'crop', hc: K, bw: 30, flare: 38, w: 23, foot: PALE, more: line('M-14,-92 Q4,-60 20,-92', 6, PALE) }), TURB(L, gband), TURBB(L) + line('M-31,-14 Q0,0 31,-14', 7, PALE));
   const mal = (i, v = {}) => man('', { fit: i % 2 ? 'robe' : 'tunic', bottom: i % 2 ? 'chima' : 'bare', collar: 'none', skin: BR, c: [L, RED, PALE, TAN][i % 4], c2: L, belt: MID, hair: 'crop', hc: K, foot: PALE, hat: i % 3 === 1 ? HT.cap0(PALE) : '', bw: 24, ...v });
@@ -67,7 +67,7 @@ export default (k) => {
     // 7 나를 지으신 신께
     S(13, 11, 'day', [0.5, 0.25], () => `${full(MID)}${keel(600, 380, 190, 400, TAN, 7)}${beam(470, -20, 160, 620, 60, 0.75)}${box('M-40,520 H1240 V900 H-40Z', TAN, 5)}${pl('M250,560 H950 L1010,650 H190Z', RED)}${line('M250,560 H950 L1010,650 H190Z M280,574 H920 L966,636 H234Z', 4)}${bow(590, 630, 1.75)}${vo('관리', 1050, 130)}`),
     // 8 곁에 앉힌 술탄
-    S(14, 12, 'day', [0.45, 0.35], () => `${hallM(470)}${lampM(600, 170, 0.8)}${rect(250, 520, 560, 70, RED, 6)}${line('M250,540 H810', 4, PALE)}${oval(300, 512, 50, 22, PALE, 5)}${oval(760, 512, 50, 22, PALE, 5)}${moor('', { c: TAN, tc: L, beard: 'full', bc: MID, w: 23, fur: PALE })(420, 530, 1.4, { view: 'q', pose: 'sit', mood: 'smile', arm: [58, 20], arm2: [20, 60] })}${mm(640, 530, 1.4, { view: 'q', pose: 'sit', mood: 'faint', arm: [30, 56], arm2: [30, 60] }, -1)}${of(1010, 660, 1.45, { n: 1, view: 'q', mood: 'talk', arm: [26, 0], arm2: [20, 76] }, -1)}`),
+    S(14, 12, 'day', [0.45, 0.35], () => `${hallM(470)}${lampM(530, 170, 0.8)}${rect(250, 520, 560, 70, RED, 6)}${line('M250,540 H810', 4, PALE)}${oval(300, 512, 50, 22, PALE, 5)}${oval(760, 512, 50, 22, PALE, 5)}${moor('', { c: TAN, tc: L, beard: 'full', bc: MID, w: 23, fur: PALE })(420, 530, 1.4, { view: 'q', pose: 'sit', mood: 'smile', arm: [58, 20], arm2: [20, 60] })}${mm(640, 530, 1.4, { view: 'q', pose: 'sit', mood: 'faint', arm: [30, 56], arm2: [30, 60] }, -1)}${of(1010, 660, 1.45, { n: 1, view: 'q', mood: 'talk', arm: [26, 0], arm2: [20, 76] }, -1)}`),
     // 9 적던 손을 멈춘 학자
     S(16, 13, 'dusk', [0.4, 0.35], () => `${full(TAN)}${stripeW(-20, 520)}${keel(880, 540, 150, 430, L, 7)}${dim(`${mina(840, 540, 0.8)}${rect(910, 400, 110, 140, PALE, 4)}`, 0.7)}${fl(540, MID)}${bust(um, 340, 400, 2.5, { n: 1, view: 'q', mood: 'glare', brow: 'sad', mouth: 'open', arm: [58, 44], arm2: [2, 92], hold: line('M-8,18 L16,-34', 4) })}${rect(80, 600, 560, 140, MID, 6)}${leafP(420, 606, 200, 50, arab(-80, -8, 160, 2, 18, K, 3))}${mc(1010, 660, 1.4, { n: 1, view: 'side', mood: 'sad', look: [0, 1], arm: [20, 66], arm2: [20, 70] }, -1)}`),
     // 10 다섯 배 값을 부른 옷 한 벌
