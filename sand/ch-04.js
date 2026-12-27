@@ -9,7 +9,7 @@ export default (k) => {
   const xian3 = (c = K) => `${box('M-23,-9 L-25,-28 L25,-28 L23,-9 Q0,-21 -23,-9Z', c, 3)}${box('M-24,-28 L-12,-62 L24,-40 L25,-28Z', c, 3)}${line('M-14,-32 L-6,-54 M-2,-32 L6,-48 M10,-32 L16,-41 M-20,-15 Q0,-26 20,-15', 2.2, c === K || c === MID ? TAN : MID)}`;
   const pen = line('M-26,4 L20,-40', 4) + box('M-34,14 L-22,0 L-18,6Z', L, 2);
   const eunuch = `${box('M-23,-9 L-22,-30 H22 L23,-9 Q0,-21 -23,-9Z', K, 3)}${box('M-14,-30 L-10,-66 Q0,-72 11,-66 L14,-30Z', K, 3)}${line('M-20,-15 Q0,-26 20,-15 M0,-64 V-34', 2.4, TAN)}${box('M20,-20 C40,-10 34,16 44,34 L36,38 C26,20 28,0 18,-8Z', TAN, 3)}`;
-  const yu = arm('항우', { w: 27, ch: 30, jaw: 0.95, bw: 34, leg: 77, tor: 106, c: K, c2: MID, brow2: 1, brow: 'mad', beard: 'jebi', hair: 'part', hat: mane }, { lc: TAN, sash: TAN, scarf: RED });
+  const yu = arm('항우', { w: 27, ch: 30, jaw: 0.95, bw: 34, leg: 77, tor: 106, c: K, c2: MID, brow2: 1, brow: 'mad', beard: 'tash pine', hair: 'part', hat: mane }, { lc: TAN, sash: TAN, scarf: RED });
   const bang = withCape(man('유방', { w: 24, ch: 30, jaw: 0.5, fat: 0.35, leg: 66, c: TAN, brow: 'up', beard: 'tash long', hat: strap() }, { trim: RED, sash: RED }), MID);
   const liang = man('장량', { w: 20, ch: 28, jaw: 0, leg: 69, bw: 22, c: PALE, brow: 'soft', hair: 'part', hat: ribbon }, { trim: RED, sash: K });
   const he = man('소하', { w: 25, ch: 25, jaw: 0.6, leg: 62, c: MID, hat: pen + xian3(TAN), beard: 'goat', brow: 'soft' }, { trim: L, sash: TAN });
