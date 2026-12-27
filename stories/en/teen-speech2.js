@@ -381,7 +381,7 @@ export default {
       ['선생님', 'One of his key ideas was to write each word so its original form stays clear.'],
       ['선생님', 'For example, you write meogeo, eat, with the root meok kept visible, not just as it sounds.'],
       ['정우', 'Then in meokda, meokgo, and meogeo, the root meok stays the same, so the meaning is easy to see.'],
-      ['선생님', 'Yes. Today’s spelling rules come from this idea. He also argued early for spacing between words.'],
+      ['선생님', 'Yes. Today’s spelling rules come from this idea. His grammar also became a base for rules like spacing between words.'],
       ['해설', 'He rushed from school to school to teach Korean.'],
       ['해설', 'He always carried a bundle of books, so he is said to have been nicknamed the bundle teacher.'],
       ['해설', 'He also opened a Korean language school to teach grammar to young people.'],
