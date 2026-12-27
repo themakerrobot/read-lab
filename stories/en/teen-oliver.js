@@ -357,7 +357,7 @@ export default {
       ['해설', 'He boasted loudly in court, but he was sentenced to be sent to a distant penal colony.'],
       ['해설', 'Stealing brought him a little money for a moment. What he lost was his own life.'],
       ['해설', 'On Sunday night, Nancy met Rose and Mr. Brownlow on the steps below London Bridge.'],
-      ['낸시', 'Monks is tall and walks quickly. He often comes to this tavern.'],
+      ['낸시', 'Monks is tall and walks quickly. He often comes to the tavern where our gang meets.'],
       ['해설', 'But someone in the darkness was secretly listening.'],
       ['해설', 'In those days, even a child caught stealing could be sent to a faraway land like Australia.'],
     ],

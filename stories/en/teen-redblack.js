@@ -175,7 +175,7 @@ export default {
       ['쥘리앵', 'From here on, nobody knows me. I start not as a carpenter’s son, but as Julien Sorel.'],
       ['해설', 'Standing before the heavy iron gate of the seminary, he suddenly thought of a prison door.'],
       ['해설', 'An iron cross hung above the gate, and the gate slowly opened.'],
-      ['해설', 'Verrières is not on any map. It is a small town in Franche-Comté invented by the author.'],
+      ['해설', 'The Verrières in this story is a small town in Franche-Comté invented by the author.'],
     ],
   },
 

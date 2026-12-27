@@ -623,7 +623,7 @@ export default {
       ['해설', 'The writer hid in the coal cellar and held his breath. The metal arm dragged the curate away.'],
       ['해설', 'The arm returned and felt around inside the cellar. It brushed the tip of his boot and moved on.'],
       ['글쓴이', 'Please, please, just pass by.'],
-      ['해설', 'On the fifteenth day of his trap, everything outside went quiet. The Martians had gone.'],
+      ['해설', 'On the fifteenth day of being trapped, everything outside went quiet. The Martians had gone.'],
       ['해설', 'Crawling out through the crack, he could not believe his eyes. The whole world had turned red.'],
       ['해설', 'Red weed carried from Mars had grown wildly along the water, covering fields and rivers.'],
       ['해설', 'Choked with red weed, the river overflowed. Familiar villages looked like a strange planet.'],
