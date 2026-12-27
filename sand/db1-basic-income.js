@@ -1,5 +1,5 @@
 // 기본 소득을 준다면(오늘날 한국, 저녁 밥상). ko·en: 단계마다 시작하는 본문 줄 번호. 붉은 모래는 새로 받는 돈에만 씀
-// 할머니 gm — 흰 곱슬머리·둥근 안경·꽃무늬 조끼, 찬성(여) / 삼촌 un — 옆으로 넘긴 머리·짧은 턱수염·가로줄 스웨터, 반대(남) / 다은 de — 한 갈래로 땋은 머리·붉은 머리끈·공책(여)
+// 할머니 gm — 흰 곱슬머리·둥근 안경·꽃무늬 조끼, 찬성(여) / 삼촌 un — 옆으로 넘긴 머리·수염 없음·가로줄 스웨터, 반대(남) / 다은 de — 한 갈래로 땋은 머리·붉은 머리끈·공책(여)
 // 말하는 이의 얼굴은 같은 크기의 둥근 틀. 돈은 단위 없는 동전, 유로만 €. 컵 네 개(5칸)는 왼쪽·오른쪽 붉은 몫의 합이 같음
 import teen from './kit-teen.js';
 export default (k) => {
@@ -33,7 +33,7 @@ export default (k) => {
   const paper = (x, y, w, h, n = 5, r = 0, c = L, g = '') => G(x, y, `${rect(-w / 2, -h / 2, w, h, c, 5)}${n ? scr(-w * 0.38, -h * 0.36, w * 0.76, n, MID, 4, f0((h * 0.76) / n)) : ''}${g}`, 1, 1, r);
   const scho = (x, y, s = 1, c = PALE, g = '') => G(x, y, `${rect(-190, -130, 380, 130, c, 6)}${rect(-46, -176, 92, 176, L, 6)}${clk(0, -138, 22, 9, 0)}${rect(-22, -52, 44, 52, MID, 5)}${list(4, (i) => rect([-172, -112, 64, 124][i], -108, 44, 34, L, 4) + rect([-172, -112, 64, 124][i], -56, 44, 34, L, 4))}${line('M0,-176 V-226', 6)}${box('M0,-226 H42 L32,-212 L42,-198 H0Z', RED, 4)}${g}`, s);
   const gm = doll('할머니', { fem: 1, top: 'blouse', bottom: 'slim', c: L, c2: MID, foot: K, hair: 'wave', hc: L, old: 1, specs: 1, w: 22.5, ch: 24, hat: '', over: `${box('M-22,-80 L-8,-88 L4,-44 L16,-88 L26,-80 L24,2 H-22Z', TAN, 3)}${line('M4,-44 V2', 3)}${[[-13, -34], [15, -40], [-12, -12], [15, -14]].map(([x, y]) => dot(x, y, 4, L, 2)).join('')}` });
-  const un = doll('삼촌', { top: 'tee', bottom: 'slim', c: MID, c2: K, foot: K, hair: 'part', beard: 'goat', bc: K, w: 22.5, ch: 27, jaw: 0.7, bw: 27, over: line('M-23,-70 H27 M-23,-46 H26 M-23,-22 H26', 6, TAN) });
+  const un = doll('삼촌', { top: 'tee', bottom: 'slim', c: MID, c2: K, foot: K, hair: 'part', w: 22.5, ch: 27, jaw: 0.7, bw: 27, over: line('M-23,-70 H27 M-23,-46 H26 M-23,-22 H26', 6, TAN) });
   const de = doll('다은', { fem: 1, top: 'tee', bottom: 'slim', c: PALE, c2: K, foot: K, hair: 'braid', tie: RED, w: 21, ch: 24, tor: 84, leg: 56 });
   const gl = (x = 120, y = 130) => inset(gm, x, y), ur = (x = 1080, y = 130) => inset(un, x, y, {}, -1), dl = (x = 600, y = 110) => inset(de, x, y, {}, 1, 70);
   const coinE = (x, y, r) => coinF(x, y, r, RED, ' ');
