@@ -216,7 +216,7 @@ export default {
       { q: 'Which two places did the Pacific silver ships connect?', c: ['Acapulco and Manila', 'Lisbon and Japan', 'Fujian and London', 'Potosí and Madrid'], a: 0 },
     ],
     lines: [
-      ['해설', 'I am a silver coin, old and worn at the edges. Today, let me tell my story.'],
+      ['해설', 'Here is a silver coin, old and worn at the edges. Today, the coin tells its own story.'],
       ['은화', 'I was born in a red mountain in the Andes, at Potosí, in today’s Bolivia.'],
       ['은화', 'Silver was found there in 1545, and a city rose in that high, cold place.'],
       ['은화', 'By about 1600, more than a hundred thousand people lived there.'],
