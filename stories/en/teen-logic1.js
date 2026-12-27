@@ -271,7 +271,7 @@ export default {
       ['영양사', 'There are four cases. Both, only milk, only peanuts, or neither.'],
       ['영양사', 'It does not contain both. How many boxes does that rule out?'],
       ['은별', 'Just the first one. The peanuts-only box is still there!'],
-      ['영양사', 'Right. Deny a whole and sentence, and you only learn that at least one part is false.'],
+      ['영양사', 'Right. Deny a whole “and” sentence, and you only learn that at least one part is false.'],
       ['태오', 'No milk, or no peanuts, or neither one.'],
       ['영양사', 'Now deny this. It contains milk or peanuts.'],
       ['태오', 'It has no milk and it has no peanuts. Only the last box is left.'],

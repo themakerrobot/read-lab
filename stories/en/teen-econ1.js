@@ -634,7 +634,7 @@ export default {
       ['월리스', 'Take easy numbers. We have a thousand members, and each year about twenty leave a widow.'],
       ['월리스', 'If we give each widow 100 pounds, we need 2,000 pounds a year.'],
       ['웹스터', 'Shared by a thousand, that is two pounds each!'],
-      ['월리스', 'With only ten members, this would be dangerous. Two deaths in one year could empty the box.'],
+      ['월리스', 'With only ten members, this would be dangerous. Even one death in a year would cost more than the box holds.'],
       ['해설', 'They collected church records, and the mathematician Colin Maclaurin helped them check their work.'],
       ['웹스터', 'What if healthy young ministers stay out, and only the old and sick join?'],
       ['월리스', 'Then the price goes up, and more healthy people leave. We must all join together.'],
