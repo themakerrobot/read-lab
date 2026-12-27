@@ -450,7 +450,7 @@ export default {
       ['조너선', 'Mina, it is over. You are free now.'],
       ['퀸시', 'Don’t grieve. Look at Mrs. Harker’s forehead. Seeing that is enough for me.'],
       ['해설', 'Quincey died smiling in his friends’ arms. The sunset turned the castle walls red.'],
-      ['해설', 'Seven years later, Jonathan and Mina had a son. They named him Quincey.'],
+      ['해설', 'Seven years passed. By then, Jonathan and Mina had a young son named Quincey.'],
       ['반헬싱', 'Someday this boy will know how brave his mother was.'],
       ['해설', 'Bram Stoker died in London in 1912.'],
     ],
