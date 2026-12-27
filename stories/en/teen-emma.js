@@ -383,7 +383,7 @@ export default {
       ['해설', 'When Emma got home, Mr. Knightley was just about to leave for London.'],
       ['나이틀리', 'I am going to my brother’s for a few days. Emma, I hear you visited Miss Bates.'],
       ['해설', 'He took her hand and almost raised it to his lips. Then he pressed it warmly and left.'],
-      ['해설', 'A few days later, news came that Frank’s aunt, Mrs. Churchill, had died at Enscombe.'],
+      ['해설', 'A few days later, news came that Frank’s aunt, Mrs. Churchill, had died.'],
       ['해설', 'About ten days after that, Mr. Weston came with a serious face and took Emma to Randalls.'],
       ['웨스턴부인', 'Emma, don’t be shocked. Frank and Jane have been secretly engaged since last autumn.'],
       ['엠마', 'What? Since Weymouth? So they have been deceiving everyone all this time?'],

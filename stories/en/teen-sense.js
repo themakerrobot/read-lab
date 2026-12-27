@@ -132,7 +132,7 @@ export default {
       ['엘리너', 'What happened to her?'],
       ['브랜던', 'The world changed her heart. And not for the better.'],
       ['해설', 'He said no more. Elinor sensed an old sorrow inside his silence.'],
-      ['해설', 'As summer went on, people in Barton whispered that Marianne and Willoughby would soon be engaged.'],
+      ['해설', 'As autumn went on, people in Barton whispered that Marianne and Willoughby would soon be engaged.'],
       ['해설', 'In Austen’s time, sensibility meant a delicate heart that felt even small things very deeply.'],
     ],
   },
