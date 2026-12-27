@@ -244,4 +244,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'ec1-compound', 'ec1-oppcost', 'ec1-islands', 'ec1-inflation', 'ec1-hand', 'ec1-monopoly', 'ec1-chimney', 'ec1-lighthouse', 'ec1-jobless', 'ec1-gini', 'ec1-keynes', 'ec1-nudge',
   'tt1-newlunch', 'tt1-quitclub', 'tt1-grandpa', 'tt1-alone', 'tt1-apology', 'tt1-speech', 'tt1-screen', 'tt1-loss', 'tt1-room', 'tt1-bystander', 'tt1-dream', 'tt1-graduate', 'mt1-zero', 'mt1-pythagoras', 'mt1-infinite-hotel', 'mt1-fibonacci', 'mt1-pi', 'mt1-gauss', 'mt1-konigsberg', 'mt1-fermat', 'mt1-average', 'mt1-descartes', 'mt1-imaginary', 'mt1-galois',
   'ec1-sunkcost', 'ec1-pizza', 'ec1-elastic', 'ec1-exchange', 'ec1-bank', 'ec1-credit', 'ec1-company', 'ec1-insurance',
+  'kh1-comb', 'kh1-dolmen', 'kh1-eight-laws', 'kh1-gaya-iron', 'kh1-stele', 'kh1-muryeong', 'kh1-seven', 'kh1-bone-rank',
 ]);
