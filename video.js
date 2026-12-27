@@ -1,11 +1,11 @@
-// 영상(MP4) 만들기: 지금 연 이야기를 보고 있는 그림(모래그림 또는 3D: 걷기·말할 때 들썩임·카메라 다가감) 그대로 자막·이름 말풍선·날씨와 함께
+// 영상(MP4) 만들기: 지금 연 이야기를 모래그림 그대로 자막·이름 말풍선·날씨와 함께
 // 그리고, AI 목소리와 효과음을 섞어 이 기기 안에서 MP4로 만듦(서버로 보내지 않음).
-// - 그림: scene3d 를 1/24초씩 넘기며 1280×720 으로 그림 → 자막 등을 덧그림 → WebCodecs VideoEncoder(H.264, 안 되면 VP9·AV1)
+// - 그림: 모래그림을 1/24초씩 넘기며 1280×720 으로 그림 → 자막 등을 덧그림 → WebCodecs VideoEncoder(H.264, 안 되면 VP9·AV1)
 // - 소리: 문장 소리를 OfflineAudioContext 에 차례로 놓고(나이 음높이는 재생 속도로) 효과음을 그 낱말 자리에 더함,
 //         배경음악(bgm.js)을 처음부터 끝까지 한꺼번에 예약하고 목소리 나올 때 줄임(앱과 같게)
 //         → AudioEncoder(AAC, 안 되면 Opus)
 // - 묶기: mp4-muxer 5.2.1(MIT, vendor/mp4-muxer)
-// 만든 뒤에는 MP4만 보면 되므로 다시 볼 때 목소리 합성·3D 그리기가 없음.
+// 만든 뒤에는 MP4만 보면 되므로 다시 볼 때 목소리 합성·그림 그리기가 없음.
 
 const W = 1280, H = 720, FPS = 24, RATE = 48000;
 const PH = 624; // 그림 높이. 그 아래 96px 은 자막 자리(그림을 가리지 않음)
@@ -200,7 +200,7 @@ function wrapWords(g, words, maxW) {
 /**
  * o: {
  *   title, sub(출처·지은이), lines: [{ text, title, name, color, fig, weather, tod, sfx:{name,frac}|null, gapMs, leadMs, rate }],
- *   synth(i) → Promise<Float32Array>, srcRate, scene(scene3d 또는 sand), stars, reduce, makeSfx(getCtx)|null,
+ *   synth(i) → Promise<Float32Array>, srcRate, scene(sand), stars, reduce, makeSfx(getCtx)|null,
  *   onProgress(kind, n, total), isCancelled()
  * } → Promise<Blob>
  */
@@ -287,7 +287,7 @@ export async function makeVideo(o) {
     ad.close();
   }
 
-  // 5) 그림: 3D를 1/24초씩 넘기며 그리고 덧그림
+  // 5) 그림: 모래그림을 1/24초씩 넘기며 그리고 덧그림
   const cvs = document.createElement('canvas');
   cvs.width = W; cvs.height = H;
   const g = cvs.getContext('2d');
@@ -295,10 +295,10 @@ export async function makeVideo(o) {
   try { await Promise.all([document.fonts.load(`36px ${FONT_B}`, all), document.fonts.load(`700 36px ${FONT_B}`, all), document.fonts.load(`36px ${FONT_T}`, all)]); } catch (_) { /* 기본 글꼴 */ }
   const weather = makeWeather();
   const figs = [...new Set(L.map((l) => l.fig).filter(Boolean))];
-  const PW = o.wide ? W : Math.round((PH * 16) / 9); // 모래그림은 16:9 그대로, 3D는 옆까지 채움
+  const PW = o.wide ? W : Math.round((PH * 16) / 9); // 모래그림은 16:9 그대로
   const OX = (W - PW) / 2;
   const gl = o.scene.record(PW, PH);
-  if (!gl) throw new Error('no 3d');
+  if (!gl) throw new Error('no webgl');
   const base = performance.now();
   // 밤·저녁 덧칠 세기(0~1): 앱의 CSS처럼 1.6초에 걸쳐 바뀜
   const tint = { night: L[0].tod === 'night' ? 1 : 0, dusk: L[0].tod === 'dusk' ? 1 : 0 };
