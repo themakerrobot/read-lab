@@ -269,7 +269,7 @@ export default {
       ['해설', 'With Wemmick’s help, he used his own money to get Herbert a place in a trading company.'],
       ['허버트', 'Handel, listen! I’ve got a place in a company! My luck has finally turned!'],
       ['해설', 'Herbert never knew the money came from Pip. It was the best fruit his fortune ever bore.'],
-      ['해설', 'In Pip’s twenty-third year, on a stormy night, strange footsteps came up the stairs.'],
+      ['해설', 'When Pip was twenty-three, on a stormy night, strange footsteps came up the stairs.'],
       ['해설', 'In David Copperfield, too, Dickens had told the story through the hero looking back in the first person.'],
     ],
   },
