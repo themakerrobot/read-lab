@@ -4,12 +4,12 @@
 import teen from './kit-teen.js';
 export default (k) => {
   const T = teen(k), { K, L, RED, A, G, at, TAN, MID, PALE, line, box, rect, dot, oval, list, dim, SC, rain, snow, alt, doll, bust, aura, gloom, drizzle } = T;
-  const GR = '#9c8258', BR = '#5a3c20', HS = '#dab684', AU = '#8a5a2c';
+  const GR = '#9c8258', BR = '#5a3c20', HS = '#dab684', HG = '#c4955c', AU = '#8a5a2c';
   const clip = (d, g) => { const i = `wh${T.uidT()}`; return `<clipPath id="${i}"><path d="${d}"/></clipPath><g clip-path="url(#${i})">${g}</g>`; };
   const per = (name, v, H = null, hB = '') => { const h = H || {}, mk = (w, more = {}) => doll(name, { ...v, ...(H ? { hat: h[w] || h.q } : {}), ...more }), P0 = { q: mk('q'), front: mk('front'), side: mk('side'), back: mk('back', { over: hB }) }, pk = (o = {}) => P0[o.view || v.view || 'q']; const f = (x, y, s = 1, o = {}, d = 1) => pk(o)(x, y, s, o, d); f.at = (o = {}, d = 1) => pk(o).at(o, d); f.who = name; f.v = v; return f; };
   const crav = (t = 104) => `${box(`M-13,${-t - 7} Q0,${-t + 5} 15,${-t - 7} V${-t + 9} Q1,${-t + 20} -13,${-t + 9}Z`, L, 3)}${box(`M-5,${-t + 14} L-10,${-t + 42} Q2,${-t + 48} 14,${-t + 42} L8,${-t + 14}Z`, L, 2.6)}`;
   const queue = (c = K, x = '') => ({ q: `${box('M-22,6 C-34,14 -36,34 -30,50 Q-22,48 -20,36 Q-16,22 -14,14Z', c, 3)}${line('M-32,18 L-17,16', 6, TAN)}${x}`, front: x, side: `${box('M-22,6 C-36,14 -38,36 -32,54 Q-24,50 -20,36 Q-14,20 -12,12Z', c, 3)}${line('M-34,18 L-16,16', 6, TAN)}${x}`, back: `${box('M-9,12 L-7,58 Q0,64 7,58 L9,12Z', c, 3)}${box('M-14,14 L14,24 V14 L-14,24Z', TAN, 3)}` });
-  const heV = { hair: 'part', hc: K, skin: HS, brow2: 1, top: 'coat', c: K, c2: BR, bottom: 'slim', foot: K, w: 22, ch: 31, jaw: 0.75, leg: 76, tor: 106, bw: 30, al: 45, over: crav(106) };
+  const heV = { hair: 'part', hc: K, skin: HS, glove: HG, brow2: 1, top: 'coat', c: K, c2: BR, bottom: 'slim', foot: K, w: 22, ch: 31, jaw: 0.75, leg: 76, tor: 106, bw: 30, al: 45, over: crav(106) };
   const heO = per('히스클리프', { ...heV, c: BR, c2: K, old: 1, over: line('M-12,-106 L2,-70 L18,-106', 3, L) }, queue(K, line('M-19,-6 q-2,8 -1,14 M-14,-10 q-2,8 -1,16', 2.6, L)));
   // 캐시(딸) — 연한 금빛 짧은 곱슬머리, 짙은 눈, 엇갈린 흰 목수건
   const puffs = (c, pts) => pts.map(([a, b, r]) => dot(a, b, r, c, 2.8)).join('') + pts.map(([a, b, r]) => dot(a, b, r - 2.6, c)).join('');
@@ -18,7 +18,7 @@ export default (k) => {
   const cyV = { fem: 1, hair: 'none', top: 'gown', bottom: 'chima', c: MID, c2: MID, foot: K, leg: 58, tor: 86, bw: 20, w: 21, ch: 25, over: fichu(86) };
   const cy = per('캐시', cyV, curl());
   // 넬리 — 둥근 얼굴, 띠 두른 불룩한 머리쓰개, 줄무늬 앞치마 / 나이 들면 주름
-  const mob = { q: `${box('M-23,6 Q-30,2 -25,-8 L-16,-14 L-14,10Z', AU, 2.6)}${box('M-29,-8 C-44,-34 -16,-56 2,-52 C28,-56 40,-32 27,-12 Q0,-28 -29,-8Z', L, 4)}${line('M-33,-22 Q0,-44 32,-24', 6, MID)}${box('M-31,-4 Q0,-28 30,-8 L31,-15 Q0,-35 -32,-12Z', L, 2.6)}`, back: `${box('M-28,8 C-42,-38 -14,-56 0,-54 C14,-56 42,-38 28,8 Q0,24 -28,8Z', L, 4)}${line('M-29,2 Q0,20 29,2', 6, MID)}` };
+  const mob = { q: `${box('M-23,6 Q-30,2 -25,-8 L-16,-14 L-14,10Z', AU, 2.6)}${box('M-29,-8 C-44,-34 -16,-56 2,-52 C28,-56 40,-32 27,-12 Q0,-28 -29,-8Z', L, 4)}${line('M-33,-22 Q0,-44 32,-24', 6, MID)}${box('M-31,-4 Q0,-28 30,-8 L31,-15 Q0,-35 -32,-12Z', L, 2.6)}`, back: `${box('M-19,2 Q-20,22 -12,26 Q0,30 12,26 Q20,22 19,2Z', AU, 3)}${box('M-30,4 C-44,-38 -16,-57 0,-55 C16,-57 44,-38 30,4 Q24,13 18,5 Q12,14 6,6 Q0,15 -6,6 Q-12,14 -18,5 Q-24,13 -30,4Z', L, 4)}${line('M-34,-14 Q0,2 34,-14', 7, MID)}${line('M0,-50 V-20 M-14,-46 Q-19,-32 -19,-20 M14,-46 Q19,-32 19,-20', 2.4, TAN)}` };
   const nelV = { fem: 1, hair: 'none', w: 23, ch: 23, jaw: 0.3, top: 'gown', bottom: 'chima', c: MID, c2: MID, apron: 1, foot: K, bw: 23, leg: 57, tor: 88, over: fichu(88) };
   const nel = per('넬리', nelV, mob), nelO = per('넬리', { ...nelV, old: 1, bw: 25, c: BR, c2: BR }, mob);
   // 에드거 — 흰빛 금발, 귀 위로 만 머리와 검은 리본, 옅은 비단 외투 / 나이 들면 주름과 짙은 외투
@@ -88,7 +88,7 @@ export default (k) => {
     // 14 들판에서만 만나거라
     S1([25], 'late', [0.45, 0.4], () => `${parl(580)}${tallW(880, 70, 220, 350, { g: `${T.ridge(270, GR, 0.7)}${box('M870,340 H1110 V430 H870Z', TAN, 3)}` })}${chr(420, 655, 1.7)}${edO(420, 655, 1.55, { n: 1, pose: 'stool', mood: at.line === 26 ? 'talk' : 'calm', brow: 'sad', arm: [60, 30], arm2: [42, 54] })}${G(420, 655, box('M-10,-110 Q60,-128 90,-90 L96,-10 Q40,4 -6,-6Z', MID, 5) + line('M20,-104 L24,-10 M54,-102 L62,-8', 3, PALE), 1.1)}${nelO(720, 655, 1.55, { mood: at.line === 25 ? 'talk' : 'worry', brow: 'sad', arm: [40, 20], arm2: [46, 16] }, -1)}`),
     // 15 시름시름 앓는 겨울
-    S1([27], 'winter', [0.55, 0.35], () => `${parl(600)}${T.shade('M-40,-20 H1240 V720 H-40Z', 0.12, 0.35)}${tallW(520, 40, 400, 460, { cur: MID, g: `${box('M510,330 C640,300 800,320 930,300 V510 H510Z', L, 4)}${T.tree(830, 400, 0.9, 'bare')}${T.snow(26, TAN, 480)}` })}${edO(600, 700, 1.75, { view: 'back', hd: 8 })}${tabW(220, 660, 260, 150, AU, `${T.steamT(250, 460, 0.6, 2, MID)}${T.bowl(250, 498, 0.9)}${G(170, 500, box('M-16,0 V-50 L-7,-66 V-86 H7 V-66 L16,-50 V0Z', PALE, 4))}`)}`),
+    S1([27], 'winter', [0.55, 0.35], () => `${parl(600)}${T.shade('M-40,-20 H1240 V720 H-40Z', 0.12, 0.35)}${tallW(520, 40, 400, 460, { cur: MID, g: `${box('M510,330 C640,300 800,320 930,300 V510 H510Z', L, 4)}${T.tree(620, 400, 0.9, 'bare')}${T.snow(26, TAN, 480)}` })}${edO(810, 700, 1.75, { view: 'back', hd: 8 })}${tabW(220, 660, 260, 150, AU, `${T.steamT(250, 460, 0.6, 2, MID)}${T.bowl(250, 498, 0.9)}${G(170, 500, box('M-16,0 V-50 L-7,-66 V-86 H7 V-66 L16,-50 V0Z', PALE, 4))}`)}`),
     // 16 황야와 키퍼를 사랑한 작가
     S1([28], 'late', [0.45, 0.35], () => `${moorW(340, { f: L, n: 44 })}${em(500, 640, 1.55, { mood: 'faint', look: [1, 0], arm: [40, 60], arm2: [24, 78] })}${G(720, 645, `${line(alt('M-66,-60 L-74,-4 M-46,-60 L-44,-2 M40,-60 L38,-2 M58,-60 L66,-4', 'M-66,-60 L-60,-2 M-46,-60 L-56,-4 M40,-60 L50,-4 M58,-60 L54,-2'), 18, K)}${line('M-80,-96 C-110,-110 -120,-140 -112,-156', 11)}${box('M-88,-70 C-96,-120 -40,-124 30,-120 C50,-160 100,-170 118,-140 C140,-134 146,-112 130,-104 C112,-96 88,-98 76,-88 C70,-60 40,-52 0,-54 C-50,-52 -84,-52 -88,-70Z', AU, 5)}${box('M62,-150 C46,-140 44,-116 56,-104 L78,-134Z', K, 3)}${dot(100, -136, 4.4, K)}${dot(136, -120, 6)}${line('M54,-96 Q66,-80 78,-86', 8, TAN)}`, 1.25)}${T.bird(900, 120, 0.8)}${T.bird(990, 170, 0.6)}`),
   ];

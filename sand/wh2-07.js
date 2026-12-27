@@ -4,14 +4,14 @@
 import teen from './kit-teen.js';
 export default (k) => {
   const T = teen(k), { K, L, RED, G, at, TAN, MID, PALE, line, box, rect, dot, oval, list, dim, SC, rain, snow, alt, sil, doll, bust, aura, gloom, drizzle } = T;
-  const GR = '#9c8258', BR = '#5a3c20', HS = '#dab684', AU = '#8a5a2c';
+  const GR = '#9c8258', BR = '#5a3c20', HS = '#dab684', HG = '#c4955c', AU = '#8a5a2c';
   const clip = (d, g) => { const i = `wh${T.uidT()}`; return `<clipPath id="${i}"><path d="${d}"/></clipPath><g clip-path="url(#${i})">${g}</g>`; };
   const per = (name, v, H = null, hB = '') => { const h = H || {}, mk = (w, more = {}) => doll(name, { ...v, ...(H ? { hat: h[w] || h.q } : {}), ...more }), P0 = { q: mk('q'), front: mk('front'), side: mk('side'), back: mk('back', { over: hB }) }, pk = (o = {}) => P0[o.view || v.view || 'q']; const f = (x, y, s = 1, o = {}, d = 1) => pk(o)(x, y, s, o, d); f.at = (o = {}, d = 1) => pk(o).at(o, d); f.who = name; f.v = v; return f; };
   const plus = (H, X) => ({ q: H.q + (X.q || ''), front: H.front + (X.front ?? X.q ?? ''), side: H.side + (X.side ?? X.q ?? ''), back: H.back + (X.back ?? X.q ?? '') });
   const crav = (t = 104) => `${box(`M-13,${-t - 7} Q0,${-t + 5} 15,${-t - 7} V${-t + 9} Q1,${-t + 20} -13,${-t + 9}Z`, L, 3)}${box(`M-5,${-t + 14} L-10,${-t + 42} Q2,${-t + 48} 14,${-t + 42} L8,${-t + 14}Z`, L, 2.6)}`;
-  const heY = per('히스클리프', { hair: 'shag', hc: K, skin: HS, brow2: 1, top: 'blouse', c: MID, c2: BR, bottom: 'slim', foot: K, patch: 1, w: 22, ch: 28, leg: 62, tor: 92, bw: 25, over: line('M-8,-94 L2,-66 L14,-94', 3) });
+  const heY = per('히스클리프', { hair: 'shag', hc: K, skin: HS, glove: HG, brow2: 1, top: 'blouse', c: MID, c2: BR, bottom: 'slim', foot: K, patch: 1, w: 22, ch: 28, leg: 62, tor: 92, bw: 25, over: line('M-8,-94 L2,-66 L14,-94', 3) });
   const queue = (c = K, x = '') => ({ q: `${box('M-22,6 C-34,14 -36,34 -30,50 Q-22,48 -20,36 Q-16,22 -14,14Z', c, 3)}${line('M-32,18 L-17,16', 6, TAN)}${x}`, front: x, side: `${box('M-22,6 C-36,14 -38,36 -32,54 Q-24,50 -20,36 Q-14,20 -12,12Z', c, 3)}${line('M-34,18 L-16,16', 6, TAN)}${x}`, back: `${box('M-9,12 L-7,58 Q0,64 7,58 L9,12Z', c, 3)}${box('M-14,14 L14,24 V14 L-14,24Z', TAN, 3)}` });
-  const heV = { hair: 'part', hc: K, skin: HS, brow2: 1, top: 'coat', c: K, c2: BR, bottom: 'slim', foot: K, w: 22, ch: 31, jaw: 0.75, leg: 76, tor: 106, bw: 30, al: 45, over: crav(106) };
+  const heV = { hair: 'part', hc: K, skin: HS, glove: HG, brow2: 1, top: 'coat', c: K, c2: BR, bottom: 'slim', foot: K, w: 22, ch: 31, jaw: 0.75, leg: 76, tor: 106, bw: 30, al: 45, over: crav(106) };
   const heO = per('히스클리프', { ...heV, c: BR, c2: K, old: 1, over: line('M-12,-106 L2,-70 L18,-106', 3, L) }, queue(K, line('M-19,-6 q-2,8 -1,14 M-14,-10 q-2,8 -1,16', 2.6, L)));
   // 캐시(딸) — 연한 금빛 짧은 곱슬머리, 짙은 눈, 엇갈린 흰 목수건
   const puffs = (c, pts) => pts.map(([a, b, r]) => dot(a, b, r, c, 2.8)).join('') + pts.map(([a, b, r]) => dot(a, b, r - 2.6, c)).join('');
@@ -23,7 +23,7 @@ export default (k) => {
   // 언쇼씨 — 흰 뒤묶음 머리, 넓은 챙 모자, 누런 큰 외투
   const wide = (c = MID) => ({ q: `${box('M-22,-18 C-24,-46 24,-46 24,-20Z', c, 4)}${box('M-52,-12 Q0,-32 52,-14 Q20,-6 0,-13 Q-22,-5 -52,-12Z', c, 4)}${line('M-22,-22 Q0,-30 24,-23', 4)}` });
   // 넬리 — 둥근 얼굴, 띠 두른 불룩한 머리쓰개, 줄무늬 앞치마 / 나이 들면 주름
-  const mob = { q: `${box('M-23,6 Q-30,2 -25,-8 L-16,-14 L-14,10Z', AU, 2.6)}${box('M-29,-8 C-44,-34 -16,-56 2,-52 C28,-56 40,-32 27,-12 Q0,-28 -29,-8Z', L, 4)}${line('M-33,-22 Q0,-44 32,-24', 6, MID)}${box('M-31,-4 Q0,-28 30,-8 L31,-15 Q0,-35 -32,-12Z', L, 2.6)}`, back: `${box('M-28,8 C-42,-38 -14,-56 0,-54 C14,-56 42,-38 28,8 Q0,24 -28,8Z', L, 4)}${line('M-29,2 Q0,20 29,2', 6, MID)}` };
+  const mob = { q: `${box('M-23,6 Q-30,2 -25,-8 L-16,-14 L-14,10Z', AU, 2.6)}${box('M-29,-8 C-44,-34 -16,-56 2,-52 C28,-56 40,-32 27,-12 Q0,-28 -29,-8Z', L, 4)}${line('M-33,-22 Q0,-44 32,-24', 6, MID)}${box('M-31,-4 Q0,-28 30,-8 L31,-15 Q0,-35 -32,-12Z', L, 2.6)}`, back: `${box('M-19,2 Q-20,22 -12,26 Q0,30 12,26 Q20,22 19,2Z', AU, 3)}${box('M-30,4 C-44,-38 -16,-57 0,-55 C16,-57 44,-38 30,4 Q24,13 18,5 Q12,14 6,6 Q0,15 -6,6 Q-12,14 -18,5 Q-24,13 -30,4Z', L, 4)}${line('M-34,-14 Q0,2 34,-14', 7, MID)}${line('M0,-50 V-20 M-14,-46 Q-19,-32 -19,-20 M14,-46 Q19,-32 19,-20', 2.4, TAN)}` };
   const nelV = { fem: 1, hair: 'none', w: 23, ch: 23, jaw: 0.3, top: 'gown', bottom: 'chima', c: MID, c2: MID, apron: 1, foot: K, bw: 23, leg: 57, tor: 88, over: fichu(88) };
   const nel = per('넬리', nelV, mob), nelO = per('넬리', { ...nelV, old: 1, bw: 25, c: BR, c2: BR }, mob);
   // 에드거 — 흰빛 금발, 귀 위로 만 머리와 검은 리본, 옅은 비단 외투 / 나이 들면 주름과 짙은 외투
@@ -79,11 +79,11 @@ export default (k) => {
     // 1 사랑받으며 자란 아이
     S1([0], 'day', [0.5, 0.3], () => `${T.ridge(300, GR, 0.4)}${box('M-40,470 H1240 V720 H-40Z', TAN, 4)}${TG(310, 480, 0.7)}${elm(1130, 520, 1)}${cyK(560, 640, 1.5, { pose: 'run', mood: 'laugh', arm: [56, -14], arm2: [48, 10] })}${edO(850, 652, 1.5, { pose: 'kneel', mood: 'smile', arm: [68, 0], arm2: [60, 16] }, -1)}${[[110, 640], [220, 666], [400, 660], [1010, 660], [1100, 630]].map(([a, b], i) => bloomW(a, b, 1.1, i % 2 ? L : RED)).join('')}`),
     // 2 담장 안의 아이
-    S1([3], 'day', [0.55, 0.35], () => `${T.ridge(230, MID, 0.65)}${G(940, 222, WH(0, 0, 0.18))}${T.ridge(330, GR, 0.7, 60)}${box('M-40,500 H1240 V720 H-40Z', TAN, 4)}${pwall(560, 190)}${rect(700, 300, 170, 262, TAN, 5)}${line(list(6, (i) => `M${718 + i * 28},310 V558 `) + 'M700,360 H870 M700,500 H870', 9, BR)}${cyK(780, 650, 1.45, { view: 'back', arm: [30, -20], arm2: [-30, -20] })}${nelO(420, 652, 1.6, { n: 1, mood: 'talk', arm: [40, 24], arm2: [46, 20], look: [1, 0.4] })}`),
+    S1([3], 'day', [0.55, 0.35], () => `${T.ridge(230, MID, 0.65)}${G(940, 222, WH(0, 0, 0.18))}${T.ridge(330, GR, 0.7, 60)}${box('M-40,500 H1240 V720 H-40Z', TAN, 4)}${pwall(560, 190)}${rect(690, 400, 190, 162, TAN, 5)}${line(list(6, (i) => `M${710 + i * 30},410 V558 `) + 'M690,440 H880 M690,520 H880', 9, BR)}${cyK(780, 650, 1.45, { view: 'back', arm: [30, -20], arm2: [-30, -20] })}${nelO(420, 652, 1.6, { n: 1, mood: 'talk', arm: [40, 24], arm2: [46, 20], look: [1, 0.4] })}`),
     // 3 금빛 바위 언덕
     S1([4], 'dusk', [0.7, 0.25], () => `${T.ridge(330, GR, 0.9)}${aura(900, 230, 300, 0.95, '#ffe9b0')}${crag(900, 356, 0.75, TAN)}${T.ridge(370, GR, 0.95, 70)}${box('M-40,480 H1240 V720 H-40Z', TAN, 4)}${pwall(560, 60)}${cyK(330, 655, 1.7, { n: 1, view: 'q', mood: at.line === 4 ? 'talk' : 'smile', look: [1, -0.8], arm: [66, -34], arm2: [30, 40] })}${nelO(590, 655, 1.55, { n: 1, mood: at.line === 5 ? 'talk' : 'faint', arm: [34, 30], arm2: [40, 26] }, -1)}`),
     // 4 남쪽으로 떠나는 길
-    S1([6], 'day', [0.5, 0.35], () => `${moorW(330, { f: L })}${box('M-40,620 C300,560 560,560 760,460 C860,410 940,400 1040,396 L1060,402 C960,420 880,440 800,500 C660,610 360,640 -40,712Z', PALE, 4)}${G(620, 560, coachW(0, 0, 0.75, 1, clip('M-82,-188 h72 v60 h-72Z', bust(edO, -44, -112, 0.6, { mood: 'sad' }))))}${lett(210, 200, 190, -8)}${T.bird(900, 120, 0.8)}${T.bird(980, 90, 0.6)}`),
+    S1([6], 'day', [0.5, 0.35], () => `${moorW(330, { f: L })}${box('M-40,620 C300,560 560,560 760,460 C860,410 940,400 1040,396 L1060,402 C960,420 880,440 800,500 C660,610 360,640 -40,712Z', PALE, 4)}${G(620, 560, coachW(0, 0, 0.75, 1, clip('M-82,-188 h72 v60 h-72Z', bust(edO, -44, -112, 0.6, { mood: 'sad' }))))}${T.think(560, 150, 120, lett(-75, -45, 150, -6), [600, 400], 170)}${T.bird(900, 120, 0.8)}${T.bird(980, 90, 0.6)}`),
     // 5 조랑말을 타고 바위로
     S1([7], 'day', [0.6, 0.35], () => `${T.ridge(330, GR, 0.4)}${box('M-40,540 C300,560 700,470 1240,480 V720 H-40Z', TAN, 4)}${crag(870, 500, 1.65, GR)}${ling(-10, 1200, 570, 690, 30)}${ride(cyR, 300, 630, 1.35, 1, { c: PALE, o: { mood: 'laugh', look: [1, -0.6] }, ws: 0.95 })}${T.bird(560, 130, 0.9)}${T.bird(480, 180, 0.6)}`),
     // 6 낯선 부엌에서
@@ -99,7 +99,7 @@ export default (k) => {
     // 11 보내기 싫은 아이
     S1([21], 'night', [0.4, 0.45], () => `${parl(580, { night: 1 })}${tallW(980, 80, 150, 320, { night: 1 })}${bed4(420, 655, 1.05, lie(lnK, 92, -118, 1.2, { eyes: 'shut', mood: 'shut' }))}${aura(250, 400, 260, 0.75)}${edO(300, 652, 1.5, { n: 1, mood: 'talk', brow: 'sad', hd: 8, arm: [58, 14], hold: cndl(4, 2, 0.8, 2), arm2: [40, 50] })}${nelO(130, 652, 1.4, { mood: 'sad', arm: [30, 40], arm2: [36, 36] })}`),
     // 12 새벽 황야를 건너
-    S1([22], 'dawn', [0.6, 0.35], () => `${moorW(360, { f: L })}${WH(950, 330, 0.42)}${fir(1090, 335, 0.38)}${T.mist(480, 3, 0.45)}${ride(lnK, 430, 610, 1.15, 1, { c: BR, o: { eyes: 'shut', mood: 'shut', hd: 14 }, ws: 0.95 })}${nelO(660, 632, 1.25, { pose: 'walk', mood: 'sad', arm: [-34, 30], arm2: [28, 76] })}`),
+    S1([22], 'dawn', [0.6, 0.35], () => `${moorW(360, { f: L })}${WH(950, 330, 0.42)}${fir(1090, 335, 0.38)}${T.mist(480, 3, 0.45)}${ride(lnK, 430, 610, 1.15, 1, { c: BR, o: { eyes: 'shut', mood: 'shut', hd: 14 }, ws: 0.95 })}${nelO(745, 640, 1.25, { mood: 'sad', arm: [62, 6], arm2: [24, 70] }, -1)}${line('M622,390 Q630,450 656,512', 4)}`),
     // 13 이게 내 아들이라고
     S1([23], 'dawn', [0.5, 0.4], () => `${hall(580)}${drA(90, 582, 200, 400, { open: 1, lit: 1 })}${heO(820, 655, 1.75, { n: 1, mood: at.line === 23 ? 'talk' : 'glare', brow: 'mad', hd: 10, look: [1, 0.8], arm: [58, 34], arm2: [26, 82] }, -1)}${lnK(560, 655, 1.4, { n: 1, mood: at.line === 24 ? 'cry' : 'worry', eyes: 'dot', mouth: at.line === 24 ? 'open' : 'sad', arm: [40, 10], arm2: [44, 16] }, -1)}${nelO(420, 655, 1.5, { mood: 'worry', arm: [50, 40], arm2: [30, 60] })}`),
     // 14 건너편 땅을 보는 눈

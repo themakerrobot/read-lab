@@ -2,7 +2,7 @@
 // 인물은 kit-hanwar.js: 제갈량 윤건·콧수염과 염소수염·깃털 부채 / 마속 검은 관·콧수염·옅은 갑옷(묶여서는 관 없이) / 왕평 넓은 턱·황토 투구·성긴 수염 / 사마의 갑옷·긴 얼굴·긴 수염 / 장합 붉은 술 투구·검은 갑옷·밤색 수염
 import hanwar from './kit-hanwar.js';
 export default (k) => {
-  const H = hanwar(k), { K, L, RED, A, G, S, TAN, MID, PALE, line, box, rect, dot, oval, list, dim, sil, aura, bust, zhugeO: zhuge, masu, pingW, simaA, zhanghe, liuO, sold, off } = H;
+  const H = hanwar(k), { K, L, RED, A, G, S, TAN, MID, PALE, line, box, rect, dot, oval, list, dim, sil, aura, bust, zhugeO: zhuge, masu, pingW, chan2, simaA, zhanghe, liuO, sold, off } = H;
   const Z = (l, ...r) => S(l, l, ...r);
   const rope = (d, w = 1) => line(d, 17 * w) + line(d, 9 * w, TAN);
   // 가정의 산: 어느 칸에서나 같은 윤곽(가운데가 솟고 오른쪽 어깨가 낮음)
@@ -14,7 +14,7 @@ export default (k) => {
     // 1 가정을 노리는 사마의
     Z(0, 'day', [0.5, 0.35], () => `${H.hills(220, PALE, 1)}${H.ground(300)}${H.host(520, 1220, 430, { n: 24, s: 0.62, flag: 6, rows: 5 })}${aura(330, 330, 380, 0.95)}${box('M560,640 L640,500 H1120 L1200,640Z', L, 6)}${line('M620,620 C720,540 860,600 960,540 S1080,520 1110,510', 9, RED)}${box('M900,560 L930,520 L956,540 L986,500 L1016,556Z', MID, 4)}${dot(884, 572, 15, 'none', 6)}${bust(simaA, 300, 410, 3.3, { n: 1, view: 'q', mood: 'talk', brow: 'mad', eyes: 'half', arm: [92, 34], arm2: [2, 92] })}`),
     // 2 가정을 맡겠다고 나선 마속
-    Z(2, 'late', [0.5, 0.4], () => `${H.tentIn('', { y: 460 })}${H.mapC(600, 260, 420, 230)}${dot(640, 268, 13, TAN, 4)}${aura(600, 380, 380, 0.7)}${zhuge(240, 690, 1.7, { n: 1, view: 'q', mood: 'worry', arm: [40, 16], hold: H.fan, arm2: [40, 50] })}${masu(850, 690, 1.65, { n: 1, view: 'q', mood: 'smile', brow: 'up', arm: [44, -4], arm2: [-44, 30] }, -1)}${pingW(1070, 680, 1.5, { view: 'q', mood: 'calm', arm: [40, 24], arm2: [46, 28] }, -1)}`),
+    Z(2, 'late', [0.5, 0.4], () => `${H.tentIn('', { y: 460 })}${H.mapC(600, 260, 420, 230)}${dot(640, 268, 13, TAN, 4)}${aura(600, 380, 380, 0.7)}${zhuge(240, 690, 1.7, { n: 1, view: 'q', mood: 'worry', arm: [62, 30], hold: G(0, 0, H.fan, 0.75, 1, 50), arm2: [40, 50] })}${masu(850, 690, 1.65, { n: 1, view: 'q', mood: 'smile', brow: 'up', arm: [44, -4], arm2: [-44, 30] }, -1)}${pingW(1070, 680, 1.5, { view: 'q', mood: 'calm', arm: [40, 24], arm2: [46, 28] }, -1)}`),
     // 3 군령장
     Z(5, 'night', [0.5, 0.45], () => `${H.gloom(0.25)}${aura(700, 400, 460, 0.98)}${table(520, 560, 620)}${H.paper(640, 380, 320, 178, { n: 9, seal: 1 })}${H.inkset(1060, 556, 1)}${bust(masu, 340, 400, 3.3, { n: 1, view: 'q', mood: 'calm', brow: 'mad', arm: [96, 26], arm2: [2, 92], hold: G(0, 0, H.brushT(0, 0, 0.4, 100)) })}`),
     // 4 산과 길목 앞에서 갈린 두 생각
@@ -40,7 +40,7 @@ export default (k) => {
     // 14 되살아나는 백제성의 당부
     Z(25, 'night', [0.6, 0.35], () => `${H.gloom(0.35)}${aura(790, 290, 420, 0.98)}${oval(800, 290, 360, 230, L, 6)}${sil(MID, `${rect(590, 420, 300, 22, K, 3)}${rect(582, 330, 14, 140, K, 3)}${H.liu0.with({ thin: 1 })(690, 432, 0.95, { view: 'side', pose: 'sit', arm: [70, -6] })}${box('M600,422 C620,380 800,378 880,422Z', K, 3)}`)}${sil(MID, zhuge(960, 470, 0.95, { view: 'side', pose: 'kneel', hd: 12, arm: [50, 20] }, -1))}${sil(MID, masu(1080, 440, 0.6, { view: 'back' }))}${zhuge(230, 700, 1.75, { view: 'back', hd: 12 })}${rect(330, 600, 230, 18, MID, 5)}${line('M350,618 V700 M540,618 V700', 13)}${G(445, 600, H.jin(K), 1.4)}`),
     // 15 스스로 낮춘 벼슬, 높이 쓰인 왕평
-    Z(26, 'day', [0.5, 0.35], () => `${H.hallC('', { y: 420, cur: MID })}${aura(600, 320, 420, 0.9)}${[[420, 580, 160], [580, 520, 220], [740, 460, 280]].map(([x, y, h]) => rect(x, y, 190, h + 200, PALE, 5)).join('')}${zhuge(300, 690, 1.5, { view: 'q', mood: 'calm', eyes: 'low', hd: 14, arm: [60, 24], arm2: [54, 34], hold: G(6, -6, H.seal(0, 0, 0.7)) }, -1)}${pingW(835, 460, 1.15, { view: 'q', mood: 'calm', hd: 8, arm: [44, 18], arm2: [50, 24] }, -1)}${off(1)(1090, 680, 1.45, { view: 'q', mood: 'calm', arm: [60, 6], arm2: [50, 26], hold: H.slip }, -1)}`),
+    Z(26, 'day', [0.5, 0.35], () => `${H.hallC('', { y: 420, cur: MID })}${aura(600, 320, 420, 0.9)}${box('M720,560 L770,430 H1130 L1180,560Z', PALE, 5)}${H.throneC(950, 450, 1.35)}${chan2(950, 430, 1.05, { view: 'front', pose: 'stool', mood: 'sad', arm: [10, 84], arm2: [-10, 84] })}${pingW(170, 610, 1.3, { view: 'q', mood: 'calm', hd: 8, arm: [44, 18], arm2: [50, 24], hold: H.slip })}${zhuge(430, 690, 1.6, { view: 'q', pose: 'kneel', lean: 14, mood: 'sad', eyes: 'low', hd: 16, arm: [58, 30], arm2: [52, 38] })}${rect(590, 650, 130, 16, RED, 4)}${H.seal(655, 650, 0.95)}`),
     // 16 같은 날, 텅 빈 성의 거문고
     Z(27, 'dusk', [0.5, 0.3], () => `${aura(600, 200, 440, 0.98)}${H.hills(330, PALE, 2)}${H.wall(-20, 1220, 480, 190)}${H.gate(600, 500, 1.25, { open: 1, name: 0 })}${H.ground(490)}${rect(500, 118, 200, 90, L, 4)}${sil(K, zhuge(600, 214, 0.42, { view: 'front', pose: 'sit', arm: [36, 40], arm2: [-36, 40] }))}${rect(556, 178, 90, 10, K, 2)}${line('M690,170 q30,-24 60,0 t60,0 t60,0 M700,140 q30,-24 60,0 t60,0 t60,0', 5, MID)}${box('M530,500 H670 L820,900 H380Z', PALE, 4)}`),
     // 17 하나가 빈 자리
