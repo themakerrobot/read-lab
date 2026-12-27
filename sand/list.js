@@ -219,4 +219,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'tmc-01', 'tmc-02', 'tmc-03', 'tmc-04', 'tmc-05', 'inv-01', 'inv-02', 'inv-03', 'inv-04', 'inv-05', 'wow-01', 'wow-02', 'wow-03', 'wow-04', 'wow-05', 'jce-01', 'jce-02', 'jce-03', 'jce-04', 'jce-05', 'tk5-volcano', 'tk5-current', 'tk5-fossil', 'tk5-chance', 'tk5-binary', 'tk5-ai', 'tk5-paper', 'tk5-egypt', 'tk5-joseon-sci', 'tk5-handwash', 'hw1-farming', 'hw1-uruk', 'hw1-hammurabi', 'hw1-akhenaten', 'hw1-kadesh', 'hw1-indus', 'hw1-oracle', 'hw1-democracy', 'ema-01', 'ema-02', 'ema-03', 'ema-04', 'ema-05', 'ema-06', 'ema-07', 'ema-08', 'ema-09', 'ema-10', 'ivh-01', 'ivh-02', 'ivh-03', 'ivh-04', 'ivh-05', 'ivh-06', 'ivh-07', 'ivh-08', 'ivh-09', 'ivh-10',
   'olv-01', 'olv-02', 'olv-03', 'olv-04', 'olv-05', 'olv-06', 'olv-07', 'olv-08', 'olv-09', 'olv-10',
   'prs-01', 'prs-02', 'prs-03', 'prs-04', 'prs-05', 'prs-06', 'prs-07', 'prs-08', 'prs-09', 'prs-10', 'hw1-royalroad', 'hw1-salamis', 'hw1-sparta', 'hw1-hellenistic', 'hw1-ashoka', 'hw1-qin', 'hw1-carthage', 'hw1-gracchi',
+  'dcp-01', 'dcp-02', 'dcp-03', 'dcp-04', 'dcp-05', 'dcp-06', 'dcp-07', 'dcp-08', 'dcp-09', 'dcp-10',
 ]);
