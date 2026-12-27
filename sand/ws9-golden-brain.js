@@ -1,6 +1,6 @@
 // 황금 뇌를 가진 사나이. ko·en: 단계마다 시작하는 본문 줄 번호. 19세기 프로방스 풍차에서 부친 편지와 그 속의 옛 전설(파리)
 // 사나이 — 크고 둥근 이마, 황토색 더벅머리(뒤로 갈수록 머리가 작아지고 볼이 여윔), 긴 눈썹, 밤색 긴 윗옷과 목 장식 / 아내 — 작은 키, 옅은 고수머리, 깃털 단 작은 모자, 옅은 드레스
-// 어머니 — 흰 두건과 앞치마 / 아버지 — 짧은 구레나룻, 황토색 조끼 / 주인 — 벗어진 머리, 안경, 줄자 / 의사 — 높은 모자
+// 어머니 — 흰 두건과 앞치마 / 아버지 — 짧은 구레나룻, 황토색 조끼 / 주인 — 올림머리의 부인, 안경, 줄자 / 의사 — 높은 모자
 import teen from './kit-teen.js';
 export default (k) => {
   const T = teen(k), { K, L, RED, G, P, SC, TAN, MID, PALE, line, box, cap, rect, dot, oval, list, dim, doll, bust, aura, shade, gloom, sil, alt, rnd } = T;
@@ -15,7 +15,7 @@ export default (k) => {
   const PLUME = `${box('M-18,-22 C-20,-46 18,-48 22,-24 Q2,-34 -18,-22Z', MID, 3.4)}${box('M-10,-38 C-34,-52 -52,-40 -56,-16 C-44,-26 -34,-22 -14,-24Z', L, 3)}${line('M-14,-32 Q-36,-40 -50,-22', 2.2, MID)}`;
   const RING = [[-23, 6], [-26, 18], [25, 6], [27, 17]].map(([x, y]) => dot(x, y, 7, PALE, 3)).join('');
   const wi = doll('아내', { fem: 1, top: 'gown', c: L, c2: PALE, hair: 'wave', hc: PALE, w: 20, ch: 23, leg: 52, tor: 80, hat: RING + PLUME, foot: K, over: line('M-18,-6 H20', 9, TAN) });
-  const sh = doll('주인', { top: 'vest', c: L, cv: K, c2: MID, bottom: 'slim', hair: 'bald', hc: MID, specs: 1, beard: 'tash', w: 23, fat: 0.5, foot: K, over: line('M-14,-92 V-20 M16,-92 V-26', 5, TAN) });
+  const sh = doll('주인', { fem: 1, top: 'gown', c: K, c2: K, hair: 'wave', hc: MID, specs: 1, w: 21, foot: K, over: `${line('M-11,-88 V-20 M14,-88 V-26', 5, TAN)}` });
   const dr = doll('', { top: 'coat', c: K, c2: K, bottom: 'slim', hat: 'topper', beard: 'full', bc: PALE, old: 1, specs: 1, foot: K });
   // 금: nug 덩이, crumb 부스러기, glint 반짝임
   const glint = (x, y, s = 1) => G(x, y, box('M0,-18 L4,-4 L18,0 L4,4 L0,18 L-4,4 L-18,0 L-4,-4Z', L, 2.6), s);

@@ -1,6 +1,6 @@
 // 새 학교 첫날. ko·en: 단계마다 시작하는 본문 줄 번호
 // 은찬 — 바닷가에서 온 아이: 볕에 그을린 볼의 주근깨, 짙은 눈썹, 바람에 넘어간 듯한 앞머리, 물결무늬가 있는 바람막이와 큰 배낭    유나 — 동그란 안경, 앞으로 넘긴 굵은 한 갈래 땋은 머리, 큰 주머니가 달린 웃옷과 실내화
-// 선생님 — 키가 껑충한 젊은 남자, 옆으로 넘긴 밝은 머리, 목걸이 이름표와 단추 옷    스물 몇 개의 눈 = 아이들 열둘(눈 스물넷)
+// 선생님 — 밤색 단발머리의 젊은 여자, 목걸이 이름표와 단추 옷, 긴 치마    스물 몇 개의 눈 = 아이들 열둘(눈 스물넷)
 // 곳: 똑같은 문이 이어지는 긴 복도, 위에서 본 학교, 유나의 지도(시험관=과학실, 음표=음악실, 물고기=어항, 해=볕 드는 창가, 별=우리 반)
 import people from './kit-people.js';
 export default (k) => {
@@ -13,7 +13,7 @@ export default (k) => {
   const braid = `${[[36, 26, 12], [40, 44, 12], [38, 62, 11], [34, 78, 10]].map(([a, b, r]) => dot(a, b, r, K, 3) + line(`M${a - 6},${b - 4} l6,6 l6,-6`, 2.6, TAN)).join('')}${dot(32, 90, 7, RED, 3)}`;
   const yuC = person('유나', { fw: 38, ft: 40, fc: 37, sq: 0.6, e: 16, glasses: 1, hair: 'none', hat: `${box('M-41,22 C-51,-62 51,-62 41,22 L33,20 C35,-4 31,-14 21,-17 C4,-12 -12,-14 -20,-21 C-31,-13 -34,0 -33,20Z', K, 3)}${braid}`, hatB: `${box('M-40,8 C-48,-60 48,-60 40,8 C38,30 -38,30 -40,8Z', K, 3)}`, c: MID, cl: MID, hand: L, c2: TAN, sleeve: 0, pants: 100, foot: L, w: 24, hw: 30, over: `${line('M-12,-103 Q0,-90 12,-103', 5, L)}${box('M-18,-72 H18 V-48 Q0,-42 -18,-48Z', TAN, 4)}`, overB: '' });
   const yu = (x, y, s, o = {}, f) => yuC(x, y, s, { n: 1, ...o }, f);
-  const tcC = folk('선생님', { fw: 36, ft: 40, fc: 44, sq: 0.55, leg: 74, tor: 84, hc: MID, hat: box('M-38,8 C-46,-46 -34,-62 -10,-60 C6,-72 38,-62 40,-38 C46,-26 42,-8 38,8 C36,-8 34,-18 26,-24 C14,-14 -8,-18 -22,-30 C-28,-18 -36,-10 -38,8Z', MID, 4), c: L, c2: MID, w: 28, hw: 32, over: `${line('M0,-156 V-74', 3)}${[-130, -112, -94].map((y) => dot(6, y, 3)).join('')}${line('M-14,-160 L0,-110 L14,-160', 5, RED)}${rect(-12, -112, 24, 30, PALE, 4)}` });
+  const tcC = folk('선생님', { fw: 36, ft: 40, fc: 41, sq: 0.45, leg: 64, tor: 80, hair: 'bob', hc: MID, c: L, c2: MID, skirt: 42, pants: 0, foot: K, w: 25, hw: 32, over: `${line('M0,-142 V-60', 3)}${[-116, -98, -80].map((y) => dot(6, y, 3)).join('')}${line('M-14,-146 L0,-96 L14,-146', 5, RED)}${rect(-12, -98, 24, 30, PALE, 4)}` });
   const tc = (x, y, s, o = {}, f) => tcC(x, y, s, { n: 1, ...o }, f);
   // 교실 아이들 열둘(얼굴만)
   const kid = (i, x, y, s, m, b = 0) => { const hr = ['short', 'bob', 'tails', 'curly', 'part', 'bun'][i % 6]; return C.person('', { hair: hr, hc: [K, MID, K][i % 3], fw: 38 + (i % 3) * 2, fc: 35 + (i % 2) * 4, c: [L, TAN, MID, PALE][i % 4], glasses: i === 7, tie: TAN })(x, y, s, { mood: m, back: b, look: [0, 1] }); };

@@ -1,6 +1,6 @@
 // 줄리어스 시저 1화. ko·en: 단계마다 시작하는 본문 줄 번호. 기원전 44년 봄의 로마. 화면: 흰 대리석 기둥, 토가의 흰 자락과 긴 그림자, 붉은 리본을 묶은 월계관
 // 시저 — 월계관, 흰머리, 매부리코, 붉은 띠 토가 / 카시우스 — 마른 볼, 매부리코, 긴 턱, 검은 띠 토가 / 브루투스 — 짧은 검은 머리, 처진 눈썹, 갈색 띠 토가 / 안토니우스 — 누런 더벅머리, 붉은 띠 토가
-// 카스카 — 둥근 몸, 큰 코 / 점쟁이 — 두건, 흰 긴 수염 / 포셔 — 검은 쪽머리, 흰 옷 / 칼푸르니아 — 베일, 누런 옷. 찌르는 모습은 그리지 않고 그림자와 떨어진 월계관으로 나타냄
+// 카스카 — 둥근 몸, 큰 코 / 점쟁이 — 두건, 흰 긴 머리, 수염 없는 늙은 얼굴 / 포셔 — 검은 쪽머리, 흰 옷 / 칼푸르니아 — 베일, 누런 옷. 찌르는 모습은 그리지 않고 그림자와 떨어진 월계관으로 나타냄
 import shake from './kit-shake.js';
 export default (k) => {
   const S = shake(k), { K, L, RED, A, G, N, P, SC, TAN, MID, PALE, HT, line, box, cap, rect, dot, oval, list, dim, bust, aura, shade, gloom, sil, alt, man, lady, plain, archR, blocksS, stairsS, bolt, crownP, scroll, scrib, daggerG, dagger, vign, moonT, flameS, spears } = S;
@@ -15,12 +15,13 @@ export default (k) => {
   const csm = man('카시우스', { ...mil, c: TAN, cloak: K, hair: 'part', hc: MID, thin: 1, nose: 'hook', w: 18, ch: 32, jaw: 0.4, bw: 22, leg: 75, brow: 'mad' });
   const ant = man('안토니우스', { ...toga, stripe: RED, hair: 'shag', hc: TAN, w: 24, ch: 28, jaw: 1, bw: 30, leg: 71 });
   const anm = man('안토니우스', { ...mil, c: PALE, cloak: RED, hair: 'shag', hc: TAN, w: 24, ch: 28, jaw: 1, bw: 30, leg: 71 });
-  const cit = man('시민', { fit: 'tunic', bottom: 'bare', c: PALE, c2: L, foot: TAN, belt: K, collar: 'none', hair: 'crop', hc: MID, beard: 'full', bc: MID, nose: 'big', w: 25, ch: 25, bw: 27, leg: 61, tor: 90 });
+  const cit = lady('시민', { c: PALE, c2: PALE, sash: K, hair: 'jjok', hc: MID, neck: 'round', w: 23, leg: 60, foot: TAN });
+  const citM = man('', { fit: 'tunic', bottom: 'bare', c: PALE, c2: L, foot: TAN, belt: K, collar: 'none', hair: 'crop', hc: MID, beard: 'full', bc: MID, nose: 'big', w: 25, ch: 25, bw: 27, leg: 61, tor: 90 });
   const wom = lady('', { c: TAN, c2: TAN, sash: L, hair: 'jjok', hc: K, neck: 'round', hat: HT.veil(PALE) });
   // ── 1화에만 나오는 인물 ──
   const kc = man('카스카', { fit: 'toga', c: MID, hair: 'part', hc: TAN, nose: 'big', fat: 0.7, w: 25, ch: 25, bw: 29, leg: 61, foot: K });
   const dc = man('', { fit: 'toga', c: PALE, stripe: TAN, hair: 'crop', hc: TAN, w: 21, ch: 25, bw: 25, leg: 68, foot: MID }); // 데키우스
-  const so = man('점쟁이', { fit: 'robe', c: MID, belt: PALE, collar: 'none', hair: 'long', hc: L, beard: 'long', bc: L, old: 1, thin: 1, nose: 'big', w: 20, ch: 28, bw: 23, leg: 60, lean: 8, foot: K, hat: HT.hood(MID) });
+  const so = man('점쟁이', { fit: 'robe', c: MID, belt: PALE, collar: 'none', hair: 'long', hc: L, old: 1, thin: 1, w: 20, ch: 28, bw: 23, leg: 60, lean: 8, foot: K, hat: HT.hood(MID) });
   const po = lady('포셔', { c: L, c2: L, sash: MID, neck: 'round', hair: 'jjok', hc: K, w: 20, ch: 25, leg: 65, cloak: TAN });
   const cp = lady('칼푸르니아', { c: TAN, c2: TAN, sash: L, neck: 'round', hair: 'wave', hc: TAN, old: 1, w: 22, ch: 25, leg: 63, hat: HT.veil(PALE) });
   const ro = (i, c) => man('', { fit: i % 3 === 1 ? 'tunic' : 'toga', c: c || [TAN, MID, PALE][i % 3], hair: ['crop', 'shag', 'bald', 'part'][i % 4], hc: [K, MID, TAN][i % 3], collar: 'none', w: 20 + (i % 3) * 2, leg: 64 + (i % 4) * 3 }); // 로마 시민

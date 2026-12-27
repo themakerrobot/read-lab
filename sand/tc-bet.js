@@ -1,7 +1,7 @@
 // 내기. ko·en: 단계마다 시작하는 본문 줄 번호. 1870~80년대 러시아 부잣집. 0줄과 12줄부터는 늙은 은행가, 1~11줄은 지난 십오 년
 // 은행가 — 큰 몸집에 각진 턱, 가운데 가르마와 턱을 두른 구레나룻(젊을 때 검고, 늙어서는 벗어진 머리에 옅은 색), 검은 정장에 회중시계 줄
 // 법률가 — 스물다섯에는 뻗친 옅은 머리의 맑은 얼굴, 마른 몸에 옅은 웃옷. 십오 년 뒤에는 어깨 아래로 자란 머리와 긴 수염, 홀쭉한 볼
-// 손님 — 둥근 안경에 염소수염 / 경비원 — 털모자와 두툼한 외투, 늘어진 흰 콧수염
+// 손님 — 둥근 안경에 올림머리, 짙은 드레스의 부인 / 경비원 — 털모자와 두툼한 외투, 늘어진 흰 콧수염
 import teen from './kit-teen.js';
 export default (k) => {
   const T = teen(k), { K, L, RED, G, SC, TAN, MID, PALE, line, box, cap, rect, dot, oval, list, dim, doll, bust, cam, aura, shade, gloom, sil, room, win, chair, candle, oil, shelf, scrib, sheet, alt, drizzle, pool, moonT, mist, ridge, coin, beam } = T;
@@ -12,7 +12,7 @@ export default (k) => {
   const ly = doll('법률가', { ...W0, top: 'suit', hair: 'shag', hc: TAN });
   const lm = doll('법률가', { ...W0, top: 'none', hair: 'shag', hc: TAN, beard: 'goat', bc: TAN });
   const lo = doll('법률가', { ...W0, top: 'none', hair: 'long', hc: TAN, beard: 'long', bc: TAN, thin: 1, bw: 19 });
-  const gu = doll('손님', { top: 'suit', c: MID, c2: MID, bottom: 'slim', hair: 'crop', specs: 1, beard: 'goat', foot: K });
+  const gu = doll('손님', { fem: 1, top: 'gown', c: MID, c2: MID, hair: 'wave', specs: 1, foot: K });
   const FUR = `${box('M-30,-10 C-36,-48 32,-50 30,-10 Q0,-22 -30,-10Z', MID, 4)}${line('M-24,-24 l4,-8 M-10,-30 l2,-9 M6,-31 l1,-9 M20,-26 l-2,-9', 3, PALE)}${box('M-30,-14 C-36,8 -28,20 -20,18 L-18,-10Z', MID, 4)}`;
   const wa = doll('경비원', { top: 'coat', c: TAN, c2: MID, bottom: 'slim', hat: FUR, hair: 'crop', hc: L, old: 1, beard: 'jebi', bc: MID, bw: 28, foot: K, nose: 'big' });
   const lady = doll('', { fem: 1, top: 'gown', c: PALE, c2: PALE, hair: 'wave', hc: MID, foot: K });

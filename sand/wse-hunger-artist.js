@@ -1,13 +1,14 @@
 // 단식 광대. ko·en: 단계마다 시작하는 본문 줄 번호. 1900~20년대 중부 유럽 도시의 광장과 서커스
 // 광대 — 헝클어진 검은 머리, 긴 얼굴, 검고 헐렁한 옷(몸은 드러내지 않고 창살 그림자로) / 흥행주 — 불룩한 배, 실크해트, 뻗친 콧수염
-// 감독 — 각진 턱, 짙은 구레나룻, 납작모자와 조끼 / 구경꾼 — 밀짚 맥고모자, 줄무늬 바지 / 아이 — 옅은 머리의 사내아이, 엄마는 깃 높은 옷
+// 감독 — 각진 턱, 짙은 구레나룻, 납작모자와 조끼 / 구경꾼 — 밀짚 맥고모자에 옅은 나들이옷의 여자(첫 장면의 지나가는 그림자는 중절모의 사내) / 아이 — 옅은 머리의 사내아이, 엄마는 깃 높은 옷
 import teen from './kit-teen.js';
 export default (k) => {
   const T = teen(k), { K, L, RED, A, G, P, SC, TAN, MID, PALE, line, box, cap, rect, dot, oval, list, dim, doll, bust, cam, aura, shade, gloom, beam, sil, room, lamp, crowd, tube, moonT, fluff, rnd } = T;
   const art = doll('광대', { hair: 'shag', c: K, c2: K, top: 'none', bottom: 'slim', w: 20, ch: 31, foot: K, jaw: 0.2 });
   const boss = doll('흥행주', { hat: 'topper', c: MID, c2: K, top: 'suit', bottom: 'slim', fat: 1, beard: 'jebi', w: 25, ch: 28, jaw: 0.8, foot: K, leg: 60 });
   const chief = doll('감독', { hat: 'flat', top: 'vest', cv: K, c: L, c2: MID, bottom: 'slim', beard: 'full', bc: MID, hc: MID, jaw: 1, w: 24, bw: 29, foot: K });
-  const gawk = doll('구경꾼', { hat: 'straw', top: 'suit', c: TAN, c2: PALE, bottom: 'slim', beard: 'tash', w: 23, foot: K });
+  const gawk = doll('구경꾼', { fem: 1, hat: 'straw', top: 'gown', c: TAN, c2: TAN, hair: 'wave', hc: MID, foot: K, over: line('M-18,-6 H20', 8, L) });
+  const passer = doll('', { top: 'suit', c: TAN, c2: PALE, bottom: 'slim', w: 23, foot: K });
   const boy = doll('아이', { kid: 1, hc: TAN, top: 'blouse', c: L, c2: MID, bottom: 'slim', foot: K });
   const mom = doll('엄마', { fem: 1, hair: 'wave', hc: MID, top: 'blouse', bottom: 'chima', c: PALE, c2: MID });
   const guard = doll('감시인', { top: 'blouse', c: L, c2: MID, bottom: 'slim', apron: 0, fat: 0.7, w: 25, jaw: 1, hair: 'bald', hc: MID, beard: 'tash', foot: K, over: box('M-22,-70 H22 L26,8 H-26Z', PALE, 3.4) });
@@ -34,7 +35,7 @@ export default (k) => {
   const posterG = `${rect(-50, -64, 100, 84, PALE, 4)}${sil(K, art.at({ pose: 'hug', view: 'side' }).g).length ? G(6, 16, sil(K, art.at({ pose: 'hug', view: 'side' }).g), 0.36) : ''}${line('M-34,-64 V20 M-16,-64 V20 M2,-64 V20 M20,-64 V20 M38,-64 V20', 3)}${line('M-46,42 H46 M-46,60 H30', 6, MID)}`;
   return [
     // 1 찢긴 옛 포스터
-    SC([0], [0], 'dusk', [0.35, 0.35], () => `${rect(-40, -20, 1280, 600, PALE, 0)}${line(list(9, (i) => `M-40,${40 + i * 62} H1240 `) + list(9, (j) => list(9, (i) => `M${(i + (j % 2) / 2) * 150},${40 + j * 62} v62 `)), 3, TAN)}${dim(shade('M600,-20 H1240 V580 H600Z', 0.5, 0.3, K), 0.8)}${aura(330, 250, 330, 0.8)}${G(340, 290, `${sheetN(0, 0, 1.9, posterG, -3)}${box('M70,-190 L140,-190 L140,-104 L112,-128 L96,-150Z', PALE, 4)}${box('M-140,196 L-60,190 L-96,150 L-140,120Z', PALE, 4)}`)}${cap('M-40,580 H1240 V715 H-40Z', MID)}${lamp(700, 620, 1.35)}${dim(sil(K, gawk(1010, 620, 1.35, { pose: 'walk', view: 'back', hat: 'fedora' })), 0.85)}${line('M500,628 l34,-10 M556,640 l22,8 M150,634 l30,6', 7, PALE)}`),
+    SC([0], [0], 'dusk', [0.35, 0.35], () => `${rect(-40, -20, 1280, 600, PALE, 0)}${line(list(9, (i) => `M-40,${40 + i * 62} H1240 `) + list(9, (j) => list(9, (i) => `M${(i + (j % 2) / 2) * 150},${40 + j * 62} v62 `)), 3, TAN)}${dim(shade('M600,-20 H1240 V580 H600Z', 0.5, 0.3, K), 0.8)}${aura(330, 250, 330, 0.8)}${G(340, 290, `${sheetN(0, 0, 1.9, posterG, -3)}${box('M70,-190 L140,-190 L140,-104 L112,-128 L96,-150Z', PALE, 4)}${box('M-140,196 L-60,190 L-96,150 L-140,120Z', PALE, 4)}`)}${cap('M-40,580 H1240 V715 H-40Z', MID)}${lamp(700, 620, 1.35)}${dim(sil(K, passer(1010, 620, 1.35, { pose: 'walk', view: 'back', hat: 'fedora' })), 0.85)}${line('M500,628 l34,-10 M556,640 l22,8 M150,634 l30,6', 7, PALE)}`),
     // 2 온 도시가 둘러싼 우리
     SC([1], [1], 'day', [0.5, 0.35], () => `${town(400)}${cap('M-40,400 H1240 V715 H-40Z', TAN)}${aura(600, 270, 330, 0.8)}${cage(410, 380, 380, 230, { g: art(600, 372, 1, { pose: 'hug', view: 'side', mood: 'weary', arm: [54, 40] }) })}${rect(380, 414, 440, 46, PALE, 5)}${crowd(4, 60, 420, 520, 0.72, { back: 1, seed: 2 })}${crowd(1, 1150, 1151, 540, 0.72, { back: 1, seed: 7 })}${crowd(3, 60, 330, 640, 1, { back: 1, seed: 5, men: 1 })}${boy(880, 650, 1.5, { n: 1, view: 'q', look: [0, -0.6], mood: 'wow', mouth: 'open', arm: [56, -30], arm2: [30, 50] }, -1)}${mom(1030, 660, 1.35, { view: 'q', mood: 'calm', look: [1, 0.4], arm: [54, 34], arm2: [20, 80] }, -1)}`),
     // 3 정육점 감시인들의 카드놀이

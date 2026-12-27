@@ -1,6 +1,6 @@
 // 남아프리카 라디오. ko·en: 단계마다 시작하는 본문 줄 번호
 // 정우·안내인 박사님 — kit-city.js    레라토 — 갈색 살빛, 양쪽에 달팽이처럼 말아 올린 머리 셋, 도톰한 볼, 가슴에 큰 해바라기 무늬, 색색 구슬 팔찌
-// 진행자 — 갈색 살빛, 커다란 이어폰, 둥근 뿔테 안경, 짧은 턱수염, 물결무늬 조끼    만델라 — ct-capetown-1 과 같은 모습(흰머리, 무늬 웃옷)
+// 진행자 — 갈색 살빛, 단발머리에 커다란 이어폰, 둥근 뿔테 안경, 금빛 귀걸이, 물결무늬 조끼    만델라 — ct-capetown-1 과 같은 모습(흰머리, 무늬 웃옷)
 // 라디오라서 소리를 물결로 그림. 방송실 벽은 올록볼록한 흡음판
 // 수도 셋: 프리토리아(정부 청사), 케이프타운(의회), 블룸폰테인(법원) / 레소토는 땅 안에 쏙 / 1994년 투표: 길고 구불구불한 줄
 import city from './kit-city.js';
@@ -22,7 +22,7 @@ export default (k) => {
   const bead = (q) => G(0, 0, line(`M${-q * 16},14 l14,6`, 12, RED) + line(`M${-q * 21},21 l14,6`, 7, GOLD));
   const le = (x, y, s, o = {}) => le0(x, y, s, o);
   const phones = `${line('M-45,4 C-52,-68 52,-68 45,4', 12)}${line('M-45,4 C-52,-68 52,-68 45,4', 5, RED)}${oval(-46, 8, 13, 20, RED, 5)}${oval(46, 8, 13, 20, RED, 5)}`;
-  const ho0 = person('진행자', { tall: 258, skin: BR, fw: 37, ft: 38, fc: 42, sq: 0.6, hair: 'short', hat: phones, glasses: 1, beard: line('M-20,36 Q0,52 20,36', 7), my: 20, c: L, c2: K, sleeve: 90, w: 29, hw: 32, leg: 48, tor: 74, over: `${box('M-28,-118 L-10,-122 L-6,-44 H-34Z M28,-118 L10,-122 L6,-44 H34Z', MID, 4)}${line('M-27,-96 q5,-8 9,0 t9,0 M10,-96 q5,-8 9,0 t9,0 M-29,-70 q5,-8 9,0 t10,0 M10,-70 q5,-8 9,0 t10,0', 4, GOLD)}` });
+  const ho0 = person('진행자', { tall: 258, skin: BR, fw: 37, ft: 38, fc: 42, sq: 0.5, hair: 'bob', hat: phones + dot(-43, 38, 6, GOLD, 3) + dot(43, 38, 6, GOLD, 3), glasses: 1, my: 20, c: L, c2: K, sleeve: 90, w: 26, hw: 33, leg: 48, tor: 74, over: `${box('M-28,-118 L-10,-122 L-6,-44 H-34Z M28,-118 L10,-122 L6,-44 H34Z', MID, 4)}${line('M-27,-96 q5,-8 9,0 t9,0 M10,-96 q5,-8 9,0 t9,0 M-29,-70 q5,-8 9,0 t10,0 M10,-70 q5,-8 9,0 t10,0', 4, GOLD)}` });
   const ho = (x, y, s, o = {}) => ho0(x, y, s, o);
   const mic = (x, y, s = 1, f = 1) => G(x, y, `${line('M0,0 L-70,-90 L-10,-160', 13)}${line('M0,0 L-70,-90 L-10,-160', 5, PALE)}<g transform="translate(4,-172) rotate(40)">${box('M-28,-20 C-28,-60 28,-60 28,-20 L24,26 H-24Z', K, 5)}${line('M-22,-18 H22 M-22,0 H22 M-14,-36 H14', 5, PALE)}</g>${oval(0, 4, 44, 12, K, 0)}`, s, f);
   const studio = () => `${rect(-20, -20, 1240, 740, TAN, 0)}${list(12, (i) => list(5, (j) => box(`M${i * 104},${j * 96 + 52} l52,-42 l52,42 l-52,42Z`, (i + j) % 2 ? PALE : L, 4)))}`;
