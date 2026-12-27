@@ -209,4 +209,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'drc-01', 'drc-02', 'drc-03', 'drc-04', 'drc-05', 'drc-06', 'drc-07', 'drc-08', 'drc-09', 'drc-10',
   'ts-seulgyeon', 'ts-iok', 'ts-gyeong', 'ts-toshil', 'ts-chama', 'ts-ilya-guhdo', 'ts-hogok', 'ts-suojae', 'ts-homin', 'ts-dojaseol', 'ts-ganseochi',
   'cnp-01', 'cnp-02', 'cnp-03', 'cnp-04', 'cnp-05', 'cnp-06', 'cnp-07', 'cnp-08', 'cnp-09', 'cnp-10', 'tk1-atom', 'tk1-plates', 'tk1-cell', 'tk1-evolution', 'tk1-light', 'tk1-sound', 'tk1-energy', 'tk1-star', 'hlm-01', 'hlm-02', 'hlm-03', 'hlm-04', 'hlm-05', 'hlm-06', 'hlm-07', 'hlm-08', 'hlm-09', 'hlm-10',
+  'scl-01', 'scl-02', 'scl-03', 'scl-04', 'scl-05', 'scl-06', 'scl-07', 'scl-08', 'scl-09', 'scl-10', 'tk2-abolition', 'tk2-democracy', 'tk2-provisional', 'tk2-heritage', 'tk3-money', 'tk3-market', 'tk3-tax', 'tk3-constitution', 'utc-01', 'utc-02', 'utc-03', 'utc-04', 'utc-05', 'utc-06', 'utc-07', 'utc-08', 'utc-09', 'utc-10', 'tk1-climate', 'tk1-vaccine', 'tk2-writing', 'tk2-hangul', 'tk2-printing', 'tk2-silkroad', 'tk2-voyages', 'tk2-industrial',
 ]);
