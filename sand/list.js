@@ -237,4 +237,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'jt1-nurse', 'jt1-data', 'jt1-robot', 'jt1-defender', 'jt1-reporter', 'jt1-light', 'jt1-carpenter', 'jt1-enviro',
   'en2-photosynthesis', 'en2-plant-defense', 'en2-tardigrade', 'en2-virus', 'en2-fungi', 'en2-feather', 'en2-eye', 'en2-sleep',
   'en3-carbon', 'en3-nitrogen', 'en3-water', 'en3-iceage', 'en3-extinct', 'en3-lastday', 'en3-ozone', 'en3-acid', 'tt1-groupchat', 'tt1-compare', 'tt1-report', 'tt1-distance', 'tt1-quarrel', 'tt1-like', 'tt1-refuse', 'tt1-rumor',
+  'en3-microplastic', 'en3-elnino', 'en3-desert', 'en3-soil', 'en3-dam', 'en3-ibis', 'en3-dmz', 'en3-lavatube', 'en3-dokdo', 'en3-seedvault', 'en3-silent', 'en3-park',
 ]);
