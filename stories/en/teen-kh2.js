@@ -102,7 +102,7 @@ export default {
       ['선배', 'It comes from a year when the writers themselves were afraid.'],
       ['해설', 'That year was 1498, during the reign of Yeonsangun.'],
       ['선배', 'The historian Kim Ilson put an essay by his teacher into his drafts of history.'],
-      ['신입', 'The essay that mourned a young emperor of ancient China?'],
+      ['신입', 'The essay that mourned an emperor of ancient China?'],
       ['선배', 'Yes. Some ministers said it secretly blamed King Sejo for taking the throne from his young nephew.'],
       ['해설', 'Kim Ilson and other scholars were killed or sent into exile.'],
       ['신입', 'All that for one essay? Then how can we trust our brushes?'],

@@ -420,7 +420,7 @@ export default {
       ['선원', 'He is more than a merchant now. He has helped to make a king.'],
       ['통역', 'That king soon died. His son wished to marry Jang’s daughter, but the nobles were furious.'],
       ['선원', 'They did not ask about his birth when they needed his soldiers.'],
-      ['해설', 'Then a man who had once served Jang came as a false friend and killed him.'],
+      ['해설', 'Then a man who had once fought beside Jang came as a false friend and killed him.'],
       ['해설', 'One Korean history says 846, but many scholars prefer 841, based on Japanese records.'],
       ['해설', 'In 851, Cheonghaejin was closed, and its people were moved inland.'],
       ['엔닌', 'In 847, I finally went home on a Silla merchant’s ship. The sea road was still alive.'],
