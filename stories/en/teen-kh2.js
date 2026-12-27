@@ -669,7 +669,7 @@ export default {
       ['소년', 'It is snowing, Captain. Where will we spend the winter?'],
       ['신돌석', 'We will scatter and wait for spring. Then we will open a wider road.'],
       ['해설', 'That winter, in 1908, he hid in the house of men he knew, and they killed him.'],
-      ['해설', 'He was thirty-one. Some say they wanted the reward, but accounts differ.'],
+      ['해설', 'He was thirty. Some say they wanted the reward, but accounts differ.'],
       ['해설', 'Many surviving fighters crossed into Manchuria and the Russian Far East.'],
       ['해설', 'There, the righteous armies lived on under a new name, the independence army.'],
       ['소년', 'When I crossed the river, I remembered his words about spring and a wider road.'],
