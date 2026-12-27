@@ -22,7 +22,7 @@ export default (k) => {
   const SLO = `${box('M-24,-18 C-28,-46 -12,-50 0,-46 C14,-52 28,-44 24,-18Z', K, 3)}${line('M-24,-24 Q0,-33 24,-24', 4, TAN)}${box('M-48,-8 Q-28,-26 0,-25 Q30,-27 50,-12 Q24,-12 0,-15 Q-24,-13 -48,-8Z', K, 3)}`;
   const AOV = `${box('M-14,-122 L-30,-110 L-12,-70 L-2,-92Z', K, 2.6)}${box('M20,-122 L33,-110 L22,-70 L10,-92Z', K, 2.6)}${line('M-14,-120 L-30,-109 L-12,-70 L3,-92 L22,-70 L33,-109 L20,-120', 2.6, TAN)}${box('M-11,-122 L3,-94 L17,-122Z', L, 2.6)}${line('M3,-88 V4', 2.4, TAN)}${[0, 1, 2].map((i) => dot(12, -58 + i * 20, 3, TAN)).join('')}`;
   const PEG = (x = -15) => `${box(`M${x - 11},-104 L${x + 11},-104 L${x + 7},-12 L${x + 8},0 H${x - 8} L${x - 7},-12Z`, L, 4.4)}${line(`M${x - 8},-34 q8,5 16,0 M${x - 7},-14 h14`, 2.6, MID)}`;
-  const legd = (d) => { const w = (o = {}) => ({ feet: [[15, 1], [15, 1]], under: PEG(), ...o }), e = (x, y, s, o, f) => d(x, y, s, w(o), f); e.at = (o, f) => d.at(w(o), f); e.v = d.v; e.who = d.who; if (d.B) e.B = legd(d.B); return e; };
+  const legd = (d, b = 1) => { const w = (o = {}, q = b) => ({ feet: [[15 * q, 1], [15 * q, 1]], under: PEG(-15 * q), ...o }), e = (x, y, s, o, f) => d(x, y, s, w(o, f < 0 ? -b : b), f); e.at = (o, f) => d.at(w(o), f); e.v = d.v; e.who = d.who; if (d.B) e.B = legd(d.B, -1); return e; };
   const AF = { skin: PALE, w: 21, ch: 32, jaw: 0.75, thin: 1, old: 1, nose: 'hook', brow2: 1, leg: 80, tor: 112, bw: 28, al: 47, top: 'coat', c: K, c2: MID, bottom: 'slim', foot: K, hair: 'none', mood: 'glare', over: AOV };
   const ahb0 = BK('에이해브', { ...AF, hat: AH + SLO + SCAR }, { hat: AHB + box('M-25,-16 C-30,-48 28,-50 25,-16Z', K, 3) + line('M-24,-22 Q0,-14 24,-22', 4, TAN) + box('M-50,-10 Q0,-24 50,-10 Q0,4 -50,-10Z', K, 3) });
   const ahb = legd(ahb0);
