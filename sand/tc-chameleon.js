@@ -1,6 +1,6 @@
 // 카멜레온. ko·en: 단계마다 시작하는 본문 줄 번호. 1880년대 러시아 소도시의 장터 광장, 여름 한낮
 // 서장 오추멜로프 — 짙은 새 외투에 놋단추, 둥근 배, 위로 뻗친 콧수염, 챙 모자. 외투를 벗으면 흰 여름 제복 / 순경 — 껑충 큰 키, 옅은 머리와 콧수염, 옅은 제복, 산딸기 담긴 체
-// 흐류킨 — 풀어 헤친 조끼, 뻗친 밤색 머리, 큰 코, 염소수염, 치켜든 손가락 / 프로호르 — 둥근 배, 흰 앞치마와 요리사 모자 / 구경꾼 — 가슴까지 오는 수염, 납작모자, 허리 묶은 긴 셔츠
+// 흐류킨 — 풀어 헤친 조끼, 뻗친 밤색 머리, 큰 코, 염소수염, 치켜든 손가락 / 프로호르 — 둥근 배, 흰 앞치마와 요리사 모자 / 구경꾼 — 턱 밑에 묶은 짙은 머릿수건과 어깨 숄을 두른 아낙
 // 강아지 — 하얗고 주둥이가 뾰족하며 등에 누런 얼룩
 import teen from './kit-teen.js';
 export default (k) => {
@@ -12,7 +12,8 @@ export default (k) => {
   const hr = doll('흐류킨', { top: 'vest', c: L, cv: TAN, c2: MID, bottom: 'slim', hair: 'shag', hc: MID, beard: 'goat', bc: MID, nose: 'big', foot: K });
   const CHEF = `${box('M-22,-16 L-24,-36 C-46,-44 -34,-72 -12,-62 C-4,-78 20,-74 20,-60 C42,-66 46,-40 26,-34 L24,-16Z', L, 4)}${line('M-22,-26 Q0,-34 24,-26', 3)}`;
   const pro = doll('프로호르', { top: 'none', c: PALE, c2: TAN, bottom: 'slim', fat: 0.8, w: 26, hair: 'crop', hat: CHEF, foot: K, over: box('M-20,-70 H28 L44,40 Q8,52 -28,40Z', L, 4) + line('M-18,-70 L-10,-98 M26,-70 L14,-98 M-28,-22 H40', 3.6) });
-  const by = doll('구경꾼', { top: 'none', c: TAN, c2: MID, bottom: 'slim', beard: 'long', bc: MID, hc: MID, hat: 'flat', foot: K, over: line('M-28,-20 Q0,-14 30,-20 M22,-18 l4,24', 5) });
+  const KER = `${box('M-27,10 C-36,-46 32,-46 25,-10 Q8,-26 -8,-20 C-15,-8 -15,12 -8,26 L-14,34 C-22,28 -26,20 -27,10Z', MID, 4)}${line('M-24,-10 Q-8,-34 20,-22', 2.4, PALE)}${box('M-8,26 L-20,44 L-8,42 L0,30Z', MID, 3)}`;
+  const by = doll('구경꾼', { fem: 1, top: 'gown', c: TAN, c2: TAN, hair: 'part', hc: MID, hat: KER, foot: K, over: `${box('M-22,-92 Q0,-78 24,-92 L30,-62 L6,-34 L-4,-34 L-28,-62Z', PALE, 3.4)}${line('M-22,-70 L2,-46 L24,-70', 2.4, MID)}` });
   const w1 = doll('', { fem: 1, top: 'blouse', bottom: 'chima', c: L, c2: MID, hair: 'part', hat: 'scarf', apron: 1, foot: K });
   const w2 = doll('', { fem: 1, top: 'gown', c: MID, c2: MID, hair: 'part', hat: 'scarf', w: 25, foot: K });
   const m1 = doll('', { top: 'vest', c: PALE, cv: K, bottom: 'slim', c2: MID, hair: 'part', beard: 'tash', foot: K });
@@ -52,7 +53,7 @@ export default (k) => {
     // 9 다시 보니, 바람이 참
     SC([14], [15], 'winter', [0.4, 0.3], () => `${dim(onion(960, 480, 1.2), 0.6)}${ground(500)}${windL(200)}${windL(420)}${cop(370, 650, 1.65, { n: 1, mood: 'worry', mouth: 'open', arm: [66, -10], arm2: [70, -24] })}${chief(590, 650, 1.65, { n: 1, mood: 'tight', eyes: 'dot', brow: 'sad', arm: [26, 6], arm2: [30, 0], hd: 6 })}${pup(790, 650, 1.05, { hd: -6 }, -1)}${hr(1000, 650, 1.55, { mood: 'wow', arm: [40, 20], hold: finger(20) }, -1)}`),
     // 10 요리사 프로호르를 불러 세움
-    SC([17], [18], 'day', [0.6, 0.3], () => `${town(430, 0.8)}${ground(440)}${chief(240, 645, 1.5, { n: 1, mood: 'talk', arm: [60, -20] })}${pup(430, 655, 1)}${by(560, 640, 1.4, { view: 'back' })}${w2(680, 645, 1.4, { view: 'back' })}${N('프로호르', 950, 84)}${pro(960, 640, 1.6, { mood: 'calm', brow: 'up', arm: [46, 50], arm2: [-20, 70], hold: G(0, 22, box('M-34,-14 H34 L28,24 H-28Z', TAN, 4) + line('M-28,-14 Q0,-54 28,-14', 5) + line('M-14,-16 l-10,-26 M0,-16 v-30 M12,-16 l12,-24', 6, MID)) }, -1)}`),
+    SC([17], [18], 'day', [0.6, 0.3], () => `${town(430, 0.8)}${ground(440)}${chief(240, 645, 1.5, { n: 1, mood: 'talk', arm: [60, -20] })}${pup(430, 655, 1)}${by(560, 640, 1.4, { view: 'back', hat: 'scarf', over: '' })}${w2(680, 645, 1.4, { view: 'back' })}${N('프로호르', 950, 84)}${pro(960, 640, 1.6, { mood: 'calm', brow: 'up', arm: [46, 50], arm2: [-20, 70], hold: G(0, 22, box('M-34,-14 H34 L28,24 H-28Z', TAN, 4) + line('M-28,-14 Q0,-54 28,-14', 5) + line('M-14,-16 l-10,-26 M0,-16 v-30 M12,-16 l12,-24', 6, MID)) }, -1)}`),
     // 11 떠돌이 개다, 아우님의 개
     SC([20], [21], 'day', [0.55, 0.4], () => `${ground(540)}${pup(600, 640, 1.8, { hd: -10 })}${bust(chief, 230, 420, 3, { n: 1, mood: 'angry', mouth: 'open', arm: [66, 26], look: [1, 0.5] })}${N('프로호르', 935, 100)}${bust(pro, 960, 430, 2.9, { mood: 'smile', mouth: 'open', brow: 'up', arm: [60, 36], arm2: [66, 24] }, -1)}`),
     // 12 참 똘똘하게도 생겼다

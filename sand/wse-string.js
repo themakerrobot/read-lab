@@ -1,6 +1,6 @@
 // 노끈. ko·en: 단계마다 시작하는 본문 줄 번호. 1880년대 노르망디 고데르빌 장터 — 초가와 나무 뼈대 집, 짐수레, 자갈 바닥
 // 오슈코른 — 길고 홀쭉한 얼굴, 매부리코, 굽은 등, 챙 달린 검은 모자, 수놓은 옅은 작업복(긴 덧옷), 지팡이 / 말랑댕 — 벗어진 머리, 검은 구레나룻, 걷은 소매, 가죽 앞치마
-// 면장 — 불룩한 배, 안경, 흰 머리와 흰 염소수염, 검은 정장에 붉은 띠 / 포고꾼 — 뻗친 콧수염, 둥근 군모, 북 / 마을사람 — 넓은 얼굴, 큰 코, 밀짚모자, 콧수염
+// 면장 — 불룩한 배, 안경, 흰 머리와 흰 염소수염, 검은 정장에 붉은 띠 / 포고꾼 — 뻗친 콧수염, 둥근 군모, 북 / 마을사람 — 볼이 넓은 아낙, 밀짚모자와 앞치마
 import teen from './kit-teen.js';
 export default (k) => {
   const T = teen(k), { K, L, RED, A, G, SC, TAN, MID, PALE, line, box, cap, rect, dot, oval, list, dim, doll, bust, cam, aura, shade, gloom, sil, room, win, door, chair, candle, house, alt, beam, ridge, tube } = T;
@@ -14,7 +14,7 @@ export default (k) => {
   const DRUM = `${line('M-20,-96 L6,-20', 6, L)}${box('M-24,-34 H34 V18 H-24Z', L, 4)}${line('M-24,-24 L-10,8 L4,-24 L18,8 L34,-24', 3, MID)}${rect(-28, -38, 66, 9, TAN, 3)}${rect(-28, 12, 66, 9, TAN, 3)}`;
   const KEPI = `${box('M-23,-16 L-21,-46 Q0,-54 21,-46 L23,-18 Q0,-28 -23,-16Z', MID, 3.6)}${line('M-22,-26 Q0,-36 22,-28', 3.4, L)}${cap('M4,-21 Q26,-22 36,-9 Q18,-12 4,-13Z')}`;
   const cri = doll('포고꾼', { top: 'uni', c: MID, c2: K, bottom: 'slim', hat: KEPI, beard: 'jebi', w: 23, ch: 26, jaw: 0.7, foot: K, over: DRUM });
-  const vi = doll('마을사람', { top: 'blouse', c: TAN, c2: MID, bottom: 'slim', hat: 'straw', nose: 'big', beard: 'tash', w: 27, ch: 25, jaw: 0.8, fat: 0.7, bw: 28, foot: K });
+  const vi = doll('마을사람', { fem: 1, top: 'gown', c: TAN, c2: TAN, hair: 'wave', hc: MID, hat: 'straw', apron: 1, w: 24, bw: 24, fat: 0.4, foot: K });
   const v2 = doll('마을사람', { top: 'vest', c: L, cv: MID, c2: TAN, bottom: 'slim', hair: 'shag', w: 23, ch: 28, foot: K });
   const TALL = `${box('M-25,8 C-30,-20 -22,-64 -4,-72 C16,-74 26,-40 24,-6 Q4,-22 -14,-4Z', L, 4)}${line('M-20,-24 Q2,-36 22,-22', 3, MID)}`;
   const w1 = doll('', { fem: 1, top: 'gown', c: MID, c2: MID, hair: 'wave', hat: TALL, apron: 1, w: 22, foot: K });

@@ -1,6 +1,6 @@
 // 세종과 4군 6진(조선왕조실록 6). 단계마다 시작하는 본문 줄 번호. 1433년 앞뒤 압록강과 두만강. 두 줄기 강, 눈 덮인 성벽, 북으로 가는 수레
 // 세종 — 4·5화와 같음(붉은 곤룡포) / 최윤덕 — 다부진 몸, 희끗한 구레나룻, 누런 갑옷 / 김종서 — 작지만 다부진 몸, 큰 코, 짙은 눈썹, 검은 긴 수염, 밤색 단령(7화와 같은 얼굴)
-// 백성 — 이마 수건, 성긴 수염, 기운 옷, 지게 / 여진 사람 — 털 두른 모자와 가죽 겉옷
+// 백성 — 쪽머리에 흰 머릿수건, 기운 저고리와 짙은 치마의 아낙(11째 장면의 벼슬 받은 이는 이름 없는 사내) / 여진 사람 — 털 두른 모자와 가죽 겉옷
 import joseon from './kit-joseon.js';
 export default (k) => {
   const J = joseon(k), { K, L, RED, G, TAN, MID, PALE, line, box, cap, rect, dot, list, dim, pine, ridge, geo, room, flame, candle, bird, snow, sil, doll, aura, choga, ox, sprout, furrows, S, mk, jeon, beonggeoji, ikseon, paper, sack, sacks, pack, cart, lampB, flagT, spearT, willow, weeds, smoke, ground, boat, pane, gateK, horse, rides, folkM, folkF } = J;
@@ -43,7 +43,8 @@ export default (k) => {
   const fortM = (x, y, s = 1, c = L) => G(x, y, `${rect(-20, -24, 40, 24, c, 4)}${box('M-28,-22 L-14,-42 H14 L28,-22Z', K, 3)}${cap('M-6,0 V-12 Q0,-18 6,-12 V0Z')}`, s);
   const yundeok = gen('최윤덕', TAN, { w: 25, ch: 26, jaw: 0.9, brow2: 1, beard: 'full', bc: MID, leg: 60 }, K);
   const jongseo = kim();
-  const baek = mk('백성', { top: 'jeo', c: PALE, c2: L, hat: 'towel', beard: 'pine', patch: 1, thin: 1 });
+  const baek = mk('백성', { fem: 1, hair: 'jjok', c: PALE, c2: MID, hat: 'scarf', patch: 1 });
+  const togwan = mk('', { top: 'jeo', c: TAN, c2: L, hat: beonggeoji, beard: 'pine' });
   const furC = `${box('M-24,-12 C-24,-42 24,-42 24,-12Z', TAN, 4)}${box('M-31,-4 Q-34,-22 -22,-20 Q-16,-30 -6,-22 Q4,-30 12,-22 Q22,-30 27,-20 Q36,-20 31,-4 Q0,-16 -31,-4Z', MID, 4)}`;
   const peltO = (f) => `<g transform="scale(${f},1)">${box('M-28,-92 Q-14,-106 0,-100 Q14,-108 30,-92 Q36,-70 24,-66 Q14,-56 4,-66 Q-8,-54 -16,-66 Q-32,-66 -28,-92Z', MID, 4)}${line('M-18,-88 l4,10 M-4,-92 l3,12 M12,-92 l-2,11 M22,-86 l-5,9', 2.6, PALE)}</g>${rect(-27, -34, 54, 9, K, 2)}`;
   const jur = (i) => mk('', { top: 'turu', c: [TAN, PALE][i % 2], c2: MID, hat: furC, beard: ['tash', '', 'goat'][i % 3], fem: i % 4 === 1 ? 1 : 0, w: 22 + (i % 2) * 2, foot: K }, { ov: peltO, ovB: '' });
@@ -71,9 +72,9 @@ export default (k) => {
     // 9 두만강 가의 여섯 진
     S(10, 10, 'day', [0.7, 0.4], () => G(-1206, 40, mapNorth(six.map(([x, y]) => fortM(x, y + 16, 0.6, L)).join('')), 2)),
     // 10 북으로 가는 수레
-    S(11, 11, 'winter', [0.6, 0.35], () => `${peaks(360, 5, MID, 260, 0.6)}${box('M-40,420 C300,390 800,440 1240,400 V900 H-40Z', L, 5)}${dim(sil(MID, list(8, (i) => folkM(i)(1130 - i * 62, 440 + i * 6, 0.36 + i * 0.02, { view: 'side', pose: 'walk', lean: 10 }))), 0.85)}${cart(300, 640, 0.95)}${G(600, 645, ox(0, 0, 0.85))}${baek(760, 640, 1.1, { n: 1, view: 'side', mood: 'sad', pose: 'walk', lean: 10, arm: [44, 30], back: '' })}${folkF(1)(900, 645, 1.05, { view: 'side', pose: 'walk', lean: 10, arm: [34, 40], hold: pack(4, 30, 0.6) })}${doll('', { kid: 1, c: PALE, c2: L, hair: 'braid' })(1000, 645, 0.95, { view: 'side', pose: 'walk' })}${snow(40)}`),
+    S(11, 11, 'winter', [0.6, 0.35], () => `${peaks(360, 5, MID, 260, 0.6)}${box('M-40,420 C300,390 800,440 1240,400 V900 H-40Z', L, 5)}${dim(sil(MID, list(8, (i) => folkM(i)(1130 - i * 62, 440 + i * 6, 0.36 + i * 0.02, { view: 'side', pose: 'walk', lean: 10 }))), 0.85)}${cart(300, 640, 0.95)}${G(600, 645, ox(0, 0, 0.85))}${baek(760, 640, 1.1, { n: 1, view: 'side', mood: 'sad', pose: 'walk', lean: 10, arm: [44, 30], back: '' })}${folkM(1)(900, 645, 1.05, { view: 'side', pose: 'walk', lean: 10, arm: [34, 40], hold: pack(4, 30, 0.6) })}${doll('', { kid: 1, c: PALE, c2: L, hair: 'braid' })(1000, 645, 0.95, { view: 'side', pose: 'walk' })}${snow(40)}`),
     // 11 땅과 벼슬
-    S(14, 14, 'day', [0.5, 0.35], () => `${room(cols(490, [70]), { y: 490 })}${off(0)(300, 650, 1.4, { view: 'q', mood: 'calm', arm: [70, 24], arm2: [60, 34], hold: paper(-6, -36, 64, 80, { n: 3, seal: 1 }) })}${baek.with({ hat: beonggeoji, c: TAN, patch: 0, thin: 0 })(600, 650, 1.35, { view: 'q', mood: 'smile', hd: 12, arm: [50, 34], arm2: [44, 40] }, -1)}${rect(760, 60, 400, 380, L, 7)}${G(960, 400, `${ox(-60, 0, 0.55)}${sack(110, 0, 0.8)}${sprout(-140, -10, 1)}${choga(60, -120, 0.55)}`)}`),
+    S(14, 14, 'day', [0.5, 0.35], () => `${room(cols(490, [70]), { y: 490 })}${off(0)(300, 650, 1.4, { view: 'q', mood: 'calm', arm: [70, 24], arm2: [60, 34], hold: paper(-6, -36, 64, 80, { n: 3, seal: 1 }) })}${togwan(600, 650, 1.35, { view: 'q', mood: 'smile', hd: 12, arm: [50, 34], arm2: [44, 40] }, -1)}${rect(760, 60, 400, 380, L, 7)}${G(960, 400, `${ox(-60, 0, 0.55)}${sack(110, 0, 0.8)}${sprout(-140, -10, 1)}${choga(60, -120, 0.55)}`)}`),
     // 12 반대하는 대신들과 임금
     S(15, 15, 'dusk', [0.4, 0.35], () => `${room(cols(490, [1130]), { y: 490 })}${throne(330, 480, 1.15, sejong(0, -62, 0.98, { n: 1, view: 'q', pose: 'stool', mood: 'calm', brow: 'mad', arm: [50, 40], arm2: [34, 76] }))}${teo([[700, 640, 1], [840, 655, 2], [980, 640, 3], [1090, 655, 0]], (x, y, i) => off(i + 1)(x, y, 1.25, { view: 'q', mood: ['worry', 'talk', 'worry', 'sad'][i], brow: 'sad', arm: [50, 20 + i * 8], arm2: [40, 50] }, -1))}`),
     // 13 터전을 떠나는 여진 사람들

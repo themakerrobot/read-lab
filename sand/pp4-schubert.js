@@ -1,7 +1,7 @@
 // 슈베르트의 노래. ko·en: 단계마다 시작하는 본문 줄 번호
 // 프란츠 — 작고 통통한 몸, 볼이 불룩한 넓적한 얼굴, 뭉게뭉게 짙은 곱슬머리, 늘 쓰는 작고 둥근 안경, 짧고 동그란 코(어릴 때는 합창단 까만 웃옷과 흰 깃, 어른은 짧은 다리에 붉은 조끼)
 // 슈파운 — 껑충하고 길쭉한 얼굴, 곧은 밝은 머리에 구레나룻, 회색 긴 외투   아버지 — 각진 턱, 센 머리를 뒤로 묶음, 굵은 눈썹, 검은 옷
-// 친구 — 넓은 어깨, 뻗친 머리와 콧수염, 줄무늬 조끼
+// 친구 — 넓은 어깨, 뻗친 머리에 수염 없는 앳된 얼굴, 줄무늬 조끼
 import people from './kit-people.js';
 export default (k) => {
   const C = people(k), { K, L, RED, A, G, P, N, TAN, MID, PALE, line, box, cap, rect, dot, oval, list, glow, dim, SC, think, folk, wear, dress, room, win, door, desk, bed, board, frame, house, stars, cloud, sheet, tome, candle, note, rays, bird } = C;
@@ -14,7 +14,7 @@ export default (k) => {
   const burn = (w, c) => C.hairs.side(w, c) + [-1, 1].map((q) => box(`M${q * (w + 1)},-6 L${q * (w - 8)},-2 L${q * (w - 9)},17 L${q * (w - 1)},15Z`, c, 3)).join('');
   const spa = folk('슈파운', { fw: 35, fc: 46, sq: 0.55, leg: 68, tor: 90, w: 28, hw: 33, c: TAN, c2: K, skirt: 24, hc: TAN, hat: burn(35, TAN), hatB: line('M-14,-44 q-8,36 -4,60 M8,-46 q8,36 4,62 M26,-34 q6,26 2,46 M-28,-34 q-6,26 -2,46', 3), over: wear.suit({ Y: -158, tie: 'cravat', vest: L, lc: K }) });
   const dad = folk('아버지', { fw: 39, fc: 43, sq: 1, old: 1, brow2: 1, w: 33, hw: 37, c: K, c2: K, hc: PALE, hb: box('M10,20 C40,30 46,60 34,84 L22,62 L8,80 L4,30Z', PALE, 3), hat: C.hairs.crop(39, PALE), over: wear.suit({ tie: 'cravat' }) });
-  const pal = folk('친구', { fw: 40, fc: 40, sq: 0.85, tache: 1, tc: MID, w: 33, hw: 34, c: K, c2: MID, hc: MID, hat: C.hairs.crop(40, MID) + line('M-14,-50 L-22,-64 M4,-54 L6,-70 M20,-48 L32,-60', 8, MID), over: wear.suit({ vest: PALE, tie: 'bow', tc: RED }) + line('M-6,-128 V-100 M6,-128 V-100', 3) });
+  const pal = folk('친구', { fw: 39, fc: 40, sq: 0.65, w: 33, hw: 34, c: K, c2: MID, hc: MID, hat: C.hairs.crop(40, MID) + line('M-14,-50 L-22,-64 M4,-54 L6,-70 M20,-48 L32,-60', 8, MID), over: wear.suit({ vest: PALE, tie: 'bow', tc: RED }) + line('M-6,-128 V-100 M6,-128 V-100', 3) });
   const g1 = folk('', { fw: 36, fc: 39, sq: 0.55, ...dress(L), hc: K, hat: C.hairs.bun(36) + [-1, 1].map((q) => dot(q * 38, 6, 9, K, 3) + dot(q * 40, 20, 8, K, 3)).join(''), hatB: C.hairs.bun(36), over: wear.gown({ lc: K, collar: PALE }) + line('M-24,-64 H24', 8, RED) });
   const g2 = folk('', { fw: 39, fc: 36, sq: 0.7, ...dress(TAN), hc: MID, hat: C.hairs.braids(39, MID, L, 2) + C.hairs.side(39, MID), over: wear.gown({ lc: K }) });
   const boy = (i, x, y, s, o) => folk('', { fw: [39, 41, 37, 40][i % 4], fc: [36, 33, 38, 34][i % 4], sq: [0.6, 0.85, 0.5, 0.75][i % 4], leg: 36 + (i % 3) * 3, tor: 48, w: 22, hw: 26, c: [MID, TAN, L, PALE][i % 4], c2: K, hat: i % 3 === 1 ? C.hairs.crop(41, [K, TAN, MID][i % 3]) : C.hairs.side([39, 41, 37, 40][i % 4], [TAN, K, MID, K, PALE][i % 5]), ...(o.uni ? { c: K, c2: MID, over: box('M-20,-85 Q0,-72 20,-85 L23,-72 L3,-64 L0,-74 L-3,-64 L-23,-72Z', L, 3) } : {}) })(x, y, s, o);
