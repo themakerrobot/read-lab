@@ -77,6 +77,7 @@ export default (k) => {
   const sheep = (x, y, s = 1, f = 1) => G(x, y, `${line('M-22,-14 V0 M-8,-14 V0 M12,-14 V0 M24,-14 V0', 6)}${puffs(L, [[-26, -28, 14], [-8, -34, 16], [12, -32, 16], [26, -26, 12], [0, -20, 14]])}${box('M30,-44 L50,-30 L42,-20 L28,-26Z', K, 3)}`, s, f);
   const spade = `${line('M0,-70 V70', 11)}${line('M0,-70 V70', 5, TAN)}${line('M-12,-72 H12', 9)}${box('M-16,66 H16 V100 Q0,120 -16,100Z', MID, 4)}`;
   const stoolW = (x, y, h = 90, w = 90) => `${line(`M${x - w * 0.34},${y - h} L${x - w * 0.46},${y} M${x + w * 0.34},${y - h} L${x + w * 0.46},${y}`, 11)}${rect(x - w / 2, y - h - 8, w, 16, AU, 5)}`;
+  const vol = (x, y, s = 1, c = MID, t = '', r = 0) => G(x, y, `${rect(-70, -100, 140, 200, c, 6)}${line('M-54,-100 V100', 5, c === MID || c === BR || c === K ? TAN : K)}${rect(-38, -72, 92, 70, L, 3.4)}${t}`, s, 1, r);
   return [
     // 1 떠나는 손님
     S1([0], 'winter', [0.5, 0.35], () => `${moorW(330, { a: PALE, b: L, c: MID, f: TAN })}${WH(230, 318, 0.42, { snow: 1 })}${fir(380, 322, 0.35)}${ride(loT, 760, 620, 1.15, 1, { c: BR, o: { mood: 'calm' }, ws: 0.92 })}${T.snow(26, TAN, 420)}`),
