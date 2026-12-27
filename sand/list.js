@@ -233,4 +233,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'gc1-agamemnon', 'gc1-electra', 'gc1-ramayana', 'gc1-mahabharata', 'gc1-shakuntala', 'gc1-shahnameh', 'gc1-nights', 'gc1-genji', 'en1-foodweb', 'en1-seastar', 'en1-wolf', 'en1-pollinate', 'en1-symbiosis', 'en1-mycorrhiza', 'en1-succession', 'en1-invasive',
   'sj1-maosui', 'sj1-xinling', 'sj1-fanju', 'sj1-lianpo', 'sj1-tiandan', 'sj1-luzhonglian', 'sj1-quyuan', 'sj1-jingke', 'sj1-lisi', 'sj1-liguang', 'sj1-bianque', 'sj1-merchants', 'hw5-guernica', 'hw5-holocaust', 'hw5-atomic', 'hw5-rights', 'hw5-india', 'hw5-coldwar', 'hw5-cuba', 'hw5-africa', 'hw5-civil', 'hw5-vietnam', 'hw5-apartheid', 'hw5-wall',
   'en2-crow', 'en2-goodall', 'en2-lorenz', 'en2-whale-song', 'en2-bat', 'en2-hibernation', 'en2-metamorphosis', 'en2-tropism',
+  'en1-wetland', 'en1-tundra', 'en1-rainforest', 'en1-city', 'en2-compass', 'en2-swarm', 'en2-farmer-ant', 'en2-octopus', 'en1-island', 'en1-finch', 'en1-mimicry', 'en1-predator', 'en1-whalefall', 'en1-vent', 'en1-coral', 'en1-mangrove',
 ]);
