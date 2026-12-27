@@ -1,6 +1,6 @@
 // 모래그림: 빛나는 판 위에 모래를 뿌리고 쓸어 가며 그린 것처럼 보여 줌(WebGL 한 장, 라이브러리 없음).
 // 장면을 그려 둔 이야기(sand/list.js)만 됨: sand/<id>.js 의 장면을 모래로 그림.
-// 문장이 바뀔 때만 그리고(1~2.6초) 다 그려지면 멈춤 → 3D보다 기기가 덜 뜨거워짐.
+// 문장이 바뀔 때만 그리고(1~2.6초) 다 그려지면 멈춤 → 기기가 덜 뜨거워짐.
 import { SAND } from './sand/list.js';
 
 const W = 1200, H = 675;
@@ -249,7 +249,7 @@ export function createSand() {
     // 말풍선 자리(0~1): [x, 머리 위 y]. 그 문장의 그림이 아직 안 올라왔으면 옛 자리
     spot: (name) => cur?.names[name] || null,
 
-    /* 영상 만들기: scene3d 와 같은 쓰임. step 은 그 문장의 그림을 올릴 때까지 기다림 */
+    /* 영상 만들기: step 은 그 문장의 그림을 올릴 때까지 기다림 */
     record(w, h) {
       if (!cur) return null;
       cancelAnimationFrame(raf);

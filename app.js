@@ -3,7 +3,6 @@ import { createVoices, voiceKey, VOICE_RATE } from './voice.js';
 import { INDEX } from './stories/index.js';
 import { createBGM, bgmSetOf } from './bgm.js';
 import { createSFX, sfxOf } from './sfx.js';
-import { createScene3D } from './scene3d.js';
 import { createSand, sandTile } from './sand.js';
 const HAS_EN = INDEX.some((s) => s.en);
 // 청소년 영어 원고가 하나라도 있으면 영문 모드에서도 어린이/청소년을 고를 수 있음
@@ -46,8 +45,6 @@ const AGE_KEY = 'story-player:age'; // 'kid' | 'teen'
 const LANG_KEY = 'story-player:lang'; // 'ko' | 'en' (영문 모드: 영어 학습용 원고가 있는 이야기만)
 const BGM_KEY = 'story-player:bgm'; // '1' = 배경음악 켬(기본 꺼짐)
 const SFX_KEY = 'story-player:sfx'; // '0' = 효과음·자연 소리 끔(기본 켬)
-const S3D_KEY = 'story-player:3d'; // '0' = 3D 장면 끔(기본 켬)
-const ART_KEY = 'story-player:art'; // 모래그림이 있는 이야기의 그림: 'sand'(기본) | '3d'
 // 전체 빠르기: 인물마다 정한 빠르기에 곱함(아이가 따라오기 쉽게 조금 천천히)
 const BASE_SPEED = 0.93;
 // 영문 모드는 영어를 처음 배우는 아이용이라 한 번 더 천천히
@@ -94,7 +91,7 @@ const DEFAULT_OUTRO_EN = ['Did you like the story?', 'What part did you like bes
 // 화면 글자. 영문 모드에서는 모두 영어로(index.html 의 data-i18n* 속성 + 아래 t()).
 const UI = {
   ko: {
-    shelf: '이야기 목록', kids: '어린이', teens: '청소년', app: 'Read Lab', toCover: '처음 표지로', theater: '극장 모드', theaterExit: '극장 모드 끝내기', video: '영상(MP4)으로 저장', videoShort: '영상 저장', videoVoice: (n, m) => `목소리 만드는 중 ${n}/${m}`, videoSound: '소리 섞는 중', videoFrames: (p) => `영상 만드는 중 ${p}%`, videoCancel: '그만두기', videoDone: '영상을 저장했어요', videoNeed: '이야기를 열고 AI 목소리가 준비되면 만들 수 있어요', videoNeed3d: '모래그림이나 3D 장면이 켜져 있어야 영상을 만들 수 있어요', videoFail: (m) => `영상을 만들지 못했어요 (${m})`, videoNote: '한 번 만들어 두면 볼 때는 목소리 합성이 없어요. 화면을 켜 둔 채 기다려 주세요.', scene3d: '3D 장면', artPick: '그림', artNote: '모래그림이 아직 없는 이야기는 3D로 보여요.', artSand: '모래', to3d: '3D로 보기', toFlat: '그림으로 보기', toSand: '모래그림으로 보기', scene3dNote: '끄면 그림으로 보여요. 기기가 뜨거울 때 끄세요.', ai: 'AI 목소리', aiTitle: '안내 보기', aiCover: '목소리는 AI가 만들어요',
+    shelf: '이야기 목록', kids: '어린이', teens: '청소년', app: 'Read Lab', toCover: '처음 표지로', theater: '극장 모드', theaterExit: '극장 모드 끝내기', video: '영상(MP4)으로 저장', videoShort: '영상 저장', videoVoice: (n, m) => `목소리 만드는 중 ${n}/${m}`, videoSound: '소리 섞는 중', videoFrames: (p) => `영상 만드는 중 ${p}%`, videoCancel: '그만두기', videoDone: '영상을 저장했어요', videoNeed: '이야기를 열고 AI 목소리가 준비되면 만들 수 있어요', videoNeedSand: '모래그림이 있는 이야기만 영상으로 만들 수 있어요', videoFail: (m) => `영상을 만들지 못했어요 (${m})`, videoNote: '한 번 만들어 두면 볼 때는 목소리 합성이 없어요. 화면을 켜 둔 채 기다려 주세요.', ai: 'AI 목소리', aiTitle: '안내 보기', aiCover: '목소리는 AI가 만들어요',
     settings: '설정', langName: '언어', qualityNote: '좋게 할수록 만드는 데 오래 걸려요.', seek: '듣는 위치', srcPick: '이야기 모음 고르기', shelfPick: '모음에서 고르기',
     today: '오늘의 이야기', resumeLabel: '이어 듣기', libSearch: '책 찾기', none: (q) => `‘${q}’ 이야기를 찾지 못했어요.`, noneOther: (a, n) => `${a} 이야기에서 ${n}편 보기`,
     coverLang: 'English', tocPrev: '앞 모음', tocNext: '다음 모음',
@@ -125,7 +122,7 @@ const UI = {
     libMore: (n) => `모두 보기 · ${n}권`, libLess: '접기', libBooks: (n) => `${n}권`, libJump: '모음 바로 가기', bgm: '배경음악', sfx: '효과음·자연 소리',
   },
   en: {
-    shelf: 'Stories', kids: 'Kids', teens: 'Teens', app: 'Read Lab', toCover: 'Back to the cover', theater: 'Theater mode', theaterExit: 'Exit theater mode', video: 'Save as video (MP4)', videoShort: 'Save video', videoVoice: (n, m) => `Making voices ${n}/${m}`, videoSound: 'Mixing sound', videoFrames: (p) => `Making the video ${p}%`, videoCancel: 'Cancel', videoDone: 'Video saved', videoNeed: 'Open a story and wait for the AI voice to be ready', videoNeed3d: 'Turn on the sand picture or the 3D scene to make a video', videoFail: (m) => `Could not make the video (${m})`, videoNote: 'Once saved, watching it needs no voice making. Keep the screen on while it works.', scene3d: '3D scene', artPick: 'Picture', artNote: 'Stories without a sand picture yet are shown in 3D.', artSand: 'Sand', to3d: 'See it in 3D', toFlat: 'See the drawing', toSand: 'See it in sand', scene3dNote: 'Off shows a drawing instead. Turn it off if the device gets hot.', ai: 'AI voice', aiTitle: 'About', aiCover: 'The voices are made by AI',
+    shelf: 'Stories', kids: 'Kids', teens: 'Teens', app: 'Read Lab', toCover: 'Back to the cover', theater: 'Theater mode', theaterExit: 'Exit theater mode', video: 'Save as video (MP4)', videoShort: 'Save video', videoVoice: (n, m) => `Making voices ${n}/${m}`, videoSound: 'Mixing sound', videoFrames: (p) => `Making the video ${p}%`, videoCancel: 'Cancel', videoDone: 'Video saved', videoNeed: 'Open a story and wait for the AI voice to be ready', videoNeedSand: 'Only stories with a sand picture can be made into a video', videoFail: (m) => `Could not make the video (${m})`, videoNote: 'Once saved, watching it needs no voice making. Keep the screen on while it works.', ai: 'AI voice', aiTitle: 'About', aiCover: 'The voices are made by AI',
     settings: 'Settings', langName: 'Language', qualityNote: 'Better quality takes longer to make.', seek: 'Position', srcPick: 'Choose a collection', shelfPick: 'Choose a collection',
     today: 'Story of the day', resumeLabel: 'Keep listening', libSearch: 'Find a book', none: (q) => `No story found for “${q}”.`, noneOther: (a, n) => `See ${n} in ${a}`,
     coverLang: '한국어', tocPrev: 'Earlier collections', tocNext: 'More collections',
@@ -920,8 +917,6 @@ const FIGURES = [
 ];
 function figureOf(name) {
   const items = [...el.scene.querySelectorAll('.item')];
-  const own = items.find((n) => n.dataset.name === name); // 3D 장면에서 이름을 붙여 세운 인물
-  if (own) return own;
   const e = story?.cast?.[name]?.e;
   if (e !== undefined) return (e && items.find((n) => emojiFile(n.dataset.e) === emojiFile(e))) || null;
   for (const [ems, re] of FIGURES) {
@@ -1197,7 +1192,7 @@ window.addEventListener('deviceorientation', (e) => {
   depthWake();
 });
 
-/* ---------- 영상(MP4)으로 저장: 보고 있는 그림(모래 또는 3D)·자막·목소리를 이 기기 안에서 MP4로 ---------- */
+/* ---------- 영상(MP4)으로 저장: 모래그림·자막·목소리를 이 기기 안에서 MP4로 ---------- */
 // 지금은 화면에 단추가 없음. 다시 쓰려면 단추를 만들어 saveVideo() 를 부름
 let making = null;
 $('vidCancel').onclick = () => { if (making) making.cancel = true; };
@@ -1205,8 +1200,8 @@ const fileName = (s) => s.replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').tr
 async function saveVideo() {
   if (making) return;
   if (!story || !ready) { el.hint.textContent = t('videoNeed'); return; }
-  const view = sandOn() ? sand : scene3d; // 지금 보는 그림 그대로 저장
-  if (!view.active) { el.hint.textContent = t('videoNeed3d'); return; }
+  const view = sand;
+  if (!view.active) { el.hint.textContent = t('videoNeedSand'); return; }
   const title = story.title;
   // PC 크롬·엣지: 누르자마자 저장할 곳을 고름(다 만든 뒤에는 누른 효력이 끝나 창을 못 띄움). 없으면 내려받기로
   let handle = null;
@@ -1675,17 +1670,14 @@ function renderScene() {
     el.scene.className = 'scene';
     el.scene.style.removeProperty('--art');
     el.scene.replaceChildren(img);
-    scene3d.unmount();
     sand.unmount();
     return;
   }
   if (sandOn()) {
-    scene3d.unmount();
     el.scene.className = 'scene sand';
     el.scene.style.removeProperty('--art');
     el.scene.replaceChildren();
     mountSand();
-    artButtons();
     return;
   }
   sand.unmount();
@@ -1706,18 +1698,11 @@ function renderScene() {
   vig.className = 'vig';
   vig.setAttribute('aria-hidden', 'true');
   el.scene.replaceChildren(vig, ...figs);
-  artButtons();
   depthWake();
-  mount3d();
 }
-// 3D 장면: 켜 두었고 그 배경을 3D로 만들 수 있으면 그림 자리에 실시간 3D를 깔고, 글자 인물은 숨겨 3D 인물 자리에 겹쳐 둠
-const scene3d = createScene3D();
-// 모래그림(sand.js): 장면을 그려 둔 이야기에서 기본. 그림 위 단추로 3D와 바꿈
+// 모래그림(sand.js): 장면을 그려 둔 이야기(앱에 든 모든 편)에 씀. 직접 만든 이야기나 WebGL이 없는 기기는 배경 그림과 인물 그림
 const sand = createSand();
-let artPick = 'sand';
-try { if (localStorage.getItem(ART_KEY) === '3d') artPick = '3d'; } catch (_) { /* ignore */ }
-const hasSand = () => !!story && sand.drawn(story.id) && sand.available();
-const sandOn = () => artPick === 'sand' && hasSand();
+const sandOn = () => !!story && sand.drawn(story.id) && sand.available();
 const bodyLine = (i) => Math.max(0, i - 1); // 문장 번호(0 = 제목) → 본문 줄
 function mountSand() {
   sand.mount(el.scene, {
@@ -1727,148 +1712,6 @@ function mountSand() {
     sound: (kind) => { if (sfx.enabled && playing && audioCtx && !making) sfx.play(kind, audioCtx.currentTime); },
   });
 }
-// 모래/3D 고르기: 제목 아래 "3D로 보기" 단추(모래그림이 있는 이야기만)와 설정 창
-function artButtons() {
-  $('artBtn').hidden = !hasSand();
-  $('artBtn').textContent = artPick === 'sand' ? t(use3d && scene3d.available() ? 'to3d' : 'toFlat') : t('toSand');
-  for (const b of document.querySelectorAll('#setArt [data-art]')) b.setAttribute('aria-pressed', String(b.dataset.art === artPick));
-}
-function setArt(k) {
-  if (k === artPick || making) return;
-  artPick = k;
-  try { localStorage.setItem(ART_KEY, k); } catch (_) { /* ignore */ }
-  if (!hasSand()) { artButtons(); return; }
-  renderScene();
-  wxNow = '';
-  setWeather(idx);
-  sand.show({ line: bodyLine(idx) });
-  if (theater) { sandLook(); return; }
-  repaginate();
-}
-let use3d = true;
-try { use3d = localStorage.getItem(S3D_KEY) !== '0'; } catch (_) { /* ignore */ }
-// 표에 없는 등장인물은 사람으로 세움(목소리 성별·나이로 얼굴을 고름). 물건·식물·유령처럼 사람이 아닌 이름은 빼고
-const NOT_PERSON = /나무|꽃|갈대|콩|씨앗|새싹|도토리|알밤|해바라기|민들레|항아리|주전자|찻잔|바늘|조각|껍질|^솜$|^짚$|^숯$|멍석|거울|^빵$|저금통|눈사람|로켓|불꽃|하프|종소리|진저브레드|돌부처|유령|정령|괴물|창귀|^머리$|^꼬리$|두더지|반디|나방|벼룩|래기러그|^왑$|^이야기$|^돌$|말미잘|해마$|^파리$|천산갑|소금쟁이|연잎|파리지옥|죽순|겨울눈|고구마|배추|^벽$|겨우살이|바오밥|안개|풀잎|^이슬$|^서리$|물자라|^부들$|모래언덕|나뭇잎배|강물|^강$|메아리|쥐며느리|톡토기|^물레$|나일강|두루마리|이정표|달력|안전이|큰바퀴|까만우표|^희망$|째머리$|^들보$|청동머리|^전보$|보험증|난초|^밭$|망초|먹장어|뼈벌레|^조류$|엽록체|^뿌리$|^[탄산]소$|삼엽충|암모나이트|^어미$|^새끼$|^아비$|^반죽$|허수아비|^토기$|^어둠$|^무릎$|^떨림$|사물함|용수철|고무줄|찌릿이|스위치|^모터$|^화분$|스피커|탐사차|^초음파$|온도계|^기울기$|레이더|라이다|^패킷$|^프로그램$|새목소리|진주조개|^돌$/;
-const PEOPLE = {
-  child: { F: ['👧', '🧒'], M: ['👦', '🧒'] },
-  adult: { F: ['👩', '🧑'], M: ['👨', '🧔', '🧑'] },
-  old: { F: ['👵', '🧓'], M: ['👴', '🧓'] },
-};
-// 따로 그린 인물: 얼굴 그림과 옷(윗옷 줄무늬, 위에서 아래로)
-const LOOKS = {
-  정우: { e: '👦', src: 'art/emoji/p-jungwoo.webp', dress: { stripes: ['#efe4d0', '#efe4d0', '#9b5a36', '#9b5a36', '#e6b13a', '#efe4d0', '#2b2d45', '#efe4d0', '#9b5a36', '#9b5a36', '#e6b13a', '#efe4d0'] } },
-};
-const ALL_PEOPLE = new Set(Object.values(PEOPLE).flatMap((g) => [...g.F, ...g.M]));
-function peopleOf(c = {}) {
-  const age = c.age === 'child' || c.age === 'teen' ? 'child' : c.age === 'old' ? 'old' : 'adult';
-  return PEOPLE[age][String(c.voice || '').startsWith('F') ? 'F' : 'M'];
-}
-// 3D 배경: 세계 도시 탐방은 이야기 배경이 마을·하늘·밤·강이면 도시(시장·거리·밤거리·강변)로,
-// 궁궐이라도 동아시아 전각이나 성(🏰)이 아니면 도시 광장으로. 집 안·들판·숲은 그대로
-const FOOD = /[\u{1F32D}-\u{1F37F}\u{1F950}-\u{1F96F}\u{1F9C0}-\u{1F9CB}]/u;
-function worldOf(sc, meta, east) {
-  if (meta.source !== '세계 도시 탐방') return { bg: sc.bg };
-  const items = sc.items || [];
-  const mode = sc.bg === 'village' ? (items.some((e) => FOOD.test(e)) ? 'market' : 'street')
-    : sc.bg === 'sky' ? 'street' : sc.bg === 'night' ? 'night' : sc.bg === 'river' ? 'water'
-      : sc.bg === 'palace' && !east && !items.includes('🏰') ? 'plaza' : null;
-  return mode ? { bg: 'city', mode } : { bg: sc.bg };
-}
-function mount3d() {
-  if (!use3d || !story || story.image || !story.scene) { scene3d.unmount(); return; }
-  const meta = INDEX_BY_ID.get(story.id) || story;
-  const region = regionOf(meta);
-  // 집 안·마을·궁궐은 한국 이야기면 한옥·초가·전각, 한국 밖 동아시아는 궁궐만 전각, 그 밖은 서양식
-  const east = region === 'k' || (region === 'ea' && story.scene.bg === 'palace');
-  const { bg, mode } = worldOf(story.scene, meta, east);
-  if (!scene3d.supports(bg)) { scene3d.unmount(); return; }
-  // 등장인물을 3D로 세움(말을 많이 하는 차례로). 그림 속 인물과 같으면 그 인물에 이름을 붙이고,
-  // 없으면 숨긴 글자 인물을 더해 세움(4명까지). 말풍선·들썩임이 이름으로 그 인물을 따라감
-  const items = [...el.scene.querySelectorAll('.item')];
-  const taken = items.map((n) => parseFloat(n.style.left) || 50);
-  // 나올 자리: 이미 선 인물과 가장 먼 곳(3D가 줄과 간격을 다시 맞춤)
-  const spot = () => { let best = 50, gap = -1; for (let p = 6; p <= 94; p += 2) { const g = Math.min(...taken.map((q) => Math.abs(p - q)), 99); if (g > gap) { gap = g; best = p; } } taken.push(best); return best; };
-  const talk = new Map();
-  for (const [who] of story.lines || []) talk.set(who, (talk.get(who) || 0) + 1);
-  const names = Object.keys(story.cast || {}).filter((n) => n !== NARRATOR).sort((a, b) => (talk.get(b) || 0) - (talk.get(a) || 0));
-  const claimed = new Set();
-  const extras = [];
-  const used = new Set(items.map((n) => n.dataset.e));
-  const addExtra = (name, e) => {
-    if (extras.length >= 4) return;
-    const n = document.createElement('span');
-    n.className = 'item extra';
-    n.dataset.e = e;
-    n.dataset.name = name;
-    n.style.left = `${spot()}%`;
-    n.append(emojiImg(e));
-    used.add(e);
-    extras.push(n);
-  };
-  for (const name of names) {
-    // 이야기가 정한 모습(cast의 e). 빈 글자면 세우지 않음: 이름만으로는 알 수 없는 동물·물건
-    const e = story.cast[name].e;
-    if (e !== undefined) {
-      const mine = e && items.find((n) => !claimed.has(n) && emojiFile(n.dataset.e) === emojiFile(e));
-      if (mine) { claimed.add(mine); mine.dataset.name = name; } else if (e && !used.has(e)) addExtra(name, e);
-      continue;
-    }
-    const hit = FIGURES.find(([, re]) => re.test(name));
-    if (hit) {
-      const mine = items.find((n) => !claimed.has(n) && hit[0].includes(n.dataset.e));
-      if (mine) { claimed.add(mine); mine.dataset.name = name; continue; }
-      if (!hit[0].some((e) => used.has(e))) addExtra(name, hit[0][0]);
-      else if (hit[0][0] === '🫅' && !used.has('🫅')) addExtra(name, '🫅'); // 왕자(🤴)가 이미 서 있어도 임금은 따로
-      else if (ALL_PEOPLE.has(hit[0][0])) { const alt = peopleOf(story.cast[name]).find((e) => !used.has(e)); if (alt) addExtra(name, alt); }
-      continue; // 같은 동물은 하나만
-    }
-    if (LOOKS[name]) {
-      const mine = items.find((n) => !claimed.has(n) && n.dataset.e === LOOKS[name].e);
-      if (mine) { claimed.add(mine); mine.dataset.name = name; } else addExtra(name, LOOKS[name].e);
-      continue;
-    }
-    if (NOT_PERSON.test(name)) continue;
-    const faces = peopleOf(story.cast[name]);
-    const mine = items.find((n) => !claimed.has(n) && faces.includes(n.dataset.e));
-    if (mine) { claimed.add(mine); mine.dataset.name = name; continue; }
-    addExtra(name, faces.find((e) => !used.has(e)) || faces[0]);
-  }
-  el.scene.append(...extras);
-  // 걸어 다니는 것: 동물·사람(말하는 인물 표, 피부색을 고를 수 있는 사람 이모지, 동물 이모지 구역). 나무·집·물건은 제자리
-  const walkers = new Set([...FIGURES.flatMap(([ems]) => ems), ...ALL_PEOPLE]);
-  const walks = (e) => walkers.has(e) || /\p{Emoji_Modifier_Base}|[\u{1F400}-\u{1F43F}\u{1F980}-\u{1F9AE}\u{1F9CC}\u{1F9DA}-\u{1F9DF}]/u.test(e);
-  const figs = [...el.scene.querySelectorAll('.item')].map((n) => ({
-    el: n, emoji: n.dataset.e, pct: parseFloat(n.style.left) || 50, extra: n.classList.contains('extra'), walks: walks(n.dataset.e),
-    src: LOOKS[n.dataset.name]?.src || `art/emoji/${emojiFile(n.dataset.e)}.webp`, dress: LOOKS[n.dataset.name]?.dress,
-  }));
-  scene3d.mount(el.scene, {
-    bg, mode, seed: hashOf(story.id), figs, east,
-    isPlaying: () => playing,
-    calm: () => matchMedia('(prefers-reduced-motion: reduce)').matches,
-  }).catch(() => false).then((ok) => {
-    if (ok) return;
-    extras.forEach((n) => n.remove());
-    items.forEach((n) => delete n.dataset.name);
-  });
-}
-// WebGL이 없는 기기는 3D 단추를 숨김(눌러도 2D 그대로라서)
-function render3dBtn() { $('set3dRow').hidden = !scene3d.available(); $('s3dBtn').setAttribute('aria-pressed', String(use3d && scene3d.available())); }
-render3dBtn();
-// 처음 누르거나 키를 칠 때 3D 파일을 미리 받아 둠(모래그림을 보는 중이면 받지 않음)
-if (use3d) {
-  const warm = () => { removeEventListener('pointerdown', warm, true); removeEventListener('keydown', warm, true); if (!sandOn()) scene3d.warm(); };
-  addEventListener('pointerdown', warm, true);
-  addEventListener('keydown', warm, true);
-}
-$('s3dBtn').onclick = () => {
-  use3d = !use3d;
-  try { localStorage.setItem(S3D_KEY, use3d ? '1' : '0'); } catch (_) { /* ignore */ }
-  render3dBtn();
-  if (story) { renderScene(); highlight(idx); }
-};
-$('artBtn').onclick = () => setArt(artPick === 'sand' ? '3d' : 'sand');
-for (const b of document.querySelectorAll('#setArt [data-art]')) b.onclick = () => setArt(b.dataset.art);
-el.scene.addEventListener('pointermove', () => scene3d.poke());
 // 등장인물 이름을 글씨 색으로 보여 주는 한 줄
 function renderLegend() {
   el.legend.replaceChildren(...characters().map((name) => {
@@ -2356,7 +2199,6 @@ function renderPlayState() {
   document.body.classList.toggle('is-playing', playing);
   theaterWake();
   depthWake();
-  scene3d.poke();
   setIcon(el.play, playing ? 'pause' : 'play');
   el.play.setAttribute('aria-label', playing ? t('pause') : t('play'));
   el.play.disabled = !ready || !story;
@@ -2537,8 +2379,8 @@ document.addEventListener('keydown', (e) => {
 /* ---------- 앱 표지 (Read Lab) ---------- */
 // 들어올 때와 "Read Lab"을 누를 때 보여 줌. 표지의 버튼을 누르는 순간 오디오도 깨워 둠(브라우저 자동 재생 정책).
 const cover = $('cover');
-// 모래그림의 대표 장면(미리 만들어 둔 작은 그림) 주소. 없거나 3D를 골랐으면 빈 글자
-const sandThumb = (s) => (artPick === 'sand' && !s.user && sand.drawn(s.id) ? `sand/thumb/${s.id}.webp` : '');
+// 모래그림의 대표 장면(미리 만들어 둔 작은 그림) 주소. 없으면 빈 글자
+const sandThumb = (s) => (!s.user && sand.drawn(s.id) ? `sand/thumb/${s.id}.webp` : '');
 // 표지의 이야기 카드(이어 듣기 · 오늘의 이야기): 배경 그림 위에 인물, 제목과 길이
 function fillCard(card, label, s) {
   const art = card.querySelector('.pc-art');
