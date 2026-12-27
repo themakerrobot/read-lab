@@ -252,4 +252,5 @@ export const SAND = new Set(['kr-sun-moon', 'kr-heungbu', 'kr-lump-old-man', 'kr
   'hs1-drift', 'hs1-helix', 'hs1-aether', 'hs1-atom', 'hs1-rotblat', 'hs1-cmb', 'hs1-pluto', 'hs1-nray',
   'db1-uniform', 'db1-phone', 'db1-zoo', 'db1-robot-tax', 'db1-ai-art', 'db1-vote-age', 'db1-basic-income', 'db1-death-penalty', 'lf1-vangogh', 'lf1-beethoven', 'lf1-clara', 'lf1-kahlo', 'lf1-duncan', 'lf1-shackleton', 'lf1-khaldun', 'lf1-taeil', 'ar1-mondrian', 'ar1-gaudi', 'ar1-bauhaus', 'ar1-rite', 'ar1-jazz', 'ar1-mahler', 'ar1-carmen', 'ar1-pansori',
   'lh5-table', 'lh5-pirates', 'lh5-ultimatum', 'lh5-blink', 'lh5-second-price', 'lh5-vote', 'lh5-choice', 'lh5-queue', 'lh5-timetable', 'lh5-domino', 'lh5-pigeon', 'lh5-last-move',
+  'db1-nuclear', 'db1-gene-scissors', 'db1-animal-test', 'db1-sugar-tax', 'db1-hate-speech', 'db1-no-exams', 'db1-cctv', 'db1-no-kids', 'db1-artifacts', 'db1-four-days', 'db1-space-money', 'db1-forgotten',
 ]);
