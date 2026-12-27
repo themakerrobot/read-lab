@@ -5,7 +5,6 @@ import { createBGM, bgmSetOf } from './bgm.js';
 import { createSFX, sfxOf } from './sfx.js';
 import { createScene3D } from './scene3d.js';
 import { createSand, sandTile } from './sand.js';
-import { videoSupported, makeVideo } from './video.js';
 const HAS_EN = INDEX.some((s) => s.en);
 // 청소년 영어 원고가 하나라도 있으면 영문 모드에서도 어린이/청소년을 고를 수 있음
 const HAS_TEEN_EN = INDEX.some((s) => s.en && s.age === 'teen');
@@ -1199,9 +1198,8 @@ window.addEventListener('deviceorientation', (e) => {
 });
 
 /* ---------- 영상(MP4)으로 저장: 보고 있는 그림(모래 또는 3D)·자막·목소리를 이 기기 안에서 MP4로 ---------- */
+// 지금은 화면에 단추가 없음. 다시 쓰려면 단추를 만들어 saveVideo() 를 부름
 let making = null;
-$('videoBtn').hidden = !videoSupported();
-$('videoBtn').onclick = () => saveVideo();
 $('vidCancel').onclick = () => { if (making) making.cancel = true; };
 const fileName = (s) => s.replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 80) || 'story';
 async function saveVideo() {
@@ -1248,6 +1246,7 @@ async function saveVideo() {
     };
   });
   try {
+    const { makeVideo } = await import('./video.js');
     const blob = await makeVideo({
       title, sub: authorOf(story) ? `${srcLabel(story.source)} · ${authorOf(story)}` : srcLabel(story.source),
       lines, synth: (i) => audioFor(i), srcRate: VOICE_RATE, scene: view, wide: view !== sand, en: isEn(), tile: view === sand ? sandTile() : null,
