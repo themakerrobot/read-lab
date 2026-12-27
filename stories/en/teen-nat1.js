@@ -748,7 +748,7 @@ export default {
       ['다온', 'Who put the fruit there?'],
       ['언니', 'A squirrel of the Ice Age. It saved some food and never came back for it.'],
       ['다온', 'A lost snack became history! I envy you. Nothing changes there.'],
-      ['해설', 'Her sister was silent for a moment. Then she walked down the hill with the phone.'],
+      ['해설', 'Her sister was silent for a moment. Then she walked down to the valley where trees begin to grow.'],
       ['언니', 'It does change. Look at those spruce trees. They are tilted in all directions.'],
       ['다온', 'They look dizzy. Is it the wind?'],
       ['언니', 'The ice under them melted, and the ground sank. In some villages, houses lean too.'],
