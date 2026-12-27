@@ -5,6 +5,8 @@ export default (k) => {
   const S = shake(k), T = S, { K, L, RED, G, P, TAN, MID, PALE, line, box, rect, dot, list, dim, SC, alt, tube, sil, bust, aura, HT, man, lady, lie, archR, archG, blocksS, flat } = S;
   const S1 = (n, sky, light, f) => SC([n], [n], sky, light, f);
   const f1 = (v) => +v.toFixed(1);
+  const clipU = { n: 0 };
+  const clip = (d, g) => { const id = `nd${clipU.n++}`; return `<clipPath id="${id}"><path d="${d}"/></clipPath><g clip-path="url(#${id})">${g}</g>`; };
   const wash = (c, o = 1, y = 760) => P(`M-40,-20 H1240 V${y} H-40Z`, `fill="${c}" opacity="${o}"`);
   // 에스메랄다: 앞으로 내린 검은 두 갈래 땋은 머리와 놋쇠 동전, 황토 몸판의 흰 옷, 붉은 허리띠, 목에 건 작은 주머니
   const BRAID = (x, y, h, f = 1) => G(x, y, `${box(`M-7,0 C-13,${h * 0.3} -10,${h * 0.7} -5,${h} H5 C10,${h * 0.7} 13,${h * 0.3} 7,0Z`, K, 2)}${line(list(Math.round(h / 13), (i) => `M-7,${8 + i * 13} q7,8 14,0 `), 2, TAN)}${dot(0, h + 5, 6, PALE, 2.6)}`, 1, f);
@@ -56,9 +58,9 @@ export default (k) => {
   const tent = (x, y, s = 1, c = L) => S.tent(x, y, s, c);
   return [
     // 1 어둑한 재판정
-    S1(0, 'late', [0.5, 0.4], () => `${court(MID, 560)}${rect(260, 330, 680, 110, K, 6)}${[380, 600, 820].map((x, i) => bust(jud.with({ c: K, fur: MID, lap: TAN }), x, 300, [1.3, 1.6, 1.3][i], { view: 'front', mood: 'glare' })).join('')}${rect(240, 320, 720, 242, MID, 6)}${rect(226, 306, 748, 24, TAN, 5)}${P('M540,562 H660 L760,760 H440Z', `fill="${L}" opacity=".4"`)}${esm(600, 640, 0.85, { view: 'back' })}${crowdM(12, 680, 0.95)}`),
+    S1(0, 'late', [0.5, 0.4], () => `${court(MID, 560)}${rect(260, 330, 680, 110, K, 6)}${clip('M0,0 H1200 V326 H0Z', [380, 600, 820].map((x, i) => bust(jud.with({ c: K, fur: MID, lap: TAN }), x, 300, [1.3, 1.6, 1.3][i], { view: 'front', mood: 'glare' })).join(''))}${rect(240, 320, 720, 242, MID, 6)}${rect(226, 306, 748, 24, TAN, 5)}${P('M540,562 H660 L760,760 H440Z', `fill="${L}" opacity=".4"`)}${esm(600, 626, 0.85, { view: 'back' })}${crowdM(14, 652, 0.9)}`),
     // 2 주인 없는 투구
-    S1(2, 'late', [0.5, 0.45], () => `${wash(MID, 0.8)}${aura(600, 360, 420, 0.95)}${rect(-40, 500, 1280, 260, TAN, 6)}${G(560, 420, HT.helm(RED, L), 4)}${G(850, 490, `${rect(-90, -20, 180, 40, PALE, 5)}${line('M-70,-4 H60 M-70,8 H40', 4, MID)}`, 1.1, 1, -4)}${cndS(250, 510, 1.8)}`),
+    S1(2, 'late', [0.5, 0.45], () => `${wash(MID, 0.8)}${aura(600, 360, 420, 0.95)}${rect(-40, 500, 1280, 260, TAN, 6)}${G(580, 400, `${box('M-21,20 C-26,-34 26,-36 25,-8 L20,20 Q0,30 -21,20Z', K, 2)}${HT.helm(RED, L)}`, 4)}${G(850, 490, `${rect(-90, -20, 180, 40, PALE, 5)}${line('M-70,-4 H60 M-70,8 H40', 4, MID)}`, 1.1, 1, -4)}${cndS(250, 510, 1.8)}`),
     // 3 마른 잎으로 변한 금화
     S1(3, 'late', [0.5, 0.4], () => `${wash(MID, 0.8)}${aura(760, 330, 330, 0.9)}${bust(crone, 330, 520, 3.4, { n: 1, mood: 'wow', mouth: 'open', brow: 'up', arm: [60, 26] })}${G(760, 230, `${dot(0, 0, 58, PALE, 6)}<circle cx="0" cy="0" r="42" fill="none" stroke="${MID}" stroke-width="4"/>${line('M-16,-14 L0,-26 L16,-14 V16 H-16Z', 5, MID)}`)}${line('M810,300 q34,20 40,56 M838,346 l12,14 l12,-18', 6, TAN)}${G(890, 470, `${box('M0,60 C-60,30 -70,-30 -30,-80 C-24,-56 -8,-60 0,-96 C10,-60 26,-58 34,-82 C70,-30 60,30 0,60Z', TAN, 6)}${line('M0,96 V-60 M0,30 L-34,-6 M0,30 L34,-6 M0,-4 L-24,-36 M0,-4 L24,-36', 4, MID)}`, 1, 1, 24)}`),
     // 4 증거로 끌려 나온 염소
