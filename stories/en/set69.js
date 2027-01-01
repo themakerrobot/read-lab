@@ -724,7 +724,7 @@ export default {
       ['해설', 'In 1901, Dunant got the first Nobel Peace Prize with another man.'],
       ['해설', 'Today, the Red Cross and Red Crescent help everywhere.'],
       ['해설', 'The reporter was real, but we imagined some of the words.'],
-      ['해설', 'They help people on every side.'],
+      ['해설', 'The Red Cross helps people on every side.'],
     ],
   },
 

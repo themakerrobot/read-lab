@@ -459,7 +459,7 @@ export default {
     lines: [
       ['해설', 'People sell all kinds of things. The man in this story sold other people’s success.'],
       ['해설', 'Yu Gwangeok of Hapcheon wrote wonderful poems for the state exam, but he was poor and had no rank.'],
-      ['해설', 'One year, on his way to the exam in Seoul, a stranger led him to a grand house.'],
+      ['해설', 'One year, on his way to the exam in Seoul, he was led to a grand house by a stranger.'],
       ['부자', 'Welcome! I hear that you write well. Will you show me?'],
       ['해설', 'Yu wrote, and the rich man was amazed. After that, there was meat on Yu’s table every day.'],
       ['부자', 'My son will take the exam this time. You understand me, don’t you? I will pay you well.'],

@@ -173,7 +173,7 @@ export default {
       ['베파나', 'Swish, swish! My house must be the cleanest!'],
       ['해설', 'One winter night, a bright star shone in the sky.'],
       ['해설', 'Knock, knock! Three visitors came to her door.'],
-      ['손님', 'We follow that star to see a special new baby.'],
+      ['손님', 'We are following that star to see a special new baby.'],
       ['손님', 'Will you come with us?'],
       ['베파나', 'Oh, I am busy. I must finish cleaning.'],
       ['해설', 'The visitors went away, following the star.'],

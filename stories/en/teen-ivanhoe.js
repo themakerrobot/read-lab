@@ -62,7 +62,7 @@ export default {
       ['해설', 'Last time, at Cedric’s hall, the pilgrim told the Templar Brian the name of Ivanhoe.'],
       ['해설', 'At dawn, the pilgrim quietly woke Isaac.'],
       ['순례자', 'Hurry. The Templar has ordered his men to seize you on the road.'],
-      ['아이작', 'You take such a risk for an old man like me? Why do you help me?'],
+      ['아이작', 'You take such a risk for an old man like me? Why are you helping me?'],
       ['순례자', 'Whoever you are, I cannot ignore someone in danger.'],
       ['해설', 'Gurth the swineherd opened the gate, and the two slipped out along a misty forest path.'],
       ['해설', 'The pilgrim brought Isaac safely to the outskirts of Sheffield.'],

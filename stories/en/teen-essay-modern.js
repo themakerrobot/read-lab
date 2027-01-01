@@ -130,7 +130,7 @@ export default {
       ['해설', 'He buys ground coffee at a department store and enjoys its smell on the tram home.'],
       ['해설', 'He knows this is childish, and he enjoys that thought too.'],
       ['해설', 'Over tea, he plans a Christmas tree with colored lights and thinks about learning to ski.'],
-      ['해설', 'While thinking such small thoughts, his worries disappear.'],
+      ['해설', 'While he thinks such small thoughts, his worries disappear.'],
       ['해설', 'He used to think gardening was a waste of time compared with writing.'],
       ['해설', 'Now he finds creative meaning in these small chores. He wonders why.'],
       ['해설', 'Is it the season? Or is it because the bare garden makes him feel more alive?'],
@@ -196,7 +196,7 @@ export default {
     ],
     lines: [
       ['해설', 'Yi Sang continues to describe his long, empty days in the village.'],
-      ['해설', 'He thinks the dogs have stopped barking for so long that they have lost the instinct.'],
+      ['해설', 'He thinks the dogs have gone so long without barking that they have lost the instinct.'],
       ['해설', 'They sleep by their gates day and night, because there is nothing to guard.'],
       ['해설', 'When two dogs meet on the road, they have nothing to do, so they soon part.'],
       ['해설', 'Nothing falls on the road, because the poor villagers eat everything they have.'],

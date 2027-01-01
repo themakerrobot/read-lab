@@ -330,7 +330,7 @@ export default {
     ],
     lines: [
       ['해설', 'Last time, Darcy’s letter showed Elizabeth the truth about Wickham, and she saw her own prejudice.'],
-      ['해설', 'Darcy’s estate, Pemberley, was in Derbyshire. Their aunt really wanted to see the house.'],
+      ['해설', 'Darcy’s estate, Pemberley, was in Derbyshire. Elizabeth’s aunt really wanted to see the house.'],
       ['해설', 'Elizabeth hesitated. She agreed to go only after hearing that the owner was away.'],
       ['해설', 'Past the woods, a beautiful stone house appeared on a rise, with a stream in front of it.'],
       ['해설', 'It kept the beauty of nature rather than showy decoration, and Elizabeth was lost in wonder.'],
@@ -419,7 +419,7 @@ export default {
       { q: 'How did Lady Catherine’s visit end up helping Darcy?', c: ['Elizabeth’s refusal to promise gave him new hope.', 'She gave him permission to marry Elizabeth.', 'She paid for Jane and Bingley’s wedding.', 'She told him that Jane loved Bingley.'], a: 0 },
     ],
     lines: [
-      ['해설', 'Last time, Elizabeth learned that Darcy had secretly helped behind Lydia’s marriage.'],
+      ['해설', 'Last time, Elizabeth learned that Darcy had secretly made Lydia’s marriage possible.'],
       ['해설', 'In autumn, Bingley returned to Netherfield. Darcy was with him.'],
       ['해설', 'Darcy confessed to his friend that he had misjudged Jane’s feelings.'],
       ['빙리', 'Miss Bennet, I have never stopped thinking of you. Will you be my wife?'],

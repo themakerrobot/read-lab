@@ -251,7 +251,7 @@ export default {
       { q: 'How big was the bread the tiny people brought?', c: ['as big as a house', 'as long as a ladder', 'as big as a horse', 'as small as a bean'], a: 3 },
     ],
     lines: [
-      ['해설', 'Long ago, Gulliver was a ship doctor in England.'],
+      ['해설', 'Long ago, Gulliver was a ship’s doctor in England.'],
       ['해설', 'One day, a big storm hit his ship.'],
       ['해설', 'Gulliver swam to a beach and fell asleep.'],
       ['해설', 'In the morning, he could not move!'],

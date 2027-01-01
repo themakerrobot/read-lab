@@ -212,7 +212,7 @@ export default {
       ['해설', 'Not today, not yesterday have I forgotten,'],
       ['해설', 'but long, long after, then: I have forgotten.'],
       ['해설', ''],
-      ['해설', 'Each I have forgotten really means I still remember.'],
+      ['해설', 'Each “I have forgotten” really means “I still remember.”'],
     ],
   },
 

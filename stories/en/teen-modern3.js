@@ -328,7 +328,7 @@ export default {
       ['해설', 'Then he thinks of his sick wife, and his head drops.'],
       ['해설', 'In tells him to come back tomorrow and leads him out.'],
       ['해설', 'Mun follows, weeping, while the workers laugh behind him.'],
-      ['해설', 'In the yard, In presses three paper notes worth three hundred diao into his hand.'],
+      ['해설', 'In the yard, In presses three paper notes, worth three hundred diao in all, into his hand.'],
       ['해설', 'Mun does not want this dirty money, but the field he farms also belongs to In.'],
       ['해설', 'Hunger and poverty are stronger than his anger, so he takes it.'],
       ['해설', 'He looks back at a small house where Yong-rye might be, and his feet turn toward it.'],

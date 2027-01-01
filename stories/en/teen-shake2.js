@@ -10,7 +10,7 @@ export default {
       'Between pleasant words and honest words, which do I welcome more in my own life?',
     ],
     quiz: [
-      { q: 'With no ‘dowry’, the Duke of Burgundy took back his offer. What is a ‘dowry’?', c: ['money or land a bride brings when she marries', 'a crown worn by a new queen', 'a letter asking for marriage', 'an army sent to protect a king'], a: 0 },
+      { q: 'Cordelia had no ‘dowry’, so the Duke of Burgundy took back his offer. What is a ‘dowry’?', c: ['money or land a bride brings when she marries', 'a crown worn by a new queen', 'a letter asking for marriage', 'an army sent to protect a king'], a: 0 },
       { q: 'Why did Lear become angry with Cordelia?', c: ['She refused to marry the King of France.', 'She asked for the largest share of land.', 'She would not puff up her words of love.', 'She called her sisters liars and thieves.'], a: 2 },
     ],
     lines: [
@@ -27,7 +27,7 @@ export default {
       ['해설', 'Kent, a loyal lord, stepped forward. He boldly said the king could not tell truth from flattery.'],
       ['켄트', 'Your Majesty, few words do not mean little love. Please take back this hasty decision.'],
       ['리어', 'You dare to oppose me? Leave this kingdom in six days. If you are found here after ten, you die.'],
-      ['해설', 'With no dowry, the Duke of Burgundy took back his offer. But the King of France made Cordelia his queen.'],
+      ['해설', 'Cordelia now had no dowry, so the Duke of Burgundy took back his offer. But the King of France made her his queen.'],
       ['코딜리아', 'Sisters, take good care of Father. I hope your words were true.'],
       ['해설', 'As soon as Cordelia left, the two sisters began whispering that their father had grown old and moody.'],
       ['해설', 'Lear’s lord Gloucester had two sons. Edgar was the elder, and Edmund was born outside marriage.'],

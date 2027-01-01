@@ -247,7 +247,7 @@ export default {
     lines: [
       ['해설', 'Judy had a happy summer on the farm. Do you remember?'],
       ['해설', 'Judy wanted to be a writer.'],
-      ['주디', 'Daddy-Long-Legs, I won a prize for school!'],
+      ['주디', 'Daddy-Long-Legs, I won a scholarship!'],
       ['주디', 'Now I can pay for school myself.'],
       ['샐리', 'Judy, come to our lake camp this summer!'],
       ['비서', 'Mr. Smith wants you to stay on the farm.'],

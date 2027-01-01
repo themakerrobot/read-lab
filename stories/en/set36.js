@@ -233,7 +233,7 @@ export default {
       'What color would you paint your house?',
     ],
     quiz: [
-      { q: '“Seasons are opposite to Korea.” What does ‘opposite’ mean?', c: ['exactly the same', 'very short', 'the other way around', 'very cold'], a: 2 },
+      { q: '“The seasons are the opposite of Korea’s.” What does ‘opposite’ mean?', c: ['exactly the same', 'very short', 'the other way around', 'very cold'], a: 2 },
       { q: 'What lives at Boulders Beach?', c: ['African penguins', 'sea lions', 'blue crabs', 'big whales'], a: 0 },
     ],
     lines: [
@@ -242,7 +242,7 @@ export default {
       ['안내인', 'Cape Town is near the southern tip of Africa.'],
       ['안내인', 'It sits between Table Mountain and the Atlantic Ocean.'],
       ['해설', 'Summers are hot and dry. Winters are rainy.'],
-      ['해설', 'Seasons are opposite to Korea. December is summer!'],
+      ['해설', 'The seasons are the opposite of Korea’s. December is summer!'],
       ['탄디', 'Molo! I am Thandi. Molo means hello in Xhosa.'],
       ['안내인', 'People in South Africa speak many languages.'],
       ['안내인', 'Long ago, the Khoikhoi and San people lived here.'],
@@ -316,7 +316,7 @@ export default {
       ['안내인', 'Melbourne is in the southeast of Australia.'],
       ['안내인', 'It sits on a big bay. The Yarra River runs through it.'],
       ['해설', 'The weather changes a lot. People say four seasons in one day!'],
-      ['해설', 'Seasons are opposite to Korea. December is summer.'],
+      ['해설', 'The seasons are the opposite of Korea’s. December is summer.'],
       ['잭', 'G’day! I am Jack. G’day means hello.'],
       ['안내인', 'Let’s learn about the history of Melbourne.'],
       ['안내인', 'Long ago, the Kulin peoples lived here.'],

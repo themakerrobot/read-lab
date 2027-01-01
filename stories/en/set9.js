@@ -261,7 +261,7 @@ export default {
       ['해설', 'Everyone ran around and around. Soon they were dry.'],
       ['앨리스', 'Who won?'],
       ['도도새', 'Everyone won! Everyone gets a prize!'],
-      ['해설', 'Alice gave everyone a candy from her pocket.'],
+      ['해설', 'Alice gave everyone a piece of candy from her pocket.'],
       ['흰토끼', 'My gloves! My fan! Where are they?'],
       ['해설', 'Alice walked into the woods. She saw a big mushroom.'],
       ['해설', 'A blue caterpillar sat on top of it.'],

@@ -35,7 +35,7 @@ export default {
       ['해설', 'Many scholars think so. But some have other ideas.'],
       ['해설', 'It is one of the oldest observatories in the world.'],
       ['해설', 'It has stood there for over 1,300 years.'],
-      ['해설', 'A wonder about the sky made a lasting treasure.'],
+      ['해설', 'Curiosity about the sky made a lasting treasure.'],
     ],
   },
 

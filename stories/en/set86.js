@@ -669,7 +669,7 @@ export default {
       ['해설', 'Rina was playing a game on the computer.'],
       ['리나', 'My game friend wants my password.'],
       ['오빠', 'Wait! Listen to this story first.'],
-      ['해설', 'Long ago, there was a castle with much gold.'],
+      ['해설', 'Long ago, there was a castle with a lot of gold.'],
       ['해설', 'A secret word opened the gate.'],
       ['성문지기', 'I will not tell anyone the secret word.'],
       ['해설', 'One day, a traveler came with a smile.'],

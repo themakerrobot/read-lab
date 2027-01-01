@@ -288,7 +288,7 @@ export default {
       ['요정', 'What are you doing?'],
       ['해설', 'It was the voice of an old man!'],
       ['엄마', 'I am making eggshell soup.'],
-      ['요정', 'I am fifteen hundred years old. I never saw that before!'],
+      ['요정', 'I am fifteen hundred years old. I have never seen that before!'],
       ['엄마', 'So you are not my baby!'],
       ['요정', 'Oh no! You found me!'],
       ['해설', 'Whoosh! The fairy flew out of the window.'],

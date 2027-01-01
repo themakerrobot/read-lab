@@ -86,7 +86,7 @@ export default {
       ['악셀', 'I cannot see my feet. The sound of falling stones never ends.'],
       ['한스', 'Slowly. Trust the rope.'],
       ['해설', 'Hans carried the heaviest load, and his calm voice steadied Axel a little.'],
-      ['해설', 'At sunset they reached the bottom. Looking up, the sky was as small as a coin.'],
+      ['해설', 'At sunset they reached the bottom. When they looked up, the sky was as small as a coin.'],
       ['해설', 'Snaefellsjokull is a glacier-covered volcano at the tip of a peninsula in western Iceland.'],
     ],
   },

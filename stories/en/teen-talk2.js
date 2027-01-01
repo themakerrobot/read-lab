@@ -37,7 +37,7 @@ export default {
       ['강연자', 'The Greeks added letters for vowels.'],
       ['강연자', 'This alphabet passed to Rome and became the Roman letters we use to write English today.'],
       ['강연자', 'Thanks to writing, we can now read the thoughts of people from long ago.'],
-      ['강연자', 'Do you see what the three have in common? Each one is an invention to keep memory outside the body.'],
+      ['강연자', 'Do you see what all these writing systems have in common? Each one is an invention to keep memory outside the body.'],
       ['강연자', 'But at first very few people could read, so writing meant power.'],
       ['강연자', 'Those who collected taxes and announced laws were the ones who held writing.'],
       ['정우', 'Then everyone being able to read is something very recent.'],

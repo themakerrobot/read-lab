@@ -19,7 +19,7 @@ export default {
       ['해설', 'His young mother had been found lying in the street. She kissed her baby and died.'],
       ['해설', 'No one knew her name, or who the baby’s father was.'],
       ['해설', 'Mr. Bumble, the parish beadle, gave the baby the name Oliver Twist.'],
-      ['범블', 'I name them in order of the alphabet. The last was an S, so this one is T. Twist.'],
+      ['범블', 'I name them in alphabetical order. The last was an S, so this one is T. Twist.'],
       ['해설', 'Until he was nine, Oliver lived at a branch workhouse in the country, run by Mrs. Mann.'],
       ['해설', 'Mrs. Mann kept most of the children’s money for herself, so the children were always hungry.'],
       ['맨부인', 'Mr. Bumble, I care for these children as if they were my own. Truly I do.'],

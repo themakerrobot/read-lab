@@ -245,7 +245,7 @@ export default {
       ['해설', 'When Arthur arrived, Lucy lay as if asleep. But her face had slowly changed.'],
       ['해설', 'Her breathing was harsh, and a strange shadow lay over her face.'],
       ['루시', 'Arthur, you came. Leave the others, and come closer to me.'],
-      ['반헬싱', 'No! Arthur, do not go near her now. I say this as if your life depends on it.'],
+      ['반헬싱', 'No! Arthur, do not go near her now. I say this because your life depends on it.'],
       ['해설', 'A moment later, Lucy opened clear eyes. She took the professor’s hand and whispered her thanks.'],
       ['루시', 'Professor, protect Arthur. And give me peace, too.'],
       ['아서', 'Lucy, I am here. I am right beside you.'],

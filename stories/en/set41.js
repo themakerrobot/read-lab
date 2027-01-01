@@ -360,7 +360,7 @@ export default {
       ['할머니', 'On Dano, we wash our hair in iris water.'],
       ['윤서', 'There is a mask play with no words at all!'],
       ['정우', 'A story with no words? How cool!'],
-      ['안내인', 'Since 2017, a fast train runs to Seoul.'],
+      ['안내인', 'Since 2017, a fast train has run to Seoul.'],
       ['윤서', 'In summer, we swim at the beach.'],
       ['안내인', 'Anmok Beach has a street of cafes by the sea.'],
       ['안내인', 'Yi I is on the 5,000 won bill.'],

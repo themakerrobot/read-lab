@@ -19,7 +19,7 @@ export default {
       ['브로냐', 'Marie! You are inside a book again!'],
       ['해설', 'At that time, girls could not go to college in Warsaw.'],
       ['마리', 'I want to learn more. I want to be a scientist.'],
-      ['브로냐', 'Let us help each other. We can study one by one.'],
+      ['브로냐', 'Let us help each other. We can take turns studying.'],
       ['해설', 'Marie worked hard to help her sister study.'],
       ['해설', 'Later, Marie went to college in Paris, too.'],
       ['해설', 'Her little room was very cold. But she studied every night.'],
@@ -284,7 +284,7 @@ export default {
     lines: [
       ['해설', 'In 1809, Louis Braille was born in France.'],
       ['해설', 'When he was three, he hurt his eye.'],
-      ['해설', 'After that, Louis could not see with both eyes.'],
+      ['해설', 'After that, Louis could not see with either eye.'],
       ['아버지', 'Louis, touch this. This is leather, and this is wood.'],
       ['해설', 'Louis learned about the world with his hands and ears.'],
       ['해설', 'At ten, he went to a school for blind children in Paris.'],

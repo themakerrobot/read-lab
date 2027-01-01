@@ -508,7 +508,7 @@ export default {
       ['해설', 'In 1941, an experiment confirmed that the oxygen comes from water, not carbon dioxide.'],
       ['엽록체', 'Second job! Use the stored energy to turn carbon dioxide into sugar.'],
       ['해설', 'Now it is one in the afternoon, hot and dry. Water is leaving the leaf quickly.'],
-      ['뿌리', 'We’re in trouble up there. The soil is dry, and I can’t keep up.'],
+      ['뿌리', 'You’re in trouble up there. The soil is dry, and I can’t keep up.'],
       ['기공지기', 'If I close the gates, we save water, but no carbon dioxide can come in.'],
       ['엽록체', 'Open, and we lose water. Closed, and we lose sugar.'],
       ['기공지기', 'I’ll close them halfway. We’ll earn less today, but we must live until tomorrow.'],

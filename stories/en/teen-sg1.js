@@ -451,7 +451,7 @@ export default {
       ['제갈량', 'My lord is of royal blood. If he fails, it is heaven’s will. How could he bow to another?'],
       ['해설', 'Sun Quan’s face turned red. Zhuge Liang had touched his pride on purpose to stir up his will to fight.'],
       ['해설', 'Sun Quan called back Zhou Yu, who had been training the navy at Poyang Lake.'],
-      ['주유', 'Cao Cao’s men are northerners who are poor on water. They are tired from the long march, and disease is spreading.'],
+      ['주유', 'Cao Cao’s men are northerners who are not used to fighting on water. They are tired from the long march, and disease is spreading.'],
       ['주유', 'Give me your best soldiers, and I will surely defeat him.'],
       ['해설', 'Sun Quan drew his sword and struck off a corner of the desk in front of him.'],
       ['손권', 'Anyone who speaks of surrender again will end up like this desk!'],

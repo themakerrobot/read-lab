@@ -65,7 +65,7 @@ export default {
       ['로미오', 'Father, this time is different. She loves me too. Please marry us today.'],
       ['로런스', 'This marriage may turn your families’ hate into love. Very well. But go slowly. Those who run fast fall down.'],
       ['해설', 'That afternoon, Juliet came to the church, saying she needed to confess. The friar quietly married them.'],
-      ['해설', 'At noon the town square was hot. Romeo’s friend Mercutio was leaning in the shade and telling jokes.'],
+      ['해설', 'Later that day, the town square was hot. Romeo’s friend Mercutio was leaning in the shade and telling jokes.'],
       ['해설', 'Then Tybalt arrived with his men. He was still angry that Romeo had sneaked into the feast.'],
       ['티볼트', 'Romeo, you are a villain. Draw your sword.'],
       ['로미오', 'Tybalt, I do not hate you. For a reason you do not know, I now love the name Capulet.'],

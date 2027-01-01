@@ -386,7 +386,7 @@ export default {
       ['해설', 'Starbuck put the gun back in its place and quietly turned away.'],
       ['해설', 'In the morning, the compass needle pointed the wrong way. The lightning had reversed its magnetism.'],
       ['해설', 'Ahab made a new needle from a piece of steel and calmed the crew’s fear.'],
-      ['해설', 'On their first day in equator waters, a lookout fell from the mast and never came back.'],
+      ['해설', 'On their first day in equatorial waters, a lookout fell from the mast and never came back.'],
       ['해설', 'Even the life buoy they threw had dried out and cracked, and it sank too.'],
       ['퀴퀘그', 'Use my coffin. Seal the cracks well and it will make a fine life buoy.'],
       ['해설', 'Grumbling, the carpenter sealed the coffin, nailed down the lid, and hung it at the stern.'],

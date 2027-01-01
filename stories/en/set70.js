@@ -711,7 +711,7 @@ export default {
       ['해설', 'But it was high, and people fell and got hurt.'],
       ['안전이', 'So I came in 1885. I am the safety bike!'],
       ['안전이', 'My wheels are almost the same size. I have a chain.'],
-      ['재판관', 'You look like bikes today!'],
+      ['재판관', 'You look like the bikes of today!'],
       ['안전이', 'But my wheels are hard. The road hurts!'],
       ['던롭', 'I can help. My son’s tricycle was bumpy, too.'],
       ['던롭', 'So in 1888, I made tires with air inside.'],

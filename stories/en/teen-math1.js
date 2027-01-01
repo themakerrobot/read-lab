@@ -458,7 +458,7 @@ export default {
       ['출연자', 'What? A goat knows about probability?'],
       ['염소', 'When you stand behind a door all day, you have time to think.'],
       ['염소', 'What was the chance that you picked the car at first?'],
-      ['출연자', 'One of three. So, one third.'],
+      ['출연자', 'One in three. So, one third.'],
       ['염소', 'Then the chance that you picked a goat was two thirds.'],
       ['염소', 'If you picked a goat, the host has to show you the only other goat.'],
       ['출연자', 'So the car must be behind the last door!'],

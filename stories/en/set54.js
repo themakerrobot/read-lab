@@ -87,7 +87,7 @@ export default {
     outro: [
       'Did you like Part 3?',
       'If you were Jim, would you forgive Huck?',
-      'Did you ever say a true sorry to a friend?',
+      'Did you ever make a real apology to a friend?',
     ],
     quiz: [
       { q: '“The stars twinkled.” What does ‘twinkled’ mean?', c: ['shone with little flashes', 'fell from the sky', 'made a loud noise', 'turned very dark'], a: 0 },
@@ -111,7 +111,7 @@ export default {
       ['짐', 'My heart hurt for you. But you laughed at me.'],
       ['해설', 'Jim went quietly into the tent. Huck felt bad.'],
       ['허크', 'Jim, I am sorry. I was wrong. I will never trick you again.'],
-      ['짐', 'Thank you, Huck. That was a true sorry.'],
+      ['짐', 'Thank you, Huck. That was a real apology.'],
       ['해설', 'Some days later, men came in a boat.'],
       ['뱃사람', 'Boy, who is in that tent?'],
       ['허크', 'My dad. He is very sick. You can catch it.'],
