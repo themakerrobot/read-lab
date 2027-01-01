@@ -374,7 +374,7 @@ export default {
       ['부자', 'Hey! This is my tree. The shade is mine, too. Go away!'],
       ['총각', 'Then sell me the shade. Here are five coins.'],
       ['부자', 'Ha ha! Money for shade? Okay, I will sell it!'],
-      ['해설', 'The rich man wrote a paper. Now the shade was the young man’s.'],
+      ['해설', 'The rich man signed a paper. Now the shade was the young man’s.'],
       ['해설', 'Every day, the young man rested in the shade.'],
       ['해설', 'In the afternoon, the shade moved into the yard.'],
       ['해설', 'The young man moved into the yard, too.'],

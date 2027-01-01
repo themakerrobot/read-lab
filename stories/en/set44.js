@@ -21,7 +21,7 @@ export default {
       ['해설', 'They worked all day long. Sniff, sniff! Step, step!'],
       ['해설', 'At last, they found a big pile of food.'],
       ['사자', 'Donkey, you share the food.'],
-      ['당나귀', 'We all worked. So I will make three same piles.'],
+      ['당나귀', 'We all worked. So I will make three equal piles.'],
       ['당나귀', 'Here you are. One pile for each of us.'],
       ['사자', 'What? The same as you? Roar!'],
       ['당나귀', 'Oh no! I am scared! I don’t want any!'],

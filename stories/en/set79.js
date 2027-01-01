@@ -206,7 +206,7 @@ export default {
       ['우투리', 'Mother, I am up here!'],
       ['해설', 'The baby was flying! He had small wings.'],
       ['어머니', 'Oh no! We must hide you.'],
-      ['해설', 'Strong men were afraid of a hero like him.'],
+      ['해설', 'Powerful men were afraid of a hero like him.'],
       ['우투리', 'I want to make a good world. No one will be hungry.'],
       ['우투리', 'Please give me some beans. I will live inside a rock.'],
       ['우투리', 'It is a secret. Do not tell anyone!'],

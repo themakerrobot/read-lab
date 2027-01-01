@@ -101,7 +101,7 @@ export default {
       ['선생님', 'Let us give it back.'],
       ['해설', 'They walked to the seller. Step, step.'],
       ['선생님', 'This was on the donkey. It is yours.'],
-      ['장사꾼', 'Nobody knew. Why do you give it back?'],
+      ['장사꾼', 'Nobody knew. Why are you giving it back?'],
       ['선생님', 'I know. It is not mine.'],
       ['장사꾼', 'Wow. You are a very honest man.'],
       ['제자', 'Teacher, I learned something better than a jewel.'],

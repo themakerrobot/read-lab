@@ -427,7 +427,7 @@ export default {
       ['해설', 'In those days, a poor orphan girl had no one to care for her and worked for her food.'],
       ['국장', 'Ratan, please light the lamp. And tell me about your mother.'],
       ['라탄', 'I remember my father more. In the evenings he came home from work and held me.'],
-      ['해설', 'The postmaster talked about his home too. Ratan began to speak of his mother and sister like neighbors.'],
+      ['해설', 'The postmaster talked about his home too. Ratan began to speak of his mother and sister as if they were her neighbors.'],
       ['해설', 'Bored, the postmaster decided to teach Ratan to read. She learned quickly.'],
       ['해설', 'One rainy season, the postmaster caught a bad fever. He longed for his mother’s gentle hand.'],
       ['해설', 'Ratan was no longer a little girl then. She sat by his bed all night and cooked porridge for him.'],

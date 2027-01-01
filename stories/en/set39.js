@@ -243,7 +243,7 @@ export default {
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Zanzibar by boat.'],
       ['정우', 'The sea is so green! I see white sailboats.'],
-      ['안내인', 'Zanzibar is a group of islands near Tanzania.'],
+      ['안내인', 'Zanzibar is a group of islands off the coast of Tanzania.'],
       ['안내인', 'The old town on the big island is Stone Town.'],
       ['해설', 'It is hot all year, and there is a rainy season.'],
       ['주마', 'Mambo! I am Juma. Say poa back to me!'],
@@ -350,7 +350,7 @@ export default {
       'What place in your town would you show a friend?',
     ],
     quiz: [
-      { q: '“It is brown and fuzzy, like the kiwi bird.” What does ‘fuzzy’ mean?', c: ['covered in soft short hair', 'smooth and shiny', 'hard and sharp', 'wet and slippery'], a: 0 },
+      { q: '“Outside, it is brown and fuzzy, like the kiwi bird.” What does ‘fuzzy’ mean?', c: ['covered in soft short hair', 'smooth and shiny', 'hard and sharp', 'wet and slippery'], a: 0 },
       { q: 'What is paua shell used for in Maori carvings?', c: ['teeth', 'eyes', 'hair', 'hands'], a: 1 },
     ],
     lines: [
@@ -359,8 +359,8 @@ export default {
       ['상인', 'Welcome! Try a whitebait fritter!'],
       ['안내인', 'Whitebait are tiny baby fish. They are cooked in egg.'],
       ['정우', 'I can see tiny fish eyes!'],
-      ['타마', 'Next, kiwifruit! It is green with little black seeds.'],
-      ['안내인', 'It is brown and fuzzy, like the kiwi bird.'],
+      ['타마', 'Next, kiwifruit! Inside, it is green with little black seeds.'],
+      ['안내인', 'Outside, it is brown and fuzzy, like the kiwi bird.'],
       ['해설', 'Then they visited Tama’s grandma.'],
       ['할머니', 'Kia ora, children! I made lolly cake.'],
       ['할머니', 'It has cookies, colorful candy, and coconut.'],

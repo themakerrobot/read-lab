@@ -475,7 +475,7 @@ export default {
       ['우산로봇', 'Thank you. It is snowing now. Open!'],
       ['참새', 'Hooray! I will come on snowy days, too!'],
       ['우산로봇', 'Friday. If Sparrow comes tomorrow, I will say hello.'],
-      ['해설', 'Good rules with if can help on any day.'],
+      ['해설', 'Good rules with “if” can help on any day.'],
     ],
   },
 

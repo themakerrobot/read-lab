@@ -165,7 +165,7 @@ export default {
       ['해설', 'Around then, Ryu recommended Yi Sun-sin, a county magistrate, as naval commander of Jeolla.'],
       ['정우', 'So Ryu was the one who recommended Admiral Yi!'],
       ['선생님', 'They are said to have grown up in the same neighborhood. Ryu saw his talent early.'],
-      ['해설', 'Ryu also recorded voicing his worry about Japanese muskets to the general Sin Rip.'],
+      ['해설', 'Ryu also recorded that he had voiced his worry about Japanese muskets to General Sin Rip.'],
       ['해설', 'Sin Rip reportedly brushed it off, saying muskets did not hit every time they fired.'],
       ['선생님', 'Knowing what came later, this short exchange is painful to read.'],
       ['정우', 'Underestimating the enemy seems like the most dangerous thing.'],

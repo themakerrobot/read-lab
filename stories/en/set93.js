@@ -676,7 +676,7 @@ export default {
       'What can you save to help others?',
     ],
     quiz: [
-      { q: '“People gave their rings to pay the debt.” What is a ‘debt’?', c: ['a very old ring', 'money you must give back', 'a long stone stair', 'a kind of medicine'], a: 1 },
+      { q: '“People gave their rings to pay the debt.” What is a ‘debt’?', c: ['a very old ring', 'money you must give back', 'a long stone staircase', 'a kind of medicine'], a: 1 },
       { q: 'What can you smell in the old market?', c: ['fish', 'flowers', 'bread', 'herbs'], a: 3 },
     ],
     lines: [
@@ -688,7 +688,7 @@ export default {
       ['해설', 'On the street, Jungwoo smelled something.'],
       ['할머니', 'You smell herbs. This is an old medicine market.'],
       ['안내인', 'People say it began in 1658.'],
-      ['해설', 'Next, they saw a long stone stair.'],
+      ['해설', 'Next, they saw a long stone staircase.'],
       ['민지', 'There are ninety steps. Let’s count!'],
       ['정우', 'One, two, three... eighty-nine, ninety!'],
       ['안내인', 'In 1919, students walked here to shout for freedom.'],

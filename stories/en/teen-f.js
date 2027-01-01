@@ -623,7 +623,7 @@ export default {
       ['해설', 'Lady Gyo took the family’s valuables and went to Dong Cheong. He flattered a powerful official and won a high post.'],
       ['해설', 'Suffering in exile, Yu finally learned that everything had been the plot of Lady Gyo and Dong Cheong.'],
       ['한림', 'I drove out my good wife and trusted wicked people. All of this is my own foolishness.'],
-      ['해설', 'Later, Yu was pardoned. On his way home, Dong Cheong’s men chased him, trying to kill him.'],
+      ['해설', 'Later, Yu was pardoned. As he was on his way home, Dong Cheong’s men chased him, trying to kill him.'],
       ['해설', 'Trapped at a riverbank, Yu saw a small boat coming toward him. In it were Myohye and Lady Sa, whom he had longed to find.'],
       ['한림', 'My lady, how can I face you? Please forgive me.'],
       ['사씨', 'All that happened was heaven’s will. We have met again alive. That is enough.'],

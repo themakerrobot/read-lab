@@ -217,7 +217,7 @@ export default {
       { q: 'What did Kim’s wife beg him to do that morning?', c: ['buy her some medicine', 'take the baby out', 'stay home today', 'find a doctor'], a: 2 },
     ],
     lines: [
-      ['해설', 'A Lucky Day is a short story by Hyun Jin-geon, published in 1924.'],
+      ['해설', 'A Lucky Day is a short story by Hyeon Jin-geon, published in 1924.'],
       ['해설', 'It takes place in Seoul during Japanese colonial rule, on a cold, rainy winter day.'],
       ['해설', 'Kim Cheomji pulls a rickshaw, a small cart for carrying passengers.'],
       ['해설', 'For about ten days, he has earned almost nothing.'],
@@ -366,7 +366,7 @@ export default {
       { q: 'What does Heo notice about Dong-i at the end?', c: ['He has a pockmarked face.', 'He walks with a limp.', 'He holds the whip in his left hand.', 'He wears his mother’s ring.'], a: 2 },
     ],
     lines: [
-      ['해설', 'Last time, Heo, Jo, and Dong-i left Bongpyeong to walk all night to Daehwa.'],
+      ['해설', 'Now Heo, Jo, and Dong-i have left Bongpyeong to walk all night to Daehwa.'],
       ['해설', 'The road is eighty li long, about thirty kilometers, over two hills and across a stream.'],
       ['해설', 'The moon is bright, and the hills are covered with white buckwheat flowers.'],
       ['해설', 'The flowers look like salt scattered under the moonlight, so beautiful it takes their breath away.'],

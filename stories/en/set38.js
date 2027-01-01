@@ -179,7 +179,7 @@ export default {
       ['해설', 'Boats came up the river. It became a busy port.'],
       ['안내인', 'In 1859, France took over the city.'],
       ['해설', 'Many European buildings went up at that time.'],
-      ['안내인', 'After a long war, it ended in 1975.'],
+      ['안내인', 'A long war ended in 1975.'],
       ['안내인', 'In 1976, the city got its name, Ho Chi Minh City.'],
       ['바오', 'Many people still call it Saigon.'],
       ['바오', 'First, Ben Thanh Market! It has a clock tower.'],

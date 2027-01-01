@@ -28,7 +28,7 @@ export default {
       ['해설', 'But when Frederick learned Orlando was the son of his old enemy, he turned cold.'],
       ['해설', 'Soon after, Frederick’s suspicion turned to his niece Rosalind.'],
       ['프레더릭', 'The people pity your father when they see you. Leave court within ten days, or you die.'],
-      ['실리아', 'If you send her away, I will go too. We have always grown up together.'],
+      ['실리아', 'If you send her away, I will go too. We grew up together.'],
       ['해설', 'The two decided to find Duke Senior in Arden. The road was dangerous, so they would go in disguise.'],
       ['로잘린드', 'I am tall, so I will dress as a young man called Ganymede. You will be a shepherdess, Aliena.'],
       ['해설', 'Touchstone, the court fool, came along with the two young women.'],

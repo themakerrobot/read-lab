@@ -212,7 +212,7 @@ export default {
       ['해설', 'That evening, Giovanni stood at the window again. Beatrice picked a purple flower and put it on her chest.'],
       ['해설', 'Just then, a drop from the flower’s stem fell on a lizard’s head. The lizard twisted and went stiff.'],
       ['해설', 'A butterfly that flew close to her face also dropped weakly to the ground.'],
-      ['조반니', 'Did I see wrong? No, I saw it clearly. And still, I cannot take my eyes off her.'],
+      ['조반니', 'Did I imagine it? No, I saw it clearly. And still, I cannot take my eyes off her.'],
       ['해설', 'Giovanni threw down a bouquet he had bought. She took it with a smile and disappeared into the house.'],
       ['해설', 'The bouquet seemed to wither in her hands, but Giovanni told himself he had imagined it.'],
       ['해설', 'A few days later, Lisabetta called Giovanni aside. She said there was a secret door into the garden.'],

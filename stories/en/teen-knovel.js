@@ -657,7 +657,7 @@ export default {
       ['해설', 'Her father, Old Lee, the farmers who lost land, and the mill girls came to his mind one by one.'],
       ['첫째', 'Deokho, the mill owner, the overseer. What is this huge weight crushing us?'],
       ['첫째', 'Isn’t this the problem of people trampling people? Isn’t this the human problem?'],
-      ['해설', 'It was a problem people had fought for ages, yet had not solved.'],
+      ['해설', 'It was a problem people had struggled with for ages, yet had not solved.'],
       ['첫째', 'Who will solve it? We who have nowhere to return must rise up.'],
       ['해설', 'Cheotjjae clenched his fist. He vowed not to only shed tears like the people in the old legend.'],
       ['해설', 'Kang Gyeongae was born in Hwanghae Province, lived in Jiandao, and wrote about poor people and women.'],

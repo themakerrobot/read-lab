@@ -242,7 +242,7 @@ export default {
       ['해설', 'The first thing Emperor Liu Bei said was that he would attack the east. Grief for Guan Yu clouded his judgment.'],
       ['조운', 'Your Majesty, our enemy is Wei, not Sun Quan. If we strike Wei first, the east will bow on its own.'],
       ['유비', 'If I cannot avenge my brother, what use is being emperor? Do not stop me anymore.'],
-      ['해설', 'Zhang Fei, guarding Langzhong, wept day and night and urged him to march. When drunk, he often treated his men harshly.'],
+      ['해설', 'Zhang Fei, guarding Langzhong, wept day and night and urged Liu Bei to march. When drunk, he often treated his men harshly.'],
       ['장비', 'In three days, make white armor and white flags for the whole army! We will march in mourning to avenge my brother!'],
       ['해설', 'His officers Fan Jiang and Zhang Da said the time was too short. Zhang Fei tied them to a tree and punished them harshly.'],
       ['해설', 'Full of hatred, the two killed Zhang Fei that night as he lay drunk. Then they fled to the east.'],

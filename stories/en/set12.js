@@ -242,12 +242,12 @@ export default {
     ],
     quiz: [
       { q: '“Many scholars helped him.” Who are ‘scholars’?', c: ['people who fight wars', 'people who grow rice', 'people who study a lot', 'people who sing songs'], a: 2 },
-      { q: 'Why were Chinese letters hard to learn?', c: ['There were too many letters.', 'They were too small.', 'Nobody could teach them.', 'They had no sounds.'], a: 0 },
+      { q: 'Why were Chinese characters hard to learn?', c: ['There were too many characters.', 'They were too small.', 'Nobody could teach them.', 'They had no sounds.'], a: 0 },
     ],
     lines: [
       ['해설', 'Long ago, King Sejong loved his people very much.'],
-      ['해설', 'At that time, people wrote with Chinese letters.'],
-      ['해설', 'There were too many letters. They were very hard to learn.'],
+      ['해설', 'At that time, people wrote with Chinese characters.'],
+      ['해설', 'There were too many characters. They were very hard to learn.'],
       ['백성', 'I want to write a letter, but I can’t.'],
       ['세종', 'My people can’t write their words. That is so sad.'],
       ['세종', 'I will make easy letters for everyone.'],
@@ -257,7 +257,7 @@ export default {
       ['세종', 'I am fine. This work is for my people.'],
       ['해설', 'He looked at the mouth and tongue when people spoke.'],
       ['해설', 'Some letters show the shape of the mouth and tongue.'],
-      ['신하', 'We already have Chinese letters. Why make new ones?'],
+      ['신하', 'We already have Chinese characters. Why make new letters?'],
       ['세종', 'Easy letters help the people. That helps the whole country.'],
       ['해설', 'At last, the new Korean letters were ready!'],
       ['해설', 'Today, we call these letters Hangul.'],
@@ -400,7 +400,7 @@ export default {
     lines: [
       ['해설', 'Long ago, a woman named Kim Man-deok lived on Jeju Island.'],
       ['해설', 'She had a hard life, but she worked very hard.'],
-      ['만덕', 'I will sell island things and buy rice and cloth.'],
+      ['만덕', 'I will sell things from the island and buy rice and cloth.'],
       ['상인', 'Good idea! The island people need those things.'],
       ['해설', 'Man-deok was always honest. People trusted her.'],
       ['해설', 'She became rich.'],

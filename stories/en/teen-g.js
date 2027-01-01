@@ -15,7 +15,7 @@ export default {
       { q: 'According to Socrates, why did he make many enemies?', c: ['His questions embarrassed people.', 'He mocked the oracle at Delphi.', 'He wrote a comedy about the city.', 'He took money for his teaching.'], a: 0 },
     ],
     lines: [
-      ['해설', 'In 399 BC, the philosopher Socrates, over seventy years old, stood on trial in a court in Athens.'],
+      ['해설', 'In 399 BC, the philosopher Socrates, over seventy years old, stood trial in a court in Athens.'],
       ['해설', 'His accuser was Meletus, and Anytus and Lycon joined him.'],
       ['해설', 'The charges were that he did not believe in the city’s gods, brought in new spirits, and corrupted the young.'],
       ['해설', 'The Apology is his student Plato’s written version of the speech Socrates gave that day.'],
@@ -323,7 +323,7 @@ export default {
     names: { 해설: 'Narrator', 선생님: 'Teacher', 정우: 'Jungwoo' },
     outro: [
       'At a ceremony for the dead, why did Lincoln stress the work left for the living?',
-      'What effect did the words we can not dedicate this ground have on the listeners?',
+      'What effect did the words we cannot dedicate this ground have on the listeners?',
       'How fully is the ideal of government of the people, by the people, for the people realized in our society today?',
     ],
     quiz: [
@@ -346,7 +346,7 @@ export default {
       ['해설', 'That nation was conceived in Liberty, and dedicated to the proposition that all men are created equal.'],
       ['해설', 'He said the present war was testing whether such a nation could long endure.'],
       ['선생님', 'And he said they had come to dedicate part of the field as a final resting place for the fallen.'],
-      ['해설', 'But Lincoln said that in a larger sense, we can not dedicate this ground.'],
+      ['해설', 'But Lincoln said that in a larger sense, we cannot dedicate this ground.'],
       ['해설', 'The brave men who struggled there had already made it holy, far beyond our power to add or take away.'],
       ['정우', 'It’s interesting that he came to a dedication and said we cannot dedicate it.'],
       ['선생님', 'He said, The world will little note, nor long remember what we say here.'],

@@ -91,7 +91,7 @@ export default {
     ],
     lines: [
       ['해설', 'Jungwoo and the Guide arrived in Stockholm.'],
-      ['정우', 'Look! There is water and bridges everywhere!'],
+      ['정우', 'Look! There is water everywhere, and so many bridges!'],
       ['안내인', 'Stockholm is the capital of Sweden.'],
       ['안내인', 'It sits on fourteen islands, where a lake meets the sea.'],
       ['해설', 'Winters are cold and dark. Summer nights stay bright.'],
@@ -281,7 +281,7 @@ export default {
       ['해설', 'Last time, Jungwoo learned about the history of Copenhagen.'],
       ['해설', 'Today, he visited a bakery with Freja.'],
       ['제빵사', 'Welcome! Try an open sandwich, smørrebrød.'],
-      ['정우', 'There is fish, egg, and vegetables on the bread!'],
+      ['정우', 'I see fish, egg, and vegetables on the bread!'],
       ['제빵사', 'It is dark rye bread. We eat it with a knife and fork.'],
       ['프레야', 'Next, a flaky pastry! It has many thin layers.'],
       ['안내인', 'Danes call it Vienna bread.'],

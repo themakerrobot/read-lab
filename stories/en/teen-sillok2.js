@@ -241,7 +241,7 @@ export default {
       ['해설', 'In 1724, King Gyeongjong died, and his younger brother Yeongjo took the throne.'],
       ['해설', 'Even before Yeongjo was king, the fight between the Noron and the Soron was very fierce.'],
       ['해설', 'In 1728, people who denied Yeongjo’s right to rule rose in revolt. This is called the Yi In-jwa Rebellion.'],
-      ['정우', 'A revolt so early in his reign? He must have felt heavy.'],
+      ['정우', 'A revolt so early in his reign? It must have weighed on him.'],
       ['선생님', 'So Yeongjo made calming the fights between groups the center of his politics.'],
       ['해설', 'He chose talented officials evenly from every group. This was called the tangpyeong policy.'],
       ['정우', 'Where does the word tangpyeong come from?'],

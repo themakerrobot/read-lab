@@ -368,7 +368,7 @@ export default {
       ['정우', 'My body has fix-it helpers!'],
       ['해설', 'A few days later, there was a dark scab.'],
       ['정우', 'There is a hard thing on my knee. Can I pick it off?'],
-      ['엄마', 'No! That is a scab. It is dry blood.'],
+      ['엄마', 'No! That is a scab. It is dried blood.'],
       ['엄마', 'A scab is like a bandage from your body.'],
       ['엄마', 'New skin is growing under it.'],
       ['정우', 'What if germs get in?'],

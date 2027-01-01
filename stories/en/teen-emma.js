@@ -429,7 +429,7 @@ export default {
       ['나이틀리', 'Not as a friend. Emma, I love you. I have loved you for a very long time.'],
       ['나이틀리', 'I have no gift for words, so I only ever scolded you. But it was all because I cared.'],
       ['해설', 'Emma could hardly believe her ears. The one he loved was not Harriet. It was Emma herself.'],
-      ['엠마', 'So do I. I only just realized it. I love you too.'],
+      ['엠마', 'I love you too. I only just realized it.'],
       ['해설', 'Mr. Knightley had believed Emma loved Frank. In his pain, he had escaped to London.'],
       ['나이틀리', 'So the man I was jealous of never mattered at all. At last I can breathe.'],
       ['해설', 'The problem was Emma’s father. Mr. Woodhouse could never bear Emma leaving Hartfield.'],

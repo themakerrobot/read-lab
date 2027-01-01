@@ -422,7 +422,7 @@ export default {
       ['강연자', 'Semmelweis thought something carried on hands from the autopsy room was spreading the disease.'],
       ['강연자', 'Back then, doctors often examined mothers right after doing autopsies.'],
       ['강연자', 'He had the doctors wash their hands in a chlorine solution before examinations.'],
-      ['강연자', 'Then the death rate, once over about 10 percent a year, fell to about 1 to 2 percent.'],
+      ['강연자', 'Then the death rate, once over 10 percent a year, fell to about 1 to 2 percent.'],
       ['정우', 'So then everyone started washing their hands?'],
       ['강연자', 'Sadly, no. Many doctors did not accept his idea.'],
       ['강연자', 'It was before anyone had shown that germs cause disease.'],

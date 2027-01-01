@@ -346,7 +346,7 @@ export default {
       ['정선', 'For hard rocks, I draw long, strong lines.'],
       ['아이', 'And for soft hills with trees?'],
       ['정선', 'I make many small dots. Tap, tap, tap.'],
-      ['스님', 'The temple is at the bottom. The highest top is above.'],
+      ['스님', 'The temple is at the bottom. The highest peak is above.'],
       ['아이', 'I can follow the road with my finger!'],
       ['해설', 'Many painters then copied mountains from Chinese paintings.'],
       ['해설', 'Jeong Seon painted the real mountains of Korea.'],

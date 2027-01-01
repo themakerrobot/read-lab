@@ -562,7 +562,7 @@ export default {
       ['공주', 'What if I crush it?'],
       ['해설', 'Now the paper was full of bumps.'],
       ['공주', 'My face is gone!'],
-      ['거울공주', 'Bumps send the light in many ways.'],
+      ['거울공주', 'Bumps send the light in many directions.'],
       ['시녀', 'So a smooth pond is like a mirror!'],
       ['공주', 'Let’s play rock, paper, scissors!'],
       ['해설', 'They played a hundred times. No one ever won!'],

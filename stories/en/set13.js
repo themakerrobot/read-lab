@@ -788,7 +788,7 @@ export default {
       ['흰염소', 'Move! I will go first.'],
       ['검은염소', 'No, you move! I was here first!'],
       ['흰염소', 'I will not go back!'],
-      ['검은염소', 'Me, too! I will not go back!'],
+      ['검은염소', 'Me neither! I will not go back!'],
       ['해설', 'They pushed with their horns. Bump, bump!'],
       ['해설', 'Splash! They both fell into the river.'],
       ['흰염소', 'Oh no! The water is cold!'],

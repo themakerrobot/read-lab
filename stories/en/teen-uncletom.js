@@ -16,7 +16,7 @@ export default {
     lines: [
       ['해설', 'Around 1850, on the Shelby farm in Kentucky, many enslaved people lived and worked.'],
       ['해설', 'In the American South, the law allowed Black people to be bought and sold as property.'],
-      ['해설', 'The most trusted man on the farm was Tom. Honest and faithful, everyone called him Uncle Tom.'],
+      ['해설', 'The most trusted man on the farm was Tom. He was honest and faithful, and everyone called him Uncle Tom.'],
       ['해설', 'Tom lived in a small cabin near the big house with his wife, Aunt Chloe, and their children.'],
       ['해설', 'Every evening, young George Shelby, the master’s son, came to the cabin to teach Tom to write.'],
       ['해설', 'But Mr. Shelby was deep in debt, and a slave trader named Haley held the papers.'],

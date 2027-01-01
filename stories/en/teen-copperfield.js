@@ -429,7 +429,7 @@ export default {
       ['에밀리', 'David, tell everyone I am sorry. And that I am grateful.'],
       ['해설', 'The ship carried Mr. Peggotty, Em’ly, and the Micawbers far out to sea.'],
       ['해설', 'Feeling he had lost everything, David left England and wandered the mountains of Switzerland.'],
-      ['해설', 'What lifted David out of his grief were Agnes’ letters.'],
+      ['해설', 'What lifted David out of his grief was Agnes’ letters.'],
       ['해설', 'When he picked up his pen again, he realized he had loved Agnes for a long time.'],
       ['해설', 'After three years, David returned to England and went to Canterbury.'],
       ['벳시이모', 'Trot, they say Agnes has someone she cares for. Ask her yourself.'],

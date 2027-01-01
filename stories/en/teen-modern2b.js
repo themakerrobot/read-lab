@@ -262,7 +262,7 @@ export default {
     names: { 해설: 'Narrator' },
     outro: OUTRO_MID,
     quiz: [
-      { q: '“Why would a busy farmer go all the way to that remote paddy?” What does ‘remote’ mean?', c: ['very large and rich', 'newly planted', 'close to the village', 'far away from other places'], a: 3 },
+      { q: '“Why would a busy man go all the way to that remote paddy?” What does ‘remote’ mean?', c: ['very large and rich', 'newly planted', 'close to the village', 'far away from other places'], a: 3 },
       { q: 'Whose paddy did the rice go missing from?', c: ['Eung-chil’s younger brother, Eung-o', 'Seong-pal the blacksmith', 'the friend who was threshing', 'the old woman at the tavern'], a: 0 },
     ],
     lines: [
@@ -287,7 +287,7 @@ export default {
       ['해설', 'On the way down, he meets Seong-pal, a blacksmith from the village.'],
       ['해설', 'Seong-pal asks if he knows that rice has gone missing from the paddy at Eung-gogae.'],
       ['해설', 'Eung-chil’s heart drops. That paddy belongs to his younger brother, Eung-o.'],
-      ['해설', 'Why would a busy farmer go all the way to that remote paddy?'],
+      ['해설', 'Why would a busy man go all the way to that remote paddy?'],
       ['해설', 'And why would he tell Eung-chil about it?'],
       ['해설', 'Eung-chil stares at him and asks why he went to Eung-gogae.'],
       ['해설', 'Seong-pal does not look scared at all. He says he just happened to pass by.'],
@@ -427,7 +427,7 @@ export default {
       ['해설', 'Eung-chil takes Gi-ho outside and asks him for money to gamble with.'],
       ['해설', 'Gi-ho finally gives him two won, after Eung-chil promises to share the winnings.'],
       ['해설', 'For Eung-chil, nothing in the world makes him happier than gambling.'],
-      ['해설', 'In the quiet cave, the only sounds are the slapping of cards.'],
+      ['해설', 'In the quiet cave, the only sound is the slapping of cards.'],
       ['해설', 'A man named Yong-gu accuses Eung-chil of cheating, and Eung-chil just laughs.'],
       ['해설', 'Then the farmhand slaps the old man for cheating.'],
       ['해설', 'The money he lost was his whole year’s wages, earned with sweat and blood.'],

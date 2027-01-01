@@ -18,7 +18,7 @@ export default {
       ['해설', 'At the edge of the market, he saw a short piece of string lying on the ground.'],
       ['해설', 'Like a true Norman farmer who never passes up anything useful, he bent down and picked it up.'],
       ['해설', 'Just then, Malandain the harness maker was watching from his doorway. The two had quarreled long ago.'],
-      ['해설', 'Ashamed to be seen picking up trash, the old man slipped the string into his pocket and pretended nothing happened.'],
+      ['해설', 'The old man was ashamed to be seen picking up trash. He slipped the string into his pocket and pretended nothing had happened.'],
       ['해설', 'Around noon, while people were eating lunch at the inn, a drum sounded outside.'],
       ['포고꾼', 'Attention! This morning, on the Beuzeville road, a black leather wallet with five hundred francs was lost.'],
       ['포고꾼', 'The finder should return it to Mr. Houlbrèque of Manneville. There is a reward of twenty francs.'],

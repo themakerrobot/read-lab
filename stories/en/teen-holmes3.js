@@ -79,7 +79,7 @@ export default {
       ['홈즈', 'One more thing, Lestrade. Rache is German for revenge. So do not waste time looking for Miss Rachel.'],
       ['해설', 'The two inspectors looked at each other and shrugged. Holmes went to see Constable John Rance, who found the body.'],
       ['해설', 'Rance said he saw a light in the empty house before dawn. He went in and found the body.'],
-      ['해설', 'On his way out, a drunk man was leaning on the gate, singing to himself.'],
+      ['해설', 'On his way out, he saw a drunk man leaning on the gate, singing to himself.'],
       ['홈즈', 'That was the murderer! He came back for the ring. You missed the chance of your life.'],
       ['홈즈', 'Thanks to you, Watson, I did not miss this case. We might call it a study in scarlet.'],
       ['홈즈', 'Life is a faded skein of thread, and murder runs through it in red. Our job is to untangle it.'],

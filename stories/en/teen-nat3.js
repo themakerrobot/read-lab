@@ -250,7 +250,7 @@ export default {
       { q: 'Why did the satellite data not raise the alarm at first?', c: ['The very low values were marked as possible errors.', 'Nobody had sent a satellite yet.', 'The numbers were kept secret by law.', 'The satellite had fallen into the sea.'], a: 0 },
     ],
     lines: [
-      ['해설', 'September 16 is the International Day for the Protection of the Ozone Layer. A radio studio lights up.'],
+      ['해설', 'September 16 is the International Day for the Preservation of the Ozone Layer. A radio studio lights up.'],
       ['진행자', 'Today we talk about the hole in the sky, with a scientist who studies the air.'],
       ['연구자', 'Hello. We say hole, but it is really a place where the ozone has become very thin.'],
       ['진행자', 'What does the ozone layer do for us?'],

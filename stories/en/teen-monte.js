@@ -211,7 +211,7 @@ export default {
       ['해설', 'Dantès gave Caderousse the diamond and left. He planned to repay kindness first.'],
       ['해설', 'In Marseille, the Morrel company had lost ship after ship, and its debts were piling up.'],
       ['해설', 'Disguised as an English bank clerk, Dantès bought up Morrel’s debts and gave him three more months.'],
-      ['모렐', 'Three months? Thank you. If only the Pharaon comes back by then.'],
+      ['모렐', 'Three months? Thank you. If only the Pharaon would come back by then.'],
       ['해설', 'But the Pharaon sank at sea. When the day came, Morrel had no money.'],
       ['해설', 'That morning, Morrel sat alone in his study, even thinking of ending his life.'],
       ['해설', 'Around then, his daughter Julie received a note signed Sinbad the Sailor.'],

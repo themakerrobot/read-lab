@@ -345,7 +345,7 @@ export default {
       ['개츠비', 'Daisy, tell him. Tell him you never loved him.'],
       ['데이지', 'I can’t say that. I can’t pretend the past never happened.'],
       ['해설', 'Gatsby’s face wavered. Seizing the moment, Tom began listing what he had found out about Gatsby.'],
-      ['톰', 'I checked on you. You bought up drugstores and sold liquor in secret, breaking the Prohibition law.'],
+      ['톰', 'I checked up on you. You bought up drugstores and sold liquor in secret, breaking the Prohibition law.'],
       ['톰', 'And I hear you and that Wolfsheim are planning something even bigger.'],
       ['해설', 'Gatsby argued back hotly, but the more he talked, the more Daisy drew away.'],
       ['해설', 'At last Tom told Daisy to go home first in Gatsby’s car. He acted as if nothing could worry him now.'],

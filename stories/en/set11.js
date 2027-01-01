@@ -268,7 +268,7 @@ export default {
       ['심봉사', 'My daughter? Let me see your face!'],
       ['해설', 'He rubbed his eyes. And his eyes opened!'],
       ['심봉사', 'I can see! My daughter is so pretty!'],
-      ['해설', 'A loving heart for your family can make wonders.'],
+      ['해설', 'A loving heart for your family can work wonders.'],
     ],
   },
 

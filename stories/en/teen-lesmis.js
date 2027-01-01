@@ -358,7 +358,7 @@ export default {
       ['가브로슈', 'A few bullets don’t scare me at all!'],
       ['해설', 'But one shot hit him. His small body fell on the street and did not rise again.'],
       ['해설', 'Morning came. The army brought cannons and got ready for the final attack.'],
-      ['해설', 'The June Rebellion of 1832 was crushed two days later, on June 6.'],
+      ['해설', 'The June Rebellion of 1832 was crushed the next day, on June 6.'],
     ],
   },
 

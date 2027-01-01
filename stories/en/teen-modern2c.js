@@ -249,7 +249,7 @@ export default {
       ['해설', 'But secretly he was proud of his fifteen-year-old son’s talent.'],
       ['해설', 'He even wished the old state exams still existed, so the boys could win first place.'],
       ['해설', 'Mun-ho believes that Nan-su has the gift of a poet.'],
-      ['해설', 'When he reads her a poem, she claps her knees, learns it by heart, and even judges it.'],
+      ['해설', 'When he reads her a poem, she slaps her knee, learns it by heart, and even judges it.'],
       ['해설', 'So every time he comes home, he brings her a new poem or story.'],
       ['해설', 'His own sister, Ji-su, is the same age as Nan-su and also clever.'],
       ['해설', 'But Ji-su is quiet and serious, more like Mun-hae, so she loves Mun-hae more.'],

@@ -269,7 +269,7 @@ export default {
       ['케아웨', 'Don’t you know that if you die with it, you go to hell?'],
       ['갑판장', 'I am going there anyway. Now I have good company on the way. What more could I want?'],
       ['해설', 'Holding the bottle close, the boatswain staggered away. Keawe ran to his wife.'],
-      ['해설', 'From that night on, peaceful days followed for the two of them in the Bright House.'],
+      ['해설', 'Soon they went home, and from that day on, peaceful days followed for them in the Bright House.'],
       ['해설', 'The Bottle Imp came out in 1891 and was included in the 1893 book Island Nights’ Entertainments.'],
     ],
   },

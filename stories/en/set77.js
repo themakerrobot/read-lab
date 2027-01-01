@@ -453,7 +453,7 @@ export default {
       ['임금님', 'What a kind heart! Let’s do this every year.'],
       ['손녀', 'Is it a true story, Grandma?'],
       ['할머니', 'Many people think someone made it up later.'],
-      ['할머니', 'But our thanks to the river is true.'],
+      ['할머니', 'But our thanks to the river are real.'],
       ['손녀', 'Thank you, River! I will keep you clean.'],
       ['해설', 'They put the little boat on the water.'],
       ['손녀', 'Goodbye, little boat! Take my bad feelings away!'],
